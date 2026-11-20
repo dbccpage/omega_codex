@@ -1,0 +1,11 @@
+{
+  "schema": "calibration_source_build_cleanup.v1",
+  "recorded_at": "2026-11-14T00:32:31.4411251Z",
+  "target": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\gauge_appendix_source_build",
+  "files": 1445,
+  "bytes": 1079979716.0,
+  "scope": "Only the exact task-owned temporary Cargo package, build outputs, logs and test executable; durable evidence retained in the audit directory.",
+  "new_branches": [],
+  "new_worktrees": [],
+  "all_removed": true
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "bibliography_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T20:09:50.3592957Z",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-233.png",
+      "bytes": 208580,
+      "sha256": "33465351691fe917c5a820b8ae5984c4ec0824543c7dd8895c7f3325fb7ae9be",
+      "pdf_page": 233
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-234.png",
+      "bytes": 260452,
+      "sha256": "68e3d8505b863430e116f3a3947e30790047e748117512ba4fde677ca4a3b208",
+      "pdf_page": 234
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-235.png",
+      "bytes": 259501,
+      "sha256": "e9d80be4c918e6c120f151dd979d438c69a51427c5026f58ccafec2b6178b677",
+      "pdf_page": 235
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-236.png",
+      "bytes": 256991,
+      "sha256": "8d59d0f730a54f390a51dd39bf575c0a69c764aa600dbdeb785940064b9a75ce",
+      "pdf_page": 236
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-237.png",
+      "bytes": 255991,
+      "sha256": "5698efa9dcfcd570ea990b13e2ccdecd00b2286a6c0b0d278fea4af46ae508f2",
+      "pdf_page": 237
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-238.png",
+      "bytes": 249833,
+      "sha256": "dc212e69eda8b2cebfb9ad2847a9530ba1f51541fcefe13dd9cd5f088057eeeb",
+      "pdf_page": 238
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-239.png",
+      "bytes": 259200,
+      "sha256": "8aceb3b5fb06a573b000c31af7cd082e1bdc01118ce3478f0a9a44ca280ce194",
+      "pdf_page": 239
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-240.png",
+      "bytes": 265706,
+      "sha256": "b267187d680ecf4d61d79803b30919edc1469f63a6f0e4dede9d0a4daf357fd1",
+      "pdf_page": 240
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-241.png",
+      "bytes": 257348,
+      "sha256": "ce904b1c2b86069c7dd638f72bdc269000b959e2d45f0a36baca33066c88608e",
+      "pdf_page": 241
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-242.png",
+      "bytes": 261738,
+      "sha256": "873232e1c9da8b8d128daa79725aec2162602963a05953e29c84ca502fa779c2",
+      "pdf_page": 242
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-243.png",
+      "bytes": 257458,
+      "sha256": "9e3cdc69c349a96bcd88a2d28877a99ca8796f21efd6f7e8f815589184f821ae",
+      "pdf_page": 243
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-244.png",
+      "bytes": 255726,
+      "sha256": "d16220d0b660dc140a3d5d4413d5da452eac729634e2fda5839b73612affab9a",
+      "pdf_page": 244
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-245.png",
+      "bytes": 238925,
+      "sha256": "a0cdb9f7c9e1c549d47a58e83d139233588118082ab382fa4249c4104c15fb5f",
+      "pdf_page": 245
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-246.png",
+      "bytes": 260954,
+      "sha256": "852133c9ee0268752b9a1c62367a01897f02573f655eeda901cbb63537927ea5",
+      "pdf_page": 246
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\bibliography_review-247.png",
+      "bytes": 176281,
+      "sha256": "eef1f704c45760c930894af97a2d63e6dd7c088c1bec3232a16e56173d1c2239",
+      "pdf_page": 247
+    }
+  ],
+  "total_files": 15,
+  "total_bytes": 3724684,
+  "new_worktrees": 0,
+  "new_branches": 0,
+  "existing_directories_preserved": true,
+  "source_and_durable_audit_preserved": true,
+  "scope": "Only the fifteen bibliography page renders created for this review were removed. The existing temporary directory, other worktrees and unrelated branches were preserved. No managed worktree attachment exists for this chat."
+}

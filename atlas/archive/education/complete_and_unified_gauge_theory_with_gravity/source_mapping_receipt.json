@@ -1,0 +1,1586 @@
+{
+  "schema": "source_mapping_receipt.v1",
+  "scope": "Exact raw coordinates and bidirectional raw/visual claim mappings. The legacy claims count is raw-fragment-linked claims; thirty visual-only claims are counted separately. Bibliography identity and source co-location do not certify support.",
+  "source_units_sha256": "76f208749ec4b45ddc6bf75cd6e423007dc344e658cd16d0975b3b57f3b90953",
+  "claim_ledgers": {
+    "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+    "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+    "calibration_appendix_claims.json": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+    "contact_transport_claims.json": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676",
+    "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+    "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+    "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+    "formal_bayes_claims.json": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+    "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+    "holonomy_quantization_claims.json": "b83b0b86af3e4a4461f8fceffc4591ee9d15182a204413e2847340e6cfe145cf",
+    "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+    "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+    "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+    "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+    "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+    "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+    "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069",
+    "bibliography_claims.json": "85116f94be7d8fa0d56cbd4fb7be5eed144f7297582267ae13e4b5d30d44ca5b",
+    "introduction_claims.json": "9bdbe1f3db3ebe97629ad7332e960862ea59bb2200333bb01181ea184c3d7764",
+    "foundation_claims.json": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+    "group_gravity_spectral_claims.json": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617",
+    "action_foundation_claims.json": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+    "spectral_foundation_claims.json": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1"
+  },
+  "statuses": {
+    "nonclaim_layout_verified": 726,
+    "mapped_provisional": 9873,
+    "nonclaim_editorial_verified": 247,
+    "bibliographic_metadata_recorded": 548
+  },
+  "mapped_page_ranges": [
+    [
+      1,
+      247
+    ]
+  ],
+  "claims": 3822,
+  "all_mapping_checks_passed": true,
+  "complete": false,
+  "prior_checks": [
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact fragment coordinates and bidirectional claim mappings on pages 50–55; final semantic exhaustiveness and formal completeness are not established.",
+      "source_units_sha256": "4b690b406d73926eb213e37a2183327332ccd02d744ca3ae0d540c99bad62d84",
+      "contact_claims_sha256": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+      "statuses": {
+        "unreviewed": 11118,
+        "nonclaim_layout_verified": 13,
+        "mapped_provisional": 263
+      },
+      "mapped_page_range": [
+        50,
+        55
+      ],
+      "claims": 44,
+      "all_mapping_checks_passed": true,
+      "complete": false
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact coordinates for every extracted fragment; bidirectional mappings on pages 50-55 and 66-75. Semantic atomic completeness and formal coverage remain open.",
+      "source_units_sha256": "4b8bb704f7f7c21a8704d04d490d663df3c0013a5dae5d7d2c286bed5bd55049",
+      "claim_ledgers": {
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f"
+      },
+      "statuses": {
+        "unreviewed": 10646,
+        "nonclaim_layout_verified": 34,
+        "mapped_provisional": 714
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          75
+        ]
+      ],
+      "claims": 106,
+      "all_mapping_checks_passed": true,
+      "complete": false
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact coordinates for every extracted fragment; bidirectional mappings on pages 50-55 and 66-85. Semantic atomic completeness and formal coverage remain open.",
+      "source_units_sha256": "07a8524f14c767e7750d9199a9a4f026601d4e8ab92aafde6c90860c2548f797",
+      "claim_ledgers": {
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1"
+      },
+      "statuses": {
+        "unreviewed": 10198,
+        "nonclaim_layout_verified": 54,
+        "mapped_provisional": 1142
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ]
+      ],
+      "claims": 175,
+      "all_mapping_checks_passed": true,
+      "complete": false
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact coordinates for every extracted fragment; bidirectional provisional mappings on pp.50-55,66-85,96-105. Semantic atomic completeness and formal coverage remain open.",
+      "source_units_sha256": "0a815477d5824272ec7ead5260e826991013f4b48f7f032d24fc1fc8810f6d79",
+      "claim_ledgers": {
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "reduction_knot_claims.json": "869b10a225cd5c5450341ac3ab31b51b7b9a4b289acd8937525a68582bfbc0f6"
+      },
+      "statuses": {
+        "unreviewed": 9749,
+        "nonclaim_layout_verified": 78,
+        "mapped_provisional": 1567
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          105
+        ]
+      ],
+      "claims": 273,
+      "all_mapping_checks_passed": true,
+      "complete": false
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact coordinates and existing bidirectional fragment assignments retained. Theorem 47 statement assessment updated after reading its proof; pp.106-115 preliminary review has not yet been atomically mapped.",
+      "source_units_sha256": "0a815477d5824272ec7ead5260e826991013f4b48f7f032d24fc1fc8810f6d79",
+      "claim_ledgers": {
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254"
+      },
+      "statuses": {
+        "unreviewed": 9749,
+        "nonclaim_layout_verified": 78,
+        "mapped_provisional": 1567
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          105
+        ]
+      ],
+      "claims": 273,
+      "all_mapping_checks_passed": true,
+      "complete": false
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact coordinates and bidirectional provisional assignments, now including all substantive extracted fragments on pp.106-115. Atomic completeness, validity and full formalization remain open.",
+      "source_units_sha256": "01764fc53a689a2d657ec8cf8d1ca9afafcc174bc1cc2df011d6b6c06afceead",
+      "claim_ledgers": {
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "torus_determinant_claims.json": "02ba9d6ce2a53217f240dc938094864e75dc46ae554916a7438a12b81b2317ce"
+      },
+      "statuses": {
+        "unreviewed": 9282,
+        "nonclaim_layout_verified": 98,
+        "mapped_provisional": 2014
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          115
+        ]
+      ],
+      "claims": 384,
+      "all_mapping_checks_passed": true,
+      "complete": false
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, including all substantive extracted fragments on pp.116-125. Final semantic atomic completeness, claim validity and full formalization remain open. The inline Theorem 66 reference on p.120 is retained as a rejected heading candidate.",
+      "source_units_sha256": "84faa1eef34141249e09cfe4644d9835095b22502561022b2663c9c98596b709",
+      "claim_ledgers": {
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138"
+      },
+      "statuses": {
+        "unreviewed": 8767,
+        "nonclaim_layout_verified": 119,
+        "mapped_provisional": 2508
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          125
+        ]
+      ],
+      "claims": 491,
+      "all_mapping_checks_passed": true,
+      "complete": false
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments through the mapped ranges, now including pp.156-165. Four reference-label candidates remain preserved as rejected headings. Semantic atomic completeness, claim validity and full formalization remain open.",
+      "source_units_sha256": "786ea8231dee5c6c910aa4b24d744578d6b872e777ac1df846807439d6d3892d",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "flavor_constants_claims.json": "0cf5ceb452010b12495ff9618c9b66d710c7ccfdfcfc8563dca3f409e51b6a5d",
+        "gravity_measurement_claims.json": "a420cda4b6c88a26cb844da8457c25479dfb5d2d241378d2fe9e1edfae8fd272",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 6828,
+        "nonclaim_layout_verified": 215,
+        "mapped_provisional": 4351
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          165
+        ]
+      ],
+      "claims": 1135,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T15:20:17.473704+00:00",
+      "total_provisional_assessments": 1182,
+      "partial_claims_without_unit_mapping": 47
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, now including every substantive extracted fragment on pp.166-175. Four rejected reference-label candidates are preserved and two genuine unnumbered headings added. Fragment coverage does not certify semantic atomic completeness, validity or full formalization.",
+      "source_units_sha256": "9525a84134462055ef76adacc3e3f08319b357d424bd4d2d02eb75e7b062d2cf",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "73e9ab30c5517a5a58a17ab7f41c4e6dc9f323fcb7edf64df25da0e4420ac975",
+        "flavor_constants_claims.json": "0cf5ceb452010b12495ff9618c9b66d710c7ccfdfcfc8563dca3f409e51b6a5d",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 6378,
+        "nonclaim_layout_verified": 237,
+        "mapped_provisional": 4779
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          175
+        ]
+      ],
+      "claims": 1294,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T16:00:56.436760+00:00",
+      "total_provisional_assessments": 1341,
+      "partial_claims_without_unit_mapping": 47
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, now including every substantive extracted fragment on pp.176-185. Four rejected reference-label candidates are preserved and six existing headings are reviewed with distinct page-based identities. Fragment coverage does not certify semantic atomic completeness, validity or full formalization.",
+      "source_units_sha256": "ec37e1d087e26dbf59928280d33486ac268d793337ec5269424dada4b8b8600b",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "5d2efade157446ececf354e24428a37838f78b8e3b0bc104764e5328ef1837f7",
+        "flavor_constants_claims.json": "0cf5ceb452010b12495ff9618c9b66d710c7ccfdfcfc8563dca3f409e51b6a5d",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 5973,
+        "nonclaim_layout_verified": 261,
+        "mapped_provisional": 5160
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          185
+        ]
+      ],
+      "claims": 1443,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T16:38:57.824823+00:00",
+      "total_provisional_assessments": 1490,
+      "partial_claims_without_unit_mapping": 47
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, now including every substantive extracted fragment on pp.186-195. Four rejected reference-label candidates are preserved and four existing headings are assessed with Remark 45 partial pending its p.196 continuation. Fragment coverage does not certify semantic atomic completeness, validity or full formalization.",
+      "source_units_sha256": "3078afc37bf9b80f584d94b549ec15c2e1b08614b5317e6cc1d1cce93d7c1830",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "3e01d6eedfad810172550d50c78fef556913159ef043fb86b09029f9df6cfd1b",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "0cf5ceb452010b12495ff9618c9b66d710c7ccfdfcfc8563dca3f409e51b6a5d",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 5463,
+        "nonclaim_layout_verified": 280,
+        "mapped_provisional": 5651
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          195
+        ]
+      ],
+      "claims": 1589,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T17:17:51.828195+00:00",
+      "total_provisional_assessments": 1636,
+      "partial_claims_without_unit_mapping": 47
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, now including every substantive extracted fragment on pp.196-205. Five rejected reference-label candidates are preserved. Twelve named headings, including the completed Remark 45 continuation, are provisionally assessed. Fragment coverage does not certify semantic completeness, mathematical validity or full formalization.",
+      "source_units_sha256": "8ea60e8ed735c48d65be4cb097023aa8bf28ad16d1f4ad5d6ae6b90ac9eb79f2",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "0cf5ceb452010b12495ff9618c9b66d710c7ccfdfcfc8563dca3f409e51b6a5d",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 5010,
+        "nonclaim_layout_verified": 302,
+        "mapped_provisional": 6082
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          205
+        ]
+      ],
+      "claims": 1753,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T17:59:13.077822+00:00",
+      "total_provisional_assessments": 1800,
+      "partial_claims_without_unit_mapping": 47
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, now including every substantive extracted fragment on pp.206-215. Five rejected reference-label candidates are preserved. No new named heading or decomposition is inferred. The input/calibration discussion continues on p.216. Fragment coverage does not certify semantic completeness, mathematical validity or full formalization.",
+      "source_units_sha256": "e63f246063ae3aa70a49a26b7ada94c8dad930c4677d25f09cccc9bb8707779d",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "e3812a75ff3f02c55fc55645db5c264c4f82cd7eadb074373a73bf6885ae1c88",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "8792eccf184f89c8c3b52d546e657c0e8ee37d388ca88588f31ece0918b74203",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 4563,
+        "nonclaim_layout_verified": 328,
+        "mapped_provisional": 6503
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          215
+        ]
+      ],
+      "claims": 1965,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T18:40:37.484817+00:00",
+      "total_provisional_assessments": 2012,
+      "partial_claims_without_unit_mapping": 47
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, now including every scientific/code fragment on pp.216-225 and 226:3-22. Editorial classification retains the quotations, acknowledgments and poem without independently verifying attribution or biography. Five rejected reference-label candidates are preserved. No new named heading or decomposition is inferred. Fragment coverage does not certify semantic completeness, mathematical validity or full formalization.",
+      "source_units_sha256": "d7b2ac282f258be811c1dc924ce4de856b6c098699372f423068529f35002a45",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "calibration_appendix_claims.json": "4caa199f09c6d9d95e12b6d2740e8ef759c96f1f5509ca25992ec6a2ba43fd3f",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 4042,
+        "nonclaim_layout_verified": 394,
+        "mapped_provisional": 6882,
+        "nonclaim_editorial_verified": 76
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          225
+        ]
+      ],
+      "claims": 2205,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T19:23:26.151762+00:00",
+      "total_provisional_assessments": 2252,
+      "partial_claims_without_unit_mapping": 47,
+      "mapped_partial_source_ranges": [
+        [
+          226,
+          3,
+          22
+        ]
+      ]
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional provisional assignments, including 226:23-233:30 and the previously unclassified header at 226:2. The author conditional kernels and independent audit declarations have separate evidence receipts. Editorial classifications and five rejected reference candidates remain preserved. No new named heading or decomposition is inferred. Coverage does not certify semantic atomic completeness, physical interpretation or mathematical truth.",
+      "source_units_sha256": "6449420cefa578eb83442124808708f20a1f21242bd08a47e08dde8bd3fa82f3",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "calibration_appendix_claims.json": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+        "formal_bayes_claims.json": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+      },
+      "statuses": {
+        "unreviewed": 3676,
+        "nonclaim_layout_verified": 439,
+        "mapped_provisional": 7203,
+        "nonclaim_editorial_verified": 76
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          232
+        ]
+      ],
+      "claims": 2336,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T19:52:45.053717+00:00",
+      "total_provisional_assessments": 2383,
+      "partial_claims_without_unit_mapping": 47,
+      "mapped_partial_source_ranges": [
+        [
+          233,
+          3,
+          30
+        ]
+      ]
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact source coordinates and bidirectional claim mappings, with separate bibliography metadata and citation-occurrence indexes. Bibliographic records do not certify external source contents or mathematical inference.",
+      "source_units_sha256": "03ab0b12929152ace68f4386caeef0de6443f15f8325e4ce69c298d64efb9b00",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "calibration_appendix_claims.json": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+        "formal_bayes_claims.json": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069",
+        "bibliography_claims.json": "85116f94be7d8fa0d56cbd4fb7be5eed144f7297582267ae13e4b5d30d44ca5b"
+      },
+      "statuses": {
+        "unreviewed": 3086,
+        "nonclaim_layout_verified": 469,
+        "mapped_provisional": 7215,
+        "nonclaim_editorial_verified": 76,
+        "bibliographic_metadata_recorded": 548
+      },
+      "mapped_page_ranges": [
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          247
+        ]
+      ],
+      "claims": 2345,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T20:19:50.109857+00:00",
+      "total_provisional_assessments": 2392,
+      "partial_claims_without_unit_mapping": 47,
+      "mapped_partial_source_ranges": [],
+      "bibliography_mapping": {
+        "entry_records": 265,
+        "entry_fragments": 560,
+        "annotation_claims": 9,
+        "annotation_fragments": 12,
+        "metadata_only_fragments": 548,
+        "layout_and_heading_fragments": 30,
+        "citation_occurrences": 439,
+        "entry_inventory_path": "bibliography_inventory.json",
+        "entry_inventory_sha256": "1b10088fe665ed77480f7ad41f5e219d105d41ccec6484b2db7c8b129d8f9a55",
+        "citation_inventory_path": "bibliography_citations.json",
+        "citation_inventory_sha256": "4c7e3bc6ce0ebb875b82b44eb1233ec0054867eebaa677b3da91a4a6babf1fbc",
+        "semantic_support_verified": false,
+        "bidirectional_entry_and_citation_indexes_checked": true,
+        "all_590_source_fragments_classified": true
+      }
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact raw coordinates and bidirectional raw/visual claim mappings. The legacy claims count is raw-fragment-linked claims; ten visual-only claims are counted separately. Bibliography identity and source co-location do not certify support.",
+      "source_units_sha256": "9388b01456bc3f76ae111f7ecc4307e0051cf3a88369f17a56d6ac90eb8d83cf",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "calibration_appendix_claims.json": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+        "formal_bayes_claims.json": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069",
+        "bibliography_claims.json": "85116f94be7d8fa0d56cbd4fb7be5eed144f7297582267ae13e4b5d30d44ca5b",
+        "introduction_claims.json": "9bdbe1f3db3ebe97629ad7332e960862ea59bb2200333bb01181ea184c3d7764"
+      },
+      "statuses": {
+        "nonclaim_layout_verified": 519,
+        "mapped_provisional": 7521,
+        "nonclaim_editorial_verified": 247,
+        "unreviewed": 2559,
+        "bibliographic_metadata_recorded": 548
+      },
+      "mapped_page_ranges": [
+        [
+          1,
+          12
+        ],
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          247
+        ]
+      ],
+      "claims": 2574,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T20:51:08.517635+00:00",
+      "total_provisional_assessments": 2631,
+      "partial_claims_without_unit_mapping": 47,
+      "mapped_partial_source_ranges": [],
+      "bibliography_mapping": {
+        "entry_records": 265,
+        "entry_fragments": 560,
+        "annotation_claims": 9,
+        "annotation_fragments": 12,
+        "metadata_only_fragments": 548,
+        "layout_and_heading_fragments": 30,
+        "citation_occurrences": 439,
+        "entry_inventory_path": "bibliography_inventory.json",
+        "entry_inventory_sha256": "bf72dce441caa1b9d34386e795c254194dfacbdc5c43bc48a24b3a031972c3c3",
+        "citation_inventory_path": "bibliography_citations.json",
+        "citation_inventory_sha256": "7f22529c28c8dc07accfb7e2d110ae6bd4341583149bc90e993c27d8da54f160",
+        "semantic_support_verified": false,
+        "bidirectional_entry_and_citation_indexes_checked": true,
+        "all_590_source_fragments_classified": true
+      },
+      "raw_fragment_mapped_claims": 2574,
+      "visual_only_mapped_claims": 10,
+      "total_mapped_claims_any_source": 2584,
+      "visual_mapping": {
+        "path": "introduction_visual_transcription.json",
+        "sha256": "00a2b093283259567feb2480d0f7d23192b0608028255e67017fb1308e1dc197",
+        "records": 13,
+        "mapped_records": 8,
+        "layout_records": 5,
+        "claims": 10,
+        "coverage_scope": "Selected embedded text of Figure 1; not all diagram geometry or final visual completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "introduction_mapping_audit": {
+        "complete": false,
+        "new_claims": 239,
+        "raw_fragment_claims": 229,
+        "visual_only_claims": 10,
+        "raw_source_region_fragments": 527,
+        "scientific_fragments": 306,
+        "layout_fragments": 50,
+        "editorial_fragments": 171,
+        "visual_text_records": 13,
+        "mapped_visual_text_records": 8,
+        "visual_layout_records": 5,
+        "new_heading_candidates": 1,
+        "new_decomposition_links": 19,
+        "relationship_kinds": {
+          "inferred_body_argument": 87,
+          "review_evidence": 10,
+          "explicit_named_reference": 112,
+          "asserted_source_inference": 21,
+          "visual_source_location": 10
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false
+      }
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact raw coordinates and bidirectional raw/visual claim mappings. The legacy claims count is raw-fragment-linked claims; eleven visual-only claims are counted separately. Bibliography identity and source co-location do not certify support.",
+      "source_units_sha256": "8f160830764c47b82dce503b4a705a290e21318fbdecc625c6985fe250d7f112",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "calibration_appendix_claims.json": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+        "formal_bayes_claims.json": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069",
+        "bibliography_claims.json": "85116f94be7d8fa0d56cbd4fb7be5eed144f7297582267ae13e4b5d30d44ca5b",
+        "introduction_claims.json": "9bdbe1f3db3ebe97629ad7332e960862ea59bb2200333bb01181ea184c3d7764",
+        "foundation_claims.json": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37"
+      },
+      "statuses": {
+        "nonclaim_layout_verified": 575,
+        "mapped_provisional": 8185,
+        "nonclaim_editorial_verified": 247,
+        "unreviewed": 1839,
+        "bibliographic_metadata_recorded": 548
+      },
+      "mapped_page_ranges": [
+        [
+          1,
+          29
+        ],
+        [
+          50,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          247
+        ]
+      ],
+      "claims": 2908,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T21:33:23.014565+00:00",
+      "total_provisional_assessments": 2966,
+      "partial_claims_without_unit_mapping": 47,
+      "mapped_partial_source_ranges": [],
+      "bibliography_mapping": {
+        "entry_records": 265,
+        "entry_fragments": 560,
+        "annotation_claims": 9,
+        "annotation_fragments": 12,
+        "metadata_only_fragments": 548,
+        "layout_and_heading_fragments": 30,
+        "citation_occurrences": 439,
+        "entry_inventory_path": "bibliography_inventory.json",
+        "entry_inventory_sha256": "43bb13a00b44a7dd1de8143535588dc37d1450d321282f5fb3792222e09b0521",
+        "citation_inventory_path": "bibliography_citations.json",
+        "citation_inventory_sha256": "8d435963533ddcbab766c753fccdaa7865f715c2ce215510dc8d36d8a1d06ce4",
+        "semantic_support_verified": false,
+        "bidirectional_entry_and_citation_indexes_checked": true,
+        "all_590_source_fragments_classified": true
+      },
+      "raw_fragment_mapped_claims": 2908,
+      "visual_only_mapped_claims": 11,
+      "total_mapped_claims_any_source": 2919,
+      "visual_mapping": {
+        "path": "introduction_visual_transcription.json",
+        "sha256": "00a2b093283259567feb2480d0f7d23192b0608028255e67017fb1308e1dc197",
+        "records": 13,
+        "mapped_records": 8,
+        "layout_records": 5,
+        "claims": 10,
+        "coverage_scope": "Selected embedded text of Figure 1; not all diagram geometry or final visual completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "introduction_mapping_audit": {
+        "complete": false,
+        "new_claims": 239,
+        "raw_fragment_claims": 229,
+        "visual_only_claims": 10,
+        "raw_source_region_fragments": 527,
+        "scientific_fragments": 306,
+        "layout_fragments": 50,
+        "editorial_fragments": 171,
+        "visual_text_records": 13,
+        "mapped_visual_text_records": 8,
+        "visual_layout_records": 5,
+        "new_heading_candidates": 1,
+        "new_decomposition_links": 19,
+        "relationship_kinds": {
+          "inferred_body_argument": 87,
+          "review_evidence": 10,
+          "explicit_named_reference": 112,
+          "asserted_source_inference": 21,
+          "visual_source_location": 10
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false
+      },
+      "foundation_visual_mapping": {
+        "path": "foundation_visual_transcription.json",
+        "sha256": "ea5ec20fd145651bc3976e3c6b80f71b5d78f6fe2ab46cb20773a9180928beac",
+        "records": 15,
+        "mapped_records": 10,
+        "layout_records": 5,
+        "claims": 7,
+        "visual_only_claims": 1,
+        "coverage_scope": "Selected embedded Figure 3 text; not all diagram geometry or final visual completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "foundation_mapping_audit": {
+        "complete": false,
+        "new_claims": 335,
+        "raw_fragment_claims": 334,
+        "visual_only_claims": 1,
+        "raw_source_region_fragments": 720,
+        "scientific_fragments": 664,
+        "layout_fragments": 56,
+        "visual_text_records": 15,
+        "mapped_visual_text_records": 10,
+        "visual_layout_records": 5,
+        "new_heading_candidates": 1,
+        "named_headings_decomposed": 35,
+        "new_decomposition_links": 227,
+        "relationship_kinds": {
+          "visual_source_location": 10,
+          "explicit_named_reference": 51,
+          "inferred_body_argument": 10,
+          "asserted_source_inference": 60
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false,
+        "direct_sum_criticism_withdrawn": true
+      }
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact raw coordinates and bidirectional raw/visual claim mappings. The legacy claims count is raw-fragment-linked claims; thirty visual-only claims are counted separately. Bibliography identity and source co-location do not certify support.",
+      "source_units_sha256": "77177c9e6d30db4a02d29fdd0cad85672dc2730bb026df2f47c37fefa14d5a1e",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "calibration_appendix_claims.json": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+        "formal_bayes_claims.json": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069",
+        "bibliography_claims.json": "85116f94be7d8fa0d56cbd4fb7be5eed144f7297582267ae13e4b5d30d44ca5b",
+        "introduction_claims.json": "9bdbe1f3db3ebe97629ad7332e960862ea59bb2200333bb01181ea184c3d7764",
+        "foundation_claims.json": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+        "group_gravity_spectral_claims.json": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617"
+      },
+      "statuses": {
+        "nonclaim_layout_verified": 651,
+        "mapped_provisional": 8857,
+        "nonclaim_editorial_verified": 247,
+        "unreviewed": 1091,
+        "bibliographic_metadata_recorded": 548
+      },
+      "mapped_page_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          96,
+          247
+        ]
+      ],
+      "claims": 3218,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T22:18:12.664942+00:00",
+      "total_provisional_assessments": 3248,
+      "partial_claims_without_unit_mapping": 0,
+      "mapped_partial_source_ranges": [],
+      "bibliography_mapping": {
+        "entry_records": 265,
+        "entry_fragments": 560,
+        "annotation_claims": 9,
+        "annotation_fragments": 12,
+        "metadata_only_fragments": 548,
+        "layout_and_heading_fragments": 30,
+        "citation_occurrences": 439,
+        "entry_inventory_path": "bibliography_inventory.json",
+        "entry_inventory_sha256": "f964e7ac82f2db2757165257fca77b7331e11c9af6f481fb47bc7015c61eec54",
+        "citation_inventory_path": "bibliography_citations.json",
+        "citation_inventory_sha256": "f1e29e81ecb1fde21593ad2a346068b89aaa19b98a584b15bbf7c47e0e72bad2",
+        "semantic_support_verified": false,
+        "bidirectional_entry_and_citation_indexes_checked": true,
+        "all_590_source_fragments_classified": true
+      },
+      "raw_fragment_mapped_claims": 3218,
+      "visual_only_mapped_claims": 30,
+      "total_mapped_claims_any_source": 3248,
+      "visual_mapping": {
+        "path": "introduction_visual_transcription.json",
+        "sha256": "00a2b093283259567feb2480d0f7d23192b0608028255e67017fb1308e1dc197",
+        "records": 13,
+        "mapped_records": 8,
+        "layout_records": 5,
+        "claims": 10,
+        "coverage_scope": "Selected embedded text of Figure 1; not all diagram geometry or final visual completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "introduction_mapping_audit": {
+        "complete": false,
+        "new_claims": 239,
+        "raw_fragment_claims": 229,
+        "visual_only_claims": 10,
+        "raw_source_region_fragments": 527,
+        "scientific_fragments": 306,
+        "layout_fragments": 50,
+        "editorial_fragments": 171,
+        "visual_text_records": 13,
+        "mapped_visual_text_records": 8,
+        "visual_layout_records": 5,
+        "new_heading_candidates": 1,
+        "new_decomposition_links": 19,
+        "relationship_kinds": {
+          "inferred_body_argument": 87,
+          "review_evidence": 10,
+          "explicit_named_reference": 112,
+          "asserted_source_inference": 21,
+          "visual_source_location": 10
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false
+      },
+      "foundation_visual_mapping": {
+        "path": "foundation_visual_transcription.json",
+        "sha256": "ea5ec20fd145651bc3976e3c6b80f71b5d78f6fe2ab46cb20773a9180928beac",
+        "records": 15,
+        "mapped_records": 10,
+        "layout_records": 5,
+        "claims": 7,
+        "visual_only_claims": 1,
+        "coverage_scope": "Selected embedded Figure 3 text; not all diagram geometry or final visual completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "foundation_mapping_audit": {
+        "complete": false,
+        "new_claims": 335,
+        "raw_fragment_claims": 334,
+        "visual_only_claims": 1,
+        "raw_source_region_fragments": 720,
+        "scientific_fragments": 664,
+        "layout_fragments": 56,
+        "visual_text_records": 15,
+        "mapped_visual_text_records": 10,
+        "visual_layout_records": 5,
+        "new_heading_candidates": 1,
+        "named_headings_decomposed": 35,
+        "new_decomposition_links": 227,
+        "relationship_kinds": {
+          "visual_source_location": 10,
+          "explicit_named_reference": 51,
+          "inferred_body_argument": 10,
+          "asserted_source_inference": 60
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false,
+        "direct_sum_criticism_withdrawn": true
+      },
+      "group_gravity_visual_mapping": {
+        "path": "group_gravity_visual_transcription.json",
+        "sha256": "b8fbd1fa0d3caeeec8b6d7f3cbc6dc45776bbf3b5dd1e529ccc99e73954023aa",
+        "records": 37,
+        "mapped_records": 34,
+        "layout_records": 3,
+        "visual_only_claims": 19,
+        "coverage_scope": "Embedded Figure 4-7 text, with explicit limits on schematic geometry and atomic completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "group_gravity_mapping_audit": {
+        "complete": false,
+        "claims": 329,
+        "retained_prior_claim_ids": 47,
+        "added_claims": 282,
+        "raw_fragment_claims": 310,
+        "visual_only_claims": 19,
+        "raw_source_region_fragments": 748,
+        "scientific_fragments": 672,
+        "layout_fragments": 76,
+        "visual_text_records": 37,
+        "mapped_visual_text_records": 34,
+        "visual_layout_records": 3,
+        "named_headings_decomposed": 22,
+        "decomposition_pairs": 154,
+        "relationship_kinds": {
+          "visual_source_location": 48,
+          "explicit_named_reference": 63,
+          "inferred_body_argument": 11,
+          "explicit_equation_reference": 6,
+          "asserted_source_inference": 106
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false,
+        "prior_revision_receipt": "group_gravity_mapping_revision_receipt.json"
+      }
+    },
+    {
+      "schema": "source_mapping_receipt.v1",
+      "scope": "Exact raw coordinates and bidirectional raw/visual claim mappings. The legacy claims count is raw-fragment-linked claims; thirty visual-only claims are counted separately. Bibliography identity and source co-location do not certify support.",
+      "source_units_sha256": "185aa5e83df0006e2f126a5e695d212a8979c735f008847a606dacc4020d8d99",
+      "claim_ledgers": {
+        "action_operator_claims.json": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+        "black_hole_regularity_claims.json": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82",
+        "calibration_appendix_claims.json": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+        "contact_transport_claims.json": "4e3b1b6c547bb6260642f7bc0eb0a5b1750075c0a490d346b8d7ea5c3f103ac6",
+        "cosmology_worldline_claims.json": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0",
+        "dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+        "flavor_constants_claims.json": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+        "formal_bayes_claims.json": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+        "gravity_measurement_claims.json": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+        "holonomy_quantization_claims.json": "944e572e7d4be8e7ca58fa172c53d092b3efa22b5c7b0cb3a5e00738c65d57d1",
+        "mass_formula_claims.json": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138",
+        "neutrino_massless_claims.json": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+        "quark_mass_claims.json": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+        "reduction_knot_claims.json": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+        "regularization_anomaly_claims.json": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e",
+        "renormalization_predictions_claims.json": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+        "torus_determinant_claims.json": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069",
+        "bibliography_claims.json": "85116f94be7d8fa0d56cbd4fb7be5eed144f7297582267ae13e4b5d30d44ca5b",
+        "introduction_claims.json": "9bdbe1f3db3ebe97629ad7332e960862ea59bb2200333bb01181ea184c3d7764",
+        "foundation_claims.json": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+        "group_gravity_spectral_claims.json": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617",
+        "action_foundation_claims.json": "586fe4652f3b633326a8cd5f1c5b4ef36b1f9556300b5e423f64ffc4cdf3f490"
+      },
+      "statuses": {
+        "nonclaim_layout_verified": 677,
+        "mapped_provisional": 9281,
+        "nonclaim_editorial_verified": 247,
+        "unreviewed": 641,
+        "bibliographic_metadata_recorded": 548
+      },
+      "mapped_page_ranges": [
+        [
+          1,
+          85
+        ],
+        [
+          96,
+          247
+        ]
+      ],
+      "claims": 3501,
+      "all_mapping_checks_passed": true,
+      "complete": false,
+      "recorded_at": "2026-11-13T23:03:07.673048+00:00",
+      "total_provisional_assessments": 3531,
+      "partial_claims_without_unit_mapping": 0,
+      "mapped_partial_source_ranges": [],
+      "bibliography_mapping": {
+        "entry_records": 265,
+        "entry_fragments": 560,
+        "annotation_claims": 9,
+        "annotation_fragments": 12,
+        "metadata_only_fragments": 548,
+        "layout_and_heading_fragments": 30,
+        "citation_occurrences": 439,
+        "entry_inventory_path": "bibliography_inventory.json",
+        "entry_inventory_sha256": "3309b154c5cbf4b7995be1570452234b34a7d130c3d6de3a20e38cf594ff8e38",
+        "citation_inventory_path": "bibliography_citations.json",
+        "citation_inventory_sha256": "095d280a94b85a30cf1c1ba41c20279a0d3a6fe3fd6fbd11424d37815c55bebb",
+        "semantic_support_verified": false,
+        "bidirectional_entry_and_citation_indexes_checked": true,
+        "all_590_source_fragments_classified": true
+      },
+      "raw_fragment_mapped_claims": 3501,
+      "visual_only_mapped_claims": 30,
+      "total_mapped_claims_any_source": 3531,
+      "visual_mapping": {
+        "path": "introduction_visual_transcription.json",
+        "sha256": "00a2b093283259567feb2480d0f7d23192b0608028255e67017fb1308e1dc197",
+        "records": 13,
+        "mapped_records": 8,
+        "layout_records": 5,
+        "claims": 10,
+        "coverage_scope": "Selected embedded text of Figure 1; not all diagram geometry or final visual completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "introduction_mapping_audit": {
+        "complete": false,
+        "new_claims": 239,
+        "raw_fragment_claims": 229,
+        "visual_only_claims": 10,
+        "raw_source_region_fragments": 527,
+        "scientific_fragments": 306,
+        "layout_fragments": 50,
+        "editorial_fragments": 171,
+        "visual_text_records": 13,
+        "mapped_visual_text_records": 8,
+        "visual_layout_records": 5,
+        "new_heading_candidates": 1,
+        "new_decomposition_links": 19,
+        "relationship_kinds": {
+          "inferred_body_argument": 87,
+          "review_evidence": 10,
+          "explicit_named_reference": 112,
+          "asserted_source_inference": 21,
+          "visual_source_location": 10
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false
+      },
+      "foundation_visual_mapping": {
+        "path": "foundation_visual_transcription.json",
+        "sha256": "ea5ec20fd145651bc3976e3c6b80f71b5d78f6fe2ab46cb20773a9180928beac",
+        "records": 15,
+        "mapped_records": 10,
+        "layout_records": 5,
+        "claims": 7,
+        "visual_only_claims": 1,
+        "coverage_scope": "Selected embedded Figure 3 text; not all diagram geometry or final visual completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "foundation_mapping_audit": {
+        "complete": false,
+        "new_claims": 335,
+        "raw_fragment_claims": 334,
+        "visual_only_claims": 1,
+        "raw_source_region_fragments": 720,
+        "scientific_fragments": 664,
+        "layout_fragments": 56,
+        "visual_text_records": 15,
+        "mapped_visual_text_records": 10,
+        "visual_layout_records": 5,
+        "new_heading_candidates": 1,
+        "named_headings_decomposed": 35,
+        "new_decomposition_links": 227,
+        "relationship_kinds": {
+          "visual_source_location": 10,
+          "explicit_named_reference": 51,
+          "inferred_body_argument": 10,
+          "asserted_source_inference": 60
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false,
+        "direct_sum_criticism_withdrawn": true
+      },
+      "group_gravity_visual_mapping": {
+        "path": "group_gravity_visual_transcription.json",
+        "sha256": "b8fbd1fa0d3caeeec8b6d7f3cbc6dc45776bbf3b5dd1e529ccc99e73954023aa",
+        "records": 37,
+        "mapped_records": 34,
+        "layout_records": 3,
+        "visual_only_claims": 19,
+        "coverage_scope": "Embedded Figure 4-7 text, with explicit limits on schematic geometry and atomic completeness.",
+        "bidirectional_mapping_checked": true
+      },
+      "group_gravity_mapping_audit": {
+        "complete": false,
+        "claims": 329,
+        "retained_prior_claim_ids": 47,
+        "added_claims": 282,
+        "raw_fragment_claims": 310,
+        "visual_only_claims": 19,
+        "raw_source_region_fragments": 748,
+        "scientific_fragments": 672,
+        "layout_fragments": 76,
+        "visual_text_records": 37,
+        "mapped_visual_text_records": 34,
+        "visual_layout_records": 3,
+        "named_headings_decomposed": 22,
+        "decomposition_pairs": 154,
+        "relationship_kinds": {
+          "visual_source_location": 48,
+          "explicit_named_reference": 63,
+          "inferred_body_argument": 11,
+          "explicit_equation_reference": 6,
+          "asserted_source_inference": 106
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false,
+        "prior_revision_receipt": "group_gravity_mapping_revision_receipt.json"
+      },
+      "action_foundation_mapping_audit": {
+        "complete": false,
+        "claims": 283,
+        "retained_prior_claim_ids": 0,
+        "added_claims": 283,
+        "raw_fragment_claims": 283,
+        "visual_only_claims": 0,
+        "raw_source_region_fragments": 450,
+        "scientific_fragments": 424,
+        "layout_fragments": 26,
+        "figure_boxes": 10,
+        "asserted_figure_arrows": 9,
+        "table_rows": 10,
+        "named_headings_decomposed": 3,
+        "decomposition_pairs": 56,
+        "relationship_kinds": {
+          "explicit_named_reference": 40,
+          "asserted_figure_arrow": 9,
+          "asserted_source_inference": 104,
+          "asserted_component_derivation": 39,
+          "formula_component_location": 6,
+          "explicit_equation_reference": 2,
+          "source_sentence_continuation": 1,
+          "inferred_body_argument": 1
+        },
+        "all_region_fragments_classified": true,
+        "final_atomic_completeness_certified": false,
+        "prior_revision_receipt": "action_foundation_mapping_revision_receipt.json"
+      }
+    }
+  ],
+  "recorded_at": "2026-11-14T01:46:00.078304+00:00",
+  "total_provisional_assessments": 3852,
+  "partial_claims_without_unit_mapping": 0,
+  "mapped_partial_source_ranges": [],
+  "bibliography_mapping": {
+    "entry_records": 265,
+    "entry_fragments": 560,
+    "annotation_claims": 9,
+    "annotation_fragments": 12,
+    "metadata_only_fragments": 548,
+    "layout_and_heading_fragments": 30,
+    "citation_occurrences": 439,
+    "entry_inventory_path": "bibliography_inventory.json",
+    "entry_inventory_sha256": "388512da7e0f0792f0aaf3cfda5d9216255a51bd9ff36b0f0e182f899163614c",
+    "citation_inventory_path": "bibliography_citations.json",
+    "citation_inventory_sha256": "3c9d0df732d9018443c0f730d4ef0c2d22adc9475c19c796aa991fea8152e68d",
+    "semantic_support_verified": false,
+    "bidirectional_entry_and_citation_indexes_checked": true,
+    "all_590_source_fragments_classified": true
+  },
+  "raw_fragment_mapped_claims": 3822,
+  "visual_only_mapped_claims": 30,
+  "total_mapped_claims_any_source": 3852,
+  "visual_mapping": {
+    "path": "introduction_visual_transcription.json",
+    "sha256": "00a2b093283259567feb2480d0f7d23192b0608028255e67017fb1308e1dc197",
+    "records": 13,
+    "mapped_records": 8,
+    "layout_records": 5,
+    "claims": 10,
+    "coverage_scope": "Selected embedded text of Figure 1; not all diagram geometry or final visual completeness.",
+    "bidirectional_mapping_checked": true
+  },
+  "introduction_mapping_audit": {
+    "complete": false,
+    "new_claims": 239,
+    "raw_fragment_claims": 229,
+    "visual_only_claims": 10,
+    "raw_source_region_fragments": 527,
+    "scientific_fragments": 306,
+    "layout_fragments": 50,
+    "editorial_fragments": 171,
+    "visual_text_records": 13,
+    "mapped_visual_text_records": 8,
+    "visual_layout_records": 5,
+    "new_heading_candidates": 1,
+    "new_decomposition_links": 19,
+    "relationship_kinds": {
+      "inferred_body_argument": 87,
+      "review_evidence": 10,
+      "explicit_named_reference": 112,
+      "asserted_source_inference": 21,
+      "visual_source_location": 10
+    },
+    "all_region_fragments_classified": true,
+    "final_atomic_completeness_certified": false
+  },
+  "foundation_visual_mapping": {
+    "path": "foundation_visual_transcription.json",
+    "sha256": "ea5ec20fd145651bc3976e3c6b80f71b5d78f6fe2ab46cb20773a9180928beac",
+    "records": 15,
+    "mapped_records": 10,
+    "layout_records": 5,
+    "claims": 7,
+    "visual_only_claims": 1,
+    "coverage_scope": "Selected embedded Figure 3 text; not all diagram geometry or final visual completeness.",
+    "bidirectional_mapping_checked": true
+  },
+  "foundation_mapping_audit": {
+    "complete": false,
+    "new_claims": 335,
+    "raw_fragment_claims": 334,
+    "visual_only_claims": 1,
+    "raw_source_region_fragments": 720,
+    "scientific_fragments": 664,
+    "layout_fragments": 56,
+    "visual_text_records": 15,
+    "mapped_visual_text_records": 10,
+    "visual_layout_records": 5,
+    "new_heading_candidates": 1,
+    "named_headings_decomposed": 35,
+    "new_decomposition_links": 227,
+    "relationship_kinds": {
+      "visual_source_location": 10,
+      "explicit_named_reference": 51,
+      "inferred_body_argument": 10,
+      "asserted_source_inference": 60
+    },
+    "all_region_fragments_classified": true,
+    "final_atomic_completeness_certified": false,
+    "direct_sum_criticism_withdrawn": true
+  },
+  "group_gravity_visual_mapping": {
+    "path": "group_gravity_visual_transcription.json",
+    "sha256": "b8fbd1fa0d3caeeec8b6d7f3cbc6dc45776bbf3b5dd1e529ccc99e73954023aa",
+    "records": 37,
+    "mapped_records": 34,
+    "layout_records": 3,
+    "visual_only_claims": 19,
+    "coverage_scope": "Embedded Figure 4-7 text, with explicit limits on schematic geometry and atomic completeness.",
+    "bidirectional_mapping_checked": true
+  },
+  "group_gravity_mapping_audit": {
+    "complete": false,
+    "claims": 329,
+    "retained_prior_claim_ids": 47,
+    "added_claims": 282,
+    "raw_fragment_claims": 310,
+    "visual_only_claims": 19,
+    "raw_source_region_fragments": 748,
+    "scientific_fragments": 672,
+    "layout_fragments": 76,
+    "visual_text_records": 37,
+    "mapped_visual_text_records": 34,
+    "visual_layout_records": 3,
+    "named_headings_decomposed": 22,
+    "decomposition_pairs": 154,
+    "relationship_kinds": {
+      "visual_source_location": 48,
+      "explicit_named_reference": 63,
+      "inferred_body_argument": 11,
+      "explicit_equation_reference": 6,
+      "asserted_source_inference": 106
+    },
+    "all_region_fragments_classified": true,
+    "final_atomic_completeness_certified": false,
+    "prior_revision_receipt": "group_gravity_mapping_revision_receipt.json"
+  },
+  "action_foundation_mapping_audit": {
+    "complete": false,
+    "claims": 283,
+    "retained_prior_claim_ids": 0,
+    "added_claims": 283,
+    "raw_fragment_claims": 283,
+    "visual_only_claims": 0,
+    "raw_source_region_fragments": 450,
+    "scientific_fragments": 424,
+    "layout_fragments": 26,
+    "figure_boxes": 10,
+    "asserted_figure_arrows": 9,
+    "table_rows": 10,
+    "named_headings_decomposed": 3,
+    "decomposition_pairs": 56,
+    "relationship_kinds": {
+      "explicit_named_reference": 40,
+      "asserted_figure_arrow": 9,
+      "asserted_source_inference": 104,
+      "asserted_component_derivation": 39,
+      "formula_component_location": 6,
+      "explicit_equation_reference": 2,
+      "source_sentence_continuation": 1,
+      "inferred_body_argument": 1
+    },
+    "all_region_fragments_classified": true,
+    "final_atomic_completeness_certified": false,
+    "prior_revision_receipt": "action_foundation_mapping_revision_receipt.json"
+  },
+  "spectral_foundation_mapping_audit": {
+    "complete": false,
+    "claims": 321,
+    "retained_prior_claim_ids": 0,
+    "added_claims": 321,
+    "raw_fragment_claims": 321,
+    "visual_only_claims": 0,
+    "raw_source_region_fragments": 641,
+    "scientific_fragments": 592,
+    "layout_fragments": 49,
+    "figure_boxes": 8,
+    "asserted_figure_arrows": 7,
+    "table_rows": 10,
+    "table_cells": 80,
+    "roadmap_rows": 10,
+    "coefficient_rows": 5,
+    "named_headings_decomposed": 11,
+    "decomposition_pairs": 125,
+    "relationship_kinds": {
+      "explicit_named_reference": 48,
+      "asserted_source_inference": 119,
+      "asserted_figure_arrow": 7,
+      "source_sentence_continuation": 1
+    },
+    "all_region_fragments_classified": true,
+    "final_atomic_completeness_certified": false,
+    "prior_revision_receipt": "spectral_foundation_mapping_revision_receipt.json"
+  },
+  "action_interaction_assessment_revision": {
+    "recorded_at": "2026-11-14T00:14:55.908102+00:00",
+    "assessment_ids": [
+      "af_qcd_cubic",
+      "af_qcd_quartic",
+      "af_zww_cubic",
+      "af_aww_cubic",
+      "af_wwww_quartic",
+      "af_zzww_quartic",
+      "af_aaww_quartic",
+      "af_azww_quartic",
+      "af_proof_energy_continuation"
+    ],
+    "prior_mapping_receipt": "action_interaction_revision_receipt.json",
+    "source_units_and_assignments_unchanged": true
+  },
+  "holonomy_evidence_refresh": {
+    "source_assignments_unchanged": true,
+    "revised_claims": [
+      "holonomy_expanded_cubic_vertices",
+      "holonomy_expanded_quartic_vertices",
+      "holonomy_expanded_gauge_kinetics",
+      "holonomy_expanded_neutral_quark_current",
+      "holonomy_phase_projection_entropy",
+      "holonomy_topological_entropy_bound",
+      "holonomy_second_law",
+      "holonomy_fixed_holonomy"
+    ],
+    "total_assessments_unchanged": 3852
+  },
+  "connection_metric_evidence": {
+    "claims_revised": [
+      "contact_metric_forces_all_connections",
+      "contact_connection_additional_datum"
+    ],
+    "source_assignments_unchanged": true,
+    "receipt": "connection_metric_lean_receipt.json",
+    "scope": "Global real-coordinate model of the trivial additive-R principal bundle: smooth free fibre-transitive action, projection and orbit derivatives, invariant connection complements, a fixed-metric counterexample, and smooth positive definite adapted bilinear metrics. The standard identification with a principal bundle is explained in prose; no general principal-bundle API, full affine-space classification, Hopf-specific connection theorem or physical selection is claimed."
+  },
+  "contact_semantic_audit": {
+    "assumption_records": 44,
+    "substantive_fragments_reread": 263,
+    "layout_fragments": 13,
+    "source_assignments_unchanged": true,
+    "revised_assessments": [
+      "contact_prequantization_convention",
+      "contact_transport_uncertainty",
+      "contact_flat_global_frame"
+    ],
+    "assumption_ledger": "contact_assumption_ledger.md",
+    "formal_receipt": "prequantization_lean_receipt.json",
+    "semantic_completeness_certified": false
+  }
+}

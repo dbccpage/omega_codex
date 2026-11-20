@@ -1,0 +1,130 @@
+{
+  "schema": "formal_bayes_repository_check_receipt.v1",
+  "recorded_at": "2026-11-13T19:40:46.536388+00:00",
+  "complete": false,
+  "scope": "Substantive review of 226:23-233:30, source-faithful reconstruction with explicit typography repairs, author-kernel replay and independent Lean checks. Atomic fragment mapping and graph integration for this segment remain pending.",
+  "source_audit": {
+    "fragments_roundtripped": 11394,
+    "coordinate_systems": [
+      "Python str.splitlines logical lines",
+      "LF line and column"
+    ],
+    "source_statuses": {
+      "unreviewed": 4042,
+      "nonclaim_layout_verified": 394,
+      "mapped_provisional": 6882,
+      "nonclaim_editorial_verified": 76
+    },
+    "previous_inventory_bindings": 128,
+    "changed_prior_artifacts": [
+      "README.md",
+      "transcription_corrections.json"
+    ],
+    "other_prior_artifacts_revalidated": 126,
+    "new_transcription_corrections": 11,
+    "total_transcription_corrections": 221
+  },
+  "formal": {
+    "new_modules": 2,
+    "reconstructed_author_declarations_checked": 10,
+    "independent_declarations_checked": 22,
+    "total_bound_modules": 21,
+    "total_bound_declarations": 352,
+    "author_original_bytes_available": false,
+    "author_4_32_2_replayed": false,
+    "six_reported_axiom_outputs_match_on_4_35_0": true,
+    "local_import_source_binding_revalidated": true,
+    "physical_interpretations_certified": false
+  },
+  "graph": {
+    "unchanged_this_pass": true,
+    "raw_nodes": 2450,
+    "raw_edges": 3042,
+    "condensed_nodes": 2452,
+    "condensed_edges": 3036,
+    "dag_sha256": "4e2b66dfddfcda37a59b7f7efc94585ea594886745d33fc3422d57a0bc74b15b",
+    "latest_replay_receipt": "claim_dag_rust_receipt.json",
+    "latest_replay_receipt_sha256": "0ccec18037760410c33592ea3f9e17ba9c77799f988416c2902a33ce77e6b808",
+    "semantic_completeness_certified": false
+  },
+  "checks": [
+    {
+      "name": "scope",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeAuthorForcingCore.lean','lean4/GaugeFormalBayesChecks.lean']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit source scope; no repository-wide acceptance claim'))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 2,\r\n    \"valid_contracts_and_scores\": 2,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 2\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Symbolic/Formal\": 2\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 2,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 2\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    {
+      "name": "history",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeAuthorForcingCore.lean','lean4/GaugeFormalBayesChecks.lean']\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check'](set(sources+[x[:-5]+'.contract.score.yaml'for x in sources])))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 2,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    },
+    {
+      "name": "atlas",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    {
+      "name": "atlas_tests",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.20s\r\n"
+    }
+  ],
+  "reproduction": [
+    "From lean4: lake env lean -o b/lib/lean/GaugeAuthorForcingCore.olean GaugeAuthorForcingCore.lean",
+    "From lean4: lake env lean GaugeFormalBayesChecks.lean",
+    "Remove only the newly created GaugeAuthorForcingCore.olean after recording results; preserve existing caches."
+  ],
+  "cleanup": {
+    "receipt": "formal_bayes_cleanup_receipt.json",
+    "removed_files": 9,
+    "bytes_removed": 2515199,
+    "branch_created": false,
+    "worktree_created": false
+  },
+  "primary_reference_pages": [
+    {
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "scope": "Theorem parameters and propositions as types; not a physical interpretation check."
+    },
+    {
+      "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+      "scope": "Kernel acceptance and axiom-audit interpretation."
+    },
+    {
+      "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+      "scope": "Normalized Gaussian density convention; the ratio algebra is separately checked in Lean."
+    }
+  ],
+  "limitations": [
+    "Atomic fragment mappings, source graph and earlier cross-references still require synchronization for the newly read segment.",
+    "Original author file bytes and reported Lean 4.32.2 build are unavailable; the reconstruction checks on installed Lean 4.35.0.",
+    "Displayed missing glyphs and clipped code require explicit transcription repairs; no byte-identical PDF-code execution is claimed.",
+    "Physical classification, the data vector and covariance, alternative likelihood, selection history and experiment-response bridges remain unestablished.",
+    "Bibliography begins at 233:31; earlier introductory and fragment gaps, full formalization, fresh Rust dependency build and final readable edition remain open."
+  ],
+  "bindings": {
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl": "d7b2ac282f258be811c1dc924ce4de856b6c098699372f423068529f35002a45",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "9efa750ff58e92fc805debe7771ceb4db9e5d792aa3f26491a5163ba24cb540c",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "9d448a5cdfde6dc254da9d1a4ab5989f10ea3dc3bf3cce685f8bd5bd47adbd36",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "9a32ac257135b38e09b880aa21592992cb8ada264ba0b77a0c64f79632fb7b4d",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json": "4e2b66dfddfcda37a59b7f7efc94585ea594886745d33fc3422d57a0bc74b15b",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "0ccec18037760410c33592ea3f9e17ba9c77799f988416c2902a33ce77e6b808",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/transcription_corrections.json": "4f25307e9fea0d279cb0175d0c4ee104317de174f21ec14382ff88446b8ccc5e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/formal_bayes_pending_review.md": "633162e3bfcdea8c4eda24187da1bb0d7c49de4d2ae8f3b1e41f257b6ecd6861",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/formal_bayes_source_reconstruction.json": "71757d441889bc1ecd6a39df99435e9051d5305f5aa54867a57fedb5915fa01f",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/author_forcing_core_lean_receipt.json": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/formal_bayes_lean_receipt.json": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/formal_bayes_cleanup_receipt.json": "8c059f5bf88fc800c4ecbfc49907c1a85834f408c8ec4c03f161c5bd36da4093",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md": "521722214ed600e8da7b5439a8ca17d1fd223760580a5c762c5309552e0251c2",
+    "lean4/GaugeAuthorForcingCore.lean": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+    "lean4/GaugeAuthorForcingCore.contract.score.yaml": "ef22e59c38a9fddad7aefbbcfebc5e6f0be309b8e82c6e7b9c4c2ce7a58be2a6",
+    "lean4/GaugeFormalBayesChecks.lean": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+    "lean4/GaugeFormalBayesChecks.contract.score.yaml": "9b4ba4768dc05c984f72a6e3851d9d85e7bdaa9a46ca9d8a8f24b453fbf890d9"
+  }
+}

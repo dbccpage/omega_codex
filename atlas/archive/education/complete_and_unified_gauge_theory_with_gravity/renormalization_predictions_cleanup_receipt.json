@@ -1,0 +1,79 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "scope": "Ten previously inspected page renders were removed in the preceding cleanup turn. This substantive pass removed its one newly compiled local import object after binding it. Existing build directories, caches, source and durable evidence are preserved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-206.png",
+      "bytes": 322999,
+      "sha256": "f76adfc0b701550c9532770821bced6354ce8e1ab8bfef61fea795eedf3de8b0",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-207.png",
+      "bytes": 284557,
+      "sha256": "768afd53e68b4f6641713d84a7c442531db4bb677ba8aa2bb055b63218c2d42e",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-208.png",
+      "bytes": 364055,
+      "sha256": "bc68897a31c18e53500a2bb26a9d278fbaf01469307ed7696330ba57afbbc013",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-209.png",
+      "bytes": 267785,
+      "sha256": "e0eb2cd5f3808dd573dfa8a6887ccc3a855da9c776cbd90196a9f08465bb49cc",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-210.png",
+      "bytes": 310631,
+      "sha256": "d7830611875bd257aa6fc8de5a53883e43e4a528e78f4b11269c6527124c5db5",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-211.png",
+      "bytes": 302045,
+      "sha256": "7e3d087d76b9ef3a46a445deaf825ff5bcfdd3ad8aee5877f25c0fa597ec4125",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-212.png",
+      "bytes": 364393,
+      "sha256": "6bc9ff5e429463164152136472530c250d8eb23e90432d3a2da6b33331f90ef5",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-213.png",
+      "bytes": 332810,
+      "sha256": "b9a750154d80159afd72584e749cdc13403f7029475480dde7ad35d666bd9670",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-214.png",
+      "bytes": 341581,
+      "sha256": "632ef11be91f8b52cce118ca8e4a6db8872d80af011844476fd696fc28896752",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_renormalization-215.png",
+      "bytes": 333546,
+      "sha256": "19cf06bbfac9dd441c1dea015aa069263d4b16628a42874de6f275d1a9ca8059",
+      "phase": "Removed in preceding cleanup turn; hashes and absence verified there."
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\b\\lib\\lean\\GaugeNeutrinoModeObstructions.olean",
+      "bytes": 804832,
+      "sha256": "71fd722a9ee378d34beee8450afc80a0735f0fff05815d0e52588ee2c116b013",
+      "phase": "Removed after binding this pass's successful import compilation."
+    }
+  ],
+  "files_removed": 11,
+  "bytes_removed": 4029234,
+  "empty_build_directories_removed": [],
+  "created_worktrees": 0,
+  "created_branches": 0,
+  "full_goal_complete": false,
+  "recorded_at": "2026-11-13T18:24:48.171660+00:00"
+}

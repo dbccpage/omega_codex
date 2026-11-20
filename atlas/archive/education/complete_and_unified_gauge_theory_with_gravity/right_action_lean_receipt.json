@@ -1,0 +1,24 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugeRightActionEquivariance.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeRightActionEquivariance.inverse_products' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRightActionEquivariance.printed_inverse_adjoint_fails' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRightActionEquivariance.corrected_adjoint_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Exact real-matrix inverse and adjoint identities. The bridge identifying derivatives of principal-action curves with matrix products remains written, not formalized in this module.",
+  "recorded_at": "2026-11-13T09:37:02.269413+00:00",
+  "source": "lean4/GaugeRightActionEquivariance.lean",
+  "source_sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "GaugeRightActionEquivariance.inverse_products",
+    "GaugeRightActionEquivariance.printed_inverse_adjoint_fails",
+    "GaugeRightActionEquivariance.corrected_adjoint_identity"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge"
+}

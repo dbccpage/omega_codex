@@ -1,0 +1,25 @@
+{
+  "scope": "Existing atlas checks; two new Lean modules and the unchanged Rust adapter with refreshed evidence. Incomplete scores do not assert engineering acceptance.",
+  "checks": {
+    "atlas": {
+      "command": "py -3.12 -I -X utf8 -c \"import sys,runpy; sys.path.append(r'C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages'); sys.argv=['scripts/verify_qm_atlas_loc.py']; runpy.run_path(sys.argv[0],run_name='__main__')\"",
+      "exit_code": 0,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    "tests": {
+      "command": "py -3.12 -I -X utf8 -c \"import sys,runpy; sys.path.append(r'C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages'); sys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']; runpy.run_module('pytest',run_name='__main__')\"",
+      "exit_code": 0,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 5.11s\r\n"
+    },
+    "scope": {
+      "command": "py -3.12 -I -X utf8 -c \"import sys,runpy; from pathlib import Path; sys.path.append(r'C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages'); m=runpy.run_path('scripts/score_scope_contracts.py'); sys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve() for x in ['lean4/GaugeTorsorOriginObstruction.lean','lean4/GaugeRightActionEquivariance.lean','code/rust/src/wdp/examples/validate_claim_dag.rs']],'Two new formal review modules and the replay adapter only; no repository-wide acceptance claim'))\"",
+      "exit_code": 0,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 3,\r\n    \"valid_contracts_and_scores\": 3,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 2,\r\n      \"Rust\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Non-Numeric\": 1,\r\n      \"Symbolic/Formal\": 2\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 3,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 3\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Two new formal review modules and the replay adapter only; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    "history": {
+      "command": "py -3.12 -I -X utf8 -c \"import sys,runpy; from pathlib import Path; sys.path.append(r'C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages'); m=runpy.run_path('scripts/contract_scores.py'); m['check']({'lean4/GaugeTorsorOriginObstruction.lean','lean4/GaugeTorsorOriginObstruction.contract.score.yaml','lean4/GaugeRightActionEquivariance.lean','lean4/GaugeRightActionEquivariance.contract.score.yaml','code/rust/src/wdp/examples/validate_claim_dag.rs','code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml'})\"",
+      "exit_code": 0,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 3,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  }
+}

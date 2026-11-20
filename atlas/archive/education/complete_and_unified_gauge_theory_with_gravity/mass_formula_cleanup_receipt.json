@@ -1,0 +1,59 @@
+{
+  "schema": "owned_temporary_cleanup.v1",
+  "recorded_at": "2026-11-13T12:27:30.8520709Z",
+  "scope": "Only the ten owned page renders and transient Lean output were deleted after saving findings and successful kernel output. Original PDF, audit deliverables, primary checkout and unrelated worktrees were preserved.",
+  "deleted_files": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-116.png",
+      "bytes": 341597
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-117.png",
+      "bytes": 204011
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-118.png",
+      "bytes": 228577
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-119.png",
+      "bytes": 306390
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-120.png",
+      "bytes": 267491
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-121.png",
+      "bytes": 264487
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-122.png",
+      "bytes": 236088
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-123.png",
+      "bytes": 290920
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-124.png",
+      "bytes": 272657
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_mass_formula_audit\\page-125.png",
+      "bytes": 243535
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\mass_formula_check.tmp",
+      "bytes": 2405
+    }
+  ],
+  "empty_render_directory_removed": true,
+  "all_targets_absent": true,
+  "attached_worktrees": [],
+  "old_review_branches_absent": [
+    "review/pr621",
+    "review/classical_action_external_review"
+  ],
+  "worktrees_or_branches_deleted_this_increment": []
+}

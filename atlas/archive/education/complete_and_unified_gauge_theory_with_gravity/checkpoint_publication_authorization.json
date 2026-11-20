@@ -1,0 +1,15 @@
+{
+  "schema": "single-paper-publication-authorization/v1",
+  "recorded_at": "2026-11-14T05:56:36.510639+00:00",
+  "reply": "Approve publication with documented baseline failure",
+  "scope": "Commit and merge this paper review with the documented pre-existing atlas failure, using a commit-only replacement for the obsolete local hook. Shared hook and unrelated atlas code remain unchanged.",
+  "baseline_evidence": "checkpoint_atlas_baseline_evidence.json",
+  "required_check_receipt": "checkpoint_commit_gate_validation.json",
+  "review_checks": "checkpoint_repository_validation.json",
+  "shared_hook_sha256": "2fec8530378f03a5b558409255e436553180eddaabb83c64b04ea5384bcca503",
+  "not_authorized": [
+    "Changing the shared hook or unrelated atlas code",
+    "Reporting the atlas as passing",
+    "Changing the default L4/D floor or additional source pins"
+  ]
+}

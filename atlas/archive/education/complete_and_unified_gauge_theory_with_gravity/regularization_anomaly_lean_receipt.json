@@ -1,0 +1,83 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T17:39:38.707742+00:00",
+  "command": "lake env lean GaugeRegularizationAnomalyObstructions.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeRegularizationAnomalyObstructions.constant_coefficient_curl_source_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.static_source_cannot_equal_positive_density' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.radialPotential_eq_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.radialPotential_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.radialPotential_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.radialPotential_deriv_function' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.cylindrical_log_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.spherical_log_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.logarithmic_circular_speed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.source_density_normalization_condition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.negative_flux_not_positive_speed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.mass_matching_with_linear_core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.quadratic_core_gives_sixth_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.core_correlation_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.sphereGreenTerm_partial_fractions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.sphere_green_trace_not_summable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.abstract_sector_tower_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.zeta_coefficient_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.shifted_CS_sine_factor_not_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.quoted_Hubble_standardized_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.quoted_Lambda_standardized_offset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.sphere_area_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.printed_area_normalization_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.sphere_exact_curvature_flux' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.sphere_curvature_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.fixed_zero_flux_different_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.polynomial_blowup_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.polynomial_blowup_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.polynomial_blowup_times_before_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.hermitian_identity_without_negative_partner' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.quadratic_trace_cancels_but_cubic_doubles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.charged_conjugate_chirality_pair_anomalous' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.supplied_generation_doublets_even' depends on axioms: [propext, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.polynomial_Chern_cube_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.imaginary_action_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.imaginary_action_not_unit_phase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.real_integral_action_has_unit_phase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.incompatible_finite_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.unnormalized_constant_observable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.normalized_constant_observable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRegularizationAnomalyObstructions.no_uniform_denominator_for_all_reciprocals' depends on axioms: [propext, Quot.sound]\n",
+  "output_capture": "Normalized declaration/axiom lines from successful session 65328; only tool line wrapping removed. Completed output contains no errors or warnings.",
+  "scope": "Forty-one declarations: reused smooth Cartesian div-curl source obstruction; actual logarithmic derivatives and conditional cylindrical/spherical radial Laplacians; speed and source normalization; mass/core-radius algebra; non-summability of the supplied sphere Green-trace sequence and the separate zeta-two sum; exact numerical offsets; actual sphere flux/energy integrals; polynomial ODE blowup witnesses; Hermitian, cubic-anomaly and polynomial Chern-class counterexamples; complex eta/action exponentials; actual incompatible probability marginals; expectation normalization and a denominator obstruction. Full geometric operators, bundle/cohomology identifications, chiral reductions, physical dynamics and infinite-dimensional quantization remain written imports or open constructions.",
+  "source": "lean4/GaugeRegularizationAnomalyObstructions.lean",
+  "declarations": [
+    "GaugeRegularizationAnomalyObstructions.constant_coefficient_curl_source_zero",
+    "GaugeRegularizationAnomalyObstructions.static_source_cannot_equal_positive_density",
+    "GaugeRegularizationAnomalyObstructions.radialPotential_eq_quotient",
+    "GaugeRegularizationAnomalyObstructions.radialPotential_derivative",
+    "GaugeRegularizationAnomalyObstructions.radialPotential_second_derivative",
+    "GaugeRegularizationAnomalyObstructions.radialPotential_deriv_function",
+    "GaugeRegularizationAnomalyObstructions.cylindrical_log_laplacian",
+    "GaugeRegularizationAnomalyObstructions.spherical_log_laplacian",
+    "GaugeRegularizationAnomalyObstructions.logarithmic_circular_speed",
+    "GaugeRegularizationAnomalyObstructions.source_density_normalization_condition",
+    "GaugeRegularizationAnomalyObstructions.negative_flux_not_positive_speed",
+    "GaugeRegularizationAnomalyObstructions.mass_matching_with_linear_core",
+    "GaugeRegularizationAnomalyObstructions.quadratic_core_gives_sixth_power",
+    "GaugeRegularizationAnomalyObstructions.core_correlation_counterexample",
+    "GaugeRegularizationAnomalyObstructions.sphereGreenTerm_partial_fractions",
+    "GaugeRegularizationAnomalyObstructions.sphere_green_trace_not_summable",
+    "GaugeRegularizationAnomalyObstructions.abstract_sector_tower_sum",
+    "GaugeRegularizationAnomalyObstructions.zeta_coefficient_cancellation",
+    "GaugeRegularizationAnomalyObstructions.shifted_CS_sine_factor_not_one",
+    "GaugeRegularizationAnomalyObstructions.quoted_Hubble_standardized_offsets",
+    "GaugeRegularizationAnomalyObstructions.quoted_Lambda_standardized_offset",
+    "GaugeRegularizationAnomalyObstructions.sphere_area_integral",
+    "GaugeRegularizationAnomalyObstructions.printed_area_normalization_false",
+    "GaugeRegularizationAnomalyObstructions.sphere_exact_curvature_flux",
+    "GaugeRegularizationAnomalyObstructions.sphere_curvature_energy",
+    "GaugeRegularizationAnomalyObstructions.fixed_zero_flux_different_energy",
+    "GaugeRegularizationAnomalyObstructions.polynomial_blowup_derivative",
+    "GaugeRegularizationAnomalyObstructions.polynomial_blowup_sequence",
+    "GaugeRegularizationAnomalyObstructions.polynomial_blowup_times_before_one",
+    "GaugeRegularizationAnomalyObstructions.hermitian_identity_without_negative_partner",
+    "GaugeRegularizationAnomalyObstructions.quadratic_trace_cancels_but_cubic_doubles",
+    "GaugeRegularizationAnomalyObstructions.charged_conjugate_chirality_pair_anomalous",
+    "GaugeRegularizationAnomalyObstructions.supplied_generation_doublets_even",
+    "GaugeRegularizationAnomalyObstructions.polynomial_Chern_cube_nonzero",
+    "GaugeRegularizationAnomalyObstructions.imaginary_action_exponential",
+    "GaugeRegularizationAnomalyObstructions.imaginary_action_not_unit_phase",
+    "GaugeRegularizationAnomalyObstructions.real_integral_action_has_unit_phase",
+    "GaugeRegularizationAnomalyObstructions.incompatible_finite_marginals",
+    "GaugeRegularizationAnomalyObstructions.unnormalized_constant_observable",
+    "GaugeRegularizationAnomalyObstructions.normalized_constant_observable",
+    "GaugeRegularizationAnomalyObstructions.no_uniform_denominator_for_all_reciprocals"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "repository_acceptance_score": null,
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "source_sha256": "891b3646072cb0ff94717c7415e24a50c423f4bc0daf6261293957411a94c7a1",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": [
+    {
+      "source": "lean4/GaugeDarkSectorObstructions.lean",
+      "source_sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+      "compiled_artifact": "lean4/b/lib/lean/GaugeDarkSectorObstructions.olean",
+      "compiled_artifact_sha256": "6130e408cd2418c2701bc99cb4975db7c9a9ca9db8f3e0bf48ab6c448456a439",
+      "scope": "Existing source reused unchanged. Compiled successfully this pass; only the newly created object is temporary and will be removed after receipt binding."
+    }
+  ],
+  "build_prerequisites": [
+    {
+      "command": "lake env lean -o .lake/build/lib/lean/GaugeDarkSectorObstructions.olean GaugeDarkSectorObstructions.lean",
+      "cwd": "lean4",
+      "exit_code": 0,
+      "observed_session": 66300,
+      "note": "The object was compiled before detecting the current package buildDir b. It was then moved without overwriting an existing file to b/lib/lean/GaugeDarkSectorObstructions.olean."
+    }
+  ],
+  "current_reproduction_prerequisite": "lake env lean -o b/lib/lean/GaugeDarkSectorObstructions.olean GaugeDarkSectorObstructions.lean"
+}

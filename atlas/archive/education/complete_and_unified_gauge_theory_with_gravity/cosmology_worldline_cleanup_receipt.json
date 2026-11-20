@@ -1,0 +1,82 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T15:39:02.560Z",
+  "scope": "Only the ten temporary page renders created for this continuation were removed after saving the review and formal evidence. The source PDF and all deliverables are retained.",
+  "render_command": "pdftoppm -f 166 -l 175 -scale-to 1400 -png <source PDF> cosmology_review_page",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-166.png",
+      "removed": true,
+      "pdf_page": 166,
+      "sha256": "d6e9a4ca75d52f99c0e018331fc27fa469aeffc0b84e044b6dfb3ba4ee5fbeb7",
+      "bytes": 236700
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-167.png",
+      "removed": true,
+      "pdf_page": 167,
+      "sha256": "2e1eb109921c17f5f8ca8dabaccae1bc7084d4478862a4c5f7631270cee85918",
+      "bytes": 292392
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-168.png",
+      "removed": true,
+      "pdf_page": 168,
+      "sha256": "945a1e4f8559fb9b03ee2e48303f13b2ff49d012842d9a0d14edab690aefd019",
+      "bytes": 343638
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-169.png",
+      "removed": true,
+      "pdf_page": 169,
+      "sha256": "e10f870c803544d5c1eea0bc33ab856f144d79229d67876c115ecf5e2fd91115",
+      "bytes": 172473
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-170.png",
+      "removed": true,
+      "pdf_page": 170,
+      "sha256": "d5ab4fb4b933f5997cc7113ab59acc962acb0e26f8c864ecd4b5087d71f2e7a9",
+      "bytes": 266042
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-171.png",
+      "removed": true,
+      "pdf_page": 171,
+      "sha256": "c2e65039900ad0daca275add03076f4eb5cbd44932ade398a41987487604e2f0",
+      "bytes": 288506
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-172.png",
+      "removed": true,
+      "pdf_page": 172,
+      "sha256": "f66d4e3ea136514589de81cfaccf54f1138ce7b02be6b5bfa3447eaf37d3c676",
+      "bytes": 306871
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-173.png",
+      "removed": true,
+      "pdf_page": 173,
+      "sha256": "0c653479b08cc26c08c686e02a481ca91fed020c02b0460daf0ab1c0be3cca3e",
+      "bytes": 260002
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-174.png",
+      "removed": true,
+      "pdf_page": 174,
+      "sha256": "9a5ec0edbb4265861e7f83bc9fe3daa58488ddfb07a6d2c8b5471784c57edb6b",
+      "bytes": 301161
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\cosmology_review_page-175.png",
+      "removed": true,
+      "pdf_page": 175,
+      "sha256": "260b48d9961c2cb0f309e213f285d7930568224d4482fdb95f00618e1bc36924",
+      "bytes": 251117
+    }
+  ],
+  "total_bytes": 2718902,
+  "page_175_layout_limit": "The endpoint-set formula extends beyond the right page boundary; its complete visible layout is not verified.",
+  "new_worktrees_created": 0,
+  "new_branches_created": 0
+}

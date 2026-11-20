@@ -1,0 +1,392 @@
+{
+  "schema": "reviewed_lean_reconstruction.v1",
+  "recorded_at": "2026-11-13T19:37:50.408267+00:00",
+  "scope": "Transcription and conditional-kernel replay of displayed source. Not the original author source file and not a complete claim ledger.",
+  "source_pdf": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf",
+    "sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3"
+  },
+  "raw_transcription_sha256": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+  "reconstructed_source": {
+    "path": "lean4/GaugeAuthorForcingCore.lean",
+    "sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947"
+  },
+  "source_declaration_ranges": [
+    {
+      "declaration": "TUFT.HolonomySetup",
+      "source_ranges": [
+        [
+          227,
+          28,
+          34
+        ]
+      ],
+      "source_unit_ids": [
+        "page_227_line_028",
+        "page_227_line_029",
+        "page_227_line_030",
+        "page_227_line_031",
+        "page_227_line_032",
+        "page_227_line_033",
+        "page_227_line_034"
+      ]
+    },
+    {
+      "declaration": "TUFT.admissible",
+      "source_ranges": [
+        [
+          227,
+          37,
+          38
+        ]
+      ],
+      "source_unit_ids": [
+        "page_227_line_037",
+        "page_227_line_038"
+      ]
+    },
+    {
+      "declaration": "TUFT.trivial_holonomy_admits_all",
+      "source_ranges": [
+        [
+          227,
+          42,
+          46
+        ]
+      ],
+      "source_unit_ids": [
+        "page_227_line_042",
+        "page_227_line_043",
+        "page_227_line_044",
+        "page_227_line_045",
+        "page_227_line_046"
+      ]
+    },
+    {
+      "declaration": "TUFT.charge_quantization_forces_holonomy",
+      "source_ranges": [
+        [
+          227,
+          50,
+          52
+        ],
+        [
+          228,
+          3,
+          3
+        ]
+      ],
+      "source_unit_ids": [
+        "page_227_line_050",
+        "page_227_line_051",
+        "page_227_line_052",
+        "page_228_line_003"
+      ]
+    },
+    {
+      "declaration": "TUFT.MiniRing",
+      "source_ranges": [
+        [
+          228,
+          8,
+          20
+        ]
+      ],
+      "source_unit_ids": [
+        "page_228_line_008",
+        "page_228_line_009",
+        "page_228_line_010",
+        "page_228_line_011",
+        "page_228_line_012",
+        "page_228_line_013",
+        "page_228_line_014",
+        "page_228_line_015",
+        "page_228_line_016",
+        "page_228_line_017",
+        "page_228_line_018",
+        "page_228_line_019",
+        "page_228_line_020"
+      ]
+    },
+    {
+      "declaration": "TUFT.eq_one_of_add_neg_one_eq_zero",
+      "source_ranges": [
+        [
+          228,
+          23,
+          31
+        ]
+      ],
+      "source_unit_ids": [
+        "page_228_line_023",
+        "page_228_line_024",
+        "page_228_line_025",
+        "page_228_line_026",
+        "page_228_line_027",
+        "page_228_line_028",
+        "page_228_line_029",
+        "page_228_line_030",
+        "page_228_line_031"
+      ]
+    },
+    {
+      "declaration": "TUFT.domain_idempotents_trivial",
+      "source_ranges": [
+        [
+          228,
+          35,
+          43
+        ]
+      ],
+      "source_unit_ids": [
+        "page_228_line_035",
+        "page_228_line_036",
+        "page_228_line_037",
+        "page_228_line_038",
+        "page_228_line_039",
+        "page_228_line_040",
+        "page_228_line_041",
+        "page_228_line_042",
+        "page_228_line_043"
+      ]
+    },
+    {
+      "declaration": "TUFT.prodRing",
+      "source_ranges": [
+        [
+          228,
+          46,
+          52
+        ],
+        [
+          229,
+          3,
+          8
+        ]
+      ],
+      "source_unit_ids": [
+        "page_228_line_046",
+        "page_228_line_047",
+        "page_228_line_048",
+        "page_228_line_049",
+        "page_228_line_050",
+        "page_228_line_051",
+        "page_228_line_052",
+        "page_229_line_003",
+        "page_229_line_004",
+        "page_229_line_005",
+        "page_229_line_006",
+        "page_229_line_007",
+        "page_229_line_008"
+      ]
+    },
+    {
+      "declaration": "TUFT.product_has_zero_divisors",
+      "source_ranges": [
+        [
+          229,
+          13,
+          28
+        ]
+      ],
+      "source_unit_ids": [
+        "page_229_line_013",
+        "page_229_line_014",
+        "page_229_line_015",
+        "page_229_line_016",
+        "page_229_line_017",
+        "page_229_line_018",
+        "page_229_line_019",
+        "page_229_line_020",
+        "page_229_line_021",
+        "page_229_line_022",
+        "page_229_line_023",
+        "page_229_line_024",
+        "page_229_line_025",
+        "page_229_line_026",
+        "page_229_line_027",
+        "page_229_line_028"
+      ]
+    },
+    {
+      "declaration": "TUFT.HoCat",
+      "source_ranges": [
+        [
+          229,
+          34,
+          38
+        ]
+      ],
+      "source_unit_ids": [
+        "page_229_line_034",
+        "page_229_line_035",
+        "page_229_line_036",
+        "page_229_line_037",
+        "page_229_line_038"
+      ]
+    },
+    {
+      "declaration": "TUFT.BundleFunctor",
+      "source_ranges": [
+        [
+          229,
+          42,
+          47
+        ]
+      ],
+      "source_unit_ids": [
+        "page_229_line_042",
+        "page_229_line_043",
+        "page_229_line_044",
+        "page_229_line_045",
+        "page_229_line_046",
+        "page_229_line_047"
+      ]
+    },
+    {
+      "declaration": "TUFT.Classifies",
+      "source_ranges": [
+        [
+          229,
+          51,
+          52
+        ],
+        [
+          230,
+          3,
+          5
+        ]
+      ],
+      "source_unit_ids": [
+        "page_229_line_051",
+        "page_229_line_052",
+        "page_230_line_003",
+        "page_230_line_004",
+        "page_230_line_005"
+      ]
+    },
+    {
+      "declaration": "TUFT.HEquiv",
+      "source_ranges": [
+        [
+          230,
+          8,
+          12
+        ]
+      ],
+      "source_unit_ids": [
+        "page_230_line_008",
+        "page_230_line_009",
+        "page_230_line_010",
+        "page_230_line_011",
+        "page_230_line_012"
+      ]
+    },
+    {
+      "declaration": "TUFT.classifying_unique",
+      "source_ranges": [
+        [
+          230,
+          18,
+          36
+        ]
+      ],
+      "source_unit_ids": [
+        "page_230_line_018",
+        "page_230_line_019",
+        "page_230_line_020",
+        "page_230_line_021",
+        "page_230_line_022",
+        "page_230_line_023",
+        "page_230_line_024",
+        "page_230_line_025",
+        "page_230_line_026",
+        "page_230_line_027",
+        "page_230_line_028",
+        "page_230_line_029",
+        "page_230_line_030",
+        "page_230_line_031",
+        "page_230_line_032",
+        "page_230_line_033",
+        "page_230_line_034",
+        "page_230_line_035",
+        "page_230_line_036"
+      ]
+    },
+    {
+      "declaration": "TUFT.U1_forcing",
+      "source_ranges": [
+        [
+          230,
+          43,
+          46
+        ]
+      ],
+      "source_unit_ids": [
+        "page_230_line_043",
+        "page_230_line_044",
+        "page_230_line_045",
+        "page_230_line_046"
+      ]
+    },
+    {
+      "declaration": "TUFT.every_field_configuration_is_in_the_bundle",
+      "source_ranges": [
+        [
+          231,
+          5,
+          8
+        ]
+      ],
+      "source_unit_ids": [
+        "page_231_line_005",
+        "page_231_line_006",
+        "page_231_line_007",
+        "page_231_line_008"
+      ]
+    },
+    {
+      "declaration": "TUFT.second_diff_affine_invariant",
+      "source_ranges": [
+        [
+          231,
+          23,
+          26
+        ]
+      ],
+      "source_unit_ids": [
+        "page_231_line_023",
+        "page_231_line_024",
+        "page_231_line_025",
+        "page_231_line_026"
+      ]
+    }
+  ],
+  "normalizations": [
+    "Removed PDF headers, faint manuscript line numbers and the displayed prose/comment header at 226:47-227:19.",
+    "Restored Lean indentation from the rendered code and normalized curly identifier primes to ASCII apostrophes.",
+    "Used Unicode logical arrows and quantifiers in place of equivalent printed ASCII where semantics are unchanged.",
+    "Restored missing inequality, existential and conjunction glyphs in 229:15-18 from the witness and three proof branches; the PDF glyphs themselves are absent.",
+    "Restored the missing existential in 231:7 from the explicitly displayed pair witness.",
+    "Reconstructed the clipped prodRing return type at 228:46 as MiniRing (alpha × beta), using its constructor fields and later uses.",
+    "Used extracted text to complete clipped proof tails on p.230; these tails are not claimed visually verified.",
+    "Retained all displayed theorem statements and proof steps after those repairs; omitted prose comments and collected the six source axiom requests plus four additional audits at the end."
+  ],
+  "author_version": "Lean 4.32.2",
+  "replay_version": "Lean 4.35.0",
+  "original_author_source_available": false,
+  "author_version_replayed": false,
+  "source_six_axiom_reports_match_replay": true,
+  "source_six_declarations": [
+    "TUFT.charge_quantization_forces_holonomy",
+    "TUFT.product_has_zero_divisors",
+    "TUFT.classifying_unique",
+    "TUFT.U1_forcing",
+    "TUFT.every_field_configuration_is_in_the_bundle",
+    "TUFT.second_diff_affine_invariant"
+  ],
+  "receipt": "author_forcing_core_lean_receipt.json",
+  "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+  "physical_interpretation_verified": false,
+  "full_claim_mapping_complete": false
+}

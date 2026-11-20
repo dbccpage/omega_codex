@@ -1,0 +1,1093 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "mode",
+    "activity_id",
+    "activity_kind",
+    "state",
+    "started_at",
+    "ended_at",
+    "actor",
+    "toolchain",
+    "inputs",
+    "prompt",
+    "response",
+    "outputs",
+    "parent_activity_ids",
+    "attempt",
+    "retry_of",
+    "checks",
+    "decision",
+    "integrity",
+    "privacy",
+    "limits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "paper-review-activity/v0.1.0"
+    },
+    "mode": {
+      "enum": [
+        "template",
+        "captured"
+      ]
+    },
+    "activity_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "activity_kind": {
+      "enum": [
+        "capture",
+        "extract",
+        "transcribe",
+        "claim_decomposition",
+        "reference_check",
+        "llm_review",
+        "human_review",
+        "formal_check",
+        "numeric_replay",
+        "repair",
+        "assemble",
+        "publish"
+      ]
+    },
+    "state": {
+      "enum": [
+        "not_run",
+        "running",
+        "succeeded",
+        "failed",
+        "cancelled",
+        "unknown"
+      ]
+    },
+    "started_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ended_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "actor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "reviewer_id",
+        "display_name",
+        "provider",
+        "requested_model",
+        "resolved_model_id",
+        "model_version",
+        "metadata_status",
+        "missing_metadata_reason"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "human",
+            "llm",
+            "software"
+          ]
+        },
+        "reviewer_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "display_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provider": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requested_model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resolved_model_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "metadata_status": {
+          "enum": [
+            "verified",
+            "partial",
+            "unavailable"
+          ]
+        },
+        "missing_metadata_reason": {
+          "type": "string"
+        }
+      }
+    },
+    "toolchain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "application_revision",
+        "parser_name",
+        "parser_version",
+        "checker_versions"
+      ],
+      "properties": {
+        "application_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parser_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parser_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "checker_versions": {
+          "type": "array"
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "artifact_id",
+          "sha256",
+          "byte_length",
+          "media_type",
+          "locator",
+          "source_coordinates"
+        ],
+        "properties": {
+          "artifact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "byte_length": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "media_type": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_coordinates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_sha256",
+                "pdf_page_1based",
+                "region_or_span",
+                "coordinate_system"
+              ],
+              "properties": {
+                "source_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "pdf_page_1based": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "region_or_span": {
+                  "type": "object"
+                },
+                "coordinate_system": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "system_artifact",
+        "developer_artifact",
+        "user_artifact",
+        "rendered_request_artifact",
+        "parameters",
+        "retrieved_artifacts"
+      ],
+      "properties": {
+        "system_artifact": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "artifact_id",
+                "sha256",
+                "byte_length",
+                "media_type",
+                "locator",
+                "source_coordinates"
+              ],
+              "properties": {
+                "artifact_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "byte_length": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "media_type": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_coordinates": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "source_sha256",
+                      "pdf_page_1based",
+                      "region_or_span",
+                      "coordinate_system"
+                    ],
+                    "properties": {
+                      "source_sha256": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{64}$"
+                      },
+                      "pdf_page_1based": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "region_or_span": {
+                        "type": "object"
+                      },
+                      "coordinate_system": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "developer_artifact": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "artifact_id",
+                "sha256",
+                "byte_length",
+                "media_type",
+                "locator",
+                "source_coordinates"
+              ],
+              "properties": {
+                "artifact_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "byte_length": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "media_type": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_coordinates": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "source_sha256",
+                      "pdf_page_1based",
+                      "region_or_span",
+                      "coordinate_system"
+                    ],
+                    "properties": {
+                      "source_sha256": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{64}$"
+                      },
+                      "pdf_page_1based": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "region_or_span": {
+                        "type": "object"
+                      },
+                      "coordinate_system": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "user_artifact": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "artifact_id",
+                "sha256",
+                "byte_length",
+                "media_type",
+                "locator",
+                "source_coordinates"
+              ],
+              "properties": {
+                "artifact_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "byte_length": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "media_type": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_coordinates": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "source_sha256",
+                      "pdf_page_1based",
+                      "region_or_span",
+                      "coordinate_system"
+                    ],
+                    "properties": {
+                      "source_sha256": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{64}$"
+                      },
+                      "pdf_page_1based": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "region_or_span": {
+                        "type": "object"
+                      },
+                      "coordinate_system": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rendered_request_artifact": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "artifact_id",
+                "sha256",
+                "byte_length",
+                "media_type",
+                "locator",
+                "source_coordinates"
+              ],
+              "properties": {
+                "artifact_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "byte_length": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "media_type": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_coordinates": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "source_sha256",
+                      "pdf_page_1based",
+                      "region_or_span",
+                      "coordinate_system"
+                    ],
+                    "properties": {
+                      "source_sha256": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{64}$"
+                      },
+                      "pdf_page_1based": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "region_or_span": {
+                        "type": "object"
+                      },
+                      "coordinate_system": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "retrieved_artifacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "artifact_id",
+              "sha256",
+              "byte_length",
+              "media_type",
+              "locator",
+              "source_coordinates"
+            ],
+            "properties": {
+              "artifact_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "byte_length": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "media_type": {
+                "type": "string"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_coordinates": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_sha256",
+                    "pdf_page_1based",
+                    "region_or_span",
+                    "coordinate_system"
+                  ],
+                  "properties": {
+                    "source_sha256": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    "pdf_page_1based": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "region_or_span": {
+                      "type": "object"
+                    },
+                    "coordinate_system": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider_request_id",
+        "raw_artifact",
+        "parsed_artifacts",
+        "finish_reason",
+        "usage",
+        "cost"
+      ],
+      "properties": {
+        "provider_request_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "raw_artifact": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "artifact_id",
+                "sha256",
+                "byte_length",
+                "media_type",
+                "locator",
+                "source_coordinates"
+              ],
+              "properties": {
+                "artifact_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "byte_length": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "media_type": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_coordinates": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "source_sha256",
+                      "pdf_page_1based",
+                      "region_or_span",
+                      "coordinate_system"
+                    ],
+                    "properties": {
+                      "source_sha256": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{64}$"
+                      },
+                      "pdf_page_1based": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "region_or_span": {
+                        "type": "object"
+                      },
+                      "coordinate_system": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parsed_artifacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "artifact_id",
+              "sha256",
+              "byte_length",
+              "media_type",
+              "locator",
+              "source_coordinates"
+            ],
+            "properties": {
+              "artifact_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "byte_length": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "media_type": {
+                "type": "string"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_coordinates": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_sha256",
+                    "pdf_page_1based",
+                    "region_or_span",
+                    "coordinate_system"
+                  ],
+                  "properties": {
+                    "source_sha256": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    "pdf_page_1based": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "region_or_span": {
+                      "type": "object"
+                    },
+                    "coordinate_system": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "finish_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "usage": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "cost": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "artifact_id",
+          "sha256",
+          "byte_length",
+          "media_type",
+          "locator",
+          "source_coordinates"
+        ],
+        "properties": {
+          "artifact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "byte_length": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "media_type": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_coordinates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_sha256",
+                "pdf_page_1based",
+                "region_or_span",
+                "coordinate_system"
+              ],
+              "properties": {
+                "source_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "pdf_page_1based": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "region_or_span": {
+                  "type": "object"
+                },
+                "coordinate_system": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "parent_activity_ids": {
+      "type": "array"
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "retry_of": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_byte_identity",
+        "pdf_to_extraction_fidelity",
+        "text_to_markdown_fidelity",
+        "mathematical_validity",
+        "citation_support",
+        "reviewer_metadata_completeness",
+        "replayability"
+      ],
+      "properties": {
+        "source_byte_identity": {
+          "enum": [
+            "not_checked",
+            "passed",
+            "failed",
+            "inconclusive",
+            "not_applicable"
+          ]
+        },
+        "pdf_to_extraction_fidelity": {
+          "enum": [
+            "not_checked",
+            "passed",
+            "failed",
+            "inconclusive",
+            "not_applicable"
+          ]
+        },
+        "text_to_markdown_fidelity": {
+          "enum": [
+            "not_checked",
+            "passed",
+            "failed",
+            "inconclusive",
+            "not_applicable"
+          ]
+        },
+        "mathematical_validity": {
+          "enum": [
+            "not_checked",
+            "passed",
+            "failed",
+            "inconclusive",
+            "not_applicable"
+          ]
+        },
+        "citation_support": {
+          "enum": [
+            "not_checked",
+            "passed",
+            "failed",
+            "inconclusive",
+            "not_applicable"
+          ]
+        },
+        "reviewer_metadata_completeness": {
+          "enum": [
+            "not_checked",
+            "passed",
+            "failed",
+            "inconclusive",
+            "not_applicable"
+          ]
+        },
+        "replayability": {
+          "enum": [
+            "not_checked",
+            "passed",
+            "failed",
+            "inconclusive",
+            "not_applicable"
+          ]
+        }
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "decided_by",
+        "reason",
+        "evidence_artifacts"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "decided_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_artifacts": {
+          "type": "array"
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonicalization",
+        "previous_event_sha256",
+        "event_sha256",
+        "signature"
+      ],
+      "properties": {
+        "canonicalization": {
+          "type": "string"
+        },
+        "previous_event_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "event_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "signature": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "privacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "raw_artifact_access",
+        "redaction_manifest",
+        "secrets_recorded"
+      ],
+      "properties": {
+        "raw_artifact_access": {
+          "type": "string"
+        },
+        "redaction_manifest": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "secrets_recorded": {
+          "const": false
+        }
+      }
+    },
+    "limits": {
+      "type": "array"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:paper-review:activity:v0.1.0",
+  "title": "Review activity and reviewer provenance",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "captured"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "activity_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actor": {
+            "properties": {
+              "reviewer_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "actor": {
+            "properties": {
+              "kind": {
+                "const": "llm"
+              },
+              "metadata_status": {
+                "const": "verified"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "actor": {
+            "properties": {
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "requested_model": {
+                "type": "string",
+                "minLength": 1
+              },
+              "resolved_model_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

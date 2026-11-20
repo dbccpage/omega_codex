@@ -1,0 +1,86 @@
+{
+  "authority_effect": "None",
+  "build_command": "lake build",
+  "build_scope": "GR002.lean imports all six listed modules",
+  "reported_axiom_allowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "report_count": 20,
+  "root": {
+    "path": "GR002.lean",
+    "sha256": "d79dfbe7f909b7ec0c4a9d28560aa22ae6558afe246b2d397e60d0cacb909d54"
+  },
+  "modules": [
+    {
+      "path": "GR002/HodgeDiracSUSY.lean",
+      "sha256": "d999bd27dd990e36477a00623f8d931c2aa84eded31027e551438d8d9f6a6deb",
+      "theorems": [
+        "d1_d0_nilpotent",
+        "delta1_is_3_identity"
+      ],
+      "scope": "nilpotency and a coordinate derivation of 3I3"
+    },
+    {
+      "path": "GR002/HodgeSplitC3.lean",
+      "sha256": "3c5fdaa4d2d2b5097ae004db76fe5e2880d3e2e2eeaa0f36e77fec7768873ed4",
+      "theorems": [
+        "e0_split_inflation",
+        "e1_split_inflation",
+        "e2_split_inflation",
+        "nonzero_equal_ratio"
+      ],
+      "scope": "basis fixtures and an equal-ratio identity; no global ceiling"
+    },
+    {
+      "path": "GR002/LinearEnergy.lean",
+      "sha256": "8e7d18711763bcc6e74629f60b98ebb449c0b1b0df8550f789103bc854b8af7f",
+      "theorems": [
+        "norm_scal_homogeneity",
+        "linear_energy_scaling",
+        "l1_3_homogeneity",
+        "residual_candidate_scaling",
+        "quotient_candidate_homogeneity",
+        "fixed_carrier_quotient_homogeneity",
+        "linear_energy_has_origin_minimum"
+      ],
+      "scope": "scalar absolute-value and fixed-carrier quotient homogeneity; no Higgs potential"
+    },
+    {
+      "path": "GR002/PonzanoRegge6j.lean",
+      "sha256": "b1820942ff3999a3e6f633d614bb5de6caf9594af4e7daefc3cfc8bb71054d9f",
+      "theorems": [
+        "racah_sum_is_96",
+        "regular_fixture_arithmetic_equals_one_sixth"
+      ],
+      "scope": "arithmetic from supplied Racah terms and prefactor"
+    },
+    {
+      "path": "GR002/ReggeDeficit.lean",
+      "sha256": "9e1446c9dd4f993cbe906a93634a4eab0c7ece31011712383c8618afabf229e6",
+      "theorems": [
+        "total_units_formula",
+        "total_units_strictly_increasing",
+        "total_deficit_formula"
+      ],
+      "scope": "declared hex-disk combinatorics"
+    },
+    {
+      "path": "GR002/TopDimensionVanishing.lean",
+      "sha256": "6eeba4d14acde5f1d259466884bfb5f16c2ba21ad35146606ff755264f7904fd",
+      "theorems": [
+        "cochain_dim_zero_above_top",
+        "dim_3_cochains_vanish_on_2_complex"
+      ],
+      "scope": "declared indicator only; no simplicial cochain construction"
+    }
+  ],
+  "package_pins": {
+    "lake_manifest_sha256": "efe55ef0ac374744a2a72611b0cd3dc63d9742354baaf0fb6d7d8c2e9a20c9b8",
+    "lakefile_sha256": "22dd4a7db8a33399b7be19978c9923bd41bc1158bb9cecb47bec270f6dbf4532",
+    "lean_toolchain_sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "receipt_boundary": "Source hashes and build output bind this inventory; the manifest is not independent proof.",
+  "toolchain": "leanprover/lean4:v4.35.0"
+}

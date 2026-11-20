@@ -1,0 +1,793 @@
+{
+  "schema": "checkpoint-reviewer-provenance/v1",
+  "status": "partial_historical_provenance",
+  "actor": {
+    "kind": "llm",
+    "reviewer_id": "codex-side-conversation-01a1d850-7e34-7ed0-81ee-9704c063a161",
+    "display_name": "Codex assistant",
+    "provider": "openai",
+    "resolved_model_id": null,
+    "model_version": null,
+    "metadata_status": "partial",
+    "missing_metadata_reason": "Configured model recovered from local session metadata. An immutable backend model/version and complete per-provider-request response metadata were not exposed by these records.",
+    "requested_model": "gpt-6-astra"
+  },
+  "reviewed_source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "required_output_design_sha256": "3d1635bfc12ec07f5d750cbc1aa138f2f49af2911904546f28baed7df9b793bc",
+  "recorded_outputs": {
+    "dissection.md": "7598e1629087a7c364e52ca3a50d1c32675f0e44d4134f6361f8ea1b9700da8d",
+    "output/pdf/dissection.pdf": "4ba1978f2cb6bbac04a717f37dd281989ed310b58b43ed688a8e71191dcf63db",
+    "review_process_and_application_design.md": "78826da932de9b4791324ce342d8084588bf3da8ac88a8e243cfafe3485c5cac"
+  },
+  "limits": [
+    "No complete transcript or hidden platform instructions are published. Historical invocation provenance has not been retroactively fabricated.",
+    "Future application-owned model requests must capture actual available request/response metadata and retain explicit inaccessible fields.",
+    "LLM identity does not substitute for source-fidelity or mathematical validation.",
+    "Session turn_context identifies the configured model; it is not proof of backend weight version, every internal provider invocation, or a per-finding prompt/response binding."
+  ],
+  "configured_model_evidence": [
+    {
+      "session_role": "parent",
+      "private_source_basename": "rollout-2026-11-12T22-02-34-01a1d2db-5cb3-7e80-80ea-3ff7005e9a12.jsonl",
+      "session_model_provider": "openai",
+      "turn_context_records": [
+        {
+          "source_line": 13,
+          "source_record_sha256": "65a71d9e52851a5c6b074cc38a6411b5a75a6bfb790dcbd7a718659f71f17146",
+          "timestamp": "2026-11-13T03:02:39.676Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "max"
+        },
+        {
+          "source_line": 483,
+          "source_record_sha256": "297388aedee8a6f5ac0ef3f3f23db335122edf765af02b87a55d05a91ff5b628",
+          "timestamp": "2026-11-13T03:27:05.209Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "max"
+        },
+        {
+          "source_line": 810,
+          "source_record_sha256": "2bcc46584d029583fe1e5b408ee4b4c3e6ea46c8a260820b36d60e10e6a3e4f6",
+          "timestamp": "2026-11-13T03:56:38.307Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "max"
+        },
+        {
+          "source_line": 1185,
+          "source_record_sha256": "b3826d534e67878636687af1b27ebf1e911742f710e4aad98260ff356264ce2b",
+          "timestamp": "2026-11-13T04:38:24.459Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 1328,
+          "source_record_sha256": "7d1d3fb13f546a2fc6c630e56d1014462f118095ca383c0c96a9edb5aa246686",
+          "timestamp": "2026-11-13T04:47:56.734Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 2175,
+          "source_record_sha256": "c2ceb685ebd139e242df2b6b8ac617b6f4930a2cc4bb4db041cb119d8555bb63",
+          "timestamp": "2026-11-13T07:28:38.877Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 2341,
+          "source_record_sha256": "ef6bff30f8e10c5069ef21e8ffe5b44ea06c3966b475a81d8182d494cc19d63d",
+          "timestamp": "2026-11-13T07:44:51.339Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 2348,
+          "source_record_sha256": "10e3903438836d0dfa9b8056c7ea13ad0d415ad70006b5e8c6b3daa484b1d34b",
+          "timestamp": "2026-11-13T07:58:59.209Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 2440,
+          "source_record_sha256": "bb7d810159c0a659693616ce1203ecc0cbcce9e9b042dd74766b154341e78268",
+          "timestamp": "2026-11-13T08:36:26.613Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "medium"
+        },
+        {
+          "source_line": 2496,
+          "source_record_sha256": "92be75e553a82b48022084d07ff30e5cfb8a62f22187e6ec3562c1abf8f38b16",
+          "timestamp": "2026-11-13T08:38:33.237Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 2680,
+          "source_record_sha256": "0f0eaf536349a97bc9ee72ff74758fa7f2e542dab9dec1af614c78110c320e9f",
+          "timestamp": "2026-11-13T08:52:08.112Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 2804,
+          "source_record_sha256": "af3d477101dfc71ced9c2b01ebcd817a75ec067afa18e7351347fc9947ec7d43",
+          "timestamp": "2026-11-13T09:07:23.949Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 2979,
+          "source_record_sha256": "9cf7ada8a6484eae85372de545329d08dd526f990b44aa1904bc95e59253314c",
+          "timestamp": "2026-11-13T09:18:44.019Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 3214,
+          "source_record_sha256": "b8c03195fd9cb3d83ac43153113bc2cc993e6875fe84a4a68669683eb6709d96",
+          "timestamp": "2026-11-13T09:41:31.824Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 3267,
+          "source_record_sha256": "dff2420843ff8bc6ecdae7ff5071d0d3117c9313940c025e2a4eb6fe50ad98c7",
+          "timestamp": "2026-11-13T09:48:13.797Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 3533,
+          "source_record_sha256": "996fd7227b3ab2db9eacb095d684dd34e09e3f5c43c6978cefb05e69fb3dc885",
+          "timestamp": "2026-11-13T10:09:29.180Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 3685,
+          "source_record_sha256": "5f123a58c81a71b4fd4bc2e849d159a87fb68ef970c0955f010ba1ef36644928",
+          "timestamp": "2026-11-13T10:26:21.517Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 3745,
+          "source_record_sha256": "9f92ac94b4fc60d4b6cabbb6dfe09fb1a601f9e32fced2bf6d2f1c919ed2e797",
+          "timestamp": "2026-11-13T10:28:07.505Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 3964,
+          "source_record_sha256": "d77f3b0ff09c07e01a6b943c73c721a7229ddd34430c4bd8409a0bfa0f73cc7f",
+          "timestamp": "2026-11-13T10:45:13.464Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 4065,
+          "source_record_sha256": "edf3478880a15ba1d32b950ea7f4ddc3439f65f403f159af18c785f109b93274",
+          "timestamp": "2026-11-13T10:55:15.940Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 4316,
+          "source_record_sha256": "207345e0716f00876ac4c51a085a460c849d995beb1d5f2a1688f727e71c0664",
+          "timestamp": "2026-11-13T11:14:23.701Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 4529,
+          "source_record_sha256": "53d9a0395035234134080a6b7515291c8b9c2eb9233bcbd9e04dc0ebf6865ed9",
+          "timestamp": "2026-11-13T11:34:58.728Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 4666,
+          "source_record_sha256": "1cf34043588a7534cdd4ea9533e6695267f677e062219f2346c0e8fa3e90546c",
+          "timestamp": "2026-11-13T11:40:56.110Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 4872,
+          "source_record_sha256": "154644cc5f73aadf80bce715d73f6681fb09539d8509187883834a34da75e765",
+          "timestamp": "2026-11-13T11:59:53.528Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 5031,
+          "source_record_sha256": "2b28c3de4f0abc503238d93a099060b5370f65b1541f4e79b7ae8a9ca877761f",
+          "timestamp": "2026-11-13T12:13:23.689Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 5269,
+          "source_record_sha256": "7c33ebdb0a69ade71e67f78279e617e218b191697070763d76ae83d6cfc96cf8",
+          "timestamp": "2026-11-13T12:29:43.844Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 5426,
+          "source_record_sha256": "8a30b848ccc370abf70b1c258b2d7bcf13f234c7247d508552c65850e3ae57f0",
+          "timestamp": "2026-11-13T12:42:23.741Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 5480,
+          "source_record_sha256": "800588c2bf048ccbb3f0b14d3cbe2bbe33df15f8d5923c994729dab9b44c84f2",
+          "timestamp": "2026-11-13T12:43:47.649Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 5657,
+          "source_record_sha256": "d1dea6e7bb1e3ebcaceee4e0f641a6706f5b9dfea71eabf7ca32f4c425cc25b7",
+          "timestamp": "2026-11-13T12:58:07.711Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 5845,
+          "source_record_sha256": "98520fa8d35cdf403cd2f3af22e0d652f1f774f49dadf7faf0db6c4417668ea9",
+          "timestamp": "2026-11-13T13:14:23.267Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 5966,
+          "source_record_sha256": "c7768e8e1ab48570955485247ab8cbda65576c2e81d93684e599b92065cf22ca",
+          "timestamp": "2026-11-13T13:19:23.605Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 6113,
+          "source_record_sha256": "35bd78f26acb90e83fd12f74fde5bbe2cc39061f1310d77c71eeec5e1fcc4553",
+          "timestamp": "2026-11-13T13:34:02.929Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 6213,
+          "source_record_sha256": "cf94adf2c9e50572e27b5d1495376d98fe6cf0d6d12de604bc8b9bbf8c29eee4",
+          "timestamp": "2026-11-13T13:44:54.794Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 6511,
+          "source_record_sha256": "38f7e4ce0fd9838a1e36cb2b311da23e13c6fd7a70bdc00ec675369e28116456",
+          "timestamp": "2026-11-13T14:04:03.972Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 6693,
+          "source_record_sha256": "d08a9f2f0b3ddadc5acdd2b64251403c7fd83f385e5a08e4d47213f9a4fb40f8",
+          "timestamp": "2026-11-13T14:26:25.998Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 6737,
+          "source_record_sha256": "18a29b1372eecd4e28974b735783e4f7c56b11d433709563c135b3d373948632",
+          "timestamp": "2026-11-13T14:33:21.118Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 6823,
+          "source_record_sha256": "6ff69bcd505d65e4e4c2e9fd5a104d2d385c74f7638fe75553130030cb5ec6a1",
+          "timestamp": "2026-11-13T14:36:40.892Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 7061,
+          "source_record_sha256": "4bd32fe86a08e5a8d9b38239ba773fbcd724cd58067ed604fafcb0cc135422f2",
+          "timestamp": "2026-11-13T14:55:02.539Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 7143,
+          "source_record_sha256": "a0f6183fa2e1c47936449eb194c38d0ebf6335b8b8a10ff6d4e8fa5bbae9a9f4",
+          "timestamp": "2026-11-13T15:11:19.313Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 7335,
+          "source_record_sha256": "add15dee5917b67119b1ffacd701540aec085b181db4423d2f35921ac8e6398e",
+          "timestamp": "2026-11-13T15:21:22.247Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 7549,
+          "source_record_sha256": "4b06da572685029393eeb5d39a5ab42c7dd05ea2dbe7b9a0f26dfc61624252f4",
+          "timestamp": "2026-11-13T15:40:22.253Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 7595,
+          "source_record_sha256": "72f8fbd29a83fc2566ea044f0c22f57bc6bbe696d70826904b563aea75916d42",
+          "timestamp": "2026-11-13T15:52:16.303Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 7748,
+          "source_record_sha256": "845ed8bbe77b792b8cbb27922ee2dabe28e3e10b4a04d8422ba9458ac0551cc4",
+          "timestamp": "2026-11-13T16:03:33.203Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8002,
+          "source_record_sha256": "1747808e5416824fe6bf750937dbd133154abcae0237b5cde00d802ad6836c99",
+          "timestamp": "2026-11-13T16:23:04.045Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8036,
+          "source_record_sha256": "9851a9bcb1da95c2347b6e23ebc24b0e3758f17c3f1d7f6effd907e903b3b301",
+          "timestamp": "2026-11-13T16:32:02.565Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8180,
+          "source_record_sha256": "c756d30f0a2dce990f1dde5a8472d73a019c85999c4d615a449754be16ce708d",
+          "timestamp": "2026-11-13T16:40:44.203Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8417,
+          "source_record_sha256": "19726858d2dfcf924132b68b23be0a9821824ccc16e3408e6420ad2395577fa3",
+          "timestamp": "2026-11-13T17:01:00.365Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8431,
+          "source_record_sha256": "c91f05321408f341f1d7efa3ee994180efe2421898229a209bf8e3c502287b86",
+          "timestamp": "2026-11-13T17:07:07.833Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8553,
+          "source_record_sha256": "024453f751ab7df735b1d5d3d6cce860bcbc0386b1d46a72b8a113bf7d6735c6",
+          "timestamp": "2026-11-13T17:19:36.879Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8756,
+          "source_record_sha256": "b51036c185eb1de2e294f97548d7c84f68186fcea7dd830ae17c71e2a05bc720",
+          "timestamp": "2026-11-13T17:36:24.534Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 8911,
+          "source_record_sha256": "a45e08a007b79d0500edbb8415a961bb25bf5c625dfa6e812c156f982aeda441",
+          "timestamp": "2026-11-13T17:44:09.321Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9064,
+          "source_record_sha256": "56ea612fd8fc334f97ab4ef29adc4ebb7d62d0a008e6aa51391acffee24c07a0",
+          "timestamp": "2026-11-13T18:01:55.112Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9146,
+          "source_record_sha256": "289ee69f2308c77fa04d3834f03bfac65f86e81f8051b127537a75a167647254",
+          "timestamp": "2026-11-13T18:10:07.815Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9191,
+          "source_record_sha256": "f56fcf760daf4ddd8e8b5602a700e8a2862142c94fab5c1c78fd23cb9667caa6",
+          "timestamp": "2026-11-13T18:11:24.983Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9384,
+          "source_record_sha256": "de70a0ca5f263179f134c29a0ef29f64aa3834e51342189a175de9c9e3bb9d2e",
+          "timestamp": "2026-11-13T18:25:27.747Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9514,
+          "source_record_sha256": "1b9f5f0e868dd41b3c4fbe28b8a39939188c3bbddbe235d0a69c527427b75d90",
+          "timestamp": "2026-11-13T18:43:05.344Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9541,
+          "source_record_sha256": "658eaeb304b83edb92c6848720f6487adf25bfa89fd4870b50e0dceb73ad8e86",
+          "timestamp": "2026-11-13T18:46:20.306Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9865,
+          "source_record_sha256": "8d5312d369e13a19a0fe15560e8d475482c084e4b9a740f8ad0d26a732347acd",
+          "timestamp": "2026-11-13T19:05:11.366Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 9961,
+          "source_record_sha256": "42938b8858a0e7d6371d79138c34f02b33106e1ce3fc4607ffe706f000875ccd",
+          "timestamp": "2026-11-13T19:22:00.098Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 10075,
+          "source_record_sha256": "0e4210604c6fd689f60100eb56d33e386963aaec096467c76e7e2597b68d61b8",
+          "timestamp": "2026-11-13T19:26:14.928Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 10291,
+          "source_record_sha256": "c63e5f881996442afdaa5e86284d26babb7b7cd17f09bb6a04bfbfb7e81fcf4c",
+          "timestamp": "2026-11-13T19:41:05.485Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 10441,
+          "source_record_sha256": "e0de99c703185c2f9ae0b70c9b598334c3b354d28727637ded7dec20930c3da2",
+          "timestamp": "2026-11-13T19:54:56.011Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 10500,
+          "source_record_sha256": "8b84de47f6368b5ece3eb08bd67d86968e4a4b3147fff54ce2814d4573c07122",
+          "timestamp": "2026-11-13T20:00:19.630Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 10704,
+          "source_record_sha256": "392469bb4ec214c8cfce3bf6803506effaa9a0d7c3a884d1a0ccdaf1c1d9865b",
+          "timestamp": "2026-11-13T20:12:43.350Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 10813,
+          "source_record_sha256": "b367163fd346b635131aef0dc68bc7aef62b4b97bffc9b5a970a010818b45c5a",
+          "timestamp": "2026-11-13T20:22:21.412Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 10880,
+          "source_record_sha256": "25afcf3075dfefa8de17446916259c6650e34d5d4ae1c6f5eb535d9408c81e3f",
+          "timestamp": "2026-11-13T20:27:44.546Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 11065,
+          "source_record_sha256": "2b18fd073facbff1c0e525b7d0314aab616e7b8a7a05c559784a9a6d666bfb89",
+          "timestamp": "2026-11-13T20:37:12.526Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 11239,
+          "source_record_sha256": "173ff67f18d84260b58f8fd354d576d1804b54e1163f0f67fb7415459fbf2d1e",
+          "timestamp": "2026-11-13T20:54:05.389Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 11318,
+          "source_record_sha256": "ac95463670b1c44fe390bea37e06f4463e6f6c82f01ec971ab9c8de5135c8f0a",
+          "timestamp": "2026-11-13T21:01:48.922Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 11550,
+          "source_record_sha256": "af32cfb92ca9c9db38ff1d7e6f651e901d29ad619a4b7ff44aa456df3807303b",
+          "timestamp": "2026-11-13T21:17:13.695Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 11721,
+          "source_record_sha256": "885088f7a12417722e6624eb1e402514805111fc78cc5fc0a94c7ca66690ce3b",
+          "timestamp": "2026-11-13T21:37:01.431Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 11736,
+          "source_record_sha256": "7cef1f089d2ebe0291c8633fb6ec722712765f500234af72ef1b4d03b0eebbcd",
+          "timestamp": "2026-11-13T21:39:40.346Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12018,
+          "source_record_sha256": "e1fa8340260a15c4e70b7f272af9682cac90f42888136018357a9eaa2a1286bf",
+          "timestamp": "2026-11-13T21:55:53.635Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12152,
+          "source_record_sha256": "b32fa5394a4328922309a71c9a520990044a1f60a32276aa288bdf2902f1455f",
+          "timestamp": "2026-11-13T22:15:50.652Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12292,
+          "source_record_sha256": "efa724d47f33149e8f534f991da3b169112f6e3106b1f5ebadc44db522a68376",
+          "timestamp": "2026-11-13T22:22:29.909Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12545,
+          "source_record_sha256": "956fc065b29d9d17752b2a3422309c11ef055113bb1997a282335daa9f18cfaf",
+          "timestamp": "2026-11-13T22:39:51.018Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12568,
+          "source_record_sha256": "6c538c1e8d69bc853f5f84f379f16363b9da62ff0814016d68cfd9f1588de5b0",
+          "timestamp": "2026-11-13T22:44:24.389Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12657,
+          "source_record_sha256": "63e0e9092db5beeffa98d943b9ecfd5ec8d8772999be870ca1cc77e2f1a1bd25",
+          "timestamp": "2026-11-13T22:47:26.404Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12895,
+          "source_record_sha256": "6b9f540e4de7b6ac23f4a8805ae29c03aed7c9305ffe45fe76ce4a711cfbab39",
+          "timestamp": "2026-11-13T23:06:56.169Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 12986,
+          "source_record_sha256": "c717fe23e91d6532411a8cc804aaaf6e3f91d89a24f064fb9f35fb30e88aef40",
+          "timestamp": "2026-11-13T23:16:51.242Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13147,
+          "source_record_sha256": "25be6fa641687826b2baa097db0d29f5bf48dc88c31070edc68c742902e4ff34",
+          "timestamp": "2026-11-13T23:30:32.663Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13339,
+          "source_record_sha256": "5dbff806660673aa8fd5837a5396d6bd7e78328d438eb515dfab59e2fb237628",
+          "timestamp": "2026-11-13T23:47:01.735Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13429,
+          "source_record_sha256": "64ea1073e8c0d01680e1f669e7745e900e0449e6137c3d3c3344a4bb0c33fcdb",
+          "timestamp": "2026-11-13T23:58:57.559Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13496,
+          "source_record_sha256": "7ab35bbe7e6c2383ce0ffcdbe703085faf75f46e8f4f48fa2dc840645ebad93a",
+          "timestamp": "2026-11-14T00:01:45.148Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13776,
+          "source_record_sha256": "731ca79b95f71ef89b094cb3791a02a3ee473009ec4ff61256ba3aa89f08bde4",
+          "timestamp": "2026-11-14T00:21:14.795Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13806,
+          "source_record_sha256": "c8170f3c385ea5c73eb8a94e53489855d394cb616583d59180764dd2f31f7cfa",
+          "timestamp": "2026-11-14T00:23:19.531Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13971,
+          "source_record_sha256": "17266ee466648cad5ce27ca85d660c3c6db6949eea7de0da154b333b8f3e0ebb",
+          "timestamp": "2026-11-14T00:34:58.371Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 13985,
+          "source_record_sha256": "515f01a8f564346fb9671a31efdaa3811a14eecf3e014be825ef485eb9add4a0",
+          "timestamp": "2026-11-14T00:37:13.776Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 14144,
+          "source_record_sha256": "009846b2db1a1d56c9373da8d74fb6fef7903f1ff3243cfcaa4d59916e687da3",
+          "timestamp": "2026-11-14T00:49:18.046Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 14320,
+          "source_record_sha256": "0997c31d42bc3f727abb6be8d2e58a1b4ec4b85d5eef9996e000e0ed363c3700",
+          "timestamp": "2026-11-14T01:02:25.115Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 14524,
+          "source_record_sha256": "a57625ff8d7d9544b7b644c783ff65b84d9b97155dcd9547752a55eb4024bbaa",
+          "timestamp": "2026-11-14T01:17:48.126Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 14555,
+          "source_record_sha256": "0c0c83d8413fd33bb7b8c33b6768a233a9ed58f0f6f24dfe58cc3ee1931f8c69",
+          "timestamp": "2026-11-14T01:22:29.929Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 14734,
+          "source_record_sha256": "a325e055539635dcb9670e495c42e9471c778f8fb22bb7d5b6b875a82835b94c",
+          "timestamp": "2026-11-14T01:32:50.160Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 14918,
+          "source_record_sha256": "ed13c794b1c67149f4df39eae0af8d322dc0db4a7b3eac64308b67036b5233a4",
+          "timestamp": "2026-11-14T01:49:39.572Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 14983,
+          "source_record_sha256": "34e029987273fd6fd443dbb2df87cdc1e4a75a28c2519d3f959a103435730477",
+          "timestamp": "2026-11-14T01:55:53.820Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 15094,
+          "source_record_sha256": "ae019c3e03efd9d1f9637451ba2744003e7c3e89aee2e87bdb933ef1fdbbbf69",
+          "timestamp": "2026-11-14T02:08:27.777Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 15397,
+          "source_record_sha256": "59eda7cd6e0c73b1d5dd01f0b68ceca2e47ff0b2f34b9783c39c56d8c16d5dc6",
+          "timestamp": "2026-11-14T02:23:22.468Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 15593,
+          "source_record_sha256": "7b232bda95b5c25cbd9a679eb0373127d9d4d84494d001626a07345fbd80bae7",
+          "timestamp": "2026-11-14T02:39:37.494Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 15687,
+          "source_record_sha256": "95a56208866b33b28fc0a01d975bdd6ef9322f16c28ad6e5d869ce6bd88b09d1",
+          "timestamp": "2026-11-14T02:51:44.738Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 15860,
+          "source_record_sha256": "6339e4dbdba60bc63040da26b4118dd4060593c6720db70de4280aa5e130acb3",
+          "timestamp": "2026-11-14T03:05:44.642Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 16090,
+          "source_record_sha256": "4a4022989e438d684fcc412417a72b4e90d7951d48e797940b496aed23b6aa86",
+          "timestamp": "2026-11-14T03:21:47.024Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 16274,
+          "source_record_sha256": "67dd8af377826e20063497c199e3331a66034149726465675a0af78996ca3801",
+          "timestamp": "2026-11-14T03:36:43.985Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 16323,
+          "source_record_sha256": "4a5e3229ef90f2adca516bfef5099abb759d1ce3874d94d596b0c87e32adf57f",
+          "timestamp": "2026-11-14T03:40:34.016Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        }
+      ]
+    },
+    {
+      "session_role": "checkpoint",
+      "private_source_basename": "rollout-2026-11-13T23-28-36-01a1d850-7e34-7ed0-81ee-9704c063a161.jsonl",
+      "session_model_provider": "openai",
+      "turn_context_records": [
+        {
+          "source_line": 12,
+          "source_record_sha256": "5eaaf3193426f65635adb0ad787992a49891d4936c5420ae3803a09b9b3643f6",
+          "timestamp": "2026-11-14T04:28:48.349Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 38,
+          "source_record_sha256": "1f5662437eec77657c62a4482a64b376b5a18f4fecea2f7d802fe520a4b2ad6c",
+          "timestamp": "2026-11-14T04:31:18.568Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 119,
+          "source_record_sha256": "999c99c4144a0506533bd284c4133f82c897f48f0a45db7124ee45f77f1476af",
+          "timestamp": "2026-11-14T04:36:09.193Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        },
+        {
+          "source_line": 318,
+          "source_record_sha256": "4ff424be026143898853751a18f4693a5e049740fe45e7cf24e5886d0a1a7aa3",
+          "timestamp": "2026-11-14T04:55:56.185Z",
+          "configured_model": "gpt-6-astra",
+          "reasoning_effort_setting": "xhigh"
+        }
+      ]
+    }
+  ]
+}

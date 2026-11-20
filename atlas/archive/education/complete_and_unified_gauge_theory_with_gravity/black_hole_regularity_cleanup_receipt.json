@@ -1,0 +1,91 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T16:59:01.126070+00:00",
+  "scope": "Only ten temporary renders, two newly created local-import object files, an already merged temporary correction file, and newly created empty build directories are removed. Reused Lean sources and all substantive deliverables are preserved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-186.png",
+      "bytes": 185971,
+      "sha256": "3db1a7f28daadd6f3596697ccbeacbe4aaf42b3cc15a4bcadd5ebd866eea72e8"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-187.png",
+      "bytes": 174008,
+      "sha256": "d9e49e79d0b492e656c016657787abb99851d68f86e74dacd420194d384103b7"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-188.png",
+      "bytes": 170265,
+      "sha256": "649ff3e41ece1383e701673f4e98cc452a932e948ffe493251a36c776a8da6ef"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-189.png",
+      "bytes": 189119,
+      "sha256": "b5177d5fdb116f8f4350be702a2f51b3b832642dadb5dee572ff675ff5323a81"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-190.png",
+      "bytes": 201480,
+      "sha256": "e4c1ab415996ef9b3ef9e64001558835dcfac9d28c01052813a8620642d11c96"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-191.png",
+      "bytes": 191890,
+      "sha256": "3c10573c74cb7404f11a8ffb49cfb54c7193d5f3b9b63c46db090d3313fcc593"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-192.png",
+      "bytes": 246630,
+      "sha256": "ff36fd62b9c68e8118a830c3f369fee45d7dd93738e81f75d8f972dc797e9fab"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-193.png",
+      "bytes": 252017,
+      "sha256": "af375f327ce41a9437383af65ea0d9dbdf42db73c8a677f4f4577ea1dfcba978"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-194.png",
+      "bytes": 207098,
+      "sha256": "71818b70e62ac1910c02b5c84c41707477c1964eea6c223a29ecf64ad13c0c91"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-195.png",
+      "bytes": 249461,
+      "sha256": "e825a6d2ada92a22d2b8c794249952509b9906cb7c05b8f4ecab0d8b18caac32"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build\\lib\\lean\\EntropyDichotomy.olean",
+      "bytes": 300200,
+      "sha256": "ff484868c09a39889c3a99e5c00284e5b4a75354ba6b29d351072ff544f33a8a"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build\\lib\\lean\\NoSignalling.olean",
+      "bytes": 499448,
+      "sha256": "00b588067d14bac227aeb19c92a8f8d4c767e64b9767d990417c3f1fc551aadb"
+    }
+  ],
+  "earlier_removed_in_pass": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\black_hole_transcription_additions.json",
+      "bytes": 10550,
+      "content_preserved_in": "transcription_corrections.json",
+      "verified_absent": true
+    }
+  ],
+  "removed_empty_directories": [
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build\\lib\\lean",
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build\\lib",
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build"
+  ],
+  "removed_files_verified_absent": true,
+  "total_bytes": 2878137,
+  "created_worktrees": 0,
+  "created_branches": 0,
+  "preserved": [
+    "source PDF",
+    "raw transcription",
+    "audit deliverables and receipts",
+    "existing Lean and Rust implementations",
+    "unrelated checkout contents"
+  ]
+}

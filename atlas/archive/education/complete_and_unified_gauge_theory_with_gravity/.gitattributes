@@ -1,0 +1,2 @@
+# Preserve exact captured source, receipt and rendering bytes on every platform.
+* -text -whitespace

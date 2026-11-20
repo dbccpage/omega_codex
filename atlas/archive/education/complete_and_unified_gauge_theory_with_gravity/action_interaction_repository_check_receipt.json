@@ -1,0 +1,107 @@
+{
+  "schema": "action_interaction_repository_check.v1",
+  "recorded_at": "2026-11-14T00:20:48.392373+00:00",
+  "complete": false,
+  "scope": "Nine assessment revisions, local formal evidence and preservation of the previous coverage graph. No full semantic, geometric, physical or engineering completion claim.",
+  "prior_inventory_sha256": "c3a0cc19e18716f165035610def95265da92946b8a7efd5d871946c46b0567fc",
+  "prior_artifacts": 198,
+  "unchanged_prior_artifacts": 186,
+  "changed_prior_artifacts": [
+    "README.md",
+    "action_foundation_claims.json",
+    "action_foundation_claims.md",
+    "action_section_pending_review.md",
+    "claim_dag.json",
+    "claim_dag_rust_receipt.json",
+    "source_dependency_cycles.json",
+    "source_dependency_graph.json",
+    "source_mapping_receipt.json",
+    "dissection.md",
+    "reader_evidence_guide.md",
+    "reader_evidence_index.json"
+  ],
+  "revised_assessment_ids": [
+    "af_aaww_quartic",
+    "af_aww_cubic",
+    "af_azww_quartic",
+    "af_proof_energy_continuation",
+    "af_qcd_cubic",
+    "af_qcd_quartic",
+    "af_wwww_quartic",
+    "af_zww_cubic",
+    "af_zzww_quartic"
+  ],
+  "unchanged_other_claims_in_ledger": 274,
+  "all_source_assignments_unchanged": true,
+  "all_graph_records_unchanged_except_nine_node_scopes": true,
+  "claim_count": 3852,
+  "initial_mapped_pages": 247,
+  "unreviewed_source_fragments": 0,
+  "formal_modules_revalidated": 27,
+  "bound_declarations": 422,
+  "new_checked_declarations": 16,
+  "lean_tool_chunk": "5ef7e2",
+  "local_links_and_anchors_checked": 382,
+  "source_contract_and_history": {
+    "chunk": "15e66e",
+    "exit_code": 0,
+    "incomplete_grade_retained": true
+  },
+  "atlas": {
+    "chunk": "50d292",
+    "exit_code": 0,
+    "questions": 65,
+    "links": 403,
+    "symbols": 197
+  },
+  "pytest": {
+    "completion_chunk": "613325",
+    "exit_code": 0,
+    "passed": 5,
+    "seconds": 3.51
+  },
+  "graph_replay": {
+    "path": "action_interaction_graph_replay.json",
+    "sha256": "05caf47721bd58af7d40a2e71b8d2aca9320f89f31ada87dadcf9fbb311f0947",
+    "raw_expected_cycle": true,
+    "condensed_nodes": 4823,
+    "condensed_edges": 5531,
+    "negative_controls_passed": 3
+  },
+  "initial_check_environment_failures": [
+    {
+      "chunk": "aea00f",
+      "reason": "Bundled Python invocation omitted the installed scientific dependency path."
+    },
+    {
+      "chunk": "b407c5",
+      "reason": "Sandbox could not access pytest temporary/cache paths; rerun used installed Python and an isolated task directory."
+    }
+  ],
+  "cleanup": {
+    "path": "action_interaction_cleanup_receipt.json",
+    "sha256": "f2e7ceb5926fa975a88b770bde62e505b57b929a0142af9e0e2a2549316e721f",
+    "all_removed": true
+  },
+  "source_contract": {
+    "path": "lean4/GaugeActionInteractionChecks.contract.score.yaml",
+    "sha256": "0a2d8236000ecdde9774fedf6c99810824bb1c9b74b5e0ffbac9cdd6b2966fdc"
+  },
+  "bindings": {
+    "README.md": "8d8ab2793b7f93eb9a631c7b6df02164dfe16800260fc189e298c23499205e5a",
+    "action_foundation_claims.json": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+    "action_foundation_claims.md": "ab39e4500c95ce7eaf1c25316c957d4c942751ac1778b5a2befb4b8987094bf9",
+    "action_section_pending_review.md": "2cb11e42308580238cd12496e2879ed8dc15d4b1b162284eda48430b90743d85",
+    "dissection.md": "9978d269fc033e9c4f201c472569322491190c592fe40770604c7afc4aaac967",
+    "reader_evidence_guide.md": "8281b6e3073a9d3e846960ded2d1a0b678487eda8482a95740fed352ee9b1211",
+    "reader_evidence_index.json": "bab18e8916c86c5cfde1d9d40b41e5cbb90587e478df6dc1186ca289e5685cf3",
+    "source_mapping_receipt.json": "fcfad5fb161fce1443606a448b61532ed3d870af4bf5bf8aedf8b033f5c6c487",
+    "source_dependency_graph.json": "a615dd1a7a069088806ba6cf3525610bc503b1b7133e569e7260c4c7f2c36b97",
+    "claim_dag.json": "bfd5e3e5630b7ff21f0d719c35014e87dad2fa893456203f7526abbb1fbf475b",
+    "claim_dag_rust_receipt.json": "4f477177fe23375234832f4b4eb075dd95713bc13673c6b79200f94b1ecc48f1",
+    "source_dependency_cycles.json": "57481e6689518f6e94fb170e669707040cf753bb93bafd2476fcb5ac86f6f064",
+    "action_interaction_review.md": "dfef5383284b6481e15fa93c0b21c35c72552939f50d038945370e23e3faa382",
+    "action_interaction_revision_receipt.json": "463a41731808f1eae0aad61cd028dc2b75864801bd48afb175a9bd5f30e5a3ab",
+    "action_interaction_lean_receipt.json": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342"
+  }
+}

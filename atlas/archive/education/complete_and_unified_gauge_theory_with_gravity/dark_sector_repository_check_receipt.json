@@ -1,0 +1,143 @@
+{
+  "schema": "dark_sector_repository_check_receipt.v1",
+  "recorded_at": "2026-11-13T16:20:42.525Z",
+  "complete": false,
+  "scope": "New Lean source and provisional review of PDF pp.176-185; no whole-repository, complete-manuscript or empirical acceptance claim.",
+  "checks": [
+    {
+      "name": "atlas",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    {
+      "name": "atlas_tests",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.17s\r\n"
+    },
+    {
+      "name": "contract_scope",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path('lean4/GaugeDarkSectorObstructions.lean').resolve()],'Explicit source scope; no repository-wide acceptance claim'))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 1,\r\n    \"valid_contracts_and_scores\": 1,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Symbolic/Formal\": 1\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 1,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 1\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    {
+      "name": "contract_history",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check']({'lean4/GaugeDarkSectorObstructions.lean','lean4/GaugeDarkSectorObstructions.contract.score.yaml'}))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 1,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  ],
+  "formal": {
+    "new_declarations": 30,
+    "total_checked_declarations": 213,
+    "total_checked_modules": 15,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_bindings_revalidated": true
+  },
+  "source_review": {
+    "text_read_pages": [
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "rendered_and_inspected_pages": [
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "detail_inspected": {
+      "page": 184,
+      "scope": "Final Theorem 73 lines and page bottom; full visible text confirmed."
+    },
+    "figures_and_tables": [
+      "Figure 11",
+      "Table 7",
+      "Table 8",
+      "Table 9",
+      "Table 10"
+    ],
+    "new_transcription_corrections": 20,
+    "total_transcription_corrections": 122,
+    "atomic_mapping_complete": false,
+    "graph_updated": false,
+    "next_unread_page": 186
+  },
+  "primary_sources": [
+    {
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
+      "passage": "Proposition 1.14 and proof, printed page 35 (PDF index 43)",
+      "scope": "Sphere fundamental group; not a full textbook audit."
+    },
+    {
+      "url": "https://arxiv.org/html/1807.06209v4",
+      "passage": "Table 2 base-Lambda-CDM TT,TE,EE+lowE+lensing column; section 3.4 equation 19",
+      "scope": "Named parameter values and model/likelihood dependence; no data or likelihood replay."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1502.01582",
+      "passage": "Section 8.2.3 and Table 7, PDF index 19",
+      "scope": "2015 fitted D_ell TT peak positions and fit convention; not relabeled as 2018 data."
+    },
+    {
+      "url": "https://arxiv.org/abs/1104.0884",
+      "passage": "Abstract",
+      "scope": "Illustrates estimator and scale dependence; not identified as the manuscript's unspecified 2012 source."
+    }
+  ],
+  "bindings": {
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl": "9525a84134462055ef76adacc3e3f08319b357d424bd4d2d02eb75e7b062d2cf",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "edb5633184ec2857c68bb429e9a132453e1f6f9af61d301284ff6eee723ca005",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json": "a9a0b9e9826fd13014f080dd5f3fada760876768a20f8aa06ae47dd325d992e7",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "1ccb19d108100d11551e15089bd80d4f86c06b1391a6bfe56f1208c673f182e4",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "44c6c218123c602bb7db5915d6fb60a6e93d29283b009e093d8d83f6a741a0b9",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "3a2593c306f075b6d336752695b21b1520f517e4a80f6332f235698a2b06fd41",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/dark_sector_pending_review.md": "d9c677b96fc543d7459cecd84c36f4c359531393196e7dc68fbbee068d243446",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/dark_sector_lean_receipt.json": "87feb3f892bd9ae69f4564d89be34332724dde0fe68a0d96ae421be1f2e606dd",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/dark_sector_cleanup_receipt.json": "cfa5a8544d4fc368c9445ee0d5ad21bd0c8cd144dbcd78a8342433542d3c5236",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/transcription_corrections.json": "ce5cc13908821c53526b2cddf853f4b3fee47f334ae8f7ccc3605e6324e479d9",
+    "lean4/GaugeDarkSectorObstructions.lean": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+    "lean4/GaugeDarkSectorObstructions.contract.score.yaml": "e94594abc2c7b6e1d567fc7edaf61cb5f55a97f6b12bbd8ea9d6ca5d00b9333f"
+  },
+  "custody": {
+    "source_fragments_roundtripped": 11394,
+    "mapped_claim_receipts_unchanged_and_bound": true,
+    "source_unit_statuses": {
+      "unreviewed": 6378,
+      "nonclaim_layout_verified": 237,
+      "mapped_provisional": 4779
+    },
+    "current_graph_receipt_bindings_verified": true,
+    "graph_replayed_this_continuation": false,
+    "new_review_range_fragments": 405,
+    "new_review_range_mapping_status": "unreviewed in fragment ledger; substantive notes and formal checks now available",
+    "temporary_renders_removed": 11,
+    "temporary_bytes_removed": 1955770
+  },
+  "limitations": [
+    "Full claim decomposition and dependency reconstruction for pp.176-185 remain pending.",
+    "Physical field equations, knot invariants, density decimal, plotted curves and observational fits are not certified.",
+    "The whole objective remains active."
+  ]
+}

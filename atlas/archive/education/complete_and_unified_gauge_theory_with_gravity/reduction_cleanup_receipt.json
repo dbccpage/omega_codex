@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-11-13T11:14:01.357470+00:00",
+  "scope": "Owned scratch from the pp.96-105 review increment only. No audit worktree or branch was created; no attached worktree was reported by the app. Other checkouts and branches were preserved.",
+  "removed_files": [
+    "tmp/pdfs/nielsen_mass_audit/page_96.png",
+    "tmp/pdfs/nielsen_mass_audit/page_97.png",
+    "tmp/pdfs/nielsen_mass_audit/page_98.png",
+    "tmp/pdfs/nielsen_mass_audit/page_99.png",
+    "tmp/pdfs/nielsen_mass_audit/page_100.png",
+    "tmp/pdfs/nielsen_mass_audit/page_101.png",
+    "tmp/pdfs/nielsen_mass_audit/page_102.png",
+    "tmp/pdfs/nielsen_mass_audit/page_103.png",
+    "tmp/pdfs/nielsen_mass_audit/page_104.png",
+    "tmp/pdfs/nielsen_mass_audit/page_105.png",
+    "education/complete_and_unified_gauge_theory_with_gravity/spectral_reduction_check.tmp"
+  ],
+  "removed_bytes": 4004751,
+  "empty_scratch_directory_removed": "tmp/pdfs/nielsen_mass_audit",
+  "deliverables_preserved": true,
+  "conversation_deleted": false
+}

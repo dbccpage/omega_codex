@@ -1,0 +1,115 @@
+{
+  "schema": "black_hole_regularity_mapping_repository_check_receipt.v1",
+  "recorded_at": "2026-11-13T17:18:20.703Z",
+  "complete": false,
+  "scope": "Pages 186–195 provisional source mapping and graph custody; no whole-repository, complete-paper, empirical or full formal acceptance claim.",
+  "mapping": {
+    "new_claims": 146,
+    "new_substantive_fragments": 491,
+    "new_layout_fragments": 19,
+    "mixed_header_table_fragment_retained": "page_188_line_002",
+    "new_heading_candidates": 0,
+    "existing_named_headings_assessed": 4,
+    "partially_assessed_continuing_statements": [
+      "page_195_line_043"
+    ],
+    "new_inferred_support_links": 194,
+    "new_named_statement_reference_links": 12,
+    "source_fragments_roundtripped": 11394,
+    "total_provisional_claims": 1636,
+    "bidirectionally_mapped_claims": 1589,
+    "partial_claims_without_unit_mapping": 47,
+    "source_unit_statuses": {
+      "unreviewed": 5463,
+      "nonclaim_layout_verified": 280,
+      "mapped_provisional": 5651
+    },
+    "new_claim_ranges_equal_source_unit_assignments": true,
+    "all_new_formal_declarations_bound": true,
+    "earlier_continuation_assessments_updated": 3,
+    "future_theorems_77_78_79_remain_unreviewed": true
+  },
+  "graph": {
+    "raw_nodes": 1834,
+    "raw_edges": 1997,
+    "condensed_nodes": 1836,
+    "condensed_edges": 1991,
+    "raw_source_edges": 1136,
+    "external_source_edges": 1121,
+    "decomposition_records": 861,
+    "new_decomposition_records": 32,
+    "internal_source_edges": 15,
+    "membership_edges": 9,
+    "qualified_reference_components": 2,
+    "witness_cycles": 7,
+    "all_internal_edges_covered_by_witnesses": true,
+    "all_raw_node_records_equal_condensed": true,
+    "all_decomposition_records_equal": true,
+    "external_edge_records_equal_except_component_endpoint_redirection": true,
+    "actual_raw_replay_refused_cycle": true,
+    "actual_condensed_replay_passed": true,
+    "three_mutation_refusal_controls_passed": true,
+    "mathematical_truth_certified": false,
+    "semantic_atomic_completeness_certified": false
+  },
+  "formal": {
+    "source_bindings_revalidated": 16,
+    "declarations_in_bound_receipts": 246,
+    "new_module_declarations_linked": 33,
+    "reused_dark_sector_declarations_linked": 15,
+    "local_import_source_bindings_revalidated": 2,
+    "lean_rebuilt_this_mapping_pass": false,
+    "scope": "No Lean or Rust implementation changed during this mapping pass. Existing source-bound kernel/build/test receipts remain historical evidence; current source hashes and the two reused local import sources were rechecked. Formal results retain all state, operator and physical interpretation limits."
+  },
+  "checks": [
+    {
+      "name": "scope",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['code/rust/src/wdp/wdp_rust_routes.rs','code/rust/src/wdp/examples/validate_claim_dag.rs']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit source scope; no repository-wide acceptance claim'))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 2,\r\n    \"valid_contracts_and_scores\": 2,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Rust\": 2\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Non-Numeric\": 2\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 2,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 2\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    {
+      "name": "history",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['code/rust/src/wdp/wdp_rust_routes.rs','code/rust/src/wdp/examples/validate_claim_dag.rs']\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check'](set(sources+[x[:-3]+'.contract.score.yaml'for x in sources])))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 2,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  ],
+  "cleanup": {
+    "new_worktrees": 0,
+    "new_branches": 0,
+    "new_temporary_files": 0,
+    "scope": "Only durable review artifacts and append-only evidence contracts were written. Prior render and temporary local-import cleanup remains recorded in black_hole_regularity_cleanup_receipt.json. No cleanup of unrelated work was performed."
+  },
+  "limitations": [
+    "Pages 56–65 and 86–95 retain pending fragment mappings; earlier partial coverage and pp.196–247 remain to be completed.",
+    "Remark 45 continues on p.196; Theorems 77–79 are explicit cited premises, not audited results in this pass.",
+    "Table 12 has a clipped caption and overlapping formulas; all earlier visible-layout limitations remain in inventory_receipt.json.",
+    "Finite-count entropy and erasure identities do not construct the manuscript's constrained physical state or evaporation map. Geometric zeta operators and quantum-channel interpretation remain explicit imports.",
+    "Exact numerical replays, full formalization and the final readable source-faithful edition remain open."
+  ],
+  "bindings": {
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl": "3078afc37bf9b80f584d94b549ec15c2e1b08614b5317e6cc1d1cce93d7c1830",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_inventory.json": "e1a296c2a5d9f629de4b03ecbb7e5acd2a4532eccfdddc5c3232902c3675146c",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/named_statement_index.md": "8dc4ffdac72aad1cbeb2c01eafb7e9ff0a8ad49e6e120c29ec6be4e7663e9bcc",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "987ee42d912cf0a70cc3a0550deb53d08009739b4fa45d8948e9b2932cff6c69",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "80e4b503b027e350d01dc4b38847e9e1b67e81d91f37c0634227f8627ccc2fe5",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "23e42f7789d2b38132a38bf9e9b2ba525c4e7277a12cb2bed4dc62da0a62d791",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json": "8d5391937076fee8c864175baef3d6d97bd03022c63cabc8884b85acd55b081e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "d11fee6148fa578d4e421b77b7a4bc969091b7143bd297eb45395980ef5faa96",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_claims.json": "3e01d6eedfad810172550d50c78fef556913159ef043fb86b09029f9df6cfd1b",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_claims.md": "b45680f21ba952b77990ba40e7616f01fcd05d72b71a7b0beef4dc0af99b65e8",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_pending_review.md": "296374337e36303fa05198fc3a1038854227ff1c109f7f04eb0a0810d0140b30",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_repository_check_receipt.json": "5a18c6a6b2769b15bf4cfb67375d4701fcdc8f7875688a2f31b3d97622ce7240",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_cleanup_receipt.json": "09b6ad969a9749896ec921ed27d9555ee6bd0cddbfefe61335afd66ac6e4b27b",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/dark_sector_claims.json": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/dark_sector_claims.md": "0df75589b64b05f30c80f1fe2b66f30741a172e3e050a24ba35a00b3021fa3d8",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/dark_sector_pending_review.md": "08881375b4547415fb4fff5f7002ba8b592363148b29f7c8a4c3288ebe2d05ab",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md": "ba64ef4037d6154f03384c254b0d2ff30cdfb6c8a483d94b21698576a8b4688c",
+    "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml": "5974dbaf2ad91e0f923dc5dea8ae975a086a6b36d6b5951bb3ca66a023160625",
+    "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml": "b12072b0ff0403c64ac95ca85d9e2751a6b4574a3302b88bdb00f4e500b6aa9f"
+  }
+}

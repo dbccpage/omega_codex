@@ -1,0 +1,22 @@
+{
+  "schema": "review_checkpoint_source_validation.v1",
+  "recorded_at": "2026-11-14T05:52:09.739556+00:00",
+  "checks": {
+    "intake_schema_documents": 4,
+    "pages": 247,
+    "source_fragments": 11394,
+    "page_transform_hashes": 247,
+    "restored_page_texts": 36,
+    "reciprocal_claim_mappings": 3852,
+    "bibliography_entries": 265,
+    "citation_occurrences": 439,
+    "resolved_numbered_targets": 720,
+    "unresolved_placeholders_retained": 4,
+    "reader_local_link_targets": 548
+  },
+  "limits": [
+    "Hash/mapping consistency does not establish semantic completeness or independently validate rendered formulas.",
+    "Existing citation metadata/support limits remain; this verifies matching records and pointers."
+  ],
+  "full_goal_complete": false
+}

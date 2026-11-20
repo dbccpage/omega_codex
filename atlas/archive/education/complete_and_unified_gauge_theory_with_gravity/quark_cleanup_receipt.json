@@ -1,0 +1,23 @@
+{
+  "schema": "owned_temporary_cleanup.v1",
+  "recorded_at": "2026-11-13T12:56:28.172110+00:00",
+  "scope": "Verification of the preceding user-requested cleanup: ten page renders and the unsuccessful transient Lean log were deleted after preserving preliminary findings. The successful Lean check in this continuation was captured directly into its receipt and created no transient log. No worktree or branch was created for this audit.",
+  "deleted_files_in_preceding_cleanup": [
+    "tmp/pdfs/nielsen_quark_mass_audit/page-126.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-127.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-128.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-129.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-130.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-131.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-132.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-133.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-134.png",
+    "tmp/pdfs/nielsen_quark_mass_audit/page-135.png",
+    "education/complete_and_unified_gauge_theory_with_gravity/quark_mass_check.tmp"
+  ],
+  "bytes_freed_observed": 2095022,
+  "empty_render_directory_removed": true,
+  "all_targets_absent": true,
+  "owned_new_temporary_files_this_continuation": [],
+  "goal_complete": false
+}

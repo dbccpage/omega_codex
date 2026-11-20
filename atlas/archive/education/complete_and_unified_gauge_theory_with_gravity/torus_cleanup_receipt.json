@@ -1,0 +1,22 @@
+{
+  "scope": "Only temporary render images and captured Lean output created for pages 106-115. Audit deliverables and pre-existing worktrees preserved.",
+  "recorded_at": "2026-11-13T11:36:49.0225631Z",
+  "removed_file_count": 11,
+  "removed_bytes": 2671074,
+  "removed_paths": [
+    "tmp/pdfs/nielsen_torus_audit/page-106.png",
+    "tmp/pdfs/nielsen_torus_audit/page-107.png",
+    "tmp/pdfs/nielsen_torus_audit/page-108.png",
+    "tmp/pdfs/nielsen_torus_audit/page-109.png",
+    "tmp/pdfs/nielsen_torus_audit/page-110.png",
+    "tmp/pdfs/nielsen_torus_audit/page-111.png",
+    "tmp/pdfs/nielsen_torus_audit/page-112.png",
+    "tmp/pdfs/nielsen_torus_audit/page-113.png",
+    "tmp/pdfs/nielsen_torus_audit/page-114.png",
+    "tmp/pdfs/nielsen_torus_audit/page-115.png",
+    "education/complete_and_unified_gauge_theory_with_gravity/torus_spectral_check.tmp"
+  ],
+  "worktrees_created": 0,
+  "branches_created": 0,
+  "conversation_deleted": false
+}

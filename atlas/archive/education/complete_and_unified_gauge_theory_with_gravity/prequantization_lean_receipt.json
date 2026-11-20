@@ -1,0 +1,174 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-14T01:42:26.347300+00:00",
+  "command": "lake env lean GaugePrequantizationChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "observed_tool_chunk": "4573a6",
+  "source": "lean4/GaugePrequantizationChecks.lean",
+  "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+  "declarations": [
+    "GaugePrequantizationChecks.poisson_q_p",
+    "GaugePrequantizationChecks.poisson_skew",
+    "GaugePrequantizationChecks.poisson_leibniz",
+    "GaugePrequantizationChecks.poisson_jacobi",
+    "GaugePrequantizationChecks.prequantum_add",
+    "GaugePrequantizationChecks.prequantum_scalar",
+    "GaugePrequantizationChecks.prequantum_one",
+    "GaugePrequantizationChecks.prequantum_q",
+    "GaugePrequantizationChecks.prequantum_p",
+    "GaugePrequantizationChecks.prequantum_commutator",
+    "GaugePrequantizationChecks.prequantum_dirac",
+    "GaugePrequantizationChecks.canonical_pair_commutator",
+    "GaugePrequantizationChecks.dirac_condition_iff",
+    "GaugePrequantizationChecks.connection_curvature",
+    "GaugePrequantizationChecks.connection_to_prequantum",
+    "GaugePrequantizationChecks.flat_connection_curvature",
+    "GaugePrequantizationChecks.polarized_position",
+    "GaugePrequantizationChecks.polarized_momentum",
+    "GaugePrequantizationChecks.position_preserves_polarization",
+    "GaugePrequantizationChecks.momentum_preserves_polarization",
+    "GaugePrequantizationChecks.observables_hermitian",
+    "GaugePrequantizationChecks.state_normalized",
+    "GaugePrequantizationChecks.nonzero_commutator",
+    "GaugePrequantizationChecks.commutator_expectation_zero",
+    "GaugePrequantizationChecks.variance_values"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_declaration": {
+    "GaugePrequantizationChecks.poisson_q_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.poisson_skew": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.poisson_leibniz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.poisson_jacobi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.prequantum_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.prequantum_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.prequantum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.prequantum_q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.prequantum_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.prequantum_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.prequantum_dirac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.canonical_pair_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.dirac_condition_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.connection_curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.connection_to_prequantum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.flat_connection_curvature": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.polarized_position": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.polarized_momentum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.position_preserves_polarization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.momentum_preserves_polarization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.observables_hermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.state_normalized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.nonzero_commutator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.commutator_expectation_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugePrequantizationChecks.variance_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "stdout": "'GaugePrequantizationChecks.poisson_q_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.poisson_skew' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.poisson_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.poisson_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.prequantum_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.prequantum_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.prequantum_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.prequantum_q' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.prequantum_p' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.prequantum_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.prequantum_dirac' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.canonical_pair_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.dirac_condition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.connection_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.connection_to_prequantum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.flat_connection_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.polarized_position' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.polarized_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.position_preserves_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.momentum_preserves_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.observables_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.state_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.nonzero_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.commutator_expectation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePrequantizationChecks.variance_values' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "scope": "Twenty declarations on the full complex polynomial algebra in two variables verify Poisson identities, the prequantum commutator for all polynomial observables and sections, the curvature parameter equivalence, the supplied covariant-derivative formula, and coordinate polarization identities. Five separate exact complex-matrix declarations verify a normalized-state counterexample to nonzero commutator implying nonzero expectation. No manifold-bundle API, general Hilbert-domain/self-adjointness theorem, general uncertainty theorem, or physical derivation is claimed.",
+  "full_goal_complete": false
+}

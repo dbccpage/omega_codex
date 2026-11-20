@@ -1,0 +1,87 @@
+{
+  "scope": "Scoped source-contract/history checks after pp.146-155 ledger and graph integration. Lean and Rust source bytes are unchanged from their prior checked receipts, so no rebuild or repeat atlas/tests is claimed. No repository-wide acceptance.",
+  "complete": false,
+  "recorded_at": "2026-11-13T14:22:27.397724+00:00",
+  "inputs": {
+    "lean4/GaugeFlavorPhaseObstructions.lean": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+    "code/rust/src/wdp/wdp_rust_routes.rs": "35c702b6f6c7b60151c6f8529c13af882de46369c5d96c4f8b7476e8aef7f4b2",
+    "code/rust/src/wdp/examples/validate_claim_dag.rs": "af81aa50b4ada54faa5ff1913dc181706e91e3890837cb139704d291aa11b63c",
+    "lean4/GaugeFlavorPhaseObstructions.contract.score.yaml": "b062f8ea2809152fad0534af2a6857eaad1a27a2c655bd72d9752e7736bae8c3",
+    "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml": "347070388e66d3f2d32c63a4b7ef28711e34c840156f04d823568ed427457551",
+    "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml": "93a3cc17e2d38a9d42ee14b4803499ee0ff0f0f68b175ad1f25b2329901ed775"
+  },
+  "checks": {
+    "source_contracts": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/score_scope_contracts.py'); sys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve() for x in ['lean4/GaugeFlavorPhaseObstructions.lean', 'code/rust/src/wdp/wdp_rust_routes.rs', 'code/rust/src/wdp/examples/validate_claim_dag.rs']],'Explicit source scope; no repository-wide acceptance claim'))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"audit\": null,\n  \"passed\": true,\n  \"summary\": {\n    \"sources\": 3,\n    \"valid_contracts_and_scores\": 3,\n    \"invalid_or_missing\": 0,\n    \"invalid_but_grandfathered\": 0,\n    \"blocking_errors\": 0,\n    \"by_language\": {\n      \"Lean 4\": 1,\n      \"Rust\": 2\n    },\n    \"by_preliminary_profile\": {\n      \"Non-Numeric\": 2,\n      \"Symbolic/Formal\": 1\n    },\n    \"completed_scores\": 0,\n    \"pinned_boilerplate\": 0,\n    \"incomplete_scores\": 3,\n    \"generated_governance_twins\": 0,\n    \"non_twin_sources\": 3\n  },\n  \"errors\": [],\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\n}\n"
+    },
+    "contract_history": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/contract_scores.py'); sys.exit(m['check'](set(['lean4/GaugeFlavorPhaseObstructions.lean', 'code/rust/src/wdp/wdp_rust_routes.rs', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'lean4/GaugeFlavorPhaseObstructions.contract.score.yaml', 'code/rust/src/wdp/wdp_rust_routes.contract.score.yaml', 'code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml'])))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"originals\": null,\n  \"combined_files\": 3,\n  \"all_passed\": true,\n  \"errors\": [],\n  \"scope\": \"changed files only; the rest of the tree was not read\"\n}\n"
+    },
+    "scoped_diff_whitespace": {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "--",
+        "lean4/GaugeFlavorPhaseObstructions.lean",
+        "code/rust/src/wdp/wdp_rust_routes.rs",
+        "code/rust/src/wdp/examples/validate_claim_dag.rs",
+        "lean4/GaugeFlavorPhaseObstructions.contract.score.yaml",
+        "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml",
+        "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml",
+        "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    "post_document_update_diff_check": {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "--",
+        "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity",
+        "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml",
+        "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  },
+  "mapping_and_projection_audit": {
+    "source_fragments_roundtripped": 11394,
+    "new_claims": 174,
+    "new_mapped_substantive_units": 454,
+    "new_layout_units": 25,
+    "bidirectional_mapping_verified": true,
+    "new_ranges_roundtripped": true,
+    "all_thirty_formal_declarations_linked": true,
+    "all_original_node_records_equal": true,
+    "decomposition_records_compared": 708,
+    "external_source_records_compared": 344,
+    "internal_edges_preserved": 12,
+    "memberships_verified": 8,
+    "source_components": 2,
+    "semantic_completeness": false
+  }
+}

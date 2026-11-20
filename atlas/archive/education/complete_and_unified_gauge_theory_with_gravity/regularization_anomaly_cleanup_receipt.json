@@ -1,0 +1,72 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T17:42:14.2379210Z",
+  "scope": "Only ten page renders, the newly compiled local-import object, and three newly created empty .lake/build directories were removed. The pre-existing b build directory, package cache, source files and substantive audit artifacts were preserved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-196.png",
+      "bytes": 260944,
+      "sha256": "f11e063a2f54ac15f7cea3af536b1a49bf47932581f9bd6f7f4edccb677e2868"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-197.png",
+      "bytes": 293932,
+      "sha256": "93ca71094386cbf7e47829cf47f077b4d1110f404249f482bd0b0676bf3d7f2a"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-198.png",
+      "bytes": 264714,
+      "sha256": "d39b0648c438db43eda32a01cf9bfba8c463b6c8181ff3938555962a7be52633"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-199.png",
+      "bytes": 287397,
+      "sha256": "664af5cc9293f1b741d2aa4426cdac19a723c328d7adaaebce61710764456741"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-200.png",
+      "bytes": 295376,
+      "sha256": "a0ba8ed69ae8a536638649d01259c8d7491fecd3c8983600f39768120e13dc38"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-201.png",
+      "bytes": 240026,
+      "sha256": "6f03c32da916e293ebafdd3447209923c1c49e6527fa281dddfa77b6c81c698a"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-202.png",
+      "bytes": 198617,
+      "sha256": "296ae56ea8355adac53a80c0bff2de42cf85f4385803ea0361493a285f97b922"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-203.png",
+      "bytes": 169569,
+      "sha256": "c15785b9b07c529ab5ae475d56d283f000896398d28aa14d774f09601e09dfd9"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-204.png",
+      "bytes": 294658,
+      "sha256": "8faa8b8482f3b1ad325ad593af636788033e0f29f7ed4355359a5a404749b38e"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_regularization-205.png",
+      "bytes": 264328,
+      "sha256": "0689303402d44ccbba1b66ee2d28000eb738658f96a22c099a952649ff284bf0"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\b\\lib\\lean\\GaugeDarkSectorObstructions.olean",
+      "bytes": 1128016,
+      "sha256": "6130e408cd2418c2701bc99cb4975db7c9a9ca9db8f3e0bf48ab6c448456a439"
+    }
+  ],
+  "files_removed": 11,
+  "bytes_removed": 3697577,
+  "empty_build_directories_removed": [
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build\\lib\\lean",
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build\\lib",
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\build"
+  ],
+  "created_worktrees": 0,
+  "created_branches": 0,
+  "full_goal_complete": false
+}

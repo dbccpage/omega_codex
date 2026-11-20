@@ -1,0 +1,74 @@
+{
+  "schema": "action_foundation_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T22:37:11.2717070Z",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-056.png",
+      "pdf_page": 56,
+      "bytes": 112814,
+      "sha256": "f56c65ef6f135205537aeeb5b8c8e4161feb13c7e866f3a16979179fef0b9025"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-057.png",
+      "pdf_page": 57,
+      "bytes": 348255,
+      "sha256": "7547c82e78e314b58fc6ecda4e8737ee8dc8e0dac59e6e514ab7fe09018791c2"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-058.png",
+      "pdf_page": 58,
+      "bytes": 305261,
+      "sha256": "fe07fd64e2063770adb42af0556f8f794a403df44912551f992dd85d6643e1f1"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-059.png",
+      "pdf_page": 59,
+      "bytes": 287632,
+      "sha256": "5c39eb2c9f1e5f4179e74a14cfe1b0228e1ed29e8ccac21b875cb1bffc2d05d0"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-060.png",
+      "pdf_page": 60,
+      "bytes": 173719,
+      "sha256": "a9869bd07a836c49a2510e5d0e35330463fbac322c03ca31fc73b3131e91ba5d"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-061.png",
+      "pdf_page": 61,
+      "bytes": 366002,
+      "sha256": "5b95574d245c30285de1c35068b40150d02deca66424b4620a6cd536af4b577e"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-062.png",
+      "pdf_page": 62,
+      "bytes": 223044,
+      "sha256": "a33ecd770f608d28dea49864b417bb1f3d47a30e91645389b87017a41f648388"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-063.png",
+      "pdf_page": 63,
+      "bytes": 336029,
+      "sha256": "243442f6d66fb86cfbbf9383bc5e52d0ffe877f18afbf3163b3fd17b40212021"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-064.png",
+      "pdf_page": 64,
+      "bytes": 390686,
+      "sha256": "a847c6ddc1b377784c8d268e163ad7c40690466d62200c2e2df419e8bc908bd7"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_foundation_review-065.png",
+      "pdf_page": 65,
+      "bytes": 414372,
+      "sha256": "5b83b9147a0b49f7b3cb7264f25afa0c6d274b0b3d0c3ac363da7495c9b62f8f"
+    }
+  ],
+  "removed_files": 10,
+  "removed_bytes": 2957814,
+  "all_removed": true,
+  "cleanup_method": "Native PowerShell Remove-Item -LiteralPath after exact absolute-path, size and SHA-256 verification",
+  "worktree_created": false,
+  "branch_created": false,
+  "preserved": "Existing worktrees, directories, caches, source files and durable audit artifacts.",
+  "total_reconciliation": "The initial PowerShell Measure-Object did not read dictionary keys and produced null. Total is now the exact sum of the ten verified per-file byte lengths."
+}

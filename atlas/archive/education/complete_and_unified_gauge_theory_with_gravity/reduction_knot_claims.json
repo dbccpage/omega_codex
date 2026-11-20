@@ -1,0 +1,5882 @@
+{
+  "schema": "atomic_review_claims.v2",
+  "complete": false,
+  "source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "page_range": [
+    96,
+    105
+  ],
+  "scope": "Provisional source-linked assessments on pp. 96-105; every substantive extracted fragment assigned, but several claims have explicit unverified imports or unread continuation. Atomic completeness and full formalization remain open.",
+  "claims": [
+    {
+      "id": "reduction_single_determinant",
+      "source_ranges": [
+        [
+          96,
+          3,
+          5
+        ]
+      ],
+      "statement": "Every mass-formula factor arises from the one spectral determinant.",
+      "premises": [
+        "Theorem 41 and Remark 29"
+      ],
+      "verdict": "unsupported_assembly",
+      "reason": "Listing multiplicity, helicity, torsion and an empirical scale does not derive their product from one operator.",
+      "repair_cost": "Exhibit a single specified operator and a term-by-term expansion with controlled remainder.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_003",
+        "page_096_line_004",
+        "page_096_line_005"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_003",
+          "pdf_page": 96,
+          "transcription_lf_line": 4575,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_004",
+          "pdf_page": 96,
+          "transcription_lf_line": 4576,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_005",
+          "pdf_page": 96,
+          "transcription_lf_line": 4577,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_gaussian_positivity",
+      "source_ranges": [
+        [
+          96,
+          6,
+          9
+        ]
+      ],
+      "statement": "The curl action is positive definite on all coexact one-forms.",
+      "premises": [
+        "Signed round-sphere curl"
+      ],
+      "verdict": "false_as_stated",
+      "reason": "Curl has negative as well as positive eigenvalues; the real Gaussian diverges along a negative mode.",
+      "repair_cost": "Specify a positive restriction, absolute operator or justified contour and assess the changed theory.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_006",
+        "page_096_line_007",
+        "page_096_line_008",
+        "page_096_line_009"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_006",
+          "pdf_page": 96,
+          "transcription_lf_line": 4578,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_007",
+          "pdf_page": 96,
+          "transcription_lf_line": 4579,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_008",
+          "pdf_page": 96,
+          "transcription_lf_line": 4580,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_009",
+          "pdf_page": 96,
+          "transcription_lf_line": 4581,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_gaussian_factor",
+      "source_ranges": [
+        [
+          96,
+          6,
+          18
+        ]
+      ],
+      "statement": "The displayed quadratic action has covariance B inverse.",
+      "premises": [
+        "Finite positive Gaussian"
+      ],
+      "verdict": "normalization_error",
+      "reason": "The displayed action lacks the one-half in the subsequently quoted identity; exp(-x^T B x) has covariance (2B) inverse.",
+      "repair_cost": "Fix the action or covariance and propagate all normalization changes.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_006",
+        "page_096_line_007",
+        "page_096_line_008",
+        "page_096_line_009",
+        "page_096_line_010",
+        "page_096_line_011",
+        "page_096_line_012",
+        "page_096_line_013",
+        "page_096_line_014",
+        "page_096_line_015",
+        "page_096_line_016",
+        "page_096_line_017",
+        "page_096_line_018"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_006",
+          "pdf_page": 96,
+          "transcription_lf_line": 4578,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_007",
+          "pdf_page": 96,
+          "transcription_lf_line": 4579,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_008",
+          "pdf_page": 96,
+          "transcription_lf_line": 4580,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_009",
+          "pdf_page": 96,
+          "transcription_lf_line": 4581,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_010",
+          "pdf_page": 96,
+          "transcription_lf_line": 4582,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_011",
+          "pdf_page": 96,
+          "transcription_lf_line": 4583,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_012",
+          "pdf_page": 96,
+          "transcription_lf_line": 4584,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_013",
+          "pdf_page": 96,
+          "transcription_lf_line": 4585,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_014",
+          "pdf_page": 96,
+          "transcription_lf_line": 4586,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_015",
+          "pdf_page": 96,
+          "transcription_lf_line": 4587,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_016",
+          "pdf_page": 96,
+          "transcription_lf_line": 4588,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_017",
+          "pdf_page": 96,
+          "transcription_lf_line": 4589,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_018",
+          "pdf_page": 96,
+          "transcription_lf_line": 4590,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_covariance_name",
+      "source_ranges": [
+        [
+          96,
+          9,
+          16
+        ]
+      ],
+      "statement": "B is both the Gaussian covariance and the operator whose inverse is the two-point function.",
+      "premises": [
+        "Gaussian terminology"
+      ],
+      "verdict": "inconsistent_identification",
+      "reason": "Covariance is the two-point operator; a quadratic precision is its inverse, subject to the factor convention.",
+      "repair_cost": "Use separate precision and covariance symbols.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_009",
+        "page_096_line_010",
+        "page_096_line_011",
+        "page_096_line_012",
+        "page_096_line_013",
+        "page_096_line_014",
+        "page_096_line_015",
+        "page_096_line_016"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_009",
+          "pdf_page": 96,
+          "transcription_lf_line": 4581,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_010",
+          "pdf_page": 96,
+          "transcription_lf_line": 4582,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_011",
+          "pdf_page": 96,
+          "transcription_lf_line": 4583,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_012",
+          "pdf_page": 96,
+          "transcription_lf_line": 4584,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_013",
+          "pdf_page": 96,
+          "transcription_lf_line": 4585,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_014",
+          "pdf_page": 96,
+          "transcription_lf_line": 4586,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_015",
+          "pdf_page": 96,
+          "transcription_lf_line": 4587,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_016",
+          "pdf_page": 96,
+          "transcription_lf_line": 4588,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_hilbert_gaussian",
+      "source_ranges": [
+        [
+          96,
+          17,
+          19
+        ]
+      ],
+      "statement": "Every positive self-adjoint operator yields the stated Hilbert-space Gaussian identity.",
+      "premises": [
+        "Finite Gaussian formula"
+      ],
+      "verdict": "missing_existence_hypotheses",
+      "reason": "A Hilbert-valued Gaussian covariance must be trace class; identity covariance in infinite dimension fails this requirement.",
+      "repair_cost": "Specify the measure, completion and covariance class; prove existence and support.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_017",
+        "page_096_line_018",
+        "page_096_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_017",
+          "pdf_page": 96,
+          "transcription_lf_line": 4589,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_018",
+          "pdf_page": 96,
+          "transcription_lf_line": 4590,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_019",
+          "pdf_page": 96,
+          "transcription_lf_line": 4591,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_curl_domain",
+      "source_ranges": [
+        [
+          96,
+          20,
+          26
+        ]
+      ],
+      "statement": "Twisted curl is elliptic and essentially self-adjoint as used here.",
+      "premises": [
+        "Theorem 30 and an unspecified winding twist"
+      ],
+      "verdict": "domain_not_fixed",
+      "reason": "Full one-form curl has a gradient kernel and is not elliptic; the constrained coexact realization and twist require a precise definition.",
+      "repair_cost": "Specify the restricted operator, domain, coefficient bundle and self-adjoint realization.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_020",
+        "page_096_line_024",
+        "page_096_line_025",
+        "page_096_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_020",
+          "pdf_page": 96,
+          "transcription_lf_line": 4592,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_024",
+          "pdf_page": 96,
+          "transcription_lf_line": 4594,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_025",
+          "pdf_page": 96,
+          "transcription_lf_line": 4595,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_026",
+          "pdf_page": 96,
+          "transcription_lf_line": 4596,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_compact_spectrum",
+      "source_ranges": [
+        [
+          96,
+          25,
+          27
+        ]
+      ],
+      "statement": "The properly realized compact elliptic operator has discrete spectrum and finite multiplicities.",
+      "premises": [
+        "A self-adjoint elliptic realization with compact resolvent"
+      ],
+      "verdict": "valid_conditional_import",
+      "reason": "This standard conclusion is conditional on the operator and domain that the preceding assertion has not supplied.",
+      "repair_cost": "Prove the analytic hypotheses for the chosen operator; retain the spectral theorem as an import.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_025",
+        "page_096_line_026",
+        "page_096_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_025",
+          "pdf_page": 96,
+          "transcription_lf_line": 4595,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_026",
+          "pdf_page": 96,
+          "transcription_lf_line": 4596,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_027",
+          "pdf_page": 96,
+          "transcription_lf_line": 4597,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_inverse_poles",
+      "source_ranges": [
+        [
+          96,
+          28,
+          29
+        ]
+      ],
+      "statement": "The fixed inverse B inverse has poles at the eigenvalues of B.",
+      "premises": [
+        "Spectral theorem"
+      ],
+      "verdict": "missing_spectral_parameter",
+      "reason": "Poles occur as a function of z in (B-zI) inverse; the fixed inverse is the value at zero.",
+      "repair_cost": "Introduce the resolvent parameter and distinguish it from its kernel at zero.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_028",
+        "page_096_line_029"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_028",
+          "pdf_page": 96,
+          "transcription_lf_line": 4598,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_029",
+          "pdf_page": 96,
+          "transcription_lf_line": 4599,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_global_angle",
+      "source_ranges": [
+        [
+          96,
+          30,
+          31
+        ]
+      ],
+      "statement": "The Hopf bundle supplies a canonical global fiber angle.",
+      "premises": [
+        "Nontrivial Hopf principal bundle"
+      ],
+      "verdict": "false_global_coordinate",
+      "reason": "A global fiber trivialization is unavailable; local angles transform on overlaps.",
+      "repair_cost": "Use associated character bundles or local trivializations with transition functions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_030",
+        "page_096_line_031"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_030",
+          "pdf_page": 96,
+          "transcription_lf_line": 4600,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_031",
+          "pdf_page": 96,
+          "transcription_lf_line": 4601,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_laplace_split",
+      "source_ranges": [
+        [
+          96,
+          31,
+          35
+        ]
+      ],
+      "statement": "Fiber Fourier decomposition gives a plain base Laplacian plus k squared.",
+      "premises": [
+        "Hopf metric and field type"
+      ],
+      "verdict": "missing_connection_terms",
+      "reason": "Nonzero weights give associated-bundle sections and a covariant horizontal operator; general forms need further curvature and degree terms.",
+      "repair_cost": "Derive the correct operator split for a fixed field, metric and connection.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_031",
+        "page_096_line_032",
+        "page_096_line_033",
+        "page_096_line_034",
+        "page_096_line_035"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_031",
+          "pdf_page": 96,
+          "transcription_lf_line": 4601,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_032",
+          "pdf_page": 96,
+          "transcription_lf_line": 4602,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_033",
+          "pdf_page": 96,
+          "transcription_lf_line": 4603,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_034",
+          "pdf_page": 96,
+          "transcription_lf_line": 4604,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_035",
+          "pdf_page": 96,
+          "transcription_lf_line": 4605,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_mass_definition",
+      "source_ranges": [
+        [
+          96,
+          36,
+          40
+        ]
+      ],
+      "statement": "Calling a Klein-Gordon coefficient mass removes every physical import.",
+      "premises": [
+        "A projected Lorentzian field equation"
+      ],
+      "verdict": "definition_not_derivation",
+      "reason": "The definition does not establish that equation, the Lorentzian metric or the physical observable map.",
+      "repair_cost": "State the additional geometric continuation and physical identification.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_036",
+        "page_096_line_037",
+        "page_096_line_038",
+        "page_096_line_039",
+        "page_096_line_040"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_036",
+          "pdf_page": 96,
+          "transcription_lf_line": 4606,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_037",
+          "pdf_page": 96,
+          "transcription_lf_line": 4607,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_038",
+          "pdf_page": 96,
+          "transcription_lf_line": 4608,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_039",
+          "pdf_page": 96,
+          "transcription_lf_line": 4609,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_040",
+          "pdf_page": 96,
+          "transcription_lf_line": 4610,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_signature",
+      "source_ranges": [
+        [
+          96,
+          41,
+          43
+        ]
+      ],
+      "statement": "A Riemannian manifold admits the stated Riemannian submersion onto a Lorentzian base.",
+      "premises": [
+        "Metric-preserving surjective horizontal differential"
+      ],
+      "verdict": "impossible_premise",
+      "reason": "A negative base direction would lift to a negative direction for a nonnegative total metric.",
+      "repair_cost": "Replace the incompatible premise; any Euclidean-to-Lorentzian continuation is a separate construction.",
+      "formal_status": "GaugeSpectralReductionObstructions.no_surjective_nonnegative_pullback and no_lorentz_plane_quotient; tangent-to-manifold bridge written only",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_041",
+        "page_096_line_042",
+        "page_096_line_043"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_041",
+          "pdf_page": 96,
+          "transcription_lf_line": 4611,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_042",
+          "pdf_page": 96,
+          "transcription_lf_line": 4612,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_043",
+          "pdf_page": 96,
+          "transcription_lf_line": 4613,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_mass_all_modes",
+      "source_ranges": [
+        [
+          96,
+          43,
+          50
+        ]
+      ],
+      "statement": "Every projected eigenmode obeys the claimed base equation with its ambient eigenvalue as mass squared.",
+      "premises": [
+        "Lemma 2 and fiber decomposition"
+      ],
+      "verdict": "unsupported_reduction",
+      "reason": "The statement does not specify an associated field or connection, and its proof switches to zero fiber mode.",
+      "repair_cost": "Derive each fiber sector separately with an explicit metric and physical mass convention.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_043",
+        "page_096_line_044",
+        "page_096_line_045",
+        "page_096_line_046",
+        "page_096_line_047",
+        "page_096_line_048",
+        "page_096_line_049",
+        "page_096_line_050"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_043",
+          "pdf_page": 96,
+          "transcription_lf_line": 4613,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_044",
+          "pdf_page": 96,
+          "transcription_lf_line": 4614,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_045",
+          "pdf_page": 96,
+          "transcription_lf_line": 4615,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_046",
+          "pdf_page": 96,
+          "transcription_lf_line": 4616,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_047",
+          "pdf_page": 96,
+          "transcription_lf_line": 4617,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_048",
+          "pdf_page": 96,
+          "transcription_lf_line": 4618,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_049",
+          "pdf_page": 96,
+          "transcription_lf_line": 4619,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_050",
+          "pdf_page": 96,
+          "transcription_lf_line": 4620,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_submersion_split",
+      "source_ranges": [
+        [
+          96,
+          51,
+          52
+        ],
+        [
+          97,
+          3,
+          3
+        ]
+      ],
+      "statement": "Totally geodesic fibers justify the simple operator split used in Lemma 2.",
+      "premises": [
+        "A Riemannian submersion and a Laplace-de Rham field"
+      ],
+      "verdict": "overgeneralized_import",
+      "reason": "Even the scalar horizontal operator must be interpreted correctly; an all-form identity needs bundle and curvature data.",
+      "repair_cost": "Specify form degree and prove the applicable submersion formula.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_096_line_051",
+        "page_096_line_052",
+        "page_097_line_003"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_096_line_051",
+          "pdf_page": 96,
+          "transcription_lf_line": 4621,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_096_line_052",
+          "pdf_page": 96,
+          "transcription_lf_line": 4622,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_003",
+          "pdf_page": 97,
+          "transcription_lf_line": 4628,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_eigenvalue_sign",
+      "source_ranges": [
+        [
+          97,
+          3,
+          3
+        ]
+      ],
+      "statement": "A positive Laplace eigenvalue yields the printed plus-sign zero-mode equation.",
+      "premises": [
+        "Delta Phi=lambda Phi and zero fiber Laplacian"
+      ],
+      "verdict": "algebraic_sign_error",
+      "reason": "The equations yield (Delta_base-lambda)phi=0; a positive nonzero eigenvector cannot also satisfy the displayed plus equation.",
+      "repair_cost": "Correct the sign before specifying any continuation.",
+      "formal_status": "GaugeSpectralReductionObstructions.positive_eigenvector_not_plus_zero; Laplacian specialization written",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_003"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_003",
+          "pdf_page": 97,
+          "transcription_lf_line": 4628,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_wick_rotation",
+      "source_ranges": [
+        [
+          97,
+          4,
+          5
+        ]
+      ],
+      "statement": "Wick rotation yields the Lorentzian wave equation without new assumptions.",
+      "premises": [
+        "Euclidean solution and analytic continuation"
+      ],
+      "verdict": "missing_construction",
+      "reason": "No analytic continuation, real Lorentzian slice or sign convention is supplied.",
+      "repair_cost": "Construct and justify the continuation; check its domain and equation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_004",
+        "page_097_line_005"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_004",
+          "pdf_page": 97,
+          "transcription_lf_line": 4629,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_005",
+          "pdf_page": 97,
+          "transcription_lf_line": 4630,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_partition_determinant",
+      "source_ranges": [
+        [
+          97,
+          6,
+          12
+        ]
+      ],
+      "statement": "The field partition function equals the inverse square root of the regularized determinant.",
+      "premises": [
+        "A positive Gaussian and a regularized measure"
+      ],
+      "verdict": "valid_finite_pattern_unproved_field_integral",
+      "reason": "The finite pattern is valid with conventions, but the signed action, infinite measure and regularization are unresolved.",
+      "repair_cost": "Define the positive theory and its regulated measure; prove the limiting identity.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_006",
+        "page_097_line_007",
+        "page_097_line_008",
+        "page_097_line_009",
+        "page_097_line_010",
+        "page_097_line_011",
+        "page_097_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_006",
+          "pdf_page": 97,
+          "transcription_lf_line": 4631,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_007",
+          "pdf_page": 97,
+          "transcription_lf_line": 4632,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_008",
+          "pdf_page": 97,
+          "transcription_lf_line": 4633,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_009",
+          "pdf_page": 97,
+          "transcription_lf_line": 4634,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_010",
+          "pdf_page": 97,
+          "transcription_lf_line": 4635,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_011",
+          "pdf_page": 97,
+          "transcription_lf_line": 4636,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_012",
+          "pdf_page": 97,
+          "transcription_lf_line": 4637,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_absolute_zeta",
+      "source_ranges": [
+        [
+          97,
+          13,
+          17
+        ]
+      ],
+      "statement": "The absolute-eigenvalue zeta supplies the determinant of the original signed curl.",
+      "premises": [
+        "Zeta sum of absolute eigenvalues"
+      ],
+      "verdict": "phase_information_lost",
+      "reason": "The sum defines spectral data of absolute curl, not its signed determinant phase or the original action.",
+      "repair_cost": "Distinguish absolute determinant, spectral cut and eta phase where applicable.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_013",
+        "page_097_line_014",
+        "page_097_line_015",
+        "page_097_line_016",
+        "page_097_line_017"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_013",
+          "pdf_page": 97,
+          "transcription_lf_line": 4638,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_014",
+          "pdf_page": 97,
+          "transcription_lf_line": 4639,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_015",
+          "pdf_page": 97,
+          "transcription_lf_line": 4640,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_016",
+          "pdf_page": 97,
+          "transcription_lf_line": 4641,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_017",
+          "pdf_page": 97,
+          "transcription_lf_line": 4642,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_seeley",
+      "source_ranges": [
+        [
+          97,
+          16,
+          17
+        ]
+      ],
+      "statement": "The chosen zeta extends meromorphically and is regular at zero.",
+      "premises": [
+        "Seeley-type elliptic calculus"
+      ],
+      "verdict": "analytic_hypotheses_unverified",
+      "reason": "The cited theorem requires a specified elliptic realization or appropriate absolute operator; this instance has not been established.",
+      "repair_cost": "Check the theorem hypotheses for the actual constrained twisted operator.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_016",
+        "page_097_line_017"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_016",
+          "pdf_page": 97,
+          "transcription_lf_line": 4641,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_017",
+          "pdf_page": 97,
+          "transcription_lf_line": 4642,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_lens_sector",
+      "source_ranges": [
+        [
+          97,
+          18,
+          20
+        ]
+      ],
+      "statement": "The lens quotient by Z_n is the same as a single fiber-winding sector.",
+      "premises": [
+        "Sector Determinant Lemma"
+      ],
+      "verdict": "different_restrictions",
+      "reason": "Quotient invariance selects congruence classes of weights; a fixed continuous-circle weight selects one character.",
+      "repair_cost": "Exhibit the exact representation projector and determinant relation instead of equating them.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_018",
+        "page_097_line_019",
+        "page_097_line_020"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_018",
+          "pdf_page": 97,
+          "transcription_lf_line": 4643,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_019",
+          "pdf_page": 97,
+          "transcription_lf_line": 4644,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_020",
+          "pdf_page": 97,
+          "transcription_lf_line": 4645,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_asymptotic",
+      "source_ranges": [
+        [
+          97,
+          21,
+          23
+        ]
+      ],
+      "statement": "The cited results establish this individual determinant asymptotic and its quadratic coefficient.",
+      "premises": [
+        "Nash-OConnor and Cheeger-Mueller"
+      ],
+      "verdict": "operator_comparison_pending",
+      "reason": "The primary paper studies Laplacian determinants and torsion; the required curl-sector comparison and exact asymptotic are unaudited.",
+      "repair_cost": "Read and match the specific formulas, metrics, coefficient systems and remainders.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_021",
+        "page_097_line_022",
+        "page_097_line_023"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_021",
+          "pdf_page": 97,
+          "transcription_lf_line": 4646,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_022",
+          "pdf_page": 97,
+          "transcription_lf_line": 4647,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_023",
+          "pdf_page": 97,
+          "transcription_lf_line": 4648,
+          "transcription_column": 1
+        }
+      ],
+      "continuation_review_file": "torus_determinant_pending_review.md",
+      "continuation_status": "The proof switches from fixed weight to all divisible weights; the preprint citation mismatch is established, but the published version and erratum remain unverified."
+    },
+    {
+      "id": "reduction_exponent_sign",
+      "source_ranges": [
+        [
+          97,
+          21,
+          26
+        ]
+      ],
+      "statement": "The inverse-square-root partition determinant gives the printed negative quadratic mass suppression.",
+      "premises": [
+        "Printed log determinant and Z=det^(-1/2)"
+      ],
+      "verdict": "algebraic_sign_and_factor_error",
+      "reason": "Multiplying L-c*n^2 by -1/2 produces -L/2+c*n^2/2, not the claimed negative quadratic term.",
+      "repair_cost": "Correct the determinant-to-observable map and recompute the exponent.",
+      "formal_status": "GaugeSpectralReductionObstructions.inverse_sqrt_determinant_exponent and inverse_sqrt_exponent_not_claimed_suppression",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_021",
+        "page_097_line_022",
+        "page_097_line_023",
+        "page_097_line_024",
+        "page_097_line_025",
+        "page_097_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_021",
+          "pdf_page": 97,
+          "transcription_lf_line": 4646,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_022",
+          "pdf_page": 97,
+          "transcription_lf_line": 4647,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_023",
+          "pdf_page": 97,
+          "transcription_lf_line": 4648,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_024",
+          "pdf_page": 97,
+          "transcription_lf_line": 4649,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_025",
+          "pdf_page": 97,
+          "transcription_lf_line": 4650,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_026",
+          "pdf_page": 97,
+          "transcription_lf_line": 4651,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_small_levels",
+      "source_ranges": [
+        [
+          97,
+          21,
+          26
+        ]
+      ],
+      "statement": "The large-level asymptotic gives exact masses at the first three levels.",
+      "premises": [
+        "Uncontrolled O(1) remainder"
+      ],
+      "verdict": "insufficient_error_control",
+      "reason": "A bounded asymptotic remainder is not zero or known at small n.",
+      "repair_cost": "Compute the full low-level determinants or bound their errors.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_021",
+        "page_097_line_022",
+        "page_097_line_023",
+        "page_097_line_024",
+        "page_097_line_025",
+        "page_097_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_021",
+          "pdf_page": 97,
+          "transcription_lf_line": 4646,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_022",
+          "pdf_page": 97,
+          "transcription_lf_line": 4647,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_023",
+          "pdf_page": 97,
+          "transcription_lf_line": 4648,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_024",
+          "pdf_page": 97,
+          "transcription_lf_line": 4649,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_025",
+          "pdf_page": 97,
+          "transcription_lf_line": 4650,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_026",
+          "pdf_page": 97,
+          "transcription_lf_line": 4651,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_factor_provenance",
+      "source_ranges": [
+        [
+          97,
+          23,
+          26
+        ]
+      ],
+      "statement": "Multiplicity, helicity and knot correction assemble into the stated mass.",
+      "premises": [
+        "Peter-Weyl, Hopf self-linking and APS"
+      ],
+      "verdict": "missing_bridge",
+      "reason": "Each factor needs a matching operator and observable; naming three imports does not prove their product.",
+      "repair_cost": "Derive the factors from the same specified calculation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_023",
+        "page_097_line_024",
+        "page_097_line_025",
+        "page_097_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_023",
+          "pdf_page": 97,
+          "transcription_lf_line": 4648,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_024",
+          "pdf_page": 97,
+          "transcription_lf_line": 4649,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_025",
+          "pdf_page": 97,
+          "transcription_lf_line": 4650,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_026",
+          "pdf_page": 97,
+          "transcription_lf_line": 4651,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_gaussian_mass_scale",
+      "source_ranges": [
+        [
+          97,
+          26,
+          35
+        ]
+      ],
+      "statement": "The elementary Gaussian normalization fixes the physical mass prefactor.",
+      "premises": [
+        "Integral of exp(-x^2/2)"
+      ],
+      "verdict": "normalization_not_mass",
+      "reason": "The integral is correct, but an overall measure normalization cancels in normalized correlators.",
+      "repair_cost": "Supply the physical quantity whose pole or eigenvalue carries this prefactor.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_026",
+        "page_097_line_027",
+        "page_097_line_028",
+        "page_097_line_029",
+        "page_097_line_030",
+        "page_097_line_031",
+        "page_097_line_032",
+        "page_097_line_033",
+        "page_097_line_034",
+        "page_097_line_035"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_026",
+          "pdf_page": 97,
+          "transcription_lf_line": 4651,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_027",
+          "pdf_page": 97,
+          "transcription_lf_line": 4652,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_028",
+          "pdf_page": 97,
+          "transcription_lf_line": 4653,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_029",
+          "pdf_page": 97,
+          "transcription_lf_line": 4654,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_030",
+          "pdf_page": 97,
+          "transcription_lf_line": 4655,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_031",
+          "pdf_page": 97,
+          "transcription_lf_line": 4656,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_032",
+          "pdf_page": 97,
+          "transcription_lf_line": 4657,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_033",
+          "pdf_page": 97,
+          "transcription_lf_line": 4658,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_034",
+          "pdf_page": 97,
+          "transcription_lf_line": 4659,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_035",
+          "pdf_page": 97,
+          "transcription_lf_line": 4660,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_fermi_scale",
+      "source_ranges": [
+        [
+          97,
+          29,
+          32
+        ]
+      ],
+      "statement": "The Fermi constant fixes the unit scale and the remaining coupling/framing powers.",
+      "premises": [
+        "Axiom 1 and framing convention"
+      ],
+      "verdict": "empirical_import_plus_unproved_factors",
+      "reason": "The Fermi constant is supplied empirical data; it alone does not determine coupling powers or framing normalization.",
+      "repair_cost": "Separate the empirical scale from independently derived dimensionless factors.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_029",
+        "page_097_line_030",
+        "page_097_line_031",
+        "page_097_line_032"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_029",
+          "pdf_page": 97,
+          "transcription_lf_line": 4654,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_030",
+          "pdf_page": 97,
+          "transcription_lf_line": 4655,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_031",
+          "pdf_page": 97,
+          "transcription_lf_line": 4656,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_032",
+          "pdf_page": 97,
+          "transcription_lf_line": 4657,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_shell_overview",
+      "source_ranges": [
+        [
+          97,
+          36,
+          38
+        ]
+      ],
+      "statement": "The shells intrinsically host the listed distinct particle classes.",
+      "premises": [
+        "Nested Hopf homogeneous geometry"
+      ],
+      "verdict": "physical_assignment_unproved",
+      "reason": "Homogeneous descriptions alone do not specify quantum numbers, dynamics or an observable map.",
+      "repair_cost": "Derive representations and interactions of the actual reduced fields.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_036",
+        "page_097_line_037",
+        "page_097_line_038"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_036",
+          "pdf_page": 97,
+          "transcription_lf_line": 4661,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_037",
+          "pdf_page": 97,
+          "transcription_lf_line": 4662,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_038",
+          "pdf_page": 97,
+          "transcription_lf_line": 4663,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_shell_s1",
+      "source_ranges": [
+        [
+          97,
+          40,
+          41
+        ]
+      ],
+      "statement": "The S1 connection and torsion give photon and figure-eight graviton modes.",
+      "premises": [
+        "Shell table"
+      ],
+      "verdict": "undefined_knot_and_particle_map",
+      "reason": "S1 alone provides no ambient three-dimensional figure-eight knot interpretation or spin-2 reduction.",
+      "repair_cost": "Define the embedding, field, spin and physical observable.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_040",
+        "page_097_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_040",
+          "pdf_page": 97,
+          "transcription_lf_line": 4665,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_041",
+          "pdf_page": 97,
+          "transcription_lf_line": 4666,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_shell_s3",
+      "source_ranges": [
+        [
+          97,
+          42,
+          42
+        ]
+      ],
+      "statement": "S3 coexact knots supply leptons and W, Z and H.",
+      "premises": [
+        "SU(2) shell"
+      ],
+      "verdict": "assignment_unproved",
+      "reason": "A coexact one-form spectrum does not by itself supply fermion spin, gauge charges and scalar/boson content.",
+      "repair_cost": "Construct the corresponding fields and their transformation laws.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_042"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_042",
+          "pdf_page": 97,
+          "transcription_lf_line": 4667,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_shell_s5",
+      "source_ranges": [
+        [
+          97,
+          43,
+          43
+        ]
+      ],
+      "statement": "Coexact two-forms on S5 force color-triplet quarks and masses.",
+      "premises": [
+        "SU(3)/SU(2) shell"
+      ],
+      "verdict": "assignment_unproved",
+      "reason": "The field representation and mass reduction are missing; coexact degree alone does not select the asserted particles.",
+      "repair_cost": "Specify the bundle representation, dynamics and mass map.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_043"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_043",
+          "pdf_page": 97,
+          "transcription_lf_line": 4668,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_shell_s7",
+      "source_ranges": [
+        [
+          97,
+          44,
+          44
+        ]
+      ],
+      "statement": "The coexact S7 shell has a zero eigenvalue yielding massless confined gluons.",
+      "premises": [
+        "Unperturbed coexact middle-form curl"
+      ],
+      "verdict": "zero_mode_conflict",
+      "reason": "Harmonic middle cohomology on S7 vanishes; curl squared equals the positive Hodge operator on the coexact domain. Confinement is separate.",
+      "repair_cost": "Define a different operator/sector if intended and prove both masslessness and confinement.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_044"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_044",
+          "pdf_page": 97,
+          "transcription_lf_line": 4669,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_shell_s9",
+      "source_ranges": [
+        [
+          97,
+          45,
+          45
+        ]
+      ],
+      "statement": "S9 gives neutrino masses and PMNS mixing from CP4 cohomology.",
+      "premises": [
+        "SU(5)/SU(4) shell"
+      ],
+      "verdict": "missing_observable_map",
+      "reason": "A cohomology group alone does not supply a normalized mixing matrix or mass suppression.",
+      "repair_cost": "Specify flavor states, couplings and the map to measured mixing.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_045"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_045",
+          "pdf_page": 97,
+          "transcription_lf_line": 4670,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_exhaustion",
+      "source_ranges": [
+        [
+          97,
+          47,
+          48
+        ]
+      ],
+      "statement": "The five shells exhaust all Standard Model particle content.",
+      "premises": [
+        "Shell table"
+      ],
+      "verdict": "unproved_exhaustiveness",
+      "reason": "No classification theorem rules out further modes or identifies all observed states.",
+      "repair_cost": "Classify all admissible fields and representations, with exclusion arguments.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_047",
+        "page_097_line_048"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_047",
+          "pdf_page": 97,
+          "transcription_lf_line": 4672,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_048",
+          "pdf_page": 97,
+          "transcription_lf_line": 4673,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_forced_shells",
+      "source_ranges": [
+        [
+          97,
+          49,
+          51
+        ],
+        [
+          98,
+          13,
+          17
+        ]
+      ],
+      "statement": "Hodge theory uniquely forces the particle-to-shell assignment without fitting.",
+      "premises": [
+        "Corollary 14"
+      ],
+      "verdict": "unsupported_uniqueness",
+      "reason": "The exclusions assume unproved representation, mass-pairing and degeneracy conclusions.",
+      "repair_cost": "Prove the classification and mass estimates without using desired particle identities.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_097_line_049",
+        "page_097_line_050",
+        "page_097_line_051",
+        "page_098_line_013",
+        "page_098_line_014",
+        "page_098_line_015",
+        "page_098_line_016",
+        "page_098_line_017"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_097_line_049",
+          "pdf_page": 97,
+          "transcription_lf_line": 4674,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_050",
+          "pdf_page": 97,
+          "transcription_lf_line": 4675,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_097_line_051",
+          "pdf_page": 97,
+          "transcription_lf_line": 4676,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_013",
+          "pdf_page": 98,
+          "transcription_lf_line": 4692,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_014",
+          "pdf_page": 98,
+          "transcription_lf_line": 4693,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_015",
+          "pdf_page": 98,
+          "transcription_lf_line": 4694,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_016",
+          "pdf_page": 98,
+          "transcription_lf_line": 4695,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_017",
+          "pdf_page": 98,
+          "transcription_lf_line": 4696,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_hodge_s3",
+      "source_ranges": [
+        [
+          98,
+          3,
+          3
+        ]
+      ],
+      "statement": "The Hodge isomorphism yields only coexact one-forms and one sector per winding.",
+      "premises": [
+        "Star: two-forms to one-forms"
+      ],
+      "verdict": "false_restriction",
+      "reason": "Star is an isomorphism on all forms; it does not place all outputs in the coexact subspace or select one irreducible.",
+      "repair_cost": "Specify the constrained domain and analyze weight multiplicities.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_003"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_003",
+          "pdf_page": 98,
+          "transcription_lf_line": 4682,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_spin_cover",
+      "source_ranges": [
+        [
+          98,
+          4,
+          5
+        ]
+      ],
+      "statement": "SO(4) reduces to the spinor double cover SU(2), yielding a lepton per generation.",
+      "premises": [
+        "Theorem 13"
+      ],
+      "verdict": "wrong_cover_and_physical_inference",
+      "reason": "Spin(4) is SU(2) times SU(2); a single chosen action does not identify spinors with these modes.",
+      "repair_cost": "Specify the correct cover and an actual spinor representation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_004",
+        "page_098_line_005"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_004",
+          "pdf_page": 98,
+          "transcription_lf_line": 4683,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_005",
+          "pdf_page": 98,
+          "transcription_lf_line": 4684,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_hodge_s5",
+      "source_ranges": [
+        [
+          98,
+          6,
+          8
+        ]
+      ],
+      "statement": "Two-form degree forces exactly the two printed complex types and up/down particles.",
+      "premises": [
+        "U(1) action on odd-dimensional S5"
+      ],
+      "verdict": "undefined_split_and_overclaim",
+      "reason": "A full complex tangent decomposition is unavailable as stated; horizontal CR choices and omitted types/components matter.",
+      "repair_cost": "Define the complex/horizontal data and compute the entire representation before interpreting particles.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_006",
+        "page_098_line_007",
+        "page_098_line_008"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_006",
+          "pdf_page": 98,
+          "transcription_lf_line": 4685,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_007",
+          "pdf_page": 98,
+          "transcription_lf_line": 4686,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_008",
+          "pdf_page": 98,
+          "transcription_lf_line": 4687,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_color_octet",
+      "source_ranges": [
+        [
+          98,
+          9,
+          10
+        ]
+      ],
+      "statement": "The quotient and quaternionic Hopf maps force gluon octets.",
+      "premises": [
+        "SU(4)/SU(3) geometry"
+      ],
+      "verdict": "representation_map_missing",
+      "reason": "The quotient itself has not been equipped with the claimed gauge field and adjoint representation.",
+      "repair_cost": "Construct the connection and its representation; distinguish quotient dimension from gauge content.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_009",
+        "page_098_line_010"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_009",
+          "pdf_page": 98,
+          "transcription_lf_line": 4688,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_010",
+          "pdf_page": 98,
+          "transcription_lf_line": 4689,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_neutrino_projection",
+      "source_ranges": [
+        [
+          98,
+          11,
+          12
+        ]
+      ],
+      "statement": "The S9 Laplacian and SU(5) action project precisely color-singlet neutrinos.",
+      "premises": [
+        "Changed Laplacian operator"
+      ],
+      "verdict": "operator_change_and_assignment",
+      "reason": "SU(5) is a chosen subgroup of the round isometries; singlet selection and neutrino identification are not proved.",
+      "repair_cost": "Track the operator change and derive the selected representation and physical labels.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_011",
+        "page_098_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_011",
+          "pdf_page": 98,
+          "transcription_lf_line": 4690,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_012",
+          "pdf_page": 98,
+          "transcription_lf_line": 4691,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_historical_motivation",
+      "source_ranges": [
+        [
+          98,
+          18,
+          22
+        ]
+      ],
+      "statement": "Earlier knot and field-theory work motivates a knot observable.",
+      "premises": [
+        "Historical literature"
+      ],
+      "verdict": "motivation_only",
+      "reason": "The cited connection is not a proof of this manuscript-specific construction.",
+      "repair_cost": "Keep motivation distinct from the later operator and observable theorem.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_018",
+        "page_098_line_019",
+        "page_098_line_020",
+        "page_098_line_021",
+        "page_098_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_018",
+          "pdf_page": 98,
+          "transcription_lf_line": 4697,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_019",
+          "pdf_page": 98,
+          "transcription_lf_line": 4698,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_020",
+          "pdf_page": 98,
+          "transcription_lf_line": 4699,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_021",
+          "pdf_page": 98,
+          "transcription_lf_line": 4700,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_022",
+          "pdf_page": 98,
+          "transcription_lf_line": 4701,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_all_orbits",
+      "source_ranges": [
+        [
+          98,
+          23,
+          29
+        ]
+      ],
+      "statement": "Every higher-shell flow line has its topology detected and forced by projection to S3.",
+      "premises": [
+        "Later restriction and knot claims"
+      ],
+      "verdict": "unsupported_universal_claim",
+      "reason": "Projection may be undefined or nonembedded, and higher-dimensional complement topology differs.",
+      "repair_cost": "Add domain and embedding hypotheses; weaken the invariant claim and prove the remaining projection theorem.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_023",
+        "page_098_line_024",
+        "page_098_line_025",
+        "page_098_line_026",
+        "page_098_line_027",
+        "page_098_line_028",
+        "page_098_line_029"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_023",
+          "pdf_page": 98,
+          "transcription_lf_line": 4702,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_024",
+          "pdf_page": 98,
+          "transcription_lf_line": 4703,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_025",
+          "pdf_page": 98,
+          "transcription_lf_line": 4704,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_026",
+          "pdf_page": 98,
+          "transcription_lf_line": 4705,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_027",
+          "pdf_page": 98,
+          "transcription_lf_line": 4706,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_028",
+          "pdf_page": 98,
+          "transcription_lf_line": 4707,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_029",
+          "pdf_page": 98,
+          "transcription_lf_line": 4708,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_s3_geometry",
+      "source_ranges": [
+        [
+          98,
+          30,
+          35
+        ],
+        [
+          98,
+          38,
+          43
+        ],
+        [
+          99,
+          3,
+          4
+        ]
+      ],
+      "statement": "The preimage of a linearly embedded CP1 is a round totally geodesic S3 with the standard Hopf map.",
+      "premises": [
+        "Unit sphere and a complex two-dimensional subspace"
+      ],
+      "verdict": "valid_geometric_core_with_parameterization_fix",
+      "reason": "The intersection argument is valid; identifying it with j(S3) requires j to be isometric. It is not an actual Hopf fiber.",
+      "repair_cost": "Choose an isometric inclusion and call this a restricted Hopf subbundle; distinguish S1 fibers.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_030",
+        "page_098_line_031",
+        "page_098_line_032",
+        "page_098_line_033",
+        "page_098_line_034",
+        "page_098_line_035",
+        "page_098_line_038",
+        "page_098_line_039",
+        "page_098_line_040",
+        "page_098_line_041",
+        "page_098_line_042",
+        "page_098_line_043",
+        "page_099_line_003",
+        "page_099_line_004"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_030",
+          "pdf_page": 98,
+          "transcription_lf_line": 4709,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_031",
+          "pdf_page": 98,
+          "transcription_lf_line": 4710,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_032",
+          "pdf_page": 98,
+          "transcription_lf_line": 4711,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_033",
+          "pdf_page": 98,
+          "transcription_lf_line": 4712,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_034",
+          "pdf_page": 98,
+          "transcription_lf_line": 4713,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_035",
+          "pdf_page": 98,
+          "transcription_lf_line": 4714,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_038",
+          "pdf_page": 98,
+          "transcription_lf_line": 4717,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_039",
+          "pdf_page": 98,
+          "transcription_lf_line": 4718,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_040",
+          "pdf_page": 98,
+          "transcription_lf_line": 4719,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_041",
+          "pdf_page": 98,
+          "transcription_lf_line": 4720,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_042",
+          "pdf_page": 98,
+          "transcription_lf_line": 4721,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_043",
+          "pdf_page": 98,
+          "transcription_lf_line": 4722,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_003",
+          "pdf_page": 99,
+          "transcription_lf_line": 4728,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_004",
+          "pdf_page": 99,
+          "transcription_lf_line": 4729,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_embedding_transitivity",
+      "source_ranges": [
+        [
+          98,
+          36,
+          37
+        ],
+        [
+          99,
+          5,
+          6
+        ]
+      ],
+      "statement": "SU(n) is transitive on all the stated linear embeddings.",
+      "premises": [
+        "Grassmannian transitivity"
+      ],
+      "verdict": "valid_for_images_not_all_parameterizations",
+      "reason": "Transitivity holds for subspace images; arbitrary parametrizations include nonunitary rescalings.",
+      "repair_cost": "State transitivity on images or isometric framed embeddings with appropriate group action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_098_line_036",
+        "page_098_line_037",
+        "page_099_line_005",
+        "page_099_line_006"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_098_line_036",
+          "pdf_page": 98,
+          "transcription_lf_line": 4715,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_098_line_037",
+          "pdf_page": 98,
+          "transcription_lf_line": 4716,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_005",
+          "pdf_page": 99,
+          "transcription_lf_line": 4730,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_006",
+          "pdf_page": 99,
+          "transcription_lf_line": 4731,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_tangent_split",
+      "source_ranges": [
+        [
+          99,
+          7,
+          19
+        ]
+      ],
+      "statement": "The tangent/normal split is orthogonal, equivariant and has normal rank 2(n-2).",
+      "premises": [
+        "Standard block SU(2) inclusion"
+      ],
+      "verdict": "valid_geometric_core",
+      "reason": "The orthogonal complex complement is tangent along S3 and fixed by the block action; the claimed rank follows.",
+      "repair_cost": "Specify the block action rather than an ambiguous isotropy representation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_099_line_007",
+        "page_099_line_008",
+        "page_099_line_009",
+        "page_099_line_010",
+        "page_099_line_011",
+        "page_099_line_012",
+        "page_099_line_013",
+        "page_099_line_014",
+        "page_099_line_015",
+        "page_099_line_016",
+        "page_099_line_017",
+        "page_099_line_018",
+        "page_099_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_099_line_007",
+          "pdf_page": 99,
+          "transcription_lf_line": 4732,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_008",
+          "pdf_page": 99,
+          "transcription_lf_line": 4733,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_009",
+          "pdf_page": 99,
+          "transcription_lf_line": 4734,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_010",
+          "pdf_page": 99,
+          "transcription_lf_line": 4735,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_011",
+          "pdf_page": 99,
+          "transcription_lf_line": 4736,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_012",
+          "pdf_page": 99,
+          "transcription_lf_line": 4737,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_013",
+          "pdf_page": 99,
+          "transcription_lf_line": 4738,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_014",
+          "pdf_page": 99,
+          "transcription_lf_line": 4739,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_015",
+          "pdf_page": 99,
+          "transcription_lf_line": 4740,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_016",
+          "pdf_page": 99,
+          "transcription_lf_line": 4741,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_017",
+          "pdf_page": 99,
+          "transcription_lf_line": 4742,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_018",
+          "pdf_page": 99,
+          "transcription_lf_line": 4743,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_019",
+          "pdf_page": 99,
+          "transcription_lf_line": 4744,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_form_split",
+      "source_ranges": [
+        [
+          99,
+          20,
+          22
+        ]
+      ],
+      "statement": "Restricted one-form sections split into tangential and conormal components.",
+      "premises": [
+        "Metric tangent/normal splitting"
+      ],
+      "verdict": "valid_conditional",
+      "reason": "This is the induced dual splitting; ordinary pullback keeps only the tangential part.",
+      "repair_cost": "Distinguish restriction as a section from pullback as a form.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_099_line_020",
+        "page_099_line_021",
+        "page_099_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_099_line_020",
+          "pdf_page": 99,
+          "transcription_lf_line": 4745,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_021",
+          "pdf_page": 99,
+          "transcription_lf_line": 4746,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_022",
+          "pdf_page": 99,
+          "transcription_lf_line": 4747,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_restriction_warning",
+      "source_ranges": [
+        [
+          99,
+          8,
+          9
+        ],
+        [
+          99,
+          23,
+          25
+        ]
+      ],
+      "statement": "Tangential restriction need not preserve a Beltrami equation.",
+      "premises": [
+        "Hodge star depends on ambient dimension and metric"
+      ],
+      "verdict": "valid_warning_invalid_demonstration",
+      "reason": "The general warning is sound but the ensuing higher-dimensional one-form equation is ill-typed.",
+      "repair_cost": "Give a correctly typed operator and an explicit restriction failure.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_099_line_008",
+        "page_099_line_009",
+        "page_099_line_023",
+        "page_099_line_024",
+        "page_099_line_025"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_099_line_008",
+          "pdf_page": 99,
+          "transcription_lf_line": 4733,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_009",
+          "pdf_page": 99,
+          "transcription_lf_line": 4734,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_023",
+          "pdf_page": 99,
+          "transcription_lf_line": 4748,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_024",
+          "pdf_page": 99,
+          "transcription_lf_line": 4749,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_025",
+          "pdf_page": 99,
+          "transcription_lf_line": 4750,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_beltrami_degree",
+      "source_ranges": [
+        [
+          99,
+          26,
+          32
+        ]
+      ],
+      "statement": "The equation dA=mu star A is a one-form Beltrami equation on S^(2n-1).",
+      "premises": [
+        "A is a one-form"
+      ],
+      "verdict": "degree_mismatch",
+      "reason": "The sides have degrees 2 and 2n-2, agreeing only for n=2.",
+      "repair_cost": "Use middle-degree curl with its appropriate reality factor or define a different operator.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_099_line_026",
+        "page_099_line_027",
+        "page_099_line_028",
+        "page_099_line_029",
+        "page_099_line_030",
+        "page_099_line_031",
+        "page_099_line_032"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_099_line_026",
+          "pdf_page": 99,
+          "transcription_lf_line": 4751,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_027",
+          "pdf_page": 99,
+          "transcription_lf_line": 4752,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_028",
+          "pdf_page": 99,
+          "transcription_lf_line": 4753,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_029",
+          "pdf_page": 99,
+          "transcription_lf_line": 4754,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_030",
+          "pdf_page": 99,
+          "transcription_lf_line": 4755,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_031",
+          "pdf_page": 99,
+          "transcription_lf_line": 4756,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_032",
+          "pdf_page": 99,
+          "transcription_lf_line": 4757,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_normal_contractions",
+      "source_ranges": [
+        [
+          99,
+          27,
+          32
+        ]
+      ],
+      "statement": "Contracting 2n-5 normal directions gives the S3 dual of a one-form.",
+      "premises": [
+        "A (2n-2)-form"
+      ],
+      "verdict": "degree_count_error",
+      "reason": "That contraction leaves degree 3; the desired S3 dual has degree 2.",
+      "repair_cost": "Correct the count and then prove the actual formula, including normal components.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_099_line_027",
+        "page_099_line_028",
+        "page_099_line_029",
+        "page_099_line_030",
+        "page_099_line_031",
+        "page_099_line_032"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_099_line_027",
+          "pdf_page": 99,
+          "transcription_lf_line": 4752,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_028",
+          "pdf_page": 99,
+          "transcription_lf_line": 4753,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_029",
+          "pdf_page": 99,
+          "transcription_lf_line": 4754,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_030",
+          "pdf_page": 99,
+          "transcription_lf_line": 4755,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_031",
+          "pdf_page": 99,
+          "transcription_lf_line": 4756,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_032",
+          "pdf_page": 99,
+          "transcription_lf_line": 4757,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_schur_decomposition",
+      "source_ranges": [
+        [
+          99,
+          33,
+          45
+        ],
+        [
+          100,
+          3,
+          9
+        ]
+      ],
+      "statement": "Equivariance and Schur force the projected field into the specified curl eigenspaces.",
+      "premises": [
+        "Proposition 6 and restricted representations"
+      ],
+      "verdict": "missing_intertwining",
+      "reason": "Equivariance neither preserves co-closedness nor identifies each isotypic component with one curl eigenspace.",
+      "repair_cost": "Prove an operator intertwiner and compute multiplicities and constrained projections.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_099_line_033",
+        "page_099_line_034",
+        "page_099_line_035",
+        "page_099_line_036",
+        "page_099_line_037",
+        "page_099_line_038",
+        "page_099_line_039",
+        "page_099_line_041",
+        "page_099_line_042",
+        "page_099_line_043",
+        "page_099_line_044",
+        "page_099_line_045",
+        "page_100_line_003",
+        "page_100_line_004",
+        "page_100_line_005",
+        "page_100_line_006",
+        "page_100_line_007",
+        "page_100_line_008",
+        "page_100_line_009"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_099_line_033",
+          "pdf_page": 99,
+          "transcription_lf_line": 4758,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_034",
+          "pdf_page": 99,
+          "transcription_lf_line": 4759,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_035",
+          "pdf_page": 99,
+          "transcription_lf_line": 4760,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_036",
+          "pdf_page": 99,
+          "transcription_lf_line": 4761,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_037",
+          "pdf_page": 99,
+          "transcription_lf_line": 4762,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_038",
+          "pdf_page": 99,
+          "transcription_lf_line": 4763,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_039",
+          "pdf_page": 99,
+          "transcription_lf_line": 4764,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_041",
+          "pdf_page": 99,
+          "transcription_lf_line": 4764,
+          "transcription_column": 8
+        },
+        {
+          "id": "page_099_line_042",
+          "pdf_page": 99,
+          "transcription_lf_line": 4765,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_043",
+          "pdf_page": 99,
+          "transcription_lf_line": 4766,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_044",
+          "pdf_page": 99,
+          "transcription_lf_line": 4767,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_099_line_045",
+          "pdf_page": 99,
+          "transcription_lf_line": 4768,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_003",
+          "pdf_page": 100,
+          "transcription_lf_line": 4774,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_004",
+          "pdf_page": 100,
+          "transcription_lf_line": 4775,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_005",
+          "pdf_page": 100,
+          "transcription_lf_line": 4776,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_006",
+          "pdf_page": 100,
+          "transcription_lf_line": 4777,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_007",
+          "pdf_page": 100,
+          "transcription_lf_line": 4778,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_008",
+          "pdf_page": 100,
+          "transcription_lf_line": 4779,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_009",
+          "pdf_page": 100,
+          "transcription_lf_line": 4780,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_curl_eigenvalues",
+      "source_ranges": [
+        [
+          100,
+          5,
+          7
+        ]
+      ],
+      "statement": "S3 curl has eigenvalue ell(ell+2) and a single (2ell+1)-dimensional eigenspace.",
+      "premises": [
+        "Peter-Weyl"
+      ],
+      "verdict": "wrong_operator_spectrum",
+      "reason": "The expression is a scalar Laplacian formula. Unit S3 curl has eigenvalues plus/minus(r+2), multiplicity (r+1)(r+3).",
+      "repair_cost": "Use the actual form spectrum and both group factors.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_005",
+        "page_100_line_006",
+        "page_100_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_005",
+          "pdf_page": 100,
+          "transcription_lf_line": 4776,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_006",
+          "pdf_page": 100,
+          "transcription_lf_line": 4777,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_007",
+          "pdf_page": 100,
+          "transcription_lf_line": 4778,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_minmax",
+      "source_ranges": [
+        [
+          100,
+          10,
+          12
+        ]
+      ],
+      "statement": "The comparison inequality forces ell at most k on every shell.",
+      "premises": [
+        "Claimed min-max inequality"
+      ],
+      "verdict": "explicit_counterexample",
+      "reason": "For n=5,k=1,ell=2 the claimed inequality is 8<=9 while ell>k. The comparison itself also lacks a justified variational map.",
+      "repair_cost": "Correct the inequality conclusion and separately prove the operator comparison.",
+      "formal_status": "GaugeSpectralReductionObstructions.claimed_minmax_bound_insufficient",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_010",
+        "page_100_line_011",
+        "page_100_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_010",
+          "pdf_page": 100,
+          "transcription_lf_line": 4781,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_011",
+          "pdf_page": 100,
+          "transcription_lf_line": 4782,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_012",
+          "pdf_page": 100,
+          "transcription_lf_line": 4783,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_dominant_definition",
+      "source_ranges": [
+        [
+          100,
+          13,
+          18
+        ]
+      ],
+      "statement": "The maximum defining dominant fiber level exists for every eigenform.",
+      "premises": [
+        "Definition 9 and Lemma 3"
+      ],
+      "verdict": "empty_set_case_omitted",
+      "reason": "A zero field or vanishing tangential projection has no contributing level.",
+      "repair_cost": "Restrict to nonzero projections and prove the maximum exists.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_013",
+        "page_100_line_014",
+        "page_100_line_015",
+        "page_100_line_016",
+        "page_100_line_017",
+        "page_100_line_018"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_013",
+          "pdf_page": 100,
+          "transcription_lf_line": 4784,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_014",
+          "pdf_page": 100,
+          "transcription_lf_line": 4785,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_015",
+          "pdf_page": 100,
+          "transcription_lf_line": 4786,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_016",
+          "pdf_page": 100,
+          "transcription_lf_line": 4787,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_017",
+          "pdf_page": 100,
+          "transcription_lf_line": 4788,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_018",
+          "pdf_page": 100,
+          "transcription_lf_line": 4789,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_coexact_representation",
+      "source_ranges": [
+        [
+          100,
+          19,
+          22
+        ]
+      ],
+      "statement": "Co-closed one-form eigenspaces have the scalar single-row symmetric-power representation.",
+      "premises": [
+        "Claimed spherical representation"
+      ],
+      "verdict": "wrong_field_representation",
+      "reason": "The form representation includes a cotangent factor and a co-closed constraint; scalar harmonics do not establish it.",
+      "repair_cost": "Compute the actual form-harmonic highest weights.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_019",
+        "page_100_line_020",
+        "page_100_line_021",
+        "page_100_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_019",
+          "pdf_page": 100,
+          "transcription_lf_line": 4790,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_020",
+          "pdf_page": 100,
+          "transcription_lf_line": 4791,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_021",
+          "pdf_page": 100,
+          "transcription_lf_line": 4792,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_022",
+          "pdf_page": 100,
+          "transcription_lf_line": 4793,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_s3_isometries",
+      "source_ranges": [
+        [
+          100,
+          23,
+          24
+        ]
+      ],
+      "statement": "SU(2) is the full S3 isometry group and every level is one spin-k representation.",
+      "premises": [
+        "Round sphere"
+      ],
+      "verdict": "wrong_group_and_multiplicity",
+      "reason": "The orientation-preserving group is SO(4); its double cover has two SU(2) factors. A chosen left action is not the full group.",
+      "repair_cost": "Use the full group and the correct restricted branching.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_023",
+        "page_100_line_024"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_023",
+          "pdf_page": 100,
+          "transcription_lf_line": 4794,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_024",
+          "pdf_page": 100,
+          "transcription_lf_line": 4795,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_s5_branching",
+      "source_ranges": [
+        [
+          100,
+          25,
+          30
+        ]
+      ],
+      "statement": "The lowest S5 co-closed one-form mode is the six-dimensional fundamental, with the stated higher branching.",
+      "premises": [
+        "SO(6) and symmetric powers"
+      ],
+      "verdict": "representation_errors",
+      "reason": "Spin(6), not SO(6), is SU(4). Lowest co-closed one-forms are Killing forms, dimension 15 and Hodge eigenvalue 8, not scalar degree-one dimension 6.",
+      "repair_cost": "Replace the group identification and compute form-mode branching explicitly.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_025",
+        "page_100_line_026",
+        "page_100_line_027",
+        "page_100_line_028",
+        "page_100_line_029",
+        "page_100_line_030"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_025",
+          "pdf_page": 100,
+          "transcription_lf_line": 4796,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_026",
+          "pdf_page": 100,
+          "transcription_lf_line": 4797,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_027",
+          "pdf_page": 100,
+          "transcription_lf_line": 4798,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_028",
+          "pdf_page": 100,
+          "transcription_lf_line": 4799,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_029",
+          "pdf_page": 100,
+          "transcription_lf_line": 4800,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_030",
+          "pdf_page": 100,
+          "transcription_lf_line": 4801,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_s9_branching",
+      "source_ranges": [
+        [
+          100,
+          31,
+          35
+        ]
+      ],
+      "statement": "The ten-dimensional representation branches as 2+2+1 and Sym^k(2) supplies spin k.",
+      "premises": [
+        "Claimed SU(5) to SU(2) chain"
+      ],
+      "verdict": "dimension_and_spin_errors",
+      "reason": "The displayed dimensions total 5 instead of 10. Sym^k(2) has dimension k+1 and spin k/2, not dimension 2k+1 and spin k.",
+      "repair_cost": "Fix the subgroup embedding, both conjugate summands and spin convention.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_031",
+        "page_100_line_032",
+        "page_100_line_033",
+        "page_100_line_034",
+        "page_100_line_035"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_031",
+          "pdf_page": 100,
+          "transcription_lf_line": 4802,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_032",
+          "pdf_page": 100,
+          "transcription_lf_line": 4803,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_033",
+          "pdf_page": 100,
+          "transcription_lf_line": 4804,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_034",
+          "pdf_page": 100,
+          "transcription_lf_line": 4805,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_035",
+          "pdf_page": 100,
+          "transcription_lf_line": 4806,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_universal_saturation",
+      "source_ranges": [
+        [
+          100,
+          16,
+          18
+        ],
+        [
+          100,
+          36,
+          36
+        ]
+      ],
+      "statement": "Every eigenform at each of the first three levels attains the maximal fiber component.",
+      "premises": [
+        "Occurrence of a highest representation"
+      ],
+      "verdict": "quantifier_error",
+      "reason": "An occurring summand need not have nonzero coefficient in every vector. A natural co-closed Laplace repair admits a wholly normal Killing field along S3.",
+      "repair_cost": "State an appropriate nonvanishing or generic condition and prove it; do not infer it from occurrence.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_016",
+        "page_100_line_017",
+        "page_100_line_018",
+        "page_100_line_036"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_016",
+          "pdf_page": 100,
+          "transcription_lf_line": 4787,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_017",
+          "pdf_page": 100,
+          "transcription_lf_line": 4788,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_018",
+          "pdf_page": 100,
+          "transcription_lf_line": 4789,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_036",
+          "pdf_page": 100,
+          "transcription_lf_line": 4807,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_tubular_projection",
+      "source_ranges": [
+        [
+          100,
+          37,
+          42
+        ]
+      ],
+      "statement": "A sufficiently small tubular neighborhood retracts smoothly onto the chosen S3.",
+      "premises": [
+        "Smooth embedded S3 and metric"
+      ],
+      "verdict": "valid_local_construction",
+      "reason": "The tubular theorem gives this local construction, not a map on the whole ambient sphere.",
+      "repair_cost": "Retain its domain and the chosen embedding in subsequent definitions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_037",
+        "page_100_line_038",
+        "page_100_line_039",
+        "page_100_line_040",
+        "page_100_line_041",
+        "page_100_line_042"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_037",
+          "pdf_page": 100,
+          "transcription_lf_line": 4808,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_038",
+          "pdf_page": 100,
+          "transcription_lf_line": 4809,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_039",
+          "pdf_page": 100,
+          "transcription_lf_line": 4810,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_040",
+          "pdf_page": 100,
+          "transcription_lf_line": 4811,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_041",
+          "pdf_page": 100,
+          "transcription_lf_line": 4812,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_042",
+          "pdf_page": 100,
+          "transcription_lf_line": 4813,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_projection_knot_definition",
+      "source_ranges": [
+        [
+          100,
+          43,
+          44
+        ]
+      ],
+      "statement": "Every periodic orbit has a well-defined projected knot type.",
+      "premises": [
+        "A local tubular retraction"
+      ],
+      "verdict": "missing_domain_and_embedding",
+      "reason": "The orbit may leave the neighborhood, and its image may be singular or self-intersecting.",
+      "repair_cost": "Assume containment and an embedded projected image; prove these for the fields used.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_043",
+        "page_100_line_044"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_043",
+          "pdf_page": 100,
+          "transcription_lf_line": 4814,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_044",
+          "pdf_page": 100,
+          "transcription_lf_line": 4815,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_fixed_orbit_transitivity",
+      "source_ranges": [
+        [
+          100,
+          45,
+          46
+        ]
+      ],
+      "statement": "Transitivity makes the projected knot independent of the chosen S3 for a fixed orbit.",
+      "premises": [
+        "Proposition 5"
+      ],
+      "verdict": "equivariance_not_independence",
+      "reason": "Transitivity moves the curve together with the submanifold; it does not compare all embeddings while holding the curve fixed.",
+      "repair_cost": "Prove the stronger fixed-orbit statement or retain the embedding as part of the observable.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_100_line_045",
+        "page_100_line_046"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_100_line_045",
+          "pdf_page": 100,
+          "transcription_lf_line": 4816,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_100_line_046",
+          "pdf_page": 100,
+          "transcription_lf_line": 4817,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_dominance_necessity",
+      "source_ranges": [
+        [
+          101,
+          3,
+          5
+        ]
+      ],
+      "statement": "Tangential velocity dominance is required to preserve projected knot topology.",
+      "premises": [
+        "Projection interpretation"
+      ],
+      "verdict": "criterion_not_established",
+      "reason": "No necessity theorem or precise quantitative criterion is given; topology depends on the whole projected curve.",
+      "repair_cost": "State and prove a sufficient embedding/isotopy criterion with appropriate norms.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_003",
+        "page_101_line_004",
+        "page_101_line_005"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_003",
+          "pdf_page": 101,
+          "transcription_lf_line": 4823,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_004",
+          "pdf_page": 101,
+          "transcription_lf_line": 4824,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_005",
+          "pdf_page": 101,
+          "transcription_lf_line": 4825,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_flow_decomposition",
+      "source_ranges": [
+        [
+          101,
+          6,
+          9
+        ],
+        [
+          101,
+          13,
+          14
+        ]
+      ],
+      "statement": "The projected velocity decomposes into the asserted S3 Beltrami levels.",
+      "premises": [
+        "Theorem 42"
+      ],
+      "verdict": "inherits_invalid_spectral_step",
+      "reason": "The preceding operator and Schur arguments do not establish this decomposition.",
+      "repair_cost": "Repair the projection and spectral theorem before using it for trajectories.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_006",
+        "page_101_line_007",
+        "page_101_line_008",
+        "page_101_line_009",
+        "page_101_line_013",
+        "page_101_line_014"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_006",
+          "pdf_page": 101,
+          "transcription_lf_line": 4826,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_007",
+          "pdf_page": 101,
+          "transcription_lf_line": 4827,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_008",
+          "pdf_page": 101,
+          "transcription_lf_line": 4828,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_009",
+          "pdf_page": 101,
+          "transcription_lf_line": 4829,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_013",
+          "pdf_page": 101,
+          "transcription_lf_line": 4833,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_014",
+          "pdf_page": 101,
+          "transcription_lf_line": 4834,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_dimension_norm_bound",
+      "source_ranges": [
+        [
+          101,
+          10,
+          10
+        ],
+        [
+          101,
+          15,
+          18
+        ]
+      ],
+      "statement": "Equivariance bounds normal-to-tangential squared norms by their dimension ratio.",
+      "premises": [
+        "SU(2) equivariance"
+      ],
+      "verdict": "unsupported_pointwise_bound",
+      "reason": "Representation dimensions do not bound each vector projection; the normal Killing-field example has zero tangential and nonzero normal component.",
+      "repair_cost": "Prove a field-specific estimate, or distinguish an ensemble average from a pointwise assertion.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_010",
+        "page_101_line_015",
+        "page_101_line_016",
+        "page_101_line_017",
+        "page_101_line_018"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_010",
+          "pdf_page": 101,
+          "transcription_lf_line": 4830,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_015",
+          "pdf_page": 101,
+          "transcription_lf_line": 4835,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_016",
+          "pdf_page": 101,
+          "transcription_lf_line": 4836,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_017",
+          "pdf_page": 101,
+          "transcription_lf_line": 4837,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_018",
+          "pdf_page": 101,
+          "transcription_lf_line": 4838,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_strict_dominance",
+      "source_ranges": [
+        [
+          101,
+          11,
+          12
+        ],
+        [
+          101,
+          19,
+          23
+        ]
+      ],
+      "statement": "All first-three-level fields satisfy strict tangential dominance on every physical shell.",
+      "premises": [
+        "Claimed branching norm ratios"
+      ],
+      "verdict": "unproved_and_quantifier_mismatch",
+      "reason": "The numerical ratios are not derived; equality exclusions on a measure-zero set do not prove a universal strict inequality.",
+      "repair_cost": "Supply the branching and norm computations and state their exact exceptional set.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_011",
+        "page_101_line_012",
+        "page_101_line_019",
+        "page_101_line_020",
+        "page_101_line_021",
+        "page_101_line_022",
+        "page_101_line_023"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_011",
+          "pdf_page": 101,
+          "transcription_lf_line": 4831,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_012",
+          "pdf_page": 101,
+          "transcription_lf_line": 4832,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_019",
+          "pdf_page": 101,
+          "transcription_lf_line": 4839,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_020",
+          "pdf_page": 101,
+          "transcription_lf_line": 4840,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_021",
+          "pdf_page": 101,
+          "transcription_lf_line": 4841,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_022",
+          "pdf_page": 101,
+          "transcription_lf_line": 4842,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_023",
+          "pdf_page": 101,
+          "transcription_lf_line": 4843,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_isotopy_closeness",
+      "source_ranges": [
+        [
+          101,
+          24,
+          25
+        ]
+      ],
+      "statement": "Generic velocity dominance gives ambient isotopy to the highest-level orbit.",
+      "premises": [
+        "Stability under C1-small perturbations"
+      ],
+      "verdict": "missing_smallness_bridge",
+      "reason": "A ratio below one does not establish C1 closeness of closed embedded orbits to the selected highest component.",
+      "repair_cost": "Control the curve, period, derivatives and tubular radius; prove persistence of the periodic orbit.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_024",
+        "page_101_line_025"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_024",
+          "pdf_page": 101,
+          "transcription_lf_line": 4844,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_025",
+          "pdf_page": 101,
+          "transcription_lf_line": 4845,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_global_projection_isotopy",
+      "source_ranges": [
+        [
+          101,
+          26,
+          28
+        ]
+      ],
+      "statement": "The tubular projection is a global map preserving knot type by ambient isotopy.",
+      "premises": [
+        "Lemma 5"
+      ],
+      "verdict": "domain_and_dimension_error",
+      "reason": "A local tubular map is presented on the whole sphere; ambient isotopy compares embeddings in one specified ambient manifold.",
+      "repair_cost": "State a local projected-curve result with a fixed target and valid domain.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_026",
+        "page_101_line_027",
+        "page_101_line_028"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_026",
+          "pdf_page": 101,
+          "transcription_lf_line": 4846,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_027",
+          "pdf_page": 101,
+          "transcription_lf_line": 4847,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_028",
+          "pdf_page": 101,
+          "transcription_lf_line": 4848,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_invariant_tori",
+      "source_ranges": [
+        [
+          101,
+          29,
+          31
+        ],
+        [
+          101,
+          37,
+          39
+        ]
+      ],
+      "statement": "The neighborhood is foliated by invariant tori whose projected Seifert surfaces preserve torus-knot type.",
+      "premises": [
+        "Integrability at the first three levels"
+      ],
+      "verdict": "unproved_geometric_structure",
+      "reason": "No such invariant foliation or surface map is constructed, and the higher-dimensional field is not defined consistently.",
+      "repair_cost": "Construct the foliation and establish invariance and embedded projection.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_029",
+        "page_101_line_030",
+        "page_101_line_031",
+        "page_101_line_037",
+        "page_101_line_038",
+        "page_101_line_039"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_029",
+          "pdf_page": 101,
+          "transcription_lf_line": 4849,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_030",
+          "pdf_page": 101,
+          "transcription_lf_line": 4850,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_031",
+          "pdf_page": 101,
+          "transcription_lf_line": 4851,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_037",
+          "pdf_page": 101,
+          "transcription_lf_line": 4857,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_038",
+          "pdf_page": 101,
+          "transcription_lf_line": 4858,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_039",
+          "pdf_page": 101,
+          "transcription_lf_line": 4859,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_knot_groups",
+      "source_ranges": [
+        [
+          101,
+          32,
+          36
+        ],
+        [
+          101,
+          41,
+          42
+        ]
+      ],
+      "statement": "Ambient and projected knot complements have isomorphic fundamental groups.",
+      "premises": [
+        "Tubular projection and van Kampen"
+      ],
+      "verdict": "false_across_dimensions",
+      "reason": "A smooth circle complement in S^m is simply connected for m>=4 by relative transversality; every S3 knot complement has H1=Z.",
+      "repair_cost": "Abandon ambient group preservation; define a chosen projected invariant as extra data.",
+      "formal_status": "Written transversality/meridian argument only; not Lean",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_032",
+        "page_101_line_033",
+        "page_101_line_034",
+        "page_101_line_035",
+        "page_101_line_036",
+        "page_101_line_041",
+        "page_101_line_042"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_032",
+          "pdf_page": 101,
+          "transcription_lf_line": 4852,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_033",
+          "pdf_page": 101,
+          "transcription_lf_line": 4853,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_034",
+          "pdf_page": 101,
+          "transcription_lf_line": 4854,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_035",
+          "pdf_page": 101,
+          "transcription_lf_line": 4855,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_036",
+          "pdf_page": 101,
+          "transcription_lf_line": 4856,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_041",
+          "pdf_page": 101,
+          "transcription_lf_line": 4861,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_042",
+          "pdf_page": 101,
+          "transcription_lf_line": 4862,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_alexander_genus",
+      "source_ranges": [
+        [
+          101,
+          39,
+          41
+        ]
+      ],
+      "statement": "Preserving Seifert genus and an unspecified twist preserves the Alexander polynomial.",
+      "premises": [
+        "Claimed Seifert-surface projection"
+      ],
+      "verdict": "insufficient_invariant_data",
+      "reason": "Genus alone does not determine the Seifert pairing or Alexander polynomial; twist is not defined with enough data.",
+      "repair_cost": "Preserve the full relevant linking pairing and compute the polynomial.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_101_line_039",
+        "page_101_line_040",
+        "page_101_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_101_line_039",
+          "pdf_page": 101,
+          "transcription_lf_line": 4859,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_040",
+          "pdf_page": 101,
+          "transcription_lf_line": 4860,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_101_line_041",
+          "pdf_page": 101,
+          "transcription_lf_line": 4861,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_projection_choice",
+      "source_ranges": [
+        [
+          102,
+          3,
+          7
+        ]
+      ],
+      "statement": "The projected knot is independent of the chosen canonical S3.",
+      "premises": [
+        "Transitivity"
+      ],
+      "verdict": "unsupported_independence",
+      "reason": "The same fixed-orbit versus simultaneous-action gap remains.",
+      "repair_cost": "Retain the embedding or prove the stronger invariance theorem.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_003",
+        "page_102_line_004",
+        "page_102_line_005",
+        "page_102_line_006",
+        "page_102_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_003",
+          "pdf_page": 102,
+          "transcription_lf_line": 4868,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_004",
+          "pdf_page": 102,
+          "transcription_lf_line": 4869,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_005",
+          "pdf_page": 102,
+          "transcription_lf_line": 4870,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_006",
+          "pdf_page": 102,
+          "transcription_lf_line": 4871,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_007",
+          "pdf_page": 102,
+          "transcription_lf_line": 4872,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_connected_orbits",
+      "source_ranges": [
+        [
+          102,
+          5,
+          9
+        ]
+      ],
+      "statement": "Knot type remains constant on every connected family of periodic orbits.",
+      "premises": [
+        "Continuity of a family"
+      ],
+      "verdict": "embedding_hypotheses_missing",
+      "reason": "Continuous deformations can pass through singular curves or periodic-orbit bifurcations.",
+      "repair_cost": "Require and prove an isotopy through embedded closed curves.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_005",
+        "page_102_line_006",
+        "page_102_line_007",
+        "page_102_line_008",
+        "page_102_line_009"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_005",
+          "pdf_page": 102,
+          "transcription_lf_line": 4870,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_006",
+          "pdf_page": 102,
+          "transcription_lf_line": 4871,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_007",
+          "pdf_page": 102,
+          "transcription_lf_line": 4872,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_008",
+          "pdf_page": 102,
+          "transcription_lf_line": 4873,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_009",
+          "pdf_page": 102,
+          "transcription_lf_line": 4874,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_generic_knot",
+      "source_ranges": [
+        [
+          102,
+          6,
+          11
+        ]
+      ],
+      "statement": "Exceptional eigenforms form a proper algebraic resonance locus and all generic fields have one knot type.",
+      "premises": [
+        "Unspecified resonance conditions"
+      ],
+      "verdict": "unproved_algebraicity_and_uniqueness",
+      "reason": "No algebraic equations, properness proof or complete classification of periodic orbits are supplied.",
+      "repair_cost": "Construct the locus and prove persistence and constancy on each relevant component.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_006",
+        "page_102_line_007",
+        "page_102_line_008",
+        "page_102_line_009",
+        "page_102_line_010",
+        "page_102_line_011"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_006",
+          "pdf_page": 102,
+          "transcription_lf_line": 4871,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_007",
+          "pdf_page": 102,
+          "transcription_lf_line": 4872,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_008",
+          "pdf_page": 102,
+          "transcription_lf_line": 4873,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_009",
+          "pdf_page": 102,
+          "transcription_lf_line": 4874,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_010",
+          "pdf_page": 102,
+          "transcription_lf_line": 4875,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_011",
+          "pdf_page": 102,
+          "transcription_lf_line": 4876,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_universal_filtration",
+      "source_ranges": [
+        [
+          102,
+          12,
+          20
+        ],
+        [
+          102,
+          22,
+          26
+        ]
+      ],
+      "statement": "Every physical shell inherits the unique level-by-level knot filtration.",
+      "premises": [
+        "Theorem 42 and Lemmas 3-4"
+      ],
+      "verdict": "invalid_dependency_chain",
+      "reason": "Projection, saturation and dominance remain invalid or unproved; existence of a configuration is not a classification of all fields.",
+      "repair_cost": "Prove each preceding typed operator and orbit statement, with correct quantifiers.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_012",
+        "page_102_line_013",
+        "page_102_line_014",
+        "page_102_line_015",
+        "page_102_line_016",
+        "page_102_line_017",
+        "page_102_line_018",
+        "page_102_line_019",
+        "page_102_line_020",
+        "page_102_line_022",
+        "page_102_line_023",
+        "page_102_line_024",
+        "page_102_line_025",
+        "page_102_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_012",
+          "pdf_page": 102,
+          "transcription_lf_line": 4877,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_013",
+          "pdf_page": 102,
+          "transcription_lf_line": 4878,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_014",
+          "pdf_page": 102,
+          "transcription_lf_line": 4879,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_015",
+          "pdf_page": 102,
+          "transcription_lf_line": 4880,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_016",
+          "pdf_page": 102,
+          "transcription_lf_line": 4881,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_017",
+          "pdf_page": 102,
+          "transcription_lf_line": 4882,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_018",
+          "pdf_page": 102,
+          "transcription_lf_line": 4883,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_019",
+          "pdf_page": 102,
+          "transcription_lf_line": 4884,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_020",
+          "pdf_page": 102,
+          "transcription_lf_line": 4885,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_022",
+          "pdf_page": 102,
+          "transcription_lf_line": 4887,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_023",
+          "pdf_page": 102,
+          "transcription_lf_line": 4888,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_024",
+          "pdf_page": 102,
+          "transcription_lf_line": 4889,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_025",
+          "pdf_page": 102,
+          "transcription_lf_line": 4890,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_026",
+          "pdf_page": 102,
+          "transcription_lf_line": 4891,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_invariant_curl_signs",
+      "source_ranges": [
+        [
+          102,
+          27,
+          29
+        ]
+      ],
+      "statement": "Left- and right-invariant one-forms together form one fundamental signed curl eigenspace.",
+      "premises": [
+        "Round SU(2)"
+      ],
+      "verdict": "opposite_eigenvalue_signs",
+      "reason": "The two invariant families have opposite curl signs for a fixed orientation. A chosen chiral family gives Hopf circles.",
+      "repair_cost": "Distinguish the signs and state the valid family of flows.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_027",
+        "page_102_line_028",
+        "page_102_line_029"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_027",
+          "pdf_page": 102,
+          "transcription_lf_line": 4892,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_028",
+          "pdf_page": 102,
+          "transcription_lf_line": 4893,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_029",
+          "pdf_page": 102,
+          "transcription_lf_line": 4894,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_hopf_link_orbit",
+      "source_ranges": [
+        [
+          102,
+          18,
+          18
+        ],
+        [
+          102,
+          29,
+          30
+        ]
+      ],
+      "statement": "A single periodic-orbit projection at level two is a Hopf link.",
+      "premises": [
+        "Definition 11 uses one periodic circle"
+      ],
+      "verdict": "component_count_mismatch",
+      "reason": "A Hopf link has two connected components; the embedded image of one circle has one.",
+      "repair_cost": "Change the observable to a configuration of orbits and restate all knot claims.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_018",
+        "page_102_line_029",
+        "page_102_line_030"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_018",
+          "pdf_page": 102,
+          "transcription_lf_line": 4883,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_029",
+          "pdf_page": 102,
+          "transcription_lf_line": 4894,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_030",
+          "pdf_page": 102,
+          "transcription_lf_line": 4895,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_last_trefoil_level",
+      "source_ranges": [
+        [
+          102,
+          19,
+          19
+        ],
+        [
+          102,
+          30,
+          32
+        ]
+      ],
+      "statement": "The third level uniquely forces the trefoil and is the last integrable level.",
+      "premises": [
+        "Torus-knot support and simplest configuration"
+      ],
+      "verdict": "existence_not_exhaustiveness",
+      "reason": "Supporting a trefoil or naming the simplest knot does not exclude other knots, integrable fields or orbit configurations.",
+      "repair_cost": "Provide the later existence and nonexistence proofs with fixed metric and operator.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_019",
+        "page_102_line_030",
+        "page_102_line_031",
+        "page_102_line_032"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_019",
+          "pdf_page": 102,
+          "transcription_lf_line": 4884,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_030",
+          "pdf_page": 102,
+          "transcription_lf_line": 4895,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_031",
+          "pdf_page": 102,
+          "transcription_lf_line": 4896,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_032",
+          "pdf_page": 102,
+          "transcription_lf_line": 4897,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_hyperbolic_filtration",
+      "source_ranges": [
+        [
+          102,
+          20,
+          20
+        ],
+        [
+          102,
+          32,
+          34
+        ]
+      ],
+      "statement": "At every level at least four the first hyperbolic knot regime is forced.",
+      "premises": [
+        "Claimed classification"
+      ],
+      "verdict": "classification_pending",
+      "reason": "Appearance of some nonintegrable fields does not imply all such fields have a forced knot type.",
+      "repair_cost": "Audit the later constructions and quantify over fields and orbits correctly.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_020",
+        "page_102_line_032",
+        "page_102_line_033",
+        "page_102_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_020",
+          "pdf_page": 102,
+          "transcription_lf_line": 4885,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_032",
+          "pdf_page": 102,
+          "transcription_lf_line": 4897,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_033",
+          "pdf_page": 102,
+          "transcription_lf_line": 4898,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_034",
+          "pdf_page": 102,
+          "transcription_lf_line": 4899,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_chain_bijection",
+      "source_ranges": [
+        [
+          102,
+          35,
+          43
+        ],
+        [
+          103,
+          11,
+          18
+        ],
+        [
+          103,
+          20,
+          26
+        ]
+      ],
+      "statement": "There is exactly one increasing bijection between the two three-element chains.",
+      "premises": [
+        "Two fixed chains and strict monotonicity"
+      ],
+      "verdict": "valid_conditional_combinatorics",
+      "reason": "The identity is the only increasing permutation, but the chosen chains and physical mass monotonicity are additional premises.",
+      "repair_cost": "Keep the combinatorial fact separate from the physical selection argument.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_102_line_035",
+        "page_102_line_036",
+        "page_102_line_037",
+        "page_102_line_038",
+        "page_102_line_039",
+        "page_102_line_040",
+        "page_102_line_041",
+        "page_102_line_042",
+        "page_102_line_043",
+        "page_103_line_011",
+        "page_103_line_012",
+        "page_103_line_013",
+        "page_103_line_014",
+        "page_103_line_015",
+        "page_103_line_016",
+        "page_103_line_017",
+        "page_103_line_018",
+        "page_103_line_020",
+        "page_103_line_021",
+        "page_103_line_022",
+        "page_103_line_023",
+        "page_103_line_024",
+        "page_103_line_025",
+        "page_103_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_102_line_035",
+          "pdf_page": 102,
+          "transcription_lf_line": 4900,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_036",
+          "pdf_page": 102,
+          "transcription_lf_line": 4901,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_037",
+          "pdf_page": 102,
+          "transcription_lf_line": 4902,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_038",
+          "pdf_page": 102,
+          "transcription_lf_line": 4903,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_039",
+          "pdf_page": 102,
+          "transcription_lf_line": 4904,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_040",
+          "pdf_page": 102,
+          "transcription_lf_line": 4905,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_041",
+          "pdf_page": 102,
+          "transcription_lf_line": 4906,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_042",
+          "pdf_page": 102,
+          "transcription_lf_line": 4907,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_102_line_043",
+          "pdf_page": 102,
+          "transcription_lf_line": 4908,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_011",
+          "pdf_page": 103,
+          "transcription_lf_line": 4922,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_012",
+          "pdf_page": 103,
+          "transcription_lf_line": 4923,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_013",
+          "pdf_page": 103,
+          "transcription_lf_line": 4924,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_014",
+          "pdf_page": 103,
+          "transcription_lf_line": 4925,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_015",
+          "pdf_page": 103,
+          "transcription_lf_line": 4926,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_016",
+          "pdf_page": 103,
+          "transcription_lf_line": 4927,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_017",
+          "pdf_page": 103,
+          "transcription_lf_line": 4928,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_018",
+          "pdf_page": 103,
+          "transcription_lf_line": 4929,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_020",
+          "pdf_page": 103,
+          "transcription_lf_line": 4931,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_021",
+          "pdf_page": 103,
+          "transcription_lf_line": 4932,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_022",
+          "pdf_page": 103,
+          "transcription_lf_line": 4933,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_023",
+          "pdf_page": 103,
+          "transcription_lf_line": 4934,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_024",
+          "pdf_page": 103,
+          "transcription_lf_line": 4935,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_025",
+          "pdf_page": 103,
+          "transcription_lf_line": 4936,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_026",
+          "pdf_page": 103,
+          "transcription_lf_line": 4937,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_mass_monotonicity",
+      "source_ranges": [
+        [
+          103,
+          3,
+          7
+        ],
+        [
+          103,
+          27,
+          29
+        ]
+      ],
+      "statement": "The determinant exponential makes mass strictly increase with level.",
+      "premises": [
+        "Theorem 41 mass formula"
+      ],
+      "verdict": "unproved_monotonicity",
+      "reason": "The exponent a*n-c*n^2 need not increase; the correction-factor ratios also matter. For c>0 and constant positive factors it eventually decreases.",
+      "repair_cost": "Bound each consecutive mass ratio for the actual coefficients and levels.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_103_line_003",
+        "page_103_line_004",
+        "page_103_line_005",
+        "page_103_line_006",
+        "page_103_line_007",
+        "page_103_line_027",
+        "page_103_line_028",
+        "page_103_line_029"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_103_line_003",
+          "pdf_page": 103,
+          "transcription_lf_line": 4914,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_004",
+          "pdf_page": 103,
+          "transcription_lf_line": 4915,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_005",
+          "pdf_page": 103,
+          "transcription_lf_line": 4916,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_006",
+          "pdf_page": 103,
+          "transcription_lf_line": 4917,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_007",
+          "pdf_page": 103,
+          "transcription_lf_line": 4918,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_027",
+          "pdf_page": 103,
+          "transcription_lf_line": 4938,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_028",
+          "pdf_page": 103,
+          "transcription_lf_line": 4939,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_029",
+          "pdf_page": 103,
+          "transcription_lf_line": 4940,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_knot_complexity_order",
+      "source_ranges": [
+        [
+          103,
+          8,
+          10
+        ]
+      ],
+      "statement": "Crossing-number order is a derived common spectral parameter.",
+      "premises": [
+        "Theorem 43"
+      ],
+      "verdict": "depends_on_unproved_filtration",
+      "reason": "The listed knot/link sequence and its uniqueness were not established.",
+      "repair_cost": "Prove the actual classification before using its order.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_103_line_008",
+        "page_103_line_009",
+        "page_103_line_010"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_103_line_008",
+          "pdf_page": 103,
+          "transcription_lf_line": 4919,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_009",
+          "pdf_page": 103,
+          "transcription_lf_line": 4920,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_010",
+          "pdf_page": 103,
+          "transcription_lf_line": 4921,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_generation_universality",
+      "source_ranges": [
+        [
+          103,
+          30,
+          34
+        ]
+      ],
+      "statement": "All gauge sectors share this independently derived generation correspondence.",
+      "premises": [
+        "Common knot filtration and monotonicity"
+      ],
+      "verdict": "physical_independence_unproved",
+      "reason": "Neither premise is established; neutrino mass labels and shell-independent selection need a physical convention and proof.",
+      "repair_cost": "Specify the empirical labels and prove the claimed independence of gauge and generation data.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_103_line_030",
+        "page_103_line_031",
+        "page_103_line_032",
+        "page_103_line_033",
+        "page_103_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_103_line_030",
+          "pdf_page": 103,
+          "transcription_lf_line": 4941,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_031",
+          "pdf_page": 103,
+          "transcription_lf_line": 4942,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_032",
+          "pdf_page": 103,
+          "transcription_lf_line": 4943,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_033",
+          "pdf_page": 103,
+          "transcription_lf_line": 4944,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_034",
+          "pdf_page": 103,
+          "transcription_lf_line": 4945,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_framing_chain",
+      "source_ranges": [
+        [
+          103,
+          35,
+          45
+        ]
+      ],
+      "statement": "The framing value six is a uniquely forced contact-topological invariant independent of masses.",
+      "premises": [
+        "Three-generation theorem, trefoil and Hopf self-linking"
+      ],
+      "verdict": "framing_convention_and_dependencies_missing",
+      "reason": "The integrability theorem is unproved and torus framing is not automatically contact self-linking or an unframed knot invariant.",
+      "repair_cost": "Define the framing and compute it under that definition, separately from particle-mass choices.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_103_line_035",
+        "page_103_line_036",
+        "page_103_line_037",
+        "page_103_line_038",
+        "page_103_line_039",
+        "page_103_line_040",
+        "page_103_line_041",
+        "page_103_line_042",
+        "page_103_line_043",
+        "page_103_line_044",
+        "page_103_line_045"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_103_line_035",
+          "pdf_page": 103,
+          "transcription_lf_line": 4946,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_036",
+          "pdf_page": 103,
+          "transcription_lf_line": 4947,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_037",
+          "pdf_page": 103,
+          "transcription_lf_line": 4948,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_038",
+          "pdf_page": 103,
+          "transcription_lf_line": 4949,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_039",
+          "pdf_page": 103,
+          "transcription_lf_line": 4950,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_040",
+          "pdf_page": 103,
+          "transcription_lf_line": 4951,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_041",
+          "pdf_page": 103,
+          "transcription_lf_line": 4952,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_042",
+          "pdf_page": 103,
+          "transcription_lf_line": 4953,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_043",
+          "pdf_page": 103,
+          "transcription_lf_line": 4954,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_044",
+          "pdf_page": 103,
+          "transcription_lf_line": 4955,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_103_line_045",
+          "pdf_page": 103,
+          "transcription_lf_line": 4956,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_prediction_claim",
+      "source_ranges": [
+        [
+          104,
+          3,
+          6
+        ]
+      ],
+      "statement": "The mass order is an independent successful prediction that could not have been reassigned.",
+      "premises": [
+        "The preceding selection chain"
+      ],
+      "verdict": "provenance_not_established",
+      "reason": "The chain still imports unproved selection and monotonicity; numerical agreement does not repair it.",
+      "repair_cost": "Document parameter and assignment provenance and prove the forward prediction.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_003",
+        "page_104_line_004",
+        "page_104_line_005",
+        "page_104_line_006"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_003",
+          "pdf_page": 104,
+          "transcription_lf_line": 4962,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_004",
+          "pdf_page": 104,
+          "transcription_lf_line": 4963,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_005",
+          "pdf_page": 104,
+          "transcription_lf_line": 4964,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_006",
+          "pdf_page": 104,
+          "transcription_lf_line": 4965,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_mass_complexity",
+      "source_ranges": [
+        [
+          104,
+          7,
+          11
+        ]
+      ],
+      "statement": "Increasing scalar-style eigenvalues force increasing particle masses and knot complexity.",
+      "premises": [
+        "Proposition 9"
+      ],
+      "verdict": "conditional_premises_unproved",
+      "reason": "The polynomial increases, but the operator identification, mass monotonicity and knot filtration are separate unsupported steps.",
+      "repair_cost": "Prove each bridge instead of transferring monotonicity through an unspecified map.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_007",
+        "page_104_line_008",
+        "page_104_line_009",
+        "page_104_line_010",
+        "page_104_line_011"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_007",
+          "pdf_page": 104,
+          "transcription_lf_line": 4966,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_008",
+          "pdf_page": 104,
+          "transcription_lf_line": 4967,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_009",
+          "pdf_page": 104,
+          "transcription_lf_line": 4968,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_010",
+          "pdf_page": 104,
+          "transcription_lf_line": 4969,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_011",
+          "pdf_page": 104,
+          "transcription_lf_line": 4970,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_three_generations",
+      "source_ranges": [
+        [
+          104,
+          12,
+          25
+        ]
+      ],
+      "statement": "Exactly three integrable spectral levels force exactly three physical generations.",
+      "premises": [
+        "Theorems 48,50,52,53,55"
+      ],
+      "verdict": "later_proofs_pending_and_physical_bridge_missing",
+      "reason": "The claimed cutoff and exclusion have not been read or established; integrability alone does not identify generations.",
+      "repair_cost": "Audit the later constructions and supply the dynamical-to-particle selection rule.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_012",
+        "page_104_line_013",
+        "page_104_line_014",
+        "page_104_line_015",
+        "page_104_line_016",
+        "page_104_line_017",
+        "page_104_line_018",
+        "page_104_line_019",
+        "page_104_line_020",
+        "page_104_line_021",
+        "page_104_line_022",
+        "page_104_line_023",
+        "page_104_line_024",
+        "page_104_line_025"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_012",
+          "pdf_page": 104,
+          "transcription_lf_line": 4971,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_013",
+          "pdf_page": 104,
+          "transcription_lf_line": 4972,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_014",
+          "pdf_page": 104,
+          "transcription_lf_line": 4973,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_015",
+          "pdf_page": 104,
+          "transcription_lf_line": 4974,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_016",
+          "pdf_page": 104,
+          "transcription_lf_line": 4975,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_017",
+          "pdf_page": 104,
+          "transcription_lf_line": 4976,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_018",
+          "pdf_page": 104,
+          "transcription_lf_line": 4977,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_019",
+          "pdf_page": 104,
+          "transcription_lf_line": 4978,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_020",
+          "pdf_page": 104,
+          "transcription_lf_line": 4979,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_021",
+          "pdf_page": 104,
+          "transcription_lf_line": 4980,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_022",
+          "pdf_page": 104,
+          "transcription_lf_line": 4981,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_023",
+          "pdf_page": 104,
+          "transcription_lf_line": 4982,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_024",
+          "pdf_page": 104,
+          "transcription_lf_line": 4983,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_025",
+          "pdf_page": 104,
+          "transcription_lf_line": 4984,
+          "transcription_column": 1
+        }
+      ],
+      "continuation_review_file": "torus_determinant_pending_review.md",
+      "continuation_status": "Theorems 47-50 have now been read and do not establish the cutoff. Theorems 52,53,55 remain unread."
+    },
+    {
+      "id": "reduction_knot_hyperbolicity",
+      "source_ranges": [
+        [
+          104,
+          22,
+          25
+        ]
+      ],
+      "statement": "A hyperbolic knot guarantees positive Lyapunov exponent and finite lifetime.",
+      "premises": [
+        "Hyperbolic complement and a flow"
+      ],
+      "verdict": "different_notions_of_hyperbolicity",
+      "reason": "Hyperbolic geometry of a knot complement is not dynamical hyperbolicity of the orbit or a decay calculation.",
+      "repair_cost": "Prove the flow exponent and derive a physical width in a specified dynamics.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_022",
+        "page_104_line_023",
+        "page_104_line_024",
+        "page_104_line_025"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_022",
+          "pdf_page": 104,
+          "transcription_lf_line": 4981,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_023",
+          "pdf_page": 104,
+          "transcription_lf_line": 4982,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_024",
+          "pdf_page": 104,
+          "transcription_lf_line": 4983,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_025",
+          "pdf_page": 104,
+          "transcription_lf_line": 4984,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_kam",
+      "source_ranges": [
+        [
+          104,
+          26,
+          34
+        ]
+      ],
+      "statement": "KAM destroys invariant tori once eigenspace dimension exceeds the group rank.",
+      "premises": [
+        "KAM citation and dimension comparison"
+      ],
+      "verdict": "incorrect_theorem_application",
+      "reason": "Classical KAM is a persistence theorem under smallness, nondegeneracy and Diophantine hypotheses; eigenspace parameter count is not a frequency count.",
+      "repair_cost": "Specify a Hamiltonian system and prove its applicable hypotheses; a destruction threshold needs a different result.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_026",
+        "page_104_line_027",
+        "page_104_line_028",
+        "page_104_line_029",
+        "page_104_line_030",
+        "page_104_line_031",
+        "page_104_line_032",
+        "page_104_line_033",
+        "page_104_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_026",
+          "pdf_page": 104,
+          "transcription_lf_line": 4985,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_027",
+          "pdf_page": 104,
+          "transcription_lf_line": 4986,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_028",
+          "pdf_page": 104,
+          "transcription_lf_line": 4987,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_029",
+          "pdf_page": 104,
+          "transcription_lf_line": 4988,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_030",
+          "pdf_page": 104,
+          "transcription_lf_line": 4989,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_031",
+          "pdf_page": 104,
+          "transcription_lf_line": 4990,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_032",
+          "pdf_page": 104,
+          "transcription_lf_line": 4991,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_033",
+          "pdf_page": 104,
+          "transcription_lf_line": 4992,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_034",
+          "pdf_page": 104,
+          "transcription_lf_line": 4993,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_threshold_arithmetic",
+      "source_ranges": [
+        [
+          104,
+          31,
+          34
+        ]
+      ],
+      "statement": "The displayed dimension comparison first selects level four.",
+      "premises": [
+        "(2k+1)^2-1 versus rank two"
+      ],
+      "verdict": "threshold_does_not_follow",
+      "reason": "The expression is already 8 at k=1 and exceeds 2 for every positive k.",
+      "repair_cost": "Correct the arithmetic and supply a criterion that actually distinguishes the desired levels.",
+      "formal_status": "GaugeSpectralReductionObstructions.claimed_dimension_exceeds_two_at_every_positive_level",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_031",
+        "page_104_line_032",
+        "page_104_line_033",
+        "page_104_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_031",
+          "pdf_page": 104,
+          "transcription_lf_line": 4990,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_032",
+          "pdf_page": 104,
+          "transcription_lf_line": 4991,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_033",
+          "pdf_page": 104,
+          "transcription_lf_line": 4992,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_034",
+          "pdf_page": 104,
+          "transcription_lf_line": 4993,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_spectral_vs_dynamic",
+      "source_ranges": [
+        [
+          104,
+          35,
+          39
+        ]
+      ],
+      "statement": "Real self-adjoint eigenvalues can be distinguished from dynamical instability.",
+      "premises": [
+        "Self-adjoint spectral data"
+      ],
+      "verdict": "valid_distinction",
+      "reason": "The distinction is meaningful; it does not itself construct an open-system scattering resonance.",
+      "repair_cost": "Retain this distinction while proving the proposed dynamics separately.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_035",
+        "page_104_line_036",
+        "page_104_line_037",
+        "page_104_line_038",
+        "page_104_line_039"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_035",
+          "pdf_page": 104,
+          "transcription_lf_line": 4994,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_036",
+          "pdf_page": 104,
+          "transcription_lf_line": 4995,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_037",
+          "pdf_page": 104,
+          "transcription_lf_line": 4996,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_038",
+          "pdf_page": 104,
+          "transcription_lf_line": 4997,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_039",
+          "pdf_page": 104,
+          "transcription_lf_line": 4998,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_resonance_reduction",
+      "source_ranges": [
+        [
+          104,
+          40,
+          42
+        ]
+      ],
+      "statement": "Dimensional reduction produces four-dimensional complex S-matrix poles for the higher modes.",
+      "premises": [
+        "A reduction to CP^n and scattering continuation"
+      ],
+      "verdict": "missing_dynamics_and_dimension",
+      "reason": "CP^n has real dimension 2n; no coupling, scattering operator or analytic continuation is given.",
+      "repair_cost": "Specify the four-dimensional physical base, open channels and continued resolvent.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_040",
+        "page_104_line_041",
+        "page_104_line_042"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_040",
+          "pdf_page": 104,
+          "transcription_lf_line": 4999,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_041",
+          "pdf_page": 104,
+          "transcription_lf_line": 5000,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_042",
+          "pdf_page": 104,
+          "transcription_lf_line": 5001,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_zero_width",
+      "source_ranges": [
+        [
+          104,
+          43,
+          45
+        ]
+      ],
+      "statement": "All first-three-level particles have zero decay width.",
+      "premises": [
+        "Assigned physical generations"
+      ],
+      "verdict": "empirically_false_for_total_width",
+      "reason": "The assigned second-generation muon has finite measured lifetime about 2.197 microseconds.",
+      "repair_cost": "Correct the stability claim; if a partial geometric channel is intended, define it and include ordinary decay channels.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_104_line_043",
+        "page_104_line_044",
+        "page_104_line_045"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_104_line_043",
+          "pdf_page": 104,
+          "transcription_lf_line": 5002,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_044",
+          "pdf_page": 104,
+          "transcription_lf_line": 5003,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_104_line_045",
+          "pdf_page": 104,
+          "transcription_lf_line": 5004,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_fundamental_curl",
+      "source_ranges": [
+        [
+          105,
+          3,
+          11
+        ]
+      ],
+      "statement": "Coexact S3 curl squares to the Hodge operator and its positive fundamental eigenvalue is two.",
+      "premises": [
+        "Unit round metric, coexact domain and orientation"
+      ],
+      "verdict": "valid_conditional_conflicts_with_earlier_formula",
+      "reason": "This is consistent with the standard sphere spectrum and contradicts the earlier first-eigenvalue convention on p.91.",
+      "repair_cost": "Use one indexing and orientation convention throughout.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_105_line_003",
+        "page_105_line_004",
+        "page_105_line_005",
+        "page_105_line_006",
+        "page_105_line_007",
+        "page_105_line_008",
+        "page_105_line_009",
+        "page_105_line_010",
+        "page_105_line_011"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_105_line_003",
+          "pdf_page": 105,
+          "transcription_lf_line": 5010,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_004",
+          "pdf_page": 105,
+          "transcription_lf_line": 5011,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_005",
+          "pdf_page": 105,
+          "transcription_lf_line": 5012,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_006",
+          "pdf_page": 105,
+          "transcription_lf_line": 5013,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_007",
+          "pdf_page": 105,
+          "transcription_lf_line": 5014,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_008",
+          "pdf_page": 105,
+          "transcription_lf_line": 5015,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_009",
+          "pdf_page": 105,
+          "transcription_lf_line": 5016,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_010",
+          "pdf_page": 105,
+          "transcription_lf_line": 5017,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_011",
+          "pdf_page": 105,
+          "transcription_lf_line": 5018,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_fundamental_frequency",
+      "source_ranges": [
+        [
+          105,
+          12,
+          13
+        ]
+      ],
+      "statement": "The fundamental angular frequency is twice kappa.",
+      "premises": [
+        "Earlier evolution law and positive eigenvalue two"
+      ],
+      "verdict": "conditional_substitution",
+      "reason": "The arithmetic follows if the stated evolution law and its physical time normalization are supplied.",
+      "repair_cost": "Retain the evolution law and physical time identification as explicit premises.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_105_line_012",
+        "page_105_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_105_line_012",
+          "pdf_page": 105,
+          "transcription_lf_line": 5019,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_013",
+          "pdf_page": 105,
+          "transcription_lf_line": 5020,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_weight_multiplicity",
+      "source_ranges": [
+        [
+          105,
+          14,
+          20
+        ]
+      ],
+      "statement": "Every winding sector necessarily has multiplicity n+1.",
+      "premises": [
+        "A selected SU(2) irreducible"
+      ],
+      "verdict": "sector_irrep_conflation",
+      "reason": "A fixed circle weight occurs in infinitely many higher irreducibles; one selected irreducible has dimension n+1 but is not the whole sector.",
+      "repair_cost": "Specify the minimal/subselected module and the form multiplicities.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_105_line_014",
+        "page_105_line_015",
+        "page_105_line_016",
+        "page_105_line_017",
+        "page_105_line_018",
+        "page_105_line_019",
+        "page_105_line_020"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_105_line_014",
+          "pdf_page": 105,
+          "transcription_lf_line": 5021,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_015",
+          "pdf_page": 105,
+          "transcription_lf_line": 5022,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_016",
+          "pdf_page": 105,
+          "transcription_lf_line": 5023,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_017",
+          "pdf_page": 105,
+          "transcription_lf_line": 5024,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_018",
+          "pdf_page": 105,
+          "transcription_lf_line": 5025,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_019",
+          "pdf_page": 105,
+          "transcription_lf_line": 5026,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_020",
+          "pdf_page": 105,
+          "transcription_lf_line": 5027,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_scalar_peter_weyl",
+      "source_ranges": [
+        [
+          105,
+          21,
+          27
+        ]
+      ],
+      "statement": "Scalar Peter-Weyl weights provide the needed coexact one-form spectrum.",
+      "premises": [
+        "L2 functions on SU(2)"
+      ],
+      "verdict": "missing_cotangent_factor",
+      "reason": "The scalar decomposition and its weights are valid; passing to forms adds a representation factor and a coexact constraint.",
+      "repair_cost": "Compute the actual form representation and curl action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_105_line_021",
+        "page_105_line_022",
+        "page_105_line_023",
+        "page_105_line_024",
+        "page_105_line_025",
+        "page_105_line_026",
+        "page_105_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_105_line_021",
+          "pdf_page": 105,
+          "transcription_lf_line": 5028,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_022",
+          "pdf_page": 105,
+          "transcription_lf_line": 5029,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_023",
+          "pdf_page": 105,
+          "transcription_lf_line": 5030,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_024",
+          "pdf_page": 105,
+          "transcription_lf_line": 5031,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_025",
+          "pdf_page": 105,
+          "transcription_lf_line": 5032,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_026",
+          "pdf_page": 105,
+          "transcription_lf_line": 5033,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_027",
+          "pdf_page": 105,
+          "transcription_lf_line": 5034,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_minimal_weight_level",
+      "source_ranges": [
+        [
+          105,
+          28,
+          32
+        ]
+      ],
+      "statement": "Weight n has minimal curl level n and eigenvalue n+1.",
+      "premises": [
+        "Scalar weight bound"
+      ],
+      "verdict": "not_proved_for_forms",
+      "reason": "The scalar bound does not establish the form representation, curl eigenvalue or indexing.",
+      "repair_cost": "Derive the minimum in the actual coexact one-form weight decomposition.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_105_line_028",
+        "page_105_line_029",
+        "page_105_line_030",
+        "page_105_line_031",
+        "page_105_line_032"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_105_line_028",
+          "pdf_page": 105,
+          "transcription_lf_line": 5035,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_029",
+          "pdf_page": 105,
+          "transcription_lf_line": 5036,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_030",
+          "pdf_page": 105,
+          "transcription_lf_line": 5037,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_031",
+          "pdf_page": 105,
+          "transcription_lf_line": 5038,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_032",
+          "pdf_page": 105,
+          "transcription_lf_line": 5039,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_commuting_tori",
+      "source_ranges": [
+        [
+          105,
+          33,
+          36
+        ]
+      ],
+      "statement": "The left/right torus isometries commute with curl and give weight decompositions.",
+      "premises": [
+        "Orientation-preserving isometries of round S3"
+      ],
+      "verdict": "valid_conditional_symmetry",
+      "reason": "Natural pullback by these isometries commutes with d and star; this gives weights, not a classification of their flows.",
+      "repair_cost": "Distinguish the Lie-derivative action from the vector field itself and analyze the weights explicitly.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_105_line_033",
+        "page_105_line_034",
+        "page_105_line_035",
+        "page_105_line_036"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_105_line_033",
+          "pdf_page": 105,
+          "transcription_lf_line": 5040,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_034",
+          "pdf_page": 105,
+          "transcription_lf_line": 5041,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_035",
+          "pdf_page": 105,
+          "transcription_lf_line": 5042,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_036",
+          "pdf_page": 105,
+          "transcription_lf_line": 5043,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "reduction_torus_modes_statement",
+      "source_ranges": [
+        [
+          105,
+          37,
+          41
+        ]
+      ],
+      "statement": "Minimal levels one through three support the stated integrable torus fields and level four fails.",
+      "premises": [
+        "Theorem 47 with proof continuing on p.106"
+      ],
+      "verdict": "construction_not_established",
+      "reason": "The continuation supplies neither a global field nor an extension calculation; it identifies transformation weights with trajectory slope and conflicts with translation invariance of a real linear torus flow.",
+      "repair_cost": "Construct a real globally smooth curl eigenfield, prove endpoint regularity and compute its actual periodic orbits.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment; source mapping does not establish atomic completeness. Written geometric bridges are distinguished from checked algebra.",
+      "source_unit_ids": [
+        "page_105_line_037",
+        "page_105_line_038",
+        "page_105_line_039",
+        "page_105_line_040",
+        "page_105_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_105_line_037",
+          "pdf_page": 105,
+          "transcription_lf_line": 5044,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_038",
+          "pdf_page": 105,
+          "transcription_lf_line": 5045,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_039",
+          "pdf_page": 105,
+          "transcription_lf_line": 5046,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_040",
+          "pdf_page": 105,
+          "transcription_lf_line": 5047,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_105_line_041",
+          "pdf_page": 105,
+          "transcription_lf_line": 5048,
+          "transcription_column": 1
+        }
+      ],
+      "continuation_review_file": "torus_determinant_pending_review.md",
+      "continuation_read_pages": [
+        106,
+        107
+      ]
+    }
+  ]
+}

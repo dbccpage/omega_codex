@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=composition.schema.json
+# Allocate IDs once; preserve them through explicit revisions.
+assumptions: []
+bindings: {}
+claims: []
+counts:
+  additional_assumption_audit_fields: 0
+  distinct_expression_texts: 0
+  editorial_reading_math_occurrences: 0
+  located_printed_equation_tags: 0
+  math_occurrences: 0
+  named_heading_candidates: 0
+  numbered_sections: 0
+  recorded_premise_entries: 0
+  restored_source_math_occurrences: 0
+  review_claims: 0
+  source_pages: 0
+  source_units: 0
+coverage:
+  all_hypotheses_extracted: false
+  all_named_statement_boundaries_registered: false
+  all_sections_semantically_delimited: false
+  every_pdf_equation_identified: false
+  every_pdf_equation_location_verified: false
+  scientific_review_complete: false
+  scope: Template only. Register source objects, exact representations, locations and unresolved obligations before
+    claiming coverage.
+  source_conversion_complete: false
+expressions: []
+generation: 0
+hash_policy:
+  file: SHA-256 of exact bytes
+  math_expression: 'Pinned kit normalized(): CRLF to LF and outer strip only; no algebraic or internal-whitespace
+    normalization'
+  record: 'Pinned kit canonical(): JSON ensure_ascii=False, sort_keys=True, separators comma/colon, UTF-8; not claimed
+    to be RFC 8785'
+  review_invalidation: Compare review_input_sha256 plus dependent input versions; changed record, assumption, source
+    or relationship makes prior evidence stale. This checkpoint records inputs, not an automatic watcher.
+  text: SHA-256 of UTF-8 text; normalization only when the field explicitly says so
+identity_policy: IDs allocated once from paper identity and existing local keys; retain them on intentional revision.
+  Never regenerate IDs from edited content or current occurrence order. Split/merge/reorder needs explicit lineage.
+named_statements: []
+occurrences: []
+paper_id: null
+previous_registry_sha256: null
+recorded_at: Fill with the UTC capture time
+reused_implementation: {}
+schema: omega.external-paper-composition.v0.1.0
+sections: []
+source_edition_id: null
+source_pdf:
+  path: original.pdf
+  sha256: null
+  page_count: 0
+source_unit_hashes: []
+mode: template

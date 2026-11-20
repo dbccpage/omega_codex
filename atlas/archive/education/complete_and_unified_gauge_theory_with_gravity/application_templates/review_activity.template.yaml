@@ -1,0 +1,70 @@
+schema_version: paper-review-activity/v0.1.0
+mode: template
+activity_id: null
+activity_kind: llm_review
+state: not_run
+started_at: null
+ended_at: null
+actor:
+  kind: llm
+  reviewer_id: null
+  display_name: null
+  provider: null
+  requested_model: null
+  resolved_model_id: null
+  model_version: null
+  metadata_status: unavailable
+  missing_metadata_reason: 'Template: no invocation has occurred.'
+toolchain:
+  application_revision: null
+  parser_name: null
+  parser_version: null
+  checker_versions: []
+inputs: []
+prompt:
+  system_artifact: null
+  developer_artifact: null
+  user_artifact: null
+  rendered_request_artifact: null
+  parameters: {}
+  retrieved_artifacts: []
+response:
+  provider_request_id: null
+  raw_artifact: null
+  parsed_artifacts: []
+  finish_reason: null
+  usage: null
+  cost: null
+outputs: []
+parent_activity_ids: []
+attempt: 1
+retry_of: null
+checks:
+  source_byte_identity: not_checked
+  pdf_to_extraction_fidelity: not_checked
+  text_to_markdown_fidelity: not_checked
+  mathematical_validity: not_checked
+  citation_support: not_checked
+  reviewer_metadata_completeness: not_checked
+  replayability: not_checked
+decision:
+  status: unreviewed
+  decided_by: null
+  reason: null
+  evidence_artifacts: []
+integrity:
+  canonicalization: UTF-8 JSON, sorted keys, compact separators, ensure_ascii=false;
+    no Unicode normalization; excludes event_sha256 and signature only
+  previous_event_sha256: null
+  event_sha256: null
+  signature: null
+privacy:
+  raw_artifact_access: private_review_store
+  redaction_manifest: null
+  secrets_recorded: false
+limits:
+- Template is not an executed review.
+- A digest proves byte identity, not correct extraction, reviewer identity or mathematical
+  truth.
+- Unknown provider/model metadata must remain unknown; do not infer an API model ID
+  from a product label.

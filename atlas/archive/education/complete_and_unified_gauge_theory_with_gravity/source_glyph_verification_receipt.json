@@ -1,0 +1,87 @@
+{
+  "schema": "source_font_recovery_verification.v1",
+  "recorded_at": "2026-11-14T01:02:01.115140+00:00",
+  "full_goal_complete": false,
+  "bindings": {
+    "source_glyph_font_evidence.json": "bf0f92e9a4ef2a4fbc2c332d0d077d65c8f647c64f442304cd1b79cbf96aead4",
+    "source_glyph_revision_receipt.json": "46642da9b2cb5b9c16648fad64472e1ca8dfd224930805bcd9b27eff1cfc5b95",
+    "source_edition.md": "638c6e256df95962c87d1fa5d9f1468c1540fcaa873610592452d167b1730019",
+    "source_edition_map.json": "8902984680822838711a55b5474446cfeb88a1819869ce10c85c41dd0fade3b0",
+    "source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "source_units.jsonl": "76f208749ec4b45ddc6bf75cd6e423007dc344e658cd16d0975b3b57f3b90953"
+  },
+  "embedded_font_check": {
+    "font_object_xref": 42,
+    "font_program_sha256": "d6f396f22b552056a70a76ea529ff471607bfd31a698ed63400fbe96c35f7c60",
+    "unicode_cmap_sha256": "d4c58527291d0b361586220f0244f9fe222a84b6756e0ad71c414479ade5e98b",
+    "glyph_occurrences_verified": 759,
+    "distinct_encoded_glyphs": 51,
+    "tool_chunk": "528128"
+  },
+  "checks": {
+    "source_pages": 247,
+    "exact_inverse_page_reconstructions": 247,
+    "decoded_displayed_source_lines": 10792,
+    "source_fragment_bindings": 11394,
+    "fragment_display_statuses": {
+      "only_removed_running_furniture": 591,
+      "body_present": 10800,
+      "folded_into_assembled_glyph": 3
+    },
+    "font_glyph_occurrences": 759,
+    "normalized_symbols": 653,
+    "originally_marked_control_glyphs_resolved": 446,
+    "additional_control_glyphs_resolved": 8,
+    "space_encoded_parentheses_recovered": 2,
+    "remaining_control_glyph_markers": 0,
+    "ordinary_body_letters_changed_without_font_binding": 0,
+    "supplementary_mathematical_readings_unchanged": 283,
+    "figure_text_records_unchanged": 65,
+    "unchanged_prior_artifact_bindings": 211
+  },
+  "observed_steps": [
+    {
+      "tool_chunk": "6582e7",
+      "result": "Original font program identified control codes as delimiters; eight tabs identified as closing braces."
+    },
+    {
+      "tool_chunk": "e5b551",
+      "result": "All 757 non-space extension-font glyphs bound to exact unchanged extraction positions. One clipped closing brace lacks an on-page geometry record."
+    },
+    {
+      "tool_chunk": "ab2a4f",
+      "result": "Two genuine space-encoded opening parentheses recovered by matching non-synthetic glyph origins. All 759 pieces grouped into 653 symbols."
+    },
+    {
+      "tool_chunk": "3a8521",
+      "result": "Working source edition and all line/fragment mappings updated; no control-glyph markers remain."
+    },
+    {
+      "tool_chunk": "c82f6c",
+      "result": "All 247 original page extractions reconstructed exactly from the edited body and transformation record."
+    },
+    {
+      "tool_chunk": "528128",
+      "result": "Recorded font encoding and CMap compared directly to original embedded PDF bytes."
+    },
+    {
+      "tool_chunk": "1bb7af",
+      "result": "All 25 temporary rendering/extraction files deleted after absolute-path and reparse-point checks."
+    }
+  ],
+  "cleanup": {
+    "path": "tmp/pdfs/source_glyphs",
+    "files_removed": 25,
+    "bytes_removed": 4704036,
+    "absent_verified": true,
+    "new_worktrees": 0,
+    "new_branches": 0
+  },
+  "limits": [
+    "These are source-transcription repairs, not repairs of the author’s mathematics.",
+    "Font decoding and component grouping do not complete fraction, script, matrix, accent, underbrace-span, table or figure reconstruction.",
+    "The closing brace on page 175 is encoded outside the original visible page boundary; its font identity is checked, but complete visible layout remains unverified.",
+    "All prior mathematical claim assessments, graphs, Lean proofs and Rust implementations remain unchanged.",
+    "The final semantic completeness review and final reader PDF remain unfinished."
+  ]
+}

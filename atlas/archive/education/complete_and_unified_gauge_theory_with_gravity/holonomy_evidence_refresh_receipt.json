@@ -1,0 +1,240 @@
+{
+  "schema": "holonomy_evidence_refresh.v1",
+  "recorded_at": "2026-11-14T01:17:24.804006+00:00",
+  "full_goal_complete": false,
+  "bindings": {
+    "README.md": "952849d83dd540fd7597aca4dedae765025aaa66982ca90271cb23209fc7c4e2",
+    "claim_dag.json": "99c1c7d05751ea338b58053e8432e37b5595884c61819328d2fa3e77787eb40c",
+    "claim_dag_rust_receipt.json": "2648c66b7f5074e8e66e338da6211c5b03e34a2cd8da43c4be012deb0e17e86f",
+    "dissection.md": "615a62cb21f9d1133fa1800c8c443a0bcf85d300d75ca10e2f825656c36674a3",
+    "holonomy_evidence_graph_replay.json": "24720649ca204477ca8e9fc76945620ad1aa99acf0529c6365d27a4181c0b02b",
+    "holonomy_evidence_refresh_revision.json": "cbee1971dbaf5970025bf32117dce5f22dcc799a59c55aa0ffa97a640ce1ae8f",
+    "holonomy_quantization_claims.json": "b83b0b86af3e4a4461f8fceffc4591ee9d15182a204413e2847340e6cfe145cf",
+    "holonomy_quantization_claims.md": "5f712cb7308c8d2f186a9f8969779cdd3a001316281dad4e1dc35648f56ef2d0",
+    "holonomy_quantization_review.md": "cdf53639465fba5e396b1bfec25358df6a440cf49767adb631a8bf8cc4936ef7",
+    "reader_evidence_guide.md": "19cba8a3856f996822d780b24c14c1632f95bb7ba79d1e7e1592f5da06f74cbf",
+    "reader_evidence_index.json": "0a71d9935bd778718e7701d5c607fd2569da58b92431fe700d39eb6abace060d",
+    "source_dependency_cycles.json": "00fac5f64592d0b565cea4e0e82975a90a2e7b100a11a9c139615356fbc6a0a2",
+    "source_dependency_graph.json": "2b4354218b1221089b78709374662302dd4f825686351a76e9efc06cfbe8c197",
+    "source_edition_receipt.json": "e383581134662d8d6208087f55726d9f83a4630a69a94e808f0f77209a0528d0",
+    "source_mapping_receipt.json": "be43fd2544463b6d8c3a8903a8a9aaf5f37bd2efdf45a8cf5c2d89ddbd22a4a5"
+  },
+  "changed_claims": [
+    "holonomy_expanded_cubic_vertices",
+    "holonomy_expanded_quartic_vertices",
+    "holonomy_expanded_gauge_kinetics",
+    "holonomy_expanded_neutral_quark_current",
+    "holonomy_phase_projection_entropy",
+    "holonomy_topological_entropy_bound",
+    "holonomy_second_law",
+    "holonomy_fixed_holonomy"
+  ],
+  "component_comparisons": [
+    {
+      "earlier_claim": "af_zww_cubic",
+      "earlier_ranges": [
+        [
+          60,
+          7,
+          10
+        ]
+      ],
+      "repeated_ranges": [
+        [
+          85,
+          8,
+          11
+        ]
+      ],
+      "earlier_extracted_sha256": "0b2f2ff022c0d6435bbb96b87c2bdcc0e3f09f6015ef6ea4ed5416ee0aa2b082",
+      "repeated_extracted_sha256": "0b2f2ff022c0d6435bbb96b87c2bdcc0e3f09f6015ef6ea4ed5416ee0aa2b082",
+      "normalization": "Remove whitespace only; for AZWW also remove the final earlier equation label (17).",
+      "removed_earlier_equation_label": null,
+      "equal_after_normalization": true,
+      "normalized_expression_sha256": "88c8b2259d5d5c0c14d3ba1eef1706437bf676ff0eaef80ec1b45f2b19b20c67"
+    },
+    {
+      "earlier_claim": "af_aww_cubic",
+      "earlier_ranges": [
+        [
+          60,
+          11,
+          14
+        ]
+      ],
+      "repeated_ranges": [
+        [
+          85,
+          12,
+          15
+        ]
+      ],
+      "earlier_extracted_sha256": "ffcc4b05b3b0e51735bcad799860ba2bf9932e3fc97c5be37d7ab4525ac52c07",
+      "repeated_extracted_sha256": "ffcc4b05b3b0e51735bcad799860ba2bf9932e3fc97c5be37d7ab4525ac52c07",
+      "normalization": "Remove whitespace only; for AZWW also remove the final earlier equation label (17).",
+      "removed_earlier_equation_label": null,
+      "equal_after_normalization": true,
+      "normalized_expression_sha256": "011f1ef140df1d83dadb41b5c369ea7810dbe250437e1b1dd12d742c107cc5d9"
+    },
+    {
+      "earlier_claim": "af_wwww_quartic",
+      "earlier_ranges": [
+        [
+          60,
+          15,
+          15
+        ]
+      ],
+      "repeated_ranges": [
+        [
+          85,
+          16,
+          16
+        ]
+      ],
+      "earlier_extracted_sha256": "37f7781baac3b8c289705bf8be4ffc8e6f89433e15d8f94d4d482b506b404575",
+      "repeated_extracted_sha256": "37f7781baac3b8c289705bf8be4ffc8e6f89433e15d8f94d4d482b506b404575",
+      "normalization": "Remove whitespace only; for AZWW also remove the final earlier equation label (17).",
+      "removed_earlier_equation_label": null,
+      "equal_after_normalization": true,
+      "normalized_expression_sha256": "b6b379ddd23a0a99371abcf05377381da491cb239db804dc64670ec373b0f6dc"
+    },
+    {
+      "earlier_claim": "af_zzww_quartic",
+      "earlier_ranges": [
+        [
+          60,
+          16,
+          16
+        ]
+      ],
+      "repeated_ranges": [
+        [
+          85,
+          17,
+          17
+        ]
+      ],
+      "earlier_extracted_sha256": "9a0efb7541e84a64781418c3215d8063e41980bdc191e9b6dd6db8b2376df28c",
+      "repeated_extracted_sha256": "9a0efb7541e84a64781418c3215d8063e41980bdc191e9b6dd6db8b2376df28c",
+      "normalization": "Remove whitespace only; for AZWW also remove the final earlier equation label (17).",
+      "removed_earlier_equation_label": null,
+      "equal_after_normalization": true,
+      "normalized_expression_sha256": "192d4d440a8c2fca388d5daa394eb0ea70afb0efd0f3d6b0b363790e91c6f4fd"
+    },
+    {
+      "earlier_claim": "af_aaww_quartic",
+      "earlier_ranges": [
+        [
+          60,
+          17,
+          17
+        ]
+      ],
+      "repeated_ranges": [
+        [
+          85,
+          18,
+          18
+        ]
+      ],
+      "earlier_extracted_sha256": "62da9baa345be3bd735cc4145eb2c19d650f7005d86e2a0af57d175d3a426a7f",
+      "repeated_extracted_sha256": "62da9baa345be3bd735cc4145eb2c19d650f7005d86e2a0af57d175d3a426a7f",
+      "normalization": "Remove whitespace only; for AZWW also remove the final earlier equation label (17).",
+      "removed_earlier_equation_label": null,
+      "equal_after_normalization": true,
+      "normalized_expression_sha256": "8e3305ed8034c0cb0d0d0b9539a017e2e3d925eec3ae219f4bac32a9adbe688d"
+    },
+    {
+      "earlier_claim": "af_azww_quartic",
+      "earlier_ranges": [
+        [
+          60,
+          18,
+          18
+        ]
+      ],
+      "repeated_ranges": [
+        [
+          85,
+          19,
+          19
+        ]
+      ],
+      "earlier_extracted_sha256": "9345254a75e2c17fc489036d8120c02ef0be8a8ad8344e58446516d918befe12",
+      "repeated_extracted_sha256": "77802f10e487a255533db5fce1d30b5693240b0cbd23e089587d73549e1ec55e",
+      "normalization": "Remove whitespace only; for AZWW also remove the final earlier equation label (17).",
+      "removed_earlier_equation_label": "(17)",
+      "equal_after_normalization": true,
+      "normalized_expression_sha256": "eee52fa11c295e993f24e9e5a279df0c1e20c9c2f588e1ea2c21c3908e545d6a"
+    }
+  ],
+  "graph_checks": {
+    "source_dependency_graph.json": {
+      "nodes": 4821,
+      "edges": 5537,
+      "scope_changes": 8,
+      "all_other_fields_unchanged": true
+    },
+    "claim_dag.json": {
+      "nodes": 4823,
+      "edges": 5531,
+      "scope_changes": 8,
+      "all_other_fields_unchanged": true
+    }
+  },
+  "checks": {
+    "total_provisional_assessments": 3852,
+    "all_have_statement_verdict_reason_repair_cost_and_formal_scope": true,
+    "empty_premises_lists_across_existing_ledgers": 153,
+    "semantic_completeness_certified": false,
+    "holonomy_assessments": 69,
+    "source_assignments_unchanged": true,
+    "existing_declarations_reused": 19,
+    "existing_lean_modules_reused": 4,
+    "new_lean_declarations": 0,
+    "all_27_formal_source_bindings_unchanged": true,
+    "selected_reader_references": {
+      "claim_references": 73,
+      "distinct_claims": 72,
+      "formal_references": 77,
+      "distinct_formal_declarations": 76
+    },
+    "qualified_reference_components_preserved": 2,
+    "condensed_graph_accepted": true,
+    "raw_graph_cycle_rejection_preserved": true,
+    "negative_controls": {
+      "directed_cycle_refused": true,
+      "duplicate_identity_refused": true,
+      "missing_endpoint_refused": true
+    },
+    "local_links_by_file": {
+      "README.md": 22,
+      "dissection.md": 27,
+      "reader_evidence_guide.md": 342,
+      "holonomy_quantization_review.md": 7,
+      "holonomy_quantization_claims.md": 200,
+      "source_edition.md": 985
+    },
+    "unchanged_prior_artifact_bindings": 206
+  },
+  "scope": [
+    "The 3852-record check verifies field presence and binding consistency, not final semantic atomic completeness or correctness of each assessment.",
+    "The six repeated weak-sector interaction expressions inherit the existing conditional component comparison. The universal-action reduction and numerical couplings remain unproved.",
+    "Kinetic and neutral-current checks are local matrix/coefficient evidence. Global realization and full Standard Model formalization remain separate.",
+    "Global-phase checks are finite matrix identities; density interpretation, continuous channels and entropy dynamics are written or open.",
+    "No source text, source-unit assignment, Lean module, Rust implementation or graph edge changes.",
+    "Historical checkpoints remain byte-recoverable from the revision receipt."
+  ],
+  "execution_evidence": {
+    "component_comparison_chunk": "8202bf",
+    "assessment_update_chunk": "18ba69",
+    "graph_replay_chunk": "c5a481",
+    "binding_refresh_chunk": "945a6c"
+  },
+  "cleanup": {
+    "temporary_files_created": 0,
+    "new_worktrees": 0,
+    "new_branches": 0
+  }
+}

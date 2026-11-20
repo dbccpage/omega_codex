@@ -1,0 +1,231 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T22:35:42.558491+00:00",
+  "command": "lake env lean GaugeActionFoundationChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeActionFoundationChecks.abelian_killing_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.central_pairing_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.central_pairing_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.central_pairing_not_killing_multiple' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeActionFoundationChecks.invariant_linear_form_zero_of_bracket_span' depends on axioms: [propext, Quot.sound]\n'GaugeActionFoundationChecks.matrix_commutator_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.derivative_square_not_maxwell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.neutral_lepton_convention' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.neutral_quark_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.printed_down_current_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.common_axial_convention_cannot_repair' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeActionFoundationChecks.trivial_bundle_curvature_coefficient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "tool_result": {
+    "command": "lake env lean GaugeActionFoundationChecks.lean",
+    "cwd": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics/lean4",
+    "chunk_id": "32fa92",
+    "exit_code": 0,
+    "stdout": "'GaugeActionFoundationChecks.abelian_killing_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.central_pairing_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.central_pairing_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.central_pairing_not_killing_multiple' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeActionFoundationChecks.invariant_linear_form_zero_of_bracket_span' depends on axioms: [propext, Quot.sound]\n'GaugeActionFoundationChecks.matrix_commutator_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.derivative_square_not_maxwell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.neutral_lepton_convention' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.neutral_quark_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.printed_down_current_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeActionFoundationChecks.common_axial_convention_cannot_repair' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeActionFoundationChecks.trivial_bundle_curvature_coefficient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "scope": "Actual Mathlib Killing and invariant forms on an Abelian algebra, a bracket-spanning obstruction to invariant linear functionals, matrix commutator trace and a symmetric-derivative kinetic witness, exact lepton/quark vector-axial coefficients, and one derivative for a written trivial-bundle example. No full principal-bundle, differential-form, integration, quantum-field or Standard Model theorem is asserted.",
+  "source": "lean4/GaugeActionFoundationChecks.lean",
+  "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+  "declarations": [
+    "GaugeActionFoundationChecks.abelian_killing_zero",
+    "GaugeActionFoundationChecks.central_pairing_invariant",
+    "GaugeActionFoundationChecks.central_pairing_positive",
+    "GaugeActionFoundationChecks.central_pairing_not_killing_multiple",
+    "GaugeActionFoundationChecks.invariant_linear_form_zero_of_bracket_span",
+    "GaugeActionFoundationChecks.matrix_commutator_trace_zero",
+    "GaugeActionFoundationChecks.derivative_square_not_maxwell",
+    "GaugeActionFoundationChecks.neutral_lepton_convention",
+    "GaugeActionFoundationChecks.neutral_quark_coefficients",
+    "GaugeActionFoundationChecks.printed_down_current_ne",
+    "GaugeActionFoundationChecks.common_axial_convention_cannot_repair",
+    "GaugeActionFoundationChecks.trivial_bundle_curvature_coefficient"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_declaration": {
+    "GaugeActionFoundationChecks.abelian_killing_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.central_pairing_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.central_pairing_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.central_pairing_not_killing_multiple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.invariant_linear_form_zero_of_bracket_span": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.matrix_commutator_trace_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.derivative_square_not_maxwell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.neutral_lepton_convention": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.neutral_quark_coefficients": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.printed_down_current_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.common_axial_convention_cannot_repair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionFoundationChecks.trivial_bundle_curvature_coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "direct_mathlib_source_bindings": [
+    {
+      "module": "Mathlib.Algebra.Lie.TraceForm",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Algebra/Lie/TraceForm.lean",
+      "source_sha256": "84cad75960d0a242306a4b7d2d13c10303e8553640dedf1fe3ef67475ec57ecc"
+    },
+    {
+      "module": "Mathlib.Algebra.Lie.Matrix",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Algebra/Lie/Matrix.lean",
+      "source_sha256": "4ac5bce8f161ef0c28422c7b0dc67581ef0c5d861c3105dee38b6aaee9ca40e7"
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.Matrix.Trace",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Trace.lean",
+      "source_sha256": "136152fc4a3b518eaeeeec9b1d0315a1f58993ccd5605845acfe77ed5201936d"
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.Matrix.Notation",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/Notation.lean",
+      "source_sha256": "976a8bc1e9de52bb6d8022421e5df86763f2f578935548cd62426c2a91b95039"
+    },
+    {
+      "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean",
+      "source_sha256": "4e2befb3852a206a3c96507564b05ff1067e148960d434e3dc7342bd30410bb0"
+    },
+    {
+      "module": "Mathlib.Tactic.FinCases",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Tactic/FinCases.lean",
+      "source_sha256": "a4fcf1e903a3011bdbcbc45bb2fac15d5a0d22601106d4f9e5ccb23bacf08d22"
+    },
+    {
+      "module": "Mathlib.Tactic.NormNum",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Tactic/NormNum.lean",
+      "source_sha256": "6f708e7b960ea932d8cae7c8e23068e9ffe8f6120e74bd65ccabdc9eb81865d3"
+    },
+    {
+      "module": "Mathlib.Tactic.Linarith",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "d26c3a356e96444bde9eca45138b08bfe71eb3b351f38b92579333b83145f043"
+    },
+    {
+      "module": "Mathlib.Tactic.Ring",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Tactic/Ring.lean",
+      "source_sha256": "63c6a7f02913e53cae0020488e9b7fb5a0243903671b28dd3810d5dfc60bab73"
+    }
+  ],
+  "local_imports": [],
+  "reused_existing_evidence": [
+    {
+      "receipt": "calibration_appendix_lean_receipt.json",
+      "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+      "declarations": 10,
+      "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+      "receipt_sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71"
+    },
+    {
+      "receipt": "determinant_lean_receipt.json",
+      "source": "lean4/GaugeDeterminantInformationLoss.lean",
+      "declarations": 4,
+      "source_sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+      "receipt_sha256": "be0d0da7b61ddf5bffc8fcde8e5602ebfb88df2253a80ae6193aa16d8967cd66"
+    },
+    {
+      "receipt": "five_sphere_lean_receipt.json",
+      "source": "lean4/GaugeFiveSphereObstructions.lean",
+      "declarations": 20,
+      "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+      "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a"
+    },
+    {
+      "receipt": "flavor_phase_lean_receipt.json",
+      "source": "lean4/GaugeFlavorPhaseObstructions.lean",
+      "declarations": 30,
+      "source_sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+      "receipt_sha256": "2df61b233ba25f9faac45cdf995cba26a8819e5302099256482fcd92b595cd7a"
+    },
+    {
+      "receipt": "neutrino_mode_lean_receipt.json",
+      "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+      "declarations": 16,
+      "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+      "receipt_sha256": "d5feaf5ff1540e8263ea40618f1d195e73f4f475189a5e57d071676cf338be94"
+    },
+    {
+      "receipt": "regularization_anomaly_lean_receipt.json",
+      "source": "lean4/GaugeRegularizationAnomalyObstructions.lean",
+      "declarations": 41,
+      "source_sha256": "891b3646072cb0ff94717c7415e24a50c423f4bc0daf6261293957411a94c7a1",
+      "receipt_sha256": "678a8d82dadaf8404921ae0081e7cd4293156c9d22a787ff8ac836315ddf4a5e"
+    },
+    {
+      "receipt": "torsion_quadratic_lean_receipt.json",
+      "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+      "declarations": 8,
+      "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+      "receipt_sha256": "46dfed2d2fecb3cf0a51c6fe76886841ebc9a1ddc2d999bba473b897ed3a78d7"
+    },
+    {
+      "source": "lean4/GaugeIntroductionChecks.lean",
+      "source_sha256": "ecf9433383ccd304865fe68f21531caecb67c063a8aa9ffaf9c6f1c93c8c1fc0",
+      "receipt": "introduction_lean_receipt.json",
+      "receipt_sha256": "5dacec29c94b1cef7b42886b88c3175ed1dd02daa1ce8044ba5077d11113bc07",
+      "declarations": 4
+    },
+    {
+      "source": "lean4/GaugeGroupGravityChecks.lean",
+      "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+      "receipt": "group_gravity_lean_receipt.json",
+      "receipt_sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145",
+      "declarations": 8
+    }
+  ],
+  "reuse_scope": "Nine existing source/receipt bindings revalidated; these modules were not rebuilt. No duplicate Rust matrix or Lie implementation.",
+  "prior_failed_attempts": [
+    {
+      "chunk_id": "0ea026",
+      "accepted": false,
+      "reason": "Unannotated existential bracket variables and an over-aggressive simplification left two declarations unproved. That failed run included a temporary sorryAx report and is not accepted evidence."
+    }
+  ],
+  "repository_acceptance_score": "incomplete",
+  "limits": [
+    "The bracket-spanning hypothesis must be proved for an intended sector.",
+    "The one-dimensional Abelian model is the Lie-algebra model; no global U(1) bundle is formalized.",
+    "The derivative-table witness is pointwise; the compact-support pure-gauge argument is written separately.",
+    "Neutral-current statements use explicitly supplied weak-isospin, charge and lepton conventions, not a full quantum field theory.",
+    "The sine derivative does not formalize the global trivial-bundle contact calculation.",
+    "Direct Mathlib source hashes are provenance bindings; a fresh dependency rebuild is not claimed."
+  ]
+}

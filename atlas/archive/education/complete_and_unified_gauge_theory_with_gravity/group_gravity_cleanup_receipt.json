@@ -1,0 +1,130 @@
+{
+  "schema": "group_gravity_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T21:53:59.0772528Z",
+  "removed": [
+    {
+      "path": "tmp/pdfs/group_gravity_review-030.png",
+      "bytes": 207723,
+      "sha256": "5e56bca099541933055cfd1ab90c4bb139931a5c647eca9e672698c27d7b2883"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-031.png",
+      "bytes": 335369,
+      "sha256": "0eba82eb633e09a9325bef732d04bfd7809487d92d5070e16cfb3069bec7c9e9"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-032.png",
+      "bytes": 343948,
+      "sha256": "dd7d0d61944d13f313518f997668f32bdaab62b55eb8c48efe2383a02aa0d724"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-033.png",
+      "bytes": 271551,
+      "sha256": "96401a6eef0d51f825dd0013c2e99b9e2d41a3cac8157992d9273b1c8c4944ef"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-034.png",
+      "bytes": 189817,
+      "sha256": "3fd771853a1f181c38e1184bdeefe87de66515ebcb835f56354feb4a489ace06"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-035.png",
+      "bytes": 334954,
+      "sha256": "3ba0b0fb389b687f7040c809be0bee2100b4b1929b75214838fa9fb674d21781"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-036.png",
+      "bytes": 251928,
+      "sha256": "72eb577124fb4c6fdfbc884e22021fdcf3d9508b8543ccc2341006d58d0350b4"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-037.png",
+      "bytes": 514793,
+      "sha256": "9e2152c02e73d5f96ebf67dbe604b1f4f9e52daac322bb4801bfec956c37c8d3"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-038.png",
+      "bytes": 269280,
+      "sha256": "0752345e04e0a18b888284d0ef7083acb4a6ffcab7d9bf29d10b098eb1b074c0"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-039.png",
+      "bytes": 282776,
+      "sha256": "46e5a1ebd127d773c449e8f3de32aedd58d719df843737203561344544bd3581"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-040.png",
+      "bytes": 176617,
+      "sha256": "29404767c56ad18f6139d3979bef1988c80fd9591b59f6299501705b01c210db"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-041.png",
+      "bytes": 519331,
+      "sha256": "da6d553c0bd11d98162941024898a3a9cc25d3ab63611fce175affd21fedb4bd"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-042.png",
+      "bytes": 292232,
+      "sha256": "5dadc6b58c2aed1a14ee165ad6d55518a5aa5b423bd04ae67c8caf07ce024f44"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-043.png",
+      "bytes": 248048,
+      "sha256": "9cefc1e0d17848c997a9f2c60c1add54ea8025db3a29d46b2aaccc2dad4c0dbf"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-044.png",
+      "bytes": 107856,
+      "sha256": "390ca0a781af5d5de1389c5e6e0c71147c0aac7c3455473cd013b9b800f5b2bf"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-045.png",
+      "bytes": 222791,
+      "sha256": "f404c1f32eafc89d1b18e6af9310e74339b304f831fb1d1e4af7b8da4e831524"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-046.png",
+      "bytes": 156465,
+      "sha256": "91d4043e1b5f743d0a8b1e895f989740d311a2020f4ccc7787c338cb4f4a15ef"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-047.png",
+      "bytes": 158789,
+      "sha256": "e7c9991ddea43e2656d8bc300d4bcba29af4f93d0ea473023e9920089be9718d"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-048.png",
+      "bytes": 191624,
+      "sha256": "430aae464408fbe8ad2c2457f8e0844ab55af5d5d3b65504b89d91a067302f7e"
+    },
+    {
+      "path": "tmp/pdfs/group_gravity_review-049.png",
+      "bytes": 527472,
+      "sha256": "4548bbdc28f3e70497db043ae2f96a98cc9749c15d2adbe4d9f8ec9c78df941a"
+    },
+    {
+      "path": "tmp/pdfs/group_figure6_detail.png",
+      "bytes": 911493,
+      "sha256": "92098d0d833be96a54cf0debfc40b4cd655b57c41ef25392e82d5cfd456699ea"
+    }
+  ],
+  "removed_files": 21,
+  "removed_bytes": 6514857.0,
+  "all_removed": true,
+  "cleanup_method": "Verified absolute paths under workspace tmp/pdfs, ordinary files, exact recorded sizes and SHA-256; removed exact LiteralPath files and checked absence.",
+  "worktree_created": false,
+  "branch_created": false,
+  "chat_attached_worktrees": [],
+  "former_review_branches_absent": [
+    "review/pr621",
+    "review/classical_action_external_review"
+  ],
+  "preserved": [
+    "Original PDF",
+    "Durable audit source and evidence",
+    "Primary checkout",
+    "Unrelated worktrees and branches",
+    "Existing build caches",
+    "Active incomplete goal"
+  ]
+}

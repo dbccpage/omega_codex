@@ -1,0 +1,19 @@
+{
+  "schema": "group_gravity_mapping_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T22:20:51.3409345Z",
+  "total_files": 1,
+  "total_bytes": 109289,
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\group_mapping_input.json",
+      "bytes": 109289,
+      "sha256": "a7904fc6ca37d96f4733ee651385ed1767fde204b825a54d58bd80ce2fb5c013",
+      "purpose": "Temporary input for the verified 329-assessment mapping; its statements, families and source ranges are retained in the durable ledger."
+    }
+  ],
+  "new_branches": 0,
+  "new_worktrees": 0,
+  "attached_worktrees": [],
+  "prior_group_images_still_absent": 21,
+  "scope": "Only the exact chat-owned scratch input was deleted. Existing worktrees, source files, caches and durable review artifacts were preserved."
+}

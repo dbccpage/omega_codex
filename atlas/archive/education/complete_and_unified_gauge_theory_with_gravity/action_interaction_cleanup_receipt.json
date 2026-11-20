@@ -1,0 +1,46 @@
+{
+  "schema": "action_interaction_cleanup.v1",
+  "recorded_at": "2026-11-14T00:19:05.5013171Z",
+  "page_images_removed": [
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_continuation_page_59.png",
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_continuation_page_60.png",
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_continuation_page_65.png",
+    "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\action_continuation_page_66.png"
+  ],
+  "test_scratch_removed": {
+    "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest",
+    "files": 76,
+    "bytes": 84223.0,
+    "links": [
+      {
+        "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_all_65_questionscurrent",
+        "type": "SymbolicLink",
+        "targets": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_all_65_questions0"
+      },
+      {
+        "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_hook_preserves_ucurrent",
+        "type": "SymbolicLink",
+        "targets": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_hook_preserves_u0"
+      },
+      {
+        "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_hook_resolves_licurrent",
+        "type": "SymbolicLink",
+        "targets": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_hook_resolves_li0"
+      },
+      {
+        "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_pre_commit_hook_current",
+        "type": "SymbolicLink",
+        "targets": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_qm_atlas_pre_commit_hook_0"
+      },
+      {
+        "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_textbook_problems_q58_to_current",
+        "type": "SymbolicLink",
+        "targets": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_interaction_pytest\\test_textbook_problems_q58_to_0"
+      }
+    ]
+  },
+  "all_removed": true,
+  "new_branches": [],
+  "new_worktrees": [],
+  "scope": "Removed only four task page renders and the isolated test directory; verified pytest links pointed within that directory and removed links before recursive cleanup."
+}

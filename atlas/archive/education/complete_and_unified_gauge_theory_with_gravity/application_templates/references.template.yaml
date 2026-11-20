@@ -1,0 +1,103 @@
+# Reusable reference template. The example record is scaffolding, not evidence.
+# yaml-language-server: $schema=review_input.schema.json
+schema_version: 0.1.0
+kind: reference_ledger
+mode: template
+document_id: replace_with_stable_document_id
+source_pdf_sha256: null
+references:
+- id: reference_example
+  printed_label: replace_with_printed_label
+  number: null
+  as_printed: Replace with the exact supplied reference; preserve errors.
+  source_fragments: []
+  metadata_extraction_state: partial
+  metadata:
+    title:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    year:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    venue:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    volume:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    issue:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    pages_or_article_number:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    doi:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    version:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    authors:
+    - source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+  citation_ids: []
+  metadata_review:
+    recorded_status: template_only
+    note: Field scaffolding only; no actual reference captured.
+    source_record: ''
+  support_review:
+    state: unverified
+    record: null
+    scope: A matched reference is not evidence that the claim is supported.
+citation_occurrences: []
+correction_requests: []
+findings: []
+related_artifacts: []
+coverage:
+  recognized_styles: []
+  reference_count: 0
+  citation_occurrence_count: 0
+  resolved_number_occurrences: 0
+  unresolved_placeholder_occurrences: 0
+  all_recognized_numbered_labels_resolve: false
+  all_citation_occurrences_resolved: false
+  all_bibliography_metadata_verified: false
+  all_claim_support_verified: false
+  non_bracket_attributions_exhaustively_checked: false
+  scope_note: Template placeholder is not a captured reference; counts apply only after mode becomes captured.

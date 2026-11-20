@@ -1,0 +1,2474 @@
+{
+  "schema": "table5_reconstruction.v1",
+  "scope": "Normalized readings of all eighty original Table 5 cells, including content recovered with an expanded in-memory MediaBox. Each cell now links to a provisional assessment in spectral_foundation_claims.json. Comparison claims are not independently validated by coverage.",
+  "source_pdf_page": 88,
+  "original_layout_complete": false,
+  "expanded_original_content_inspected": true,
+  "original_source_unchanged": true,
+  "columns": [
+    "TUFT (Nielsen)",
+    "Standard Model",
+    "String Theory",
+    "Loop QG",
+    "Kaluza–Klein",
+    "Twistor Theory",
+    "Geometric Unity",
+    "E8 Theory"
+  ],
+  "header_source_ranges": [
+    [
+      88,
+      2,
+      14
+    ]
+  ],
+  "caption_source_ranges": [
+    [
+      88,
+      206,
+      208
+    ]
+  ],
+  "caption_note": "The caption presents the approach as distinctive in claiming a parameter-free pipeline; claiming is not proving.",
+  "cells": [
+    {
+      "id": "table5_r01_c1",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "9D Hopf fibration S1 → S9 → CP4; compact shells S^(2k+1)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          17,
+          21
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Specified arena; uniqueness and physical selection require the earlier foundation and group reviews.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_017",
+        "page_088_line_018",
+        "page_088_line_019",
+        "page_088_line_020",
+        "page_088_line_021"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c1"
+    },
+    {
+      "id": "table5_r01_c2",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "Standard Model",
+      "normalized_source_cell": "4D QFT on Minkowski / curved spacetime",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          22,
+          25
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_022",
+        "page_088_line_023",
+        "page_088_line_024",
+        "page_088_line_025"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c2"
+    },
+    {
+      "id": "table5_r01_c3",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "String Theory",
+      "normalized_source_cell": "10D strings / 11D M-theory",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          26,
+          27
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_026",
+        "page_088_line_027"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c3"
+    },
+    {
+      "id": "table5_r01_c4",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "Loop QG",
+      "normalized_source_cell": "4D discrete, background-independent",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          28,
+          30
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_028",
+        "page_088_line_029",
+        "page_088_line_030"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c4"
+    },
+    {
+      "id": "table5_r01_c5",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "4+nD with compact extra dimensions",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          31,
+          33
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_031",
+        "page_088_line_032",
+        "page_088_line_033"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c5"
+    },
+    {
+      "id": "table5_r01_c6",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "4D auxiliary twistor space",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          34,
+          35
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_034",
+        "page_088_line_035"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c6"
+    },
+    {
+      "id": "table5_r01_c7",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "4D extended geometric bundles",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          36,
+          38
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_036",
+        "page_088_line_037",
+        "page_088_line_038"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c7"
+    },
+    {
+      "id": "table5_r01_c8",
+      "row": 1,
+      "feature": "Dimensionality / arena",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "4D gauge theory embedded in E8",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          39,
+          42
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          15,
+          16
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_039",
+        "page_088_line_040",
+        "page_088_line_041",
+        "page_088_line_042"
+      ],
+      "provisional_claim_id": "sf_table5_r01_c8"
+    },
+    {
+      "id": "table5_r02_c1",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Unique SU(3) × SU(2) × U(1) from topology",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          45,
+          49
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "The group derivation is not repaired by repeating its conclusion; see group_gravity_spectral_review.md.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_045",
+        "page_088_line_046",
+        "page_088_line_047",
+        "page_088_line_048",
+        "page_088_line_049"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c1"
+    },
+    {
+      "id": "table5_r02_c2",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Postulated input (fitted representations)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          50,
+          53
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_050",
+        "page_088_line_051",
+        "page_088_line_052",
+        "page_088_line_053"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c2"
+    },
+    {
+      "id": "table5_r02_c3",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "String Theory",
+      "normalized_source_cell": "Emergent from compactification; vast landscape",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          54,
+          57
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_054",
+        "page_088_line_055",
+        "page_088_line_056",
+        "page_088_line_057"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c3"
+    },
+    {
+      "id": "table5_r02_c4",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Matter coupling ad hoc",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          58,
+          60
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_058",
+        "page_088_line_059",
+        "page_088_line_060"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c4"
+    },
+    {
+      "id": "table5_r02_c5",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Engineered via compactification",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          61,
+          63
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_061",
+        "page_088_line_062",
+        "page_088_line_063"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c5"
+    },
+    {
+      "id": "table5_r02_c6",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Partial correspondences only",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          64,
+          66
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_064",
+        "page_088_line_065",
+        "page_088_line_066"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c6"
+    },
+    {
+      "id": "table5_r02_c7",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Proposed geometric reproduction (debated)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          67,
+          70
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_067",
+        "page_088_line_068",
+        "page_088_line_069",
+        "page_088_line_070"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c7"
+    },
+    {
+      "id": "table5_r02_c8",
+      "row": 2,
+      "feature": "SM gauge group",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Embeddings (debated)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          71,
+          73
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          43,
+          44
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_071",
+        "page_088_line_072",
+        "page_088_line_073"
+      ],
+      "provisional_claim_id": "sf_table5_r02_c8"
+    },
+    {
+      "id": "table5_r03_c1",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Metric-free topological → 4D GR (Thm 6)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          74,
+          77
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Thm 6 is charge-to-holonomy, not a GR theorem; the Lorentzian and action bridges remain unproved.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_074",
+        "page_088_line_075",
+        "page_088_line_076",
+        "page_088_line_077"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c1"
+    },
+    {
+      "id": "table5_r03_c2",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Absent in SM",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          78,
+          79
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_078",
+        "page_088_line_079"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c2"
+    },
+    {
+      "id": "table5_r03_c3",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "String Theory",
+      "normalized_source_cell": "Quantum gravity built in",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          80,
+          82
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_080",
+        "page_088_line_081",
+        "page_088_line_082"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c3"
+    },
+    {
+      "id": "table5_r03_c4",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Primary focus: spin networks / foams",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          83,
+          86
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_083",
+        "page_088_line_084",
+        "page_088_line_085",
+        "page_088_line_086"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c4"
+    },
+    {
+      "id": "table5_r03_c5",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "GR from higher-dimensional metric",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          87,
+          90
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_087",
+        "page_088_line_088",
+        "page_088_line_089",
+        "page_088_line_090"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c5"
+    },
+    {
+      "id": "table5_r03_c6",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Not a full QG",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          91,
+          91
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_091"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c6"
+    },
+    {
+      "id": "table5_r03_c7",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Unified geometric origin proposed",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          91,
+          94
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_091",
+        "page_088_line_092",
+        "page_088_line_093",
+        "page_088_line_094"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c7"
+    },
+    {
+      "id": "table5_r03_c8",
+      "row": 3,
+      "feature": "Gravity",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Classical, not quantum",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          95,
+          96
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          74,
+          74
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_095",
+        "page_088_line_096"
+      ],
+      "provisional_claim_id": "sf_table5_r03_c8"
+    },
+    {
+      "id": "table5_r04_c1",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Beltrami spectra + torsion; no Yukawas",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          99,
+          103
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Operator, measure, sector and observable identifications remain unproved; see the spectral review.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_099",
+        "page_088_line_100",
+        "page_088_line_101",
+        "page_088_line_102",
+        "page_088_line_103"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c1"
+    },
+    {
+      "id": "table5_r04_c2",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Higgs + Yukawas (empirical)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          104,
+          107
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_104",
+        "page_088_line_105",
+        "page_088_line_106",
+        "page_088_line_107"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c2"
+    },
+    {
+      "id": "table5_r04_c3",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "String Theory",
+      "normalized_source_cell": "Moduli / Yukawas from compactification",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          108,
+          110
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_108",
+        "page_088_line_109",
+        "page_088_line_110"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c3"
+    },
+    {
+      "id": "table5_r04_c4",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Not addressed",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          111,
+          111
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_111"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c4"
+    },
+    {
+      "id": "table5_r04_c5",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Model-dependent",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          111,
+          112
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_111",
+        "page_088_line_112"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c5"
+    },
+    {
+      "id": "table5_r04_c6",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Not a full framework",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          113,
+          114
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_113",
+        "page_088_line_114"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c6"
+    },
+    {
+      "id": "table5_r04_c7",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Geometric relations; not consensus",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          115,
+          117
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_115",
+        "page_088_line_116",
+        "page_088_line_117"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c7"
+    },
+    {
+      "id": "table5_r04_c8",
+      "row": 4,
+      "feature": "Mass spectrum",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Group embeddings",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          118,
+          120
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          97,
+          98
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_118",
+        "page_088_line_119",
+        "page_088_line_120"
+      ],
+      "provisional_claim_id": "sf_table5_r04_c8"
+    },
+    {
+      "id": "table5_r05_c1",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "All topological (Thm 8)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          123,
+          125
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Thm 8 concerns trivial bundles and gauge groups, not a constants derivation; later constants audits apply.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_123",
+        "page_088_line_124",
+        "page_088_line_125"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c1"
+    },
+    {
+      "id": "table5_r05_c2",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Measured inputs",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          126,
+          127
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_126",
+        "page_088_line_127"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c2"
+    },
+    {
+      "id": "table5_r05_c3",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "String Theory",
+      "normalized_source_cell": "Moduli-dependent",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          128,
+          129
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_128",
+        "page_088_line_129"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c3"
+    },
+    {
+      "id": "table5_r05_c4",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Not derived",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          130,
+          130
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_130"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c4"
+    },
+    {
+      "id": "table5_r05_c5",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Compactification-dependent",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          130,
+          131
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_130",
+        "page_088_line_131"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c5"
+    },
+    {
+      "id": "table5_r05_c6",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Not derived",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          132,
+          132
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_132"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c6"
+    },
+    {
+      "id": "table5_r05_c7",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Aspirational",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          132,
+          132
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_132"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c7"
+    },
+    {
+      "id": "table5_r05_c8",
+      "row": 5,
+      "feature": "Fundamental constants",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Aspirational",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          132,
+          132
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          121,
+          122
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_132"
+      ],
+      "provisional_claim_id": "sf_table5_r05_c8"
+    },
+    {
+      "id": "table5_r06_c1",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Eliminated topologically (Thm 7)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          133,
+          135
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Thm 7 concerns representability, not singularity removal; later regularity audits distinguish compactness from completeness.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_133",
+        "page_088_line_134",
+        "page_088_line_135"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c1"
+    },
+    {
+      "id": "table5_r06_c2",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Persist in GR",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          136,
+          136
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_136"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c2"
+    },
+    {
+      "id": "table5_r06_c3",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "String Theory",
+      "normalized_source_cell": "Sometimes resolved",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          136,
+          137
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_136",
+        "page_088_line_137"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c3"
+    },
+    {
+      "id": "table5_r06_c4",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Expected resolved by discreteness",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          138,
+          140
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_138",
+        "page_088_line_139",
+        "page_088_line_140"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c4"
+    },
+    {
+      "id": "table5_r06_c5",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Persist unless engineered",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          141,
+          142
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_141",
+        "page_088_line_142"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c5"
+    },
+    {
+      "id": "table5_r06_c6",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Not central",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          143,
+          143
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_143"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c6"
+    },
+    {
+      "id": "table5_r06_c7",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Claims improved behavior",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          143,
+          145
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_143",
+        "page_088_line_144",
+        "page_088_line_145"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c7"
+    },
+    {
+      "id": "table5_r06_c8",
+      "row": 6,
+      "feature": "Singularities",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Not central",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          146,
+          146
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          133,
+          133
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_146"
+      ],
+      "provisional_claim_id": "sf_table5_r06_c8"
+    },
+    {
+      "id": "table5_r07_c1",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Torsion + complex-time artifacts",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          149,
+          151
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "The later dark-sector audit assesses the model and observable maps; this summary does not establish them.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_149",
+        "page_088_line_150",
+        "page_088_line_151"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c1"
+    },
+    {
+      "id": "table5_r07_c2",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "Standard Model",
+      "normalized_source_cell": "ΛCDM add-ons",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          152,
+          153
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_152",
+        "page_088_line_153"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c2"
+    },
+    {
+      "id": "table5_r07_c3",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "String Theory",
+      "normalized_source_cell": "Axions / moduli candidates",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          154,
+          155
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_154",
+        "page_088_line_155"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c3"
+    },
+    {
+      "id": "table5_r07_c4",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Not natural",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          156,
+          156
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_156"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c4"
+    },
+    {
+      "id": "table5_r07_c5",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Model-dependent",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          156,
+          157
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_156",
+        "page_088_line_157"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c5"
+    },
+    {
+      "id": "table5_r07_c6",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Not addressed",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          158,
+          158
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_158"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c6"
+    },
+    {
+      "id": "table5_r07_c7",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Speculative",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          158,
+          158
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_158"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c7"
+    },
+    {
+      "id": "table5_r07_c8",
+      "row": 7,
+      "feature": "Dark sector",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Not addressed",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          158,
+          158
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          147,
+          148
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_158"
+      ],
+      "provisional_claim_id": "sf_table5_r07_c8"
+    },
+    {
+      "id": "table5_r08_c1",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Exact masses, g−2, interferometer phases",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          159,
+          162
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Observable definitions, conditions, uncertainties and failure criteria must be fixed before claiming exact tests.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_159",
+        "page_088_line_160",
+        "page_088_line_161",
+        "page_088_line_162"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c1"
+    },
+    {
+      "id": "table5_r08_c2",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Precision tests; parameters fitted",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          163,
+          165
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_163",
+        "page_088_line_164",
+        "page_088_line_165"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c2"
+    },
+    {
+      "id": "table5_r08_c3",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "String Theory",
+      "normalized_source_cell": "Planck-scale only",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          166,
+          167
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_166",
+        "page_088_line_167"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c3"
+    },
+    {
+      "id": "table5_r08_c4",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Planck-scale only",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          168,
+          169
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_168",
+        "page_088_line_169"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c4"
+    },
+    {
+      "id": "table5_r08_c5",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Model-dependent",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          170,
+          171
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_170",
+        "page_088_line_171"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c5"
+    },
+    {
+      "id": "table5_r08_c6",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Indirect tests",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          172,
+          172
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_172"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c6"
+    },
+    {
+      "id": "table5_r08_c7",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Needs predictions",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          172,
+          173
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_172",
+        "page_088_line_173"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c7"
+    },
+    {
+      "id": "table5_r08_c8",
+      "row": 8,
+      "feature": "Falsifiability",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Needs predictions",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          174,
+          175
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          159,
+          159
+        ]
+      ],
+      "original_visibility": "visible",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_174",
+        "page_088_line_175"
+      ],
+      "provisional_claim_id": "sf_table5_r08_c8"
+    },
+    {
+      "id": "table5_r09_c1",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Unique vacuum (Thm 5)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          178,
+          180
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Thm 5 concerns field strength, not vacuum uniqueness; a configuration space and energy uniqueness proof are missing.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_178",
+        "page_088_line_179",
+        "page_088_line_180"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c1"
+    },
+    {
+      "id": "table5_r09_c2",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Effective theory only",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          181,
+          182
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_181",
+        "page_088_line_182"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c2"
+    },
+    {
+      "id": "table5_r09_c3",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "String Theory",
+      "normalized_source_cell": "10^500 vacua",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          183,
+          183
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_183"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c3"
+    },
+    {
+      "id": "table5_r09_c4",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "Loop QG",
+      "normalized_source_cell": "No landscape",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          183,
+          183
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_183"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c4"
+    },
+    {
+      "id": "table5_r09_c5",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Many compactifications",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          183,
+          184
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_183",
+        "page_088_line_184"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c5"
+    },
+    {
+      "id": "table5_r09_c6",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "N/A",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          185,
+          185
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_185"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c6"
+    },
+    {
+      "id": "table5_r09_c7",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Uniqueness unclear",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          185,
+          186
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_185",
+        "page_088_line_186"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c7"
+    },
+    {
+      "id": "table5_r09_c8",
+      "row": 9,
+      "feature": "Landscape / uniqueness",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Single algebra, debated",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          187,
+          188
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          176,
+          177
+        ]
+      ],
+      "original_visibility": "partly_clipped",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_187",
+        "page_088_line_188"
+      ],
+      "provisional_claim_id": "sf_table5_r09_c8"
+    },
+    {
+      "id": "table5_r10_c1",
+      "row": 10,
+      "feature": "Status",
+      "framework": "TUFT (Nielsen)",
+      "normalized_source_cell": "Topological pipeline (details requested by reviewers)",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          189,
+          193
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "A stated pipeline and requests for details are not validated completeness.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_189",
+        "page_088_line_190",
+        "page_088_line_191",
+        "page_088_line_192",
+        "page_088_line_193"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c1"
+    },
+    {
+      "id": "table5_r10_c2",
+      "row": 10,
+      "feature": "Status",
+      "framework": "Standard Model",
+      "normalized_source_cell": "Empirically complete QFT",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          194,
+          195
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_194",
+        "page_088_line_195"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c2"
+    },
+    {
+      "id": "table5_r10_c3",
+      "row": 10,
+      "feature": "Status",
+      "framework": "String Theory",
+      "normalized_source_cell": "Mature, non-unique",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          196,
+          197
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_196",
+        "page_088_line_197"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c3"
+    },
+    {
+      "id": "table5_r10_c4",
+      "row": 10,
+      "feature": "Status",
+      "framework": "Loop QG",
+      "normalized_source_cell": "Mature QG; matter ongoing",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          198,
+          200
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_198",
+        "page_088_line_199",
+        "page_088_line_200"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c4"
+    },
+    {
+      "id": "table5_r10_c5",
+      "row": 10,
+      "feature": "Status",
+      "framework": "Kaluza–Klein",
+      "normalized_source_cell": "Classic extensions",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          201,
+          202
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_201",
+        "page_088_line_202"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c5"
+    },
+    {
+      "id": "table5_r10_c6",
+      "row": 10,
+      "feature": "Status",
+      "framework": "Twistor Theory",
+      "normalized_source_cell": "Mathematical toolset",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          203,
+          204
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_203",
+        "page_088_line_204"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c6"
+    },
+    {
+      "id": "table5_r10_c7",
+      "row": 10,
+      "feature": "Status",
+      "framework": "Geometric Unity",
+      "normalized_source_cell": "Proposal stage",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          205,
+          205
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_205"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c7"
+    },
+    {
+      "id": "table5_r10_c8",
+      "row": 10,
+      "feature": "Status",
+      "framework": "E8 Theory",
+      "normalized_source_cell": "Proposal stage",
+      "transcription_kind": "normalized_reading_not_verbatim_quote",
+      "source_ranges": [
+        [
+          88,
+          205,
+          205
+        ]
+      ],
+      "row_header_source_ranges": [
+        [
+          88,
+          189,
+          189
+        ]
+      ],
+      "original_visibility": "outside_original_page_boundary",
+      "assessment": "Comparison claim retained as source content; no comprehensive independent validation of this framework or universal scope is claimed.",
+      "limits": "Some extracted lines merge adjacent cells. Shared source fragments are intentional; normalized cell boundaries come from the page image.",
+      "source_unit_ids": [
+        "page_088_line_205"
+      ],
+      "provisional_claim_id": "sf_table5_r10_c8"
+    }
+  ],
+  "provisional_caption_claim_id": "sf_table5_caption",
+  "claim_ledger": "spectral_foundation_claims.json",
+  "claim_ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+  "initial_mapping_complete": true,
+  "semantic_completeness_certified": false
+}

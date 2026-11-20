@@ -1,0 +1,26 @@
+{
+  "command": "lake env lean GaugeDeterminantInformationLoss.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "duration_ms": 91898,
+  "stdout": "'GaugeDeterminantInformationLoss.minus_identity_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeDeterminantInformationLoss.determinant_constant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeDeterminantInformationLoss.determinant_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeDeterminantInformationLoss.shared_identity_has_no_nonzero_commutator' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "scope": "Exact SU(2) determinant non-injectivity and a central-matrix witness. This does not formalize the universal connection, Plucker geometry, or the complete Lie-algebra hypotheses of Theorem 17.",
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T09:10:18.086413+00:00",
+  "source": "lean4/GaugeDeterminantInformationLoss.lean",
+  "source_sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge",
+  "declarations": [
+    "GaugeDeterminantInformationLoss.minus_identity_distinct",
+    "GaugeDeterminantInformationLoss.determinant_constant",
+    "GaugeDeterminantInformationLoss.determinant_not_injective",
+    "GaugeDeterminantInformationLoss.shared_identity_has_no_nonzero_commutator"
+  ]
+}

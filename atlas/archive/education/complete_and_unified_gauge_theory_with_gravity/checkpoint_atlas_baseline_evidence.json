@@ -1,0 +1,32 @@
+{
+  "base_sha": "cc3e68a9c51984a344c4007d7d2c1fe9980dc883",
+  "bindings": {
+    "docs/QM_PROBLEM_AND_PROOF_ATLAS.md": {
+      "base_git_blob_sha256": "ca64eff33394df883f082a53ef937b7a01899f61ebe81a686fbd87c6bff7e108",
+      "worktree_sha256": "ca64eff33394df883f082a53ef937b7a01899f61ebe81a686fbd87c6bff7e108",
+      "same_after_git_line_ending_normalization": true
+    },
+    "code/rust/tests/qm_atlas_loc.rs": {
+      "base_git_blob_sha256": "5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda",
+      "worktree_sha256": "5a58562c6a23b15d40edb34fb04ef50f11302e47b62626cf20bc4680d22c2dda",
+      "same_after_git_line_ending_normalization": true
+    },
+    "code/rust/src/qm/textbook_problems.rs": {
+      "base_git_blob_sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db",
+      "worktree_sha256": "87fe20c166fc1050be8fcaf32588e77751c3401dbb661d8894837a3f2c7788db",
+      "same_after_git_line_ending_normalization": true
+    },
+    "vendor/engine/engine_majorana/src/sparse_kitaev.rs": {
+      "base_git_blob_sha256": "4b686fab120a67ada6298084067d1edd3bdeebe7856d036808808c4f703d5be7",
+      "worktree_sha256": "4b686fab120a67ada6298084067d1edd3bdeebe7856d036808808c4f703d5be7",
+      "same_after_git_line_ending_normalization": true
+    }
+  },
+  "missing_on_base_and_review": [
+    "code/rust/src/functional/phi1.rs",
+    "code/rust/src/functional/distinguishability.rs",
+    "code/rust/src/majorana/repair_limit.rs",
+    "code/rust/src/majorana/classify.rs"
+  ],
+  "scope": "The atlas location and four path defects predate this review. The required tests are still reported with their actual exit codes; this is not a green atlas result."
+}

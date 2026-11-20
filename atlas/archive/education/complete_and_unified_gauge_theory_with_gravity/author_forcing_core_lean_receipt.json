@@ -1,0 +1,36 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T19:37:04.846334+00:00",
+  "command": "lake env lean GaugeAuthorForcingCore.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'TUFT.trivial_holonomy_admits_all' does not depend on any axioms\n'TUFT.charge_quantization_forces_holonomy' does not depend on any axioms\n'TUFT.eq_one_of_add_neg_one_eq_zero' does not depend on any axioms\n'TUFT.domain_idempotents_trivial' does not depend on any axioms\n'TUFT.prodRing' depends on axioms: [propext]\n'TUFT.product_has_zero_divisors' depends on axioms: [propext]\n'TUFT.classifying_unique' does not depend on any axioms\n'TUFT.U1_forcing' does not depend on any axioms\n'TUFT.every_field_configuration_is_in_the_bundle' does not depend on any axioms\n'TUFT.second_diff_affine_invariant' depends on axioms: [propext, Quot.sound]\n",
+  "output_capture": "Actual successful compiler output; only wrapped axiom lists normalized. Core: successful command chunks c94262/5d2e30. Independent checks: final session 44720, chunk 54f4d0.",
+  "scope": "Reviewed reconstruction of the author's displayed conditional kernels; no external library imported. This is not the unavailable original author file or a Lean 4.32.2 replay. No topology, bundle-to-field interpretation or physical completeness is proved.",
+  "source": "lean4/GaugeAuthorForcingCore.lean",
+  "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+  "declarations": [
+    "TUFT.trivial_holonomy_admits_all",
+    "TUFT.charge_quantization_forces_holonomy",
+    "TUFT.eq_one_of_add_neg_one_eq_zero",
+    "TUFT.domain_idempotents_trivial",
+    "TUFT.prodRing",
+    "TUFT.product_has_zero_divisors",
+    "TUFT.classifying_unique",
+    "TUFT.U1_forcing",
+    "TUFT.every_field_configuration_is_in_the_bundle",
+    "TUFT.second_diff_affine_invariant"
+  ],
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "repository_acceptance_score": null,
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": [],
+  "author_reported_compiler_version": "Lean 4.32.2",
+  "author_reported_version_replayed": false,
+  "original_author_source_bytes_available": false
+}

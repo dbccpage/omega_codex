@@ -1,0 +1,29 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugeTorsionQuadraticObstruction.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeTorsionQuadraticObstruction.norm_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorsionQuadraticObstruction.alternative_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorsionQuadraticObstruction.alternative_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorsionQuadraticObstruction.alternative_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorsionQuadraticObstruction.trace_frame_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorsionQuadraticObstruction.norm_frame_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorsionQuadraticObstruction.alternative_frame_invariant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeTorsionQuadraticObstruction.alternative_not_proportional' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "scope": "Actual real 3x3 matrix representation: positive quadratic norm-plus-trace-squared, orthogonal conjugation invariance, homogeneity, parallelogram law and nonproportionality. Tensor/Hodge interpretation, global integration and connection realization remain written bridges; no full geometric or Einstein formalization.",
+  "recorded_at": "2026-11-13T10:03:38.569800+00:00",
+  "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+  "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "GaugeTorsionQuadraticObstruction.norm_positive",
+    "GaugeTorsionQuadraticObstruction.alternative_homogeneous",
+    "GaugeTorsionQuadraticObstruction.alternative_parallelogram",
+    "GaugeTorsionQuadraticObstruction.alternative_positive",
+    "GaugeTorsionQuadraticObstruction.trace_frame_invariant",
+    "GaugeTorsionQuadraticObstruction.norm_frame_invariant",
+    "GaugeTorsionQuadraticObstruction.alternative_frame_invariant",
+    "GaugeTorsionQuadraticObstruction.alternative_not_proportional"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge"
+}

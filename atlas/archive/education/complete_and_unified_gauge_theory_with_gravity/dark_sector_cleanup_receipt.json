@@ -1,0 +1,72 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T16:21:07.241Z",
+  "scope": "Only temporary renders created for this pp.176-185 review were removed after their visual findings and transcription corrections were saved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-176.png",
+      "bytes": 181667,
+      "sha256": "4c7bbed17118b15fcefc1c50580dfd9e34b786a1c4224f6115148608144fa518"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-177.png",
+      "bytes": 194297,
+      "sha256": "7d7ab305b95d18da1b5259210893b197202f8d45ce341242a22969302cfa5923"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-178.png",
+      "bytes": 179582,
+      "sha256": "e253cd5116461e9969e161d68da4dff7d2676eeb98aa5d286d24ec7ab2d37c9d"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-179.png",
+      "bytes": 188696,
+      "sha256": "a04b4ca11c88792dc5b3ec50ce4815d47bd237f069d35210d12fc3e4da0ee18c"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-180.png",
+      "bytes": 169082,
+      "sha256": "623cd5d90665d9a1479d9c01d18cbde56213733b282716d58a540ef71459a667"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-181.png",
+      "bytes": 149300,
+      "sha256": "673d0e1b3845624f336bcb39df41e362cdbb4eb162d5d4e295f5228ad6b2878b"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-182.png",
+      "bytes": 198128,
+      "sha256": "f82b56a33f387081969380968c87a74807e77858e386ca56be47a4dae4bdaccc"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-183.png",
+      "bytes": 229273,
+      "sha256": "d4e173bda4f042a539145268df71e8f47efec2751a01b5b615024667eb76194b"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-184.png",
+      "bytes": 207624,
+      "sha256": "e2bca294d68cd055f5bbd6379d3e1955fd60422e1f2459bb0203891088ba563f"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_page-185.png",
+      "bytes": 203076,
+      "sha256": "968448860d64a5d7d4332c9b232737fd4c09b96f0e3b9f2c0e1e1645c2228a75"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_detail-184.png",
+      "bytes": 55045,
+      "sha256": "94d62aa76b0ad5709e55f29f4e6a2a86721d911e432e6375ecb3f893f51f9d48"
+    }
+  ],
+  "removed_files_verified_absent": true,
+  "total_bytes": 1955770,
+  "created_worktrees": 0,
+  "created_branches": 0,
+  "preserved": [
+    "source PDF",
+    "raw transcription",
+    "audit deliverables and receipts",
+    "unrelated checkout contents"
+  ]
+}

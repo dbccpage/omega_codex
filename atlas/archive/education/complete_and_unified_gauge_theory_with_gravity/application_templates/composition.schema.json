@@ -1,0 +1,980 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assumptions",
+    "bindings",
+    "claims",
+    "counts",
+    "coverage",
+    "expressions",
+    "generation",
+    "hash_policy",
+    "identity_policy",
+    "mode",
+    "named_statements",
+    "occurrences",
+    "paper_id",
+    "previous_registry_sha256",
+    "recorded_at",
+    "reused_implementation",
+    "schema",
+    "sections",
+    "source_edition_id",
+    "source_pdf",
+    "source_unit_hashes"
+  ],
+  "properties": {
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim_entity_id",
+          "content_sha256",
+          "entity_id",
+          "locator",
+          "name",
+          "role",
+          "source_attribution_status",
+          "text"
+        ],
+        "properties": {
+          "claim_entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "content_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "locator": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "json_pointer",
+              "path"
+            ],
+            "properties": {
+              "json_pointer": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              }
+            }
+          },
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "source_attribution_status": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "bindings": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "assumption_entity_ids",
+          "current_review_status",
+          "domain_typing_status",
+          "entity_id",
+          "incident_edge_ids",
+          "incident_edges_sha256",
+          "local_claim_id",
+          "locator",
+          "name",
+          "record_sha256",
+          "review_input_sha256",
+          "semantic_content_sha256",
+          "statement_sha256"
+        ],
+        "properties": {
+          "assumption_entity_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "current_review_status": {
+            "type": "string"
+          },
+          "domain_typing_status": {
+            "type": "string"
+          },
+          "entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "incident_edge_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "incident_edges_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "local_claim_id": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "json_pointer",
+              "path"
+            ],
+            "properties": {
+              "json_pointer": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              }
+            }
+          },
+          "name": {
+            "type": "string"
+          },
+          "record_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "review_input_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "semantic_content_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "statement_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "additional_assumption_audit_fields",
+        "distinct_expression_texts",
+        "editorial_reading_math_occurrences",
+        "located_printed_equation_tags",
+        "math_occurrences",
+        "named_heading_candidates",
+        "numbered_sections",
+        "recorded_premise_entries",
+        "restored_source_math_occurrences",
+        "review_claims",
+        "source_pages",
+        "source_units"
+      ],
+      "properties": {
+        "additional_assumption_audit_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distinct_expression_texts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "editorial_reading_math_occurrences": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "located_printed_equation_tags": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "math_occurrences": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "named_heading_candidates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "numbered_sections": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "recorded_premise_entries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "restored_source_math_occurrences": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "review_claims": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_pages": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_units": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "all_hypotheses_extracted",
+        "all_named_statement_boundaries_registered",
+        "all_sections_semantically_delimited",
+        "every_pdf_equation_identified",
+        "every_pdf_equation_location_verified",
+        "scientific_review_complete",
+        "scope",
+        "source_conversion_complete"
+      ],
+      "properties": {
+        "all_hypotheses_extracted": {
+          "type": "boolean"
+        },
+        "all_named_statement_boundaries_registered": {
+          "type": "boolean"
+        },
+        "all_sections_semantically_delimited": {
+          "type": "boolean"
+        },
+        "every_pdf_equation_identified": {
+          "type": "boolean"
+        },
+        "every_pdf_equation_location_verified": {
+          "type": "boolean"
+        },
+        "scientific_review_complete": {
+          "type": "boolean"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "source_conversion_complete": {
+          "type": "boolean"
+        }
+      }
+    },
+    "expressions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entity_id",
+          "expression_sha256",
+          "identity_scope",
+          "latex",
+          "name",
+          "previous_expression_sha256",
+          "revision"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "expression_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "identity_scope": {
+            "type": "string"
+          },
+          "latex": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "previous_expression_sha256": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "generation": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hash_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "math_expression",
+        "record",
+        "review_invalidation",
+        "text"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "math_expression": {
+          "type": "string"
+        },
+        "record": {
+          "type": "string"
+        },
+        "review_invalidation": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "identity_policy": {
+      "type": "string"
+    },
+    "named_statements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entity_id",
+          "full_statement_boundary_status",
+          "full_statement_sha256",
+          "heading_sha256",
+          "heading_verified",
+          "kind",
+          "label",
+          "locator",
+          "pdf_page",
+          "record_sha256",
+          "related_review_claim_ids",
+          "source_unit_id"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "full_statement_boundary_status": {
+            "type": "string"
+          },
+          "full_statement_sha256": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "heading_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "heading_verified": {
+            "type": "boolean"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "json_pointer",
+              "path"
+            ],
+            "properties": {
+              "json_pointer": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              }
+            }
+          },
+          "pdf_page": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "record_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "related_review_claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_unit_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "occurrences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ast_path",
+          "context",
+          "entity_id",
+          "expression_entity_id",
+          "expression_sha256",
+          "extracted_source_ranges",
+          "fidelity_status",
+          "latex_content_location",
+          "markdown_location",
+          "math_type",
+          "mathematical_review_status",
+          "name",
+          "pdf_formula_bbox",
+          "pdf_formula_location_status",
+          "pdf_page",
+          "pdf_printed_line_numbers",
+          "previous_occurrence_sha256",
+          "printed_equation_labels",
+          "representation_role",
+          "revision",
+          "source_unit_ids",
+          "source_unit_scope"
+        ],
+        "properties": {
+          "ast_path": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "expression_entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "expression_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "extracted_source_ranges": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "fidelity_status": {
+            "type": "string"
+          },
+          "latex_content_location": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "artifact",
+              "artifact_sha256",
+              "end_byte",
+              "end_column_exclusive",
+              "end_line",
+              "span_sha256",
+              "start_byte",
+              "start_column",
+              "start_line"
+            ],
+            "properties": {
+              "artifact": {
+                "type": "string"
+              },
+              "artifact_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "end_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_column_exclusive": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_line": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "span_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "start_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_column": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_line": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "markdown_location": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "artifact",
+              "artifact_sha256",
+              "end_byte",
+              "end_column_exclusive",
+              "end_line",
+              "location_sha256",
+              "span_sha256",
+              "start_byte",
+              "start_column",
+              "start_line"
+            ],
+            "properties": {
+              "artifact": {
+                "type": "string"
+              },
+              "artifact_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "end_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_column_exclusive": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_line": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "location_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "span_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "start_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_column": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_line": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "math_type": {
+            "type": "string"
+          },
+          "mathematical_review_status": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "pdf_equation_label_location": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "bbox",
+              "label",
+              "printed_line_number",
+              "scope"
+            ],
+            "properties": {
+              "bbox": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "label": {
+                "type": "string"
+              },
+              "printed_line_number": {
+                "type": "null"
+              },
+              "scope": {
+                "type": "string"
+              }
+            }
+          },
+          "pdf_formula_bbox": {
+            "type": "null"
+          },
+          "pdf_formula_location_status": {
+            "type": "string"
+          },
+          "pdf_page": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pdf_printed_line_numbers": {
+            "type": "null"
+          },
+          "previous_occurrence_sha256": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "printed_equation_labels": {
+            "type": "array"
+          },
+          "representation_role": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "source_unit_ids": {
+            "type": "array"
+          },
+          "source_unit_scope": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "paper_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uuid"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "previous_registry_sha256": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recorded_at": {
+      "type": "string"
+    },
+    "reused_implementation": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "schema": {
+      "const": "omega.external-paper-composition.v0.1.0"
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "boundary_status",
+          "entity_id",
+          "extraction_span",
+          "first_title_line",
+          "full_section_semantic_boundary_verified",
+          "heading_sha256",
+          "heading_source_unit_id",
+          "label",
+          "level",
+          "pdf_label_bbox",
+          "pdf_page",
+          "pdf_title_first_line_bbox",
+          "printed_line_number",
+          "section_version_sha256"
+        ],
+        "properties": {
+          "boundary_status": {
+            "type": "string"
+          },
+          "entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "extraction_span": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "artifact",
+              "artifact_sha256",
+              "coordinate_encoding",
+              "end_character",
+              "span_sha256",
+              "start_character"
+            ],
+            "properties": {
+              "artifact": {
+                "type": "string"
+              },
+              "artifact_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "coordinate_encoding": {
+                "type": "string"
+              },
+              "end_character": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "span_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "start_character": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          "first_title_line": {
+            "type": "string"
+          },
+          "full_section_semantic_boundary_verified": {
+            "type": "boolean"
+          },
+          "heading_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "heading_source_unit_id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pdf_label_bbox": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "pdf_page": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pdf_title_first_line_bbox": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "printed_line_number": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "section_version_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "source_edition_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uuid"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source_pdf": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "page_count",
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "page_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "source_unit_hashes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entity_id",
+          "raw_text_sha256",
+          "source_map_pointer",
+          "source_unit_id"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "raw_text_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "source_map_pointer": {
+            "type": "string"
+          },
+          "source_unit_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mode": {
+      "enum": [
+        "template",
+        "captured"
+      ]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:omega:external-paper-composition:0.1.0",
+  "title": "Source-bound external paper composition checkpoint",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "captured"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "paper_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "source_edition_id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "source_pdf": {
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "page_count": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "scope": "Required local atlas tests and explicit contract/history checks for the extended Lean module and refreshed Rust validator evidence. Incomplete engineering grades remain; no manuscript or repository-wide acceptance.",
+  "complete": false,
+  "recorded_at": "2026-11-13T12:29:11.834325+00:00",
+  "inputs": {
+    "lean4/GaugeTorusSpectralChecks.lean": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+    "code/rust/src/wdp/examples/validate_claim_dag.rs": "af81aa50b4ada54faa5ff1913dc181706e91e3890837cb139704d291aa11b63c",
+    "code/rust/src/wdp/wdp_rust_routes.rs": "35c702b6f6c7b60151c6f8529c13af882de46369c5d96c4f8b7476e8aef7f4b2",
+    "lean4/GaugeTorusSpectralChecks.contract.score.yaml": "179b470d2d0f1ba9f699bccb196520b09c9cfbcb4faedb9ff4ffeb8b4f87d876",
+    "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml": "1e088b4c9baffbce5a35b431aca62135897c1fb956177175673f9605587c0431",
+    "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml": "6c1dff4d663eb939e7871101b7e734c5a681b08cb6df2888f530160e94192b05",
+    "scripts/verify_qm_atlas_loc.py": "853f9db1e79790b6b0d2e19e2b48d0c27ee576c25f22220b8e6389885287f4d8",
+    "code/python/tests/test_qm_atlas_loc.py": "0b0bb0ad75079a0d46236747fa4ea3d48a88206de1820893bfef0250f4d69a4e",
+    "scripts/score_scope_contracts.py": "d5a51b4b59948b38cebfc756aeb4bf36a239144d1202a397c72cecdb6aa45609",
+    "scripts/contract_scores.py": "f8432c72178d1dc80cf78d5cfbfa3ce9b451244b32346f177c3a81dc118a7515",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/torus_spectral_lean_receipt.json": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "7e290f9fc7c079523806b6f802c5625c7db65728ce9ce87b84e069ab4857ace4",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "2e6bc294dec9f0031dd05871b83dae318e2029ba0d9dc6fc81edc23092d2aea5",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "17c0659faaf69311e229704c6f140d6e59b4b79057384765a14add1aea6f106f",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "a5bca229d83af9bc294339f8694ccf20064c93e4de9baff32a375ef6455396ba"
+  },
+  "checks": {
+    "atlas": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); sys.argv=['scripts/verify_qm_atlas_loc.py']; runpy.run_path(sys.argv[0],run_name='__main__')"
+      ],
+      "exit_code": 0,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\n"
+    },
+    "tests": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); sys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']; runpy.run_module('pytest',run_name='__main__')"
+      ],
+      "exit_code": 0,
+      "output": ".....                                                                    [100%]\n5 passed in 1.37s\nC:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    "source_contracts": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/score_scope_contracts.py'); sys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve() for x in ['lean4/GaugeTorusSpectralChecks.lean', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'code/rust/src/wdp/wdp_rust_routes.rs']],'Explicit source scope; no repository-wide acceptance claim'))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"audit\": null,\n  \"passed\": true,\n  \"summary\": {\n    \"sources\": 3,\n    \"valid_contracts_and_scores\": 3,\n    \"invalid_or_missing\": 0,\n    \"invalid_but_grandfathered\": 0,\n    \"blocking_errors\": 0,\n    \"by_language\": {\n      \"Lean 4\": 1,\n      \"Rust\": 2\n    },\n    \"by_preliminary_profile\": {\n      \"Non-Numeric\": 2,\n      \"Symbolic/Formal\": 1\n    },\n    \"completed_scores\": 0,\n    \"pinned_boilerplate\": 0,\n    \"incomplete_scores\": 3,\n    \"generated_governance_twins\": 0,\n    \"non_twin_sources\": 3\n  },\n  \"errors\": [],\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\n}\n"
+    },
+    "contract_history": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/contract_scores.py'); sys.exit(m['check'](set(['lean4/GaugeTorusSpectralChecks.lean', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'code/rust/src/wdp/wdp_rust_routes.rs', 'lean4/GaugeTorusSpectralChecks.contract.score.yaml', 'code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml', 'code/rust/src/wdp/wdp_rust_routes.contract.score.yaml'])))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"originals\": null,\n  \"combined_files\": 3,\n  \"all_passed\": true,\n  \"errors\": [],\n  \"scope\": \"changed files only; the rest of the tree was not read\"\n}\n"
+    },
+    "scoped_diff_whitespace": {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "--",
+        "lean4/GaugeTorusSpectralChecks.lean",
+        "lean4/GaugeTorusSpectralChecks.contract.score.yaml",
+        "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml",
+        "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml",
+        "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  },
+  "prior_contract_checks": [
+    {
+      "reason": "Before normalizing outer serialization of the Rust owner contract to LF; history records unchanged.",
+      "checks": {
+        "source_contracts": {
+          "command": [
+            "py",
+            "-3.12",
+            "-I",
+            "-X",
+            "utf8",
+            "-c",
+            "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/score_scope_contracts.py'); sys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve() for x in ['lean4/GaugeTorusSpectralChecks.lean', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'code/rust/src/wdp/wdp_rust_routes.rs']],'Explicit source scope; no repository-wide acceptance claim'))"
+          ],
+          "exit_code": 0,
+          "output": "{\n  \"audit\": null,\n  \"passed\": true,\n  \"summary\": {\n    \"sources\": 3,\n    \"valid_contracts_and_scores\": 3,\n    \"invalid_or_missing\": 0,\n    \"invalid_but_grandfathered\": 0,\n    \"blocking_errors\": 0,\n    \"by_language\": {\n      \"Lean 4\": 1,\n      \"Rust\": 2\n    },\n    \"by_preliminary_profile\": {\n      \"Non-Numeric\": 2,\n      \"Symbolic/Formal\": 1\n    },\n    \"completed_scores\": 0,\n    \"pinned_boilerplate\": 0,\n    \"incomplete_scores\": 3,\n    \"generated_governance_twins\": 0,\n    \"non_twin_sources\": 3\n  },\n  \"errors\": [],\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\n}\n"
+        },
+        "contract_history": {
+          "command": [
+            "py",
+            "-3.12",
+            "-I",
+            "-X",
+            "utf8",
+            "-c",
+            "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/contract_scores.py'); sys.exit(m['check'](set(['lean4/GaugeTorusSpectralChecks.lean', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'code/rust/src/wdp/wdp_rust_routes.rs', 'lean4/GaugeTorusSpectralChecks.contract.score.yaml', 'code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml', 'code/rust/src/wdp/wdp_rust_routes.contract.score.yaml'])))"
+          ],
+          "exit_code": 0,
+          "output": "{\n  \"originals\": null,\n  \"combined_files\": 3,\n  \"all_passed\": true,\n  \"errors\": [],\n  \"scope\": \"changed files only; the rest of the tree was not read\"\n}\n"
+        }
+      }
+    }
+  ]
+}

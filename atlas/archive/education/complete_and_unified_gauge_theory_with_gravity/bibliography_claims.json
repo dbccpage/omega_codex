@@ -1,0 +1,510 @@
+{
+  "schema": "bibliography_annotation_claims.v1",
+  "complete": false,
+  "source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "page_range": [
+    233,
+    247
+  ],
+  "scope": "Nine descriptive, empirical-provenance or editorial annotations in five bibliography entries. The 265 metadata records and 439 citations have separate source indexes. Mathematical validity is not inferred from metadata or citation presence.",
+  "claims": [
+    {
+      "id": "bib_nakahara_topics",
+      "source_ranges": [
+        [
+          235,
+          4,
+          6
+        ]
+      ],
+      "statement": "Nakahara's textbook explains gauge theories as principal bundles, the Standard Model group, connections and curvature.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "external_content_not_checked",
+      "reason": "The supplied annotation describes textbook coverage. This pass has not checked those chapters or their applicability to the paper's holonomy claim.",
+      "repair_cost": "Specify the edition, chapters and theorems actually used; separately justify the specialization.",
+      "claim_kind": "external_attribution",
+      "bibliographic_entry_id": "bibliography_025",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_235_line_004",
+        "page_235_line_005",
+        "page_235_line_006"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_235_line_004",
+          "pdf_page": 235,
+          "transcription_lf_line": 11561,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_235_line_005",
+          "pdf_page": 235,
+          "transcription_lf_line": 11562,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_235_line_006",
+          "pdf_page": 235,
+          "transcription_lf_line": 11563,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": []
+    },
+    {
+      "id": "bib_nakahara_recommendation",
+      "source_ranges": [
+        [
+          235,
+          4,
+          4
+        ],
+        [
+          235,
+          6,
+          7
+        ]
+      ],
+      "statement": "The textbook is accessible, thorough and recommended for both physics and mathematics readers.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "editorial_judgment",
+      "reason": "These are evaluative recommendations, not a mathematical derivation or measured property certified by this audit.",
+      "repair_cost": "Retain as clearly attributed opinion or remove from a technical bibliography; do not use as support for an inference.",
+      "claim_kind": "editorial_opinion",
+      "bibliographic_entry_id": "bibliography_025",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_235_line_004",
+        "page_235_line_006",
+        "page_235_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_235_line_004",
+          "pdf_page": 235,
+          "transcription_lf_line": 11561,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_235_line_006",
+          "pdf_page": 235,
+          "transcription_lf_line": 11563,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_235_line_007",
+          "pdf_page": 235,
+          "transcription_lf_line": 11564,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": []
+    },
+    {
+      "id": "bib_nakahara_citation_frequency",
+      "source_ranges": [
+        [
+          235,
+          6,
+          6
+        ]
+      ],
+      "statement": "The textbook is highly cited.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "unquantified_empirical_annotation",
+      "reason": "No citation count, database, comparison set or observation date is supplied.",
+      "repair_cost": "Provide a dated bibliometric basis if the assertion matters, or omit it.",
+      "claim_kind": "empirical_attribution",
+      "bibliographic_entry_id": "bibliography_025",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_235_line_006"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_235_line_006",
+          "pdf_page": 235,
+          "transcription_lf_line": 11563,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": []
+    },
+    {
+      "id": "bib_pdg_table_provenance",
+      "source_ranges": [
+        [
+          243,
+          41,
+          42
+        ]
+      ],
+      "statement": "The listed lepton masses are Table 3.1 CODATA 2024 values.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "conflated_reference_unverified_table",
+      "reason": "The official PDG records distinguish the 2022 Workman/PTEP and 2024 Navas/PRD editions. The annotation does not identify the actual table or data provenance.",
+      "repair_cost": "Name the correct edition and exact table for each input, with its value, unit and uncertainty; keep CODATA and PDG provenance distinct.",
+      "claim_kind": "empirical_provenance",
+      "bibliographic_entry_id": "bibliography_197",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_243_line_041",
+        "page_243_line_042"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_243_line_041",
+          "pdf_page": 243,
+          "transcription_lf_line": 11960,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_243_line_042",
+          "pdf_page": 243,
+          "transcription_lf_line": 11961,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": [
+        {
+          "url": "https://pdg.lbl.gov/2024/list_of_RPP_publications.html",
+          "scope": "Official publication metadata checked in the catalog pass; data table not established."
+        }
+      ]
+    },
+    {
+      "id": "bib_sacasa_framework",
+      "source_ranges": [
+        [
+          246,
+          25,
+          27
+        ]
+      ],
+      "statement": "Sacasa-Céspedes develops a topological regularization framework for renormalization in quantum field theory.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "proposal_description_supported_validity_open",
+      "reason": "The primary preprint's abstract and introduction explicitly propose such a framework. This supports the descriptive attribution, not the truth of its mathematical or physical results.",
+      "repair_cost": "Cite arXiv:2508.00885v1 and distinguish the proposal's stated aims from independently checked theorems.",
+      "claim_kind": "external_attribution",
+      "bibliographic_entry_id": "bibliography_245",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_246_line_025",
+        "page_246_line_026",
+        "page_246_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_246_line_025",
+          "pdf_page": 246,
+          "transcription_lf_line": 12079,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_246_line_026",
+          "pdf_page": 246,
+          "transcription_lf_line": 12080,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_246_line_027",
+          "pdf_page": 246,
+          "transcription_lf_line": 12081,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": [
+        {
+          "url": "https://arxiv.org/html/2508.00885v1",
+          "scope": "Abstract and introduction inspected; proposal description only."
+        }
+      ]
+    },
+    {
+      "id": "bib_sacasa_nielsen_lineage",
+      "source_ranges": [
+        [
+          246,
+          27,
+          27
+        ]
+      ],
+      "statement": "That regularization work draws on Nielsen's methods in this theory.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "limited_attribution_supported_dependency_open",
+      "reason": "The preprint's introduction discusses Nielsen, and its reference 27 names a 2025 Nielsen manuscript. The precise method transfer and validity of either construction remain unchecked.",
+      "repair_cost": "Identify the actual borrowed construction and map its assumptions and proof; citing Nielsen is not independent validation of Nielsen.",
+      "claim_kind": "external_attribution",
+      "bibliographic_entry_id": "bibliography_245",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_246_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_246_line_027",
+          "pdf_page": 246,
+          "transcription_lf_line": 12081,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": [
+        {
+          "url": "https://arxiv.org/html/2508.00885v1",
+          "scope": "Introduction and reference 27 inspected; citation of Nielsen established, method transfer and mathematical correctness not certified."
+        }
+      ]
+    },
+    {
+      "id": "bib_zarm_experiment",
+      "source_ranges": [
+        [
+          246,
+          37,
+          37
+        ]
+      ],
+      "statement": "The Müntinga reference concerns the ZARM drop-tower experiment.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "apparatus_identification_supported",
+      "reason": "The earlier primary apparatus review supports this identity. It does not justify assigning g as the proper acceleration of a freely falling arm or equating fall duration with interrogation time.",
+      "repair_cost": "Retain the identity and use the actual apparatus response and timing when comparing predictions.",
+      "claim_kind": "external_attribution",
+      "bibliographic_entry_id": "bibliography_250",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_246_line_037"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_246_line_037",
+          "pdf_page": 246,
+          "transcription_lf_line": 12091,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": [
+        {
+          "url": "https://arxiv.org/pdf/1301.5883",
+          "scope": "Earlier primary apparatus review in renormalization_predictions_pending_review.md; not reread here."
+        }
+      ]
+    },
+    {
+      "id": "bib_barger_experimental",
+      "source_ranges": [
+        [
+          247,
+          28,
+          29
+        ]
+      ],
+      "statement": "The Barger report describes an experimental acoustic-cavitation study.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "primary_report_not_read",
+      "reason": "A likely DTIC report locator was found through secondary bibliography data, but the primary endpoint could not be opened. The full report remains unverified.",
+      "repair_cost": "Obtain and inspect the actual report, retaining its title, report number, date and experimental conditions.",
+      "claim_kind": "external_attribution",
+      "bibliographic_entry_id": "bibliography_265",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_247_line_028",
+        "page_247_line_029"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_247_line_028",
+          "pdf_page": 247,
+          "transcription_lf_line": 12128,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_247_line_029",
+          "pdf_page": 247,
+          "transcription_lf_line": 12129,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": [
+        {
+          "url": "https://apps.dtic.mil/sti/pdfs/AD0600839.pdf",
+          "scope": "Candidate locator learned from a secondary bibliography; primary open failed. No primary content verified."
+        }
+      ]
+    },
+    {
+      "id": "bib_barger_shock_shells",
+      "source_ranges": [
+        [
+          247,
+          28,
+          29
+        ]
+      ],
+      "statement": "The report experimentally studies cavitation-induced shock-shell structures.",
+      "premises": [
+        "The printed annotation and the explicitly limited external evidence listed here."
+      ],
+      "verdict": "primary_content_and_interpretation_unverified",
+      "reason": "The added shock-shell description has not been checked against the report. Related cavitation references do not establish the paper's holonomy/torsion confirmation claim.",
+      "repair_cost": "Locate the supporting passage and measured observable, then derive the claimed connection to the theory and a discriminating test.",
+      "claim_kind": "experimental_support",
+      "bibliographic_entry_id": "bibliography_265",
+      "formal_declarations": [],
+      "source_unit_ids": [
+        "page_247_line_028",
+        "page_247_line_029"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_247_line_028",
+          "pdf_page": 247,
+          "transcription_lf_line": 12128,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_247_line_029",
+          "pdf_page": 247,
+          "transcription_lf_line": 12129,
+          "transcription_column": 1
+        }
+      ],
+      "source_statement_ids": [],
+      "source_statement_relation": "Annotation in a bibliography entry, not a new named mathematical heading.",
+      "review_file": "bibliography_pending_review.md",
+      "review_scope": "Source annotation assessed separately from citation metadata and correctness of the external result.",
+      "formal_status": "External attribution or editorial judgment; no Lean proof of historical or empirical truth is claimed.",
+      "primary_source_evidence": [
+        {
+          "url": "https://apps.dtic.mil/sti/pdfs/AD0600839.pdf",
+          "scope": "Candidate locator only; report and shock-shell annotation not verified."
+        }
+      ]
+    }
+  ],
+  "source_links": [
+    {
+      "from": "bibliography_025",
+      "to": "atomic_review_bib_nakahara_topics",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_025",
+      "to": "atomic_review_bib_nakahara_recommendation",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_025",
+      "to": "atomic_review_bib_nakahara_citation_frequency",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_197",
+      "to": "atomic_review_bib_pdg_table_provenance",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_245",
+      "to": "atomic_review_bib_sacasa_framework",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_245",
+      "to": "atomic_review_bib_sacasa_nielsen_lineage",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_250",
+      "to": "atomic_review_bib_zarm_experiment",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_265",
+      "to": "atomic_review_bib_barger_experimental",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    },
+    {
+      "from": "bibliography_265",
+      "to": "atomic_review_bib_barger_shock_shells",
+      "reference_kind": "bibliographic_annotation_location",
+      "scope": "The annotation occurs in this printed bibliography entry. This is a source location, not an inference or external verification."
+    }
+  ],
+  "mapping_audit": {
+    "new_claims": 9,
+    "annotation_fragments": 12,
+    "metadata_only_fragments": 548,
+    "layout_or_heading_fragments": 30,
+    "bibliography_entry_backreferences": 560,
+    "citation_occurrences": 439,
+    "source_region_fragments": 590,
+    "all_region_fragments_classified": true,
+    "claim_support_complete": false
+  }
+}

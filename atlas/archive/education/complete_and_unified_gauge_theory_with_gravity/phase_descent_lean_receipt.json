@@ -1,0 +1,25 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "observed_at": "2026-11-13T08:48:49.494542+00:00",
+  "command": "lake env lean GaugeChargePhaseDescent.lean",
+  "cwd": "lean4",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "exit_code": 0,
+  "source": "lean4/GaugeChargePhaseDescent.lean",
+  "source_sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "stdout": "'GaugeChargePhaseDescent.same_circle_phase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeChargePhaseDescent.half_charge_changes_identity_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeChargePhaseDescent.no_half_charge_descent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeChargePhaseDescent.charge_descends_iff_integer' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact real-circle phase descent and its integer-charge repair; no physical, topological bundle, or full-manuscript certification.",
+  "declarations": [
+    "GaugeChargePhaseDescent.same_circle_phase",
+    "GaugeChargePhaseDescent.half_charge_changes_identity_test",
+    "GaugeChargePhaseDescent.no_half_charge_descent",
+    "GaugeChargePhaseDescent.charge_descends_iff_integer"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge"
+}

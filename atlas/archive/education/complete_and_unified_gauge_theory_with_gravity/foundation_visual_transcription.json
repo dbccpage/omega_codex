@@ -1,0 +1,233 @@
+{
+  "schema": "visual_source_transcription.v1",
+  "complete": false,
+  "recorded_at": "2026-11-13T21:12:37.332425+00:00",
+  "scope": "Embedded Figure 3 text on PDF p.14; visual transcription with normalized typography/whitespace and qualitative panel anchors. Atomic mapping remains pending.",
+  "pdf": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf",
+    "sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3"
+  },
+  "inspected_render": {
+    "path": "tmp/pdfs/foundation_figure3_detail.png",
+    "pdf_page": 14,
+    "bytes": 504732,
+    "sha256": "9af114cc5fe9bd974707a4f4902228d161e204747836ed5dafc05542e375918f",
+    "command": "pdftoppm -f 14 -l 14 -singlefile -r 180 -png <source_pdf> tmp/pdfs/foundation_figure3_detail"
+  },
+  "entries": [
+    {
+      "id": "foundation_figure3_heading",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "heading above figure",
+      "text": "FIBER BUNDLES",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "foundation_figure3_field_line_caption",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "subtitle under heading",
+      "text": "Field lines can be represented by fibers in the total space.",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_field_lines"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_fiber_label",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "upper left pointer",
+      "text": "fiber S¹",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "foundation_figure3_base_label",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "upper right label",
+      "text": "base S²",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "foundation_figure3_projection_label",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "upper arrow label",
+      "text": "bundle projection π",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "foundation_figure3_base_point_labels",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "three colored dots on right sphere",
+      "text": "p, q, r",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "foundation_figure3_clifford_label",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "left annotation",
+      "text": "fibers lie on nested Clifford tori",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_clifford"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_schematic_label",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "under large left drawing",
+      "text": "round S³ — schematic projection of the Clifford-torus foliation",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_clifford"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_point_implication",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "under schematic label",
+      "text": "x ∈ π⁻¹(p) ⇒ π(x) = p",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_point_implication"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_complete_fiber",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "lower left panel",
+      "text": "one complete fiber\nπ⁻¹(p) ⊂ S³",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_projection"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_projection_and_fiber",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "lower formula panel; projection also repeated under arrows",
+      "text": "π : S³ → S²\nπ⁻¹(p) ≅ S¹",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_projection"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_every_point",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "lower explanatory panel 1",
+      "text": "Every point of the entire circle π⁻¹(p) maps to p.",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_projection"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_base_label_meaning",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "lower explanatory panel 2",
+      "text": "The base point labels the fiber; it is not the fiber's geometric location.",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_label"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_global_wrap",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "lower explanatory panel 3",
+      "text": "Each fiber wraps globally through S³.",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_global"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "foundation_figure3_disjoint_fibers",
+      "pdf_page": 14,
+      "figure": 3,
+      "location": "lower right panel",
+      "text": "Distinct base points label disjoint fibers:\np ≠ q ⇒\nπ⁻¹(p) ∩ π⁻¹(q) = ∅",
+      "transcription": "visual; whitespace and superscripts normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_foundation_claims.json",
+      "claim_ids": [
+        "fd_figure_disjoint"
+      ],
+      "semantic_review": "mapped_provisional"
+    }
+  ],
+  "caption_source_unit_ids": [
+    "page_014_line_005",
+    "page_014_line_006",
+    "page_014_line_007",
+    "page_014_line_008",
+    "page_014_line_009",
+    "page_014_line_010",
+    "page_014_line_011",
+    "page_014_line_012"
+  ],
+  "limits": [
+    "No pixel-exact bounding boxes or OCR certification.",
+    "The figure is explicitly a schematic projection, not an embedding of the total space into the page.",
+    "The implication arrow under the left drawing is visually confirmed; it is not an equality between the fiber and the projection value.",
+    "No raw-fragment identities are invented for raster text."
+  ],
+  "atomic_source_mapping_integrated": true,
+  "mapping_scope": "Ten substantive text blocks map to seven assessments (six also have raw caption anchors, one is visual-only); five headings/labels are classified separately. No assertion of final graphical completeness.",
+  "graph_representation": "Independent raster-text source nodes with non-inferential location links."
+}

@@ -1,0 +1,154 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-14T00:14:55.908102+00:00",
+  "command": "lake env lean GaugeActionInteractionChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "observed_tool_chunk": "5ef7e2",
+  "source": "lean4/GaugeActionInteractionChecks.lean",
+  "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+  "declarations": [
+    "GaugeActionInteractionChecks.curvature_pair_expansion",
+    "GaugeActionInteractionChecks.antisymmetric_cross_sum",
+    "GaugeActionInteractionChecks.charged_pair_normalization",
+    "GaugeActionInteractionChecks.charged_pair_components",
+    "GaugeActionInteractionChecks.charged_pair_conjugation",
+    "GaugeActionInteractionChecks.symmetrized_contraction",
+    "GaugeActionInteractionChecks.weak_cubic_pair",
+    "GaugeActionInteractionChecks.four_w_pair",
+    "GaugeActionInteractionChecks.neutral_four_pair",
+    "GaugeActionInteractionChecks.cubic_neutral_linear",
+    "GaugeActionInteractionChecks.neutral_quartic_mixing",
+    "GaugeActionInteractionChecks.nonlinear_density_nonnegative",
+    "GaugeActionInteractionChecks.nonlinear_density_not_quadratic",
+    "GaugeActionInteractionChecks.nonlinear_density_derivative",
+    "GaugeActionInteractionChecks.nonlinear_flux_derivative",
+    "GaugeActionInteractionChecks.nonlinear_principal_coefficient_positive"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axioms_by_declaration": {
+    "GaugeActionInteractionChecks.curvature_pair_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.antisymmetric_cross_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.charged_pair_normalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.charged_pair_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.charged_pair_conjugation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.symmetrized_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.weak_cubic_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.four_w_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.neutral_four_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.cubic_neutral_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.neutral_quartic_mixing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.nonlinear_density_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.nonlinear_density_not_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.nonlinear_density_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.nonlinear_flux_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeActionInteractionChecks.nonlinear_principal_coefficient_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_output_scope": "Transcription of the sixteen printed axiom reports from successful tool chunk 5ef7e2. The command also emitted five tactic-style warnings; no error or disallowed axiom remained.",
+  "tool_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "tool_version_chunk": "6737f1",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "direct_mathlib_source_bindings": {
+    "lean4/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Pow.lean": "3b858e0dff29a739dc1351f47ded2deee747037c1066c9001572e946e911f54b",
+    "lean4/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Mul.lean": "3f5930dc5c1ab8bc2a0d9e9709858b74d067effbc733e2fa055e7e45d731f6e0",
+    "lean4/.lake/packages/mathlib/Mathlib/Analysis/Calculus/Deriv/Add.lean": "a58024b179243b56cf6b37e57a81ceeecd87c8854202f60f2233c960f91aedf0",
+    "lean4/.lake/packages/mathlib/Mathlib/Basic/Complex/Basic.lean": "c46df05b286bd59a4725d02b9bcfa8ad9c50c7898c73fb116c11d60b758eeae3",
+    "lean4/.lake/packages/mathlib/Mathlib/Algebra/BigOperators/Field.lean": "5efbc7f5204637523be91dc3792200e0845934e97cb80a2e85703d4035cd4a0e",
+    "lean4/.lake/packages/mathlib/Mathlib/Tactic.lean": "19fffcd9377ba0d6f24a9e12a4da5a74836adfacd57918c1469e06b2394ca36d"
+  },
+  "scope": "Exact local gluon and electroweak curvature-square component algebra, normalized charged products, conjugation and weighted index exchange, plus real derivatives, positivity and nonquadraticity of an explicit nonlinear density. Smooth bundles, the functional variation/integration bridge and physical interpretations remain written or open; no full field-theory formalization.",
+  "repository_acceptance_score": null,
+  "prior_failed_attempts": [
+    {
+      "chunk": "ff3ce7",
+      "reason": "Initial component simplification and derivative-import errors; unsuccessful compile."
+    },
+    {
+      "chunk": "f04bc3",
+      "reason": "Remaining component simplification and function extensionality goals."
+    },
+    {
+      "chunk": "ddb105",
+      "reason": "New symmetrized-contraction simplification failed."
+    },
+    {
+      "chunk": "5840a9",
+      "reason": "Sum division rewrite needed its reverse orientation."
+    }
+  ],
+  "limits": [
+    "No full smooth gauge-bundle variational construction in Lean.",
+    "No Hopf-to-spacetime field map, numerical coupling or quantum statement.",
+    "Existing cached Mathlib environment; not a fresh full-library build.",
+    "Engineering grade remains incomplete."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "action_foundation_mapping_cleanup.v1",
+  "recorded_at": "2026-11-13T23:05:27.0612713Z",
+  "scope": "Only the owned mapping scratch input. Durable review, source, evidence and unrelated worktrees are preserved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\action_foundation_mapping_input.json",
+      "bytes": 106387,
+      "sha256": "533d5f82c7130b61174f8d9f79a2effded6b90b24e7756d0ef64261dd3931eeb"
+    }
+  ],
+  "total_files": 1,
+  "total_bytes": 106387,
+  "temporary_branch_created": false,
+  "temporary_worktree_created": false
+}

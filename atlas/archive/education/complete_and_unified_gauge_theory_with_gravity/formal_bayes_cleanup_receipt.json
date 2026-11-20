@@ -1,0 +1,55 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T19:38:47.0392741Z",
+  "scope": "Removed the eight appendix page renders and the one reconstructed-source import object created in this pass. Preserved sources, durable evidence, existing caches and directories.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-226.png",
+      "bytes": 307987,
+      "sha256": "35a14d44f80ceaf2012dfac7984cbe09cf0bd500efd7d805686076c11bec7677"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-227.png",
+      "bytes": 245128,
+      "sha256": "421c944a390728abfbddf9af2ce72f018fd04f7809e50c3246abc9056529208e"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-228.png",
+      "bytes": 226711,
+      "sha256": "489d20830fbc37cb20fec1b08ec70a27b878556bc06647ef959c7d62bd28b5fe"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-229.png",
+      "bytes": 243624,
+      "sha256": "eb04629a6726bbfa3909758c3e553807199ec6427140cdb35f21a23acbac785c"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-230.png",
+      "bytes": 271094,
+      "sha256": "90ea92c347ff4d835d3ca19b4ad6c53ab8e9bba1c4919909127bf0b948f33c95"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-231.png",
+      "bytes": 225447,
+      "sha256": "e427efbec22054f6d7ad097f664d064f12b4cf5d116a5cb4aa81cef78036f6af"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-232.png",
+      "bytes": 227409,
+      "sha256": "bca0bfd5e4671cc779b327918faaae53c085b07e587a5971bcf772cde5350def"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\formal_appendix-233.png",
+      "bytes": 257687,
+      "sha256": "e97f6739ca7533392959e21eba7021ec54b312943d3edd07e421ba92eb45d5da"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\b\\lib\\lean\\GaugeAuthorForcingCore.olean",
+      "bytes": 510112,
+      "sha256": "cac19d3dd422203df3f5c3d12fe68bf1fb6e4730d893e6d1494de208066ff8a0"
+    }
+  ],
+  "total_bytes": 2515199,
+  "worktree_created": false,
+  "branch_created": false
+}

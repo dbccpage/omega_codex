@@ -1,0 +1,65 @@
+{
+  "recorded_at": "2026-11-13T14:01:04.8795655+00:00",
+  "scope": "Only ten owned temporary page images removed after saving findings and proof receipts. Audit deliverables, original source and unrelated worktrees preserved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-146.png",
+      "bytes": 308135,
+      "sha256": "2acdd954d9b017640d0ed44cf874f627648c50c005598a08a3745fc1f9397fc8"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-147.png",
+      "bytes": 408422,
+      "sha256": "d64eae973f7488e895292be8f461a7f26668a9b296a5b9ec9dd3f94fbf810f71"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-148.png",
+      "bytes": 364571,
+      "sha256": "a6ae8606cb242c03d8c309c062e80637792d715c1bb8759528490bdf4e1361a9"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-149.png",
+      "bytes": 385413,
+      "sha256": "6a2c73596ba4150b9bcb2088573f208d9b39d2f06118b16992c9cf7ff68ef9cd"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-150.png",
+      "bytes": 361765,
+      "sha256": "e4e39ac97d5a2262cc8be01d549e94f12132cfd2bc394e34d2022e6521fc0b80"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-151.png",
+      "bytes": 422486,
+      "sha256": "05f36dfdc457812b59c8e1b4e53f7afda8821fb2e4f886494911711764790924"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-152.png",
+      "bytes": 305449,
+      "sha256": "b32e96cc67a8f78767fe7486413292ca7e03c5b4964e5bef761cd18bfd4be5c0"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-153.png",
+      "bytes": 380130,
+      "sha256": "5f7631603477a28d570e41bb9d3d475c7d876984a442e3bea2869f2da824678e"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-154.png",
+      "bytes": 347588,
+      "sha256": "366db73c6f034b26805c7d46f1967de18bd13a30e15ffd4c758aec5f17b84a14"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_flavor_audit\\page-155.png",
+      "bytes": 439510,
+      "sha256": "76c69337fa317158da49de4fdae678ae492622a0db67043057e5eaa82efe17b5"
+    }
+  ],
+  "removed_bytes": 3723469,
+  "render_directory_absent": true,
+  "attached_worktrees": [],
+  "known_owned_branches_absent": [
+    "review/pr621",
+    "review/classical_action_external_review"
+  ],
+  "worktree_note": "No worktree created for the active audit. Read-only git worktree inventory confirmed the primary checkout and unrelated existing worktrees; none was removed.",
+  "aggregation_note": "The initial PowerShell aggregation of dictionary entries returned null; the total is corrected by summing the ten recorded per-file byte counts. The file deletion observations are unchanged."
+}

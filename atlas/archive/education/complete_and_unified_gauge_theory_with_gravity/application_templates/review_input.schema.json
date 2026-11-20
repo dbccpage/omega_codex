@@ -1,0 +1,1255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:paper-review:input:0.1.0",
+  "title": "Paper review intake and reference ledger",
+  "description": "Structural contract for provenance-bearing YAML/JSON intake. Semantic invariants and source fidelity require the separate documented checks.",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "0.1.0"
+        },
+        "kind": {
+          "const": "paper"
+        },
+        "mode": {
+          "enum": [
+            "template",
+            "captured"
+          ]
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "metadata": {
+          "$ref": "#/$defs/Metadata"
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Page"
+          }
+        },
+        "correction_requests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Correction"
+          }
+        },
+        "lookup_log": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Lookup"
+          }
+        },
+        "related_artifacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Artifact"
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "every_pdf_page_represented": {
+              "type": "boolean"
+            },
+            "all_conversion_checks_complete": {
+              "type": "boolean"
+            },
+            "scope_note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "every_pdf_page_represented",
+            "all_conversion_checks_complete",
+            "scope_note"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "mode",
+        "document_id",
+        "source",
+        "metadata",
+        "pages",
+        "correction_requests",
+        "lookup_log",
+        "related_artifacts",
+        "coverage"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "captured"
+              },
+              "source": {
+                "properties": {
+                  "format": {
+                    "const": "pdf"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "page_count": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "path": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "pages": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "0.1.0"
+        },
+        "kind": {
+          "const": "reference_ledger"
+        },
+        "mode": {
+          "enum": [
+            "template",
+            "captured"
+          ]
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "source_pdf_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Reference"
+          }
+        },
+        "citation_occurrences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Citation"
+          }
+        },
+        "correction_requests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Correction"
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Finding"
+          }
+        },
+        "related_artifacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Artifact"
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "recognized_styles": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "numeric",
+                  "author_year",
+                  "footnote",
+                  "doi",
+                  "url",
+                  "other"
+                ]
+              },
+              "uniqueItems": true
+            },
+            "reference_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "citation_occurrence_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "resolved_number_occurrences": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved_placeholder_occurrences": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "all_recognized_numbered_labels_resolve": {
+              "type": "boolean"
+            },
+            "all_citation_occurrences_resolved": {
+              "type": "boolean"
+            },
+            "all_bibliography_metadata_verified": {
+              "type": "boolean"
+            },
+            "all_claim_support_verified": {
+              "type": "boolean"
+            },
+            "non_bracket_attributions_exhaustively_checked": {
+              "type": "boolean"
+            },
+            "scope_note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "recognized_styles",
+            "reference_count",
+            "citation_occurrence_count",
+            "resolved_number_occurrences",
+            "unresolved_placeholder_occurrences",
+            "all_recognized_numbered_labels_resolve",
+            "all_citation_occurrences_resolved",
+            "all_bibliography_metadata_verified",
+            "all_claim_support_verified",
+            "non_bracket_attributions_exhaustively_checked",
+            "scope_note"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "kind",
+        "mode",
+        "document_id",
+        "source_pdf_sha256",
+        "references",
+        "citation_occurrences",
+        "correction_requests",
+        "findings",
+        "related_artifacts",
+        "coverage"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "ExternalEvidence": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "exact_version_match": {
+          "enum": [
+            "yes",
+            "no",
+            "unresolved"
+          ]
+        }
+      },
+      "required": [
+        "url",
+        "locator",
+        "exact_version_match"
+      ],
+      "additionalProperties": false
+    },
+    "Field": {
+      "type": "object",
+      "properties": {
+        "source_value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "state": {
+          "enum": [
+            "unparsed",
+            "not_supplied",
+            "source_stated",
+            "verified",
+            "disputed"
+          ]
+        },
+        "source_unit_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+          },
+          "uniqueItems": true
+        },
+        "external_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ExternalEvidence"
+          }
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_value",
+        "value",
+        "state",
+        "source_unit_ids",
+        "external_evidence",
+        "note"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "enum": [
+                  "unparsed",
+                  "not_supplied"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "source_stated"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_unit_ids": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "verified"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "external_evidence": {
+                "minItems": 1,
+                "contains": {
+                  "properties": {
+                    "exact_version_match": {
+                      "const": "yes"
+                    }
+                  },
+                  "required": [
+                    "exact_version_match"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Author": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "name": {
+          "$ref": "#/$defs/Field"
+        },
+        "orcid": {
+          "$ref": "#/$defs/Field"
+        },
+        "email": {
+          "$ref": "#/$defs/Field"
+        },
+        "affiliation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "orcid",
+        "email",
+        "affiliation_ids"
+      ],
+      "additionalProperties": false
+    },
+    "Affiliation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "name": {
+          "$ref": "#/$defs/Field"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "additionalProperties": false
+    },
+    "Date": {
+      "type": "object",
+      "properties": {
+        "role": {
+          "enum": [
+            "manuscript_version",
+            "submitted",
+            "accepted",
+            "published",
+            "preprint",
+            "accessed"
+          ]
+        },
+        "precision": {
+          "enum": [
+            "day",
+            "month",
+            "year",
+            "unknown"
+          ]
+        },
+        "date": {
+          "$ref": "#/$defs/Field"
+        }
+      },
+      "required": [
+        "role",
+        "precision",
+        "date"
+      ],
+      "additionalProperties": false
+    },
+    "Correction": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "target_record_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "field_path": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "source_value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "proposed_value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ExternalEvidence"
+          }
+        },
+        "status": {
+          "enum": [
+            "needs_information",
+            "proposed",
+            "accepted_in_review",
+            "rejected"
+          ]
+        },
+        "decision_note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "target_record_id",
+        "field_path",
+        "source_value",
+        "proposed_value",
+        "reason",
+        "evidence",
+        "status",
+        "decision_note"
+      ],
+      "additionalProperties": false
+    },
+    "Artifact": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "purpose": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "purpose"
+      ],
+      "additionalProperties": false
+    },
+    "Lookup": {
+      "type": "object",
+      "properties": {
+        "field_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "queries": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "outcome": {
+          "enum": [
+            "not_attempted",
+            "no_exact_match_verified",
+            "candidate_only",
+            "verified"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "candidate_sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ExternalEvidence"
+          }
+        }
+      },
+      "required": [
+        "field_paths",
+        "queries",
+        "outcome",
+        "note",
+        "candidate_sources"
+      ],
+      "additionalProperties": false
+    },
+    "Source": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "enum": [
+            "pdf",
+            "docx",
+            "html",
+            "latex",
+            "markdown",
+            "text"
+          ]
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "page_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "version_note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "format",
+        "path",
+        "sha256",
+        "bytes",
+        "page_count",
+        "version_note"
+      ],
+      "additionalProperties": false
+    },
+    "Page": {
+      "type": "object",
+      "properties": {
+        "page_number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "width_points": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height_points": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "rotation_degrees": {
+          "enum": [
+            0,
+            90,
+            180,
+            270
+          ]
+        },
+        "source_pdf_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_present": {
+          "type": "boolean"
+        },
+        "raw_transcription": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "unicode_start": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unicode_end_exclusive": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "text_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "source_unit_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "path",
+            "unicode_start",
+            "unicode_end_exclusive",
+            "text_sha256",
+            "source_unit_count"
+          ],
+          "additionalProperties": false
+        },
+        "converted": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "anchor": {
+              "type": "string"
+            },
+            "mode": {
+              "enum": [
+                "extraction_layout",
+                "layout_restored"
+              ]
+            },
+            "restored_text_sha256": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "restoration_receipt": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "path",
+            "anchor",
+            "mode",
+            "restored_text_sha256",
+            "restoration_receipt"
+          ],
+          "additionalProperties": false
+        },
+        "fidelity": {
+          "type": "object",
+          "properties": {
+            "exact_extraction_reconstruction": {
+              "type": "boolean"
+            },
+            "visual_review": {
+              "enum": [
+                "not_recorded",
+                "reviewed_with_limits",
+                "recorded",
+                "restored_layout_compared"
+              ]
+            },
+            "formula_layout_complete": {
+              "type": "boolean"
+            },
+            "all_conversion_checks_complete": {
+              "type": "boolean"
+            },
+            "open_issues": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "exact_extraction_reconstruction",
+            "visual_review",
+            "formula_layout_complete",
+            "all_conversion_checks_complete",
+            "open_issues"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "page_number",
+        "width_points",
+        "height_points",
+        "rotation_degrees",
+        "source_pdf_sha256",
+        "source_present",
+        "raw_transcription",
+        "converted",
+        "fidelity"
+      ],
+      "additionalProperties": false
+    },
+    "Metadata": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/Field"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/Field"
+        },
+        "doi": {
+          "$ref": "#/$defs/Field"
+        },
+        "venue": {
+          "$ref": "#/$defs/Field"
+        },
+        "publication_status": {
+          "$ref": "#/$defs/Field"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Author"
+          }
+        },
+        "affiliations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Affiliation"
+          }
+        },
+        "dates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Date"
+          }
+        }
+      },
+      "required": [
+        "title",
+        "subtitle",
+        "doi",
+        "venue",
+        "publication_status",
+        "authors",
+        "affiliations",
+        "dates"
+      ],
+      "additionalProperties": false
+    },
+    "ReferenceMetadata": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/Field"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Field"
+          }
+        },
+        "year": {
+          "$ref": "#/$defs/Field"
+        },
+        "venue": {
+          "$ref": "#/$defs/Field"
+        },
+        "volume": {
+          "$ref": "#/$defs/Field"
+        },
+        "issue": {
+          "$ref": "#/$defs/Field"
+        },
+        "pages_or_article_number": {
+          "$ref": "#/$defs/Field"
+        },
+        "doi": {
+          "$ref": "#/$defs/Field"
+        },
+        "version": {
+          "$ref": "#/$defs/Field"
+        }
+      },
+      "required": [
+        "title",
+        "authors",
+        "year",
+        "venue",
+        "volume",
+        "issue",
+        "pages_or_article_number",
+        "doi",
+        "version"
+      ],
+      "additionalProperties": false
+    },
+    "RawFragment": {
+      "type": "object",
+      "properties": {
+        "source_unit_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_unit_id",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "SourcePart": {
+      "type": "object",
+      "properties": {
+        "source_unit_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "start_column": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_column_inclusive": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_unit_id",
+        "start_column",
+        "end_column_inclusive",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "Reference": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "printed_label": {
+          "type": "string"
+        },
+        "number": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "description": "Numeric label if this reference style supplies one; null for author-year, named or unnumbered entries."
+        },
+        "as_printed": {
+          "type": "string"
+        },
+        "source_fragments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RawFragment"
+          }
+        },
+        "metadata_extraction_state": {
+          "enum": [
+            "unparsed",
+            "partial",
+            "structured"
+          ]
+        },
+        "metadata": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ReferenceMetadata"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "citation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+          },
+          "uniqueItems": true
+        },
+        "metadata_review": {
+          "type": "object",
+          "properties": {
+            "recorded_status": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            },
+            "source_record": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "recorded_status",
+            "note",
+            "source_record"
+          ],
+          "additionalProperties": false
+        },
+        "support_review": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "enum": [
+                "unverified",
+                "targeted_only",
+                "complete"
+              ]
+            },
+            "record": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "scope": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "state",
+            "record",
+            "scope"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "printed_label",
+        "number",
+        "as_printed",
+        "source_fragments",
+        "metadata_extraction_state",
+        "metadata",
+        "citation_ids",
+        "metadata_review",
+        "support_review"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "metadata_extraction_state": {
+                "const": "unparsed"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "metadata": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "metadata_extraction_state": {
+                "const": "structured"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "metadata": {
+                "$ref": "#/$defs/ReferenceMetadata"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Citation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "style": {
+          "enum": [
+            "numeric",
+            "author_year",
+            "footnote",
+            "doi",
+            "url",
+            "other"
+          ]
+        },
+        "display_token": {
+          "type": "string"
+        },
+        "capture_kind": {
+          "enum": [
+            "single_fragment",
+            "split_fragments",
+            "has_placeholder"
+          ]
+        },
+        "source_parts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SourcePart"
+          }
+        },
+        "reference_numbers": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "reference_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+          }
+        },
+        "has_unresolved_placeholder": {
+          "type": "boolean"
+        },
+        "candidate_claim_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+          },
+          "uniqueItems": true
+        },
+        "claim_association_state": {
+          "enum": [
+            "co_location_only",
+            "reviewed"
+          ]
+        },
+        "support_verified": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "style",
+        "display_token",
+        "capture_kind",
+        "source_parts",
+        "reference_numbers",
+        "reference_ids",
+        "has_unresolved_placeholder",
+        "candidate_claim_ids",
+        "claim_association_state",
+        "support_verified"
+      ],
+      "additionalProperties": false
+    },
+    "Finding": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "kind": {
+          "enum": [
+            "missing_placeholder",
+            "unmatched_reference",
+            "uncited_entry",
+            "ambiguous_identity",
+            "metadata_mismatch",
+            "unparsed_metadata",
+            "conversion_issue"
+          ]
+        },
+        "affected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+          },
+          "uniqueItems": true
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "affected_ids",
+        "note"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

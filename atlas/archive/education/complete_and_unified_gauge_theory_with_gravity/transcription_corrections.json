@@ -1,0 +1,4016 @@
+{
+  "schema": "visually_checked_transcription_fragments.v1",
+  "scope": "Localized corrections of extraction only. Mathematical errors in the original are preserved and assessed separately. This is not a verified edition of all pages.",
+  "source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "corrections": [
+    {
+      "id": "prop2_equivariance_as_printed",
+      "pdf_page": 50,
+      "source_ranges": [
+        [
+          50,
+          10,
+          10
+        ]
+      ],
+      "latex": "\\#_{pg}=(R_g)_*\\circ\\#_p\\circ\\operatorname{Ad}_{g^{-1}}",
+      "note": "Faithful transcription of the printed formula; its inverse adjoint is separately challenged by the review."
+    },
+    {
+      "id": "covariant_derivative_as_printed",
+      "pdf_page": 51,
+      "source_ranges": [
+        [
+          51,
+          4,
+          14
+        ]
+      ],
+      "latex": "\\nabla_Xs(x)=\\iota_{p_0}\\left(\\left.\\frac{d}{dt}\\right|_{t=0}\\iota_{\\widetilde\\gamma(t)}^{-1}(s(\\gamma(t)))\\right),\\qquad \\dot\\gamma(0)=X.",
+      "note": "Restores the fraction and evaluation marks split by text extraction."
+    },
+    {
+      "id": "prequantization_curvature_fraction",
+      "pdf_page": 52,
+      "source_ranges": [
+        [
+          52,
+          41,
+          46
+        ]
+      ],
+      "latex": "F_\\nabla=\\frac{i}{\\hbar}B,\\qquad Q_f=-i\\hbar\\nabla_{X_f}+f,\\qquad [Q_f,Q_g]=i\\hbar Q_{\\{f,g\\}},\\qquad F_\\nabla=\\frac{i}{\\hbar}\\omega,\\qquad F_\\nabla(X_q,X_p)=\\frac{i}{\\hbar}\\ne0.",
+      "note": "The PDF has i divided by hbar. Do not infer a multiplication error from the raw extraction."
+    },
+    {
+      "id": "uncertainty_fraction",
+      "pdf_page": 53,
+      "source_ranges": [
+        [
+          53,
+          3,
+          5
+        ]
+      ],
+      "latex": "\\Delta_\\psi P_X\\,\\Delta_\\psi P_Y\\ge\\frac{\\hbar}{2}\\left|\\langle B(X,Y)\\rangle_\\psi\\right|>0.",
+      "note": "The PDF has hbar divided by two, not hbar squared. Domain and quantifier questions are separate."
+    },
+    {
+      "id": "hodge_claim_as_printed",
+      "pdf_page": 54,
+      "source_ranges": [
+        [
+          54,
+          14,
+          17
+        ]
+      ],
+      "latex": "A=\\star T,\\qquad T\\in\\Omega^2(S^{2n+1}),\\qquad A\\text{ is claimed to be a coexact }n\\text{-form},\\qquad\\delta A=0.",
+      "note": "Preserves the claimed degree; the review records why it fails for n greater than one."
+    },
+    {
+      "id": "torsion_action_scalar_coefficient",
+      "pdf_page": 67,
+      "source_ranges": [
+        [
+          67,
+          5,
+          8
+        ]
+      ],
+      "latex": "S[T]=\\alpha_3\\int_{S^3}T^A\\wedge\\star T_A",
+      "note": "Theorem 29 prints a scalar subscripted coefficient alpha_3; retain the distinction from contact alpha."
+    },
+    {
+      "id": "vertex_overlap_as_printed",
+      "pdf_page": 72,
+      "source_ranges": [
+        [
+          72,
+          47,
+          50
+        ]
+      ],
+      "latex": "g_{fA\\bar f}=\\gamma\\int_{SU(2)}D^{1/2}e^a\\wedge D^1e^b\\wedge\\star(D^{1/2}e^c)",
+      "note": "The Hodge star on the third one-form is present in the PDF; the degree objection is not an extraction artifact."
+    },
+    {
+      "id": "chirality_sign_as_printed",
+      "pdf_page": 73,
+      "source_ranges": [
+        [
+          73,
+          11,
+          13
+        ]
+      ],
+      "latex": "\\alpha\\mapsto-\\alpha,\\qquad\\alpha\\wedge d\\alpha\\mapsto-\\alpha\\wedge d\\alpha",
+      "note": "Faithfully preserves the printed sign, which is mathematically challenged in action_chirality_sign."
+    },
+    {
+      "id": "einstein_steps_as_printed",
+      "pdf_page": 74,
+      "source_ranges": [
+        [
+          74,
+          28,
+          45
+        ]
+      ],
+      "latex": "\\delta_eS=-2\\alpha\\int\\delta e^A\\wedge D\\star T_A;\\quad D\\star T_A=\\tau_A;\\quad DT^A=R^A{}_B\\wedge e^B;\\quad R^A{}_B\\wedge e^B=\\tau_A+\\text{(torsion source terms)}",
+      "note": "The minus sign and different starred/unstarred derivatives are printed as transcribed. The PDF calls tau_A a two-form."
+    },
+    {
+      "id": "loop_holonomy_as_printed",
+      "pdf_page": 78,
+      "source_ranges": [
+        [
+          78,
+          17,
+          23
+        ]
+      ],
+      "latex": "\\oint A=2\\pi c_1=2\\pi.",
+      "note": "Faithful equation transcription; the distinction between Chern periods and arbitrary loop holonomy is challenged separately."
+    },
+    {
+      "id": "cosmological_fiber_integral_as_printed",
+      "pdf_page": 79,
+      "source_ranges": [
+        [
+          79,
+          8,
+          13
+        ]
+      ],
+      "latex": "R_{\\mu\\nu}-\\tfrac12Rg_{\\mu\\nu}=T_{\\mu\\nu}+\\Lambda_{\\mathrm{hol}}g_{\\mu\\nu},\\qquad \\Lambda_{\\mathrm{hol}}\\sim\\int_{S^1}F_{S^1}.",
+      "note": "Restores the displayed integral and Einstein factor. The curvature-form degree defect is preserved."
+    },
+    {
+      "id": "total_partition_formula_as_printed",
+      "pdf_page": 80,
+      "source_ranges": [
+        [
+          80,
+          10,
+          22
+        ]
+      ],
+      "latex": "\\mathcal V(k)=\\sum_{\\lambda\\in P_k^+}\\prod_{\\alpha>0}\\left(\\frac{\\sin\\bigl(\\pi\\langle\\lambda+\\rho,\\alpha^\\vee\\rangle/(k+h^\\vee)\\bigr)}{\\sin\\bigl(\\pi\\langle\\rho,\\alpha^\\vee\\rangle/(k+h^\\vee)\\bigr)}\\right)^{m_\\alpha}.",
+      "note": "Equation (43) as printed. The claimed interpretation of the exponents and of this expression is not endorsed."
+    },
+    {
+      "id": "su2_partition_count_as_printed",
+      "pdf_page": 80,
+      "source_ranges": [
+        [
+          80,
+          23,
+          26
+        ]
+      ],
+      "latex": "\\mathcal V(k)=\\sum_{j=0}^{k/2}1=k+1.",
+      "note": "Equation (44) as printed; the surrounding text uses half-integer spin labels. Its partition-function interpretation is separately challenged."
+    },
+    {
+      "id": "neutral_current_as_printed",
+      "pdf_page": 85,
+      "source_ranges": [
+        [
+          85,
+          43,
+          44
+        ]
+      ],
+      "latex": "\\frac{ig}{4c_w}Z^0_\\mu\\left\\{\\bar\\nu_\\lambda\\gamma^\\mu(1+\\gamma_5)\\nu_\\lambda+\\bar e_\\lambda\\gamma^\\mu(4s_w^2-1-\\gamma_5)e_\\lambda+\\bar u_{\\lambda j}\\gamma^\\mu(\\tfrac43s_w^2-1+\\gamma_5)u_{\\lambda j}+\\bar d_{\\lambda j}\\gamma^\\mu(-\\tfrac23s_w^2+1+\\gamma_5)d_{\\lambda j}\\right\\}.",
+      "note": "Preserves the visually checked printed relative quark coefficients and signs. The review compares them with the lepton and charged-current conventions rather than silently correcting the source."
+    },
+    {
+      "id": "mass_unit_conversion_fraction",
+      "pdf_page": 90,
+      "source_ranges": [
+        [
+          90,
+          3,
+          5
+        ]
+      ],
+      "latex": "m_k=\\frac{\\hbar}{c}\\lambda_k.",
+      "note": "The original PDF divides by c. The raw extraction collapsed the fraction; do not criticize a multiplication by c that was not printed."
+    },
+    {
+      "id": "dirac_beltrami_spectra_as_printed",
+      "pdf_page": 91,
+      "source_ranges": [
+        [
+          91,
+          32,
+          36
+        ],
+        [
+          91,
+          41,
+          42
+        ],
+        [
+          92,
+          3,
+          4
+        ]
+      ],
+      "latex": "\\lambda_k^B=\\pm(k+1),\\quad\\lambda_k^D=\\pm(k+\\tfrac32),\\quad k=0,1,2,\\ldots;\\qquad\\lambda_k^D=\\lambda_k^B+\\tfrac12.\\quad\\text{The proof instead uses }j=0,\\tfrac12,1,\\tfrac32,\\ldots\\text{ in }\\pm(j+1)\\text{ and }\\pm(j+\\tfrac32).",
+      "note": "Preserves the printed spectral and indexing claims. Their mathematical defects are assessed in mass_spectrum_pending_review.md."
+    },
+    {
+      "id": "mass_squared_from_first_order_eigenvalue_as_printed",
+      "pdf_page": 94,
+      "source_ranges": [
+        [
+          94,
+          7,
+          19
+        ]
+      ],
+      "latex": "S[A]=\\int A\\wedge\\star B A,\\qquad BA=\\lambda A,\\qquad\\Delta_{S^{2n+1}}=\\Delta_{\\mathbb{CP}^n}+k^2,\\qquad(\\Box_{\\mathbb{CP}^n}+\\lambda_k)\\phi_k=0,\\quad m_k^2=\\lambda_k.",
+      "note": "Faithful local transcription; the missing constraint, horizontal connection, Lorentzian reduction and distinction between B and B squared are not silently repaired."
+    },
+    {
+      "id": "zero_fiber_sign_as_printed",
+      "pdf_page": 97,
+      "source_ranges": [
+        [
+          97,
+          3,
+          5
+        ]
+      ],
+      "latex": "(\\Delta_B+\\lambda_k)\\phi_k=0.",
+      "note": "The plus sign is visually confirmed. Preserve it in the source transcription; the review explains why it does not follow from the preceding eigenvalue equation."
+    },
+    {
+      "id": "absolute_curl_zeta_as_printed",
+      "pdf_page": 97,
+      "source_ranges": [
+        [
+          97,
+          8,
+          17
+        ]
+      ],
+      "latex": "Z_n\\propto(\\det{}^\\prime\\mathcal B_n)^{-1/2},\\qquad\\log\\det{}^\\prime\\mathcal B_n=-\\zeta^\\prime_{\\mathcal B_n}(0),\\qquad\\zeta_{\\mathcal B_n}(s)=\\sum_{\\lambda_k\\ne0}|\\lambda_k|^{-s}.",
+      "note": "Absolute-value bars and the inverse-square-root exponent are present in the original. Their operator and normalization implications are assessed separately."
+    },
+    {
+      "id": "determinant_asymptotic_as_printed",
+      "pdf_page": 97,
+      "source_ranges": [
+        [
+          97,
+          18,
+          26
+        ]
+      ],
+      "latex": "\\log\\det{}^\\prime\\mathcal B_n=L(n)-\\zeta(3)n^2+O(1).",
+      "note": "The negative quadratic term is visually confirmed; the inverse-square-root partition relation reverses its sign and halves its coefficient. The asymptotic itself remains unverified."
+    },
+    {
+      "id": "shell_scale_as_printed",
+      "pdf_page": 97,
+      "source_ranges": [
+        [
+          97,
+          26,
+          35
+        ]
+      ],
+      "latex": "\\Lambda_{\\mathrm{shell}}=\\sqrt{2\\pi}\\,v\\,\\kappa^\\ell,\\qquad v=(\\sqrt{2}\\,G_F)^{-1/2},\\qquad \\ell=6\\text{ on }S^3.",
+      "note": "The square root covers 2*pi only in the shell prefactor and 2 only inside the Fermi-scale expression. This records the formula rather than endorsing its mass derivation."
+    },
+    {
+      "id": "generation_threshold_as_printed",
+      "pdf_page": 104,
+      "source_ranges": [
+        [
+          104,
+          29,
+          34
+        ]
+      ],
+      "latex": "\\dim E_k=(2k+1)^2-1,\\qquad\\operatorname{rank}SO(4)=2.",
+      "note": "These are the printed quantities used to claim a transition at k=4. The review preserves the claimed eigenspace formula but checks that this inequality already holds at k=1."
+    },
+    {
+      "id": "width_dichotomy_as_printed",
+      "pdf_page": 104,
+      "source_ranges": [
+        [
+          104,
+          40,
+          45
+        ]
+      ],
+      "latex": "z_k=m_k-\\tfrac{i}{2}\\Gamma_k,\\qquad k\\le3:\\Gamma_k=0,\\quad k\\ge4:\\Gamma_k>0.",
+      "note": "The source explicitly calls the first set stable physical particles. The review tests that total-width interpretation against the muon lifetime."
+    },
+    {
+      "id": "first_order_evolution_and_heat_as_printed",
+      "pdf_page": 108,
+      "source_ranges": [
+        [
+          108,
+          38,
+          41
+        ]
+      ],
+      "latex": "U_n(t)=e^{-t\\kappa_0\\mathcal B_n},\\qquad \\mathcal B_n^2=\\Delta_1|_n,\\qquad e^{-t\\kappa_0^2\\Delta_1}.",
+      "note": "The last expression is called the even part in the source. The checked real-exponential obstruction assesses that claim; the transcription retains both printed exponents."
+    },
+    {
+      "id": "lens_zeta_scaling_fraction",
+      "pdf_page": 110,
+      "source_ranges": [
+        [
+          110,
+          33,
+          38
+        ]
+      ],
+      "latex": "\\zeta_{L(p,1)}(s)=\\sum_{m=1}^{\\infty}2(mp)(mp+2)(mp+1)^{-2s}=\\frac{2}{p^{2s-2}}\\sum_{m=1}^{\\infty}m(m+2/p)(m+1/p)^{-2s}.",
+      "note": "The fraction bar is visible: 2/p^(2s-2), not 2*p^(2s-2). This rescaling is algebraically correct; the proposed quotient spectrum is assessed separately."
+    },
+    {
+      "id": "lens_torsion_combination_as_printed",
+      "pdf_page": 111,
+      "source_ranges": [
+        [
+          111,
+          3,
+          7
+        ]
+      ],
+      "latex": "\\tau_R(L(n,1))=\\prod_{j=1}^{n-1}|1-e^{2\\pi i j/n}|^{-1}=\\frac1n,\\qquad\\log T_{\\mathrm{RS}}=\\frac12[\\log\\det{}^\\prime\\Delta_1-\\log\\det{}^\\prime\\Delta_0]_{L(n,1)}.",
+      "note": "Preserves the product and determinant combination as printed; coefficient systems and the missing degree weights are reviewed separately."
+    },
+    {
+      "id": "poincare_relative_degree_as_printed",
+      "pdf_page": 112,
+      "source_ranges": [
+        [
+          112,
+          31,
+          39
+        ]
+      ],
+      "latex": "H_1(S^3\\setminus K)\\cong H^1(S^3,K)\\quad\\text{on the }S^3\\text{ line};\\qquad H_1(S^3\\setminus K)\\longrightarrow H^2(S^3,K)\\quad\\text{on the }S^5\\text{ line}.",
+      "note": "The first exponent is genuinely 1, not an extraction error. The connected-knot relative cohomology counterexample is in the review."
+    },
+    {
+      "id": "curl_action_star_as_printed",
+      "pdf_page": 114,
+      "source_ranges": [
+        [
+          114,
+          15,
+          18
+        ]
+      ],
+      "latex": "S[A]=\\frac12\\int_{S^3}A\\wedge\\star dA,\\qquad\\mathcal B=\\star d,\\qquad Z\\propto(\\det{}^\\prime\\mathcal B)^{-1/2}.",
+      "note": "The star lies directly before dA. Its integrand has degree two for a one-form A; the source is preserved rather than silently replaced by A wedge dA."
+    },
+    {
+      "id": "positive_curl_zeta_as_printed",
+      "pdf_page": 114,
+      "source_ranges": [
+        [
+          114,
+          19,
+          30
+        ]
+      ],
+      "latex": "\\lambda_\\ell=\\ell+1,\\quad\\ell=1,2,\\ldots,\\qquad\\zeta_{\\mathcal B}(s)=\\sum_{\\ell=1}^{\\infty}\\frac{\\ell(\\ell+2)}{(\\ell+1)^s},\\qquad-\\zeta^\\prime_{\\mathcal B}(0)=\\frac{\\zeta(3)}{4\\pi^2}.",
+      "note": "The last equality is the printed claim, not the corrected evaluation. The Lean series/derivative proof retains the additional nonzero logarithmic term."
+    },
+    {
+      "id": "classical_and_determinant_split_as_printed",
+      "pdf_page": 115,
+      "source_ranges": [
+        [
+          115,
+          35,
+          48
+        ]
+      ],
+      "latex": "S_{\\mathrm{CS}}[A_n]=\\frac12\\int_{S^3}A_n\\wedge dA_n,\\qquad\\log Z_n=(\\mathrm{constant})+an-\\zeta(3)n^2+\\beta\\frac{n(n+1)}2+\\sigma_3\\log\\tau_3(K_n)+O(\\alpha).",
+      "note": "Here the action has no Hodge star. The source explicitly separates the classical helicity term from its determinant contribution; the earlier single-object assertion must be reconciled."
+    },
+    {
+      "id": "mass_linear_coefficient",
+      "pdf_page": 116,
+      "source_ranges": [
+        [
+          116,
+          8,
+          14
+        ]
+      ],
+      "latex": "a=6\\sqrt2\\exp(\\zeta(3)/(24\\pi^2))",
+      "note": "Faithful transcription; uniqueness is separately challenged."
+    },
+    {
+      "id": "mass_typed_action",
+      "pdf_page": 117,
+      "source_ranges": [
+        [
+          117,
+          51,
+          54
+        ]
+      ],
+      "latex": "L_n=A_n\\wedge\\star B_nA_n,\\quad B_n=\\star d,\\quad Z_n\\propto(\\det B_n)^{-1/2}",
+      "note": "The extra star acts on BA, unlike the earlier incorrectly typed expression."
+    },
+    {
+      "id": "mass_phi_ratio",
+      "pdf_page": 118,
+      "source_ranges": [
+        [
+          118,
+          5,
+          16
+        ]
+      ],
+      "latex": "\\phi_n=\\frac{\\det(B_n|_{\\Sigma_n})}{\\det(B_n|_{S^3})}",
+      "note": "The PDF prints a determinant ratio, not its inverse square root."
+    },
+    {
+      "id": "mass_lepton_scale_and_torsion",
+      "pdf_page": 119,
+      "source_ranges": [
+        [
+          119,
+          25,
+          40
+        ]
+      ],
+      "latex": "m_n=\\Lambda_{\\rm Hopf}(n+1)\\exp(an-\\zeta(3)n^2+\\beta_3n(n+1)/2+n\\alpha/6+\\sigma_3\\log\\tau_3(K_n)),\\quad\\Lambda_{\\rm Hopf}=\\sqrt{2\\pi}\\,v\\kappa^6,\\quad\\tau_3(K_3)=3^{1/(3-\\sigma_3\\sqrt2)}",
+      "note": "The square root covers 2pi. The torsion row extends beyond the rendered right edge; the full visible row layout remains unverified."
+    },
+    {
+      "id": "mass_cutoff_zeta",
+      "pdf_page": 120,
+      "source_ranges": [
+        [
+          120,
+          31,
+          36
+        ]
+      ],
+      "latex": "\\zeta_n(s)=\\sum_{j=n}^\\infty\\frac{j(j+2)}{(j+1)^s}=\\zeta_H(s-2,n+1)-\\zeta_H(s,n+1)",
+      "note": "This prints a full tail, not a congruence-class restriction."
+    },
+    {
+      "id": "mass_cutoff_derivative",
+      "pdf_page": 120,
+      "source_ranges": [
+        [
+          120,
+          39,
+          49
+        ]
+      ],
+      "latex": "\\zeta_1\\prime(0)=-\\zeta(3)/(4\\pi^2)+\\tfrac12\\log(2\\pi),\\quad\\zeta_n\\prime(0)=\\zeta_1\\prime(0)+\\sum_{j=1}^{n-1}j(j+2)\\log(j+1)",
+      "note": "The logarithmic term is present here and omitted in earlier formulas."
+    },
+    {
+      "id": "mass_boson_scale",
+      "pdf_page": 122,
+      "source_ranges": [
+        [
+          122,
+          18,
+          28
+        ]
+      ],
+      "latex": "m_B(n)=v\\sqrt{2/r}\\sin(\\pi/r)e^{-(2+1/(4\\pi))\\alpha}(n+1)e^{n\\alpha/6}T_B(n)",
+      "note": "Only 2/r is under the square root; the sine is outside it."
+    },
+    {
+      "id": "mass_shifted_z_factor",
+      "pdf_page": 122,
+      "source_ranges": [
+        [
+          122,
+          59,
+          62
+        ]
+      ],
+      "latex": "T_Z=\\frac{\\sin(4\\pi/r_f)}{4\\sin(\\pi/r_f)},\\qquad r_f=r+\\frac{\\sqrt3\\alpha}{2\\pi}",
+      "note": "Restores fraction bars without endorsing the shifted-level interpretation."
+    },
+    {
+      "id": "mass_strong_coupling",
+      "pdf_page": 124,
+      "source_ranges": [
+        [
+          124,
+          36,
+          38
+        ]
+      ],
+      "latex": "\\alpha_s^{\\rm geom}=\\frac{g_s^2}{4\\pi}=\\frac{\\dim SU(3)}{\\dim SU(2)}\\frac{\\mathcal N_3}{\\mathcal N_5}\\alpha_{\\rm eff},\\quad\\mathcal N_3=4\\pi^2,\\quad\\mathcal N_5=8\\pi^3",
+      "note": "Both volume and generator factors are ratios."
+    },
+    {
+      "id": "mass_tree_z_factor",
+      "pdf_page": 125,
+      "source_ranges": [
+        [
+          125,
+          27,
+          31
+        ]
+      ],
+      "latex": "T_Z^{\\rm tree}=\\frac{S_{1/2,1/2}}{4S_{0,0}}=\\frac{\\sin(4\\pi/r)}{4\\sin(\\pi/r)}=\\frac{1}{4\\sin(\\pi/8)}",
+      "note": "The final denominator includes the sine; it is not one quarter times the sine."
+    },
+    {
+      "id": "quark_even_action",
+      "pdf_page": 126,
+      "source_ranges": [
+        [
+          126,
+          38,
+          43
+        ]
+      ],
+      "latex": "S_5[C]=\\frac{1}{2g_5}\\int_{S^5}C\\wedge dC,\\quad C\\in\\Omega^2_{\\rm coex}(S^5),\\qquad B_5:=\\star d",
+      "note": "Faithful source transcription; the global real action is zero, as assessed separately."
+    },
+    {
+      "id": "quark_spectrum",
+      "pdf_page": 127,
+      "source_ranges": [
+        [
+          127,
+          5,
+          15
+        ]
+      ],
+      "latex": "B_5^2=\\Delta_2+p^2,\\ p=2;\\quad\\Delta_2=k(k+4),\\ k\\ge1;\\quad\\lambda_j=j,\\ j\\ge3;\\quad d(j)=\\frac{(j^2-1)(j^2-4)}2;\\quad\\zeta_{B_5}(s)=\\frac12[\\zeta_R(s-4)-5\\zeta_R(s-2)+4\\zeta_R(s)]",
+      "note": "Preserves the printed operator/sign/multiplicity defects; this is not the corrected spectrum."
+    },
+    {
+      "id": "quark_coupling_scale",
+      "pdf_page": 127,
+      "source_ranges": [
+        [
+          127,
+          37,
+          46
+        ]
+      ],
+      "latex": "\\mathrm{spectral}_5=\\frac12[\\zeta_R^{\\prime}(-4)-5\\zeta_R^{\\prime}(-2)]=\\frac{3\\zeta(5)+5\\pi^2\\zeta(3)}{8\\pi^4},\\quad\\kappa_5=\\frac1{8\\pi^3}\\exp\\!\\left(\\frac{3\\zeta(5)+5\\pi^2\\zeta(3)}{48\\pi^4}\\right),\\quad\\Lambda_5=\\frac{2\\pi}{\\sqrt3}v\\kappa_5^3",
+      "note": "The square root is in the denominator. The missing logarithmic contribution is a source error, not extraction loss."
+    },
+    {
+      "id": "quark_first_coupling",
+      "pdf_page": 129,
+      "source_ranges": [
+        [
+          129,
+          25,
+          29
+        ]
+      ],
+      "latex": "\\lambda_T(1)=\\frac{2}{3\\sqrt3}",
+      "note": "The image confirms the denominator is 3 sqrt(3), not 3 alone."
+    },
+    {
+      "id": "quark_resolved_coupling",
+      "pdf_page": 129,
+      "source_ranges": [
+        [
+          129,
+          3,
+          9
+        ]
+      ],
+      "latex": "\\lambda_T(n)=\\frac2\\pi+\\frac{\\zeta(3)}{12\\pi}\\left(\\frac52-n\\right),\\quad n=2,3",
+      "note": "The correction multiplies the entire midpoint difference."
+    },
+    {
+      "id": "quark_hopf_fraction",
+      "pdf_page": 130,
+      "source_ranges": [
+        [
+          130,
+          32,
+          36
+        ]
+      ],
+      "latex": "\\Delta_{T(2,2)}(s,t)=\\frac{st-1}{(s-1)(t-1)},\\qquad\\Delta_{T(2,2)}(-1,-1)=\\frac04",
+      "note": "The source explicitly calls this indeterminate; that error is preserved and refuted separately."
+    },
+    {
+      "id": "quark_formula",
+      "pdf_page": 131,
+      "source_ranges": [
+        [
+          131,
+          11,
+          16
+        ]
+      ],
+      "latex": "m_{n,\\pm}=\\Lambda_5(n+1)\\exp\\!\\left[(a_5\\pm\\lambda_T(n))n+C_5n^2+\\beta_5\\frac{n(n+1)}2+\\sigma_5\\log\\tau(K_n)\\right]\\begin{cases}2/3,&n=1,\\\\1,&n=2,3.\\end{cases}",
+      "note": "Expression reconstructed from extraction and visible formula; the rightmost boxed layout overflows the page and is not completely visually verified."
+    },
+    {
+      "id": "quark_torus_locus",
+      "pdf_page": 132,
+      "source_ranges": [
+        [
+          132,
+          16,
+          16
+        ]
+      ],
+      "latex": "T^2_{\\rm Cliff}=\\{(z_1,z_2,z_3)\\in\\mathbb C^3:|z_1|=|z_2|=|z_3|=1/\\sqrt3\\}\\subset S^5",
+      "note": "The superscript two is what the source prints; the actual displayed locus has three independent phases."
+    },
+    {
+      "id": "quark_helicity",
+      "pdf_page": 132,
+      "source_ranges": [
+        [
+          132,
+          25,
+          42
+        ]
+      ],
+      "latex": "\\int_{S^5}C_n\\wedge dC_n=8\\pi^3n\\ell,\\qquad\\gamma^{(5)}_{\\rm eff}=\\frac{\\mathcal N_5}{r^{(5)}_{\\rm Cliff}}=8\\pi^3\\sqrt3",
+      "note": "Preserves the asserted nonzero helicity; the ordinary global two-form integral instead vanishes."
+    },
+    {
+      "id": "quark_false_cancellation",
+      "pdf_page": 133,
+      "source_ranges": [
+        [
+          133,
+          20,
+          40
+        ]
+      ],
+      "latex": "a_5:=\\kappa_5\\gamma^{(5)}_{\\rm eff}\\ell=\\left(\\frac1{8\\pi^3}e^{\\mathrm{spectral}_5/6}\\right)(8\\pi^3\\sqrt3)6;\\quad a_5=e^{\\mathrm{spectral}_5/6}\\sqrt3\\left(2+\\frac{\\zeta(3)}{4\\pi^2}\\right)",
+      "note": "Both expressions are source claims; Lean proves they are unequal. No silent algebraic correction is made."
+    },
+    {
+      "id": "neutrino_norm_action",
+      "pdf_page": 136,
+      "source_ranges": [
+        [
+          136,
+          16,
+          20
+        ]
+      ],
+      "latex": "S_9[T]=\\gamma_9\\int_{S^9}T^A\\wedge\\star T_A",
+      "note": "The source calls its Hessian Delta2. The expression itself has no derivative of the varied T field."
+    },
+    {
+      "id": "neutrino_spinor_framing",
+      "pdf_page": 136,
+      "source_ranges": [
+        [
+          136,
+          33,
+          45
+        ]
+      ],
+      "latex": "\\dim_{\\mathbb C}S^\\pm=2^{(10-2)/2}=16,\\quad\\ell_9=2^{8/2}=16,\\quad2^{\\ell_3}=2\\dim_{\\mathbb R}S^+=64",
+      "note": "Superscripts and fractions verified. Numerical equality is not a state-space identification."
+    },
+    {
+      "id": "neutrino_s9_spectrum",
+      "pdf_page": 137,
+      "source_ranges": [
+        [
+          137,
+          38,
+          51
+        ]
+      ],
+      "latex": "\\lambda_k=(k+2)(k+6),\\quad d(k)=\\frac{k(k+1)(k+3)(k+4)^2(k+5)(k+7)(k+8)}{720},\\quad k\\ge1",
+      "note": "The repeated k+4 factor is squared. The ensuing log sum needs regularization."
+    },
+    {
+      "id": "neutrino_scale",
+      "pdf_page": 138,
+      "source_ranges": [
+        [
+          138,
+          10,
+          19
+        ]
+      ],
+      "latex": "\\kappa_9=\\frac1{32\\pi^5}\\exp\\!\\left(\\frac{-0.41364}{16}\\right),\\quad\\Lambda_9=\\sqrt{2\\pi}\\,v\\kappa_9^4",
+      "note": "The radical covers 2 pi, not only two."
+    },
+    {
+      "id": "neutrino_linear_shift",
+      "pdf_page": 138,
+      "source_ranges": [
+        [
+          138,
+          27,
+          41
+        ]
+      ],
+      "latex": "\\kappa_9\\mathcal N_9=\\exp(-0.41364/16),\\qquad a_9=\\exp(-0.41364/16)\\sqrt5",
+      "note": "The coefficient has an explicit nonunit exponential before the next page drops it."
+    },
+    {
+      "id": "neutrino_triality",
+      "pdf_page": 139,
+      "source_ranges": [
+        [
+          139,
+          21,
+          38
+        ]
+      ],
+      "latex": "\\sigma:SO(8)\\to SO(8),\\quad\\sigma^3=\\mathrm{id},\\qquad C_9=-\\frac{\\zeta(3)}8\\left(1+\\frac{\\zeta(3)}{28}\\right)",
+      "note": "SO(8) is what the source prints. The global-group and spectral inference defects are assessed separately."
+    },
+    {
+      "id": "neutrino_mass_formula",
+      "pdf_page": 140,
+      "source_ranges": [
+        [
+          140,
+          22,
+          38
+        ]
+      ],
+      "latex": "m_{\\nu,n}=\\Lambda_9(n+1)\\exp\\!\\left[a_9n+C_9n^2+\\beta_9\\frac{n(n+1)}2+\\sigma_9\\log\\tau(K_n)\\right],\\quad v=246220\\ {\\rm MeV}",
+      "note": "The full boxed expression is visible. This is faithful transcription, not an independent numerical replay."
+    },
+    {
+      "id": "neutrino_comparison_indices",
+      "pdf_page": 141,
+      "source_ranges": [
+        [
+          141,
+          5,
+          11
+        ]
+      ],
+      "latex": "\\Delta m_{21}^2=7.489\\times10^{-5},\\quad\\Delta m_{31}^2=2.460\\times10^{-3},\\quad\\text{claimed PDG comparison }(2.453\\pm0.033)\\times10^{-3}",
+      "note": "The image really labels the atmospheric prediction with indices 31; the 2024 PDG listing reports 32 and different fit numbers."
+    },
+    {
+      "id": "massless_circle_mode",
+      "pdf_page": 141,
+      "source_ranges": [
+        [
+          141,
+          43,
+          49
+        ]
+      ],
+      "latex": "\\mathcal B=\\star d,\\qquad\\mathcal B(e^{i\\theta})=i e^{i\\theta},\\qquad\\operatorname{Re}(i)=0,\\quad\\operatorname{Im}(i)=1",
+      "note": "The n=1 eigenfunction calculation is correct; uniqueness and the physical mode assignments do not follow."
+    },
+    {
+      "id": "summary_dirac_coefficient",
+      "pdf_page": 143,
+      "source_ranges": [
+        [
+          143,
+          10,
+          12
+        ]
+      ],
+      "latex": "F_\\nabla=\\frac{i}{\\hbar}\\omega",
+      "note": "The table visibly has i divided by hbar; the extraction lost the fraction."
+    },
+    {
+      "id": "magnetic_phase_ratio",
+      "pdf_page": 144,
+      "source_ranges": [
+        [
+          144,
+          30,
+          38
+        ]
+      ],
+      "latex": "K_{U(1)}=\\frac{\\alpha}{2\\pi}d\\theta,\\qquad\\frac{g_n}{2}=\\frac{2\\pi+\\Delta\\phi_{\\rm torsion}(n)}{2\\pi}",
+      "note": "The entire corrected phase is divided by 2 pi; its physical magnetic interpretation remains unproved."
+    },
+    {
+      "id": "magnetic_s7_multiplicity",
+      "pdf_page": 145,
+      "source_ranges": [
+        [
+          145,
+          23,
+          39
+        ]
+      ],
+      "latex": "d(j)=\\frac{(j^2-1)(j^2-4)(j^2-9)}{18},\\quad\\ell_7=\\binom83=56,\\quad\\exp\\!\\left(-\\alpha^3\\frac{|\\zeta_{B_7}^{\\prime}(0)|}{\\ell_7}\\right)",
+      "note": "Denominator eighteen and ambient binomial coefficient are printed. Operator branch and intrinsic component counts need separate correction."
+    },
+    {
+      "id": "magnetic_contact_normalization_printed",
+      "pdf_page": 146,
+      "source_ranges": [
+        [
+          146,
+          8,
+          18
+        ]
+      ],
+      "latex": "\\frac{N_3}{8\\ell}=\\frac{\\pi}{12},\\qquad\\Delta\\phi_4=\\left(\\frac{\\alpha}{2\\pi}\\right)^2\\frac{\\pi}{12}\\left(1-\\frac{\\alpha\\zeta(3)}{4\\pi\\ell}\\right)L(L-2)",
+      "note": "Faithful transcription of the printed pi, not a correction to pi squared. The equality conflicts with the earlier N3 and framing; the review records that defect."
+    },
+    {
+      "id": "magnetic_universal_phase_four_shells",
+      "pdf_page": 146,
+      "source_ranges": [
+        [
+          146,
+          19,
+          22
+        ]
+      ],
+      "latex": "\\Delta\\phi_{\\mathrm{univ}}=\\alpha\\exp\\left(-\\frac{\\alpha\\zeta(3)(2\\ell+1)}{4\\pi\\ell}-\\frac{\\alpha^2\\zeta(5)}{4\\pi^2}-\\frac{\\alpha^3|\\zeta_{B_7}^{\\prime}(0)|}{\\ell_7}-\\frac{\\alpha^4|\\zeta_{\\Delta_2}^{\\prime}(0)|}{\\ell_9}\\right)",
+      "note": "Fraction bars and powers checked against the page image. Operator domains and coefficient derivations remain open."
+    },
+    {
+      "id": "magnetic_complete_moment_normalization",
+      "pdf_page": 146,
+      "source_ranges": [
+        [
+          146,
+          42,
+          46
+        ]
+      ],
+      "latex": "\\frac{g_n}{2}=1+\\frac{\\Delta\\phi_{\\mathrm{univ}}}{2\\pi}+\\Delta\\phi_4+\\Delta\\phi_5+\\Delta\\phi_6",
+      "note": "Only the universal term is divided by 2 pi in the source; the inconsistent phase normalization is retained for review."
+    },
+    {
+      "id": "flavor_w_quark_lepton_vertex",
+      "pdf_page": 147,
+      "source_ranges": [
+        [
+          147,
+          22,
+          36
+        ]
+      ],
+      "latex": "V_{Wq\\ell}=\\int_{S^3}\\operatorname{Tr}\\left(A_W\\wedge\\Pi_{\\top}(\\psi_q)^\\dagger\\wedge\\psi_\\ell\\right)\\,d\\mathrm{vol}_{S^3}",
+      "note": "The source displays wedges and an additional volume measure. The four-form degree mismatch is not silently fixed."
+    },
+    {
+      "id": "flavor_tridiagonal_quark_matrix",
+      "pdf_page": 148,
+      "source_ranges": [
+        [
+          148,
+          3,
+          14
+        ]
+      ],
+      "latex": "M_q=\\begin{pmatrix}m_1^{(0)}&\\delta_{12}e^{i\\phi_{12}}&0\\\\\\delta_{12}e^{-i\\phi_{12}}&m_2^{(0)}&\\delta_{23}e^{i\\phi_{23}}\\\\0&\\delta_{23}e^{-i\\phi_{23}}&m_3^{(0)}\\end{pmatrix}",
+      "note": "Upper and lower phases have opposite signs; the real diagonal entries and common edge phases enable the simultaneous phase-removal check."
+    },
+    {
+      "id": "flavor_holonomy_phase",
+      "pdf_page": 148,
+      "source_ranges": [
+        [
+          148,
+          29,
+          34
+        ]
+      ],
+      "latex": "\\phi_{k,k+1}=p\\frac{2\\pi}{k_{\\mathrm{CS}}}=2\\frac{2\\pi}{6}=\\frac{2\\pi}{3}",
+      "note": "The fraction and form-degree factor are faithful. Their physical and geometric identifications remain unproved."
+    },
+    {
+      "id": "flavor_offdiagonal_absolute_pairing",
+      "pdf_page": 148,
+      "source_ranges": [
+        [
+          148,
+          35,
+          46
+        ]
+      ],
+      "latex": "\\delta_{k,k+1}=\\left|\\langle\\psi_{k+1}\\mid\\phi_{\\mathfrak m}\\wedge\\mid\\psi_k\\rangle_{L^2(S^5\\setminus K_{k+1})}\\right|",
+      "note": "Absolute-value bars and the S5 complement are visible. No Hodge star appears in the displayed matrix element."
+    },
+    {
+      "id": "flavor_vcb_absolute_difference",
+      "pdf_page": 150,
+      "source_ranges": [
+        [
+          150,
+          3,
+          21
+        ]
+      ],
+      "latex": "|V_{cb}|\\simeq\\frac23\\left|\\sqrt{\\frac{m_s}{m_b}}-\\sqrt{\\frac{m_c}{m_t}}\\right|",
+      "note": "The outer absolute value encloses the entire difference. This is an approximate formula, not an exact diagonalization."
+    },
+    {
+      "id": "flavor_oscillation_probability",
+      "pdf_page": 152,
+      "source_ranges": [
+        [
+          152,
+          19,
+          39
+        ]
+      ],
+      "latex": "P(\\nu_\\alpha\\to\\nu_\\beta)=\\left|\\sum_k U_{\\beta k}^*U_{\\alpha k}e^{-i m_k^2L/(2E)}\\right|^2",
+      "note": "The source conjugates U beta, consistent with its stated flavor-state convention. The entire amplitude is squared in modulus."
+    },
+    {
+      "id": "constants_planck_identification",
+      "pdf_page": 154,
+      "source_ranges": [
+        [
+          154,
+          25,
+          37
+        ]
+      ],
+      "latex": "\\ell_P:=\\text{cross-sectional diameter of the }S^1\\text{ fiber},\\qquad\\hbar=\\frac{\\ell_P^2c^3}{G}=1.054571817\\times10^{-34}\\ \\mathrm{J\\,s},\\quad h=2\\pi\\hbar",
+      "note": "The source identifies a fiber tube width and displays division by G. This is not an independently verified numerical prediction."
+    },
+    {
+      "id": "constants_fine_structure_volume_ratio",
+      "pdf_page": 155,
+      "source_ranges": [
+        [
+          155,
+          3,
+          6
+        ],
+        [
+          155,
+          20,
+          24
+        ]
+      ],
+      "latex": "\\alpha=\\frac{2\\operatorname{Vol}(S^2)}{\\operatorname{Vol}(S^4)^2\\operatorname{Vol}(\\mathbb{RP}^1)}\\left[\\frac{\\operatorname{Vol}(S^9)}{2^5\\cdot5}\\right]^{1/4}=\\frac1{137.0360824\\ldots}",
+      "note": "The quarter power covers the S9 factor only. The denominator is 2 to the fifth times 5, or 160; the volume power and decimal require separate auditing."
+    },
+    {
+      "id": "gravity_coset_as_printed",
+      "pdf_page": 156,
+      "source_ranges": [
+        [
+          156,
+          13,
+          18
+        ]
+      ],
+      "latex": "\\operatorname{Vol}(S^4)=\\operatorname{Vol}(SU(3)/SU(2))",
+      "note": "Faithful transcription of the false identification in the printed argument; the review distinguishes the correct S5 quotient."
+    },
+    {
+      "id": "gravity_permittivity",
+      "pdf_page": 156,
+      "source_ranges": [
+        [
+          156,
+          32,
+          39
+        ]
+      ],
+      "latex": "e=\\sqrt{4\\pi\\alpha\\epsilon_0\\hbar c};\\quad\\epsilon_0=e^2/(4\\pi\\alpha\\hbar c)=1/(\\mu_0c^2)",
+      "note": "The first expression includes epsilon0; the later summary table omits it."
+    },
+    {
+      "id": "gravity_spectral_volume",
+      "pdf_page": 156,
+      "source_ranges": [
+        [
+          156,
+          40,
+          43
+        ]
+      ],
+      "latex": "\\gamma=(1+2)(1+6)=21,\\qquad V_\\omega=\\frac{32}{3}\\pi^4",
+      "note": "The extraction collapses 32/3 into 323; the spectral proportionality remains unproved."
+    },
+    {
+      "id": "gravity_G_planck_pair",
+      "pdf_page": 157,
+      "source_ranges": [
+        [
+          157,
+          4,
+          9
+        ],
+        [
+          157,
+          36,
+          42
+        ]
+      ],
+      "latex": "G=(2\\pi+\\alpha)\\alpha^{16}\\frac{\\hbar c}{v^2},\\qquad\\ell_P=\\sqrt{(2\\pi+\\alpha)\\alpha^{16}\\frac{\\hbar^2}{cv^2}}",
+      "note": "Both printed powers of c are preserved; their inconsistency with the Planck definition is reviewed and formally checked."
+    },
+    {
+      "id": "gravity_sector_power",
+      "pdf_page": 157,
+      "source_ranges": [
+        [
+          157,
+          12,
+          28
+        ]
+      ],
+      "latex": "16=2^{8/2},\\qquad\\alpha_G=\\alpha^{16}",
+      "note": "The superscripts are read from the image; this does not certify the proposed spectral decomposition."
+    },
+    {
+      "id": "gravity_charge_summary",
+      "pdf_page": 158,
+      "source_ranges": [
+        [
+          158,
+          40,
+          43
+        ]
+      ],
+      "latex": "e=\\sqrt{4\\pi\\alpha\\hbar c}",
+      "note": "The summary omits epsilon0 even though Corollary 20 includes it. This is the printed expression, not a repair."
+    },
+    {
+      "id": "measurement_FS_probability",
+      "pdf_page": 159,
+      "source_ranges": [
+        [
+          159,
+          10,
+          14
+        ],
+        [
+          159,
+          38,
+          40
+        ]
+      ],
+      "latex": "P(k\\mid\\psi)=|\\langle k\\mid\\psi\\rangle|^2=\\cos^2 d_{FS}(\\psi,k),\\quad d_{FS}(\\psi,\\phi)=\\arccos|\\langle\\psi\\mid\\phi\\rangle|",
+      "note": "Normalized representatives and the metric normalization are needed for the distance identity; the probability identification is separate."
+    },
+    {
+      "id": "measurement_real_slice_fibers",
+      "pdf_page": 159,
+      "source_ranges": [
+        [
+          159,
+          15,
+          19
+        ],
+        [
+          159,
+          41,
+          43
+        ]
+      ],
+      "latex": "\\pi_{\\mathbb R}:\\mathbb{CP}^n\\longrightarrow\\mathbb{RP}^n,\\quad z_j=x_j+i\\tau_j,\\quad\\pi_{\\mathbb R}^{-1}(p)\\cong T^n",
+      "note": "This records the claimed map and fiber type, neither of which is supplied by the printed chart argument."
+    },
+    {
+      "id": "measurement_complex_evolution",
+      "pdf_page": 160,
+      "source_ranges": [
+        [
+          160,
+          20,
+          36
+        ]
+      ],
+      "latex": "U=\\exp\\left(-i\\int H(t,\\tau)\\,dt-\\int H(t,\\tau)\\,d\\tau\\right)",
+      "note": "The second integral is real in the exponent as printed, and no hbar or ordering symbol appears."
+    },
+    {
+      "id": "measurement_path_probability",
+      "pdf_page": 160,
+      "source_ranges": [
+        [
+          160,
+          37,
+          45
+        ]
+      ],
+      "latex": "Z=\\int\\mathcal D\\gamma\\,e^{i\\,CS[\\gamma]},\\qquad P(\\alpha)=\\frac{|Z_\\alpha|^2}{\\sum_\\beta|Z_\\beta|^2}",
+      "note": "The denominator is a sum over beta; the squared-amplitude probability rule is already written into the expression."
+    },
+    {
+      "id": "measurement_FS_metric_bar",
+      "pdf_page": 159,
+      "source_ranges": [
+        [
+          159,
+          38,
+          40
+        ]
+      ],
+      "latex": "ds_{FS}^2=\\frac{|\\langle d\\psi\\mid d\\psi\\rangle\\langle\\psi\\mid\\psi\\rangle-|\\langle\\psi\\mid d\\psi\\rangle|^2}{|\\langle\\psi\\mid\\psi\\rangle|^2}",
+      "note": "A 180-dpi region render confirms an unmatched leading vertical bar in the numerator as printed. Removing that first bar yields the usual homogeneous Fubini-Study expression; that is a proposed repair, not a silent change to the source."
+    },
+    {
+      "id": "cosmology_scale_factor_177",
+      "pdf_page": 166,
+      "source_ranges": [
+        [
+          166,
+          16,
+          16
+        ]
+      ],
+      "latex": "a(t_1,\\theta)=a_0 e^{Ht_1}\\cos(\\omega\\theta).",
+      "note": "The cosine is outside the exponential; this is the printed ansatz, not its repair.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_subsphere_embedding",
+      "pdf_page": 166,
+      "source_ranges": [
+        [
+          166,
+          20,
+          24
+        ]
+      ],
+      "latex": "z_3=z_4=z_5=0,\\qquad S^3=\\{(z_1,z_2,0,0,0)\\in\\mathbb C^5:|z_1|^2+|z_2|^2=1\\}.",
+      "note": "Restores the set braces and line break in the embedded S3 definition.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_connection_curvature_178",
+      "pdf_page": 166,
+      "source_ranges": [
+        [
+          166,
+          25,
+          27
+        ]
+      ],
+      "latex": "A=\\cos^2\\theta\\,d\\phi,\\qquad F=dA=-\\sin(2\\theta)\\,d\\theta\\wedge d\\phi.",
+      "note": "Preserves the printed connection interpretation; its normalization is assessed separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_spatial_metric_179",
+      "pdf_page": 166,
+      "source_ranges": [
+        [
+          166,
+          29,
+          29
+        ]
+      ],
+      "latex": "ds^2_{S^3}=a^2(t_1)(d\\theta^2+\\sin^2\\theta\\,d\\phi^2+\\cos^2\\theta\\,d\\psi^2).",
+      "note": "Restores superscripts and parentheses.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_stress_estimate_180",
+      "pdf_page": 166,
+      "source_ranges": [
+        [
+          166,
+          32,
+          32
+        ]
+      ],
+      "latex": "T_{\\mu\\nu}\\propto F_{\\mu\\rho}F_\\nu{}^\\rho\\sim\\frac{\\sin^2(2\\theta)}{a^4(t_1)}.",
+      "note": "Restores the denominator while preserving the incomplete tensor claim.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_torsion_action_181",
+      "pdf_page": 166,
+      "source_ranges": [
+        [
+          166,
+          36,
+          40
+        ]
+      ],
+      "latex": "S_{\\mathrm{twist}}=\\int_{S^9}e^a\\wedge T^b\\wedge F\\wedge\\chi_{ab}.",
+      "note": "Restores the integral and the order of the displayed factors; chi is described as a four-form.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_helicity_phase_182",
+      "pdf_page": 166,
+      "source_ranges": [
+        [
+          166,
+          44,
+          44
+        ]
+      ],
+      "latex": "k=k_A+k_y=\\cos^2\\eta\\cdot\\phi+\\omega y.",
+      "note": "The dot denotes multiplication; global phase descent is a separate issue.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_homogeneous_coordinates",
+      "pdf_page": 167,
+      "source_ranges": [
+        [
+          167,
+          29,
+          29
+        ]
+      ],
+      "latex": "[\\omega_1:\\omega_2:\\omega_3:\\omega_4:\\omega_5]=[t_1-i\\tau_1:t_2-i\\tau_2:x-iz:y-iz':e^{i\\alpha}].",
+      "note": "Preserves the homogeneous-coordinate list without removing its redundancy.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_round_sphere_metric",
+      "pdf_page": 169,
+      "source_ranges": [
+        [
+          169,
+          8,
+          21
+        ],
+        [
+          169,
+          36,
+          37
+        ]
+      ],
+      "latex": "ds^2_{S^9}=d\\theta_1^2+\\sin^2\\theta_1\\left(d\\theta_2^2+\\sin^2\\theta_2\\left(d\\theta_3^2+\\sin^2\\theta_3\\left(d\\theta_4^2+\\sin^2\\theta_4\\left(d\\theta_5^2+\\sin^2\\theta_5\\left(d\\theta_6^2+\\sin^2\\theta_6\\left(d\\theta_7^2+\\sin^2\\theta_7\\left(d\\theta_8^2+\\sin^2\\theta_8\\,d\\psi^2\\right)\\right)\\right)\\right)\\right)\\right)\\right).",
+      "note": "Consolidates the two printed nested expressions and restores extraction control characters as parentheses.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_diagonal_round_metric",
+      "pdf_page": 169,
+      "source_ranges": [
+        [
+          169,
+          26,
+          33
+        ]
+      ],
+      "latex": "g_{\\mu\\nu}=\\operatorname{diag}\\left(1,\\sin^2\\theta_1,\\sin^2\\theta_1\\sin^2\\theta_2,\\sin^2\\theta_1\\sin^2\\theta_2\\sin^2\\theta_3,\\ldots,\\prod_{j=1}^{8}\\sin^2\\theta_j\\right).",
+      "note": "Restores the product notation and the diagonal matrix delimiters.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_lorentzian_ansatz",
+      "pdf_page": 169,
+      "source_ranges": [
+        [
+          169,
+          40,
+          40
+        ]
+      ],
+      "latex": "ds^2=-dt_1^2+d\\theta_1^2+\\sin^2\\theta_1\\,d\\phi_1^2+\\cos^2\\theta_1\\,d\\theta_2^2.",
+      "note": "Preserves the explicitly supplied negative time sign.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_expansion_stress_contraction",
+      "pdf_page": 170,
+      "source_ranges": [
+        [
+          170,
+          17,
+          17
+        ]
+      ],
+      "latex": "T_{\\mu\\nu}\\propto(P^*F)_{\\mu\\nu}(P^*F)^{\\mu\\nu}.",
+      "note": "Preserves the printed scalar-versus-tensor index mismatch.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_curvature_comparison",
+      "pdf_page": 170,
+      "source_ranges": [
+        [
+          170,
+          34,
+          42
+        ]
+      ],
+      "latex": "r\\gtrsim10^{26}\\,\\mathrm m,\\quad k=\\frac1{r^2}\\lesssim10^{-52}\\,\\mathrm m^{-2},\\quad \\frac{k}{H_0^2}\\approx\\frac{1/r^2}{(H_0/c)^2}=\\left(\\frac{c}{rH_0}\\right)^2,\\quad |\\Omega_k|=\\frac{|k|}{H_0^2}\\ll1,\\quad|\\Omega_k|<0.005.",
+      "note": "Restores stacked fractions and powers. The missing c factors and unsupported inequality in the printed equations are intentionally preserved.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_cyclic_scale_factor",
+      "pdf_page": 171,
+      "source_ranges": [
+        [
+          171,
+          9,
+          9
+        ]
+      ],
+      "latex": "a(t_1,\\theta)=a_0e^{kt_1}\\cos(\\omega\\theta).",
+      "note": "The cosine is outside the exponential, as in equation 177.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_relational_worldline_set",
+      "pdf_page": 173,
+      "source_ranges": [
+        [
+          173,
+          10,
+          15
+        ]
+      ],
+      "latex": "F_x:=\\{\\gamma:[0,1]\\to S^9\\mid x\\in\\operatorname{Im}(\\gamma),\\ \\gamma\\text{ satisfies }c_1=1\\}.",
+      "note": "Restores the set braces and predicate exactly as printed; the predicate's typing is separately challenged.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_causal_endpoint_set",
+      "pdf_page": 175,
+      "source_ranges": [
+        [
+          175,
+          8,
+          12
+        ]
+      ],
+      "latex": "C(p):=\\{q\\in S^9\\mid\\exists\\gamma\\in P_p\\text{ such that }\\gamma(0)=p,\\ \\gamma(1)=q,\\ \\text{and }\\Phi[\\gamma]\\text{ satisfies phase coherence and admissibility}\\}.",
+      "note": "The rendered formula overflows the right page boundary. Its visible prefix was inspected; the full suffix and closing delimiter are reconstructed from extracted text and are not completely visually verified.",
+      "complete_visible_layout_verified": false
+    },
+    {
+      "id": "cosmology_phase_velocity_183",
+      "pdf_page": 175,
+      "source_ranges": [
+        [
+          175,
+          36,
+          41
+        ]
+      ],
+      "latex": "\\frac{d\\theta}{dt}=\\omega\\left(\\frac{d\\gamma}{dt}\\right).",
+      "note": "Restores the two derivatives and evaluation parentheses without adding the missing local base-potential term.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "cosmology_phase_dilation_184",
+      "pdf_page": 175,
+      "source_ranges": [
+        [
+          175,
+          44,
+          50
+        ]
+      ],
+      "latex": "\\Delta t_{\\mathrm{dilation}}\\sim\\int_\\gamma\\omega-\\int_{\\gamma'}\\omega.",
+      "note": "Restores the separate curve integrals; no clock calibration is inserted.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_path_deviation_185",
+      "pdf_page": 176,
+      "source_ranges": [
+        [
+          176,
+          9,
+          12
+        ]
+      ],
+      "latex": "\\frac{D^2\\gamma_s}{ds^2}\\propto\\Omega\\!\\left(\\frac{d\\gamma}{dt},\\frac{\\partial\\gamma}{\\partial s}\\right).",
+      "note": "Restores derivatives and the two-form evaluation as printed; the output-type and parameter defects are assessed separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_horizon_class_inclusion",
+      "pdf_page": 176,
+      "source_ranges": [
+        [
+          176,
+          35,
+          37
+        ]
+      ],
+      "latex": "[\\Gamma]\\in\\pi_1^{\\mathrm{fib}}(S^9)\\subset\\pi_1(S^9).",
+      "note": "Preserves the source's asserted subset inclusion; it is not certified.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_horizon_one_sided_classes",
+      "pdf_page": 176,
+      "source_ranges": [
+        [
+          176,
+          38,
+          42
+        ]
+      ],
+      "latex": "\\lim_{\\epsilon\\to0^-}[\\Gamma|_{t<t_0-\\epsilon}]\\ne\\lim_{\\epsilon\\to0^+}[\\Gamma|_{t>t_0+\\epsilon}],\\qquad\\pi(\\Gamma(t_0))\\in\\Sigma.",
+      "note": "Restores the one-sided restrictions and limits without supplying the missing class topology.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_horizon_phase_braid",
+      "pdf_page": 177,
+      "source_ranges": [
+        [
+          177,
+          17,
+          20
+        ]
+      ],
+      "latex": "B(\\Gamma)\\not\\sim B(\\Gamma'),\\qquad\\Phi(\\Gamma)\\in\\mathbb R/(2\\pi\\mathbb Z),\\quad\\forall\\Gamma.",
+      "note": "The phase codomain is not a continuity assertion.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_raychaudhuri_186_187",
+      "pdf_page": 178,
+      "source_ranges": [
+        [
+          178,
+          24,
+          29
+        ]
+      ],
+      "latex": "\\dot\\theta+\\frac13\\theta^2+2(\\sigma^2-\\omega^2)-\\nabla_a a^a+4\\pi G(\\rho+3p)-\\mathcal T=0;\\qquad\\dot H=-4\\pi G(\\rho+p)+\\frac13\\mathcal T.",
+      "note": "Distinguishes the scalar correction calligraphic T from the torsion tensor; no missing Friedmann constraint is inserted.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_refractive_bias_189",
+      "pdf_page": 178,
+      "source_ranges": [
+        [
+          178,
+          38,
+          41
+        ]
+      ],
+      "latex": "\\mathcal N(z)=1+\\epsilon_T(z),\\quad\\epsilon_T(z)=\\alpha_1\\langle T^2\\rangle/H_0^2+\\alpha_2\\cos(\\omega t_2)+\\alpha_3e^{-\\beta\\tau_2}.",
+      "note": "Restores powers, averages and the auxiliary-time labels.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_distance_bias_190",
+      "pdf_page": 178,
+      "source_ranges": [
+        [
+          178,
+          42,
+          46
+        ]
+      ],
+      "latex": "d_L^{\\mathrm{obs}}(z)=(1+z)\\int_0^z\\frac{dz'}{H_0\\mathcal N(z')}=d_L^{(H_0)}(z)\\left[1-\\epsilon_T(z)+O(\\epsilon_T^2)\\right].",
+      "note": "Preserves the printed endpoint correction; the review identifies the missing path average.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_deceleration_bias_191",
+      "pdf_page": 178,
+      "source_ranges": [
+        [
+          178,
+          47,
+          50
+        ]
+      ],
+      "latex": "q_{\\mathrm{obs}}(z)=q_{\\mathrm{true}}(z)-\\frac{d}{d\\ln(1+z)}\\epsilon_T(z)+O(\\epsilon_T^2).",
+      "note": "Preserves the printed minus sign; its conflict with the preceding distance inference is assessed separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_eigenmode_bias_192",
+      "pdf_page": 179,
+      "source_ranges": [
+        [
+          179,
+          3,
+          16
+        ]
+      ],
+      "latex": "\\epsilon_T(z)\\sim\\sum_n c_n\\left(\\frac{\\lambda_n^2}{H_0^2}\\right)f_n(z),\\qquad c_n\\in\\mathbb R.",
+      "note": "The real amplitudes and unspecified kernels are part of the printed expression.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_figure_11_series",
+      "pdf_page": 180,
+      "source_ranges": [
+        [
+          180,
+          3,
+          5
+        ]
+      ],
+      "latex": "\\text{Legend: constant }H_0\\text{ (coasting)};\\quad \\epsilon_T=0.05z;\\quad\\Lambda\\mathrm{CDM}\\ (0.3,0.7).",
+      "note": "Image-only legend recovered: orange dashed constant-H baseline, blue torsion bias, green Lambda-CDM. The caption's close-match assertion is not visually supported at large z; approximate plot readings are not exact replay.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_fiber_dark_energy_193",
+      "pdf_page": 180,
+      "source_ranges": [
+        [
+          180,
+          6,
+          10
+        ]
+      ],
+      "latex": "a_\\Lambda=+\\tau_{S^1}/\\ell_H,\\quad\\tau_{S^1}=\\frac1{2\\pi}\\int_{S^1}A,\\quad\\rho_\\Lambda=\\frac{c^2}{8\\pi G}\\left(\\varsigma_\\Lambda\\langle dA\\rangle\\right).",
+      "note": "Restores the fiber integral and normalization; preserves the repeated Theorem 13 label.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_hopf_density_194",
+      "pdf_page": 180,
+      "source_ranges": [
+        [
+          180,
+          11,
+          18
+        ]
+      ],
+      "latex": "\\rho_\\Lambda^{\\mathrm{TUFT}}\\sim\\frac1{R_{\\mathrm{Hopf}}^2}\\frac{\\hbar c}{G},\\qquad\\rho_\\Lambda^{\\mathrm{TUFT}}\\approx6.9\\times10^{-27}\\ {\\rm kg/m^3}.",
+      "note": "Confirms the printed factors and density units; no dimensional repair is silently applied.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_geometric_poisson_195_197",
+      "pdf_page": 181,
+      "source_ranges": [
+        [
+          181,
+          18,
+          31
+        ]
+      ],
+      "latex": "\\nabla^2\\Phi=4\\pi G\\rho_{\\rm baryon}+\\rho_{\\rm geom},\\quad\\rho_{\\rm geom}=\\nabla\\cdot\\left(\\lambda_\\Omega^2\\nabla\\times\\Omega+\\lambda_\\tau^2\\nabla\\tau\\right),\\quad\\lambda_{\\Omega,\\tau}^2=\\frac{\\hbar}{m}\\gamma_{\\Omega,\\tau},\\quad\\gamma_{\\Omega,\\tau}\\in\\mathbb Q.",
+      "note": "Restores coefficient subscripts and derivatives; the coefficients are not an extra factor of Omega.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_fixed_radius_velocity_199",
+      "pdf_page": 181,
+      "source_ranges": [
+        [
+          181,
+          34,
+          41
+        ]
+      ],
+      "latex": "v(r)\\sim\\sqrt{\\frac{\\hbar c}{rR_{\\mathrm{Hopf}}}}.",
+      "note": "The r factor is in the denominator under the square root, confirming inverse-square-root radial decay for fixed Hopf radius.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_global_holonomy_potential",
+      "pdf_page": 182,
+      "source_ranges": [
+        [
+          182,
+          23,
+          28
+        ]
+      ],
+      "latex": "P\\exp\\oint_\\gamma A,\\qquad\\delta\\Phi=c^{-1}\\oint_\\gamma A,\\qquad M_{\\rm eff}=r\\,\\delta v^2/G.",
+      "note": "Restores loop integrals and the printed inverse power of c; retains the repeated Theorem 14 label.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_lensing_potential_200_201",
+      "pdf_page": 182,
+      "source_ranges": [
+        [
+          182,
+          34,
+          38
+        ]
+      ],
+      "latex": "\\Phi_{\\rm lens}=\\Phi_{\\rm baryon}+\\Phi_{\\rm geom},\\qquad\\Phi_{\\rm geom}=\\lambda_\\Omega^2\\nabla\\cdot(\\nabla\\times\\Omega)+\\lambda_\\tau^2\\nabla^2\\tau.",
+      "note": "Confirms that the expression assigned to a source on p.181 is assigned to a potential here.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_stationary_diffusion_locking",
+      "pdf_page": 184,
+      "source_ranges": [
+        [
+          184,
+          3,
+          15
+        ]
+      ],
+      "latex": "\\Delta_{\\mathbb{CP}^4}\\psi=0,\\qquad\\oint_{S^1}A=2\\pi n,\\quad n\\in\\mathbb Z.",
+      "note": "There is no time derivative in the displayed equation; preserves the proposed integer-holonomy condition.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_fractal_ratio_dimension",
+      "pdf_page": 184,
+      "source_ranges": [
+        [
+          184,
+          16,
+          25
+        ]
+      ],
+      "latex": "R=\\frac{|\\widetilde{\\mathrm{CS}}|+|\\sigma|}{1+|\\tau|},\\qquad d_H=1+\\frac{\\ln(1+R)}{\\ln2};\\quad\\widetilde{\\mathrm{CS}}(3_1)=1/6,\\ \\sigma=-2,\\ \\tau=1.",
+      "note": "Restores the normalized Chern-Simons symbol and fractions. The supplied numerical substitution rounds correctly; the physical dimension law remains unproved.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_cmb_peak_table",
+      "pdf_page": 185,
+      "source_ranges": [
+        [
+          185,
+          3,
+          8
+        ]
+      ],
+      "latex": "n_s:\\ 0.965\\pm0.004\\ \\text{versus }0.965;\\quad\\ell:\\ \\sim200,\\sim500,\\sim800\\ \\text{versus }200,500,800;\\quad\\text{all listed differences }0.00\\%.",
+      "note": "The observed peak labels are approximate, despite the exact-agreement wording. Table 10 is fully visible.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "dark_inflation_expansion_laws",
+      "pdf_page": 185,
+      "source_ranges": [
+        [
+          185,
+          26,
+          40
+        ]
+      ],
+      "latex": "a(t)\\propto e^{\\gamma t},\\quad\\gamma=\\lambda_{\\rm torsion}(K);\\qquad H^2(z)=H_0^2\\left[\\Omega_m(1+z)^3+\\Omega_{\\rm top}f(z)\\right].",
+      "note": "Restores the exponent, mode eigenvalue and squared Hubble equation; the latter continues on p.186.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_oscillatory_expansion",
+      "pdf_page": 186,
+      "source_ranges": [
+        [
+          186,
+          3,
+          13
+        ]
+      ],
+      "latex": "f(z)\\approx1+\\epsilon\\cos(\\alpha\\log(1+z)+\\phi).",
+      "note": "Restores cosine argument and subscripts; amplitude, frequency and phase are not calculated in this passage.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_cosmology_table11",
+      "pdf_page": 186,
+      "source_ranges": [
+        [
+          186,
+          30,
+          58
+        ]
+      ],
+      "latex": "a(t)\\sim t^{2/3}\\ {\\rm early},\\quad a(t)\\sim e^{Ht}\\ {\\rm late};\\quad H_0=69.5\\pm1.0,\\ {\\rm Planck}\\ 67.4\\pm0.5,\\ {\\rm SH0ES}\\ 73.0\\pm1.0\\ {\\rm km\\,s^{-1}\\,Mpc^{-1}};\\quad\\Omega_\\Lambda=0.69,\\ \\Omega_m=0.31.",
+      "note": "All rows are visible. The observed density fractions are 0.68 +/- 0.02 and 0.32 +/- 0.02; rounded inputs are supplied data.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_comparison_table12",
+      "pdf_page": 188,
+      "source_ranges": [
+        [
+          188,
+          2,
+          91
+        ]
+      ],
+      "latex": "H^2=H_0^2[\\Omega_m(1+z)^3+\\Omega_{\\rm top}f(z)],\\quad H^2=H_0^2[\\Omega_m(1+z)^3+\\Omega_\\Lambda],\\quad H^2=H_0^2[\\Omega_m(1+z)^3+\\Omega_\\phi(z)].",
+      "note": "The landscape table was inspected. Equations overlap column borders and the caption continues beyond the visible lower page boundary. The separate equations are recoverable from extraction and preceding formulas, but complete visible layout is not verified.",
+      "complete_visible_layout_verified": false
+    },
+    {
+      "id": "bh_Schwarzschild_metric",
+      "pdf_page": 189,
+      "source_ranges": [
+        [
+          189,
+          10,
+          14
+        ]
+      ],
+      "latex": "ds^2=-\\left(1-\\frac{2GM}{r}\\right)dt^2+\\left(1-\\frac{2GM}{r}\\right)^{-1}dr^2+r^2d\\Omega^2.",
+      "note": "Restores the inverse radial coefficient. The printed units suppress c.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_Kerr_metric",
+      "pdf_page": 189,
+      "source_ranges": [
+        [
+          189,
+          15,
+          19
+        ]
+      ],
+      "latex": "ds^2=-\\left(1-\\frac{2GMr}{\\Sigma}\\right)dt^2-\\frac{4GMar\\sin^2\\theta}{\\Sigma}dt\\,d\\phi+\\frac{\\Sigma}{\\Delta}dr^2+\\Sigma d\\theta^2+\\left(r^2+a^2+\\frac{2GMa^2r\\sin^2\\theta}{\\Sigma}\\right)\\sin^2\\theta\\,d\\phi^2;\\quad\\Sigma=r^2+a^2\\cos^2\\theta,\\quad\\Delta=r^2-2GMr+a^2.",
+      "note": "Restores denominators, cross term and angular coefficient from the visible formula; the physical metric convention is a supplied GR import.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_bounded_curvature",
+      "pdf_page": 190,
+      "source_ranges": [
+        [
+          190,
+          3,
+          10
+        ]
+      ],
+      "latex": "\\lim_{r\\to0}R_{\\mu\\nu\\rho\\sigma}R^{\\mu\\nu\\rho\\sigma}<\\infty.",
+      "note": "The displayed quantity is a spacetime curvature contraction, not a bundle cohomology class.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_Hilbert_count_area",
+      "pdf_page": 191,
+      "source_ranges": [
+        [
+          191,
+          3,
+          9
+        ]
+      ],
+      "latex": "\\dim\\mathcal H(S^3,SU(2),k)=k+1,\\qquad A=4G(k+\\gamma).",
+      "note": "Equation 202 and the following area relation are fully visible; state-count and TQFT-manifold assignments are assessed separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_entropy_area_law",
+      "pdf_page": 191,
+      "source_ranges": [
+        [
+          191,
+          10,
+          17
+        ]
+      ],
+      "latex": "S_{\\rm BH}=\\frac{A}{4G}-\\frac12\\log\\frac{A}{4G}+O(1).",
+      "note": "Restores equation 203. The bounded remainder does not repair a linear-versus-logarithmic state-count mismatch.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_evaporation_level_fusion",
+      "pdf_page": 191,
+      "source_ranges": [
+        [
+          191,
+          19,
+          26
+        ]
+      ],
+      "latex": "k(t)=k_{\\rm init}-\\lfloor\\alpha t\\rfloor,\\qquad\\mathcal H_{\\rm total}(k_{\\rm init})=\\bigoplus_\\mu\\mathcal H_{\\rm BH}(\\mu)\\otimes\\mathcal H_{\\rm rad}(\\mu).",
+      "note": "Restores the floor and direct sum. These formulas do not specify a normalized state or a unitary time-evolution map.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_Page_formula",
+      "pdf_page": 191,
+      "source_ranges": [
+        [
+          191,
+          27,
+          38
+        ]
+      ],
+      "latex": "S_{\\rm rad}(m)=\\log\\min(k_{\\rm init}-m+1,m+1),\\qquad S_{\\rm rad}(k_{\\rm init})=\\log1=0.",
+      "note": "Equation 204's elementary endpoint is correct under the stated nonnegative integer range; exact entropy equality needs an additional state condition.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_Page_topological_summary",
+      "pdf_page": 191,
+      "source_ranges": [
+        [
+          191,
+          43,
+          49
+        ]
+      ],
+      "latex": "S_{\\rm rad}(m)=\\log\\min(V(k_{\\rm init}-m),V(m))\\xrightarrow{m=k_{\\rm init}}0,\\quad V(k)=k+1,\\quad k\\in H^3(S^3;\\mathbb Z),\\quad c_1\\ne0.",
+      "note": "The source writes a cohomology membership alongside an integer level. The two must be related by a chosen generator; c1 has degree two and needs its own base.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_fusion_associativity",
+      "pdf_page": 191,
+      "source_ranges": [
+        [
+          191,
+          50,
+          53
+        ]
+      ],
+      "latex": "\\sum_\\sigma N^\\sigma_{j_1j_2}N^{j_4}_{\\sigma j_3}=\\sum_\\sigma N^\\sigma_{j_2j_3}N^{j_4}_{j_1\\sigma},\\qquad\\pi_3(S^2)\\cong\\mathbb Z.",
+      "note": "Restores associativity indices. Fusion associativity and homotopy classification alone do not specify unitary evolution.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_odd_heat_zeta",
+      "pdf_page": 192,
+      "source_ranges": [
+        [
+          192,
+          22,
+          29
+        ]
+      ],
+      "latex": "a_d=0,\\quad\\zeta_P(0)=-\\dim\\ker P,\\quad Z_n\\propto(\\det{}'O_n)^{\\mp1/2}.",
+      "note": "The minus-plus exponent is retained as printed. Its sign depends on the actual field and integration measure; zero-mode normalization is not supplied.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_flux_vorticity_chain",
+      "pdf_page": 193,
+      "source_ranges": [
+        [
+          193,
+          3,
+          10
+        ]
+      ],
+      "latex": "\\int_{S^2}F=2\\pi n,\\qquad|\\Omega(r)|=n/r,\\qquad\\rho_{\\rm geom}\\propto r^{-2},\\qquad v_c=v_0\\quad(r\\gg r_0).",
+      "note": "These are distinct steps in the claimed chain; the flux condition alone does not fix a pointwise vorticity profile.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_chern_period",
+      "pdf_page": 193,
+      "source_ranges": [
+        [
+          193,
+          43,
+          51
+        ]
+      ],
+      "latex": "\\frac1{2\\pi}\\int_{\\mathbb{CP}^1}F_{S^1}=c_1=1.",
+      "note": "Restores equation 206. The integer is the evaluation of a degree-two class on the displayed base cycle, not integration of a horizontal two-form along a one-dimensional fiber.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_effective_Einstein_vacuum",
+      "pdf_page": 194,
+      "source_ranges": [
+        [
+          194,
+          3,
+          17
+        ]
+      ],
+      "latex": "R_{\\mu\\nu}-\\tfrac12Rg_{\\mu\\nu}=T_{\\mu\\nu}+\\Lambda_{\\rm hol}g_{\\mu\\nu};\\quad T^{(\\Lambda)}_{\\mu\\nu}=-\\frac{\\Lambda_{\\rm hol}}{8\\pi G}g_{\\mu\\nu},\\quad\\rho_\\Lambda=\\frac{\\Lambda_{\\rm hol}}{8\\pi G},\\quad p_\\Lambda=-\\rho_\\Lambda.",
+      "note": "Equation 207's right-hand sign and the later effective-stress sign are transcribed without harmonizing their conventions.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_Raychaudhuri_repeat",
+      "pdf_page": 194,
+      "source_ranges": [
+        [
+          194,
+          29,
+          39
+        ]
+      ],
+      "latex": "\\dot\\theta+\\tfrac13\\theta^2+2(\\sigma^2-\\omega^2)-\\nabla_a a^a+4\\pi G(\\rho+3p)-\\mathcal T=0;\\quad\\dot H=-4\\pi G(\\rho+p)+\\tfrac13\\mathcal T;\\quad\\mathcal T=12\\pi G(\\rho+p).",
+      "note": "Equations 208-210 repeat the earlier reduction and constant-H balance. Their missing constraint and acceleration interpretation remain separate issues.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_mode_bias_repeat",
+      "pdf_page": 195,
+      "source_ranges": [
+        [
+          195,
+          3,
+          14
+        ]
+      ],
+      "latex": "\\epsilon(z)=\\sum_n c_n\\frac{\\lambda_n^2}{H_0^2}f_n(z),\\quad c_n\\in\\mathbb R;\\qquad d_L^{\\rm obs}(z)=d_L^{(H_0)}(z)[1-\\epsilon(z)+O(\\epsilon^2)].",
+      "note": "Restores equations 211-212. Real amplitudes remain free, and the endpoint correction is not the integral's generic first-order average.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_deceleration_repeat",
+      "pdf_page": 195,
+      "source_ranges": [
+        [
+          195,
+          15,
+          18
+        ],
+        [
+          195,
+          31,
+          32
+        ]
+      ],
+      "latex": "q_{\\rm obs}(z)=q_{\\rm true}-\\frac{d}{d\\ln(1+z)}\\epsilon(z)+O(\\epsilon^2),\\qquad q=-1-\\dot H/H^2.",
+      "note": "Equation 213 is transcribed faithfully; the following claim q_true=0 for constant H is not corrected in the source transcription.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "bh_phase_distance_repeat",
+      "pdf_page": 195,
+      "source_ranges": [
+        [
+          195,
+          20,
+          30
+        ]
+      ],
+      "latex": "\\delta\\phi_{\\rm hol}=\\int A_{S^1},\\quad N=1+\\epsilon,\\qquad d_L^{\\rm obs}=(1+z)\\int_0^z\\frac{dz'}{H_0N(z')},\\quad\\int_{S^2\\subset\\mathbb{CP}^4}F=2\\pi n.",
+      "note": "Restores the connection integral and distance integral. The open-path phase requires endpoint gauge data; propagation equivalence needs a physical derivation.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_poisson_source",
+      "pdf_page": 196,
+      "source_ranges": [
+        [
+          196,
+          5,
+          12
+        ]
+      ],
+      "latex": "\\nabla^2\\Phi=4\\pi G\\rho_{\\rm baryon}+\\rho_{\\rm geom},\\qquad \\rho_{\\rm geom}=\\nabla\\!\\cdot[\\lambda_\\Omega^2\\nabla\\times\\Omega+\\lambda_\\tau^2\\nabla\\dot\\tau].",
+      "note": "Restores equations 214–215. The missing mass-density factor and the curl-divergence obstruction are retained for review, not silently repaired.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_chern_flux",
+      "pdf_page": 196,
+      "source_ranges": [
+        [
+          196,
+          17,
+          19
+        ]
+      ],
+      "latex": "\\int_{S^2\\subset\\mathbb{CP}^4}F=2\\pi n,\\qquad n\\in\\mathbb Z.",
+      "note": "Restores equation 216, including the unrestricted integer sign.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_einstein_cartan",
+      "pdf_page": 196,
+      "source_ranges": [
+        [
+          196,
+          20,
+          32
+        ]
+      ],
+      "latex": "G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=8\\pi G(\\Sigma_{\\mu\\nu}+\\tau_{\\mu\\nu}),\\quad T^A=T^A_{\\rm fiber}+T^A_{\\rm horiz},\\quad T^i=\\epsilon^{ijk}T_{jk0}.",
+      "note": "Restores indices and the printed torsion decomposition. Their physical identification is assessed separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_rotation_source",
+      "pdf_page": 196,
+      "source_ranges": [
+        [
+          196,
+          33,
+          45
+        ]
+      ],
+      "latex": "v_c(r)=v_0=\\mathrm{const},\\quad r\\gg r_0;\\quad\\nabla\\times\\Omega=J_T,\\quad|\\Omega(r)|=\\frac nr,\\quad\\rho_{\\rm geom}=\\lambda_\\Omega^2\\nabla\\cdot(\\nabla\\times\\Omega)=\\frac{v_0^2}{4\\pi G r^2},\\quad v_0^2=4\\pi G\\lambda_\\Omega^2n.",
+      "note": "Restores fraction bars and subscripts; the positive bulk density and sign claims are the manuscript's statements.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_log_potential",
+      "pdf_page": 196,
+      "source_ranges": [
+        [
+          196,
+          46,
+          48
+        ]
+      ],
+      "latex": "\\nabla^2\\Phi\\approx\\rho_{\\rm geom},\\qquad\\Phi_{\\rm geom}(r)=v_0^2\\ln\\frac r{r_0}.",
+      "note": "Restores equation 218 without changing the source normalization or radial geometry.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_circular_speed",
+      "pdf_page": 197,
+      "source_ranges": [
+        [
+          197,
+          3,
+          9
+        ]
+      ],
+      "latex": "v_c(r)=\\sqrt{r\\,\\frac{\\partial\\Phi}{\\partial r}}=\\sqrt{r\\cdot\\frac{v_0^2}{r}}=v_0=\\mathrm{const}.",
+      "note": "Restores square-root bars. The final equality requires nonnegative v0.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_velocity_quantization",
+      "pdf_page": 197,
+      "source_ranges": [
+        [
+          197,
+          10,
+          16
+        ]
+      ],
+      "latex": "v_0^2=4\\pi G\\lambda_\\Omega^2n,\\quad n\\in\\mathbb Z^+,\\qquad v_0\\propto\\sqrt n.",
+      "note": "Restores equation 219 and the positive-integer restriction.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_mass_matching",
+      "pdf_page": 197,
+      "source_ranges": [
+        [
+          197,
+          17,
+          21
+        ]
+      ],
+      "latex": "v_c^2=\\frac{GM_b}{r_0},\\qquad M_b=\\frac{v_0^2r_0}{G}=\\frac{\\lambda_\\Omega^2nr_0}{1/(4\\pi)}.",
+      "note": "Restores the unusual denominator in equation 220 as printed; it is algebraically consistent with equation 219.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_mass_power",
+      "pdf_page": 197,
+      "source_ranges": [
+        [
+          197,
+          22,
+          27
+        ]
+      ],
+      "latex": "v_0^4=(4\\pi G\\lambda_\\Omega^2n)^2\\propto n^2,\\quad M_b\\propto nr_0,\\quad M_b\\propto v_0^p,\\quad2\\le p\\le4;\\qquad p=4:\\ r_0\\propto n.",
+      "note": "Retains equation 221 and its unsupported exponent bound.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_partition_ansatz",
+      "pdf_page": 197,
+      "source_ranges": [
+        [
+          197,
+          33,
+          39
+        ]
+      ],
+      "latex": "Z=e^{-S_{\\rm CS}[A]/\\alpha}\\,(\\det{}'B)^{-1/2}.",
+      "note": "Restores the printed ansatz and determinant exponent; this is not a derived path-integral evaluation.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_dark_energy_exponent",
+      "pdf_page": 198,
+      "source_ranges": [
+        [
+          198,
+          3,
+          9
+        ]
+      ],
+      "latex": "\\Lambda=3\\exp\\!\\left(-\\frac{h^\\vee+\\sigma_3\\zeta(2)}{\\alpha}\\right)\\quad\\text{(Planck units)},\\qquad w=-1.",
+      "note": "Restores the grouping of the entire exponent numerator.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_fiber_and_base_series",
+      "pdf_page": 198,
+      "source_ranges": [
+        [
+          198,
+          16,
+          29
+        ]
+      ],
+      "latex": "\\sigma_3=\\frac{\\zeta(3)}{4\\pi^2},\\qquad\\operatorname{Tr}_{c_1>0}N^{-2}=\\sum_{m=1}^{\\infty}\\frac1{m^2}=\\zeta(2).",
+      "note": "Restores equation 222 and the fiber coefficient. The two proposed operator identifications remain separate review obligations.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_sphere_spectrum",
+      "pdf_page": 198,
+      "source_ranges": [
+        [
+          198,
+          30,
+          34
+        ]
+      ],
+      "latex": "\\lambda_\\ell=\\ell(\\ell+1),\\quad\\mathrm{multiplicity}=2\\ell+1,\\qquad s=\\mathrm{dim}/\\mathrm{order},\\quad s=2\\ \\text{claimed for the base}.",
+      "note": "Records the printed eigenvalues and conflicting critical-ratio conclusion faithfully.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_determinant_factorization",
+      "pdf_page": 198,
+      "source_ranges": [
+        [
+          198,
+          35,
+          42
+        ]
+      ],
+      "latex": "\\log\\det{}'B_{\\rm total}=\\log\\det{}'B_{\\rm fiber}+\\log\\det{}'B_{\\rm base},\\quad \\sigma_3\\zeta(2)=\\frac{\\zeta(3)}{4\\pi^2}\\frac{\\pi^2}{6}=\\frac{\\zeta(3)}{24},\\quad S=2+\\frac{\\zeta(3)}{24}=2.05009\\ldots",
+      "note": "Restores equations 223–224. Correct product cancellation does not establish the preceding determinant decomposition or the choice of product.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_lambda_prediction",
+      "pdf_page": 199,
+      "source_ranges": [
+        [
+          199,
+          13,
+          20
+        ]
+      ],
+      "latex": "\\Lambda=3\\exp\\!\\left(-\\frac{2+\\zeta(3)/24}{\\alpha}\\right)=2.94\\times10^{-122},\\quad\\Lambda_{\\rm obs}=2.85\\times10^{-122},\\quad\\Lambda=3\\Omega_\\Lambda H_0^2/c^2.",
+      "note": "Restores the numerical formula and Friedmann conversion. Units, inputs and exponential replay remain to be certified.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_hubble_prediction",
+      "pdf_page": 199,
+      "source_ranges": [
+        [
+          199,
+          21,
+          26
+        ]
+      ],
+      "latex": "H_0=68.5\\ {\\rm km\\,s^{-1}\\,Mpc^{-1}};\\quad H_{0,\\rm CMB}=67.4\\pm0.5,\\quad H_{0,\\rm local}=73.0\\pm1.0.",
+      "note": "Restores equation 225 and the quoted comparison inputs, without endorsing the printed significance claims.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_curvature_energy",
+      "pdf_page": 200,
+      "source_ranges": [
+        [
+          200,
+          4,
+          15
+        ]
+      ],
+      "latex": "\\frac1{g^2}\\sim\\int_{S^k}\\operatorname{Tr}(F\\wedge *F).",
+      "note": "Restores the coupling expression; the Hodge-star energy is not silently replaced by a Chern period.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_contact_condition",
+      "pdf_page": 200,
+      "source_ranges": [
+        [
+          200,
+          31,
+          36
+        ]
+      ],
+      "latex": "\\alpha\\wedge(d\\alpha)^n\\ne0.",
+      "note": "Restores the contact condition; it does not itself prove preserved global evolution.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_cohomology_and_pairing",
+      "pdf_page": 201,
+      "source_ranges": [
+        [
+          201,
+          3,
+          10
+        ]
+      ],
+      "latex": "H^k(S^\\infty;\\mathbb Z)=0\\ (k\\ge1),\\qquad H^*(\\mathbb{CP}^\\infty;\\mathbb Z)\\cong\\mathbb Z[c_1],\\quad c_1^3\\in H^6,\\qquad B=\\star d,\\quad \\lambda\\leftrightarrow-\\lambda.",
+      "note": "Restores the asserted cohomology and spectral-pairing claims; the implication from self-adjointness is false in general.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_anomaly_trace",
+      "pdf_page": 201,
+      "source_ranges": [
+        [
+          201,
+          19,
+          26
+        ]
+      ],
+      "latex": "\\operatorname{Tr}_{R}(T^2)-\\operatorname{Tr}_{\\bar R}(T^2)=0,\\qquad A(G)=0,\\qquad 3+1=4\\ \\text{doublets per generation}.",
+      "note": "Retains the printed quadratic trace, rather than correcting it to the required four-dimensional cubic anomaly calculation.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_kahler_coordinate_forms",
+      "pdf_page": 202,
+      "source_ranges": [
+        [
+          202,
+          37,
+          41
+        ]
+      ],
+      "latex": "\\omega=\\frac i2\\,\\partial\\bar\\partial\\log\\!\\left(\\sum_{k=0}^{n}|z_k|^2\\right),\\qquad w=z_1/z_0,\\qquad \\omega=\\frac{i\\,dw\\wedge d\\bar w}{(1+|w|^2)^2}.",
+      "note": "Restores both formulas with their inconsistent one-half factors left visible.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_normalized_curvature",
+      "pdf_page": 202,
+      "source_ranges": [
+        [
+          202,
+          42,
+          49
+        ]
+      ],
+      "latex": "F=\\frac{\\omega}{2\\pi},\\qquad\\frac1{2\\pi}\\int_{\\mathbb{CP}^1}\\omega=1.",
+      "note": "Restores the normalization declaration. The distinction between curvature and normalized representative remains unresolved in the manuscript.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_false_sphere_area",
+      "pdf_page": 202,
+      "source_ranges": [
+        [
+          202,
+          50,
+          56
+        ]
+      ],
+      "latex": "\\int_{\\mathbb{CP}^1}\\omega=\\int_{S^2}\\sin\\theta\\,d\\theta\\,d\\phi=2\\pi\\cdot2=2\\pi.",
+      "note": "Faithful transcription of the false last equality. The review and Lean check give 4π for the displayed sphere-area integral.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_higher_chern_powers",
+      "pdf_page": 203,
+      "source_ranges": [
+        [
+          203,
+          3,
+          17
+        ]
+      ],
+      "latex": "\\int_{\\mathbb{CP}^1\\subset\\mathbb{CP}^4}\\omega=2\\pi,\\qquad\\int_{\\mathbb{CP}^k}\\frac{\\omega^k}{(2\\pi)^k}=1,\\qquad F=\\frac{\\omega}{2\\pi}.",
+      "note": "Restores the higher-degree normalization; consistency with the preceding coordinate formulas is not assumed.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_eta_definition",
+      "pdf_page": 203,
+      "source_ranges": [
+        [
+          203,
+          19,
+          36
+        ]
+      ],
+      "latex": "Z=\\int D\\Phi\\,e^{iS[\\Phi]},\\qquad\\eta(D)=\\lim_{s\\to0^+}\\sum_{\\lambda\\ne0}\\frac{\\operatorname{sign}(\\lambda)}{|\\lambda|^s}.",
+      "note": "Restores the literal spectral-limit formula; analytic continuation and zero-mode conventions are not supplied by this transcription.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_eta_action_phase",
+      "pdf_page": 203,
+      "source_ranges": [
+        [
+          203,
+          37,
+          44
+        ]
+      ],
+      "latex": "\\Delta S_{\\rm eff}=i\\pi\\,\\eta(D_\\phi),\\qquad e^{i\\Delta S_{\\rm eff}}=1.",
+      "note": "Retains the extra factor of i and the claimed unit exponential, which the review distinguishes algebraically.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_projective_measure",
+      "pdf_page": 204,
+      "source_ranges": [
+        [
+          204,
+          31,
+          49
+        ]
+      ],
+      "latex": "S^1\\to S^{2n+1}\\to\\mathbb{CP}^n,\\qquad Z=\\lim_{n\\to\\infty}\\int_{\\mathcal A_n/\\mathcal G_n}D\\phi_n\\,e^{iS_n[\\phi_n]},\\qquad Z=\\int_{\\mathcal A/\\mathcal G}D\\phi\\,e^{iS[\\phi]}.",
+      "note": "Restores measure domains and limits; no compatibility, convergence or finite-dimensionality proof is inserted.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_coefficient_change",
+      "pdf_page": 205,
+      "source_ranges": [
+        [
+          205,
+          5,
+          16
+        ]
+      ],
+      "latex": "0\\to H^n(X;\\mathbb Z)\\otimes G\\to H^n(X;G)\\to\\operatorname{Tor}(H^{n+1}(X;\\mathbb Z),G)\\to0,\\qquad[\\psi]\\in H^*(X;G).",
+      "note": "Restores the printed sequence. Its necessary hypotheses and proposed state interpretation remain review obligations.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_unnormalized_expectation",
+      "pdf_page": 205,
+      "source_ranges": [
+        [
+          205,
+          17,
+          22
+        ]
+      ],
+      "latex": "\\langle O\\rangle=\\int_{\\mathcal A/\\mathcal G}O(\\phi)e^{iS[\\phi]}D\\phi.",
+      "note": "Restores the expectation formula without adding a missing normalization factor.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ra_base_inclusion",
+      "pdf_page": 205,
+      "source_ranges": [
+        [
+          205,
+          27,
+          38
+        ]
+      ],
+      "latex": "S^1\\to S^{2n+1}\\to\\mathbb{CP}^n,\\qquad i_n:\\mathbb{CP}^n\\to\\mathbb{CP}^{\\infty}.",
+      "note": "Restores the displayed inclusion; it is not silently identified with a field-mode cutoff or a rank-(n+1) bundle restriction.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_shell_nesting",
+      "pdf_page": 206,
+      "source_ranges": [
+        [
+          206,
+          14,
+          17
+        ],
+        [
+          206,
+          38,
+          39
+        ]
+      ],
+      "latex": "S^{2n+1}\\to S^{2n-1},\\quad S^9\\to S^7\\to S^5\\to S^3;\\quad \\mathrm{Shell}_{n+1}\\to\\mathrm{Shell}_n\\sim\\mathrm{RG\\ step}.",
+      "note": "Preserves the descending arrows; the review does not silently replace them with inclusions.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_scale_beta",
+      "pdf_page": 206,
+      "source_ranges": [
+        [
+          206,
+          22,
+          29
+        ]
+      ],
+      "latex": "\\beta_{n\\to n-1}=\\frac{\\partial k(\\tau_1)}{\\partial\\tau_1},\\qquad \\tau_1\\sim\\ln\\mu.",
+      "note": "Restores the derivative fraction; the unspecified scale normalization remains a source issue.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_torque_operator",
+      "pdf_page": 207,
+      "source_ranges": [
+        [
+          207,
+          4,
+          10
+        ]
+      ],
+      "latex": "\\hat\\tau_{\\mathrm{wonder}}=\\hbar\\,k(-i\\partial_\\theta).",
+      "note": "Preserves the ambiguous multiplication/function-calculus notation.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_propagator",
+      "pdf_page": 207,
+      "source_ranges": [
+        [
+          207,
+          11,
+          16
+        ]
+      ],
+      "latex": "G(x,x')=\\langle\\phi(x),e^{i\\hat\\tau_{\\mathrm{wonder}}(x,x')},\\phi(x')\\rangle.",
+      "note": "Preserves the printed three-entry bracket; no time parameter or inverse operator is inserted.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_finite_beta",
+      "pdf_page": 207,
+      "source_ranges": [
+        [
+          207,
+          18,
+          28
+        ]
+      ],
+      "latex": "\\beta_{n\\to n-1}=\\left(\\frac{\\Delta k}{\\Delta\\tau_1}\\right)_{n\\to n-1}.",
+      "note": "Restores the finite quotient without replacing it with a derivative.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_trace_beta",
+      "pdf_page": 207,
+      "source_ranges": [
+        [
+          207,
+          29,
+          34
+        ]
+      ],
+      "latex": "\\beta^{(n)}_{ab}=\\operatorname{Tr}_{\\mathcal H_n}(D_a k_b^{(n)}).",
+      "note": "No normalization of the printed trace is added.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_chern_integral",
+      "pdf_page": 207,
+      "source_ranges": [
+        [
+          207,
+          40,
+          44
+        ]
+      ],
+      "latex": "F=dA,\\qquad c_1=\\frac{i}{2\\pi}\\int F\\in\\mathbb Z.",
+      "note": "The absent integration cycle and connection convention remain open.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_hopf_connection",
+      "pdf_page": 209,
+      "source_ranges": [
+        [
+          209,
+          4,
+          15
+        ]
+      ],
+      "latex": "A=i\\sum_{j=0}^4(\\bar z_j\\,dz_j-z_j\\,d\\bar z_j),\\quad \\sum_{j=0}^4|z_j|^2=1,\\quad F=dA,\\quad c_1=1,\\quad D_\\mu\\Phi=(\\partial_\\mu+ieA_\\mu)\\Phi.",
+      "note": "Preserves the factor i and stated Chern number; their inconsistency is assessed separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_planck_fluctuation",
+      "pdf_page": 209,
+      "source_ranges": [
+        [
+          209,
+          16,
+          30
+        ]
+      ],
+      "latex": "\\omega_1=t_1-i\\tau_1,\\qquad (\\delta t_1/t_1)^3\\simeq(t_P/t_1)^2,\\qquad t_P=\\sqrt{G\\hbar/c^5},\\quad t_P\\simeq1.616\\times10^{-35}\\ {\\rm s}.",
+      "note": "Retains the incorrect printed numerical time instead of silently correcting it to the CODATA value.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_twist_action",
+      "pdf_page": 209,
+      "source_ranges": [
+        [
+          209,
+          31,
+          39
+        ]
+      ],
+      "latex": "T^a\\propto F,\\qquad S_{\\rm twist}=\\int_{S^5}e^a\\wedge T^b\\wedge F\\wedge\\chi_{ab},\\qquad\\nabla_\\mu T^{\\mu a}=J^a(F,\\Phi).",
+      "note": "The form degree of chi and tensor contractions are not supplied by transcription.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_fluctuation_operator",
+      "pdf_page": 209,
+      "source_ranges": [
+        [
+          209,
+          40,
+          43
+        ]
+      ],
+      "latex": "\\Omega=\\Gamma_{\\mu\\nu}\\pi^{\\mu\\nu}-i\\sqrt g[\\gamma^\\mu,\\gamma^\\nu]\\nabla_\\mu\\Phi_\\nu,\\quad \\Gamma_{\\mu\\nu}=\\tfrac12(\\gamma_\\mu\\Phi_\\nu+\\gamma_\\nu\\Phi_\\mu),\\quad D\\delta\\Phi+\\Omega\\delta\\Phi=0.",
+      "note": "Restores the factor one-half and the operator notation without supplying missing types.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_resonance_pairing",
+      "pdf_page": 209,
+      "source_ranges": [
+        [
+          209,
+          44,
+          46
+        ]
+      ],
+      "latex": "\\langle D\\delta\\Phi,F\\rangle=0.",
+      "note": "The printed inference to the kernel of F is assessed separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_qgt",
+      "pdf_page": 210,
+      "source_ranges": [
+        [
+          210,
+          31,
+          34
+        ]
+      ],
+      "latex": "G_{ij}=g_{ij}+\\frac{i}{2}\\Omega_{ij}.",
+      "note": "Restores i/2; sign conventions are distinguished from positivity.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_qgt_magnitudes",
+      "pdf_page": 210,
+      "source_ranges": [
+        [
+          210,
+          35,
+          36
+        ]
+      ],
+      "latex": "|\\Omega|=\\frac{\\alpha}{2\\pi}=1.161\\times10^{-3},\\qquad |g|=\\frac{\\alpha^2}{4\\pi^2}=1.349\\times10^{-6}.",
+      "note": "These are the printed unspecified magnitudes, not newly defined tensor components.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_phase_wobble",
+      "pdf_page": 211,
+      "source_ranges": [
+        [
+          211,
+          5,
+          12
+        ]
+      ],
+      "latex": "\\frac{\\alpha^2}{4\\pi}=4.238\\times10^{-6},\\qquad\\Delta\\phi_{\\rm wobble}=\\frac{\\alpha^2}{4\\pi}\\frac{aT^2}{L}.",
+      "note": "Restores the square and denominator.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_steering",
+      "pdf_page": 211,
+      "source_ranges": [
+        [
+          211,
+          13,
+          17
+        ]
+      ],
+      "latex": "\\delta\\theta_{\\rm steer}=\\frac{\\alpha^2}{4\\pi}\\frac{aT}{c}.",
+      "note": "No wavelength or response function is inserted.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_polarization",
+      "pdf_page": 211,
+      "source_ranges": [
+        [
+          211,
+          18,
+          22
+        ],
+        [
+          211,
+          31,
+          32
+        ]
+      ],
+      "latex": "\\theta_{\\rm pol}=\\frac{\\alpha^3}{8\\pi^2}\\frac{aT^2}{L},\\qquad \\frac{\\alpha^3}{8\\pi^2}=4.922\\times10^{-9}.",
+      "note": "Restores the cubic prefactor and table-note constant.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_interferometer_table",
+      "pdf_page": 211,
+      "source_ranges": [
+        [
+          211,
+          23,
+          35
+        ]
+      ],
+      "latex": "\\begin{array}{c|ccc|ccc}\\text{configuration}&a&L&T&\\Delta\\phi&\\delta\\theta&\\theta_{\\rm pol}\\\\\\text{bench}&1&1&1&4.2\\,10^{-6}&1.4\\,10^{-14}&4.9\\,10^{-9}\\\\\\text{piezo}&10&1&1&4.2\\,10^{-5}&1.4\\,10^{-13}&4.9\\,10^{-8}\\\\\\text{free fall}&g&1&4.7&9.2\\,10^{-4}&6.5\\,10^{-13}&1.1\\,10^{-6}\\\\\\text{AION-10}&g&10&1.3&7.0\\,10^{-6}&1.8\\,10^{-13}&8.2\\,10^{-9}\\\\\\text{AION-100}&g&100&3&3.7\\,10^{-6}&4.2\\,10^{-13}&4.3\\,10^{-9}\\end{array}",
+      "note": "All fifteen printed values retained; physical configuration and rounding checks are distinct.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_falsification_table",
+      "pdf_page": 212,
+      "source_ranges": [
+        [
+          212,
+          13,
+          20
+        ]
+      ],
+      "latex": "\\begin{array}{c|ccc}\\text{observable}&\\text{prediction}&\\text{GR}&\\text{falsified if}\\\\\\Delta\\phi&4.2\\,10^{-6}\\ {\\rm rad}&0&<10^{-6}\\ {\\rm rad}\\\\\\theta_{\\rm pol}&4.9\\,10^{-9}\\ {\\rm rad}&0&<10^{-9}\\ {\\rm rad}\\\\\\delta\\theta&1.8\\,10^{-13}\\ {\\rm rad}&0&<10^{-14}\\ {\\rm rad}\\end{array}",
+      "note": "Preserves the mixed configuration values and thresholds.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_neutrino_table",
+      "pdf_page": 212,
+      "source_ranges": [
+        [
+          212,
+          35,
+          43
+        ]
+      ],
+      "latex": "(m_1,m_2,m_3)=(0.000970,0.008708,0.049604)\\ {\\rm eV};\\quad\\Delta m_{21}^2=7.489\\,10^{-5},\\quad\\Delta m_{31}^2=2.460\\,10^{-3};\\quad\\text{PDG: }(7.53\\pm0.18)\\,10^{-5},\\ (2.453\\pm0.033)\\,10^{-3}.",
+      "note": "Here the larger splitting is explicitly 31, unlike the earlier 32 label. The original source values are preserved.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_magnetic_table",
+      "pdf_page": 213,
+      "source_ranges": [
+        [
+          213,
+          7,
+          15
+        ]
+      ],
+      "latex": "\\begin{array}{c|ccc}&\\text{prediction}&\\text{quoted experiment}&\\text{status}\\\\a_e&1.159652180\\,10^{-3}&1.159652181(13)\\,10^{-3}&0.08\\sigma\\\\a_\\mu&1.165920747\\,10^{-3}&1.165920715(146)\\,10^{-3}&0.22\\sigma\\\\a_\\tau&1.177365\\,10^{-3}&\\text{---}&\\text{prediction}\\end{array}",
+      "note": "Retains the printed electron uncertainty and muon 146; source errors are corrected in the review, not this transcription.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_muon_shift",
+      "pdf_page": 215,
+      "source_ranges": [
+        [
+          215,
+          34,
+          39
+        ]
+      ],
+      "latex": "a_\\mu^{\\rm TUFT}-a_\\mu^{\\rm SM}\\simeq2.3\\times10^{-9},\\qquad (2.51\\pm0.59)\\times10^{-9},\\qquad \\text{falsifier }>5\\times10^{-9}.",
+      "note": "Restores the exponents and preserves the unidentified comparison baseline.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "rp_s9_neutrino",
+      "pdf_page": 215,
+      "source_ranges": [
+        [
+          215,
+          40,
+          51
+        ]
+      ],
+      "latex": "\\nabla_{S^9}\\times v_{\\nu_i}=\\lambda_{\\nu_i}v_{\\nu_i},\\quad n_i=1,2,3,\\quad S^1\\to S^9\\to\\mathbb{CP}^4,\\quad m_{\\nu_i}=(\\hbar c/R_9)\\lambda_{\\nu_i}.",
+      "note": "Preserves the vector-curl and mass notation whose operator and unit conventions require repair.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_inputs_table",
+      "pdf_page": 216,
+      "source_ranges": [
+        [
+          216,
+          5,
+          39
+        ]
+      ],
+      "latex": "\\int_{\\mathbb{CP}^1}\\Omega=2\\pi;\\quad \\text{predictions include }c,\\hbar,e,\\alpha,G,v;\\quad\\text{origin: Hopf--Beltrami topology only.}",
+      "note": "Restores table grouping, not an endorsement of its input classification.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_numeric_mass",
+      "pdf_page": 216,
+      "source_ranges": [
+        [
+          216,
+          41,
+          49
+        ]
+      ],
+      "latex": "m_j=(\\hbar/c)(\\lambda_j/r_{\\rm eff}),\\qquad v/R\\ \\text{fixed once across sectors}.",
+      "note": "Preserves the printed hbar/c convention.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_index",
+      "pdf_page": 217,
+      "source_ranges": [
+        [
+          217,
+          15,
+          48
+        ]
+      ],
+      "latex": "\\text{Ref column contains theorem numbers, despite its description as page references.}",
+      "note": "Preserve table references rather than new theorem declarations.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_conclusion_stats",
+      "pdf_page": 218,
+      "source_ranges": [
+        [
+          218,
+          39,
+          47
+        ]
+      ],
+      "latex": "N=30,\\quad \\bar r\\approx0.1\\sigma,\\quad P<10^{-24},\\quad B\\sim10^{30},\\quad\\text{prior}\\sim10^{-6}.",
+      "note": "Restores exponents; statistical audit pending.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_alpha_formula",
+      "pdf_page": 221,
+      "source_ranges": [
+        [
+          221,
+          32,
+          40
+        ],
+        [
+          224,
+          46,
+          50
+        ]
+      ],
+      "latex": "\\alpha=\\frac{9}{8\\pi^4}\\left(\\frac{\\pi^5}{1920}\\right)^{1/4},\\qquad v=246220\\ {\\rm MeV}.",
+      "note": "The source explicitly identifies v as empirical.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_zeta_expressions",
+      "pdf_page": 222,
+      "source_ranges": [
+        [
+          222,
+          34,
+          39
+        ]
+      ],
+      "latex": "\\zeta'(0)=-\\tfrac12\\log(2\\pi),\\quad\\zeta'(-2)=-\\frac{\\zeta(3)}{4\\pi^2},\\quad\\zeta'(-4)=\\frac{3\\zeta(5)}{4\\pi^4},\\quad\\zeta'_1(0)=\\zeta'(-2)-\\zeta'(0).",
+      "note": "Restores derivatives and minus signs.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_lepton_formula",
+      "pdf_page": 222,
+      "source_ranges": [
+        [
+          222,
+          45,
+          52
+        ],
+        [
+          223,
+          3,
+          20
+        ]
+      ],
+      "latex": "\\kappa=e^{\\zeta(3)/(24\\pi^2)}/(4\\pi^2),\\ \\Lambda_3=\\sqrt{2\\pi}v\\kappa^6,\\ a_3=6\\sqrt2e^{\\zeta(3)/(24\\pi^2)},\\ \\sigma_3=\\zeta(3)/(4\\pi^2),\\ \\beta=\\zeta(5)/(8\\pi^4),\\ \\tau_K=(1,1,3^{1/(3-\\sigma_3\\sqrt2)}),\\quad m_n=\\Lambda_3(n+1)e^{a_3n-\\zeta(3)n^2+\\beta n(n+1)/2+n\\alpha/6+\\sigma_3\\log\\tau_K(n)}.",
+      "note": "Includes beta from assignments; the earlier long comment tail is clipped.",
+      "complete_visible_layout_verified": false
+    },
+    {
+      "id": "ca_lepton_fixed_messages",
+      "pdf_page": 223,
+      "source_ranges": [
+        [
+          223,
+          26,
+          31
+        ],
+        [
+          226,
+          10,
+          21
+        ]
+      ],
+      "latex": "\\text{Section 2 prints }(+0.22\\%,+0.24\\%,+0.23\\%);\\quad \\text{Section 11 prints }(+0.10\\%,-0.17\\%,-0.025\\%).",
+      "note": "Contradictory literal messages preserved; not computed residuals.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_boson_formula",
+      "pdf_page": 223,
+      "source_ranges": [
+        [
+          223,
+          34,
+          51
+        ]
+      ],
+      "latex": "r=8,\\ \\Lambda_B=v\\sqrt{2/r}\\sin(\\pi/r)e^{-(2+1/(4\\pi))\\alpha},\\ a_B=-\\alpha\\sqrt2/\\pi,\\ z_B=\\sqrt3\\alpha/(2\\pi),\\ r_f=r+z_B;\\ T_W=(\\sqrt3/2)e^{a_B+z_B},\\ T_Z=\\sin(4\\pi/r_f)/(4\\sin(\\pi/r_f)),\\ T_H=(2/3)e^{3a_B+9z_B};\\ (m_W,m_Z,m_H)=\\Lambda_B(2e^{\\alpha/6}T_W,3e^{2\\alpha/6}T_Z,4e^{3\\alpha/6}T_H).",
+      "note": "Formula assignments verified; the comparison-message tail reaches the right edge.",
+      "complete_visible_layout_verified": false
+    },
+    {
+      "id": "ca_quark_formula",
+      "pdf_page": 224,
+      "source_ranges": [
+        [
+          224,
+          6,
+          25
+        ]
+      ],
+      "latex": "s_5=\\frac{3\\zeta(5)+5\\pi^2\\zeta(3)}{8\\pi^4},\\ \\kappa_5=e^{s_5/6}/(8\\pi^3),\\ \\Lambda_5=(2\\pi/\\sqrt3)v\\kappa_5^3,\\ a_5=e^{s_5/6}\\sqrt3(2+\\zeta(3)/(4\\pi^2));\\quad m_{n,\\pm}=\\Lambda_5(n+1)p_n e^{a_5n+(\\zeta(3)/12)n^2+\\beta n(n+1)/2+(\\zeta(3)/(16\\pi^2))\\log\\tau_n\\pm\\ell_n n}.",
+      "note": "Restores both branches, with supplied prefactors and assignments.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_neutrino_formula",
+      "pdf_page": 224,
+      "source_ranges": [
+        [
+          224,
+          30,
+          43
+        ]
+      ],
+      "latex": "\\kappa_9=e^{-0.41364/16}/(32\\pi^5),\\ \\Lambda_9=\\sqrt{2\\pi}v\\kappa_9^4,\\ a_9=\\sqrt5,\\ C_9=-\\frac{\\zeta(3)}8(1+\\zeta(3)/28),\\ s_9=\\zeta(3)/(8\\pi^2),\\quad m_n[{\\rm eV}]=10^6\\Lambda_9(n+1)e^{a_9n+C_9n^2+\\beta n(n+1)/2+s_9\\log\\tau_n}.",
+      "note": "The spectral decimal is supplied; the code uses 21 and 31 splittings.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_gravity_formula",
+      "pdf_page": 225,
+      "source_ranges": [
+        [
+          225,
+          5,
+          11
+        ]
+      ],
+      "latex": "M_{\\rm eff}=\\frac{v}{\\sqrt{(2\\pi+\\alpha)\\alpha^{16}}},\\quad G=\\frac{\\hbar c}{(M_{\\rm eff}\\cdot{\\rm MeV}_{kg})^2},\\quad\\ell_P=\\sqrt{\\hbar G/c^3}.",
+      "note": "Separates conversion constants from outputs.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_cosmological_formula",
+      "pdf_page": 225,
+      "source_ranges": [
+        [
+          225,
+          16,
+          19
+        ]
+      ],
+      "latex": "S_{\\rm CS}=2+\\zeta(3)/24,\\qquad\\Lambda=3e^{-S_{\\rm CS}/\\alpha}.",
+      "note": "The 1.7-sigma message is fixed text, not a computed pull.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_moments_formula",
+      "pdf_page": 225,
+      "source_ranges": [
+        [
+          225,
+          24,
+          36
+        ]
+      ],
+      "latex": "\\Delta\\phi=\\alpha e^{-\\alpha\\zeta(3)13/(24\\pi)-\\alpha^2\\zeta(5)/(4\\pi^2)-\\alpha^3(1.748452)/56-\\alpha^4(0.41364)/16},\\quad a(m)=\\Delta\\phi/(2\\pi)+d_4+d_5+d_6,\\quad L=\\log(m/m_e).",
+      "note": "Preserves the placement of 1/(2pi); L terms use predicted mass ratios.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "ca_mixing_formula",
+      "pdf_page": 225,
+      "source_ranges": [
+        [
+          225,
+          41,
+          45
+        ]
+      ],
+      "latex": "|V_{us}|=\\sqrt{m_d/m_s},\\quad |V_{cb}|=\\frac23\\left|\\sqrt{m_s/m_b}-\\sqrt{m_c/m_t}\\right|,\\quad\\sin^2\\theta_W=\\frac3{4\\pi},\\quad\\sin^2\\theta_W^{\\rm on-shell}=1-(m_W/m_Z)^2.",
+      "note": "Preserves absolute value and separates scheme-dependent expressions.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_core_rendering_limits",
+      "pdf_page": 228,
+      "source_ranges": [
+        [
+          226,
+          47,
+          47
+        ],
+        [
+          227,
+          3,
+          19
+        ],
+        [
+          228,
+          46,
+          46
+        ],
+        [
+          229,
+          15,
+          19
+        ],
+        [
+          230,
+          18,
+          36
+        ],
+        [
+          231,
+          7,
+          8
+        ]
+      ],
+      "latex": "\\text{Reconstructed source: prodRing : MiniRing }(\\alpha\\times\\beta);\\quad R.one\\ne R.zero,\\ S.one\\ne S.zero;\\quad\\exists x,y,\\ xy=0\\land x\\ne0\\land y\\ne0.",
+      "note": "The displayed comment opener, several logical glyphs, indentation and clipped tails cannot be treated as executable source bytes. Logical glyphs are reconstructed from the proof, not claimed visible. The raw PDF/transcription are unchanged.",
+      "complete_visible_layout_verified": false
+    },
+    {
+      "id": "fb_holonomy_kernel",
+      "pdf_page": 227,
+      "source_ranges": [
+        [
+          227,
+          28,
+          38
+        ],
+        [
+          227,
+          42,
+          52
+        ],
+        [
+          228,
+          3,
+          3
+        ]
+      ],
+      "latex": "(\\forall q,\\ \\chi(q,\\mathrm{triv}))\\ \\land\\ \\neg\\mathrm{admissible}(q_0)\\quad\\Longrightarrow\\quad\\neg(\\forall\\gamma,\\rho(\\gamma)=\\mathrm{triv}).",
+      "note": "The proper-admissibility assumption is weaker than a discrete charge lattice; no character or group data are fields of this structure.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_classification_inverse_laws",
+      "pdf_page": 230,
+      "source_ranges": [
+        [
+          229,
+          49,
+          52
+        ],
+        [
+          230,
+          3,
+          5
+        ]
+      ],
+      "latex": "\\mathrm{pull}(\\mathrm{classify}(b),E)=b,\\qquad\\mathrm{classify}(\\mathrm{pull}(f,E))=f.",
+      "note": "Both inverse laws are structure fields supplied as hypotheses, not derived physical completeness.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_u1_conditional_result",
+      "pdf_page": 230,
+      "source_ranges": [
+        [
+          230,
+          43,
+          46
+        ]
+      ],
+      "latex": "\\mathrm{Classifies}(C,F,B)\\to\\mathrm{Classifies}(C,F,CPinf)\\to\\mathrm{HEquiv}(C,B,CPinf).",
+      "note": "CPinf is an arbitrary object parameter; no concrete projective topology is constructed by this declaration.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_completeness_witness",
+      "pdf_page": 231,
+      "source_ranges": [
+        [
+          231,
+          5,
+          8
+        ]
+      ],
+      "latex": "\\exists f,\\ \\mathrm{pull}(f,h.E)=b,\\qquad f:=h.\\mathrm{classify}(b).",
+      "note": "The existential glyph is absent in the displayed statement and is inferred from the witness/proof; this reconstruction is explicit.",
+      "complete_visible_layout_verified": false
+    },
+    {
+      "id": "fb_integer_second_difference",
+      "pdf_page": 231,
+      "source_ranges": [
+        [
+          231,
+          23,
+          26
+        ]
+      ],
+      "latex": "(f(1)+c_0+c_1)-2(f(2)+c_0+2c_1)+(f(3)+c_0+3c_1)=f(1)-2f(2)+f(3),\\quad f:\\mathbb Z\\to\\mathbb Z.",
+      "note": "This is the printed integer identity, not an absolute normalization result.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_bayes_identity",
+      "pdf_page": 231,
+      "source_ranges": [
+        [
+          231,
+          35,
+          39
+        ]
+      ],
+      "latex": "P(H\\mid D)=\\frac{P(D\\mid H)P(H)}{P(D\\mid H)P(H)+P(D\\mid\\neg H)(1-P(H))},\\quad B=\\frac{P(D\\mid H)}{P(D\\mid\\neg H)}.",
+      "note": "Restores fraction bars lost in extraction; the likelihood models remain unspecified.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_constraint_count",
+      "pdf_page": 232,
+      "source_ranges": [
+        [
+          232,
+          10,
+          21
+        ]
+      ],
+      "latex": "(6,3,6,4,1,1,1),\\qquad\\text{printed total }N=30,\\qquad\\bar r=0.10\\pm0.03.",
+      "note": "Preserves the printed inconsistent total. The listed counts sum to 22, checked separately.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_printed_likelihood",
+      "pdf_page": 232,
+      "source_ranges": [
+        [
+          232,
+          35,
+          57
+        ]
+      ],
+      "latex": "B=\\left(\\frac{\\sigma_{alt}}{\\sigma_{TUFT}}\\right)^N\\exp\\!\\left[-\\frac12\\sum_{i=1}^N r_i^2\\right]\\approx\\left(\\frac{\\sigma_{alt}}{\\sigma_{TUFT}}\\right)^N e^{-N\\bar r^2/2};\\quad B\\approx10^{30}e^{-0.15}\\approx8.6\\times10^{29}.",
+      "note": "Transcribes the source formula without repairing its likelihood convention or mean-square substitution.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_printed_posterior",
+      "pdf_page": 233,
+      "source_ranges": [
+        [
+          233,
+          3,
+          6
+        ]
+      ],
+      "latex": "\\frac{(8.6\\times10^{29})(10^{-6})}{(8.6\\times10^{29})(10^{-6})+1-10^{-6}}\\approx1-1.2\\times10^{-17}.",
+      "note": "Preserves the incorrect printed approximation. Independent exact arithmetic gives a gap between 10^-24 and 2*10^-24.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "fb_category_contributions",
+      "pdf_page": 233,
+      "source_ranges": [
+        [
+          233,
+          7,
+          16
+        ]
+      ],
+      "latex": "10^{5.9},\\ 10^{4.0},\\ 10^{7.1},\\ 10^{6.3},\\ 10^{3.6},\\ 10^{1.0},\\ 10^{2.5};\\quad\\text{printed total }8.6\\times10^{29}.",
+      "note": "Preserves each illustrative table value. The exponents sum to 30.4; their product does not give the printed total.",
+      "complete_visible_layout_verified": true
+    },
+    {
+      "id": "foundation_cocycle_sum_hypothesis",
+      "pdf_page": 20,
+      "source_ranges": [
+        [
+          20,
+          15,
+          28
+        ]
+      ],
+      "latex": "\\mathfrak g=\\mathfrak g_1\\dotplus\\mathfrak g_2\\quad\\text{as a vector space},\\qquad F_A=F_{A_1}+F_{A_2}+[A_1\\wedge A_2].",
+      "note": "The source has a dotted plus for its vector-space direct-sum hypothesis, confirmed in a 300 dpi crop. The previous plain-plus reading is withdrawn. The later Lie-algebra direct-sum conclusion additionally uses commuting sectors.",
+      "prior_transcriptions": [
+        {
+          "recorded_at": "2026-11-13T21:18:57.568338+00:00",
+          "transcription": {
+            "id": "foundation_cocycle_sum_hypothesis",
+            "pdf_page": 20,
+            "source_ranges": [
+              [
+                20,
+                15,
+                28
+              ]
+            ],
+            "latex": "\\mathfrak g=\\mathfrak g_1+\\mathfrak g_2\\quad\\text{as a vector space},\\qquad F_A=F_{A_1}+F_{A_2}+[A_1\\wedge A_2].",
+            "note": "The source hypothesis uses +, not a direct-sum symbol. The later claimed direct-sum conclusion requires a separate intersection condition."
+          },
+          "superseded_reason": "The 300 dpi crops confirm a dotted plus (direct vector sum) in Theorem 5 and Definition 5. The preceding plain-plus transcription and missing-intersection criticism are withdrawn. The affine nonzero-cross-bracket witness still has disjoint summands and applies to the claimed topological implication."
+        }
+      ]
+    },
+    {
+      "id": "foundation_sector_curvature_and_cross_term",
+      "pdf_page": 20,
+      "source_ranges": [
+        [
+          20,
+          20,
+          28
+        ]
+      ],
+      "latex": "F_{A_i}=dA_i+\\tfrac12[A_i,A_i],\\qquad [A_1\\wedge A_2](X,Y)=[A_1(X),A_2(Y)]-[A_1(Y),A_2(X)].",
+      "note": "Preserves the half factor and the antisymmetric cross evaluation; the interpretation of projected forms is assessed separately."
+    },
+    {
+      "id": "foundation_curvature_expansion",
+      "pdf_page": 20,
+      "source_ranges": [
+        [
+          20,
+          29,
+          35
+        ]
+      ],
+      "latex": "[A,A]=[A_1,A_1]+[A_2,A_2]+2[A_1,A_2],\\qquad F_A=(dA_1+\\tfrac12[A_1,A_1])+(dA_2+\\tfrac12[A_2,A_2])+[A_1,A_2].",
+      "note": "The graded bracket of one-forms is symmetric under interchanging the one-forms. No topological implication is inserted."
+    },
+    {
+      "id": "foundation_entwine_printed_definition",
+      "pdf_page": 25,
+      "source_ranges": [
+        [
+          25,
+          23,
+          28
+        ]
+      ],
+      "latex": "\\mathfrak g=\\mathfrak g_1\\dotplus\\mathfrak g_2,\\qquad \\mathfrak g_1\\bowtie\\mathfrak g_2:=(\\mathfrak g_1+\\mathfrak g_2)-(\\mathfrak g_1\\cap\\mathfrak g_2),\\qquad \\mathfrak g_1\\cap\\mathfrak g_2:=[\\mathfrak g_1,\\mathfrak g_2].",
+      "note": "The source has a dotted plus for its vector-space direct-sum hypothesis, confirmed in a 300 dpi crop. The previous plain-plus reading is withdrawn. The separate reassignment of the ordinary intersection symbol to a nonzero cross bracket remains the disputed definition.",
+      "prior_transcriptions": [
+        {
+          "recorded_at": "2026-11-13T21:18:57.568338+00:00",
+          "transcription": {
+            "id": "foundation_entwine_printed_definition",
+            "pdf_page": 25,
+            "source_ranges": [
+              [
+                25,
+                23,
+                28
+              ]
+            ],
+            "latex": "\\mathfrak g=\\mathfrak g_1+\\mathfrak g_2,\\qquad \\mathfrak g_1\\bowtie\\mathfrak g_2:=(\\mathfrak g_1+\\mathfrak g_2)-(\\mathfrak g_1\\cap\\mathfrak g_2),\\qquad \\mathfrak g_1\\cap\\mathfrak g_2:=[\\mathfrak g_1,\\mathfrak g_2].",
+            "note": "Faithfully preserves the author's reassignment of the intersection symbol to a bracket expression; this is not accepted as an ordinary subspace-intersection identity."
+          },
+          "superseded_reason": "The 300 dpi crops confirm a dotted plus (direct vector sum) in Theorem 5 and Definition 5. The preceding plain-plus transcription and missing-intersection criticism are withdrawn. The affine nonzero-cross-bracket witness still has disjoint summands and applies to the claimed topological implication."
+        }
+      ]
+    },
+    {
+      "id": "foundation_first_chern_factor_sum",
+      "pdf_page": 25,
+      "source_ranges": [
+        [
+          25,
+          3,
+          12
+        ]
+      ],
+      "latex": "P\\cong P_1\\times_B P_2,\\qquad c_1(P)=c_1(P_1)+c_1(P_2)\\in H^2(B;\\mathbb Z).",
+      "note": "Preserves the SAME-base fiber product. The Chern classes require an identified associated representation; the later product-base inference is separate."
+    },
+    {
+      "id": "foundation_product_homotopy_as_printed",
+      "pdf_page": 26,
+      "source_ranges": [
+        [
+          26,
+          15,
+          17
+        ]
+      ],
+      "latex": "\\pi_n(B\\times F)\\cong\\pi_n(B)\\oplus\\pi_n(F)\\qquad\\forall n\\ge0.",
+      "note": "Preserves the printed n=0 range and direct-sum notation; component/group and non-Abelian qualifications are assessed separately."
+    },
+    {
+      "id": "foundation_integral_kunneth_as_printed",
+      "pdf_page": 26,
+      "source_ranges": [
+        [
+          26,
+          18,
+          28
+        ]
+      ],
+      "latex": "H_n(B\\times F;\\mathbb Z)\\cong\\bigoplus_{p+q=n}H_p(B;\\mathbb Z)\\otimes H_q(F;\\mathbb Z)\\;\\oplus\\!\\bigoplus_{p+q=n-1}\\operatorname{Tor}(H_p(B;\\mathbb Z),H_q(F;\\mathbb Z)).",
+      "note": "Preserves the Tor summand present on p.26; it must not be omitted merely because extraction split the formula. The isomorphism has splitting and hypothesis qualifications."
+    },
+    {
+      "id": "foundation_gauge_coboundary",
+      "pdf_page": 26,
+      "source_ranges": [
+        [
+          26,
+          33,
+          45
+        ]
+      ],
+      "latex": "g'_{\\alpha\\beta}=\\varphi_\\alpha g_{\\alpha\\beta}\\varphi_\\beta^{-1},\\qquad g_{\\alpha\\beta}=e\\Longrightarrow g'_{\\alpha\\beta}=\\varphi_\\alpha\\varphi_\\beta^{-1}.",
+      "note": "Preserves the frame-change convention and coboundary calculation. Non-Abelian Cech classes need not form a group."
+    },
+    {
+      "id": "foundation_first_chern_integral_as_printed",
+      "pdf_page": 27,
+      "source_ranges": [
+        [
+          27,
+          3,
+          8
+        ]
+      ],
+      "latex": "c_1(E)=\\frac1{2\\pi}\\int_B F=\\frac1{2\\pi}\\int_B dA=0.",
+      "note": "This is the printed class/number identification. Dimension, cycle, boundary and imaginary-curvature conventions are additional requirements; local nonzero curvature is explicitly permitted in the following source sentence."
+    },
+    {
+      "id": "foundation_classification_and_hopf_classes",
+      "pdf_page": 27,
+      "source_ranges": [
+        [
+          27,
+          9,
+          23
+        ]
+      ],
+      "latex": "\\operatorname{Bun}_G(B)\\cong[B,BG],\\qquad[S^2,\\mathbb{CP}^{\\infty}]\\cong H^2(S^2;\\mathbb Z)\\cong\\mathbb Z.",
+      "note": "The first target is generally a pointed set. Only the Hopf-specific second display is identified with Z here."
+    },
+    {
+      "id": "foundation_hopf_fundamental_group_witness",
+      "pdf_page": 27,
+      "source_ranges": [
+        [
+          27,
+          24,
+          29
+        ]
+      ],
+      "latex": "\\pi_1(S^3)=0,\\qquad\\pi_1(S^2\\times S^1)\\cong\\mathbb Z.",
+      "note": "Preserves the valid topological witness; it does not justify invariance under arbitrary untyped operators."
+    },
+    {
+      "id": "foundation_all_chern_degrees_as_printed",
+      "pdf_page": 27,
+      "source_ranges": [
+        [
+          27,
+          30,
+          43
+        ]
+      ],
+      "latex": "c_k(E)=0\\quad\\text{for all }k.",
+      "note": "Preserves the source quantifier. The repaired trivial-bundle vanishing statement has k>0; c_0=1."
+    },
+    {
+      "id": "foundation_universal_bundle_and_cohomology",
+      "pdf_page": 29,
+      "source_ranges": [
+        [
+          29,
+          3,
+          10
+        ]
+      ],
+      "latex": "S^{\\infty}\\longrightarrow\\mathbb{CP}^{\\infty},\\qquad c_1\\in H^2(BU(1);\\mathbb Z),\\qquad H^*(BU(1);\\mathbb Z)\\cong\\mathbb Z[c_1],\\qquad c_1\\ne0.",
+      "note": "Preserves the universal-bundle and cohomology statements; the later no-sector-factorization conclusion is separately assessed."
+    },
+    {
+      "id": "gg_hierarchy_caption",
+      "pdf_page": 30,
+      "source_ranges": [
+        [
+          30,
+          4,
+          7
+        ]
+      ],
+      "latex": "S^1\\subset S^3\\subset S^5\\subset S^7\\subset S^9;\\quad SO(2k+2),\\ SO(k,k+2),\\ SU(k+1).",
+      "note": "The caption's signature pattern and k=0 group differ from embedded figure text; preserve both."
+    },
+    {
+      "id": "gg_hopf_su2_action",
+      "pdf_page": 31,
+      "source_ranges": [
+        [
+          31,
+          4,
+          5
+        ],
+        [
+          31,
+          13,
+          22
+        ]
+      ],
+      "latex": "S^3=\\{(z_1,z_2)\\in\\mathbb C^2:|z_1|^2+|z_2|^2=1\\};\\quad SO(4)\\cong(SU(2)_L\\times SU(2)_R)/\\mathbb Z_2;\\quad\\dim H=3+\\dim H_p.",
+      "note": "The action and effectiveness assumptions are separately audited."
+    },
+    {
+      "id": "gg_holonomy_identity",
+      "pdf_page": 32,
+      "source_ranges": [
+        [
+          32,
+          18,
+          28
+        ]
+      ],
+      "latex": "\\oint A\\cdot dl=\\Phi;\\quad e^{ie\\Phi/\\hbar};\\quad e^{2\\pi i c_1},\\ c_1=1.",
+      "note": "The last exponential is printed as a full twist; it equals the identity phase."
+    },
+    {
+      "id": "gg_chern_simons_action",
+      "pdf_page": 32,
+      "source_ranges": [
+        [
+          32,
+          35,
+          45
+        ]
+      ],
+      "latex": "S_{\\rm CS}[A]=\\frac{k}{4\\pi}\\int_M\\mathrm{tr}(A\\wedge dA+\\tfrac23 A\\wedge A\\wedge A);\\quad Z(S^3)=\\sqrt{\\frac2{k+2}}\\sin\\frac{\\pi}{k+2};\\quad k=\\ell=6.",
+      "note": "Normalization, framing and the level identification are separate obligations."
+    },
+    {
+      "id": "gg_cartan_curvature",
+      "pdf_page": 33,
+      "source_ranges": [
+        [
+          33,
+          16,
+          20
+        ]
+      ],
+      "latex": "\\mathcal A=\\omega^aJ_a+e^aP_a;\\quad\\mathfrak{iso}(2,1)=\\mathfrak{so}(2,1)\\ltimes\\mathbb R^{2,1};\\quad\\mathcal F(\\mathcal A)=R^aJ_a+T^aP_a.",
+      "note": "Preserves the Lorentzian Cartan algebra actually printed despite the surrounding Euclidean SU(2) assertion."
+    },
+    {
+      "id": "gg_torsion_degree",
+      "pdf_page": 33,
+      "source_ranges": [
+        [
+          33,
+          23,
+          33
+        ]
+      ],
+      "latex": "[F_{U(1)}/(2\\pi)]=c_1(P)\\ne0;\\quad F_{U(1)}=dA_{U(1)};\\quad T^A=D_\\omega e^A+\\Pi^A(A_{U(1)})\\ne0.",
+      "note": "The last summands have unequal form degree under the stated Lie algebra map."
+    },
+    {
+      "id": "gg_metric_time",
+      "pdf_page": 34,
+      "source_ranges": [
+        [
+          34,
+          10,
+          18
+        ],
+        [
+          34,
+          29,
+          37
+        ]
+      ],
+      "latex": "z=t+i\\tau;\\quad |dz|^2=dt^2+d\\tau^2;\\quad ds^2=g_{S^3}+dt^2+d\\tau^2;\\quad \\tau=0;\\quad ds^2=g_{S^3}+dt^2\\ \\leadsto\\ g_{S^3}-dt^2.",
+      "note": "This is the source's printed sequence, not an endorsed construction."
+    },
+    {
+      "id": "gg_maxwell_transform",
+      "pdf_page": 36,
+      "source_ranges": [
+        [
+          36,
+          21,
+          40
+        ]
+      ],
+      "latex": "\\mathfrak h=\\mathfrak s\\oplus\\mathfrak g,\\ [\\mathfrak s,\\mathfrak g]=0;\\quad F^a_{\\mu\\nu}\\mapsto\\Lambda_\\mu{}^\\alpha\\Lambda_\\nu{}^\\beta F^a_{\\alpha\\beta};\\quad B_k=\\tfrac12\\epsilon_{kij}F_{ij};\\quad F=\\langle\\mathcal F,Q\\rangle.",
+      "note": "Preserves tensor indices and distinguishes scalar projection from the full curvature."
+    },
+    {
+      "id": "gg_chern_cycle",
+      "pdf_page": 37,
+      "source_ranges": [
+        [
+          37,
+          5,
+          9
+        ]
+      ],
+      "latex": "c_1=\\frac1{2\\pi}\\int_\\Sigma F\\ne0.",
+      "note": "Distinguish a class from its cycle evaluation and do not infer nonzero evaluation on every cycle."
+    },
+    {
+      "id": "gg_entwine_direct_vector_sum",
+      "pdf_page": 38,
+      "source_ranges": [
+        [
+          38,
+          5,
+          16
+        ]
+      ],
+      "latex": "\\mathcal G_{\\rm total}=U(1)\\bowtie SU(2)\\bowtie SU(3)\\bowtie SU(4)\\bowtie SU(5);\\quad\\mathfrak g_{\\rm total}=\\mathfrak u(1)\\dotplus\\mathfrak{su}(2)\\dotplus\\mathfrak{su}(3)\\dotplus\\mathfrak{su}(4)\\dotplus\\mathfrak{su}(5).",
+      "note": "The vector-sum symbol has a dot. Do not replace it with a plain sum or allege omitted disjointness."
+    },
+    {
+      "id": "gg_quotient_obstruction",
+      "pdf_page": 38,
+      "source_ranges": [
+        [
+          38,
+          23,
+          45
+        ],
+        [
+          39,
+          3,
+          6
+        ]
+      ],
+      "latex": "\\mathcal G_{\\rm total}|_{S^5}\\approx(SU(3)\\times SU(2)\\times U(1))/\\mathbb Z_6;\\quad H^2(\\mathbb{CP}^{\\infty};\\mathbb Z_6)\\cong\\mathbb Z_2\\oplus\\mathbb Z_3;\\quad o=(c_1\\bmod2,c_1\\bmod3)=(1,1).",
+      "note": "The arithmetic is distinct from the unsupported identification with a particular bundle's obstruction."
+    },
+    {
+      "id": "gg_universal_connection_plucker",
+      "pdf_page": 42,
+      "source_ranges": [
+        [
+          42,
+          7,
+          20
+        ]
+      ],
+      "latex": "(P,A)\\longrightarrow(Q,A_\\rho)\\cong f^*(V_r(\\mathbb C^K),\\omega_{\\rm univ});\\quad{\\rm Gr}_r(\\mathbb C^K)\\hookrightarrow\\mathbb P(\\Lambda^r\\mathbb C^K)\\cong\\mathbb{CP}^L,\\quad L={K\\choose r}-1.",
+      "note": "Retaining the Grassmannian and rank-r connection is stronger than retaining only its determinant line."
+    },
+    {
+      "id": "gg_hopf_transition",
+      "pdf_page": 42,
+      "source_ranges": [
+        [
+          42,
+          36,
+          41
+        ],
+        [
+          43,
+          3,
+          8
+        ]
+      ],
+      "latex": "\\lambda\\cdot z=(\\lambda z_0,\\ldots,\\lambda z_n);\\quad g_{ab}([z])=(z_a/|z_a|)(|z_b|/z_b);\\quad s_a([z])=(|z_a|/z_a)\\,z/|z|;\\quad c_1[\\mathbb{CP}^1]=\\mp1.",
+      "note": "Transition convention s_b=s_a g_ab; orientation and dualization determine the sign."
+    },
+    {
+      "id": "gg_norm_pairing",
+      "pdf_page": 43,
+      "source_ranges": [
+        [
+          43,
+          9,
+          26
+        ]
+      ],
+      "latex": "z_a=x_{2a}+ix_{2a+1},\\quad |x|^2=\\sum_a|z_a|^2;\\quad Sp(1)=\\{(z_0,z_1):|z_0|^2+|z_1|^2=1\\};\\quad S^7=\\{z\\in\\mathbb C^4:\\sum_{a=0}^3|z_a|^2=1\\}.",
+      "note": "Norm identifications do not reconstruct division-algebra multiplication."
+    },
+    {
+      "id": "gg_hopf_nesting",
+      "pdf_page": 43,
+      "source_ranges": [
+        [
+          43,
+          28,
+          37
+        ]
+      ],
+      "latex": "\\pi_3^{-1}(\\mathbb{CP}^1)=S^3;\\quad c_1(H_3)|_{\\mathbb{CP}^1}=c_1(H_1);\\quad S^7\\overset{\\pi_3}{\\longrightarrow}\\mathbb{CP}^3\\overset{\\rm tw}{\\longrightarrow}\\mathbb{HP}^1=S^4.",
+      "note": "Requires compatible complex/quaternionic actions."
+    },
+    {
+      "id": "gg_norm_action_curl",
+      "pdf_page": 46,
+      "source_ranges": [
+        [
+          46,
+          3,
+          33
+        ]
+      ],
+      "latex": "A:=\\star T;\\quad S[A]=\\alpha\\int_{S^3}A\\wedge\\star A;\\quad\\mathcal B=\\star d:\\Omega^1_{\\rm coex}(S^3)\\to\\Omega^1_{\\rm coex}(S^3);\\quad\\mathcal B^2=\\Delta_1=d\\delta+\\delta d.",
+      "note": "The first action has a norm Hessian; the operator identity does not select time evolution."
+    },
+    {
+      "id": "gg_real_time_sign",
+      "pdf_page": 47,
+      "source_ranges": [
+        [
+          47,
+          4,
+          11
+        ]
+      ],
+      "latex": "\\partial_t A=-\\kappa\\mathcal BA;\\quad\\partial_t^2A-\\kappa^2\\Delta_1A=0.",
+      "note": "The minus sign is printed. With nonnegative Hodge Laplacian, real nonzero modes are exponential."
+    },
+    {
+      "id": "gg_hodge_winding",
+      "pdf_page": 47,
+      "source_ranges": [
+        [
+          47,
+          14,
+          28
+        ],
+        [
+          47,
+          33,
+          39
+        ]
+      ],
+      "latex": "\\Omega^1=d\\Omega^0\\oplus\\delta\\Omega^2\\oplus\\mathcal H^1;\\quad\\mathcal H^1(S^3)=0;\\quad A=d\\phi+A_\\perp,\\ \\delta A_\\perp=0;\\quad A=\\sum_{n\\in\\mathbb Z^+}A_n,\\ A_n(x,\\theta)=a_n(x)e^{in\\theta}.",
+      "note": "The positive-only indexing is in the source and is not silently repaired to all integers."
+    },
+    {
+      "id": "gg_changed_sector_action",
+      "pdf_page": 48,
+      "source_ranges": [
+        [
+          48,
+          8,
+          17
+        ]
+      ],
+      "latex": "S[A]=\\sum_{n=1}^{N_{\\rm gen}}\\int_{S^3}A_n\\wedge\\star\\mathcal B_n A_n,\\quad A_n\\in\\Omega^1_{\\rm coex}(S^3,T(2,n)),\\quad\\mathcal B_n=\\star_n d.",
+      "note": "This weighted action differs from the preceding norm action; orthogonality alone does not produce it."
+    },
+    {
+      "id": "gg_vertical_distribution",
+      "pdf_page": 49,
+      "source_ranges": [
+        [
+          49,
+          18,
+          23
+        ]
+      ],
+      "latex": "V_p=\\ker(d\\pi_p)\\subset T_pP;\\quad P_x=\\pi^{-1}(x).",
+      "note": "Canonical vertical tangent data are distinct from a chosen horizontal connection and a physical field-line interpretation."
+    },
+    {
+      "id": "af_figure9_reeb",
+      "pdf_page": 56,
+      "source_ranges": [
+        [
+          56,
+          15,
+          17
+        ]
+      ],
+      "latex": "\\star dR^\\flat=2nR^\\flat\\quad\\text{on }S^{2n+1}.",
+      "note": "Printed identity retained. The left side has degree 2n-1, so the one-form equality is only typed at n=1."
+    },
+    {
+      "id": "af_prop4_derivative",
+      "pdf_page": 57,
+      "source_ranges": [
+        [
+          57,
+          20,
+          29
+        ]
+      ],
+      "latex": "\\iota_{p_0}\\mapsto\\iota_{\\widetilde\\gamma(t)},\\qquad \\nabla_Xs=\\iota_{p_0}\\!\\left(\\left.\\frac{d}{dt}\\right|_0\\iota_{\\widetilde\\gamma(t)}^{-1}(s(\\gamma(t)))\\right),\\quad \\dot\\gamma(0)=X.",
+      "note": "Valid associated-line transport formula with the representation and frame convention supplied; no tangent-frame or Beltrami identity follows."
+    },
+    {
+      "id": "af_frame_types",
+      "pdf_page": 57,
+      "source_ranges": [
+        [
+          57,
+          39,
+          44
+        ]
+      ],
+      "latex": "T^*S^3\\simeq S^3\\times\\mathfrak{su}(2)^*,\\qquad F(S^3)\\simeq S^3\\times SO(3),\\qquad \\operatorname{SpinFrame}(S^3)\\simeq S^3\\times SU(2).",
+      "note": "The oriented tangent frame bundles over S3 are distinct from the Hopf-associated line frame bundle over S2."
+    },
+    {
+      "id": "af_tangent_torsion",
+      "pdf_page": 58,
+      "source_ranges": [
+        [
+          58,
+          17,
+          22
+        ]
+      ],
+      "latex": "T^A=De^A=de^A+\\omega^A{}_B\\wedge e^B,\\qquad R^{AB}=d\\omega^{AB}+\\omega^A{}_C\\wedge\\omega^{CB}.",
+      "note": "The source formulas are retained; nonzero circle Chern class does not force this tangent torsion."
+    },
+    {
+      "id": "af_sm_commutators",
+      "pdf_page": 58,
+      "source_ranges": [
+        [
+          58,
+          30,
+          38
+        ]
+      ],
+      "latex": "\\tau_i=\\sigma_i/2,\\quad T_a=\\lambda_a/2,\\quad [\\tau_i,\\tau_j]=i\\epsilon_{ijk}\\tau_k,\\quad [T_a,T_b]=if^{abc}T_c,\\quad [\\tau_i,T_a]=[Y,T_a]=[Y,\\tau_i]=0.",
+      "note": "Hermitian generator convention. Cross-commutation needs a specified direct-ideal model, not orthogonality alone."
+    },
+    {
+      "id": "af_action15",
+      "pdf_page": 59,
+      "source_ranges": [
+        [
+          59,
+          7,
+          19
+        ]
+      ],
+      "latex": "S=\\int_{S^{2n+1}}\\left[\\alpha\\,T^A\\wedge\\star T_A+\\beta\\operatorname{Tr}(\\mathcal F\\wedge\\star\\mathcal F)+\\gamma\\,\\alpha\\wedge\\mathcal F\\wedge(d\\alpha)^{n-1}\\right].\\tag{15}",
+      "note": "Same printed alpha retained in Terms I and III; degree and scalar-pairing defects are source defects, not transcription repairs."
+    },
+    {
+      "id": "af_qcd_display16",
+      "pdf_page": 59,
+      "source_ranges": [
+        [
+          59,
+          48,
+          49
+        ]
+      ],
+      "latex": "\\mathcal L_{\\mathrm{TUFT}}=-\\frac12\\partial_\\nu g^a_\\mu\\,\\partial_\\nu g^a_\\mu-g_sf^{abc}\\partial_\\mu g^a_\\nu\\,g^b_\\mu g^c_\\nu-\\frac14g_s^2f^{abc}f^{ade}g^b_\\mu g^c_\\nu g^d_\\mu g^e_\\nu.\\tag{16}",
+      "note": "Printed derivative-squared kinetic term retained; gauge choice and omitted cross derivative require reconciliation."
+    },
+    {
+      "id": "af_vector_kinetic_mass",
+      "pdf_page": 60,
+      "source_ranges": [
+        [
+          60,
+          4,
+          6
+        ]
+      ],
+      "latex": "-\\partial_\\nu W^+_\\mu\\partial_\\nu W^-_\\mu-M^2W^+_\\mu W^-_\\mu-\\frac12\\partial_\\nu Z^0_\\mu\\partial_\\nu Z^0_\\mu-\\frac{M^2}{2c_w^2}Z^0_\\mu Z^0_\\mu-\\frac12\\partial_\\mu A_\\nu\\partial_\\mu A_\\nu.",
+      "note": "Visible fractional denominators restored. This is the first portion of equation (17), not a corrected gauge-invariant action."
+    },
+    {
+      "id": "af_spectral_domains18",
+      "pdf_page": 60,
+      "source_ranges": [
+        [
+          60,
+          19,
+          45
+        ]
+      ],
+      "latex": "\\phi^\\dagger\\mathcal B\\phi\\big|_{S^1}+\\phi^\\dagger\\mathcal B\\phi\\big|_{\\Omega^1_{\\mathrm{coex}}(S^3)}+\\phi^\\dagger\\mathcal B\\phi\\big|_{\\Omega^2_{\\mathrm{coex}}(S^5)}+\\phi^\\dagger\\mathcal B\\phi\\big|_{\\Omega^3_{\\mathrm{coex}}(S^7)}+\\phi^\\dagger\\mathcal B\\phi\\big|_{\\Omega^4_{\\mathrm{coex}}(S^9)}.\\tag{18}",
+      "note": "Printed operator domains retained; the even-middle-degree parity factor is absent from the source."
+    },
+    {
+      "id": "af_neutral_current19",
+      "pdf_page": 60,
+      "source_ranges": [
+        [
+          60,
+          51,
+          52
+        ]
+      ],
+      "latex": "\\frac{ig}{4c_w}Z^0_\\mu\\left[\\bar\\nu^\\lambda\\gamma^\\mu(1+\\gamma^5)\\nu^\\lambda+\\bar e^\\lambda\\gamma^\\mu(4s_w^2-1-\\gamma^5)e^\\lambda+\\bar u_j^\\lambda\\gamma^\\mu(\\tfrac43s_w^2-1+\\gamma^5)u_j^\\lambda+\\bar d_j^\\lambda\\gamma^\\mu(-\\tfrac23s_w^2+1+\\gamma^5)d_j^\\lambda\\right].",
+      "note": "Printed quark coefficients and both positive axial signs are deliberately preserved. Their conflict with the lepton convention is audited separately."
+    },
+    {
+      "id": "af_charged_currents19",
+      "pdf_page": 60,
+      "source_ranges": [
+        [
+          60,
+          53,
+          54
+        ]
+      ],
+      "latex": "\\frac{ig}{2\\sqrt2}W^+_\\mu\\left(\\bar\\nu^\\lambda\\gamma^\\mu(1+\\gamma^5)U^{\\mathrm{lep}}_{\\lambda\\kappa}e^\\kappa+\\bar u_j^\\lambda\\gamma^\\mu(1+\\gamma^5)C_{\\lambda\\kappa}d_j^\\kappa\\right)+\\frac{ig}{2\\sqrt2}W^-_\\mu\\left(\\bar e^\\kappa U^{\\mathrm{lep}\\dagger}_{\\kappa\\lambda}\\gamma^\\mu(1+\\gamma^5)\\nu^\\lambda+\\bar d_j^\\kappa C^\\dagger_{\\kappa\\lambda}\\gamma^\\mu(1+\\gamma^5)u_j^\\lambda\\right).",
+      "note": "Charge-conjugate vertices and their factors are retained; matrix conventions and derivation from Term III remain obligations."
+    },
+    {
+      "id": "af_higgs_terms19",
+      "pdf_page": 60,
+      "source_ranges": [
+        [
+          60,
+          55,
+          61
+        ]
+      ],
+      "latex": "-gM W^+_\\mu W^-_\\mu H-\\frac{gM}{2c_w^2}Z^0_\\mu Z^0_\\mu H-\\frac14g^2W^+_\\mu W^-_\\mu H^2-\\frac{g^2}{8c_w^2}Z^0_\\mu Z^0_\\mu H^2-g_{HHH}H^3-g_{HHHH}H^4-\\sum_f g_{Hf\\bar f}\\bar f fH.",
+      "note": "These are printed scalar and fermion couplings; their presence in the display is not a derivation from the universal action."
+    },
+    {
+      "id": "af_einstein20",
+      "pdf_page": 60,
+      "source_ranges": [
+        [
+          60,
+          62,
+          63
+        ]
+      ],
+      "latex": "\\frac1{16\\pi G}\\left(R-2\\Lambda_{\\mathrm{hol}}\\right).\\tag{20}",
+      "note": "Fraction bar restored; deriving this density from the torsion norm remains unestablished."
+    },
+    {
+      "id": "af_higher_gauge21",
+      "pdf_page": 61,
+      "source_ranges": [
+        [
+          61,
+          3,
+          4
+        ]
+      ],
+      "latex": "-\\frac14C^\\alpha_{\\mu\\nu}C^{\\alpha\\mu\\nu}-\\frac14N^\\beta_{\\mu\\nu}N^{\\beta\\mu\\nu}.\\tag{21}",
+      "note": "The SU(4)/SU(5) sector assignments and common-bundle embedding remain supplied."
+    },
+    {
+      "id": "af_weak_mass_angle",
+      "pdf_page": 61,
+      "source_ranges": [
+        [
+          61,
+          27,
+          32
+        ]
+      ],
+      "latex": "M_Z=M_W/c_w,\\qquad \\tan\\theta_W=\\beta_{S^1}/\\beta_{S^3}.",
+      "note": "The source beta-ratio formula is retained without replacing it by a conventional coupling-ratio formula."
+    },
+    {
+      "id": "af_action22",
+      "pdf_page": 62,
+      "source_ranges": [
+        [
+          62,
+          34,
+          47
+        ]
+      ],
+      "latex": "T^A=de^A+\\omega^A{}_B\\wedge e^B,\\quad \\mathbf T=\\alpha\\wedge d\\alpha,\\quad S=\\int_{S^{2n+1}}\\left[\\alpha T^A\\wedge\\star T_A+\\beta\\operatorname{Tr}(\\mathcal F\\wedge\\star\\mathcal F)+\\gamma\\alpha\\wedge\\mathcal F\\wedge(d\\alpha)^{n-1}\\right].\\tag{22}",
+      "note": "Frame-valued two-form torsion and scalar contact three-form have different types; the source action repeats its alpha ambiguity."
+    },
+    {
+      "id": "af_curvature23",
+      "pdf_page": 63,
+      "source_ranges": [
+        [
+          63,
+          3,
+          5
+        ]
+      ],
+      "latex": "d\\alpha=2\\,\\pi^*\\omega_{\\mathrm{FS}}.\\tag{23}",
+      "note": "Here pi-star is pullback by the Hopf projection, not multiplication by the numerical constant pi."
+    },
+    {
+      "id": "af_table4_reeb_winding",
+      "pdf_page": 63,
+      "source_ranges": [
+        [
+          63,
+          20,
+          20
+        ],
+        [
+          63,
+          26,
+          26
+        ]
+      ],
+      "latex": "\\star dR^\\flat=2R^\\flat;\\qquad n\\text{ (winding number): Fourier label along the Hopf fiber; the Chern class}.",
+      "note": "Two selected table rows: the first identity is the three-sphere one; the latter identifies distinct labels without a map. The table has ten rows."
+    },
+    {
+      "id": "af_theorem28_density",
+      "pdf_page": 64,
+      "source_ranges": [
+        [
+          64,
+          38,
+          45
+        ]
+      ],
+      "latex": "\\mathcal L=\\alpha T^A\\wedge\\star T_A+\\beta\\operatorname{Tr}(\\mathcal F\\wedge\\star\\mathcal F)+\\gamma\\alpha\\wedge\\mathcal F\\wedge(d\\alpha)^{n-1}.",
+      "note": "The repeated printed expression is preserved, including the degree and non-Abelian scalar-pairing problems."
+    },
+    {
+      "id": "af_quadratic_contact_pairing",
+      "pdf_page": 65,
+      "source_ranges": [
+        [
+          65,
+          25,
+          27
+        ]
+      ],
+      "latex": "\\alpha\\wedge\\operatorname{Tr}(\\mathcal F\\wedge\\mathcal F)\\wedge(d\\alpha)^{n-2},\\qquad n\\ge2.",
+      "note": "The source acknowledges pairing the four-form with alpha wedge (dalpha)^(n-2). It does not prove equality to Term III."
+    },
+    {
+      "id": "sf_zeta_definition",
+      "pdf_page": 86,
+      "source_ranges": [
+        [
+          86,
+          7,
+          14
+        ]
+      ],
+      "latex": "\\zeta_P(s)=\\sum_n d_n\\lambda_n^{-s},\\quad \\log\\det_\\zeta P=-\\zeta_P^\\prime(0),\\quad \\zeta_R^\\prime(-2)=-\\zeta_R(3)/(4\\pi^2).",
+      "note": "Printed regularization expressions retained; domain, continuation and phase hypotheses are not supplied by this transcription."
+    },
+    {
+      "id": "sf_knot_determinant",
+      "pdf_page": 86,
+      "source_ranges": [
+        [
+          86,
+          15,
+          26
+        ]
+      ],
+      "latex": "\\tau(K)=|\\Delta_K(-1)|;\\quad \\Delta_{\\mathrm{unknot}}=1,\\quad \\Delta_{\\mathrm{Hopf}}=t-1,\\quad \\Delta_{\\mathrm{trefoil}}=t^2-t+1.",
+      "note": "Preserves the source identification; knot determinant, twisted torsion and the two-component Hopf link require distinctions."
+    },
+    {
+      "id": "sf_fermi_scale",
+      "pdf_page": 86,
+      "source_ranges": [
+        [
+          86,
+          32,
+          35
+        ]
+      ],
+      "latex": "v=(\\sqrt{2}\\,G_F)^{-1/2}=246\\ \\mathrm{GeV}.",
+      "note": "Square-root and exponent boundaries recovered from the page image; empirical normalization retained."
+    },
+    {
+      "id": "sf_reeb_identity",
+      "pdf_page": 91,
+      "source_ranges": [
+        [
+          91,
+          5,
+          15
+        ]
+      ],
+      "latex": "\\iota_Rd\\alpha=0,\\quad\\alpha(R)=1,\\quad\\star dR^\\flat=2R^\\flat\\ \\text{on normalized }S^3.",
+      "note": "The normalized three-sphere example does not eliminate the adapted-metric premise in the correspondence."
+    },
+    {
+      "id": "sf_peter_weyl_as_printed",
+      "pdf_page": 93,
+      "source_ranges": [
+        [
+          93,
+          9,
+          24
+        ]
+      ],
+      "latex": "L^2(S^3)\\cong\\bigoplus_{j=0,1/2,1,\\ldots}(V_j\\otimes V_j)^{\\oplus(2j+1)},\\qquad \\Omega^1_{\\mathrm{coex}}(S^3)\\cong L^2(S^3)\\otimes\\mathfrak{su}(2)^*.",
+      "note": "Printed extra joint multiplicity and coexact/all-forms identification deliberately retained; the review explains their defects."
+    },
+    {
+      "id": "sf_lens_determinant_as_printed",
+      "pdf_page": 94,
+      "source_ranges": [
+        [
+          94,
+          27,
+          31
+        ],
+        [
+          95,
+          48,
+          52
+        ]
+      ],
+      "latex": "\\log\\det{}^\\prime B_n=L(n)-\\zeta(3)n^2+O(1),\\qquad Z_n=(\\det{}^\\prime B_n)^{-1/2}.",
+      "note": "The inverse-square-root determinant changes the exponent sign and coefficient; existing reduction evidence checks that arithmetic."
+    },
+    {
+      "id": "sf_gaussian_inverse_as_printed",
+      "pdf_page": 94,
+      "source_ranges": [
+        [
+          94,
+          59,
+          63
+        ],
+        [
+          95,
+          3,
+          13
+        ]
+      ],
+      "latex": "\\langle A_n(x)A_n(y)\\rangle=B_n^{-1}(x,y),\\qquad m_k^2=\\lambda_k.",
+      "note": "Preserves the source inverse and mass-square claims. Action normalization, positivity, zero modes and the resolvent variable remain obligations."
+    },
+    {
+      "id": "sf_universal_mass_formula",
+      "pdf_page": 95,
+      "source_ranges": [
+        [
+          94,
+          32,
+          40
+        ],
+        [
+          95,
+          14,
+          36
+        ]
+      ],
+      "latex": "m_n=\\Lambda(n+1)\\exp(an-\\zeta(3)n^2)\\phi_n,\\quad \\Lambda=\\sqrt{2\\pi}\\,v\\kappa^6,\\quad a=\\kappa\\gamma_{\\mathrm{eff}}\\ell,\\quad\\ell=6.",
+      "note": "The square root covers 2 pi only. Formula and framing number retained without treating them as derived invariants."
+    },
+    {
+      "id": "sf_complement_ratio",
+      "pdf_page": 95,
+      "source_ranges": [
+        [
+          95,
+          34,
+          36
+        ],
+        [
+          95,
+          41,
+          44
+        ]
+      ],
+      "latex": "\\phi_n=\\det_\\zeta B_\\Theta/\\det_\\zeta B.",
+      "note": "The source ratio requires a specified knot/link exterior, coefficient representation and self-adjoint boundary problem."
+    }
+  ]
+}

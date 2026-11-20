@@ -1,0 +1,22 @@
+{
+  "schema": "spectral_foundation_mapping_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T23:45:56.9687816Z",
+  "total_files": 2,
+  "total_bytes": 127062,
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\spectral_foundation_mapping_input.json",
+      "bytes": 99778,
+      "sha256": "3d1fd4241bd0623feed30a134ec601a0c23c5e1e4f8c2138e3d1e2afa77e6ed1"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\spectral_foundation_mapping_links.json",
+      "bytes": 27284,
+      "sha256": "37a8c149eb142592465be56f6423ddbdbe76fd00595d20c807d40166103ddd85"
+    }
+  ],
+  "all_removed": true,
+  "new_branches": 0,
+  "new_worktrees": 0,
+  "scope": "Only two owned mapping scratch inputs removed; derived claims, graph and revision evidence retained."
+}

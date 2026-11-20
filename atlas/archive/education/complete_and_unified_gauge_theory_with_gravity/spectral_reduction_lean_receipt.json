@@ -1,0 +1,29 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugeSpectralReductionObstructions.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeSpectralReductionObstructions.no_surjective_nonnegative_pullback' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralReductionObstructions.lorentz_negative_direction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralReductionObstructions.no_lorentz_plane_quotient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralReductionObstructions.positive_eigenvector_not_plus_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralReductionObstructions.claimed_minmax_bound_insufficient' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralReductionObstructions.claimed_dimension_exceeds_two_at_every_positive_level' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralReductionObstructions.inverse_sqrt_determinant_exponent' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralReductionObstructions.inverse_sqrt_exponent_not_claimed_suppression' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "scope": "Exact pointwise quadratic-form signature obstruction, positive-eigenvector sign obstruction, counterexample to the printed eigenlevel inequality implication, all-positive-level threshold failure, and inverse-square-root exponent algebra. No manifold submersion, KAM, spectral branching, zeta asymptotic, knot theorem or physical mass map is formalized.",
+  "recorded_at": "2026-11-13T11:00:19.307148+00:00",
+  "source": "lean4/GaugeSpectralReductionObstructions.lean",
+  "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": [
+    "GaugeSpectralReductionObstructions.no_surjective_nonnegative_pullback",
+    "GaugeSpectralReductionObstructions.lorentz_negative_direction",
+    "GaugeSpectralReductionObstructions.no_lorentz_plane_quotient",
+    "GaugeSpectralReductionObstructions.positive_eigenvector_not_plus_zero",
+    "GaugeSpectralReductionObstructions.claimed_minmax_bound_insufficient",
+    "GaugeSpectralReductionObstructions.claimed_dimension_exceeds_two_at_every_positive_level",
+    "GaugeSpectralReductionObstructions.inverse_sqrt_determinant_exponent",
+    "GaugeSpectralReductionObstructions.inverse_sqrt_exponent_not_claimed_suppression"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge"
+}

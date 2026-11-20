@@ -1,0 +1,71 @@
+{
+  "scope": "Required local atlas checks and explicit source-contract/history checks for the owning Rust validator and its review adapter. No repository-wide acceptance or manuscript completeness claim.",
+  "complete": false,
+  "recorded_at": "2026-11-13T11:58:35.036381+00:00",
+  "inputs": {
+    "code/rust/src/wdp/wdp_rust_routes.rs": "35c702b6f6c7b60151c6f8529c13af882de46369c5d96c4f8b7476e8aef7f4b2",
+    "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml": "a9db8955df9fa4624700b651ee77cd9af290d94e24beff6e3aa7c8e6964d286b",
+    "code/rust/src/wdp/examples/validate_claim_dag.rs": "af81aa50b4ada54faa5ff1913dc181706e91e3890837cb139704d291aa11b63c",
+    "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml": "3af56ad84612bb4f2688d91576251d67aac0bd71a4bfa7f846a1a9a8db6d74c7",
+    "scripts/verify_qm_atlas_loc.py": "853f9db1e79790b6b0d2e19e2b48d0c27ee576c25f22220b8e6389885287f4d8",
+    "code/python/tests/test_qm_atlas_loc.py": "0b0bb0ad75079a0d46236747fa4ea3d48a88206de1820893bfef0250f4d69a4e",
+    "scripts/score_scope_contracts.py": "d5a51b4b59948b38cebfc756aeb4bf36a239144d1202a397c72cecdb6aa45609",
+    "scripts/contract_scores.py": "f8432c72178d1dc80cf78d5cfbfa3ce9b451244b32346f177c3a81dc118a7515",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/dag_limits_rust_test_receipt.json": "e466f7b6bd1ef7fa94bac710639bb53d102453850c82c52977f1f11b898825da",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "14f2ff2ecc1d1e15e23f72fb2b5d47a703c14c614d08450817fa8e2c7a75661f"
+  },
+  "checks": {
+    "atlas": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); sys.argv=['scripts/verify_qm_atlas_loc.py']; runpy.run_path(sys.argv[0],run_name='__main__')"
+      ],
+      "exit_code": 0,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\n"
+    },
+    "tests": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); sys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']; runpy.run_module('pytest',run_name='__main__')"
+      ],
+      "exit_code": 0,
+      "output": ".....                                                                    [100%]\n5 passed in 1.21s\nC:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    "source_contracts": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/score_scope_contracts.py'); sys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve() for x in ['code/rust/src/wdp/wdp_rust_routes.rs', 'code/rust/src/wdp/examples/validate_claim_dag.rs']],'Explicit source scope; no repository-wide acceptance claim'))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"audit\": null,\n  \"passed\": true,\n  \"summary\": {\n    \"sources\": 2,\n    \"valid_contracts_and_scores\": 2,\n    \"invalid_or_missing\": 0,\n    \"invalid_but_grandfathered\": 0,\n    \"blocking_errors\": 0,\n    \"by_language\": {\n      \"Rust\": 2\n    },\n    \"by_preliminary_profile\": {\n      \"Non-Numeric\": 2\n    },\n    \"completed_scores\": 0,\n    \"pinned_boilerplate\": 0,\n    \"incomplete_scores\": 2,\n    \"generated_governance_twins\": 0,\n    \"non_twin_sources\": 2\n  },\n  \"errors\": [],\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\n}\n"
+    },
+    "contract_history": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/contract_scores.py'); sys.exit(m['check'](set(['code/rust/src/wdp/wdp_rust_routes.rs', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'code/rust/src/wdp/wdp_rust_routes.contract.score.yaml', 'code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml'])))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"originals\": null,\n  \"combined_files\": 2,\n  \"all_passed\": true,\n  \"errors\": [],\n  \"scope\": \"changed files only; the rest of the tree was not read\"\n}\n"
+    }
+  }
+}

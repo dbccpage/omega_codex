@@ -1,0 +1,83 @@
+# Reusable intake template. Values must retain source evidence and correction history.
+# yaml-language-server: $schema=review_input.schema.json
+schema_version: 0.1.0
+kind: paper
+mode: template
+document_id: replace_with_stable_document_id
+source:
+  format: pdf
+  path: null
+  sha256: null
+  bytes: null
+  page_count: null
+  version_note: Pin the exact supplied bytes before extraction.
+metadata:
+  title:
+    source_value: null
+    value: null
+    state: unparsed
+    source_unit_ids: []
+    external_evidence: []
+    note: Populate from a pinned source; unknown is not an empty verified value.
+  subtitle:
+    source_value: null
+    value: null
+    state: unparsed
+    source_unit_ids: []
+    external_evidence: []
+    note: Populate from a pinned source; unknown is not an empty verified value.
+  doi:
+    source_value: null
+    value: null
+    state: unparsed
+    source_unit_ids: []
+    external_evidence: []
+    note: Populate from a pinned source; unknown is not an empty verified value.
+  venue:
+    source_value: null
+    value: null
+    state: unparsed
+    source_unit_ids: []
+    external_evidence: []
+    note: Populate from a pinned source; unknown is not an empty verified value.
+  publication_status:
+    source_value: null
+    value: null
+    state: unparsed
+    source_unit_ids: []
+    external_evidence: []
+    note: Populate from a pinned source; unknown is not an empty verified value.
+  authors:
+  - id: author_example
+    name:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    orcid:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    email:
+      source_value: null
+      value: null
+      state: unparsed
+      source_unit_ids: []
+      external_evidence: []
+      note: Populate from a pinned source; unknown is not an empty verified value.
+    affiliation_ids: []
+  affiliations: []
+  dates: []
+pages: []
+correction_requests: []
+lookup_log: []
+related_artifacts: []
+coverage:
+  every_pdf_page_represented: false
+  all_conversion_checks_complete: false
+  scope_note: Template only. Add one page record per original PDF page, including blank pages.

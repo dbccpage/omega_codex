@@ -1,0 +1,17 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T18:00:04.0077117Z",
+  "scope": "Only the temporary p.95 render created to disambiguate the Lemma 6 table reference was removed. The source PDF and durable review evidence are preserved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_reference_95.png",
+      "bytes": 448329,
+      "sha256": "1d40ddebf67b60cccabe815cc94a9bc12ec73c506264bb9e792c9884b53ee7af"
+    }
+  ],
+  "files_removed": 1,
+  "bytes_removed": 448329,
+  "created_worktrees": 0,
+  "created_branches": 0,
+  "full_goal_complete": false
+}
