@@ -1,0 +1,74 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26",
+  "source_base": "f49b3c3b96fa82ebb0adf905d8aa9ca1a0fdbc99",
+  "result": "Narrowed to Nat scaling of a coordinate sum and of a sum of squares, plus the numerals 7, 25, 49, 14, 100, and 50. The 2026-10-26 lake build of L1ReplicaScale exited 0. Printed axioms are empty or propext, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/L1ReplicaScale.lean type-checks against the sealed kernel. The recorded identities are c * a + c * b = c * (a + b) and (c * a) * (c * a) + (c * b) * (c * b) = (c * c) * (a * a + b * b), with the sample numerals above. A derivation that l1 appears from replica extensivity, and a reading that l2 is excluded, are not in the theorem statements. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "661389f08c336d7b2d59ebddae50a06a42fe0b284fe802c486de1af625e63d02",
+    "library": "L1ReplicaScale (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build L1ReplicaScale",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 11800,
+    "module_job_ms": 1500,
+    "results": [
+      {
+        "module": "L1ReplicaScale",
+        "dag_node": "L1-WDP-CH08-C01-REPLICA-L1",
+        "source": "lean4/L1ReplicaScale.lean",
+        "sha256": "1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82",
+        "sha256_after_build": "1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "scaleSum",
+          "scaleSquares",
+          "sampleSum",
+          "sampleSquares",
+          "sampleFive",
+          "sampleSumSquare",
+          "sampleSquaresNeSumSquare",
+          "sampleScaledSum",
+          "sampleScaledSquares",
+          "sampleLinearScale",
+          "sampleScaledNeLinear"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "scaleSum": [],
+          "scaleSquares": ["propext"],
+          "sampleSum": [],
+          "sampleSquares": [],
+          "sampleFive": [],
+          "sampleSumSquare": [],
+          "sampleSquaresNeSumSquare": [],
+          "sampleScaledSum": [],
+          "sampleScaledSquares": [],
+          "sampleLinearScale": [],
+          "sampleScaledNeLinear": []
+        },
+        "output": "info: L1ReplicaScale.lean:49:0: 'L1ReplicaScale.scaleSum' does not depend on any axioms\ninfo: L1ReplicaScale.lean:50:0: 'L1ReplicaScale.scaleSquares' depends on axioms: [propext]\ninfo: L1ReplicaScale.lean:51:0: 'L1ReplicaScale.sampleSum' does not depend on any axioms\ninfo: L1ReplicaScale.lean:52:0: 'L1ReplicaScale.sampleSquares' does not depend on any axioms\ninfo: L1ReplicaScale.lean:53:0: 'L1ReplicaScale.sampleFive' does not depend on any axioms\ninfo: L1ReplicaScale.lean:54:0: 'L1ReplicaScale.sampleSumSquare' does not depend on any axioms\ninfo: L1ReplicaScale.lean:55:0: 'L1ReplicaScale.sampleSquaresNeSumSquare' does not depend on any axioms\ninfo: L1ReplicaScale.lean:56:0: 'L1ReplicaScale.sampleScaledSum' does not depend on any axioms\ninfo: L1ReplicaScale.lean:57:0: 'L1ReplicaScale.sampleScaledSquares' does not depend on any axioms\ninfo: L1ReplicaScale.lean:58:0: 'L1ReplicaScale.sampleLinearScale' does not depend on any axioms\ninfo: L1ReplicaScale.lean:59:0: 'L1ReplicaScale.sampleScaledNeLinear' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

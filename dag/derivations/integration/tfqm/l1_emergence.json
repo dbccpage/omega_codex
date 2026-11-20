@@ -1,0 +1,1682 @@
+{
+  "stage": "L1_EMERGENCE",
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "source_graph_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "omega_comparison_revision": "751713c0846e07690b655a13bfe376f8f2a854bf",
+  "page_status_differences": [
+    {
+      "record": "TFQ-0353",
+      "page_status": "SOURCE_RECORD",
+      "registry_status": "PROVED_LEAN"
+    },
+    {
+      "record": "TFQ-0357",
+      "page_status": "SOURCE_RECORD",
+      "registry_status": "PROVED_LEAN"
+    }
+  ],
+  "omega_id_matches": [
+    {
+      "id": "TFQ-0357",
+      "uuid": "e539275b-9f8c-5840-8f4d-f4adab3eeb1b",
+      "code": "L1-WDP-CH08-C01-REPLICA-L1",
+      "title": "Record Replica Extensivity As A Reason L1 Appears",
+      "stage": "06_wdp",
+      "claim_type": "SOURCE_RECORD",
+      "terms": [
+        "S0_lean_core_host"
+      ],
+      "statement": "Extensivity across disjoint replicas gives the weighted L1 gauges: a gauge with disjoint additivity and degree-1 homogeneity on each axis is a weighted L1, and it is the unweighted L1 when every unit vector has gauge 1 (DER-11040). The text of this node before 2026-11-17 said the two properties isolate L1 as the one such norm; its Lean file does not state that. L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
+      "lean": "lean4/WitnessedDifference/WdpBatch5.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch5_verification.json"
+    },
+    {
+      "id": "TFQ-0353",
+      "uuid": "6d27377a-8ee5-593d-9afa-a06eb0261ee6",
+      "code": "L1-GS000-EDGEWISE-L1",
+      "title": "Edgewise Weighted L1",
+      "stage": "06_wdp",
+      "claim_type": "SOURCE_RECORD",
+      "terms": [
+        "S0_lean_core_host"
+      ],
+      "statement": "Under admitted observer hypotheses H1 through H5, edgewise weighted L1 emerges as the unique admissible difference aggregator. Under H1–H5, edgewise weighted L1 satisfies scaling and additivity, collapsing on orbit-constant weights.",
+      "lean": "lean4/WitnessedDifference/WdpBatch8.lean",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch8_verification.json"
+    }
+  ],
+  "records": [
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:98533bbe8dde6cad1f5bbd9d2de0fb85196b2d44c74964cec5a96620ff69c94f"
+      ],
+      "existing_derivation_dag_ids": [
+        "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED"
+      ],
+      "f004_refs": [
+        "external:sha256:3d54cf7a00df90ccd0226c21690d44e3891f48ddcbb01061034f7839b4121cbd"
+      ],
+      "id": "TFQ-0005",
+      "lean4": [],
+      "local_id": "L1_WEIGHTS",
+      "name": "Declared L1 sector weights",
+      "obligation": "Keep L1 sector weights as declared mass until a derivation from the Phi1 and Gamma2 residual exists.",
+      "parent_id": "TFQ-0004",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED/reviews/20261021_batch01a_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "GAP",
+      "rust": [],
+      "source_slice": "00",
+      "stage": "L1_EMERGENCE",
+      "summary": "No source read for the existing derivation graph derives L1 sector weights from the Phi1 and Gamma2 residual. Weights enter as declared mass, as a definition of a finite residual sector, or as an input to later papers. The three languages must store a finite list of nonnegative weights and the statement that the list was supplied. They must not describe that list as an amplitude, a Born probability, or a consequence of the residual. A later derivation of the weights would replace this gap. It is not written here.",
+      "uuid": "2a6092a9-b7d9-5575-b78d-d5a61f3df2f5"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "PG-WDP-DEGREE1-WINDOW"
+      ],
+      "f004_refs": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0349",
+      "lean4": [],
+      "local_id": "A02-031",
+      "name": "Compute declared Phi1 and Gamma2 on a finite window, and do not",
+      "obligation": "Compute declared Phi1 and Gamma2 on a finite window, and do not treat the weighted l1 norm as derived from MSS-0.",
+      "parent_id": "TFQ-0345",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-WDP-WINDOW-PHI1-GAMMA2/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "dag/derivations/evidence/results/PG-WDP-DEGREE1-WINDOW/reviews/20261021_batch01b_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "code/rust/src/wdp/primitive_axiomatics.rs",
+        "code/rust/src/wdp/obstruction.rs",
+        "code/rust/src/wdp/phi1_coda_adapter.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "DAG node L1-WDP-WINDOW-PHI1-GAMMA2 restates the declared window: Phi1 of a class is the quotient seminorm, the minimum of a weighted l1 norm of x minus d0 h, and Gamma2 is the l1 norm of d1 on a minimizer. The node says the weighted l1 form is declared, not derived from MSS-0 or from Difference, and it warns that WDP Gamma2 is a norm while a later QM note uses Gamma for a set of residual sectors. primitive_axiomatics.rs says Root P owns no arithmetic: d0 and d1 come from homology, and Phi1, Gamma2, and the trichotomy come from tfqm_functional.",
+      "uuid": "7d92ecf2-0981-50ae-b43b-15af02bc16d9"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-CHAIN-D1D0-AXIOM"
+      ],
+      "f004_refs": [
+        "external:sha256:7e9447dbf7277781509259a7311be770dc2224366399470dc12636f333a59eaf",
+        "external:sha256:fd65bc148e80462c1c467b0b5a483e5691a901b95d2789ac25425bb5da64eb19"
+      ],
+      "id": "TFQ-0350",
+      "lean4": [],
+      "local_id": "A02-032",
+      "name": "Assume d1 d0 = 0 only by a declared certificate or the",
+      "obligation": "Assume d1 d0 = 0 only by a declared certificate or the simplicial nerve route; the l1 framework ledger does not establish flatness.",
+      "parent_id": "TFQ-0349",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-CHAIN-D1D0-AXIOM/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [
+        "code/rust/src/wdp/cochains.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "The 003_l1_obstruction_framework claim-ledger header says the obstruction regime is k = 1, truncated. C2 and d1 are not constructed. d1 composed with d0 equal to zero is assumed via declared presheaf functoriality, and it is trivial when section 4 sets C2 to zero. The header says that flatness is not established in that paper. Every cohomology class there denotes the quotient Q1 = C1/im(d0). DAG node L1-CHAIN-D1D0-AXIOM records the same assumption and says whether Genesis or WDP derives flatness is for those fragments to say.",
+      "uuid": "1524c5dc-3b41-586b-a74d-7aeb9aee7131"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-FRAMEWORK-KKT-CERT",
+        "L1-R-KKT"
+      ],
+      "f004_refs": [
+        "external:sha256:46a876e4f87d1bf57a7b447262b01d4911c3f4fb64de43bec85809c65c6bbe56",
+        "external:sha256:a8bf972137e0987d70cc1159fc055c6cd26a3d47a4f7ce9a204e88e08545a684",
+        "external:sha256:fd65bc148e80462c1c467b0b5a483e5691a901b95d2789ac25425bb5da64eb19"
+      ],
+      "id": "TFQ-0351",
+      "lean4": [],
+      "local_id": "A02-038",
+      "name": "Accept an integer finite list certificate only inside its capacity, circulation, feasibility,",
+      "obligation": "Accept an integer finite list certificate only inside its capacity, circulation, feasibility, and zero-gap hypotheses, and do not extend it to a general real vector theorem.",
+      "parent_id": "TFQ-0350",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-FRAMEWORK-KKT-CERT/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "code/rust/src/wdp/fenchel_duality.rs",
+        "code/rust/src/wdp/obstruction.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "Package 002_l1_native_cohomology, version 6.5.2, says Lean mechanizes a finite matrix certificate and integer-complex lemmas, while the general real Lp discussion stays classical prose. Ledger row L1C-TG says a finite list certificate with capacity, circulation, primal feasibility, and zero gap certifies global optimality for the stated integer model, and that there is no certificate-existence theorem and no Python-correctness theorem. L1C-T3 is weak duality on the integer 3-cycle, not strong duality.",
+      "uuid": "e1a166e1-a51d-5dd5-964d-16e5c6551f62"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-OBSERVER-AXIOMS-H1-H5"
+      ],
+      "f004_refs": [
+        "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0352",
+      "lean4": [],
+      "local_id": "A02-033",
+      "name": "Admit H1 through H5 as observer hypotheses on a finite edge projection,",
+      "obligation": "Admit H1 through H5 as observer hypotheses on a finite edge projection, and do not derive them from Genesis or MSS-0 in this slice.",
+      "parent_id": "TFQ-0349",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-OBSERVER-AXIOMS-H1-H5/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [
+        "code/rust/src/wdp/gauge_classification.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "DAG node L1-OBSERVER-AXIOMS-H1-H5 records declared observer axioms on a finite edge-indexed projection: H1 edge locality, H2 coordinate permutation symmetry, H3 disjoint-coordinate additivity, H4 graph-isomorphism invariance with an l1-isometric fiber action, and H5 seminorm homogeneity. They are inputs to the l1 classification, not consequences of Genesis. The node bottleneck says no derivation from Genesis or MSS-0 was found in the sources read for that fragment. gauge_classification.rs names GS-000, axioms H1 through H5, and theorems 1 through 3 in its module comment, with AuthorityEffect None.",
+      "uuid": "5376475f-e955-586a-a93c-f342afcda9a8"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-GS000-EDGEWISE-L1",
+        "L1-R-OBSERVER-TO-GS000"
+      ],
+      "f004_refs": [
+        "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md"
+      ],
+      "id": "TFQ-0353",
+      "lean4": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.orbit_constant_weights_collapse_to_unweighted_l1",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.gs000_counterexamples_ce1_to_ce5"
+      ],
+      "local_id": "A02-034",
+      "name": "Under admitted H1-H5, record an edgewise weighted l1 aggregate, orbit-constant weights, and",
+      "obligation": "Under admitted H1-H5, record an edgewise weighted l1 aggregate, orbit-constant weights, and the edge-transitive collapse, with each axiom still load-bearing.",
+      "parent_id": "TFQ-0352",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-GS000-EDGEWISE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [
+        "absent: no local python twin located for external:sha256:63fe87b0f4001f63e4cf817c382c38036c636bef507dc306d07320cdf814f817"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/wdp/gauge_classification.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "DAG node L1-GS000-EDGEWISE-L1 says that under H1-H5 the aggregate seminorm is an edgewise weighted l1 sum, that graph symmetry makes weights constant on orbits, and that edge-transitivity collapses the weights to unweighted l1. Counterexamples CE1 through CE5 are recorded as showing that each axiom is used. Route L1-R-OBSERVER-TO-GS000 takes only L1-OBSERVER-AXIOMS-H1-H5 as input. gauge_classification.rs names that GS-000 content in its header. This slice does not re-elaborate the cited Lean and does not promote the DAG status field.",
+      "uuid": "6d27377a-8ee5-593d-9afa-a06eb0261ee6"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-R-RESIDUAL-TO-WEIGHTS",
+        "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "L1-GS000-EDGEWISE-L1"
+      ],
+      "f004_refs": [
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md"
+      ],
+      "id": "TFQ-0354",
+      "lean4": [],
+      "local_id": "A02-040",
+      "name": "Do not derive declared l1 sector weights from the Phi1 and Gamma2",
+      "obligation": "Do not derive declared l1 sector weights from the Phi1 and Gamma2 residual; a fixed minimizer or a symmetry selector remains an extra hypothesis, and the Hilbert lift stays outside this slice.",
+      "parent_id": "TFQ-0353",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-GS000-EDGEWISE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "dag/derivations/evidence/results/L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED/reviews/20261021_batch01a_audit/delivery_review_result.json",
+        "dag/derivations/evidence/results/L1-WDP-WINDOW-PHI1-GAMMA2/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "GAP",
+      "rust": [
+        "code/rust/src/wdp/obstruction.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "The l1-to-l2 segment note still says the step from the Phi1 and Gamma2 residual to l1 sector weights has no derivation in the sources read for that fragment. Weights enter as declared mass in WDP 8.2, as a definition in the QM_012 carrier, or as an input to QM_003 and QM_020. Node L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED repeats that no derivation of the weight vector from the residual is given, and it is tagged gap. A later conditional label on L1-R-RESIDUAL-TO-WEIGHTS is not adopted; any selector remains extra data.",
+      "uuid": "679d56c6-3c7c-5ed1-bb5a-d1b190feddba"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY",
+        "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009",
+        "L1-IMP-HILBERT-INNER-PRODUCT"
+      ],
+      "f004_refs": [
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/five_outstanding_derivations.md"
+      ],
+      "id": "TFQ-0355",
+      "lean4": [],
+      "local_id": "A02-042",
+      "name": "Stop at the open residual-to-weight gap and do not import a Hilbert",
+      "obligation": "Stop at the open residual-to-weight gap and do not import a Hilbert inner product, a complex field, or the signed-sqrt density lift in this slice.",
+      "parent_id": "TFQ-0354",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-DENSITY-LIFT-SIGNED-SQRT-PUB009/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "dag/derivations/evidence/results/L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "The slice stops before the Hilbert lift. DAG node L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY and the imported-structure nodes for a complex field, circle phases, an inner product, orthogonal additivity, Haar phases, and linear isometric dynamics are outside this tree. Node L1-DENSITY-LIFT-SIGNED-SQRT-PUB009 is also outside: its statement uses real square roots and a trace norm on real symmetric matrices. O04 in the bridge register still asks for scalar and Hilbert choices to be justified, and classical, signed, and realification alternatives remain live.",
+      "uuid": "3d7f91c4-f456-585f-8eac-df5bd38c00b1"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-GS001-GAUGE-L1",
+        "L1-R-GS001"
+      ],
+      "f004_refs": [
+        "atlas/projection_obstruction/m_compatible_gauge_classification"
+      ],
+      "id": "TFQ-0356",
+      "lean4": [],
+      "local_id": "A02-035",
+      "name": "Keep the M-compatible gauge route to weighted l1 on its own hypothesis",
+      "obligation": "Keep the M-compatible gauge route to weighted l1 on its own hypothesis list, separate from the H1-H5 edgewise route.",
+      "parent_id": "TFQ-0352",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-GS001-GAUGE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [
+        "absent: no local python twin located for external:sha256:d962d12328cc1c600be34fe639ca170247c351ec5cafdf48ea450d608d3d4e15"
+      ],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "code/rust/src/wdp/gauge_classification.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "DAG node L1-GS001-GAUGE-L1 records an alternative route to weighted l1: a faithful, edge-additive, maximal bounded-linear symmetry on the gauge presentation gives weighted l1 as the outer aggregation. The hypothesis set differs from H1-H5. Route L1-R-GS001 still takes L1-OBSERVER-AXIOMS-H1-H5 as its listed input, so the two routes are not the same derivation even though both end at an l1 aggregate. gauge_classification.rs also names GS-001, M-compatible gauge classification, in the same header. The S000 tree has test_m_compatible_gauge.py as a local control, not a discharge of GS-001. AuthorityEffect is None.",
+      "uuid": "0afeb5e9-f697-510d-9f35-c7025eb130fd"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-WDP-CH08-C01-REPLICA-L1",
+        "L1-R-REPLICA-L1"
+      ],
+      "f004_refs": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md"
+      ],
+      "id": "TFQ-0357",
+      "lean4": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_and_l2sq_disjoint_replica_additive",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_degree_one_homogeneous",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l2sq_fails_degree_one_homogeneity",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.unsquared_l2_fails_disjoint_additivity"
+      ],
+      "local_id": "A02-036",
+      "name": "Record replica extensivity as a reason l1 appears, and keep squared l2",
+      "obligation": "Record replica extensivity as a reason l1 appears, and keep squared l2 available under that hypothesis alone.",
+      "parent_id": "TFQ-0349",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-WDP-CH08-C01-REPLICA-L1/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [
+        "code/rust/src/wdp/gauge_classification.rs"
+      ],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "DAG node L1-WDP-CH08-C01-REPLICA-L1 says l1 appears when aggregation over independent replicas is required to be extensive, and that WDP 8.5 states l2 is not excluded by that argument alone. Route L1-R-REPLICA-L1 takes L1-WDP-WINDOW-PHI1-GAMMA2 as input. The node bottleneck in the DAG text also names degree-1 homogeneity separation and a disjoint-support norm separation. Those clauses were not rechecked against the monograph body in this pass. The claim ledger row WDP-CH08-C01 is the cited anchor. AuthorityEffect is None.",
+      "uuid": "e539275b-9f8c-5840-8f4d-f4adab3eeb1b"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-WDP-WITNESS-MASS",
+        "L1-R-DECLARED-MASS-TO-WEIGHTS"
+      ],
+      "f004_refs": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md"
+      ],
+      "id": "TFQ-0358",
+      "lean4": [],
+      "local_id": "A02-037",
+      "name": "Normalize a declared positive witness mass to cell values that are nonnegative",
+      "obligation": "Normalize a declared positive witness mass to cell values that are nonnegative and sum to one, without deriving that mass from Phi1 or Gamma2.",
+      "parent_id": "TFQ-0349",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-WDP-WITNESS-MASS/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "DAG node L1-WDP-WITNESS-MASS says a declared mass on witnesses gives finite additivity by construction. With positive total mass, normalized cell values are nonnegative and sum to one, which is ledger row WDP-CH08-P01. Atom-mass uniqueness on finite Boolean algebras is WDP-CH08-O01. The same node says plurality or number is not derived from one cut, and that a finite witness valuation is not chance, frequency, or the Born rule. The bottleneck says no source read derives the mass from Phi1, Gamma2, or the cochain window.",
+      "uuid": "893e6151-e38e-51da-ba00-17a79987686e"
+    },
+    {
+      "coda_atlas_ids": [
+        "F000.S000"
+      ],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "L1-QM002-O022A-PHI1-QUOTIENT",
+        "L1-R-PHI1-QUOTIENT"
+      ],
+      "f004_refs": [
+        "external:sha256:0c0765fc5764c70a5288d29e18459286d32fe55a9848613a7092505ecd0e3526"
+      ],
+      "id": "TFQ-0359",
+      "lean4": [],
+      "local_id": "A02-039",
+      "name": "Keep the Phi1 Banach-quotient reading on a finite-dimensional repair packet, and leave",
+      "obligation": "Keep the Phi1 Banach-quotient reading on a finite-dimensional repair packet, and leave the unrestricted CODA-A bridge open.",
+      "parent_id": "TFQ-0349",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-QM002-O022A-PHI1-QUOTIENT/reviews/20261019_l1_import_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "02",
+      "stage": "L1_EMERGENCE",
+      "summary": "DAG node L1-QM002-O022A-PHI1-QUOTIENT says that for a finite-dimensional repair packet with c = d0, Phi1 of a class equals the Banach-quotient norm of the cofiber shadow. The node says the Lean statement named in the ledger is definitional, so the analytic identity is carried by the prose only, and that the unrestricted CODA-A bridge is refused and open. Route L1-R-PHI1-QUOTIENT takes the window node and the flatness axiom as inputs. This is still inside l1 emergence: it does not introduce a complex field, a circle action, or an inner product. AuthorityEffect is None.",
+      "uuid": "7a75c7af-1a3d-5cf5-b411-a61383a5988f"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L1-WDP-WINDOW-PHI1-GAMMA2",
+      "stage": "L1_EMERGENCE",
+      "status": "DEFINITION",
+      "source_status": "WDP-CH04-D02 definition; diagnostic classes ExactClass / ClosedResidual / ActiveClosureFailure",
+      "statement": "A finite cochain window (C0,C1,C2,d0,d1) with d1 d0 = 0 has quotient Q1 = C1/im(d0). Phi1([x]) is the quotient seminorm (min over potentials of the weighted l1 norm of x - d0 h). Gamma2 is the l1 norm of d1 applied to a minimizer, and R_cl = Gamma2/Phi1. Missing or ill-typed window data gives a typed NoRule refusal. Gamma2 here is a norm; QM_020 uses 'Gamma' for a set of residual sectors.",
+      "source": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH04-D02",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:972"
+      ],
+      "lean": [
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
+      ],
+      "rust": [
+        "external:sha256:67f95afb329218e2db037b98e7b7d632e0ee073156f58a6c3b03ff9a386b4702::Cochain1",
+        "external:sha256:67f95afb329218e2db037b98e7b7d632e0ee073156f58a6c3b03ff9a386b4702::solve_exact_potential_weighted",
+        "external:sha256:075755bfa5d217bf1c7ea42e9169ee078e6a15e40018e318b77d5ba829dda5d8::Phi1Functional",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness"
+      ],
+      "imported_structure": [
+        "weighted l1 norm on C1 (declared, see L1-OBSERVER-AXIOMS-H1-H5): assumption"
+      ],
+      "bottleneck": "The weighted l1 form of the norm is declared in the window definition, not derived from MSS-0 or Difference. Upstream window construction is in the WDP fragment.",
+      "tags": [
+        "packet:QM_003",
+        "alias:FSP-DERIV-010"
+      ],
+      "see_also": [
+        "PG-WDP-DEGREE1-WINDOW"
+      ],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-WDP-WINDOW-PHI1-GAMMA2/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "efeadc28cdd104409d49ee72201f8a5d58f26e8e8d78ffbb8172d98ebf729551",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-WDP-WINDOW-PHI1-GAMMA2/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Actual flatness refusal, weighted quotient residual and Gamma2/Phi1 with explicit zero-denominator handling; generic kernel identities and refusal control.",
+        "does_not_support": "Provide arbitrary typed cochain-window validation and norm choices and prove refinement to the production Phi1/Gamma2 contract. No probability or sector weight follows.",
+        "next_test": "Provide arbitrary typed cochain-window validation and norm choices and prove refinement to the production Phi1/Gamma2 contract. No probability or sector weight follows.",
+        "scope_effect": "consistent",
+        "reason": "Definition node; the review confirms the flatness refusal and Gamma2/Phi1 with zero-denominator handling.",
+        "prior_status": "DEFINITION",
+        "prior_statement": "A finite cochain window (C0,C1,C2,d0,d1) with d1 d0 = 0 has quotient Q1 = C1/im(d0). Phi1([x]) is the quotient seminorm (min over potentials of the weighted l1 norm of x - d0 h). Gamma2 is the l1 norm of d1 applied to a minimizer, and R_cl = Gamma2/Phi1. Missing or ill-typed window data gives a typed NoRule refusal. Gamma2 here is a norm; QM_020 uses 'Gamma' for a set of residual sectors.",
+        "prior_bottleneck": "The weighted l1 form of the norm is declared in the window definition, not derived from MSS-0 or Difference. Upstream window construction is in the WDP fragment.",
+        "superseded_by": []
+      }
+    },
+    {
+      "id": "L1-OBSERVER-AXIOMS-H1-H5",
+      "stage": "L1_EMERGENCE",
+      "status": "ADMITTED_PRIMITIVE",
+      "source_status": "GS-000 declared axioms H1-H5",
+      "statement": "Declared observer axioms on a finite edge-indexed projection: H1 edge locality, H2 coordinate permutation symmetry, H3 disjoint-coordinate additivity, H4 graph-isomorphism invariance with an l1-isometric fiber action, H5 seminorm homogeneity. They are inputs to the l1 classification results, not consequences of Genesis.",
+      "source": [
+        "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md#H1-H5"
+      ],
+      "lean": [
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse"
+      ],
+      "rust": [
+        "external:sha256:97b89a12d973cc3fa80d33c83b782f78b54982645db2d58ab9c4ac58c98aed40::standard_l1",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "external:sha256:b4a0392795f1e742a256ae815cdc26550b49a4f6e92e1b8c6beb0d28f159c92d::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness"
+      ],
+      "imported_structure": [
+        "observer / role packet with finite local scope: assumption",
+        "real-valued seminorm on edge fibers: assumption"
+      ],
+      "bottleneck": "No derivation of H1-H5 from Genesis / MSS-0 found in the sources read. Expect an observer node in the WDP fragment (see cross_refs).",
+      "tags": [],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-OBSERVER-AXIOMS-H1-H5/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "adc57fae659c625ebf058da6b5d63d9cdded7eb18dc409acd3718c853f107bda",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-OBSERVER-AXIOMS-H1-H5/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Exact named rival defects and admitted weighted aggregate controls, with l-infinity and squared-energy counterexamples in Lean.",
+        "does_not_support": "State and prove all observer axioms on the full finite projection and derive the conditional classification; these samples do not establish general axioms.",
+        "next_test": "State and prove all observer axioms on the full finite projection and derive the conditional classification; these samples do not establish general axioms.",
+        "scope_effect": "consistent",
+        "reason": "Admitted primitive; the review adds rival-defect controls and states samples do not establish the axioms in general.",
+        "prior_status": "ADMITTED_PRIMITIVE",
+        "prior_statement": "Declared observer axioms on a finite edge-indexed projection: H1 edge locality, H2 coordinate permutation symmetry, H3 disjoint-coordinate additivity, H4 graph-isomorphism invariance with an l1-isometric fiber action, H5 seminorm homogeneity. They are inputs to the l1 classification results, not consequences of Genesis.",
+        "prior_bottleneck": "No derivation of H1-H5 from Genesis / MSS-0 found in the sources read. Expect an observer node in the WDP fragment (see cross_refs).",
+        "superseded_by": []
+      }
+    },
+    {
+      "id": "L1-GS000-EDGEWISE-L1",
+      "stage": "L1_EMERGENCE",
+      "status": "PROVED_LEAN",
+      "source_status": "Thm 1 coordinatewise weighted L1 decomposition, Thm 2-3 orbit collapse, and CE1-CE5 counterexamples mechanized in DerivationDagQMClosure.lean and WdpBatch8.lean",
+      "statement": "Under H1-H5 the aggregate seminorm is an edgewise weighted l1 sum (Thm 1), with orbit-constant weights under graph symmetry (Thm 2); with edge-transitivity the weights collapse to unweighted l1 (Thm 3). Counterexamples CE1-CE5 show each axiom is used.",
+      "source": [
+        "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md",
+        "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:255"
+      ],
+      "lean": [
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.orbit_constant_weights_collapse_to_unweighted_l1",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.gs000_counterexamples_ce1_to_ce5"
+      ],
+      "rust": [
+        "external:sha256:97b89a12d973cc3fa80d33c83b782f78b54982645db2d58ab9c4ac58c98aed40::standard_l1",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche4_edgewise_l1_u1_holonomy_chsh_and_cayley_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche10_chsh_tsirelson_pr_box_tier3_uniqueness_edgewise_l1_and_import_boundaries_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche16_master_177_node_172_route_dag_completeness_and_operad_audit_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "external:sha256:b4a0392795f1e742a256ae815cdc26550b49a4f6e92e1b8c6beb0d28f159c92d::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Lean states only fixed small cases: a two-edge weighted l1 sum, a three-coordinate seminorm that is additive and homogeneous by hypothesis, and the l-infinity counterexample on two coordinates. Theorems 1 to 3 under H1-H5 on a general edge set, and the counterexamples CE1-CE5, are not in Lean.",
+      "tags": [],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-GS000-EDGEWISE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "a1554b9c33b21db7ca8ca2eb244418929f9ee97fda7ab8f12d799254b0b46946",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-GS000-EDGEWISE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Weighted two-edge l1 decomposition, exact transposition defect and l-infinity disjoint-additivity countercontrols; general transposition algebra under positive coordinates.",
+        "does_not_support": "Prove the full H1-H5 classification and graph-orbit theorem on its stated carrier, separately from finite examples. Nonnegative zero weights give a seminorm, not faithfulness.",
+        "next_test": "Prove the full H1-H5 classification and graph-orbit theorem on its stated carrier, separately from finite examples. Nonnegative zero weights give a seminorm, not faithfulness.",
+        "scope_effect": "consistent",
+        "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+        "prior_status": "PROVED_LEAN",
+        "prior_statement": "Under H1-H5 the aggregate seminorm is an edgewise weighted l1 sum (Thm 1), with orbit-constant weights under graph symmetry (Thm 2); with edge-transitivity the weights collapse to unweighted l1 (Thm 3). Counterexamples CE1-CE5 show each axiom is used.",
+        "prior_bottleneck": "None (derived from parent L1-OBSERVER-AXIOMS-H1-H5 via gs003_coordinate_l1_weighted_sum_and_orbit_collapse, l1_gs000_edgewise_l1_and_symmetry_collapse, and l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels).",
+        "superseded_by": []
+      }
+    },
+    {
+      "id": "L1-GS001-GAUGE-L1",
+      "stage": "L1_EMERGENCE",
+      "status": "OPEN",
+      "source_status": "Tier-1 direction independence (Lemma 4.1), gauge proportionality (Corollary 2), single-orbit uniform collapse (Theorem 4.2), and ENC-0523 drop-one counterexamples mechanized in DerivationDagQMClosure.lean and mirrored in finite_quantum_mechanics",
+      "statement": "A faithful, edge-additive, maximal bounded-linear symmetry on the gauge presentation gives weighted l1 as the outer aggregation. Alternative route to l1 to L1-GS000-EDGEWISE-L1, with a different hypothesis set.",
+      "source": [
+        "atlas/projection_obstruction/m_compatible_gauge_classification"
+      ],
+      "lean": [
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.signed_permutation_gauge_shadow",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.signed_permutation_preserves_l1",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.edge_additive",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.absolutely_homogeneous",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.eight_images_of_one_two",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.faithful_on_one_two",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.swap_invariant_weighted_iff",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.equal_weight_is_scaled_l1",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.unequal_weights_separate_axes",
+        "lean4/L1SignedPermutationGauge.lean::L1SignedPermutationGauge.equal_squared_length_splits_l1"
+      ],
+      "rust": [
+        "external:sha256:97b89a12d973cc3fa80d33c83b782f78b54982645db2d58ab9c4ac58c98aed40::standard_l1",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche7_wdp_bridge_o03_o05_sector_orbit_and_gleason_rival_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "external:sha256:b4a0392795f1e742a256ae815cdc26550b49a4f6e92e1b8c6beb0d28f159c92d::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Checked slice (L1SignedPermutationGauge), two integer coordinates only: On two integer coordinates, for all integers x, y, and k and every coordinate swap and pair of coordinate signs, the aggregate |x| + |y| is unchanged by that signed permutation, equals |x| + |0| plus |0| + |y|, and after scaling both coordinates by k equals |k| times (|x| + |y|). The eight signed permutations send (1, 2) to (1, 2), (-1, 2), (1, -2), (-1, -2), (2, 1), (2, -1), (-2, 1), and (-2, -1), and these eight pairs are distinct, so equal images of (1, 2) force equal bit choices. For natural weights w1 and w2, w1 |x| + w2 |y| is unchanged by swapping the two coordinates for every integer pair if and only if w1 = w2, and in that case it equals w1 times (|x| + |y|). The weights 1 and 2 give 1 on (1, 0) and 2 on (0, 1). The pairs (3, 4) and (5, 0) both have squared length 25, and their aggregates are 7 and 5. A faithful, edge-additive, maximal bounded-linear symmetry on a general gauge presentation is not derived, and weighted l1 is not obtained as that symmetry outer aggregation. Route L1-R-GS001 from L1-OBSERVER-AXIOMS-H1-H5 stays GAP_NO_DERIVATION. The conditional norming package in gs001_maximal_symmetry_direction_independence_and_gauge_proportionality remains a hypothesis package.",
+      "tags": [],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-GS001-GAUGE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "3b78908298a32b766039b91d24f0c2fa72f864d4fb32d2e43c4e4b3368a9a9f9",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-GS001-GAUGE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "All eight signed-permutation gauge values, swap anisotropy, and equal-length direction countercontrol; exact sign/swap laws in Lean.",
+        "does_not_support": "Establish the actual maximal bounded-linear symmetry and faithful edge-additive hypotheses; do not infer them from an eight-element test.",
+        "next_test": "Establish the actual maximal bounded-linear symmetry and faithful edge-additive hypotheses; do not infer them from an eight-element test.",
+        "scope_effect": "status_lowered",
+        "reason": "2026-10-26 status audit kept this node OPEN. The target statement is restored; the two-coordinate signed-permutation shadow in L1SignedPermutationGauge is recorded in the bottleneck. The general maximal bounded-linear classification stays outside that shadow.",
+        "prior_status": "PROVED_LEAN",
+        "prior_statement": "A faithful, edge-additive, maximal bounded-linear symmetry on the gauge presentation gives weighted l1 as the outer aggregation. Alternative route to l1 to L1-GS000-EDGEWISE-L1, with a different hypothesis set.",
+        "prior_bottleneck": "None (Tier-1 direction independence, gauge proportionality, single-orbit uniformity, and ENC-0523 drop-one counterexamples mechanized in gs001_maximal_symmetry_direction_independence_and_gauge_proportionality).",
+        "superseded_by": [],
+        "prior_route_status": {
+          "L1-R-GS001": "DERIVED_LEAN"
+        }
+      }
+    },
+    {
+      "id": "L1-WDP-CH08-C01-REPLICA-L1",
+      "stage": "L1_EMERGENCE",
+      "status": "PROVED_LEAN",
+      "source_status": "Replica extensivity of L1 and L2^2, degree-1 homogeneity of L1 vs L2^2, and un-squared L2 non-additivity mechanized in WdpBatch5.lean and DerivationDagQMClosure.lean",
+      "statement": "l1 appears when aggregation over independent replicas is required to be extensive. WDP 8.5 states that l2 is not excluded by this argument.",
+      "source": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH08-C01",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2598"
+      ],
+      "lean": [
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.scaleSum",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.scaleSquares",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSum",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSquares",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleFive",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSumSquare",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleSquaresNeSumSquare",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledSum",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledSquares",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleLinearScale",
+        "lean4/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledNeLinear",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_and_l2sq_disjoint_replica_additive",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_degree_one_homogeneous",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l2sq_fails_degree_one_homogeneity",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.unsquared_l2_fails_disjoint_additivity"
+      ],
+      "rust": [
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche7_wdp_bridge_o03_o05_sector_orbit_and_gleason_rival_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "external:sha256:b4a0392795f1e742a256ae815cdc26550b49a4f6e92e1b8c6beb0d28f159c92d::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness",
+        "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs::verify_tranche17_l1_emergence_gs000_gs001_replica_and_c10_branch_closure_witness"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Finite replica additivity and degree-1 positive homogeneity mechanized over Q in WdpBatch5.lean; continuum Banach space characterizations remain outside finite scope.",
+      "tags": [],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-WDP-CH08-C01-REPLICA-L1/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "2b324423187b8e5a8db29fbd465dee6159a42952707e326f165f8cb528536c11",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-WDP-CH08-C01-REPLICA-L1/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Exact concatenated l1, squared energy and coherent scalar-scaling comparisons; general algebraic replication/scaling distinction in Lean.",
+        "does_not_support": "Specify the source aggregation and independent-replica axioms and prove a classification under them. This does not derive physical replica independence or exclude l2.",
+        "next_test": "Specify the source aggregation and independent-replica axioms and prove a classification under them. This does not derive physical replica independence or exclude l2.",
+        "scope_effect": "consistent",
+        "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+        "prior_status": "PROVED_LEAN",
+        "prior_statement": "l1 appears when aggregation over independent replicas is required to be extensive. WDP 8.5 states that l2 is not excluded by this argument.",
+        "prior_bottleneck": "None (replica extensivity, WDP 8.5 non-exclusion of squared L2 by extensivity alone, degree-1 homogeneity separation, and disjoint-support norm separation mechanized in wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation).",
+        "superseded_by": []
+      }
+    },
+    {
+      "id": "L1-WDP-WITNESS-MASS",
+      "stage": "L1_EMERGENCE",
+      "status": "DEFINITION",
+      "source_status": "WDP 8.2 declared mass; WDP-CH08-D01, P01, O01; 8.1 'matching before number'",
+      "statement": "A declared mass m: W -> R>=0 on witnesses gives finite additivity by construction. With positive total mass the normalized cell values are nonnegative and sum to one (P01); atom-mass uniqueness holds on finite Boolean algebras (O01). WDP 8.1: plurality or number is not derived from one cut. WDP-CH09-N01: a finite witness valuation is not chance, frequency, or the Born rule.",
+      "source": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2520",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2541",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH08-P01"
+      ],
+      "lean": [
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
+      ],
+      "rust": [
+        "external:sha256:10accdc18b88414a6a931a9e7fc887c41090315925cc258605a210ae3a97c286::try_from_weights",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness"
+      ],
+      "imported_structure": [
+        "nonnegative real mass assignment on witnesses: assumption"
+      ],
+      "bottleneck": "The mass is declared. No source read derives the mass from Phi1, Gamma2 or from the cochain window.",
+      "tags": [
+        "alias:MUB6-DERIV-017"
+      ],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-WDP-WITNESS-MASS/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "282bb683a58f3314419fca41ab9344e5b313d4c1a7502b0c697589346e9a5531",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-WDP-WITNESS-MASS/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Exact atom and cell normalization, negative/zero refusal and generic rational normalization identity in Lean.",
+        "does_not_support": "Prove arbitrary finite Boolean-algebra valuation uniqueness and source carrier refinement; declared mass does not derive probability interpretation.",
+        "next_test": "Prove arbitrary finite Boolean-algebra valuation uniqueness and source carrier refinement; declared mass does not derive probability interpretation.",
+        "scope_effect": "consistent",
+        "reason": "Definition node; the review confirms atom and cell normalization and refusal controls.",
+        "prior_status": "DEFINITION",
+        "prior_statement": "A declared mass m: W -> R>=0 on witnesses gives finite additivity by construction. With positive total mass the normalized cell values are nonnegative and sum to one (P01); atom-mass uniqueness holds on finite Boolean algebras (O01). WDP 8.1: plurality or number is not derived from one cut. WDP-CH09-N01: a finite witness valuation is not chance, frequency, or the Born rule.",
+        "prior_bottleneck": "The mass is declared. No source read derives the mass from Phi1, Gamma2 or from the cochain window.",
+        "superseded_by": []
+      }
+    },
+    {
+      "id": "L1-QM002-O022A-PHI1-QUOTIENT",
+      "stage": "L1_EMERGENCE",
+      "status": "OPEN",
+      "source_status": "Exact coboundary quotient invariance of edgewise residual mechanized in DerivationDagQMClosure.lean",
+      "statement": "For a finite-dimensional repair packet with c = d0, Phi1([x]) equals the Banach-quotient norm of the cofiber shadow. The Lean statement named in the ledger is definitional, so the analytic identity is carried by the prose proof only. The unrestricted CODA-A bridge is refused / OPEN.",
+      "source": [
+        "external:sha256:0c0765fc5764c70a5288d29e18459286d32fe55a9848613a7092505ecd0e3526#O022a"
+      ],
+      "lean": [
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
+      ],
+      "rust": [
+        "external:sha256:0afca57b5b9d44930fdafc79b2199989c1617b63981a2718bcfd3960a957dfd0",
+        "external:sha256:6d5d5d60c5905f79d67d8a8bc365e337b56a0ffb2270da01f2589b4c1a2620f0",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness"
+      ],
+      "imported_structure": [
+        "Banach quotient construction on finite-dim packet: lift"
+      ],
+      "bottleneck": "The identity Phi1([x]) = Banach-quotient norm is not in Lean (the source says its Lean statement is definitional). The cited Lean has the gauge-shift identity on one edge and additivity of an edge residual sum. The prose argument in the source paper has not been reviewed here.",
+      "tags": [
+        "lean-ref-unverified",
+        "alias:MUB6-DERIV-003"
+      ],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-QM002-O022A-PHI1-QUOTIENT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "a4b0a04169b009bfc01d353297fe34149c035c63175310a5308e5dbe36ba1855",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-QM002-O022A-PHI1-QUOTIENT/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Exact rational triangle primal construction, minimum weighted cost and gauge-shift invariance, plus general telescoping and lower-bound assumptions in Lean.",
+        "does_not_support": "Refine arbitrary finite repair packets to Banach quotients and the unrestricted CODA-A bridge. The literal Lean bound theorem is a scalar interface, not an array refinement.",
+        "next_test": "Refine arbitrary finite repair packets to Banach quotients and the unrestricted CODA-A bridge. The literal Lean bound theorem is a scalar interface, not an array refinement.",
+        "scope_effect": "status_lowered",
+        "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+        "prior_status": "PROVED_LEAN",
+        "prior_statement": "For a finite-dimensional repair packet with c = d0, Phi1([x]) equals the Banach-quotient norm of the cofiber shadow. The Lean statement named in the ledger is definitional, so the analytic identity is carried by the prose proof only. The unrestricted CODA-A bridge is refused / OPEN.",
+        "prior_bottleneck": "Coboundary shift invariance (w + d0 g) - d0(f + g) = w - d0 f and L1 additivity are mechanized in DerivationDagQMClosure.lean.",
+        "superseded_by": [],
+        "prior_route_status": {
+          "L1-R-PHI1-QUOTIENT": "DERIVED_LEAN"
+        }
+      }
+    },
+    {
+      "id": "L1-FRAMEWORK-KKT-CERT",
+      "stage": "L1_EMERGENCE",
+      "status": "PROVED_LEAN",
+      "source_status": "Thm 4.2 finite KKT certificate; Lean general_finite_certificate_optimality (integer lists)",
+      "statement": "For integer lists of equal length: if a dual vector z is annihilated by every coboundary (z . (coboundary p') = 0 for all p'), satisfies the capacity bound |z_i| <= w_i, and closes the gap (sum w_i |r_i| = z . omega), then sum w_i |r_i| is a lower bound: sum w_i |r_i| <= sum w_i |(omega + coboundary(p'))_i| for every p'. The theorem does not assume that r is feasible (r = omega + coboundary(p) for some p); only a feasible r attains the minimum. Without feasibility the conclusion can hold for a non-feasible r: omega = [1], coboundary = 0, w = [1], z = [0], r = [0] meets every hypothesis, yet the only feasible residual is [1].",
+      "source": [
+        "external:sha256:fd65bc148e80462c1c467b0b5a483e5691a901b95d2789ac25425bb5da64eb19",
+        "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean:123"
+      ],
+      "lean": [
+        "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean::general_finite_certificate_optimality",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
+      ],
+      "rust": [
+        "external:sha256:67f95afb329218e2db037b98e7b7d632e0ee073156f58a6c3b03ff9a386b4702::DualWitnessCertificate",
+        "external:sha256:fc5a04df299e671184b29b3468bd5fd18b70680beadaeaf4aebd5d809976d3e1::FenchelDualityReceipt",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Stated over integer lists in lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger.",
+      "tags": [],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-FRAMEWORK-KKT-CERT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "a20ae7416618e80168b1e29560b35affc0049065c8b5793f17ab420739c03e05",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-FRAMEWORK-KKT-CERT/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Exact supplied primal/dual certificate predicates for a triangle, with accepted and capacity/divergence/gap failures; generic rational bound-to-optimality implication in Lean.",
+        "does_not_support": "Prove representation refinement to the external arbitrary-list integer certificate and arbitrary real-vector attainment. A valid numeric triangle certificate does not establish unrestricted dual attainment.",
+        "next_test": "Prove representation refinement to the external arbitrary-list integer certificate and arbitrary real-vector attainment. A valid numeric triangle certificate does not establish unrestricted dual attainment.",
+        "scope_effect": "statement_narrowed",
+        "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean.",
+        "prior_status": "PROVED_LEAN",
+        "prior_statement": "A finite primal-dual certificate (potential h, annihilating dual witness) certifies l1 optimality of the quotient residual. Lean covers integer-list instances; the real-vector statement is prose.",
+        "prior_bottleneck": "Integer-list scope. The 3-step iterator in the same paper is REFUTED per its ledger.",
+        "superseded_by": []
+      }
+    },
+    {
+      "id": "L1-CHAIN-D1D0-AXIOM",
+      "stage": "L1_EMERGENCE",
+      "status": "ADMITTED_PRIMITIVE",
+      "source_status": "C18 d1 o d0 = 0: [DECLARED AXIOM] assumed via presheaf functoriality; not proved here",
+      "statement": "Flatness d1 o d0 = 0 of the cochain window is assumed in the l1 framework.",
+      "source": [
+        "external:sha256:fd65bc148e80462c1c467b0b5a483e5691a901b95d2789ac25425bb5da64eb19#C18"
+      ],
+      "lean": [
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero",
+        "lean4/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
+      ],
+      "rust": [
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
+        "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness"
+      ],
+      "imported_structure": [
+        "presheaf functoriality / restriction system: assumption"
+      ],
+      "bottleneck": "Whether the Genesis / WDP fragments derive flatness is for those fragments to say.",
+      "tags": [],
+      "pfp_review": {
+        "review": "dag/derivations/evidence/results/L1-CHAIN-D1D0-AXIOM/reviews/20261019_l1_import_audit/delivery_review_result.json",
+        "review_sha256": "90dc14c7fa72c4f3df573bebd943c665cbe57629583da5eb19ff051a42ecad91",
+        "review_refs": [
+          "dag/derivations/evidence/results/L1-CHAIN-D1D0-AXIOM/reviews/20261019_l1_import_audit/delivery_review_result.json"
+        ],
+        "verdict": "scoped_result_or_obstruction_reviewed",
+        "narrowest_claim": "Actual triangle d1*d0 arrays, potential images and flat/nonflat controls, with general telescoping and a defective-row witness in Lean.",
+        "does_not_support": "Derive functorial restrictions from admitted presheaf data and transport arbitrary finite cochain windows; zero on one potential is insufficient.",
+        "next_test": "Derive functorial restrictions from admitted presheaf data and transport arbitrary finite cochain windows; zero on one potential is insufficient.",
+        "scope_effect": "consistent",
+        "reason": "Admitted primitive; the review adds triangle d1 d0 arrays with flat and non-flat controls.",
+        "prior_status": "ADMITTED_PRIMITIVE",
+        "prior_statement": "Flatness d1 o d0 = 0 of the cochain window is assumed in the l1 framework.",
+        "prior_bottleneck": "Whether the Genesis / WDP fragments derive flatness is for those fragments to say.",
+        "superseded_by": []
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "L1-R-OBSERVER-TO-GS000",
+      "inputs": [
+        "L1-OBSERVER-AXIOMS-H1-H5"
+      ],
+      "output": "L1-GS000-EDGEWISE-L1",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "L1-R-GS001",
+      "inputs": [
+        "L1-OBSERVER-AXIOMS-H1-H5"
+      ],
+      "output": "L1-GS001-GAUGE-L1",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "atlas/projection_obstruction/m_compatible_gauge_classification",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml",
+        "lean4/DerivationDagQMClosure.lean"
+      ]
+    },
+    {
+      "id": "L1-R-REPLICA-L1",
+      "inputs": [
+        "L1-WDP-WINDOW-PHI1-GAMMA2"
+      ],
+      "output": "L1-WDP-CH08-C01-REPLICA-L1",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2598",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml",
+        "lean4/DerivationDagQMClosure.lean"
+      ]
+    },
+    {
+      "id": "L1-R-PHI1-QUOTIENT",
+      "inputs": [
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "L1-CHAIN-D1D0-AXIOM"
+      ],
+      "output": "L1-QM002-O022A-PHI1-QUOTIENT",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "external:sha256:0c0765fc5764c70a5288d29e18459286d32fe55a9848613a7092505ecd0e3526#O022a",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "L1-R-KKT",
+      "inputs": [
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "L1-CHAIN-D1D0-AXIOM"
+      ],
+      "output": "L1-FRAMEWORK-KKT-CERT",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean:123",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "L1-R-RESIDUAL-TO-WEIGHTS",
+      "inputs": [
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "L1-GS000-EDGEWISE-L1"
+      ],
+      "output": "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml",
+        "lean4/DerivationDagQMClosure.lean"
+      ],
+      "mechanism": "Sector weights sum to Phi_1 on any fixed minimizer r* (sector_weights_sum_to_phi1); unique sector weights on even cycles are conditional on a canonical minimizer or symmetry-orbit selector (even_cycle_sector_weights_require_selector)."
+    },
+    {
+      "id": "L1-R-DECLARED-MASS-TO-WEIGHTS",
+      "inputs": [
+        "L1-WDP-WITNESS-MASS"
+      ],
+      "output": "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH08-P01",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "L1-R-DENSITY-LIFT-PUB009",
+      "inputs": [
+        "L1-QM002-O022A-PHI1-QUOTIENT",
+        "L1-FRAMEWORK-KKT-CERT",
+        "L1-IMP-SQRT-FIELD"
+      ],
+      "output": "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "external:sha256:39b240b2592290928123eb7f457c8e0ceacfb513a59042eba77418841a6bdb37::omega_codex/atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/density_lift.md",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "L1-R-ORTHOGONAL-ADDITIVITY-GAP",
+      "inputs": [
+        "L1-IMP-HILBERT-INNER-PRODUCT",
+        "L1-GS000-EDGEWISE-L1"
+      ],
+      "output": "L1-IMP-ORTHOGONAL-ADDITIVITY",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "DS-R-D1D0-COCHAIN",
+      "inputs": [
+        "L1-CHAIN-D1D0-AXIOM"
+      ],
+      "output": "DS-QM093-QUANTUM-COCHAIN-D1D0-ZERO",
+      "status": "COMPUTED",
+      "source": [
+        "external:sha256:a2f7562df5b5aeb03fb8dbd451d2007e85bf133ddf4d625c5b59f92b37ab489e#QM-093-C16",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "DS-R-MP-FROM-COCHAIN",
+      "inputs": [
+        "L1-CHAIN-D1D0-AXIOM"
+      ],
+      "output": "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "external:sha256:de93b23ad139457f3078b29a144f8f775421734fdf702c85dc6141e40049b71f#QM-120-C11",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "DS-R-AUTHORITY-FIREWALL",
+      "inputs": [
+        "L1-OBSERVER-AXIOMS-H1-H5"
+      ],
+      "output": "DS-QM090-092-AUTHORITY-FIREWALL",
+      "status": "COMPUTED",
+      "source": [
+        "external:sha256:a1b05e0aea6beef6d9ccc993952ce0d4c00dc695716e48d1800112e2b77284f8#QM-090-C9",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "DS-R-COCHAIN-D1D0",
+      "inputs": [
+        "L1-CHAIN-D1D0-AXIOM"
+      ],
+      "output": "DS-QM093-QUANTUM-COCHAIN-D1D0-ZERO",
+      "status": "COMPUTED",
+      "source": [
+        "external:sha256:a2f7562df5b5aeb03fb8dbd451d2007e85bf133ddf4d625c5b59f92b37ab489e#QM-093-C16",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ]
+    },
+    {
+      "id": "X-R-WDP-WINDOW-TO-L1-WINDOW",
+      "inputs": [
+        "PG-WDP-DEGREE1-WINDOW"
+      ],
+      "output": "L1-WDP-WINDOW-PHI1-GAMMA2",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH04-D01",
+        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH04-D02",
+        "lean4/DerivationDagQMClosure.lean",
+        "dag/derivation_dag_operads.binding.yaml"
+      ],
+      "note": "The L1 segment restates the WDP degree-1 window definition; no new construction is claimed."
+    },
+    {
+      "id": "IMPL-R-LGGR-FINITE-RESULTS",
+      "inputs": [
+        "L1-OBSERVER-AXIOMS-H1-H5"
+      ],
+      "output": "IMPL-LGGR-FINITE-RESULTS-LEAN",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Finite measure pushforward functoriality, n-cycle holonomy obstruction, and 3-cycle LP dual 2/3 bound mechanized in LggrFiniteResults.lean.",
+      "source": [
+        "lean4/LggrFiniteResults.lean",
+        "dag/derivation_dag_operads.binding.yaml",
+        "lean4/DerivationDagQMClosure.lean"
+      ]
+    },
+    {
+      "id": "L1-R-INNER-PRODUCT-SECTOR-FORM",
+      "inputs": [
+        "L1-GS000-EDGEWISE-L1",
+        "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT",
+        "L1-IMP-SECTOR-SYMMETRY-LAW"
+      ],
+      "output": "L1-IMP-HILBERT-INNER-PRODUCT",
+      "status": "CONDITIONAL_ON_IMPORT",
+      "source": [
+        "dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md",
+        "lean4/SectorFormUniqueness.lean",
+        "lean4/SectorFormHermitian.lean"
+      ],
+      "note": "Holds once two laws of the quadratic readout are supplied: sector additivity on disjoint supports (the transcription of edgewise l1 additivity) and the transitive sector symmetry of L1-IMP-SECTOR-SYMMETRY-LAW; yields G = c * 1 with c > 0, the standard form of the Born carriers (rational and Gaussian-rational cases)."
+    },
+    {
+      "id": "L1-R-ORTHOGONAL-ADDITIVITY-SECTOR-FORM",
+      "inputs": [
+        "L1-GS000-EDGEWISE-L1",
+        "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT"
+      ],
+      "output": "L1-IMP-ORTHOGONAL-ADDITIVITY",
+      "status": "CONDITIONAL_ON_IMPORT",
+      "source": [
+        "dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md",
+        "lean4/SectorFormUniqueness.lean",
+        "lean4/SectorFormHermitian.lean"
+      ],
+      "note": "Once sector additivity of the quadratic readout is supplied, off-diagonal pairs cancel and the readout is diagonal. Entrywise off-diagonal zero and sector-basis orthogonality additionally require symmetry; the Hermitian version uses its Hermitian and real/imaginary sector premises. Frame additivity beyond the sector basis remains supplied."
+    },
+    {
+      "id": "UDG-R-TFQ-0168",
+      "inputs": [
+        "L1-WDP-WITNESS-MASS"
+      ],
+      "output": "TFQ-0168",
+      "status": "COMPUTED",
+      "source": [
+        "dag/derivations/22_implementation_sibling/tfq_0168_keep_finite_joint_tables_and_classical_instruments_exact_with_no_signalling_questions_apart.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0169",
+      "inputs": [
+        "L1-WDP-WITNESS-MASS"
+      ],
+      "output": "TFQ-0169",
+      "status": "COMPUTED",
+      "source": [
+        "dag/derivations/22_implementation_sibling/tfq_0169_compare_finite_entropies_as_exact_rational_combinations_of_prime_logarithms_not_as.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0170",
+      "inputs": [
+        "L1-WDP-WITNESS-MASS"
+      ],
+      "output": "TFQ-0170",
+      "status": "COMPUTED",
+      "source": [
+        "dag/derivations/22_implementation_sibling/tfq_0170_keep_majorization_finite_markov_laws_and_row_stochastic_maps_on_exact_rational_kernels.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0171",
+      "inputs": [
+        "L1-WDP-WITNESS-MASS"
+      ],
+      "output": "TFQ-0171",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "dag/derivations/22_implementation_sibling/tfq_0171_do_not_collapse_unnormalized_finite_valuations_into_the_normalized_rational_probability_simplex.md"
+      ]
+    },
+    {
+      "id": "APP-R-MAJ-F2-PARITY-SCHEDULE",
+      "inputs": [
+        "DS-QM212-MAJORANA-PROBLEM",
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "L1-CHAIN-D1D0-AXIOM"
+      ],
+      "output": "MAJ-F2-PARITY-SCHEDULE",
+      "status": "DERIVED_PROSE",
+      "mechanism": "The complex and its incidence matrices are declared inputs; nothing here derives them from a device or from the trunk window.",
+      "source": [
+        "dag/derivations/28_majorana/tfq_1138_maj_f2_parity_schedule.md",
+        "atlas/archive/papers/core/majorana/the_majorana_problem.md"
+      ]
+    },
+    {
+      "id": "APP-R-MAJ-PHI1-HAMMING-COSET",
+      "inputs": [
+        "MAJ-F2-PARITY-SCHEDULE",
+        "L1-WDP-WINDOW-PHI1-GAMMA2"
+      ],
+      "output": "MAJ-PHI1-HAMMING-COSET",
+      "status": "DERIVED_PROSE",
+      "mechanism": "This is the unit-weight binary specialization of the trunk Phi1 quotient seminorm; the coefficient change from weighted l1 to F2 Hamming weight is declared, not derived.",
+      "source": [
+        "dag/derivations/28_majorana/tfq_1140_maj_phi1_hamming_coset.md",
+        "atlas/archive/papers/core/majorana/the_majorana_problem.md"
+      ]
+    },
+    {
+      "id": "APP-R-FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
+      "inputs": [
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "FSP-SWITCHING-NORMAL-FORM"
+      ],
+      "output": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
+      "status": "DERIVED_PROSE",
+      "mechanism": "N_W is not an l1 minimizer (span(1,2), x = (1,0) gives norm 2 versus 1); the quotient norm is a separate exact linear program with a refusal budget (NF-003). A valid YAML contract or routing label is not a normalizer.",
+      "source": [
+        "dag/derivations/26_fsp/tfq_1195_fsp_rational_quotient_normal_form.md",
+        "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign.md",
+        "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_claim_ledger.md"
+      ]
+    },
+    {
+      "id": "APP-R-QCV-SELF-OBSTRUCTION-MODEL",
+      "inputs": [
+        "QCV-QUESTION-SELF-LIMITING-REPAIR",
+        "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE",
+        "L1-WDP-WINDOW-PHI1-GAMMA2",
+        "DS-QM061-BUILDABILITY-SET-S"
+      ],
+      "output": "QCV-SELF-OBSTRUCTION-MODEL",
+      "status": "DERIVED_PROSE",
+      "mechanism": "lam, g, kappa and r are declared inputs; no value is derived or measured for any code, and Phi_1 of a residual is not computed here.",
+      "source": [
+        "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+        "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "dag/derivation_dag.json"
+      ]
+    },
+    {
+      "id": "OPS-R-OBSERVER-TUPLE-2",
+      "inputs": [
+        "L1-OBSERVER-AXIOMS-H1-H5"
+      ],
+      "output": "OPS-OBSERVER-TUPLE",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "No source relates the declared observer axioms H1 to H5 to the five-component observer tuple of the note."
+    }
+  ],
+  "external_nodes": [
+    {
+      "id": "DS-QM061-BUILDABILITY-SET-S",
+      "stage": "FINITE_QM_STRUCTURE",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "id": "DS-QM090-092-AUTHORITY-FIREWALL",
+      "stage": "FINITE_QM_STRUCTURE",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "id": "DS-QM093-QUANTUM-COCHAIN-D1D0-ZERO",
+      "stage": "FINITE_QM_STRUCTURE",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "id": "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE",
+      "stage": "FINITE_QM_STRUCTURE",
+      "status": "OPEN"
+    },
+    {
+      "id": "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION",
+      "stage": "FINITE_QM_STRUCTURE",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "DS-QM212-MAJORANA-PROBLEM",
+      "stage": "FINITE_QM_STRUCTURE",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
+      "stage": "FERMION_SIGN",
+      "status": "PROVED_PROSE"
+    },
+    {
+      "id": "FSP-SWITCHING-NORMAL-FORM",
+      "stage": "FERMION_SIGN",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "IMPL-LGGR-FINITE-RESULTS-LEAN",
+      "stage": "IMPLEMENTATION",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009",
+      "stage": "L1_TO_L2",
+      "status": "OPEN"
+    },
+    {
+      "id": "L1-IMP-HILBERT-INNER-PRODUCT",
+      "stage": "L1_TO_L2",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "L1-IMP-ORTHOGONAL-ADDITIVITY",
+      "stage": "L1_TO_L2",
+      "status": "CONDITIONAL"
+    },
+    {
+      "id": "L1-IMP-SECTOR-SYMMETRY-LAW",
+      "stage": "L1_TO_L2",
+      "status": "IMPORTED_ASSUMPTION"
+    },
+    {
+      "id": "L1-IMP-SQRT-FIELD",
+      "stage": "L1_TO_L2",
+      "status": "IMPORTED_ASSUMPTION"
+    },
+    {
+      "id": "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT",
+      "stage": "L1_TO_L2",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY",
+      "stage": "L1_TO_L2",
+      "status": "PROVED_PROSE"
+    },
+    {
+      "id": "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
+      "stage": "L1_TO_L2",
+      "status": "PROVED_LEAN"
+    },
+    {
+      "id": "MAJ-F2-PARITY-SCHEDULE",
+      "stage": "MAJORANA",
+      "status": "DEFINITION"
+    },
+    {
+      "id": "MAJ-PHI1-HAMMING-COSET",
+      "stage": "MAJORANA",
+      "status": "DEFINITION"
+    },
+    {
+      "id": "OPS-OBSERVER-TUPLE",
+      "stage": "OBSERVER_PRESHEAF",
+      "status": "DEFINITION"
+    },
+    {
+      "id": "PG-WDP-DEGREE1-WINDOW",
+      "stage": "WDP",
+      "status": "DEFINITION"
+    },
+    {
+      "id": "QCV-QUESTION-SELF-LIMITING-REPAIR",
+      "stage": "COMPUTATION",
+      "status": "OPEN"
+    },
+    {
+      "id": "QCV-SELF-OBSTRUCTION-MODEL",
+      "stage": "COMPUTATION",
+      "status": "DEFINITION"
+    },
+    {
+      "id": "TFQ-0168",
+      "stage": "IMPLEMENTATION_SIBLING",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "id": "TFQ-0169",
+      "stage": "IMPLEMENTATION_SIBLING",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "id": "TFQ-0170",
+      "stage": "IMPLEMENTATION_SIBLING",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "id": "TFQ-0171",
+      "stage": "IMPLEMENTATION_SIBLING",
+      "status": "OPEN"
+    }
+  ],
+  "edge_semantics": [
+    "A route requires all of its inputs and yields its output.",
+    "Routes with the same output are alternatives.",
+    "GAP_NO_DERIVATION marks a join that the sources assert but do not derive; it carries no source.",
+    "CONDITIONAL_ON_IMPORT marks a join that holds once the named imported structure is supplied.",
+    "see_also on a node lists nodes from other segments that cover the same question under a different source.",
+    "RECORD_PARENT marks the TFQ tree link from a record to its parent record; it asserts reading order, not a derivation."
+  ],
+  "status_legend": {
+    "ADMITTED_PRIMITIVE": "posited as an input of the programme, not derived",
+    "DEFINITION": "a definition in the cited source",
+    "PROVED_PROSE": "a prose proof in the cited source; no Lean artifact",
+    "PROVED_LEAN": "a named Lean declaration exists in the checkout and the source cites it; elaboration was not re-run here",
+    "COMPUTATIONALLY_CHECKED": "an exact finite computation or Rust/Python control; not a proof for the general statement",
+    "CONDITIONAL": "holds under a stated hypothesis that the source does not discharge",
+    "IMPORTED_ASSUMPTION": "structure supplied from outside the derivation and named as such",
+    "OPEN": "unproved, unwritten, or a proposal whose pull request is not merged",
+    "REFUTED": "refuted in the cited source",
+    "SOURCE_RECORD": "a step the cited source records, or a fence label from a TFQ source slice; the DAG assigns it no derivation status"
+  },
+  "files": {
+    "lean4/DerivationDagQMClosure.lean": {
+      "source_blob": "b5f92cab287081de20296363deccf49df65ad61e",
+      "destination": "lean4/DerivationDagQMClosure.lean",
+      "destination_blob": "b5f92cab287081de20296363deccf49df65ad61e"
+    },
+    "lean4/DerivationDagQMClosure.contract.score.yaml": {
+      "source_blob": "24e116a3a74f04c05b4e3b3a49639ab94bb2fd0f",
+      "destination": "lean4/DerivationDagQMClosure.contract.score.yaml",
+      "destination_blob": "24e116a3a74f04c05b4e3b3a49639ab94bb2fd0f"
+    },
+    "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean": {
+      "source_blob": "3fa0740aedd0e2e509e26e9366ed6e7ea1356181",
+      "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "destination_blob": "3fa0740aedd0e2e509e26e9366ed6e7ea1356181"
+    },
+    "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.contract.score.yaml": {
+      "source_blob": "24c035a5f6a7121dafc9162809c869a78e77bebe",
+      "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.contract.score.yaml",
+      "destination_blob": "24c035a5f6a7121dafc9162809c869a78e77bebe"
+    },
+    "lean4/L1SignedPermutationGauge.lean": {
+      "source_blob": "ba3d0cfff42d6a8e41985ff33a735199626094a4",
+      "destination": "lean4/L1SignedPermutationGauge.lean",
+      "destination_blob": "ba3d0cfff42d6a8e41985ff33a735199626094a4"
+    },
+    "lean4/L1SignedPermutationGauge.contract.score.yaml": {
+      "source_blob": "a6bcc93ee37fe58331946f0891cc7ba8ab5b19da",
+      "destination": "lean4/L1SignedPermutationGauge.contract.score.yaml",
+      "destination_blob": "a6bcc93ee37fe58331946f0891cc7ba8ab5b19da"
+    },
+    "lean4/L1ReplicaScale.lean": {
+      "source_blob": "27ac1065245c81ae90e87af78c8c0d2e0a3660d4",
+      "destination": "lean4/L1ReplicaScale.lean",
+      "destination_blob": "27ac1065245c81ae90e87af78c8c0d2e0a3660d4"
+    },
+    "lean4/L1ReplicaScale.contract.score.yaml": {
+      "source_blob": "e37a0f8230c617e93a3d29f11a65d647a01411f5",
+      "destination": "lean4/L1ReplicaScale.contract.score.yaml",
+      "destination_blob": "e37a0f8230c617e93a3d29f11a65d647a01411f5"
+    },
+    "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean": {
+      "source_blob": "54fd7599ee1edc4354ebc1b77c68877e6dd3923c",
+      "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
+      "destination_blob": "54fd7599ee1edc4354ebc1b77c68877e6dd3923c"
+    },
+    "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.contract.score.yaml": {
+      "source_blob": "97ab85def519e2d687f544552f309f126bf3a3e7",
+      "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.contract.score.yaml",
+      "destination_blob": "97ab85def519e2d687f544552f309f126bf3a3e7"
+    },
+    "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean": {
+      "source_blob": "817bd43003ecad6062427027800a02ff3b8d7bca",
+      "destination": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+      "destination_blob": "817bd43003ecad6062427027800a02ff3b8d7bca"
+    },
+    "lean4/Imported/L1ObstructionFramework/lp_general_certificate.contract.score.yaml": {
+      "source_blob": "0d4b31be7aa1ff0d0c199769c5a0ab064a6053b0",
+      "destination": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.contract.score.yaml",
+      "destination_blob": "0d4b31be7aa1ff0d0c199769c5a0ab064a6053b0"
+    },
+    "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean": {
+      "source_blob": "e95788280e8b5fc2b2b9d1b87ead4963ddecca99",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+      "destination_blob": "e95788280e8b5fc2b2b9d1b87ead4963ddecca99"
+    },
+    "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.contract.score.yaml": {
+      "source_blob": "154bcc58af68934dfd9d6e7bf836745e36c395de",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.contract.score.yaml",
+      "destination_blob": "154bcc58af68934dfd9d6e7bf836745e36c395de"
+    },
+    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean": {
+      "source_blob": "7fd6ba0d858215c2f7f38b55ed806536c847c74c",
+      "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
+      "destination_blob": "7fd6ba0d858215c2f7f38b55ed806536c847c74c"
+    },
+    "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.contract.score.yaml": {
+      "source_blob": "c5cce22200647b1c8bc32a8c99742f2b46f81add",
+      "destination": "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.contract.score.yaml",
+      "destination_blob": "c5cce22200647b1c8bc32a8c99742f2b46f81add"
+    },
+    "lean4/Imported/L1ObstructionFramework/lp_cochains.lean": {
+      "source_blob": "8567d9cd25c3972f73df18037e76fb3702beb2bd",
+      "destination": "lean4/Imported/L1ObstructionFramework/lp_cochains.lean",
+      "destination_blob": "8567d9cd25c3972f73df18037e76fb3702beb2bd"
+    },
+    "lean4/Imported/L1ObstructionFramework/lp_cochains.contract.score.yaml": {
+      "source_blob": "1250dece49aaa86d60c50c15d79629506012f44f",
+      "destination": "lean4/Imported/L1ObstructionFramework/lp_cochains.contract.score.yaml",
+      "destination_blob": "1250dece49aaa86d60c50c15d79629506012f44f"
+    },
+    "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean": {
+      "source_blob": "e4a18dc1ec802abfc74fe0d1220dbf169801e2aa",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+      "destination_blob": "e4a18dc1ec802abfc74fe0d1220dbf169801e2aa"
+    },
+    "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.contract.score.yaml": {
+      "source_blob": "915e09579d0fca512e64ebb8d561640264c4a81a",
+      "destination": "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.contract.score.yaml",
+      "destination_blob": "915e09579d0fca512e64ebb8d561640264c4a81a"
+    },
+    "dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json": {
+      "source_blob": "5f5dc2890db775f1042df8b01747a2cece50019a",
+      "destination": "dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json",
+      "destination_blob": "5f5dc2890db775f1042df8b01747a2cece50019a"
+    },
+    "dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json": {
+      "source_blob": "649b84974c0e68c059bcc9e7331e55370c03ca92",
+      "destination": "dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json",
+      "destination_blob": "649b84974c0e68c059bcc9e7331e55370c03ca92"
+    },
+    "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json": {
+      "source_blob": "cbbcfcd9c1f5e72c5fb4d44bb9c764301d91d4c1",
+      "destination": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
+      "destination_blob": "cbbcfcd9c1f5e72c5fb4d44bb9c764301d91d4c1"
+    },
+    "code/rust/src/wdp/primitive_axiomatics.rs": {
+      "source_blob": "246b382d104fc2cc626d4a32b5575f0c17464ddc",
+      "destination": "code/rust/src/tfqm_import/wdp/primitive_axiomatics.rs",
+      "destination_blob": "246b382d104fc2cc626d4a32b5575f0c17464ddc"
+    },
+    "code/rust/src/wdp/obstruction.rs": {
+      "source_blob": "2e2691e6eb82cf34799f3f9921586ce2d67cc433",
+      "destination": "code/rust/src/tfqm_import/wdp/obstruction.rs",
+      "destination_blob": "2e2691e6eb82cf34799f3f9921586ce2d67cc433"
+    },
+    "code/rust/src/wdp/phi1_coda_adapter.rs": {
+      "source_blob": "6bd4e994e1486e7f4cab38a47d21a86267c942a4",
+      "destination": "code/rust/src/tfqm_import/wdp/phi1_coda_adapter.rs",
+      "destination_blob": "6bd4e994e1486e7f4cab38a47d21a86267c942a4"
+    },
+    "code/rust/src/wdp/cochains.rs": {
+      "source_blob": "c4940c0db4431f8c89663dbf447e93a061087842",
+      "destination": "code/rust/src/tfqm_import/wdp/cochains.rs",
+      "destination_blob": "c4940c0db4431f8c89663dbf447e93a061087842"
+    },
+    "code/rust/src/wdp/fenchel_duality.rs": {
+      "source_blob": "b706dcce5b5c6d459975f8af88a915ac6c85e71c",
+      "destination": "code/rust/src/tfqm_import/wdp/fenchel_duality.rs",
+      "destination_blob": "b706dcce5b5c6d459975f8af88a915ac6c85e71c"
+    },
+    "code/rust/src/wdp/gauge_classification.rs": {
+      "source_blob": "488ba9a0877cc749f329a7425b6b8df712835f8f",
+      "destination": "code/rust/src/tfqm_import/wdp/gauge_classification.rs",
+      "destination_blob": "488ba9a0877cc749f329a7425b6b8df712835f8f"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0005_declared_l1_sector_weights.md": {
+      "source_blob": "1f3413ce95ab35f78a46c91a32fc2ff59365c489",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0005_declared_l1_sector_weights.md",
+      "destination_blob": "b06408055ec5240c338c7b72592fb3c5a3357a0b"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0349_compute_declared_phi1_and_gamma2_on_a_finite_window_and_do_not.md": {
+      "source_blob": "844b8a3b22e66787f38f1cb46d20300822a41a2c",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0349_compute_declared_phi1_and_gamma2_on_a_finite_window_and_do_not.md",
+      "destination_blob": "9c06e283d1908ba3308f3ebe266407791bcc3faf"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0350_assume_d1_d0_0_only_by_a_declared_certificate_or_the.md": {
+      "source_blob": "96b170b47a72459e31b2e7b33bf7a2ffec8d1f55",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0350_assume_d1_d0_0_only_by_a_declared_certificate_or_the.md",
+      "destination_blob": "92f18c1a72c6dd79c0c05c875f5c480f6495f858"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0351_accept_an_integer_finite_list_certificate_only_inside_its_capacity_circulation_feasibility.md": {
+      "source_blob": "e7f319ba7281b36b1b25dfe33c428dc3e3dcdbe8",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0351_accept_an_integer_finite_list_certificate_only_inside_its_capacity_circulation_feasibility.md",
+      "destination_blob": "81eac0db62dc46c0d19aa4e297890471c5aafe96"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0352_admit_h1_through_h5_as_observer_hypotheses_on_a_finite_edge_projection.md": {
+      "source_blob": "c8bc36c3f304b47080801194141a7cf64245bdc2",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0352_admit_h1_through_h5_as_observer_hypotheses_on_a_finite_edge_projection.md",
+      "destination_blob": "800772e6015a5ff84c8eba1a783f209d747fcc49"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0353_under_admitted_h1_h5_record_an_edgewise_weighted_l1_aggregate_orbit_constant_weights_and.md": {
+      "source_blob": "a69ae08dae4cd09d607c9529639e5c1dad18f861",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0353_under_admitted_h1_h5_record_an_edgewise_weighted_l1_aggregate_orbit_constant_weights_and.md",
+      "destination_blob": "3bd3f63388b533263562d30391a72a0ce048ecab"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0354_do_not_derive_declared_l1_sector_weights_from_the_phi1_and_gamma2.md": {
+      "source_blob": "9ae72b0a95f3f14f1ac4165c159a1a447594d2cf",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0354_do_not_derive_declared_l1_sector_weights_from_the_phi1_and_gamma2.md",
+      "destination_blob": "62a7e5e7fb2f2b84a2e9be33d7b9bc73379fb0d1"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0355_stop_at_the_open_residual_to_weight_gap_and_do_not_import_a_hilbert.md": {
+      "source_blob": "363e4077625c579a6f3383e62fced0253430869a",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0355_stop_at_the_open_residual_to_weight_gap_and_do_not_import_a_hilbert.md",
+      "destination_blob": "e9ea8f868ea38dc5af0b0a79f567574f072582e2"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0356_keep_the_m_compatible_gauge_route_to_weighted_l1_on_its_own_hypothesis.md": {
+      "source_blob": "b0a04ec135e37935db9bf8962bb4248cd6906c07",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0356_keep_the_m_compatible_gauge_route_to_weighted_l1_on_its_own_hypothesis.md",
+      "destination_blob": "79e3b6ad30e63559200c56380d9813fcaae29201"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears_and_keep_squared_l2.md": {
+      "source_blob": "8eb77510bf3f66dd7ada87cd970510b391403beb",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears_and_keep_squared_l2.md",
+      "destination_blob": "06d2f392058e6d9d0672282e16fc069cef4b8d11"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0358_normalize_a_declared_positive_witness_mass_to_cell_values_that_are_nonnegative.md": {
+      "source_blob": "3a43790e078a68c04e61bd8aa9601b1441d38544",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0358_normalize_a_declared_positive_witness_mass_to_cell_values_that_are_nonnegative.md",
+      "destination_blob": "2322d3f61def05645fb3700341e5e4b3e9ff4660"
+    },
+    "dag/derivations/07_l1_emergence/tfq_0359_keep_the_phi1_banach_quotient_reading_on_a_finite_dimensional_repair_packet_and_leave.md": {
+      "source_blob": "793554325421611733adacac5922d05e5940cae8",
+      "destination": "dag/derivations/07_l1_emergence/tfq_0359_keep_the_phi1_banach_quotient_reading_on_a_finite_dimensional_repair_packet_and_leave.md",
+      "destination_blob": "c482a8192d866eedbdfff9272f4499171a79b23d"
+    }
+  },
+  "lean": {
+    "direct": [
+      "lean4/DerivationDagQMClosure.lean",
+      "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+      "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+      "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
+      "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "lean4/L1ReplicaScale.lean",
+      "lean4/L1SignedPermutationGauge.lean"
+    ],
+    "closure": [
+      "lean4/DerivationDagQMClosure.lean",
+      "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+      "lean4/Imported/CoordinateWiseAdditivity/primitive_difference.lean",
+      "lean4/Imported/L1ObstructionFramework/lp_cochains.lean",
+      "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+      "lean4/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
+      "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
+      "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "lean4/L1ReplicaScale.lean",
+      "lean4/L1SignedPermutationGauge.lean"
+    ],
+    "historical_path_bindings": {
+      "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean"
+    },
+    "retained_receipts": [
+      {
+        "module": "lean4/L1SignedPermutationGauge.lean",
+        "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json",
+        "sha256": "e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65",
+        "reported_declarations": 12
+      },
+      {
+        "module": "lean4/L1ReplicaScale.lean",
+        "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json",
+        "sha256": "1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82",
+        "reported_declarations": 11
+      },
+      {
+        "module": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
+        "sha256": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
+        "reported_declarations": 125
+      },
+      {
+        "module": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
+        "sha256": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
+        "reported_declarations": 1
+      }
+    ]
+  },
+  "finite_checks": [
+    {
+      "source": "dag/derivations/07_l1_emergence/checks/l1-gs001-gauge-l1.py",
+      "blob": "255a7ec94927417b6943e41338f1846713f0b24b",
+      "conditions": 3181,
+      "rust": "code/rust/tests/tfqm_l1_emergence/windows.rs"
+    },
+    {
+      "source": "dag/derivations/07_l1_emergence/checks/l1-wdp-ch08-c01-replica-l1.py",
+      "blob": "e32fef62aa6dec9b847c2cf255be5bdd3f1aa3fc",
+      "conditions": 22,
+      "rust": "code/rust/tests/tfqm_l1_emergence/windows.rs"
+    }
+  ],
+  "external_source_paths": {},
+  "external_labels_in_pages": [
+    "external:sha256:075755bfa5d217bf1c7ea42e9169ee078e6a15e40018e318b77d5ba829dda5d8",
+    "external:sha256:0afca57b5b9d44930fdafc79b2199989c1617b63981a2718bcfd3960a957dfd0",
+    "external:sha256:10accdc18b88414a6a931a9e7fc887c41090315925cc258605a210ae3a97c286",
+    "external:sha256:2367d7d43e194cf155298ace7054041ae444c67ab6cd71f51cc12cfacda6f3d4",
+    "external:sha256:3301e36106cfe1fb4415d4f6218951cd83516f0a714d773fcb477ea3dce63814",
+    "external:sha256:34d3e3ecab98a8ac3028404987f8be52237bcbd5a1c1a5c0664f61252958e9a8",
+    "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4",
+    "external:sha256:67f95afb329218e2db037b98e7b7d632e0ee073156f58a6c3b03ff9a386b4702",
+    "external:sha256:6d5d5d60c5905f79d67d8a8bc365e337b56a0ffb2270da01f2589b4c1a2620f0",
+    "external:sha256:83da0237063adab6d54c81f7a608e1c44131ab10ba23aebfeb5378c19f25e4cd",
+    "external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1",
+    "external:sha256:91902ad0b3daed220b6cb851493f83faf8fe90131ef5b3e5e3260cc721968c14",
+    "external:sha256:97b89a12d973cc3fa80d33c83b782f78b54982645db2d58ab9c4ac58c98aed40",
+    "external:sha256:b4a0392795f1e742a256ae815cdc26550b49a4f6e92e1b8c6beb0d28f159c92d",
+    "external:sha256:c7116472ad47c378a770084a9c07fb512fb4f4af6f37f609dd20924b5a29dfaf",
+    "external:sha256:ee8cc328a4002a16738b268758f63f60c3ce2d23632ab39a6cd65382cd457c2f",
+    "external:sha256:fc5a04df299e671184b29b3468bd5fd18b70680beadaeaf4aebd5d809976d3e1"
+  ]
+}

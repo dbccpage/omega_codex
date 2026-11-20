@@ -1,0 +1,619 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "L1_EMERGENCE",
+  "result": "2 Lean module(s) cited by DAG nodes of stage L1_EMERGENCE; 2 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "Imported.CoordinateWiseAdditivity.gs003_coordinate_l1",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-GS000-EDGEWISE-L1"
+        ],
+        "dag_node_statuses": {
+          "L1-GS000-EDGEWISE-L1": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean",
+        "sha256": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
+        "sha256_after_build": "07ccbbad40edfdf33388fed09c701273fb3ef1e3ce3ae4ab7557d038dd17a42a",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {},
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "PaperGS003.LGGR.epk_local_kernel_does_not_determine_weighted_total": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weight_invariant_with_weight_kernel": [],
+          "PaperGS003.CoordRealL1Axioms.mk.inj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.ce5_lp_not_homogeneous": [
+            "propext"
+          ],
+          "PaperGS003.CochainDiag.mk.injEq": [
+            "propext"
+          ],
+          "PaperGS003.lggr_edgewise_uniformity_obstruction": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_total_witness_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealL1Axioms.map_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.scalar_total_lggr_obstruction_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordL1Axioms.nonneg": [],
+          "PaperGS003.weight_witness": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.epk_local_kernel_does_not_determine_weight_profile": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.realRestrict.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordNatL1Axioms.coord_hom": [],
+          "PaperGS003.single_edge_weighted_l1_total": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.epk_weighted_total_factors_when_kernel_declares_total": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_quotient_projects_to_total_quotient": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.unweighted_total_factors_through_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.total_quotient_projects_to_local_quotient": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.natRestrict.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.local_quotient_does_not_lift_to_weighted_quotient_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.uniform_scalar_pair_factors_through_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_total_not_invariant_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CochainDiag.mk.inj": [],
+          "PaperGS003.total_quotient_does_not_lift_to_weighted_quotient_two_edges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.diagnostic_and_weighted_total_do_not_factor_through_local_kernel_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealL1Axioms.mk.injEq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealNormL1Axioms.mk.sizeOf_spec": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.epk_local_kernel_does_not_determine_weight_profile": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weight_witness": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_quotient_projects_to_total_quotient": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.edgeL1.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.edge_uniform_l1_collapse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.unweighted_total_factors_through_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.epk_weighted_total_factors_when_kernel_declares_total": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weight_witness_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.local_quotient_does_not_lift_to_total_quotient_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.uniform_weighted_total_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_total_eq_scalar_unweighted_total_of_uniform_weights": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_total_not_invariant_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.diagnostic_and_weighted_total_do_not_factor_through_local_kernel_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordL1Axioms.basis_equal": [],
+          "PaperGS003.uniform_scalar_pair_factors_through_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordNatL1Axioms.basis_equal": [],
+          "PaperGS003.LGGR.total_quotient_does_not_lift_to_weighted_quotient_two_edges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.diagnostic_and_weighted_total_factor_when_kernel_declares_total": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.epk_weighted_total_factors_when_kernel_declares_weights": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_quotient_projects_to_local_quotient": [
+            "Quot.sound"
+          ],
+          "PaperGS003.LGGR.diag_invariant_with_total_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.uniform_weighted_total_factors_through_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weightMap.eq_1": [],
+          "PaperGS003.unweighted_total_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.diag_invariant": [],
+          "PaperGS003.LGGR.diagnostic_and_weighted_total_factor_when_kernel_declares_total": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealL1Axioms.mk.sizeOf_spec": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weight_invariant_with_weight_kernel": [],
+          "PaperGS003.epk_local_kernel_does_not_determine_weighted_total": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.diag_invariant_with_weight_kernel": [],
+          "PaperGS003.CoordL1Axioms.mk.sizeOf_spec": [],
+          "PaperGS003.CoordNatL1Axioms.mk.sizeOf_spec": [],
+          "PaperGS003.total_kernel_refines_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_total_invariant_with_weight_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.lggr_edgewise_uniformity_obstruction_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.unweightedTotalMap.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_kernel_refines_total_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.total_quotient_projects_to_local_quotient": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CochainDiag.mk.sizeOf_spec": [],
+          "PaperGS003.local_quotient_does_not_lift_to_weighted_quotient_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.coord_real_l1_weighted_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.orbit_weighted_l1_aggregation": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.orbit_uniform_l1_collapse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.total_kernel_refines_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weight_not_invariant_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_total_invariant_with_total_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.lggr_edgewise_uniformity_obstruction": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealL1Axioms.coord_hom": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.coord_nat_l1_scalar_sum_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealL1Axioms.disjoint_add": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.diagnostic_and_weighted_total_factor_when_kernel_declares_weights": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.ce3_cross_edge_coupling_not_edge_local": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weightedTotalMap.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weight_not_invariant_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.orbit_weight_eq_of_isometric_single_edge_invariance": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordL1Axioms.mk.injEq": [
+            "propext"
+          ],
+          "PaperGS003.CoordNatL1Axioms.mk.injEq": [
+            "propext"
+          ],
+          "PaperGS003.coord_real_l1_exists_scalar_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_total_invariant_with_total_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.diag_invariant_with_total_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.epk_weighted_total_factors_when_kernel_declares_weights": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealL1Axioms.basis_equal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealNormL1Axioms.positive_of_nonzero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_quotient_projects_to_local_quotient": [
+            "Quot.sound"
+          ],
+          "PaperGS003.coord_nat_l1_weighted_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.diagnostic_and_weighted_total_factor_when_kernel_declares_weights": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.ce1_quadratic_not_l1_scalar": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_kernel_refines_local_kernel": [],
+          "PaperGS003.LGGR.weighted_total_eq_scalar_unweighted_total_of_uniform_weights": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.local_quotient_does_not_lift_to_total_quotient_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.ce4_orbit_weighted_not_unweighted": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weight_witness_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordNatL1Axioms.disjoint_add": [],
+          "PaperGS003.uniform_weighted_total_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.realBasis.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealNormL1Axioms.mk.inj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.diag_invariant_with_weight_kernel": [],
+          "PaperGS003.CoordL1Axioms.mk.inj": [],
+          "PaperGS003.CoordNatL1Axioms.mk.inj": [],
+          "PaperGS003.ce2_weighted_l1_not_uniform": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.weighted_kernel_refines_local_kernel": [],
+          "PaperGS003.lggr_edgewise_uniformity_obstruction_succ": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_kernel_refines_total_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_total_invariant_with_weight_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealL1Axioms.nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordL1Axioms.map_zero": [],
+          "PaperGS003.CoordNatL1Axioms.map_zero": [],
+          "PaperGS003.edge_uniformity_collapses_two_edge_l1": [],
+          "PaperGS003.LGGR.diag_invariant": [],
+          "PaperGS003.LGGR.unweighted_total_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.coord_real_l1_norm_scalar_positive_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.uniform_weighted_total_factors_through_local_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.edge_uniformity_collapses_finite_l1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.CoordRealNormL1Axioms.mk.injEq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.scalar_total_lggr_obstruction_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.coord_real_l1_scalar_sum_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PaperGS003.LGGR.weighted_total_witness_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [949/949] Built Imported.CoordinateWiseAdditivity.gs003_coordinate_l1 (26s)\nwarning: Imported\\CoordinateWiseAdditivity\\gs003_coordinate_l1.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: Imported\\CoordinateWiseAdditivity\\gs003_coordinate_l1.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:11:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by\n\nimport Mathlib.Basic.Real.Basic\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1313:0: 'PaperGS003.ce1_quadratic_not_l1_scalar' depends on axioms: [propext, Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1314:0: 'PaperGS003.ce2_weighted_l1_not_uniform' depends on axioms: [propext, Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1315:0: 'PaperGS003.ce3_cross_edge_coupling_not_edge_local' depends on axioms: [propext, Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1316:0: 'PaperGS003.ce4_orbit_weighted_not_unweighted' depends on axioms: [propext, Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1317:0: 'PaperGS003.ce5_lp_not_homogeneous' depends on axioms: \n...[truncated 3086 chars]...\nditivity/gs003_coordinate_l1.lean:1343:0: 'PaperGS003.lggr_edgewise_uniformity_obstruction_succ' depends on axioms: [propext, Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1344:0: 'PaperGS003.scalar_total_lggr_obstruction_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1347:0: 'PaperGS003.epk_local_kernel_does_not_determine_weight_profile' depends on axioms: [propext, Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1348:0: 'PaperGS003.epk_local_kernel_does_not_determine_weighted_total' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1349:0: 'PaperGS003.diagnostic_and_weighted_total_do_not_factor_through_local_kernel_succ' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1350:0: 'PaperGS003.epk_weighted_total_factors_when_kernel_declares_weights' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1351:0: 'PaperGS003.weighted_quotient_projects_to_local_quotient' depends on axioms: [Quot.sound]\ninfo: Imported/CoordinateWiseAdditivity/gs003_coordinate_l1.lean:1352:0: 'PaperGS003.local_quotient_does_not_lift_to_weighted_quotient_succ' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (949 jobs).\n",
+        "axiom_audit_output": "e, Quot.sound]\nAX\tPaperGS003.orbit_uniform_l1_collapse\tPaperGS003.orbit_uniform_l1_collapse\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.orbit_weight_eq_of_isometric_single_edge_invariance\tPaperGS003.orbit_weight_eq_of_isometric_single_edge_invariance\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.orbit_weighted_l1_aggregation\tPaperGS003.orbit_weighted_l1_aggregation\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.realBasis.eq_1\tPaperGS003.realBasis.eq_1\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.realRestrict.eq_1\tPaperGS003.realRestrict.eq_1\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.scalar_total_lggr_obstruction_succ\tPaperGS003.scalar_total_lggr_obstruction_succ\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.single_edge_weighted_l1_total\tPaperGS003.single_edge_weighted_l1_total\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.total_kernel_refines_local_kernel\tPaperGS003.total_kernel_refines_local_kernel\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.total_quotient_does_not_lift_to_weighted_quotient_two_edges\tPaperGS003.total_quotient_does_not_lift_to_weighted_quotient_two_edges\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.total_quotient_projects_to_local_quotient\tPaperGS003.total_quotient_projects_to_local_quotient\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.uniform_scalar_pair_factors_through_local_kernel\tPaperGS003.uniform_scalar_pair_factors_through_local_kernel\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.uniform_weighted_total_factors_through_local_kernel\tPaperGS003.uniform_weighted_total_factors_through_local_kernel\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.uniform_weighted_total_invariant\tPaperGS003.uniform_weighted_total_invariant\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.unweightedTotalMap.eq_1\tPaperGS003.unweightedTotalMap.eq_1\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.unweighted_total_factors_through_local_kernel\tPaperGS003.unweighted_total_factors_through_local_kernel\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.unweighted_total_invariant\tPaperGS003.unweighted_total_invariant\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weightMap.eq_1\tPaperGS003.weightMap.eq_1\t[]\nAX\tPaperGS003.weight_invariant_with_weight_kernel\tPaperGS003.weight_invariant_with_weight_kernel\t[]\nAX\tPaperGS003.weight_not_invariant_succ\tPaperGS003.weight_not_invariant_succ\t[propext, Quot.sound]\nAX\tPaperGS003.weight_witness\tPaperGS003.weight_witness\t[propext, Quot.sound]\nAX\tPaperGS003.weight_witness_succ\tPaperGS003.weight_witness_succ\t[propext, Quot.sound]\nAX\tPaperGS003.weightedTotalMap.eq_1\tPaperGS003.weightedTotalMap.eq_1\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weighted_kernel_refines_local_kernel\tPaperGS003.weighted_kernel_refines_local_kernel\t[]\nAX\tPaperGS003.weighted_kernel_refines_total_kernel\tPaperGS003.weighted_kernel_refines_total_kernel\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weighted_quotient_projects_to_local_quotient\tPaperGS003.weighted_quotient_projects_to_local_quotient\t[Quot.sound]\nAX\tPaperGS003.weighted_quotient_projects_to_total_quotient\tPaperGS003.weighted_quotient_projects_to_total_quotient\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weighted_total_eq_scalar_unweighted_total_of_uniform_weights\tPaperGS003.weighted_total_eq_scalar_unweighted_total_of_uniform_weights\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weighted_total_invariant_with_total_kernel\tPaperGS003.weighted_total_invariant_with_total_kernel\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weighted_total_invariant_with_weight_kernel\tPaperGS003.weighted_total_invariant_with_weight_kernel\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weighted_total_not_invariant_succ\tPaperGS003.weighted_total_not_invariant_succ\t[propext, Classical.choice, Quot.sound]\nAX\tPaperGS003.weighted_total_witness_succ\tPaperGS003.weighted_total_witness_succ\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.CoordinateWiseAdditivity.gs003_coordinate_l1",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.L1ObstructionFramework.lp_general_certificate",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-FRAMEWORK-KKT-CERT"
+        ],
+        "dag_node_statuses": {
+          "L1-FRAMEWORK-KKT-CERT": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+        "sha256": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
+        "sha256_after_build": "f0364fa7b80f8bd494d99da2e9703461b1bf0b88d33e605e175c19fc58f325f7",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "general_finite_certificate_optimality"
+        ],
+        "cited_resolution": {
+          "general_finite_certificate_optimality": [
+            "general_finite_certificate_optimality"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "general_finite_certificate_optimality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/3] Replayed Imported.L1ObstructionFramework.lp_cochains\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:232:0: 'lp_pow_norm_eq_cast' does not depend on any axioms\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:233:0: 'lp_pow_norm_nonneg' depends on axioms: [propext, Quot.sound]\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:234:0: 'lp_defect_nonneg' depends on axioms: [propext, Quot.sound]\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:235:0: 'lp_pow_norm3_eq_cast' does not depend on any axioms\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:236:0: 'phi_p_3_nonneg' depends on axioms: [propext, Quot.sound]\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:237:0: 'cycle3_potential_sum_zero' depends on axioms: [propext, Quot.sound]\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:238:0: 'circulation_pairing_gauge_invariant' depends on axioms: [propext, Quot.sound]\ninfo: Imported/L1ObstructionFramework/lp_cochains.lean:239:0: 'gauge_fixed_kernel_trivial' depends on axioms: [propext, Quot.sound]\nℹ [3/3] Built Imported.L1ObstructionFramework.lp_general_certificate (2.9s)\ninfo: Imported/L1ObstructionFramework/lp_general_certificate.lean:151:0: 'dot_vec_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Imported/L1ObstructionFramework/lp_general_certificate.lean:152:0: 'dot_le_weighted_l1_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Imported/L1ObstructionFramework/lp_general_certificate.lean:153:0: 'general_finite_certificate_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tgeneral_finite_certificate_optimality\tgeneral_finite_certificate_optimality\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.L1ObstructionFramework.lp_general_certificate",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 2,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}
