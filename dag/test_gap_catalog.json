@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 3637 Derivation DAG Nodes",
-  "generated_at": "2026-11-20T07:24:30.823841+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 3646 Derivation DAG Nodes",
+  "generated_at": "2026-11-20T08:04:50.599596+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3637 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3645 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 3637,
-    "perfected_nodes": 755,
+    "total_nodes_audited": 3646,
+    "perfected_nodes": 768,
     "conditionally_perfected_nodes": 23,
-    "non_perfected_nodes": 2859,
+    "non_perfected_nodes": 2855,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 231,
-    "existing_tests_with_insufficient_execution_evidence": 214
+    "existing_tests_with_sufficient_execution_evidence": 232,
+    "existing_tests_with_insufficient_execution_evidence": 213
   },
   "nodes": {
     "DER-52": {
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 1067
+        "outgoing_edge_count": 1075
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 1067.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 1074.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -12491,7 +12491,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 25
+        "outgoing_edge_count": 26
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -22401,8 +22401,8 @@
         {
           "check": "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -30371,7 +30371,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 1,
-        "outgoing_edge_count": 6
+        "outgoing_edge_count": 7
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -140226,7 +140226,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 5
+        "outgoing_edge_count": 6
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -140237,7 +140237,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 5.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 6.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -140346,7 +140346,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -140357,7 +140357,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -146259,14 +146259,16 @@
       "id": "DER-10568",
       "code": "CW-M17-CATALOGUE",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Derivation-unit catalogue copied, no check binds it yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Pinned unit catalogue: 8526 groups partition 27073 listed member IDs",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 16,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/unit_catalogue.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146284,7 +146286,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146298,13 +146299,15 @@
       "id": "DER-10569",
       "code": "CW-M18-FIXTURES",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Observer editions, Bell replay, and obligation fixtures copied",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "M18 fixture custody, count identities, and replay boundaries",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
+        "lean_theorems_count": 11,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/observer_edition_fixtures.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146336,13 +146339,15 @@
       "id": "DER-10570",
       "code": "CW-M19-READMES",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Report memory, admission, and comparison-horizon notes copied",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "M19 report-memory notes: 26 copy bindings and a finite comparison horizon",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
+        "lean_theorems_count": 20,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m19_report_memory_notes.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146374,13 +146379,15 @@
       "id": "DER-10571",
       "code": "CW-M20-READMES",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Query and intervention planning notes copied",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "M20 query and intervention notes: 18 file bindings and finite planning bounds",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
+        "lean_theorems_count": 20,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m20_query_intervention_notes.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146412,13 +146419,15 @@
       "id": "DER-10572",
       "code": "CW-M21-READMES",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Deficiency and recovery certificate notes copied",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "M21 deficiency and recovery notes: 35 file bindings and finite integer certificates",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
+        "lean_theorems_count": 39,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146450,13 +146459,15 @@
       "id": "DER-10573",
       "code": "CW-M22-READMES",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Gluing, cycle, and cochain repair notes copied",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "M22 gluing, cycle, and cochain repair notes: 28 file bindings and section obstructions",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
+        "lean_theorems_count": 17,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs"
+        ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
@@ -146488,14 +146499,16 @@
       "id": "DER-10574",
       "code": "CW-M23-PROGRAMME",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Programme claim ledger and experiment protocols copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "M23 programme and protocol custody: 12 documents, 4 archive input paths, and semantic boundary",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 18,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m23_programme_protocols.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146513,7 +146526,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146540,7 +146552,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
+        "outgoing_edge_count": 1
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -146551,7 +146563,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -146777,14 +146789,16 @@
       "id": "DER-10581",
       "code": "CW-M30-REPLAY-OBS",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Observer-context replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Observer-context replay: 90 pinned copies, report fibers, evidence changes, and authority gates",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 16,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m30_replay_observer_context.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146802,7 +146816,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146816,14 +146829,16 @@
       "id": "DER-10582",
       "code": "CW-M31-REPLAY-INS",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Institution replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Institution replay: 90 copied files pinned, with selected warrant and recovery checks",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 20,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m31_replay_institution.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146841,7 +146856,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146855,14 +146869,16 @@
       "id": "DER-10583",
       "code": "CW-M32-REPLAY-DEC",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Deception-correction replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Deception-correction replay: 90 host byte pins and finite checks",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 24,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m32_replay_deception_correction.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146880,7 +146896,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146894,14 +146909,16 @@
       "id": "DER-10584",
       "code": "CW-M33-REPLAY-SIT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Situated-practice replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Situated-practice replay: manifest and byte check for 30 copied triplets",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 25,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m33_replay_situated_practice.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146919,7 +146936,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146933,14 +146949,16 @@
       "id": "DER-10585",
       "code": "CW-M34-REPLAY-MAT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Finite-cover replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Finite-cover replay: 90 host byte pins and local-overlap models",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 27,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m34_replay_finite_cover.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146958,7 +146976,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146972,14 +146989,16 @@
       "id": "DER-10586",
       "code": "CW-M35-ARCHIVE",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Archive reading and owed-node census copied, no check binds it yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Archive reading and owed-node census: five pinned snapshot files",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m35_archive_owed_census.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146997,7 +147016,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -152757,7 +152775,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 4
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -152768,7 +152786,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 3.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 4.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -155297,54 +155315,6 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
-          "item": "Gated suite execution evidence.",
-          "execution_status": "MUTATION_EXECUTION_VERIFIED",
-          "sufficient": true
-        }
-      ],
-      "adversarial_review": "PENDING"
-    },
-    "DER-15051": {
-      "id": "DER-15051",
-      "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
-      "layer": "5_INTERNAL_METATHEORY",
-      "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
-      "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)",
-      "current_coverage": {
-        "lean_theorems_count": 9,
-        "rust_checks": [
-          "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
-          "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs"
-        ],
-        "standalone_rust_mechanization": true,
-        "meta_validation_only": false,
-        "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
-      },
-      "adversary_1_findings": {
-        "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
-      },
-      "adversary_2_findings": {
-        "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
-      },
-      "key_adversarial_vulnerabilities": [
-        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
-      ],
-      "missing_unit_tests": [],
-      "missing_integration_tests": [],
-      "missing_end_to_end_tests": [],
-      "missing_mutation_tests": [],
-      "existing_tests_execution_evidence": [
-        {
-          "check": "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
           "item": "Gated suite execution evidence.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
@@ -158117,6 +158087,402 @@
       "missing_end_to_end_tests": [],
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-10605": {
+      "id": "DER-10605",
+      "code": "CW-AST03-CAPABILITY-ADEQUACY",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Finite observation adequacy for a declared capability profile",
+      "current_coverage": {
+        "lean_theorems_count": 10,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-10606": {
+      "id": "DER-10606",
+      "code": "CW-AST06-PAIRED-SOURCE-CONTROL",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "RUST_VERIFIED",
+      "title": "Source-checking policies tie on the 27-case shared-schedule replay",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/blind_source_strong_control.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 3,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host', 'ast06_shared_probe_fixture_terms']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'ast06_shared_probe_fixture_terms']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-10607": {
+      "id": "DER-10607",
+      "code": "CW-DISTINCT-VOICE-SUPPRESSION",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The distinct-voice suppression classifier refuses self-blocking",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "OWE-8040": {
+      "id": "OWE-8040",
+      "code": "CW-AST06-FIXTURE-TERMS",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "bucket": "OWED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "SUPPLIED_HOST_TERMS",
+      "title": "Supplied synthetic corpus and paired probe terms for AST-06",
+      "current_coverage": {
+        "lean_theorems_count": 0,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 0,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['ast06_shared_probe_fixture_terms']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['ast06_shared_probe_fixture_terms']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-15100": {
+      "id": "DER-15100",
+      "code": "TFQM-VARIETY-GRAPH-SMALL-GRAPHS",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Connected small graphs and marked-neighbourhood symmetry",
+      "current_coverage": {
+        "lean_theorems_count": 54,
+        "rust_checks": [],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-15101": {
+      "id": "DER-15101",
+      "code": "TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Finite classical-action wave branch sums",
+      "current_coverage": {
+        "lean_theorems_count": 4,
+        "rust_checks": [],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-15102": {
+      "id": "DER-15102",
+      "code": "TFQM-RAVERA-TRIANGLE-TREE-DRESSING",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Rational matrix tree dressing on a rooted triangle",
+      "current_coverage": {
+        "lean_theorems_count": 3,
+        "rust_checks": [],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-10608": {
+      "id": "DER-10608",
+      "code": "CW-OBSERVER-COMPLETION",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Observer completion by panels and binary plans",
+      "current_coverage": {
+        "lean_theorems_count": 18,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-10609": {
+      "id": "DER-10609",
+      "code": "CW-BENCHMARK-WARRANT",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Benchmark adequacy and conditional preservation of warrant",
+      "current_coverage": {
+        "lean_theorems_count": 3,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 1,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 1, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-15051": {
+      "id": "DER-15051",
+      "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+          "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
       "adversarial_review": "PENDING"
     }
   }

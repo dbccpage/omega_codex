@@ -1,5 +1,0 @@
-# Replay receipts hash working-tree bytes.
-lean4/** text eol=lf
-code/rust/** text eol=lf
-code/python/** text eol=lf
-dag/derivations/bqnf/fixtures/*.json text eol=lf

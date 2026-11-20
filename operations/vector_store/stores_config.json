@@ -1,0 +1,16 @@
+{
+  "primary_store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+  "stores": [
+    {
+      "id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "name": "anomalon_vec_store_001",
+      "role": "primary"
+    },
+    {
+      "id": "vs_6aff20e304608191aae6483eab1d590b",
+      "name": "anomalon_vec_store_002",
+      "role": "overflow"
+    }
+  ],
+  "max_files_per_store": 9950
+}

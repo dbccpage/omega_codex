@@ -72,6 +72,6 @@ The where-it-fails list for the classical-action paper, as TFQM states it: the p
 - [CountingFailure.lean](../../../lean4/WitnessedDifference/CountingFailure.lean)
 - [QuantumImports.lean](../../../lean4/WitnessedDifference/QuantumImports.lean)
 - [derivation_dag.json](../../../dag/derivation_dag.json) (IMG-04, DER-79, DER-94, TFQ-0690)
-- [source papers for the wave claim](../../../atlas/archive/150_external_papers/010_relational/barbour_mit_qm/)
+- [source papers for the wave claim](https://github.com/dbccpage/omega_codex/tree/c60083738f8ac35ddf85a890563cd84e41aa1dfd/atlas/archive/150_external_papers/010_relational/barbour_mit_qm/)
 - [TFQM review of Omega relevance](../../../dag/derivations/integration/source_reviews/tfqm-review-progress.md)
 - TFQM paths (other repository, not linked): `lean4/CHSHNormAdmission.lean`, `evidence/chsh_norm_admission/README.md`, `dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md`, `dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md`, `evidence/classical_action_wave/README.md`, `dag/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md`

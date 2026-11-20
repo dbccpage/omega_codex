@@ -961,23 +961,23 @@ fn tier1_f09_transport_norm_contraction_bound() {
 #[test]
 fn tier1_f10_canonical_dag_is_acyclic() {
     let order = dag_order();
-    assert_eq!(order.len(), 3637);
-    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3637);
+    assert_eq!(order.len(), 3646);
+    assert_eq!(order.iter().collect::<BTreeSet<_>>().len(), 3646);
 }
 
 #[test]
 fn tier1_f10_bucket_counts_exact_partition() {
-    assert_eq!(bucket_counts(), (924, 2703, 10));
+    assert_eq!(bucket_counts(), (945, 2691, 10));
 }
 
 #[test]
 fn tier1_f10_admission_edges_exact_count() {
-    assert_eq!(admission_edges(), 3789);
+    assert_eq!(admission_edges(), 3798);
 }
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 8207);
+    assert_eq!(dag().g("edges").items().len(), 8222);
 }
 
 // F11: Lean sources and receipts
@@ -1006,7 +1006,7 @@ fn tier1_f11_allowed_axioms_within_propext_and_quot_sound() {
 
 #[test]
 fn tier1_f11_theorem_census_exact_enumeration() {
-    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 19127);
+    assert_eq!(inventory().iter().map(|e| e.g("theorems_checked").as_i64().unwrap()).sum::<i64>(), 19485);
 }
 
 #[test]
@@ -1020,12 +1020,12 @@ fn tier1_f11_every_inventory_receipt_is_marked_verified() {
 #[test]
 fn tier1_f12_dag_and_audit_hold_the_same_nodes() {
     assert_eq!(id_set(dag().g("nodes")), id_set(audit().g("nodes")));
-    assert_eq!(id_set(dag().g("nodes")).len(), 3637);
+    assert_eq!(id_set(dag().g("nodes")).len(), 3646);
 }
 
 #[test]
 fn tier1_f12_perfected_nodes_exact_count() {
-    assert_eq!(summary("perfected_count"), Some(755));
+    assert_eq!(summary("perfected_count"), Some(768));
 }
 
 #[test]
@@ -1036,7 +1036,7 @@ fn tier1_f12_conditional_nodes_exact_enumeration() {
 
 #[test]
 fn tier1_f12_non_perfected_nodes_exact_count() {
-    assert_eq!(summary("non_perfected_count"), Some(2859));
+    assert_eq!(summary("non_perfected_count"), Some(2855));
 }
 
 #[test]
@@ -1054,7 +1054,7 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
     // the cognitive-warfare obligations OWE-8000..OWE-8034, the test civ obligations OWE-8035 and OWE-8036, the peel candidate count OWE-9000, the retention count OWE-9010, the repair-piece statements OWE-9030, the fold rule OWE-9300 and OWE-9301, the maps-test obligations OWE-10200 and OWE-10201, the Milestone 3 terms and obligations OWE-10300..OWE-10310, the Milestone 6 terms OWE-10600 and OWE-10601, the gravity obligations OWE-10700..OWE-10708, the phase-kernel obligations OWE-9500..OWE-9504, the certificate length obligation OWE-10900, and the
     // retirement obligations OWE-7000..OWE-7010, OWE-7050, OWE-7100..OWE-7122, OWE-7300..OWE-7326,
     // OWE-7600..OWE-7608 with their intake hub OWE-7999, and the owed cognitive-warfare
-    // milestone nodes DER-10568..DER-10574 and DER-10581..DER-10586.
+    // milestone nodes DER-10582..DER-10586.
     let expected: BTreeSet<String> = (1..=63)
         .filter(|k| *k != 11)
         .chain(110..=121)
@@ -1072,13 +1072,12 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
         .chain(7100..=7122)
         .chain(7300..=7326)
         .chain(7600..=7608)
-        .chain([7999])
+        .chain([7999, 8040])
         .chain(11000..=11004)
         .chain(8101..=8132)
         .map(|k| format!("OWE-{k:02}"))
-        .chain((10568..=10574).chain(10581..=10586).map(|k| format!("DER-{k}")))
         .collect();
-    assert_eq!(expected.len(), 2703);
+    assert_eq!(expected.len(), 2691);
     assert_eq!(owed, expected);
 }
 
@@ -1130,12 +1129,12 @@ fn tier1_f12_intake_bridge_census() {
 // F13: receipts and axiom dependencies
 #[test]
 fn tier1_f13_module_receipt_census() {
-    assert_eq!(inventory().len(), 673);
+    assert_eq!(inventory().len(), 693);
 }
 
 #[test]
 fn tier1_f13_audit_theorem_total() {
-    assert_eq!(summary("lean_formalized_total_theorems"), Some(19127));
+    assert_eq!(summary("lean_formalized_total_theorems"), Some(19485));
 }
 
 #[test]
@@ -1486,7 +1485,7 @@ fn tier2_f12_boundary_terms_catalog_providers_are_owe_or_img() {
 
 #[test]
 fn tier2_f12_boundary_audit_summary_total() {
-    assert_eq!(summary("total_nodes"), Some(3637));
+    assert_eq!(summary("total_nodes"), Some(3646));
 }
 
 #[test]
@@ -1620,13 +1619,13 @@ fn tier3_cross10_scope_says_constructive_and_refuses_the_continuum() {
 
 #[test]
 fn tier4_scenario01_dag_and_tripartite_audit_census() {
-    assert_eq!(dag_order().len(), 3637);
-    assert_eq!(bucket_counts(), (924, 2703, 10));
-    assert_eq!(admission_edges(), 3789);
-    assert_eq!(dag().g("edges").items().len(), 8207);
-    assert_eq!(summary("perfected_count"), Some(755));
+    assert_eq!(dag_order().len(), 3646);
+    assert_eq!(bucket_counts(), (945, 2691, 10));
+    assert_eq!(admission_edges(), 3798);
+    assert_eq!(dag().g("edges").items().len(), 8222);
+    assert_eq!(summary("perfected_count"), Some(768));
     assert_eq!(summary("conditionally_perfected_count"), Some(23));
-    assert_eq!(summary("non_perfected_count"), Some(2859));
+    assert_eq!(summary("non_perfected_count"), Some(2855));
 }
 
 #[test]
@@ -1687,7 +1686,7 @@ fn tier4_scenario05_claim_hygiene_and_receipt_gate() {
             assert!(!axioms.items().iter().any(|a| matches!(a.as_str(), Some("sorryAx") | Some("Classical.choice"))));
         }
     }
-    assert_eq!((inventory().len(), total), (673, 19127));
+    assert_eq!((inventory().len(), total), (693, 19485));
     // 3. open bridge obligations are not perfected
     for id in ["OWE-05", "OWE-06", "OWE-07", "OWE-08", "OWE-09", "OWE-10", "OWE-12", "OWE-13", "OWE-14", "OWE-15", "OWE-16", "OWE-17"] {
         assert_ne!(classification(id), "PERFECTED", "{id}");

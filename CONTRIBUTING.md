@@ -15,6 +15,7 @@ and three semantic mutations in Lean and Rust.
 The review distinguishes foreign recorded counters from performed replay and
 does not close the H campaign's open obligations.
 
+
 Omega Codex develops one reviewed piece at a time. Existing files remain in place. The immediate setup step adds no legacy source imports and changes no mathematical claims.
 
 ## Product exploration status — 2026-11-14
@@ -43,7 +44,8 @@ under `.lake/` before invoking the checker. See
 - Lean: `leanprover/lean4:v4.33.0`, pinned in `lean-toolchain`.
 - Lake: the package builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence` from `lean4/`.
 - Dependencies: Lean core only; no Mathlib or other Lake packages.
-- Languages: the repository is Rust and Lean only; it holds no Python. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept unchanged as records and are not run.
+- The main build and executable checks use Rust and Lean. The former Python checks were ported to Rust on 2026-11-12 (`code/rust/src/` for the kernels, `code/rust/checks/` for the repository checks). The historical scripts under `audit/` are kept as records.
+- [Cubical Agda](agda/README.md) has a standalone checker for the XOR presentation under OWE-350, with its own pinned tool and library.
 - Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
 - Local environment: no project dependency on PFP's environment.
 - CI: per-PR gates run through local-gate (`operations/cicd/gates.toml`); hosted Actions are not used.
@@ -97,13 +99,14 @@ This builds the scoped Lean target, runs the independent executable comparison,
 checks the source-bound theorem receipt, and rejects semantic definition mutants.
 The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
-Normal checks leave committed receipts unchanged. The current S3 and S4 gates
-explicitly check `operations/cicd/receipts/hypothesis_h_review/`; the earlier
-S3/S4 and relocation receipts remain historical evidence. The current firmware
-bundle and source-binding review are documented in that folder's README.
-`OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
-the separate PR stack integration regression/circuit receipts after a source review. Do not use it
-to refresh historical receipts or to conceal a failing comparison.
+Normal checks leave committed receipts unchanged. The S3 and S4 gates check
+the source-bound successors under
+[`s4/review/ast_dag_promotion/`](dag/derivations/integration/omega_products_2026-11-13/s4/review/ast_dag_promotion/).
+Earlier S3 and S4 receipts record the source configurations used in those runs.
+`OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` records the results of a fresh Lean replay at the active paths.
+The ATPU S4 gate checks the cross-built UF2 fixture in that directory against
+the current firmware sources and build identity. The firmware handoff below
+retains its own image and source manifest.
 
 ## Approved S4 software and firmware
 

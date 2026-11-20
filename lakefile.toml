@@ -62,7 +62,11 @@ defaultTargets = [
   # Milestone 8 (finite black holes); core only, no Mathlib.
   "BlackHoles",
   # Milestone 4 (Born weights and the observer); core only, no Mathlib.
-  "BornObserver"
+  "BornObserver",
+  "TfqmTensorShift",
+  "VarietyGraph",
+  "ClassicalActionWave",
+  "RaveraDfmTree"
 ]
 
 [[lean_lib]]
@@ -893,7 +897,7 @@ roots = [
 [[lean_lib]]
 name = "CognitiveWarfare"
 srcDir = "lean4"
-roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.TestCiv.WitnessIndependence", "CognitiveWarfare.TestCiv.IdentityAcrossPresentations", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials"]
+roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.CapabilityAdequacy", "CognitiveWarfare.SuppressionCorrection", "CognitiveWarfare.TestCiv.WitnessIndependence", "CognitiveWarfare.TestCiv.IdentityAcrossPresentations", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials", "CognitiveWarfare.ObserverCompletion", "CognitiveWarfare.BenchmarkWarrant"]
 
 # Cognitive warfare M19-M29 source modules, copied from cognitive_warfare@75e7487a and ported
 # from Lean 4.35 to 4.33 (shims only). Core only; axioms within propext and Quot.sound.
@@ -902,15 +906,18 @@ name = "CognitiveWarfareSource"
 srcDir = "lean4"
 roots = [
   "CognitiveWarfare.Source.AdaptiveQueries",
+  "CognitiveWarfare.Source.ArchiveOwedCensus",
   "CognitiveWarfare.Source.BoundedLoss",
   "CognitiveWarfare.Source.CapBoundedElimination",
   "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
   "CognitiveWarfare.Source.CheckedArchive",
   "CognitiveWarfare.Source.ContextGraphBoundary",
+  "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
   "CognitiveWarfare.Source.Divergence",
   "CognitiveWarfare.Source.FiberMinimax",
   "CognitiveWarfare.Source.FinitePrefixBudget",
   "CognitiveWarfare.Source.FiniteSupportGluing",
+  "CognitiveWarfare.Source.GluingCycleRepairNotes",
   "CognitiveWarfare.Source.InquiryBoundary",
   "CognitiveWarfare.Source.Institution",
   "CognitiveWarfare.Source.InstitutionsCore",
@@ -918,11 +925,21 @@ roots = [
   "CognitiveWarfare.Source.JointReportStopping",
   "CognitiveWarfare.Source.LatencyEndpoints",
   "CognitiveWarfare.Source.MinimumRSI",
+  "CognitiveWarfare.Source.ObserverEditionFixtures",
   "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+  "CognitiveWarfare.Source.ProgrammeProtocols",
   "CognitiveWarfare.Source.ProofKnowledgeObligations",
+  "CognitiveWarfare.Source.QueryInterventionNotes",
+  "CognitiveWarfare.Source.ReplayDeceptionCorrection",
+  "CognitiveWarfare.Source.ReplayFiniteCover",
+  "CognitiveWarfare.Source.ReplayInstitution",
+  "CognitiveWarfare.Source.ReplayObserverContext",
+  "CognitiveWarfare.Source.ReplaySituatedPractice",
   "CognitiveWarfare.Source.ReportFibers",
   "CognitiveWarfare.Source.ReportGroundedRanking",
+  "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
   "CognitiveWarfare.Source.SharedReportRanking",
+  "CognitiveWarfare.Source.UnitCatalogue",
   "CognitiveWarfare.Source.WholeFiberAcceptance"
 ]
 
@@ -1019,3 +1036,19 @@ roots = [
   # Diagonal retraction on Z[i] matrices (DER-12400); core only.
   "BornObserver.DiagonalRetraction"
 ]
+
+[[lean_lib]]
+name = "TfqmTensorShift"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "VarietyGraph"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "ClassicalActionWave"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "RaveraDfmTree"
+srcDir = "lean4"

@@ -152,27 +152,28 @@ $expectedInstDecls = @(
 )
 
 $expectedObsDecls = @(
-    "Experiment.ObserverCompletionModel.panel_decodes_iff_covers_unresolved",
-    "Experiment.ObserverCompletionModel.two_case_strict_vs_signedOff",
-    "Experiment.ObserverCompletionModel.pair_covered_locally_yet_jointly_banned",
-    "Experiment.ObserverCompletionModel.pair_covered_mutation_probe2_eq_target_solvable",
-    "Experiment.ObserverCompletionModel.adaptive_tree_factors_through_union_panel",
-    "Experiment.ObserverCompletionModel.four_world_tree_cost_two",
-    "Experiment.ObserverCompletionModel.four_world_panel_requires_all_three",
-    "Experiment.ObserverCompletionModel.non_cartesian_joint_disjoint_same_marginals",
-    "Experiment.ObserverCompletionModel.per_fiber_panel_strictly_beats_global",
-    "Experiment.ObserverCompletionModel.four_world_union_vs_path_billing"
+    "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved",
+    "CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff",
+    "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned",
+    "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable",
+    "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel",
+    "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
+    "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
+    "CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals",
+    "CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global",
+    "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing",
+    "Experiment.ObserverCompletionModel.usesProbe_mono",
+    "Experiment.ObserverCompletionModel.precommitment_blocks_cherry_picking",
+    "Experiment.ObserverCompletionModel.precommitted_benchmark_inadequate_for_external_capability",
+    "Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades",
+    "Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update"
 )
 
 Push-Location $OmegaRepoRoot
-$cwOlean = Join-Path $OmegaRepoRoot ".lake\build\lib\lean\CognitiveWarfare\Papers009to014.olean"
-$lakeBuildOut = ""
-if (-not (Test-Path $cwOlean)) {
-    $lakeBuildOut = (lake build CognitiveWarfare CognitiveWarfareSource 2>&1 | Out-String)
-    if ($LASTEXITCODE -ne 0) {
-        Pop-Location
-        throw "lake build CognitiveWarfare failed: $lakeBuildOut"
-    }
+$lakeBuildOut = (lake build CognitiveWarfare CognitiveWarfareSource CognitiveWarfare.ObserverCompletion CognitiveWarfare.BenchmarkWarrant 2>&1 | Out-String)
+if ($LASTEXITCODE -ne 0) {
+    Pop-Location
+    throw "Building institutional experiment dependencies failed: $lakeBuildOut"
 }
 $lean1Out = (lake env lean (Join-Path $ExperimentRoot "lean4\InstitutionalCorrectionModel.lean") 2>&1 | Out-String)
 $lean1Exit = $LASTEXITCODE

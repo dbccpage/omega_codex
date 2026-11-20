@@ -3450,6 +3450,9 @@
     "DER-15040": "B-PHYS",
     "DER-15041": "B-PHYS",
     "DER-15042": "B-PHYS",
-    "DER-15050": "B-GOV"
+    "DER-15050": "B-GOV",
+    "DER-15100": "R6",
+    "DER-15101": "B-PHYS",
+    "DER-15102": "B-PHYS"
   }
 }

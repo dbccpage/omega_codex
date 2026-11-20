@@ -14,7 +14,7 @@ use std::path::{Path, PathBuf};
 const MAP: [(&str, &str); 12] = [
     ("dag/derivation_dag.json", "dag/derivations/lggr/derivation_dag.json"),
     ("dag/derivations", "dag/derivations/lggr"),
-    ("atlas/archive/papers", "atlas/archive/040_lggr"),
+    ("atlas/archive/papers", "atlas/archive/100_lggr"),
     ("atlas/retired_code", "atlas/archive/120_lggr_retired_code"),
     ("atlas", "atlas"),
     ("lean4", "lean4/LGGR"),
@@ -26,7 +26,7 @@ const MAP: [(&str, &str); 12] = [
     (".github", "dag/derivations/lggr/.github"),
 ];
 
-/// (folder under `atlas/archive/papers/`, folder under `atlas/archive/040_lggr/`).
+/// (folder under `atlas/archive/papers/`, folder under `atlas/archive/100_lggr/`).
 /// The left name is the folder from the pinned LGGR commit, so a blob URL built
 /// from it still names the file at that commit. A paper that already carried a
 /// number keeps its title and takes the new number: `003_representation_…`
@@ -80,11 +80,11 @@ fn rename_paper(rest: &str, from_slot: bool) -> Option<String> {
 
 fn map_paper(p: &str) -> Option<String> {
     let rest = p.strip_prefix("atlas/archive/papers/")?;
-    rename_paper(rest, false).map(|tail| format!("atlas/archive/040_lggr/{tail}"))
+    rename_paper(rest, false).map(|tail| format!("atlas/archive/100_lggr/{tail}"))
 }
 
 fn unmap_paper(p: &str) -> Option<String> {
-    let rest = p.strip_prefix("atlas/archive/040_lggr/")?;
+    let rest = p.strip_prefix("atlas/archive/100_lggr/")?;
     rename_paper(rest, true).map(|tail| format!("atlas/archive/papers/{tail}"))
 }
 
@@ -139,13 +139,13 @@ mod tests {
                   "README.md", "MANIFEST.sha256"] {
             assert_eq!(unmap(&map(p)), p, "{p}");
         }
-        assert_eq!(map("atlas/archive/papers"), "atlas/archive/040_lggr");
+        assert_eq!(map("atlas/archive/papers"), "atlas/archive/100_lggr");
         assert_eq!(map("dag/derivations_other"), "dag/derivations_other");
 
         let mut expected = BTreeSet::new();
         for (stem, folder) in PAPER_DIRS {
             let logical = format!("atlas/archive/papers/{stem}");
-            let omega = format!("atlas/archive/040_lggr/{folder}");
+            let omega = format!("atlas/archive/100_lggr/{folder}");
             assert_eq!(map(&logical), omega, "{stem}");
             assert_eq!(unmap(&omega), logical, "{stem}");
             let file = format!("{logical}/claim.md");
@@ -153,12 +153,12 @@ mod tests {
             assert_eq!(unmap(&map(&file)), file, "{stem}");
             assert!(expected.insert((*folder).to_string()), "duplicate paper {stem}");
         }
-        let papers = omega_root().join("atlas/archive/040_lggr");
+        let papers = omega_root().join("atlas/archive/100_lggr");
         assert!(!papers.join("papers").exists(), "legacy papers/ wrapper must stay removed");
         assert!(!papers.join("source").exists(), "retired source/ wrapper must stay removed");
         assert!(
             !omega_root().join("atlas/archive/050_lggr_local_green_global_red").exists(),
-            "050_lggr_local_green_global_red must stay combined into 040_lggr"
+            "050_lggr_local_green_global_red must stay combined into 100_lggr"
         );
         assert!(
             !omega_root().join("atlas/lggr").exists(),

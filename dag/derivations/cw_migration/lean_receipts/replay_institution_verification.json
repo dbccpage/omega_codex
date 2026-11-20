@@ -1,0 +1,50 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ReplayInstitution.lean",
+  "source_sha256": "4714277f4d8ec861c203ee7baceedacd732b9166236ed2442ac831d89d89455f",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 20,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "manifest_counts": [
+      "propext"
+    ],
+    "manifest_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "warrant_iff": [],
+    "truth_only_control": [],
+    "tracking_le_correct": [],
+    "tracking_majority": [],
+    "echo_counts": [],
+    "five_threshold": [],
+    "tie_and_wrong_majority": [],
+    "echo_threshold_neutral": [],
+    "joint_controls": [
+      "propext"
+    ],
+    "joint_kernel": [],
+    "constant_coordinate": [],
+    "diagonal_not_enough": [],
+    "history_not_subset": [],
+    "path_gate": [],
+    "connected_but_constant": [],
+    "reopen_local_iff": [],
+    "clock_controls": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_scope": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

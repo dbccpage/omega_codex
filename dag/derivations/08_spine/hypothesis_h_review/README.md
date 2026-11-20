@@ -208,3 +208,7 @@ before this deferral.
 Each proposed slice needs its own source pin, theorem inputs, graph edges,
 Lean statement, executable witness/refusal checks and unresolved questions.
 None is presented as already authorized foreign-repository implementation.
+
+## Final main integration
+
+The checked checkpoint is `2e314a187e30527e84399bb4e0fa50d261d88055`. Its evidence remains unchanged. The current integration reconciles main `30e1715c395061dca93b15ff8178bd6c267e8f79`; [integration_verification.json](../../../../operations/cicd/receipts/hypothesis_h_review/merge_current_main/integration_verification.json) records 21 targeted Rust checks, 127 end-to-end metadata checks, four ledger checks and Rust DAG validation. The merged graph has 3,646 nodes, 8,222 links, 693 registered Lean modules and 19,485 theorems. Main supplies the 115 catalog terms and its obligation changes; H adds no term or closure. Lean execution remains deferred.

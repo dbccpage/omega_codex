@@ -369,65 +369,65 @@
       "source_basis": "theory_of_finite_quantum_mechanics/main@8a8c0e14e + unique projection_obstruction_taylor_review 117-circuit QPU design pilot",
       "artifacts": [
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
           "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction.tex",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.tex",
           "sha256": "02d45fcd9a12b63cb99684e91a6d076d06b7c6c83cf5d99c1da0396644aefdca"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction.pdf",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.pdf",
           "sha256": "cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac",
           "bytes": 500919,
           "pages": 84,
           "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt."
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
           "sha256": "f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.tex",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.tex",
           "sha256": "08904780aca198cf77bc4fd3f83400bbff74b40de58fe9be29a492856d9778c0"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.pdf",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.pdf",
           "sha256": "1b69c1b0e673810db495b043dc5a6c76bf0ec6e408d9aa9025958e2642d77682",
           "bytes": 69656,
           "pages": 6,
           "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt; embeds upstream 8a8c0e14e ReportLab cycle_comparison.pdf."
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/signed_cut_purity.py",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/signed_cut_purity.py",
           "sha256": "42dd892cbdbda3834e2ede86145baf486a56a0366044bca6614d2a88bd3b8b9e"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/lean4/SignedCutCycle.lean",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/lean4/SignedCutCycle.lean",
           "sha256": "4e59b808c083905d88bc78e722a78f5890264facbf35951deb7344a868c04a8a"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/entropy_taylor.rs",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/entropy_taylor.rs",
           "sha256": "e9c4749bf0a0a1b8a0982b64ef86b156a881797bac3fc23f1edb6a7dedb22be1"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/graph_state_timing.rs",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/graph_state_timing.rs",
           "sha256": "ff3c444be33d8443a61264530c7b57daa30d7ddb26fed3fdb39b4dfa806f9f0b"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/republication/qpu_experiment.py",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/republication/qpu_experiment.py",
           "sha256": "98a6c2476d1b85d9e31e4337963c8dd34d5274020d85697ce84edd5605a4e7d3"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
           "sha256": "d1b6001ddcc544b5c66086f508440f425ece1394362f72c009135240ee91a9f9"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_plan.json",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_plan.json",
           "sha256": "939913cc6f1e397ef7eaebf730afa04329af153556734a755634caa8254272ea"
         },
         {
-          "path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/dist/projection_obstruction_v6.9.26.zip",
+          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/dist/projection_obstruction_v6.9.26.zip",
           "sha256": "35de8b1b6fc1553c078f6911c8779be4f4b27e7c15867a36a3637b4d1788b7c9",
           "bytes": 6519862,
           "member_count": 246
@@ -7147,6 +7147,205 @@
       ]
     },
     {
+      "module": "CognitiveWarfare.Source.UnitCatalogue",
+      "source": "lean4/CognitiveWarfare/Source/UnitCatalogue.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ObserverEditionFixtures",
+      "source": "lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
+      "source": "lean4/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/report_memory_horizon_notes_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.QueryInterventionNotes",
+      "source": "lean4/CognitiveWarfare/Source/QueryInterventionNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
+      "source": "lean4/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json",
+      "theorems_checked": 39,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.GluingCycleRepairNotes",
+      "source": "lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ProgrammeProtocols",
+      "source": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayObserverContext",
+      "source": "lean4/CognitiveWarfare/Source/ReplayObserverContext.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.CapabilityAdequacy",
+      "source": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+      "receipt": "dag/derivations/cw_migration/capability_adequacy_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.SuppressionCorrection",
+      "source": "lean4/CognitiveWarfare/SuppressionCorrection.lean",
+      "receipt": "dag/derivations/cw_migration/suppression_correction_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "VarietyGraph",
+      "source": "lean4/VarietyGraph.lean",
+      "receipt": "dag/derivations/integration/tfqm/variety_graph_verification.json",
+      "theorems_checked": 54,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClassicalActionWave",
+      "source": "lean4/ClassicalActionWave.lean",
+      "receipt": "dag/derivations/integration/tfqm/classical_action_wave_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "RaveraDfmTree",
+      "source": "lean4/RaveraDfmTree.lean",
+      "receipt": "dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayInstitution",
+      "source": "lean4/CognitiveWarfare/Source/ReplayInstitution.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_institution_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayDeceptionCorrection",
+      "source": "lean4/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_deception_correction_verification.json",
+      "theorems_checked": 24,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplaySituatedPractice",
+      "source": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_situated_practice_verification.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayFiniteCover",
+      "source": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_finite_cover_verification.json",
+      "theorems_checked": 27,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ArchiveOwedCensus",
+      "source": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/archive_owed_census_verification.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "source": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.BenchmarkWarrant",
+      "source": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/benchmark_warrant_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "WitnessedDifference.EngineCertificateBoundary",
       "source": "lean4/WitnessedDifference/EngineCertificateBoundary.lean",
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_certificate_boundary_verification.json",
@@ -7581,7 +7780,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
-          "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+          "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
         ]
       },
       "holds_on": [
@@ -7689,7 +7888,7 @@
           "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-          "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+          "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
         ],
         "lean_module": "PrimitiveDifference"
       },
@@ -7760,7 +7959,7 @@
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
-          "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+          "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
         ],
         "lean_module": "TorsorAndOperations",
         "rust_modules": [
@@ -10593,7 +10792,7 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
-          "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+          "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
         ],
         "rust_checks": []
       },
@@ -18709,14 +18908,14 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
           "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.yaml",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/release_review.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/release_identity.json"
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.yaml",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/release_review.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/release_identity.json"
         ]
       }
     },
@@ -19378,9 +19577,9 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/critical_window.json",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md"
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/critical_window.json",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md"
         ]
       }
     },
@@ -19490,10 +19689,10 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md",
-          "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/release_review.md"
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+          "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/release_review.md"
         ]
       },
       "claim_alignment": {
@@ -34466,7 +34665,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Boole from the Primitive Difference: Two-Slot Carrier as Bool, Shannon Expansion, NAND Completeness and the Reversible Embedding",
-      "statement": "In lean4/Computation/BooleFromDifference.lean (new core-only derivation on the two-slot carrier of DER-01 for the route of atlas/archive/090_computation_complexity_pvnp/from_first_mark_to_quantum_computing.md sections 1 and 5; no legacy Lean; layer formal distinction and structural obstruction, no physical reading): on any type with a fixed-point-free involution c and a point a such that every element is a or c a (admission two_slot_carrier), reading a as false gives maps toBool and ofBool that are mutually inverse (toBool_ofBool, ofBool_toBool) and send c to not (toBool_counterpart); without the two-slot hypothesis the transfer fails (toBool_counterpart_needs_two_slot), and the carrier of DER-01 is such a carrier (primitive_difference_two_slot). The Boolean laws hold by cases (boole_laws). Formulas in the difference of DER-01 and constants denote affine functions (xorForm_affine), conjunction is not affine (andFn_not_affine), so the difference alone does not express and (and_not_xor_expressible); formulas in and, or and constants are monotone (monoForm_monotone), so they do not express not (not_monotone_expressible). With an admitted NAND (admission admitted_conjunction): the multiplexer evaluates as stated (eval_mux), Shannon expansion f = (x and f1) or (not x and f0) holds (shannon_expansion), and every n-input Boolean function has a NAND formula of size at most budget n with budget 0 = 3 and budget (n+1) = 2 budget n + 7 (nand_complete), that is 10 2^n - 7 (budget_closed); the size bound is an upper bound for this construction, not a minimum. The map (x, y) to (x, y xor f x) is a self-inverse injection that reads f in its second slot (revEmbed_involutive, revEmbed_injective, revEmbed_reads_f). Helper statements: cons_zero, cons_succ, cons_eta (own vector cons, Fin.cons is not core), NandForm.eval_lift, NandForm.size_lift, ite_bool_select.",
+      "statement": "In lean4/Computation/BooleFromDifference.lean (new core-only derivation on the two-slot carrier of DER-01 for the route of experiments/computation/from_first_mark_to_quantum_computing.md sections 1 and 5; no legacy Lean; layer formal distinction and structural obstruction, no physical reading): on any type with a fixed-point-free involution c and a point a such that every element is a or c a (admission two_slot_carrier), reading a as false gives maps toBool and ofBool that are mutually inverse (toBool_ofBool, ofBool_toBool) and send c to not (toBool_counterpart); without the two-slot hypothesis the transfer fails (toBool_counterpart_needs_two_slot), and the carrier of DER-01 is such a carrier (primitive_difference_two_slot). The Boolean laws hold by cases (boole_laws). Formulas in the difference of DER-01 and constants denote affine functions (xorForm_affine), conjunction is not affine (andFn_not_affine), so the difference alone does not express and (and_not_xor_expressible); formulas in and, or and constants are monotone (monoForm_monotone), so they do not express not (not_monotone_expressible). With an admitted NAND (admission admitted_conjunction): the multiplexer evaluates as stated (eval_mux), Shannon expansion f = (x and f1) or (not x and f0) holds (shannon_expansion), and every n-input Boolean function has a NAND formula of size at most budget n with budget 0 = 3 and budget (n+1) = 2 budget n + 7 (nand_complete), that is 10 2^n - 7 (budget_closed); the size bound is an upper bound for this construction, not a minimum. The map (x, y) to (x, y xor f x) is a self-inverse injection that reads f in its second slot (revEmbed_involutive, revEmbed_injective, revEmbed_reads_f). Helper statements: cons_zero, cons_succ, cons_eta (own vector cons, Fin.cons is not core), NandForm.eval_lift, NandForm.size_lift, ite_bool_select.",
       "research_map_refs": [
         "N03",
         "N04",
@@ -34528,7 +34727,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Binary Coding of Marks: Injective Word Codes and the Exact Fixed Width N <= 2^w",
-      "statement": "In lean4/Computation/BinaryCoding.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean COMP-C8 codeWidth, bits, bits_injective, enc, encodeWord, decode_encode, encodeWord_injective, encodeMarks, encodeMarks_injective and the COMP-C8 minimality fence, with atlas/archive/090_computation_complexity_pvnp/computation_proofs.md section 1.9; layer operational specification and structural obstruction, no physical reading): numbers below 2^w have w-bit codes computed by division (toBits, ofBits) with ofBits_toBits, toBits_ofBits, ofBits_lt, toBits_length, bitval and toBits_injective, using an own mod_two_mul (core Nat.mod_mul depends on Classical.choice). Floor, with task injective coding of N letters, comparison class fixed-width letter codes into Bool strings and cost measure the width w: an injective code of N letters at width w exists iff N <= 2^w (code_exists_of_le, le_of_code, code_exists_iff), so at N = 2^k the exact width is k (exact_width_pow) and the legacy width clog N + 1 is one more than needed for letter codes. For a supplied letter index below 2^w with a partial inverse (admission letter_enumeration), the word code is a monoid map (encWord_nil, encWord_append), has length w |word| (encWord_length), is decoded by a fuel-bounded decoder (decFuel_encWord, decWord_encWord) and is injective (encWord_injective); width 0 collapses words over one letter (width_zero_collapses), so for words the legacy width 1 at one letter is the least that decodes; relabelling the two digits by any injective map keeps the word code injective (encWord_marks_injective, admission two_separated_marks). Counting form only: no entropy or probability statement (that is owed, OWE-59).",
+      "statement": "In lean4/Computation/BinaryCoding.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean COMP-C8 codeWidth, bits, bits_injective, enc, encodeWord, decode_encode, encodeWord_injective, encodeMarks, encodeMarks_injective and the COMP-C8 minimality fence, with experiments/computation/computation_proofs.md section 1.9; layer operational specification and structural obstruction, no physical reading): numbers below 2^w have w-bit codes computed by division (toBits, ofBits) with ofBits_toBits, toBits_ofBits, ofBits_lt, toBits_length, bitval and toBits_injective, using an own mod_two_mul (core Nat.mod_mul depends on Classical.choice). Floor, with task injective coding of N letters, comparison class fixed-width letter codes into Bool strings and cost measure the width w: an injective code of N letters at width w exists iff N <= 2^w (code_exists_of_le, le_of_code, code_exists_iff), so at N = 2^k the exact width is k (exact_width_pow) and the legacy width clog N + 1 is one more than needed for letter codes. For a supplied letter index below 2^w with a partial inverse (admission letter_enumeration), the word code is a monoid map (encWord_nil, encWord_append), has length w |word| (encWord_length), is decoded by a fuel-bounded decoder (decFuel_encWord, decWord_encWord) and is injective (encWord_injective); width 0 collapses words over one letter (width_zero_collapses), so for words the legacy width 1 at one letter is the least that decodes; relabelling the two digits by any injective map keeps the word code injective (encWord_marks_injective, admission two_separated_marks). Counting form only: no entropy or probability statement (that is owed, OWE-59).",
       "research_map_refs": [
         "N09",
         "N10",
@@ -34663,7 +34862,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Words and Rewriting over Admitted Marks: Separated Alphabets, Renaming, One-Hole Contexts, Decided Bounded Reach with a Sound Verdict, and Supply Growth",
-      "statement": "In lean4/Computation/WordRewriting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean sections C1 to C4, following atlas/archive/090_computation_complexity_pvnp/computation_proofs.md sections 1.0 to 1.5 and 1.10; Step, Reach and inRules imported from Computation.Rewriting; layer operational specification, with a formal distinction (unary separation) and a structural obstruction (no closed bound for a regime reaching every length)): C1: on the legacy custody copy of the Genesis event semantics stepE, data i, j of a regime are unarily separated if some admitted unary form has an instance at exactly one of them; the test is a search over the explicit list of form indices and is decidable (unarySep_iff, pairwiseSeparated_iff); for every n the canonical regime with n data, n-1 unary forms and the instances (i,[i]) for i < n-1 is pairwise separated (canonicalRegime_pairwise, canonicalRegime_forms_length; n = 4 also decided, canonicalRegime_four_pairwise_decide) and is reached by stepE from the empty regime through the explicit history of n datum admissions, n-1 unary form admissions and the n-1 diagonal instances, of length n + 2(n-1) (canonicalRegime_replay, canonicalHistory_length); a regime with no forms collapses every pair (collapsed_of_no_forms, two_data_without_forms_collapsed). C2: a letter map carries steps and reaches to steps and reaches under the image rules (Step.map_step, Reach.map_reach); for an injective map every step or reach from a renamed word is the image of one from the source and a reach between renamed words comes from a reach (Step.exists_step_of_map, Reach.exists_reach_of_map, Reach.of_map), and the constant map on Bool shows injectivity is needed (of_map_needs_injective). A Genesis context List (Option a) has exactly one hole iff it is u, hole, v (oneHole_iff_split, holes_ofSplit), the split is unique (ofSplit_injective) and plugging d gives u ++ [d] ++ v (plug1_ofSplit, plug1_ofSplit_context). C3: for a list of letters, wordsLE letters L is an explicit list whose members are the words of length at most L when every letter is listed (mem_wordsLE), of length powSum k L = sum_{i<=L} k^i with k the number of listed letters (length_wordsLE, powSum_eq_sum), and duplicate-free for a duplicate-free alphabet (wordsLE_nodup; a repeated letter gives duplicates, wordsLE_dup_letter); the successor list of a finite rule list is exactly the one-step relation (mem_succList); bounded reach is decided by an explicit Bool search, the endpoints of bounded walks with at most N+1 nodes for N the number of bounded words, correct both ways over a complete enumeration with no bound hypothesis on the start (decideReachB_iff, mem_reachSet), sufficiency by loop removal and a constructive pigeonhole (Walk.nodup_shortcut, nodup_length_le_of_subset), and an incomplete enumeration misses a two-step reach (decideReachB_needs_complete); the closure test includes the start guard |a| <= L, so a start longer than L is never closed; the three-valued verdict is sound for every start: reachable gives a reach (verdict_reachable_sound, no hypothesis), unreachable gives no reach at any length when the alphabet is complete (verdict_unreachable_sound, no bound hypothesis on the start; countermodel verdict_unreachable_needs_complete), boundExceeded means |a| > L or comes with a word on the search list, a bounded reach to it and a step to a word longer than L (verdict_boundExceeded_witness); at L = 1 the start [t,t] with the one rule [t,t] -> [f] reaches [f] with no bounded reach and gets boundExceeded (long_start_shrink_verdict), and a growing Bool regime whose search list has no successor beyond L = 1 < |a| = 2 gets boundExceeded, not unreachable, on a reachable target (long_start_grow_verdict); inside the bound the search list holds only listed words (reachSet_subset_wordsLE; the start bound is needed, reachSet_subset_needs_bound); every reach is a bounded reach at some bound L >= |a| (Reach.exists_bound), and a closed search makes reach and bounded reach agree (reach_iff_reachB_of_closed). If a regime reaches words of every length from a, it is closed at no bound and its verdict is never unreachable (not_closed_of_unbounded, verdict_ne_unreachable_of_unbounded; growRules_unbounded), and a growing Nat regime closed under an empty letter list shows completeness is needed (not_closed_needs_complete). C4: k datum admissions raise the data count by exactly k, so every count is reached from the empty regime (replay_admitDatum_replicate, genesis_unbounded_admission), and no event or history lowers it (stepE_data_mono, replayE_data_mono); for natural sequences with s(n+1) = s n - d n + b n and d n < b n, s n >= s 0 + n (supply_growth), the births b n are an input, and with d = b = 0 the bound fails (supply_growth_needs_births); with d <= s and d <= b the step is exactly s + (b - d) (supply_step_exact, each hypothesis with a countermodel). Differences from the legacy: Finset closure replaced by a list search with fuel and loop removal; succB gives no successor to a word longer than L and the closure test carries the start guard, so the decision and the unreachable verdict need no bound hypothesis on the start, and for a start longer than L the verdict is boundExceeded unless b = a, where the legacy verdict can be reachable (through an unbounded first step) or unreachable; the legacy hypothesis d n <= s n of supply_growth is dropped because the conclusion does not need it under truncated subtraction; Finset.card statements are restated as list lengths and Nodup. Admissions: Lean core host, the Genesis event semantics stepE (declared custody copy), a declared rule list over a mark type with decidable equality, an enumerated alphabet (completeness and no-duplicates as explicit hypotheses where used), a declared length bound, supplied births. No minimum is claimed: n-1 forms is the cost of the construction, and the fuel is sufficient, not least. OPEN/OWED: unbounded fresh-mark supply stays the declared property UnboundedSupply (O06); the right-runner instance is slice C05; the identity convention, Mark2, the context counts and the atlas 1.3 arity count |u|+|v| = a-1 are not carried.",
+      "statement": "In lean4/Computation/WordRewriting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisComputation.lean sections C1 to C4, following experiments/computation/computation_proofs.md sections 1.0 to 1.5 and 1.10; Step, Reach and inRules imported from Computation.Rewriting; layer operational specification, with a formal distinction (unary separation) and a structural obstruction (no closed bound for a regime reaching every length)): C1: on the legacy custody copy of the Genesis event semantics stepE, data i, j of a regime are unarily separated if some admitted unary form has an instance at exactly one of them; the test is a search over the explicit list of form indices and is decidable (unarySep_iff, pairwiseSeparated_iff); for every n the canonical regime with n data, n-1 unary forms and the instances (i,[i]) for i < n-1 is pairwise separated (canonicalRegime_pairwise, canonicalRegime_forms_length; n = 4 also decided, canonicalRegime_four_pairwise_decide) and is reached by stepE from the empty regime through the explicit history of n datum admissions, n-1 unary form admissions and the n-1 diagonal instances, of length n + 2(n-1) (canonicalRegime_replay, canonicalHistory_length); a regime with no forms collapses every pair (collapsed_of_no_forms, two_data_without_forms_collapsed). C2: a letter map carries steps and reaches to steps and reaches under the image rules (Step.map_step, Reach.map_reach); for an injective map every step or reach from a renamed word is the image of one from the source and a reach between renamed words comes from a reach (Step.exists_step_of_map, Reach.exists_reach_of_map, Reach.of_map), and the constant map on Bool shows injectivity is needed (of_map_needs_injective). A Genesis context List (Option a) has exactly one hole iff it is u, hole, v (oneHole_iff_split, holes_ofSplit), the split is unique (ofSplit_injective) and plugging d gives u ++ [d] ++ v (plug1_ofSplit, plug1_ofSplit_context). C3: for a list of letters, wordsLE letters L is an explicit list whose members are the words of length at most L when every letter is listed (mem_wordsLE), of length powSum k L = sum_{i<=L} k^i with k the number of listed letters (length_wordsLE, powSum_eq_sum), and duplicate-free for a duplicate-free alphabet (wordsLE_nodup; a repeated letter gives duplicates, wordsLE_dup_letter); the successor list of a finite rule list is exactly the one-step relation (mem_succList); bounded reach is decided by an explicit Bool search, the endpoints of bounded walks with at most N+1 nodes for N the number of bounded words, correct both ways over a complete enumeration with no bound hypothesis on the start (decideReachB_iff, mem_reachSet), sufficiency by loop removal and a constructive pigeonhole (Walk.nodup_shortcut, nodup_length_le_of_subset), and an incomplete enumeration misses a two-step reach (decideReachB_needs_complete); the closure test includes the start guard |a| <= L, so a start longer than L is never closed; the three-valued verdict is sound for every start: reachable gives a reach (verdict_reachable_sound, no hypothesis), unreachable gives no reach at any length when the alphabet is complete (verdict_unreachable_sound, no bound hypothesis on the start; countermodel verdict_unreachable_needs_complete), boundExceeded means |a| > L or comes with a word on the search list, a bounded reach to it and a step to a word longer than L (verdict_boundExceeded_witness); at L = 1 the start [t,t] with the one rule [t,t] -> [f] reaches [f] with no bounded reach and gets boundExceeded (long_start_shrink_verdict), and a growing Bool regime whose search list has no successor beyond L = 1 < |a| = 2 gets boundExceeded, not unreachable, on a reachable target (long_start_grow_verdict); inside the bound the search list holds only listed words (reachSet_subset_wordsLE; the start bound is needed, reachSet_subset_needs_bound); every reach is a bounded reach at some bound L >= |a| (Reach.exists_bound), and a closed search makes reach and bounded reach agree (reach_iff_reachB_of_closed). If a regime reaches words of every length from a, it is closed at no bound and its verdict is never unreachable (not_closed_of_unbounded, verdict_ne_unreachable_of_unbounded; growRules_unbounded), and a growing Nat regime closed under an empty letter list shows completeness is needed (not_closed_needs_complete). C4: k datum admissions raise the data count by exactly k, so every count is reached from the empty regime (replay_admitDatum_replicate, genesis_unbounded_admission), and no event or history lowers it (stepE_data_mono, replayE_data_mono); for natural sequences with s(n+1) = s n - d n + b n and d n < b n, s n >= s 0 + n (supply_growth), the births b n are an input, and with d = b = 0 the bound fails (supply_growth_needs_births); with d <= s and d <= b the step is exactly s + (b - d) (supply_step_exact, each hypothesis with a countermodel). Differences from the legacy: Finset closure replaced by a list search with fuel and loop removal; succB gives no successor to a word longer than L and the closure test carries the start guard, so the decision and the unreachable verdict need no bound hypothesis on the start, and for a start longer than L the verdict is boundExceeded unless b = a, where the legacy verdict can be reachable (through an unbounded first step) or unreachable; the legacy hypothesis d n <= s n of supply_growth is dropped because the conclusion does not need it under truncated subtraction; Finset.card statements are restated as list lengths and Nodup. Admissions: Lean core host, the Genesis event semantics stepE (declared custody copy), a declared rule list over a mark type with decidable equality, an enumerated alphabet (completeness and no-duplicates as explicit hypotheses where used), a declared length bound, supplied births. No minimum is claimed: n-1 forms is the cost of the construction, and the fuel is sufficient, not least. OPEN/OWED: unbounded fresh-mark supply stays the declared property UnboundedSupply (O06); the right-runner instance is slice C05; the identity convention, Mark2, the context counts and the atlas 1.3 arity count |u|+|v| = a-1 are not carried.",
       "research_map_refs": [
         "N02",
         "N12",
@@ -34787,7 +34986,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Turing Machines by Word Rewriting: TM0 Step Simulation Both Ways, Halting as Irreducible Reach, Finite Rule List and the Right-Runner",
-      "statement": "In lean4/Computation/TuringRewriting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisCompTM.lean, with atlas/archive/090_computation_complexity_pvnp/computation_proofs.md section 1.6 and the runner part of section 1.5; layer operational specification, no physical reading): for an own core TM0 model (tape alphabet Gamma with declared blank default, states Lambda, Machine = Lambda -> Gamma -> Option (Lambda x Stmt) with Stmt = write b | moveLeft | moveRight, configurations with a state, a head symbol and left and right cell lists nearest first, a move past the end of a list reading a blank) and the blank convention CfgEq (same state and head, each half equal up to trailing blanks, l ++ b^n = l' ++ b^m), BlankEq is an equivalence generated by padding, the least equivalence relating l and l ++ b^n (blankEq_pad, blankEq_least, blankEq_equivalence, cfgEq_equivalence); the machine step respects CfgEq (step_congr, step_congr_none) and halting is invariant under it (halts_congr). Over the marks Gamma + Lambda + {lend, rend} the configuration word is lend left^rev q a right rend (cfgWord); every configuration has a word (rep_exists), a word represents at most one configuration up to CfgEq (rep_unique) and the unpadded word determines the list configuration (cfgWord_injective), and the represented set is a whole CfgEq class (rep_congr). The rules (Rules) are q a -> q' b for write, q a c -> a q' c and q a rend -> a q' blank rend for move right, c q a -> q' c a and lend q a -> lend q' blank a for move left; a machine step is one rewrite step from every representing word (word_step_fwd, step_fwd), every rewrite step from a representing word is the machine step and lands on a word representing the next configuration (word_step_bwd, step_bwd), the rewriting is deterministic on configuration words (word_step_deterministic), and a represented word is irreducible iff the machine has no transition (irreducible_iff_halted); the same for the closures (reaches_fwd, reach_bwd), and the machine halts from c iff some word reachable from a word representing c is irreducible (halts_iff). For explicit lists gs, qs covering Gamma and Lambda, the finite rule list ruleList is equivalent to Rules as inRules and for reach (mem_ruleList_sound without hypotheses, mem_ruleList_complete, inRules_ruleList_iff, reach_ruleList_iff), and the mark list has length |gs| + |qs| + 2, contains every mark and is duplicate-free when gs and qs are (allMarks_length, mem_allMarks, allMarks_nodup). The right-runner (one state over Bool, always move right) reaches from the blank tape a word of length n + 4 for every n (runner_reach, runnerWord_length, runner_unbounded), so no length bound L holds on its reach set, also for its finite rule list (runner_not_reachBounded, runner_ruleList_not_reachBounded), and it never halts (runner_never_halts); positive control: writeOne halts from the blank tape and reaches an irreducible word (writeOne_halts, writeOne_irreducible). Countermodels: halts_iff needs the representation hypothesis (halts_iff_needs_rep: the empty word is irreducible for the runner, which never halts), so does step_bwd (step_bwd_needs_rep), completeness of the rule list needs the symbol cover and the state cover (ruleList_needs_cover, ruleList_needs_state_cover), and rep_unique cannot conclude equality: one word represents the list configurations with left [] and [blank] (rep_unique_not_eq). Differences from the source: Mathlib Turing.TM0, Tape and ListBlank are replaced by the own list model with the relation CfgEq in place of the quotient tape, so rep_unique concludes CfgEq rather than equality; Fintype.card in card_sym is replaced by explicit enumerations; the legacy runner_not_closed and runner_unboundedSupply (stated with the bounded-search Closed and UnboundedSupply) are restated as the local ReachBounded, which a closed bounded reach set implies. Admissions: Lean core host, the declared machine model and blank, the blank convention CfgEq, the word encoding with two end markers, explicit enumerations. No minimum is claimed; the mark count is an exact count of the declared mark type. OPEN/OWED: the link of ReachBounded to the bounded verdict of the word-rewriting slice, a fixed interpreter machine in the rewriting model (O05), the TM0 step-count cost model (O04).",
+      "statement": "In lean4/Computation/TuringRewriting.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/GenesisCompTM.lean, with experiments/computation/computation_proofs.md section 1.6 and the runner part of section 1.5; layer operational specification, no physical reading): for an own core TM0 model (tape alphabet Gamma with declared blank default, states Lambda, Machine = Lambda -> Gamma -> Option (Lambda x Stmt) with Stmt = write b | moveLeft | moveRight, configurations with a state, a head symbol and left and right cell lists nearest first, a move past the end of a list reading a blank) and the blank convention CfgEq (same state and head, each half equal up to trailing blanks, l ++ b^n = l' ++ b^m), BlankEq is an equivalence generated by padding, the least equivalence relating l and l ++ b^n (blankEq_pad, blankEq_least, blankEq_equivalence, cfgEq_equivalence); the machine step respects CfgEq (step_congr, step_congr_none) and halting is invariant under it (halts_congr). Over the marks Gamma + Lambda + {lend, rend} the configuration word is lend left^rev q a right rend (cfgWord); every configuration has a word (rep_exists), a word represents at most one configuration up to CfgEq (rep_unique) and the unpadded word determines the list configuration (cfgWord_injective), and the represented set is a whole CfgEq class (rep_congr). The rules (Rules) are q a -> q' b for write, q a c -> a q' c and q a rend -> a q' blank rend for move right, c q a -> q' c a and lend q a -> lend q' blank a for move left; a machine step is one rewrite step from every representing word (word_step_fwd, step_fwd), every rewrite step from a representing word is the machine step and lands on a word representing the next configuration (word_step_bwd, step_bwd), the rewriting is deterministic on configuration words (word_step_deterministic), and a represented word is irreducible iff the machine has no transition (irreducible_iff_halted); the same for the closures (reaches_fwd, reach_bwd), and the machine halts from c iff some word reachable from a word representing c is irreducible (halts_iff). For explicit lists gs, qs covering Gamma and Lambda, the finite rule list ruleList is equivalent to Rules as inRules and for reach (mem_ruleList_sound without hypotheses, mem_ruleList_complete, inRules_ruleList_iff, reach_ruleList_iff), and the mark list has length |gs| + |qs| + 2, contains every mark and is duplicate-free when gs and qs are (allMarks_length, mem_allMarks, allMarks_nodup). The right-runner (one state over Bool, always move right) reaches from the blank tape a word of length n + 4 for every n (runner_reach, runnerWord_length, runner_unbounded), so no length bound L holds on its reach set, also for its finite rule list (runner_not_reachBounded, runner_ruleList_not_reachBounded), and it never halts (runner_never_halts); positive control: writeOne halts from the blank tape and reaches an irreducible word (writeOne_halts, writeOne_irreducible). Countermodels: halts_iff needs the representation hypothesis (halts_iff_needs_rep: the empty word is irreducible for the runner, which never halts), so does step_bwd (step_bwd_needs_rep), completeness of the rule list needs the symbol cover and the state cover (ruleList_needs_cover, ruleList_needs_state_cover), and rep_unique cannot conclude equality: one word represents the list configurations with left [] and [blank] (rep_unique_not_eq). Differences from the source: Mathlib Turing.TM0, Tape and ListBlank are replaced by the own list model with the relation CfgEq in place of the quotient tape, so rep_unique concludes CfgEq rather than equality; Fintype.card in card_sym is replaced by explicit enumerations; the legacy runner_not_closed and runner_unboundedSupply (stated with the bounded-search Closed and UnboundedSupply) are restated as the local ReachBounded, which a closed bounded reach set implies. Admissions: Lean core host, the declared machine model and blank, the blank convention CfgEq, the word encoding with two end markers, explicit enumerations. No minimum is claimed; the mark count is an exact count of the declared mark type. OPEN/OWED: the link of ReachBounded to the bounded verdict of the word-rewriting slice, a fixed interpreter machine in the rewriting model (O05), the TM0 step-count cost model (O04).",
       "research_map_refs": [
         "N02",
         "N33"
@@ -35117,7 +35316,7 @@
       "status_detail": "DERIVED_CONDITIONALLY",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Polynomial Budgets, P and NP over a Declared Cost Model, Choice Replay for an Abstract Step System and Step-Bounded Rewriting Certificates",
-      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/PolyTimeClasses.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/natural_sections/lean/NaturalSections/Budgets.lean and of the prose of atlas/archive/090_computation_complexity_pvnp/from_first_mark_to_quantum_computing.md sections 2-4 and p_vs_np_and_eth_from_genesis.md Propositions 2.1 and 6.1, which have no Lean; builds on the shared base Computation.Rewriting (TFQM@fdf9bbd6 Step, Reach, inRules); layer operational specification, no physical reading): the budgets f with f n <= c (n+1)^k for some c, k (PolyBounded) are closed under sum, pointwise product and composition (polyBounded_add, polyBounded_mul, polyBounded_comp; composition needs no monotonicity, composing pointwise bounds does: comp_bound_of_mono, countermodel comp_bound_needs_mono), and 2^n is not polynomially bounded (two_pow_not_polyBounded; growth comparison against all c (n+1)^k, measure the pointwise value, not a lower bound for any task); the 19L57G1 results are carried: Gen Linear is polynomially bounded and reaches every (n+1)^k, PolyBounded is exactly the domination closure of Gen Linear (polyBounded_iff_dominated), the parity budget is polynomially bounded but outside Gen Linear (polyBounded_without_gen_linear); generators_decide_the_class is a summary conjunction whose middle conjunct holds by definition. Over a declared cost model (CostModel: programs, a total run giving an output word and a step count on List Bool, the laws comp_out, comp_cost (additive with linear overhead kappa) and size_law) P is the languages decided (output [true]) within c (|w|+1)^k steps and NP, for a pairing function, the languages with x in L iff some y with |y| <= c (|x|+1)^k has V (pair x y) for a P-verifier V. The pairing laws are split so each theorem takes only what it uses: PairLen (pair_len) for verifier_poly_in_x, Projection (proj_out, proj_poly) for p_sub_np, PairTransport (pmap_out, pmap_poly, guard_out, guard_poly) for np_preimage and np_transport. Polynomial time gives polynomial output size (polyProg_size), composition stays polynomial (comp_poly), P and NP are closed under preimages along polynomial programs (inP_preimage, np_preimage), P is contained in NP (p_sub_np), the verifier time is polynomial in |x| on admissible witnesses (verifier_poly_in_x), and for polynomial programs f, g with g after f the identity, membership of L in P (respectively NP) is equivalent to membership of L' = L after g (p_transport, np_transport; atlas Prop 6.1, one round trip, size bounds derived). The round trip is needed: transport_needs_round_trip (P, in minModel) and np_transport_needs_round_trip (NP, in synModel, whose diagonal language synDiag is outside NP: synDiag_not_NP); the polynomiality hypotheses hf, hg are not shown to be needed, since in minModel and synModel every program is polynomial (synModel_all_poly) and in fnModel every decidable language is in P (fnModel_all_in_P). The projection law is needed for P in NP (p_sub_np_needs_projection). PEqualsNP M pair is NP subset P within the declared model; it is model-relative and holds in the degenerate fnModel (fnModel_PEqualsNP), so it is not the Clay question; the Turing-machine question needs the owed instance tm_cost_model_laws (O04) and is open, and no theorem here bears on it. The Turing machine instance of the laws is OWED (tm_cost_model_laws); since run is total, that instance must use clocked or halting programs. For an abstract step system with successor lists of length at most b, an accepting run of length at most t exists iff some choice sequence in Fin b of length at most t, replayed deterministically, accepts (choice_replay_iff_branching_reach: choice replay only, with no time bound for the replay, no bit size of the choice sequence and no link to NP or CostModel); the branching bound is needed (branching_bound_needed). For a finite rule list RL, a certificate of (position, rule index) steps is checked by a Bool checker that accepts iff its replay goes from a to b (check_iff); the certificate-check part of atlas Prop 2.1, with NP membership not stated: a certificate of length at most t is accepted iff a reaches b in at most t steps (cert_iff_reachLe), the complete certificate has positions at most |a| + t c and indices below |RL| (replay_complete_small, a numeric bound on entries), every intermediate word has length at most |a| + t c when c bounds the right sides (intermediate_length, reachLe_length; needed: length_bound_needs_rhs_bound), and the checker work in the declared measure checkWork (task: check a certificate of at most t steps; measure: per step a scan of the current word, the rule sides and the rule-list walk, plus one final comparison; upper bound) is at most t (|a| + t c + K) + |a| + t c + |b| + 1 with K = L + c + |RL| + 1 (checkWork_bound) and at most (L + 3c + |RL| + 3)(|a| + |b| + t + 1)^2 (checkWork_poly). Differences from the sources: PolyBounded is written with c before k; the NP witness bound is an explicit polynomial so that a guard law is computable; Prop 6.1 uses only g after f the identity; the atlas certificate lists intermediate words, here they are recomputed by replay; Cook-Levin and NP-completeness (Prop 2.2) are not stated. Reading InP and NP of this module as the standard classes P and NP needs the Turing instance of the laws (OWE-54) and, separately, the class equivalence (OWE-62); fnModel_PEqualsNP shows that the laws alone do not give it.",
+      "statement": "DERIVED_CONDITIONALLY: In lean4/Computation/PolyTimeClasses.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/natural_sections/lean/NaturalSections/Budgets.lean and of the prose of experiments/computation/from_first_mark_to_quantum_computing.md sections 2-4 and p_vs_np_and_eth_from_genesis.md Propositions 2.1 and 6.1, which have no Lean; builds on the shared base Computation.Rewriting (TFQM@fdf9bbd6 Step, Reach, inRules); layer operational specification, no physical reading): the budgets f with f n <= c (n+1)^k for some c, k (PolyBounded) are closed under sum, pointwise product and composition (polyBounded_add, polyBounded_mul, polyBounded_comp; composition needs no monotonicity, composing pointwise bounds does: comp_bound_of_mono, countermodel comp_bound_needs_mono), and 2^n is not polynomially bounded (two_pow_not_polyBounded; growth comparison against all c (n+1)^k, measure the pointwise value, not a lower bound for any task); the 19L57G1 results are carried: Gen Linear is polynomially bounded and reaches every (n+1)^k, PolyBounded is exactly the domination closure of Gen Linear (polyBounded_iff_dominated), the parity budget is polynomially bounded but outside Gen Linear (polyBounded_without_gen_linear); generators_decide_the_class is a summary conjunction whose middle conjunct holds by definition. Over a declared cost model (CostModel: programs, a total run giving an output word and a step count on List Bool, the laws comp_out, comp_cost (additive with linear overhead kappa) and size_law) P is the languages decided (output [true]) within c (|w|+1)^k steps and NP, for a pairing function, the languages with x in L iff some y with |y| <= c (|x|+1)^k has V (pair x y) for a P-verifier V. The pairing laws are split so each theorem takes only what it uses: PairLen (pair_len) for verifier_poly_in_x, Projection (proj_out, proj_poly) for p_sub_np, PairTransport (pmap_out, pmap_poly, guard_out, guard_poly) for np_preimage and np_transport. Polynomial time gives polynomial output size (polyProg_size), composition stays polynomial (comp_poly), P and NP are closed under preimages along polynomial programs (inP_preimage, np_preimage), P is contained in NP (p_sub_np), the verifier time is polynomial in |x| on admissible witnesses (verifier_poly_in_x), and for polynomial programs f, g with g after f the identity, membership of L in P (respectively NP) is equivalent to membership of L' = L after g (p_transport, np_transport; atlas Prop 6.1, one round trip, size bounds derived). The round trip is needed: transport_needs_round_trip (P, in minModel) and np_transport_needs_round_trip (NP, in synModel, whose diagonal language synDiag is outside NP: synDiag_not_NP); the polynomiality hypotheses hf, hg are not shown to be needed, since in minModel and synModel every program is polynomial (synModel_all_poly) and in fnModel every decidable language is in P (fnModel_all_in_P). The projection law is needed for P in NP (p_sub_np_needs_projection). PEqualsNP M pair is NP subset P within the declared model; it is model-relative and holds in the degenerate fnModel (fnModel_PEqualsNP), so it is not the Clay question; the Turing-machine question needs the owed instance tm_cost_model_laws (O04) and is open, and no theorem here bears on it. The Turing machine instance of the laws is OWED (tm_cost_model_laws); since run is total, that instance must use clocked or halting programs. For an abstract step system with successor lists of length at most b, an accepting run of length at most t exists iff some choice sequence in Fin b of length at most t, replayed deterministically, accepts (choice_replay_iff_branching_reach: choice replay only, with no time bound for the replay, no bit size of the choice sequence and no link to NP or CostModel); the branching bound is needed (branching_bound_needed). For a finite rule list RL, a certificate of (position, rule index) steps is checked by a Bool checker that accepts iff its replay goes from a to b (check_iff); the certificate-check part of atlas Prop 2.1, with NP membership not stated: a certificate of length at most t is accepted iff a reaches b in at most t steps (cert_iff_reachLe), the complete certificate has positions at most |a| + t c and indices below |RL| (replay_complete_small, a numeric bound on entries), every intermediate word has length at most |a| + t c when c bounds the right sides (intermediate_length, reachLe_length; needed: length_bound_needs_rhs_bound), and the checker work in the declared measure checkWork (task: check a certificate of at most t steps; measure: per step a scan of the current word, the rule sides and the rule-list walk, plus one final comparison; upper bound) is at most t (|a| + t c + K) + |a| + t c + |b| + 1 with K = L + c + |RL| + 1 (checkWork_bound) and at most (L + 3c + |RL| + 3)(|a| + |b| + t + 1)^2 (checkWork_poly). Differences from the sources: PolyBounded is written with c before k; the NP witness bound is an explicit polynomial so that a guard law is computable; Prop 6.1 uses only g after f the identity; the atlas certificate lists intermediate words, here they are recomputed by replay; Cook-Levin and NP-completeness (Prop 2.2) are not stated. Reading InP and NP of this module as the standard classes P and NP needs the Turing instance of the laws (OWE-54) and, separately, the class equivalence (OWE-62); fnModel_PEqualsNP shows that the laws alone do not give it.",
       "research_map_refs": [
         "N01",
         "N24"
@@ -35439,7 +35638,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Fault-Tolerance Recurrences: Net-Rate Backlog Dichotomy, Concatenation Threshold Trichotomy, Overhead Growth Criterion and Viability Conjunction over Cleared Denominators",
-      "statement": "In lean4/Computation/FaultToleranceRecurrences.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/QcRepairQueue.lean, lean4/QcConcatenation.lean, lean4/QcSelfObstruction.lean and atlas/archive/090_computation_complexity_pvnp/computation_proofs.md sections 2.1-2.5; layer formal distinction; the models are declared recurrences, not physics, and nothing is said about any device, code or noise model): all quantities are rationals carried with cleared denominators (Int for the queue, Nat numerator/denominator pairs for the recurrences; core Rat lemmas depend on Classical.choice in Lean 4.33), and limits are explicit bounds (TendsToZero num den: for every Q > 0 eventually Q * num k < den k; Diverges: for every natural B eventually B * den k < num k). Repair queue: q_{t+1} = max 0 (q_t + d) is bounded iff d <= 0 for every start (bounded_iff), exactly linear q_t = q_0 + t d for q_0 >= 0, d >= 0 (backlog_linear; backlog_linear_needs_nonneg_start shows q_0 >= 0 is needed), and positive scaling commutes with it (backlog_scale); with lambda = L/D, mu = Mu/D, g = G/H the scaled drift H L + G Mu - H Mu gives bounded iff H L <= (H - G) Mu (backlog_bounded_iff), no mu >= 0 bounds it when G >= H, H > 0, L > 0 (no_bounded_backlog_if_unit_gain), with mu = kappa r the condition is H L D <= R (H - G) K, which reads as r >= lambda/((1 - g) kappa) only under g < 1, kappa > 0 (supply_bounded_iff, drift form), and with r = 0 the backlog is Q + t H D L (no_supply_linear_growth); a mark budget B with per-round use at least rmin allows T rounds only if T rmin <= B (rounds_le_budget, budget_exhausted). Linear recurrence p_{k+1} = a p_k: p_k = a^k p_0 and p_k >= p_0 for a >= 1, so it does not tend to zero for p_0 > 0 (lin_closed, lin_ge_initial, lin_not_tendsToZero); the pair count a(a-1)/2 is monotone and positive for a >= 2 (pairCount_mono, threshold_decreases_with_repair). Concatenation p_{k+1} = c p_k^2 with c = C/E, p_0 = P/F, r = (C P)/(E F): C num_k = (C P)^(2^k) and E den_k = (E F)^(2^k) (conc_closed); for r <= 1, c p_k <= r^(k+1) (sub_bound); for r <= 1/2, p_k <= (1/2)^(2^k)/c (sub_half_bound); r < 1 gives TendsToZero (sub_tendsToZero); r = 1 gives p_k = 1/c (fixed_point); r >= 1 gives the Bernoulli bound c p_k >= 1 + 2^k (r - 1) (super_bound) and r > 1 gives Diverges (super_diverges; the rational reading needs E, F > 0); the trichotomy (threshold_trichotomy) and TendsToZero iff C P < E F with no further hypothesis (tendsToZero_iff_below_threshold). Level-dependent overhead c_k = C k / E k: num_k = P^(2^k) A_k with A_k = sqRec C 1 k / sqRec E 1 k (concv_eq_amp); for E k > 0, some p_0 > 0 has p_k -> 0 iff A_k <= U^(2^k) for one natural U (threshold_region_iff, region_empty_iff; threshold_region_needs_pos_den shows E k > 0 is needed); the criterion holds for a rational bound c_k <= D = Dn/Dd (ampBounded_of_bounded, with p_k -> 0 for max D 1 * p_0 < 1, the legacy threshold, bounded_overhead_tendsToZero, bounded_overhead_rational_instance at c = 3/2, p_0 = 3/5), for c_k <= A B^(k+1) (ampBounded_of_geom) and for c_k = (k+1)^2 (ampBounded_poly); it fails for c_k >= a b^(2^k) with a = an/ad > 0, b = bn/bd > 1 (dexp_lower, dexp_not_ampBounded, dexp_region_empty; dexp_needs_pos_den shows E k > 0 is needed). Viability: for E k > 0, bounded backlog with supply and a nonempty threshold region holds iff the supply drift condition H L D <= R (H - G) K and the overhead criterion hold (model_viable_iff; no g < 1, kappa > 0 assumed, so this is not the division form); without supply or with unit gain the backlog is unbounded (not_viable_without_supply, not_viable_unit_gain); a profile with p_{k+1} >= c_k p_k^2 stays above the recurrence (level_error_ge) and under a double-exponential overhead does not tend to zero (not_viable_dexp_profile); conversely a profile with p_{k+1} <= c_k p_k^2 stays below it (level_error_le), giving the conditional certificate (conditional_viability) whose hypotheses are jointly met by declared toy numbers (conditional_viability_instance). Differences from the source: cleared denominators instead of Rat; legacy hypotheses 0 <= q0, g < 1, kappa > 0 dropped (drift form) and sign hypotheses of the threshold iff dropped; natural U in place of rational M in AmpBounded (existence, equivalent by rounding up); the trichotomy's first disjunct carries c p_k <= r^(k+1) (exact closed form in conc_closed); level_error_le compares with the exact recurrence, not conc (max C 1); legacy explicit_level, conditional_viability_explicit, sub_strictAnti_step, concv_le_conc_of_bounded and fresh_supply_threshold not carried; the block-size cases (blockExp_le, ampBounded_of_sizes, sizes_not_ampBounded) and sections 2.6-2.7 (QcEntropySink.lean, complex matrices) are not carried. Admissions: S0_lean_core_host; ClearedDenominators (reading Int/Nat statements as the rational ones). OWED: sections 2.6-2.7 trace distance and Bloch decay; the block-size overhead cases.",
+      "statement": "In lean4/Computation/FaultToleranceRecurrences.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/QcRepairQueue.lean, lean4/QcConcatenation.lean, lean4/QcSelfObstruction.lean and experiments/computation/computation_proofs.md sections 2.1-2.5; layer formal distinction; the models are declared recurrences, not physics, and nothing is said about any device, code or noise model): all quantities are rationals carried with cleared denominators (Int for the queue, Nat numerator/denominator pairs for the recurrences; core Rat lemmas depend on Classical.choice in Lean 4.33), and limits are explicit bounds (TendsToZero num den: for every Q > 0 eventually Q * num k < den k; Diverges: for every natural B eventually B * den k < num k). Repair queue: q_{t+1} = max 0 (q_t + d) is bounded iff d <= 0 for every start (bounded_iff), exactly linear q_t = q_0 + t d for q_0 >= 0, d >= 0 (backlog_linear; backlog_linear_needs_nonneg_start shows q_0 >= 0 is needed), and positive scaling commutes with it (backlog_scale); with lambda = L/D, mu = Mu/D, g = G/H the scaled drift H L + G Mu - H Mu gives bounded iff H L <= (H - G) Mu (backlog_bounded_iff), no mu >= 0 bounds it when G >= H, H > 0, L > 0 (no_bounded_backlog_if_unit_gain), with mu = kappa r the condition is H L D <= R (H - G) K, which reads as r >= lambda/((1 - g) kappa) only under g < 1, kappa > 0 (supply_bounded_iff, drift form), and with r = 0 the backlog is Q + t H D L (no_supply_linear_growth); a mark budget B with per-round use at least rmin allows T rounds only if T rmin <= B (rounds_le_budget, budget_exhausted). Linear recurrence p_{k+1} = a p_k: p_k = a^k p_0 and p_k >= p_0 for a >= 1, so it does not tend to zero for p_0 > 0 (lin_closed, lin_ge_initial, lin_not_tendsToZero); the pair count a(a-1)/2 is monotone and positive for a >= 2 (pairCount_mono, threshold_decreases_with_repair). Concatenation p_{k+1} = c p_k^2 with c = C/E, p_0 = P/F, r = (C P)/(E F): C num_k = (C P)^(2^k) and E den_k = (E F)^(2^k) (conc_closed); for r <= 1, c p_k <= r^(k+1) (sub_bound); for r <= 1/2, p_k <= (1/2)^(2^k)/c (sub_half_bound); r < 1 gives TendsToZero (sub_tendsToZero); r = 1 gives p_k = 1/c (fixed_point); r >= 1 gives the Bernoulli bound c p_k >= 1 + 2^k (r - 1) (super_bound) and r > 1 gives Diverges (super_diverges; the rational reading needs E, F > 0); the trichotomy (threshold_trichotomy) and TendsToZero iff C P < E F with no further hypothesis (tendsToZero_iff_below_threshold). Level-dependent overhead c_k = C k / E k: num_k = P^(2^k) A_k with A_k = sqRec C 1 k / sqRec E 1 k (concv_eq_amp); for E k > 0, some p_0 > 0 has p_k -> 0 iff A_k <= U^(2^k) for one natural U (threshold_region_iff, region_empty_iff; threshold_region_needs_pos_den shows E k > 0 is needed); the criterion holds for a rational bound c_k <= D = Dn/Dd (ampBounded_of_bounded, with p_k -> 0 for max D 1 * p_0 < 1, the legacy threshold, bounded_overhead_tendsToZero, bounded_overhead_rational_instance at c = 3/2, p_0 = 3/5), for c_k <= A B^(k+1) (ampBounded_of_geom) and for c_k = (k+1)^2 (ampBounded_poly); it fails for c_k >= a b^(2^k) with a = an/ad > 0, b = bn/bd > 1 (dexp_lower, dexp_not_ampBounded, dexp_region_empty; dexp_needs_pos_den shows E k > 0 is needed). Viability: for E k > 0, bounded backlog with supply and a nonempty threshold region holds iff the supply drift condition H L D <= R (H - G) K and the overhead criterion hold (model_viable_iff; no g < 1, kappa > 0 assumed, so this is not the division form); without supply or with unit gain the backlog is unbounded (not_viable_without_supply, not_viable_unit_gain); a profile with p_{k+1} >= c_k p_k^2 stays above the recurrence (level_error_ge) and under a double-exponential overhead does not tend to zero (not_viable_dexp_profile); conversely a profile with p_{k+1} <= c_k p_k^2 stays below it (level_error_le), giving the conditional certificate (conditional_viability) whose hypotheses are jointly met by declared toy numbers (conditional_viability_instance). Differences from the source: cleared denominators instead of Rat; legacy hypotheses 0 <= q0, g < 1, kappa > 0 dropped (drift form) and sign hypotheses of the threshold iff dropped; natural U in place of rational M in AmpBounded (existence, equivalent by rounding up); the trichotomy's first disjunct carries c p_k <= r^(k+1) (exact closed form in conc_closed); level_error_le compares with the exact recurrence, not conc (max C 1); legacy explicit_level, conditional_viability_explicit, sub_strictAnti_step, concv_le_conc_of_bounded and fresh_supply_threshold not carried; the block-size cases (blockExp_le, ampBounded_of_sizes, sizes_not_ampBounded) and sections 2.6-2.7 (QcEntropySink.lean, complex matrices) are not carried. Admissions: S0_lean_core_host; ClearedDenominators (reading Int/Nat statements as the rational ones). OWED: sections 2.6-2.7 trace distance and Bloch decay; the block-size overhead cases.",
       "research_map_refs": [
         "N22",
         "N23"
@@ -35539,7 +35738,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "P versus NP relative to a Turing cost model: open",
-      "statement": "OPEN: whether every language with a polynomial-time verifier and polynomially bounded certificates also has a polynomial-time decider (NP is contained in P), for the deterministic Turing machine cost model. This is the Clay Millennium problem as officially stated (claymath.org/millennium/p-vs-np); it is neither derived nor refuted here, and no node of this DAG depends on its answer. Carried today: the definitions and the inclusion P in NP relative to a declared cost model, the verifier and branching characterisations, and transport along polynomial faithful translations (Computation.PolyTimeClasses); the proposition PEqualsNP (NP contained in P within a declared model) is defined there with no theorem about its truth. The atlas readings (a certificate as an exogenous payment, replay as the polynomial check) describe the question and do not bear on its answer. A subexponential algorithm for an NP-complete problem would not by itself give a polynomial one; the reported 2026 refutation of the Exponential Time Hypothesis is unchecked and is not a premise. Source: atlas/archive/090_computation_complexity_pvnp/from_first_mark_to_quantum_computing.md section 4 and p_vs_np_and_eth_from_genesis.md sections 2.2, 5. Discharge: none expected; the node records the open question and its exact premises.",
+      "statement": "OPEN: whether every language with a polynomial-time verifier and polynomially bounded certificates also has a polynomial-time decider (NP is contained in P), for the deterministic Turing machine cost model. This is the Clay Millennium problem as officially stated (claymath.org/millennium/p-vs-np); it is neither derived nor refuted here, and no node of this DAG depends on its answer. Carried today: the definitions and the inclusion P in NP relative to a declared cost model, the verifier and branching characterisations, and transport along polynomial faithful translations (Computation.PolyTimeClasses); the proposition PEqualsNP (NP contained in P within a declared model) is defined there with no theorem about its truth. The atlas readings (a certificate as an exogenous payment, replay as the polynomial check) describe the question and do not bear on its answer. A subexponential algorithm for an NP-complete problem would not by itself give a polynomial one; the reported 2026 refutation of the Exponential Time Hypothesis is unchecked and is not a premise. Source: experiments/computation/from_first_mark_to_quantum_computing.md section 4 and p_vs_np_and_eth_from_genesis.md sections 2.2, 5. Discharge: none expected; the node records the open question and its exact premises.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -38069,7 +38268,7 @@
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
           "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
           "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
-          "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+          "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
         ],
         "receipt_checker_after_registration": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs (runs once the MODULES/RECEIPTS entries land; it is not a recomputation)",
         "rust_modules": [
@@ -39419,7 +39618,8 @@
           "code/rust/checks/checks_g04/tests/test_local_tomography.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -40981,7 +41181,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
-          "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md"
+          "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
+          "agda/README.md"
         ]
       }
     },
@@ -41341,8 +41542,8 @@
         ],
         "doc_refs": [
           "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
-          "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
-          "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md"
+          "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+          "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme.md"
         ]
       }
     },
@@ -71738,7 +71939,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -72363,7 +72565,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -72388,7 +72591,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       }
     },
@@ -119690,11 +119894,11 @@
     {
       "id": "DER-10568",
       "code": "CW-M17-CATALOGUE",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Derivation-unit catalogue copied, no check binds it yet",
-      "statement": "The derivation-unit catalogue of the cognitive warfare repository is copied byte for byte to dag/derivations/cw_migration/source/derivation_unit_catalogue.json. No Lean module and no Rust test reads it, so none of its entries is checked here. It stays owed until a check binds it. The atlas spine numerals stay at DER-10535.",
+      "title": "Pinned unit catalogue: 8526 groups partition 27073 listed member IDs",
+      "statement": "code/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof nor endorsement. The member count is 36 below the 27109 review numeral in the DER-10535 atlas-spine series (ledger arithmetic at DER-10538). This is a count comparison, not an ID match, and no spine numeral changes.",
       "research_map_refs": [
         "N15"
       ],
@@ -119703,13 +119907,33 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/UnitCatalogue.lean",
+        "lean_module": "CognitiveWarfare.Source.UnitCatalogue",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json",
+        "lean_theorems": [
+          "class_total",
+          "kind_total",
+          "prefix_total",
+          "snapshot_gap",
+          "split_lengths",
+          "split_membership",
+          "kind_partition",
+          "standalone_shape",
+          "singleton_source_ok",
+          "singleton_counterexample",
+          "split_all_left",
+          "graph_partition_iff",
+          "graph_partition_nonempty",
+          "graph_counts_at_pin",
+          "triage_ignores_flags",
+          "triage_not_evidence"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/unit_catalogue.rs"
+        ],
         "doc_refs": [
           "dag/derivations/cw_migration/source/derivation_unit_catalogue.json",
+          "dag/derivations/cw_migration/der_10568_unit_catalogue.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
         ]
@@ -119718,11 +119942,11 @@
     {
       "id": "DER-10569",
       "code": "CW-M18-FIXTURES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Observer editions, Bell replay, and obligation fixtures copied",
-      "statement": "Copied to dag/derivations/cw_migration/source/: the Bell next-20 receipt, the declared-coverage README, the institution and institution-case fixtures, the observer-context change set, README, and four tickets, the presentation fixture, the proof-knowledge fixtures and README, and the research-restoration receipt. The crate test code/cognitive_warfare/tests/finite_decisions.rs, 13 tests, reads institution.json, presentations.json, and the frozen demo.json, and passed on 2026-11-17. It checks only those three files, so it is not listed as this node's Rust check. The crate bin replay_bell_neg_mass_next20 reproduced the Bell next-20 receipt on 2026-11-17. It is a crate bin, not a test file, so it is not a Rust check here. No check reads the other files. The node stays owed. The Rust port of the Bell next-20 replay and of the papers 009 to 011 replay is recorded at OWE-8033. The fibre criterion stays at DER-117.",
+      "title": "M18 fixture custody, count identities, and replay boundaries",
+      "statement": "CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.",
       "research_map_refs": [
         "N15"
       ],
@@ -119731,11 +119955,25 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+        "lean_module": "CognitiveWarfare.Source.ObserverEditionFixtures",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json",
+        "lean_theorems": [
+          "bell_partition",
+          "mismatch_append",
+          "omitted_mismatch",
+          "finalist_total",
+          "edition_boundary",
+          "tally_denominators",
+          "tally_scores",
+          "reserve_collision",
+          "reserve_nonempty",
+          "restoration_fields",
+          "custody_does_not_entail_rerun"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/observer_edition_fixtures.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/archived_lean.rs",
           "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
@@ -119755,6 +119993,7 @@
           "code/cognitive_warfare/src/situated_inquiry.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md",
           "dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json",
           "dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json",
           "dag/derivations/cw_migration/source/proof_knowledge_obligations/README.md",
@@ -119766,11 +120005,11 @@
     {
       "id": "DER-10570",
       "code": "CW-M19-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Report memory, admission, and comparison-horizon notes copied",
-      "statement": "The 26 notes for report memory, admission, and comparison horizons are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/checked_archive.rs (4 tests), code/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/cognitive_warfare/tests/future_memory.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/joint_report_stopping.rs (3 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/memory_updates.rs (3 tests), code/cognitive_warfare/tests/minimum_rsi.rs (1 test), code/cognitive_warfare/tests/report_fibers.rs (2 tests), code/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests), code/cognitive_warfare/tests/shared_report_ranking.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
+      "title": "M19 report-memory notes: 26 copy bindings and a finite comparison horizon",
+      "statement": "code/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes checks the three row partitions, the strict grounded comparison bound with failure at a source tick k<N for N+1 covered observations, both A,B,A order fixtures, binary closed-walk parity for two and three edges, and the distinction between citing a test and reading a note. The 14 historical targets passed their finite cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
       "research_map_refs": [
         "N15"
       ],
@@ -119779,11 +120018,34 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/report_memory_horizon_notes_verification.json",
+        "lean_theorems": [
+          "note_count",
+          "lean_partition",
+          "src_partition",
+          "test_partition",
+          "scan",
+          "remove_slot",
+          "pigeonhole",
+          "compose_prefix",
+          "repeat_blocks",
+          "finite_horizon",
+          "first_by_repeat",
+          "first_in_cover",
+          "n_plus_one_steps",
+          "aba_before",
+          "aba_at",
+          "closed_two",
+          "closed_three",
+          "all_mismatch_triangle",
+          "note_reference_not_check",
+          "citation_does_not_entail_read"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m19_report_memory_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/adaptive_queries.rs",
           "code/cognitive_warfare/src/checked_archive.rs",
@@ -119798,6 +120060,7 @@
           "code/cognitive_warfare/src/shared_report_ranking.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md",
           "dag/derivations/cw_migration/source/binary_comparison_parity/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119807,11 +120070,11 @@
     {
       "id": "DER-10571",
       "code": "CW-M20-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Query and intervention planning notes copied",
-      "statement": "The 18 notes for query and intervention planning are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests), code/cognitive_warfare/tests/guarded_updates.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), and code/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The query budget stays at DER-152.",
+      "title": "M20 query and intervention notes: 18 file bindings and finite planning bounds",
+      "statement": "code/cognitive_warfare/tests/m20_query_intervention_notes.rs reads all 18 copied M20 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across six Lean modules, six Rust source files, and six Rust test targets (11, 2, 2, 1, 1, and 1 note bindings), ported target existence, and the planner results.json sibling, with byte-corruption, truncation, and per-role link controls. CognitiveWarfare.Source.QueryInterventionNotes checks the 18-note partition, separation between citation and note reading, finite-prefix budget bounds, guarded-word safety and transactional rollback, strict open-margin deadlines and enclosure thresholds, query indistinguishability obstruction, and closed-set intervention refusal across every finite horizon. The six cited historical targets passed 65 fixture cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The adaptive query budget stays at DER-152.",
       "research_map_refs": [
         "N15"
       ],
@@ -119820,11 +120083,34 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/QueryInterventionNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.QueryInterventionNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json",
+        "lean_theorems": [
+          "binding_inventory",
+          "every_note_listed",
+          "every_family_listed",
+          "target_partitions",
+          "historical_cases_not_bindings",
+          "finite_prefix_bound",
+          "step_refused",
+          "step_safe",
+          "run_guarded_safe",
+          "preview_append",
+          "transaction_refusal",
+          "refusal_after_successful_prefix",
+          "strict_open_margin_deadline",
+          "enclosure_threshold",
+          "same_prediction",
+          "query_obstruction",
+          "closed_refusal",
+          "lift_feasible",
+          "note_reference_not_check",
+          "note_read_and_matched"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m20_query_intervention_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/adaptive_queries.rs",
           "code/cognitive_warfare/src/certified_guarded_transition_planner.rs",
@@ -119834,6 +120120,7 @@
           "code/cognitive_warfare/src/prefix_budget.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10571_query_intervention_notes.md",
           "dag/derivations/cw_migration/source/action_dependent_query_planning/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119843,11 +120130,11 @@
     {
       "id": "DER-10572",
       "code": "CW-M21-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Deficiency and recovery certificate notes copied",
-      "statement": "The 35 notes for deficiency and recovery certificates are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/cognitive_warfare/tests/deficiency.rs (3 tests), code/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/least_favorable.rs (3 tests), code/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10576. The core-Rat Lean that some notes name is OWE-8032.",
+      "title": "M21 deficiency and recovery notes: 35 file bindings and finite integer certificates",
+      "statement": "code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs reads all 35 copied M21 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact link multisets (34 references to BoundedLoss.lean ported at DER-10576, 1 reference to WeightedProfileDefect.lean absent from the port directory and owed at OWE-8032, 36 Rust source link occurrences across 8 files because prior_weighted_deficiency links both deficiency_lp.rs and deficiency_lp/decision.rs, and 35 test links across 11 files), port file presence/absence, and byte-corruption, truncation, and link-tampering controls. CognitiveWarfare.Source.DeficiencyRecoveryNotes checks the manifest partition, note-reading separation, balanced mass, sharp bounded-loss transfer, primal and dual slacks, scaled weak duality and zero-gap optimality, supplied-kernel composition, and weighted indicator positivity across 39 theorems. The 99 historical test cases recorded on 2026-11-17 exercised the modules without reading the notes. BoundedLoss stays at DER-10576 and WeightedProfileDefect stays at OWE-8032.",
       "research_map_refs": [
         "N15"
       ],
@@ -119856,11 +120143,53 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json",
+        "lean_theorems": [
+          "lean_partition",
+          "source_partition",
+          "test_partition",
+          "note_reference_not_check",
+          "sCongr",
+          "sMono",
+          "sZero",
+          "sNonneg",
+          "sAdd",
+          "sSub",
+          "sR",
+          "sL",
+          "sSwap",
+          "sPos",
+          "sZeroIff",
+          "split_mass",
+          "balanced_mass",
+          "loss_upper",
+          "bounded_loss",
+          "loss_attained",
+          "primal_slack_iff",
+          "adjoint",
+          "dot_scale",
+          "dual_slack_iff",
+          "scaled_gap",
+          "product_nonneg",
+          "scaled_weak_duality",
+          "zero_gap_iff",
+          "cross_trans",
+          "zero_gap_optimal",
+          "mass_lattice",
+          "mass_add_scaled",
+          "push_mass",
+          "push_contract",
+          "push_comp",
+          "residual_comp",
+          "kernel_composition",
+          "common_unit_bound",
+          "weighted_indicator_pos"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/bounded_loss.rs",
           "code/cognitive_warfare/src/deficiency_lp.rs",
@@ -119872,6 +120201,7 @@
           "code/cognitive_warfare/src/latency_endpoints.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md",
           "dag/derivations/cw_migration/source/balanced_erasure_recovery/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119881,11 +120211,11 @@
     {
       "id": "DER-10573",
       "code": "CW-M22-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Gluing, cycle, and cochain repair notes copied",
-      "statement": "The 28 notes for gluing, cycles, and cochain repair are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10577, DER-10578, DER-10587, and DER-10593. The core-Rat Lean that some notes name is OWE-8032.",
+      "title": "M22 gluing, cycle, and cochain repair notes: 28 file bindings and section obstructions",
+      "statement": "code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across nine Lean names (PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578, CapBoundedElimination at DER-10587, and FiniteSupportGluing at DER-10593 ported across 5 notes, plus 5 core-Rat names absent from lean4/CognitiveWarfare/Source/ and owed at OWE-8032 across 23 notes), 17 Rust source files, and 11 Rust test files, alongside ledger case counts and independent corruption, truncation, heading, and link controls. CognitiveWarfare.Source.GluingCycleRepairNotes checks the manifest partition, note-reading separation, triangle and odd-cycle Boolean obstructions, integer coboundary path telescoping and closed-cycle sums, junction-tree running-intersection gluing, and two-support gluing decomposition across 17 theorems. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical cases did not read the notes. Existing Lean modules stay at DER-10577, DER-10578, DER-10587, and DER-10593, and missing core-Rat ports stay at OWE-8032.",
       "research_map_refs": [
         "N15"
       ],
@@ -119894,11 +120224,31 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.GluingCycleRepairNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json",
+        "lean_theorems": [
+          "note_partition",
+          "keys_exactly_once",
+          "lean_partition",
+          "ported_owed_partition",
+          "rust_source_partition",
+          "rust_test_partition",
+          "triangle_pairs",
+          "triangle_obstruction",
+          "even_flips",
+          "odd_cycle_no_return",
+          "reverse_edge",
+          "path_telescopes",
+          "closed_cycle_sum",
+          "add_agreeing_bag",
+          "junction_sufficient",
+          "support_gluing_decomposition",
+          "note_reference_not_check"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/archived_born_support.rs",
           "code/cognitive_warfare/src/binary_cycle_feasibility.rs",
@@ -119919,6 +120269,7 @@
           "code/cognitive_warfare/src/rational_chsh_gluing.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md",
           "dag/derivations/cw_migration/source/archived_born_support/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119928,11 +120279,11 @@
     {
       "id": "DER-10574",
       "code": "CW-M23-PROGRAMME",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Programme claim ledger and experiment protocols copied, no check binds them yet",
-      "statement": "Twelve prose documents are copied to dag/derivations/cw_migration/source/documentation/: the economics, longitudinal, and ranking experiment notes and their three protocols, and the programme README, crosswalk, unit taxonomy, institution, perception-divergence, and sources notes. No Lean module or test checks their sentences. The crate sources economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs name the three protocols and the programme README as hashed inputs, and reading bytes is not a check of their prose. They stay owed. The atlas spine numerals stay at DER-10535.",
+      "title": "M23 programme and protocol custody: 12 documents, 4 archive input paths, and semantic boundary",
+      "statement": "code/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/ and checks their byte lengths, SHA-256 digests, first H1 headings, crosswalk and unit-taxonomy row keys, and literal path bindings in economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs (4 distinct native archive inputs vs 8 documents outside those archive lists), with corruption, truncation, heading, and missing-reference controls. CognitiveWarfare.Source.ProgrammeProtocols checks the 3+3+6 document partition, 4-input archive subset, byte-identity vs prose-truth separation, bijective 8-key crosswalk indexing, class-sum conservation under arbitrary supplied labelings, and non-interference with DER-10535 across 18 theorems. These checks establish raw-byte custody and manifest bindings; sentence-level experimental claims stay open, and atlas spine numerals remain at DER-10535.",
       "research_map_refs": [
         "N15"
       ],
@@ -119941,12 +120292,39 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+        "lean_module": "CognitiveWarfare.Source.ProgrammeProtocols",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json",
+        "lean_theorems": [
+          "inventory_complete",
+          "exact_partition",
+          "exact_archive_subset",
+          "self_match",
+          "listed_lengths_identify",
+          "byte_identity_within_catalogue",
+          "fixed_reading_of_equal_bytes",
+          "digest_not_prose_truth",
+          "digest_not_semantic_equivalence",
+          "changed_content_control",
+          "keyAt_slot",
+          "slot_keyAt",
+          "crosswalk_bijective",
+          "six_classes",
+          "classification_conservation",
+          "classified_counts",
+          "m23_writes_own_counts",
+          "preserves_DER_10535"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m23_programme_protocols.rs"
+        ],
+        "rust_modules": [
+          "code/cognitive_warfare/src/economics_benchmark/files.rs",
+          "code/cognitive_warfare/src/longitudinal/archive.rs",
+          "code/cognitive_warfare/src/ranking_campaign/archive.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10574_programme_protocols.md",
           "dag/derivations/cw_migration/source/documentation/programme/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -120403,11 +120781,11 @@
     {
       "id": "DER-10581",
       "code": "CW-M30-REPLAY-OBS",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Observer-context replay fixtures copied, no check binds them yet",
-      "statement": "The observer-context replay attempts N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "title": "Observer-context replay: 90 pinned copies, report fibers, evidence changes, and authority gates",
+      "statement": "The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 from the 2026-11-15 run, each with manuscript.md, positive.json and negative.json. code/cognitive_warfare/tests/m30_replay_observer_context.rs reads these 90 destination files, checks exact directory membership, byte lengths, SHA-256 pins, manuscript fields and record roles, and singles out the mutation key in N-OBS-07/negative.json. Its semantic checks cover the N-OBS-01 collision and injective control and the U-OBS-01 fixed versus enlarged evidence sets. CognitiveWarfare.Source.ReplayObserverContext specifies the duplicate-free partition, report-fiber obstruction, Case A invariance, conditional Case B shrinkage, refusal of disallowed or retroactive updates, and separation of certification and authorization from decoder existence across 16 theorems. Binding these copies neither runs replay_observer_context.rs on them nor replaces the papers 009-014 warrant numerals at DER-10525.",
       "research_map_refs": [
         "N15"
       ],
@@ -120416,12 +120794,33 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReplayObserverContext.lean",
+        "lean_module": "CognitiveWarfare.Source.ReplayObserverContext",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json",
+        "lean_theorems": [
+          "manifest_partition",
+          "mem_manifest",
+          "key_partition",
+          "collision_blocks_decoder",
+          "same_reports_distinct_models",
+          "injective_no_split",
+          "caseA",
+          "cell_add",
+          "caseB",
+          "refused_update",
+          "decoder_after_add",
+          "four_world_support",
+          "certified_iff",
+          "gates_independent",
+          "decoder_vs_authority",
+          "scope_exact"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m30_replay_observer_context.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10581_replay_observer_context.md",
+          "dag/derivations/cw_migration/astra_DER-10581_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -120431,11 +120830,11 @@
     {
       "id": "DER-10582",
       "code": "CW-M31-REPLAY-INS",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Institution replay fixtures copied, no check binds them yet",
-      "statement": "The institution replay attempts N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "title": "Institution replay: 90 copied files pinned, with selected warrant and recovery checks",
+      "statement": "For the observer-context run of 2026-11-15, the binding covers N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 under dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/: 30 directories, each with manuscript.md, positive.json and negative.json. CognitiveWarfare.Source.ReplayInstitution specifies the exact manifest and the finite warrant, dilution, composition, correction-path and event-time results across 20 theorems. code/cognitive_warfare/tests/m31_replay_institution.rs checks directory and leaf sets, destination byte lengths and SHA-256 pins, manuscript markers, JSON roles and mechanisms, selected finite rules, and independent negative controls. The test is separate from replay_observer_context.rs, which reads edition fixtures. This is not a semantic replay of every record pair. Paper 009 to 014 warrant numerals remain at DER-10525.",
       "research_map_refs": [
         "N15"
       ],
@@ -120444,12 +120843,37 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReplayInstitution.lean",
+        "lean_module": "CognitiveWarfare.Source.ReplayInstitution",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/replay_institution_verification.json",
+        "lean_theorems": [
+          "manifest_counts",
+          "manifest_iff",
+          "warrant_iff",
+          "truth_only_control",
+          "tracking_le_correct",
+          "tracking_majority",
+          "echo_counts",
+          "five_threshold",
+          "tie_and_wrong_majority",
+          "echo_threshold_neutral",
+          "joint_controls",
+          "joint_kernel",
+          "constant_coordinate",
+          "diagonal_not_enough",
+          "history_not_subset",
+          "path_gate",
+          "connected_but_constant",
+          "reopen_local_iff",
+          "clock_controls",
+          "replay_scope"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m31_replay_institution.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10582_replay_institution.md",
+          "dag/derivations/cw_migration/astra_DER-10582_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -120459,11 +120883,11 @@
     {
       "id": "DER-10583",
       "code": "CW-M32-REPLAY-DEC",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Deception-correction replay fixtures copied, no check binds them yet",
-      "statement": "The deception-correction replay attempts N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "title": "Deception-correction replay: 90 host byte pins and finite checks",
+      "statement": "For the 2026-11-15 observer-context run, CognitiveWarfare.Source.ReplayDeceptionCorrection specifies the exact N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 manifest (90 files) and formalizes partial-mask separation, ordered checkpoint retention versus overwrite, fresh-receipt promotion, state-time obligations, rule-indexed validity, and storage without new mandate authority across 24 theorems. code/cognitive_warfare/tests/m32_replay_deception_correction.rs reads the 90 copies, checks directory and leaf sets, byte lengths, SHA-256 digests, manuscript markers, JSON roles and mechanisms, and selected positive and negative witnesses. The edition binary replay_observer_context.rs has a separate target; this test neither runs it nor replaces DER-10525. The paper 009 to 014 warrant numerals stay at DER-10525.",
       "research_map_refs": [
         "N15"
       ],
@@ -120472,12 +120896,41 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean",
+        "lean_module": "CognitiveWarfare.Source.ReplayDeceptionCorrection",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/replay_deception_correction_verification.json",
+        "lean_theorems": [
+          "manifest_partition",
+          "manifest_iff",
+          "hit_iff",
+          "classification_total",
+          "overlap_refutes_separation",
+          "example_separated",
+          "four_reachable",
+          "remainder_reachable",
+          "weakening_creates_tie",
+          "replay_exact",
+          "checkpoint_retained",
+          "blocked_and_correction_count",
+          "redisplay_keeps_log",
+          "overwrite_loses_checkpoint",
+          "promotion_iff",
+          "repeated_receipts_do_not_promote",
+          "true_without_support",
+          "breach_needs_logged_duty",
+          "later_entries_no_earlier_breach",
+          "rule_index_cannot_be_erased",
+          "missing_receipt_logged",
+          "storage_preserves_mandate",
+          "pass_without_mandate",
+          "scope_split"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m32_replay_deception_correction.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10583_replay_deception_correction.md",
+          "dag/derivations/cw_migration/astra_DER-10583_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -120487,11 +120940,11 @@
     {
       "id": "DER-10584",
       "code": "CW-M33-REPLAY-SIT",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Situated-practice replay fixtures copied, no check binds them yet",
-      "statement": "The situated-practice replay attempts N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "title": "Situated-practice replay: manifest and byte check for 30 copied triplets",
+      "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt models. code/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The paper 009 to 014 warrant numerals stay at DER-10525.",
       "research_map_refs": [
         "N15"
       ],
@@ -120500,12 +120953,42 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+        "lean_module": "CognitiveWarfare.Source.ReplaySituatedPractice",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/replay_situated_practice_verification.json",
+        "lean_theorems": [
+          "manifest_partition",
+          "manifest_iff",
+          "cadence_value_square",
+          "hidden_sign",
+          "proxy_exit_blind",
+          "disclosed_sign_control",
+          "rehearsal_frame",
+          "context_leak",
+          "shared_question",
+          "positional_transfer_control",
+          "account_table",
+          "singleton_role",
+          "joint_not_single",
+          "removal_iff_private",
+          "each_implies_joint",
+          "triangle_kernel_gap",
+          "nonredundant_pairs",
+          "normalized_overlaps",
+          "deterministic_corners",
+          "chsh_gap",
+          "support_test",
+          "forcing_control",
+          "citations_grounded",
+          "finite_receipt_not_higher",
+          "scope_separation"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m33_replay_situated_practice.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10584_replay_situated_practice.md",
+          "dag/derivations/cw_migration/astra_DER-10584_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -120515,11 +120998,11 @@
     {
       "id": "DER-10585",
       "code": "CW-M34-REPLAY-MAT",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Finite-cover replay fixtures copied, no check binds them yet",
-      "statement": "The finite-cover replay attempts N-MAT-01 through N-MAT-15 and U-MAT-01 through U-MAT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "title": "Finite-cover replay: 90 host byte pins and local-overlap models",
+      "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplayFiniteCover specifies the 15 N-MAT and 15 U-MAT attempt directories (25 policy and 5 Bell attempts, 90 files total) and checks salience gating, overlap restriction and product laws, finite-mixture 16-atom duality, non-joint PR and Hardy-type finite tables, white-noise correlators, visibility-scaled CHSH bounds, and input separation from DER-10525 across 27 theorems. code/cognitive_warfare/tests/m34_replay_finite_cover.rs checks directory and leaf partitions, exact raw byte lengths and SHA-256 digests, manuscript markers, JSON roles and mechanisms, selected positive/negative semantic contrasts, and structural byte controls. The edition binary replay_observer_context.rs is checked for path separation only and not executed on these fixtures; papers 009-014 warrant numerals remain at DER-10525.",
       "research_map_refs": [
         "N15"
       ],
@@ -120528,12 +121011,44 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+        "lean_module": "CognitiveWarfare.Source.ReplayFiniteCover",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/replay_finite_cover_verification.json",
+        "lean_theorems": [
+          "manifest_partition",
+          "replay_partition",
+          "salience_gate",
+          "overlap_necessary",
+          "overlap_product",
+          "atom_facts",
+          "compatible_add",
+          "local_overlap",
+          "corr_add",
+          "corr_scale",
+          "chsh_scale",
+          "canonical_value",
+          "value_add",
+          "value_zero",
+          "canonical_feasible",
+          "mixture_bound",
+          "dual_criterion",
+          "all_plus_infeasible",
+          "joint_bound",
+          "finite_boxes",
+          "no_global_joint",
+          "hardy_event",
+          "mix_corr",
+          "mix_score",
+          "visibility_to_bound",
+          "visibility_example",
+          "scope_separation"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m34_replay_finite_cover.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10585_replay_finite_cover.md",
+          "dag/derivations/cw_migration/astra_DER-10585_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -120543,11 +121058,11 @@
     {
       "id": "DER-10586",
       "code": "CW-M35-ARCHIVE",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Archive reading and owed-node census copied, no check binds it yet",
-      "statement": "The inventory coverage ledger, gaps, and summary, and the open-obligation list and summary of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/, 5 files. They record a reading of the source archive on another machine. No Lean module and no Rust test reads them, and their counts are not checked here. They stay owed. The archive index numerals stay at DER-10531.",
+      "title": "Archive reading and owed-node census: five pinned snapshot files",
+      "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ArchiveOwedCensus specifies the 5-file census manifest and checks file-bucket conservation (841 + 121 + 5 + 208 = 1175), 1622 ledger rows with 447 member rows, the 999 <= 1175 distinct-digest bound, empty gap reconciliation, paper-by-paper open-obligation sums (745 + 247 + 665 + 806 = 2463), historical DAG fields (41002 nodes, papers_009_012_in_dag = false), and separation from live DAG counts across 9 theorems. code/cognitive_warfare/tests/m35_archive_owed_census.rs verifies raw byte lengths and SHA-256 digests of the five JSON/JSONL snapshot files, recounts every bucket and subtotal, and tests corruption and subtotal-mutation controls. These checks reconcile the copied snapshot only, do not re-read another machine's archive or discharge listed obligations, and leave archive index numerals at DER-10531.",
       "research_map_refs": [
         "N15"
       ],
@@ -120556,12 +121071,26 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+        "lean_module": "CognitiveWarfare.Source.ArchiveOwedCensus",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/archive_owed_census_verification.json",
+        "lean_theorems": [
+          "five_file_partition",
+          "file_conservation",
+          "coverage_rows",
+          "distinct_le_input",
+          "digest_bound_at_pin",
+          "gaps_conservation",
+          "paper_conservation",
+          "historical_dag_fields",
+          "snapshot_scope"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m35_archive_owed_census.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10586_archive_owed_census.md",
+          "dag/derivations/cw_migration/astra_DER-10586_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/inventory/summary.json",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -126822,7 +127351,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Milestone 10.3: Summary Sufficiency Criterion, Quotient Query Evaluation, and Lossy-Summary Refusal",
-      "statement": "In lean4/Reasoning/SummarySufficiency.lean, establishes that a summary map sigma preserves answers for a query q iff q is constant on every sigma-fibre, constructs the unique quotient evaluator on sufficient summaries, and shows that any fibre collision sigma(x) = sigma(y) with q(x) != q(y) refutes every summary-only decoder and triggers explicit refusal.",
+      "statement": "On the supplied finite carrier the readout v after step descends through the summary s exactly when equal summaries imply equal readouts. The Lean construction uses the first matching carrier entry and a supplied fallback for unused summary values. A fibre collision with unequal readouts excludes a decoder on the carrier. The Lean checker characterizes this condition and the Hadamard fixture witnesses failure for the magnitude summary.",
       "research_map_refs": [
         "N16",
         "N32"
@@ -131367,7 +131896,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131393,7 +131922,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131419,7 +131948,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131445,7 +131974,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131471,7 +132000,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131497,7 +132026,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131523,7 +132052,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131549,7 +132078,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131575,7 +132104,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131601,7 +132130,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131627,7 +132156,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131653,7 +132182,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131679,7 +132208,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131705,7 +132234,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131731,7 +132260,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131757,7 +132286,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131783,7 +132312,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131809,7 +132338,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131835,7 +132364,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131861,7 +132390,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131887,7 +132416,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131913,7 +132442,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131939,7 +132468,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131965,7 +132494,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -131991,7 +132520,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132017,7 +132546,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132043,7 +132572,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132069,7 +132598,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132095,7 +132624,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132121,7 +132650,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132147,7 +132676,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132173,7 +132702,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132199,7 +132728,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132225,7 +132754,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132251,7 +132780,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132277,7 +132806,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132303,7 +132832,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132329,7 +132858,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132352,7 +132881,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132375,7 +132904,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132398,7 +132927,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132421,7 +132950,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132444,7 +132973,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132467,7 +132996,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132490,7 +133019,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132513,7 +133042,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132536,7 +133065,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132559,7 +133088,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132582,7 +133111,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132605,7 +133134,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132628,7 +133157,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/README.md"
+          "atlas/archive/100_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -132651,7 +133180,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/README.md"
+          "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/README.md"
         ]
       },
       "holds_on": [
@@ -132674,7 +133203,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/020_lggr_ii_organizational_gluing/README.md"
+          "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/README.md"
         ]
       },
       "holds_on": [
@@ -132697,7 +133226,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/030_lggr_iii_epk_gtla_overlay/README.md"
+          "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/README.md"
         ]
       },
       "holds_on": [
@@ -132720,7 +133249,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md"
+          "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md"
         ]
       },
       "holds_on": [
@@ -132743,7 +133272,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/050_lggr_v_local_green_global_red/README.md"
+          "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/README.md"
         ]
       },
       "holds_on": [
@@ -132766,7 +133295,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md"
+          "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md"
         ]
       },
       "holds_on": [
@@ -132789,7 +133318,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md"
+          "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md"
         ]
       },
       "holds_on": [
@@ -132812,7 +133341,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md"
+          "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md"
         ]
       },
       "holds_on": [
@@ -132835,7 +133364,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/090_representation_abundance_is_not_physical_authority/README.md"
+          "atlas/archive/100_lggr/090_representation_abundance_is_not_physical_authority/README.md"
         ]
       },
       "holds_on": [
@@ -132858,7 +133387,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/100_role_non_impersonation_and_authority_preservation/README.md"
+          "atlas/archive/100_lggr/100_role_non_impersonation_and_authority_preservation/README.md"
         ]
       },
       "holds_on": [
@@ -132881,7 +133410,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/110_conditional_density_lift_and_dual_witness_xi_functional/README.md"
+          "atlas/archive/100_lggr/110_conditional_density_lift_and_dual_witness_xi_functional/README.md"
         ]
       },
       "holds_on": [
@@ -132904,7 +133433,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/120_operator_lifts_trace_metrics_and_representation_limits/README.md"
+          "atlas/archive/100_lggr/120_operator_lifts_trace_metrics_and_representation_limits/README.md"
         ]
       },
       "holds_on": [
@@ -132927,7 +133456,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md"
+          "atlas/archive/100_lggr/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md"
         ]
       },
       "holds_on": [
@@ -132950,7 +133479,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/140_observer_robust_control_of_obstruction_diagnostics/README.md"
+          "atlas/archive/100_lggr/140_observer_robust_control_of_obstruction_diagnostics/README.md"
         ]
       },
       "holds_on": [
@@ -132973,7 +133502,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md"
+          "atlas/archive/100_lggr/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md"
         ]
       },
       "holds_on": [
@@ -132996,7 +133525,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md"
+          "atlas/archive/100_lggr/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md"
         ]
       },
       "holds_on": [
@@ -133019,7 +133548,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/170_finite_authority_and_non_terminal_computation/README.md"
+          "atlas/archive/100_lggr/170_finite_authority_and_non_terminal_computation/README.md"
         ]
       },
       "holds_on": [
@@ -133042,7 +133571,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/180_the_anomalon_boundary/README.md"
+          "atlas/archive/100_lggr/180_the_anomalon_boundary/README.md"
         ]
       },
       "holds_on": [
@@ -133065,13 +133594,383 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/040_lggr/190_authority_firewall_and_verification_limits/README.md"
+          "atlas/archive/100_lggr/190_authority_firewall_and_verification_limits/README.md"
         ]
       },
       "holds_on": [
         "S0_lean_core_host"
       ],
       "defines_terms": []
+    },
+    {
+      "id": "DER-10605",
+      "code": "CW-AST03-CAPABILITY-ADEQUACY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Finite observation adequacy for a declared capability profile",
+      "statement": "For a supplied list of candidate models, a fixed observation map with decidable equality on observations, and a separately declared profile with a fallback value, equality of observations implies equality of profiles on the list exactly when a decoder recovers the profile there. With decidable profile equality the pair-separation criterion is equivalent. Cloning the observation preserves adequacy. Two candidate models pass the precommitted calibration scope and differ on a transfer task. The supplied transfer scope and threshold two separate them, while threshold one does not. Missing sources yield the same public record and preclude a decoder for that profile. An accessible source separates the two models in this fixture and absence stays distinct from a negative answer. The theorem takes the candidate list and profile as inputs.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+        "lean_module": "CognitiveWarfare.CapabilityAdequacy",
+        "receipt_json": "dag/derivations/cw_migration/capability_adequacy_verification.json",
+        "lean_theorems": [
+          "adequate_iff_decoder",
+          "adequate_iff_separates",
+          "clone_preserves_adequacy",
+          "same_public_different_capability_no_decoder",
+          "omitted_transfer_task",
+          "shifted_scope_restores_separation",
+          "threshold_can_collapse_the_comparison",
+          "missing_source_no_public_decoder",
+          "accessible_source_reveals_the_declared_capability",
+          "missing_source_distinct_from_negative_answer"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10606",
+      "code": "CW-AST06-PAIRED-SOURCE-CONTROL",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Source-checking policies tie on the 27-case shared-schedule replay",
+      "statement": "On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "ast06_shared_probe_fixture_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/blind_source_strong_control.rs"
+        ],
+        "rust_modules": [
+          "code/cognitive_warfare/src/blind_source.rs",
+          "code/cognitive_warfare/src/blind_source/strong_control.rs",
+          "code/cognitive_warfare/src/bin/replay_ast06.rs"
+        ],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+          "experiments/institutional_dark_age/receipts/ast06_strong_comparison.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-10607",
+      "code": "CW-DISTINCT-VOICE-SUPPRESSION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "The distinct-voice suppression classifier refuses self-blocking",
+      "statement": "For the Paper 011 Attempt type, a corrector equal to the blocking voice yields the notSuppression class and exposes zero payload. When the voices differ, the guard preserves the source-bound Papers009to014 classification. The logged distinct-voice fixture exposes payload 3, the dropped fixture is droppedSuppression, and the no-write-access fixture is notSuppression.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/SuppressionCorrection.lean",
+        "lean_module": "CognitiveWarfare.SuppressionCorrection",
+        "receipt_json": "dag/derivations/cw_migration/suppression_correction_verification.json",
+        "lean_theorems": [
+          "self_block_refused",
+          "distinct_voice_preserves_classification",
+          "logged_block_retains_payload",
+          "dropped_and_no_access_keep_distinct_outcomes"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+          "experiments/institutional_dark_age/lean4/SourceAudit.lean"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8040",
+      "code": "CW-AST06-FIXTURE-TERMS",
+      "bucket": "OWED",
+      "status_detail": "SUPPLIED_HOST_TERMS",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "title": "Supplied synthetic corpus and paired probe terms for AST-06",
+      "statement": "The Rust fixture supplies seed 20261115, the 27 submissions, trusted receipt registry, synthetic probe replies, grading labels, two provenance-disjoint splits and a unit charge per probe call. Both rules get the same per-case probe schedule selected by the warrant audit and the same per-case probe budget. The control decides independently after reissuing the schedule. Only the grading harness uses fixture labels to score predictions. These terms specify the comparison without a claim about an external population.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "ast06_shared_probe_fixture_terms"
+      ],
+      "defines_terms": [
+        "ast06_shared_probe_fixture_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-15100",
+      "code": "TFQM-VARIETY-GRAPH-SMALL-GRAPHS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Connected small graphs and marked-neighbourhood symmetry",
+      "statement": "On a symmetric, irreflexive Boolean adjacency table, TFQM and DER-332 marked-neighbourhood isomorphism are equivalent at every radius. For connected graphs, every distinct pair is separated at some radius if and only if all automorphisms are the identity. Every connected graph on 2, 3 or 4 vertices has a nonidentity automorphism. The connected six-vertex graph with edges 02, 03, 05, 12, 14 and 23 separates every distinct pair and has K_02 = 2, K_13 = 1 and R_0 = 2.",
+      "research_map_refs": [
+        "N30",
+        "N31"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/VarietyGraph.lean",
+        "lean_module": "VarietyGraph",
+        "receipt_json": "dag/derivations/integration/tfqm/variety_graph_verification.json",
+        "lean_theorems": [
+          "within_iff_codex",
+          "indiff_iff_codex",
+          "within_zero",
+          "adj_irrefl",
+          "indiff_zero",
+          "k_ge_one",
+          "r_ge_one",
+          "isAut_symm",
+          "within_map",
+          "automorphism_indiff",
+          "within_mono",
+          "fin_sup",
+          "exists_all_within",
+          "aut_of_indiff_at_cover",
+          "aut_of_indiff_all",
+          "leibnizian_iff_trivial_automorphisms",
+          "within_one",
+          "path3_not_indiff_one",
+          "mem_allFns",
+          "mem_simpleAdjacencies",
+          "connected_cutOK",
+          "autCheck_sound",
+          "checkAll_sound",
+          "no_leibnizian_of_check",
+          "check_two",
+          "check_three",
+          "check_four",
+          "no_connected_leibnizian_2",
+          "no_connected_leibnizian_3",
+          "no_connected_leibnizian_4",
+          "within_iff",
+          "within_self",
+          "connected_of_reach",
+          "path3_connected",
+          "gk2_connected",
+          "path3_K01",
+          "mem_allFnsDep",
+          "indiffB_complete",
+          "not_indiff_of_B",
+          "gk2_indiff1_02",
+          "gk2_indiff1_45",
+          "gk2_r1",
+          "gk2_r2",
+          "gk2_not_indiff2_02",
+          "gk2_not_indiff1_13",
+          "gk2_K02",
+          "gk2_K13",
+          "gk2_leibnizian",
+          "gk2_not_vertex_transitive",
+          "kleast_exists",
+          "kleast_le",
+          "rleast_of_bound",
+          "gk2_R0",
+          "gk2_not_R0_one"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/src/variety_graph/lib.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/tfqm/variety_graph.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-15101",
+      "code": "TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "title": "Finite classical-action wave branch sums",
+      "statement": "On a supplied commutative ring with time and one spatial derivation and fixed coefficients I, h, mi and V, the doubled wave residual of a finite branch sum equals the sum of its individual residuals. The summed wave has zero residual exactly when the individual residuals sum to zero. In particular, a finite sum of zero-residual waves has zero residual.",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/ClassicalActionWave.lean",
+        "lean_module": "ClassicalActionWave",
+        "receipt_json": "dag/derivations/integration/tfqm/classical_action_wave_verification.json",
+        "lean_theorems": [
+          "residual_add",
+          "residual_sum",
+          "branch_sum_solves",
+          "branch_sum_solves_iff"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/src/classical_action_wave/lib.rs",
+          "code/rust/src/classical_action_wave/cases.rs",
+          "code/rust/src/classical_action_wave/wave.rs",
+          "code/rust/src/classical_action_wave/laurent.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/tfqm/classical_action_wave.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-15102",
+      "code": "TFQM-RAVERA-TRIANGLE-TREE-DRESSING",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "title": "Rational matrix tree dressing on a rooted triangle",
+      "statement": "For rational 2-by-2 matrices on the triangle rooted at vertex 0 with tree links 01 and 12 and chord 02, fix the root gauge to the identity and supply right inverses for the two tree links and the two non-root gauge matrices. The prescribed ordered matrix dressing sends both gauged tree links to the identity and leaves the dressed chord equal to U02 * (U12_inv * U01_inv).",
+      "research_map_refs": [
+        "N20",
+        "N23"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/RaveraDfmTree.lean",
+        "lean_module": "RaveraDfmTree",
+        "receipt_json": "dag/derivations/integration/tfqm/ravera_dfm_tree_verification.json",
+        "lean_theorems": [
+          "mat2_mul_assoc",
+          "mat2_mul_id",
+          "spanning_tree_nonabelian_mat2_factorization"
+        ],
+        "rust_checks": [],
+        "rust_modules": [
+          "code/rust/src/ravera_dfm/lib.rs",
+          "code/rust/src/ravera_dfm/main.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/tfqm/ravera_dfm_tree.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10608",
+      "code": "CW-OBSERVER-COMPLETION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Observer completion by panels and binary plans",
+      "statement": "A decoder on the supplied case list exists exactly when the panel covers every target-distinct pair tied by the initial report. A permitted tree agrees on states with equal allowed replies. Witnesses include a Boolean (0,1,1) bundle ban, a four-world unit-cost path of two with all three identities required in every decoding support, and disjoint joint supports with equal full coordinate marginals. Path and union billing are separate contracts. The general six-optimizer hierarchy and solver validation have separate argument and execution evidence.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "lean_module": "CognitiveWarfare.ObserverCompletion",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json",
+        "lean_theorems": [
+          "find_some_mem_and_true",
+          "find_some_of_mem_true",
+          "list_map_eq_iff",
+          "find_diff_in_list",
+          "panel_decodes_iff_covers_unresolved",
+          "two_case_strict_vs_signedOff",
+          "pair_covered_locally_yet_jointly_banned",
+          "pair_covered_mutation_probe2_eq_target_solvable",
+          "adaptive_tree_factors_through_union_panel",
+          "four_world_tree_cost_two",
+          "four_world_panel_requires_all_three",
+          "non_cartesian_joint_disjoint_same_marginals",
+          "per_fiber_panel_strictly_beats_global",
+          "planUsesOnly_weaken",
+          "planUsesOnly_usesProbe",
+          "usesProbe_sound",
+          "four_world_union_vs_path_billing",
+          "non_cartesian_joint_disjoint_same_full_marginals"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md",
+          "experiments/institutional_dark_age/paper_claim_ledger.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10609",
+      "code": "CW-BENCHMARK-WARRANT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Benchmark adequacy and conditional preservation of warrant",
+      "statement": "For all reports r : \u03b1 \u2192 Option \u03b1, benchmark warrant implies external warrant iff every external target-distinct pair is in benchmark scope with different benchmark answers. The proof requires decidable equality on the carrier and both target types, and decidable benchmark membership. There is no finite-carrier term. Reports warranting a pair-subsuming anchor inherit external warrant; a successor refining an anchor-warranted predecessor on the anchor does too. The declarations assume their preservation premises.",
+      "research_map_refs": [
+        "N15"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+        "lean_module": "CognitiveWarfare.BenchmarkWarrant",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/benchmark_warrant_verification.json",
+        "lean_theorems": [
+          "benchmark_adequate_for_all_reports_iff",
+          "rsi_anchored_chain_preserves_adequacy",
+          "rsi_kernel_refining_step_preserves_adequacy"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
+          "experiments/institutional_dark_age/paper_claim_ledger.md"
+        ]
+      },
+      "related_results": [
+        "DER-14900"
+      ]
     }
   ],
   "edges": [
@@ -182307,6 +183206,96 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-10605",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core terms for the finite decoder and separation claims."
+    },
+    {
+      "from": "DER-13010",
+      "to": "DER-10605",
+      "kind": "derives",
+      "note": "Instantiates summary descent with the public observation and external capability profile on the candidate list."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10606",
+      "kind": "supplies_terms",
+      "note": "Supplies the host terms required by the DAG registration. The verdict comparison is checked in Rust."
+    },
+    {
+      "from": "OWE-8040",
+      "to": "DER-10606",
+      "kind": "supplies_terms",
+      "note": "Supplies the fixed corpus, receipt registry and labels, shared probe schedule, and unit-cost model."
+    },
+    {
+      "from": "DER-10525",
+      "to": "DER-10606",
+      "kind": "extends_to",
+      "note": "Tests a source-checking verdict control beside the earlier split-fibre and warrant fixtures."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10607",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core terms for the correction classifier."
+    },
+    {
+      "from": "DER-10528",
+      "to": "DER-10607",
+      "kind": "extends_to",
+      "note": "Adds the distinct-voice guard to the source-bound correction classifier."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15100",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core supplies S0_lean_core_host."
+    },
+    {
+      "from": "DER-332",
+      "to": "DER-15100",
+      "kind": "derives",
+      "note": "The equivalence of marked-neighbourhood predicates transfers the finite decision procedure and first-failure lemma."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15101",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core supplies S0_lean_core_host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15102",
+      "kind": "supplies_terms",
+      "note": "Lean 4.33 core supplies S0_lean_core_host."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-15102",
+      "kind": "derives",
+      "note": "The constructive rational arithmetic laws give matrix associativity and the identity law."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10608",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for observer completion by panels and binary plans."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10609",
+      "kind": "supplies_terms",
+      "note": "Lean core host terms for benchmark adequacy and conditional preservation of warrant."
+    },
+    {
+      "from": "DER-10575",
+      "to": "DER-10608",
+      "kind": "derives",
+      "note": "Supplies the binary plan, evaluation, elapsed cost, permissions and permitted-plan agreement theorem used by the observer module."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-15051",
       "kind": "supplies_terms",
       "note": "Supplies the Lean core host; theorem inputs explicitly supply finite carriers, equality decisions and resource capacity."
@@ -182432,15 +183421,16 @@
     "ratio_only_observation_terms": "OWE-10308",
     "physical_unit_identification_terms": "OWE-10309",
     "inner_slot_independence_terms": "OWE-10310",
-    "short_certificate_length_for_reach": "OWE-10900"
+    "short_certificate_length_for_reach": "OWE-10900",
+    "ast06_shared_probe_fixture_terms": "OWE-8040"
   },
   "buckets": {
     "DERIVED": {
-      "count": 924,
+      "count": 945,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2703,
+      "count": 2691,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -182449,9 +183439,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 924 derived results (checked by 19127 constructive Lean 4.33.0 theorems across 673 modules with 100% theorem coverage and Rust check programs), 2703 historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3637-node derivation DAG is explicitly typed as DERIVED (924), OWED (2703), or IMAGINED (10), all 19127 theorems across 673 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 945 derived results (checked by 19485 constructive Lean 4.33.0 theorems across 693 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2583 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3646-node derivation DAG is explicitly typed as DERIVED (945), OWED (2691), or IMAGINED (10), all 19485 theorems across 693 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+  "source_sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "five_file_partition": [],
+    "file_conservation": [],
+    "coverage_rows": [],
+    "distinct_le_input": [
+      "propext"
+    ],
+    "digest_bound_at_pin": [],
+    "gaps_conservation": [],
+    "paper_conservation": [],
+    "historical_dag_fields": [],
+    "snapshot_scope": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

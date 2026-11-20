@@ -1,0 +1,47 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
+  "source_sha256": "7bd9c27caefcde594708791a48d1629a47e2f282b7260afde50aab894774ba37",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 20,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "note_count": [],
+    "lean_partition": [],
+    "src_partition": [],
+    "test_partition": [],
+    "scan": [],
+    "remove_slot": [
+      "propext"
+    ],
+    "pigeonhole": [
+      "propext"
+    ],
+    "compose_prefix": [],
+    "repeat_blocks": [],
+    "finite_horizon": [
+      "propext"
+    ],
+    "first_by_repeat": [],
+    "first_in_cover": [
+      "propext"
+    ],
+    "n_plus_one_steps": [
+      "propext"
+    ],
+    "aba_before": [],
+    "aba_at": [],
+    "closed_two": [],
+    "closed_three": [],
+    "all_mismatch_triangle": [],
+    "note_reference_not_check": [],
+    "citation_does_not_entail_read": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

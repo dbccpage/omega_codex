@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+  "source_sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "inventory_complete": [
+      "propext"
+    ],
+    "exact_partition": [],
+    "exact_archive_subset": [
+      "propext"
+    ],
+    "self_match": [],
+    "listed_lengths_identify": [],
+    "byte_identity_within_catalogue": [],
+    "fixed_reading_of_equal_bytes": [],
+    "digest_not_prose_truth": [],
+    "digest_not_semantic_equivalence": [],
+    "changed_content_control": [
+      "propext"
+    ],
+    "keyAt_slot": [
+      "propext"
+    ],
+    "slot_keyAt": [
+      "propext"
+    ],
+    "crosswalk_bijective": [
+      "propext"
+    ],
+    "six_classes": [
+      "propext"
+    ],
+    "classification_conservation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "classified_counts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "m23_writes_own_counts": [
+      "propext"
+    ],
+    "preserves_DER_10535": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,10 @@
+N=7: labelled graphs=2097152
+N=7: connected labelled graphs=1866256
+N=7: labelled Leibnizian=725760
+N=7: labelled with trivial automorphism group=725760
+N=7: Leibnizian / trivial-automorphism disagreements=0
+N=7: unlabelled by orbit count (labelled/7!)=144 remainder=0
+N=7: unlabelled by canonical forms=144
+N=7: max V'=7
+N=7: V' multiset over unlabelled classes {19/6:1, 11/3:2, 4:4, 9/2:7, 5:29, 11/2:14, 6:62, 7:25}
+PASS

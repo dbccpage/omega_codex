@@ -93,7 +93,7 @@ fn claim_hygiene_scope() {
     );
     f.expect(
         f.scope("supports"),
-        "{} historical or open obligations, and {} planned",
+        "{} supplied terms and historical or open obligations, and {} planned",
         &["owed", "imagined"],
     );
     f.expect(f.scope("does_not_support"), "the {} open proof obligations", &["open"]);

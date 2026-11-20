@@ -1,0 +1,54 @@
+{
+  "schema": "omega.atpu.c5.firmware-artifact.v1",
+  "physical_execution": "NOT_ATTEMPTED",
+  "source_base_commit": "30e1715c395061dca93b15ff8178bd6c267e8f79",
+  "source_state": "Merged H worktree source hashes below; predecessor firmware bundles retained.",
+  "fingerprint": "9d361aa1279ac25c69d1dc82a22fab570e8b00bc9a1d215a15071926ba2f62c6",
+  "wiring_revision": 1,
+  "compiler_stdout": "rustc 1.99.0 (b940084d7 2026-09-28)\n",
+  "build_environment": {
+    "TARGET": "thumbv8m.main-none-eabihf",
+    "PROFILE": "release",
+    "OPT_LEVEL": "3",
+    "CARGO_ENCODED_RUSTFLAGS": ""
+  },
+  "fingerprint_input_order": [
+    "src/main.rs",
+    "memory.x",
+    "build.rs",
+    "Cargo.toml",
+    "../atpu_c5_protocol/src/lib.rs",
+    "../atpu_c5_protocol/Cargo.toml",
+    "../Cargo.toml",
+    "../Cargo.lock"
+  ],
+  "source_hashes_lf_sha256": {
+    "src/main.rs": "2dee8e0b00c5bc0315b40abae363d0642784ad0c67b8e20e9959654ec373129b",
+    "memory.x": "f20b24037da8a2b0a12c4b50dc7b41e062382dd086185d83ecd11d903d078545",
+    "build.rs": "205c06927d5becf831a677eb2ee1049c2f9d5ef565166c2e5e29938e3647cc58",
+    "Cargo.toml": "1d71d9109c4ed0ef4d75f1ac34e224be64151810a00c7bb7eca43dd20e4cdb99",
+    "../atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
+    "../atpu_c5_protocol/Cargo.toml": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608",
+    "../Cargo.toml": "7610588de6ed37d3e7933025549d92a7b0a02036adbd4adf9ad7c6098b9288f6",
+    "../Cargo.lock": "b31cd040acf0cd08774769e19b832f14123751058a8421738999e564bca01a7d"
+  },
+  "elf_sha256": "109a2da709144710e5bb5c3c8cb69173f39632343bede3604eee4a9d06b06749",
+  "elf_bytes": 65728,
+  "uf2_sha256": "863e570392b68669cbbd4e17f23e1ee50dace6449c5bdd4500efb03b092321ed",
+  "uf2_bytes": 69120,
+  "identity_sha256": "11cc095f5034ed96b9d469d411219c640c24da70ac47f7742b9ae5ff8511e375",
+  "converter": {
+    "version": "picotool 2.3.1",
+    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/picotool-2.3.1-x64-win.zip",
+    "archive_sha256": "68730be0813f8f35be2cca147cf7f1572662d5dcf0f5ba468e02a6dd9e85db2b"
+  },
+  "build_command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release",
+  "conversion_command": "picotool uf2 convert atpu-c5.elf -t elf atpu-c5.uf2 -t uf2",
+  "file_inspection": {
+    "format": "ELF32 little-endian ARM",
+    "entry": "0x10000125"
+  },
+  "fingerprint_recomputed_from_sources": true,
+  "generated_utc": "2026-11-20T08:52:51.683Z",
+  "scope": "Build consistency only; no binary correctness, device attestation or physical execution claim. Archived bundles are unchanged."
+}

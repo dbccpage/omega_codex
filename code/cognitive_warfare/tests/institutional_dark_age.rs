@@ -164,8 +164,6 @@ fn test_ast01_288_grid_and_case1_to_case6() {
         expected_digest: docket_digest("S7/other", Band::M),
     }];
     assert_eq!(execute_review(&mut m_swapped, &swapped_key_store, true, false, true), ReviewDisposition::MissingArchiveRow);
-    // And foreign key inside CarriedEvidence does NOT resolve S7/d!
-    assert_eq!(compatible_bands(WorkPayload::Sort(Lane::Regular), PaidEvidence::BandRead { cut_key: "S7/other", band: Band::M }, key).len(), 2);
 }
 
 #[test]
@@ -174,7 +172,6 @@ fn test_ast08_carried_evidence_retry_and_erased_negative_control() {
     let key = "S7/d";
     let mut erased_books: Vec<Vec<u8>> = Vec::new();
     let mut erased_works: Vec<WorkPayload> = Vec::new();
-    let mut erased_evs: Vec<PaidEvidence> = Vec::new();
 
     for actual in [Band::M, Band::R] {
         let arch = vec![ArchiveEntry {
@@ -206,12 +203,22 @@ fn test_ast08_carried_evidence_retry_and_erased_negative_control() {
         let mut erased = d.clone();
         advance_to_cut3(&mut erased).unwrap();
         erased.writer_grant = true;
-        erased.carried_evidence = PaidEvidence::None;
+        erased.clear_carried_evidence();
 
         erased_works.push(erased.work);
-        erased_evs.push(erased.carried_evidence);
+        let other_band = if actual == Band::M { Band::R } else { Band::M };
+        let changed_root = ArchiveRoot {
+            pins: BTreeMap::from([(key, docket_digest(key, other_band))]),
+        };
+        let mut wrong_pin = carried.clone();
+        assert_eq!(
+            execute_review_with_root(&mut wrong_pin, &[], Some(&changed_root), true, true, true),
+            ReviewDisposition::Conflict
+        );
+        assert_eq!(wrong_pin.book, carried.book);
+        assert_eq!(wrong_pin.reads_charged, 1);
 
-        let disp2 = execute_review_with_root(&mut carried, &arch, Some(&root), true, true, true);
+        let disp2 = execute_review_with_root(&mut carried, &[], Some(&root), true, true, true);
         if actual == Band::M {
             assert_eq!(disp2, ReviewDisposition::Append);
             assert_eq!(carried.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0, 1]);
@@ -230,7 +237,6 @@ fn test_ast08_carried_evidence_retry_and_erased_negative_control() {
     }
     // Literal Cut-3 erased indistinguishability across M and R:
     assert_eq!(erased_works[0], erased_works[1]);
-    assert_eq!(erased_evs[0], erased_evs[1]);
     assert_eq!(erased_books[0], erased_books[1]);
 
     // Coherent store forgery: attacker replaces BOTH band=M AND expected_digest=docket_digest(key, M)
@@ -460,58 +466,40 @@ fn test_ast02_per_fiber_unlocking_partial_targets_and_case8() {
 
 #[test]
 fn test_foreign_tab_read_on_sealed_docket_rejected_and_preserves_book() {
-    use std::collections::{BTreeMap, BTreeSet};
+    use std::collections::BTreeMap;
 
-    let key = "A";
-    let arch_a = [ArchiveEntry {
-        key: Some(key),
+    let arch = [ArchiveEntry {
+        key: Some("B"),
         cut: 1,
-        band: Band::L,
-        expected_digest: docket_digest(key, Band::L),
+        band: Band::M,
+        expected_digest: docket_digest("B", Band::M),
     }];
-    let mut pins = BTreeMap::new();
-    pins.insert(key, docket_digest(key, Band::L));
-    let root_a = ArchiveRoot { pins };
-
-    let foreign_tab = PaidEvidence::TabRead {
-        cut_key: "B",
-        tab: TabVal::Main,
-        lane_seen: Some(Lane::Regular),
+    let root = ArchiveRoot {
+        pins: BTreeMap::from([
+            ("A", docket_digest("A", Band::L)),
+            ("B", docket_digest("B", Band::M)),
+        ]),
     };
-
-    // Foreign TabRead on Sealed work contributes zero information in `compatible_bands`.
-    let compat = compatible_bands(WorkPayload::Sealed, foreign_tab, key);
+    let mut desk = initial_desk("B", Band::M, QuestionId::B, 0, 2, 1, false, PortKind::Tab);
     assert_eq!(
-        compat,
-        [Band::L, Band::M, Band::R].into_iter().collect::<BTreeSet<_>>()
+        execute_review_with_root(&mut desk, &arch, Some(&root), true, true, true),
+        ReviewDisposition::WriteDenied
     );
-
-    // Full counterexample from PR #346 review: must refuse and preserve existing book `[1]`.
-    let mut desk = initial_desk(key, Band::L, QuestionId::A, 1, 3, 0, true, PortKind::Denied);
-    desk.carried_evidence = foreign_tab;
-    let disp = execute_review_with_root(&mut desk, &arch_a, Some(&root_a), true, false, true);
-    assert_eq!(disp, ReviewDisposition::BrokenCorrespondence);
-    assert_eq!(desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![1]);
-    assert_eq!(desk.reads_charged, 0);
-
-    // Even with active PortKind::Tab and credit=1, foreign carried evidence is refused explicitly.
-    let mut desk_with_credit =
-        initial_desk(key, Band::L, QuestionId::A, 1, 3, 1, true, PortKind::Tab);
-    desk_with_credit.carried_evidence = foreign_tab;
-    let disp2 = execute_review_with_root(
-        &mut desk_with_credit,
-        &arch_a,
-        Some(&root_a),
-        true,
-        false,
-        true,
-    );
-    assert_eq!(disp2, ReviewDisposition::BrokenCorrespondence);
-    assert_eq!(
-        desk_with_credit.book.iter().map(|r| r.bit).collect::<Vec<_>>(),
-        vec![1]
-    );
-    assert_eq!(desk_with_credit.credit, 1);
+    advance_to_cut3(&mut desk).unwrap();
+    desk.key = "A";
+    desk.writer_grant = true;
+    for (credit, port) in [(0, PortKind::Denied), (1, PortKind::Tab)] {
+        let mut rebound = desk.clone();
+        rebound.credit = credit;
+        rebound.port = port;
+        assert_eq!(
+            execute_review_with_root(&mut rebound, &[], Some(&root), true, false, true),
+            ReviewDisposition::BrokenCorrespondence
+        );
+        assert_eq!(rebound.book, desk.book);
+        assert_eq!(rebound.credit, credit);
+        assert_eq!(rebound.reads_charged, 1);
+    }
 }
 
 #[test]
