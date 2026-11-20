@@ -1,0 +1,15 @@
+[package]
+name = "tfqm_everett_replay"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dev-dependencies]
+num-rational = "0.4"
+tfqm_chsh_norm_admission = { path = "../../src/tfqm_import/chsh_norm_admission" }
+
+[[test]]
+name = "measurement"
+path = "measurement.rs"

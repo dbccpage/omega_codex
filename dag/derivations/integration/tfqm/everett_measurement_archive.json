@@ -1,0 +1,484 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "omega_base": "2d9e538604425a3b33457a32b17a4748a39a98b3",
+  "archived": [
+    {
+      "source": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "source_blob": "902ae65053e0371592ad5d428885a76c403d4b12",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "destination_blob": "aa0c16f9299efcac1ac53f3e5b82c1603dd28056"
+    },
+    {
+      "source": "atlas/archive/education/hamilton_noether_sources/everett/pictures.png",
+      "source_blob": "f77867f1ec65c1528c106fdb0cb5c6ec762d3335",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/pictures.png",
+      "destination_blob": "f77867f1ec65c1528c106fdb0cb5c6ec762d3335"
+    },
+    {
+      "source": "atlas/archive/education/hamilton_noether_sources/everett/response.md",
+      "source_blob": "77a7a10bd1afadb3b1d5ec54d709f101708f3437",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/response.md",
+      "destination_blob": "77a7a10bd1afadb3b1d5ec54d709f101708f3437"
+    },
+    {
+      "source": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "source_blob": "aa4f3008b1ad87f957f3cf903de008544cb58c15",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "destination_blob": "aa4f3008b1ad87f957f3cf903de008544cb58c15"
+    },
+    {
+      "source": "atlas/archive/education/hamilton_noether_sources/everett/two_sheets.pdf",
+      "source_blob": "ebf352fff312ef03a12fefd92f7d9306ed98c33f",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/two_sheets.pdf",
+      "destination_blob": "ebf352fff312ef03a12fefd92f7d9306ed98c33f"
+    },
+    {
+      "source": "atlas/archive/everett_mw/README.md",
+      "source_blob": "d57ef5891c8ef3d74ba3adcb98fa491f4efa8778",
+      "destination": "atlas/archive/everett_mw/README.md",
+      "destination_blob": "4f80931d774861726dbb43a59c6fe60d7124f404"
+    },
+    {
+      "source": "atlas/archive/everett_mw/double_slit_measurement_and_interpretation.md",
+      "source_blob": "b5ab6b002ed3343d9e4c39b83888fe5cf325dbd7",
+      "destination": "atlas/archive/everett_mw/double_slit_measurement_and_interpretation.md",
+      "destination_blob": "b5ab6b002ed3343d9e4c39b83888fe5cf325dbd7"
+    },
+    {
+      "source": "atlas/archive/everett_mw/double_slit_research_receipt.md",
+      "source_blob": "87b83b77da9103e8917dbdd5e563371d0d65646f",
+      "destination": "atlas/archive/everett_mw/double_slit_research_receipt.md",
+      "destination_blob": "87b83b77da9103e8917dbdd5e563371d0d65646f"
+    },
+    {
+      "source": "atlas/archive/everett_mw/everett_draft_audit.md",
+      "source_blob": "7ffd9d02a28a9ac656faa3da0e42d1913afb6ed9",
+      "destination": "atlas/archive/everett_mw/everett_draft_audit.md",
+      "destination_blob": "7ffd9d02a28a9ac656faa3da0e42d1913afb6ed9"
+    },
+    {
+      "source": "atlas/archive/everett_mw/everett_from_weights_math_only.md",
+      "source_blob": "6591664b116d4121e3d4ce5c7590c3320a411e0f",
+      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md",
+      "destination_blob": "6591664b116d4121e3d4ce5c7590c3320a411e0f"
+    },
+    {
+      "source": "atlas/archive/everett_mw/marbles_to_everett.md",
+      "source_blob": "26f7a938855492eed08750b146e0880251fa63c5",
+      "destination": "atlas/archive/everett_mw/marbles_to_everett.md",
+      "destination_blob": "26f7a938855492eed08750b146e0880251fa63c5"
+    },
+    {
+      "source": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "source_blob": "cd18b391023faf93b825e24c1763df7d0df757d6",
+      "destination": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "destination_blob": "cd18b391023faf93b825e24c1763df7d0df757d6"
+    },
+    {
+      "source": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "source_blob": "9a9f87f367b3cd2e8457bdabb1de986c951fe306",
+      "destination": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "destination_blob": "9a9f87f367b3cd2e8457bdabb1de986c951fe306"
+    },
+    {
+      "source": "atlas/archive/everett_mw/review_2026-11-02.md",
+      "source_blob": "76d99bbab77ecc5d74bab791b3feb67ce4a651a9",
+      "destination": "atlas/archive/everett_mw/review_2026-11-02.md",
+      "destination_blob": "76d99bbab77ecc5d74bab791b3feb67ce4a651a9"
+    },
+    {
+      "source": "atlas/archive/everett_mw/threads_many_worlds.md",
+      "source_blob": "657904149bb2360a85d0684742543e5ed03e8f96",
+      "destination": "atlas/archive/everett_mw/threads_many_worlds.md",
+      "destination_blob": "657904149bb2360a85d0684742543e5ed03e8f96"
+    },
+    {
+      "source": "atlas/archive/everett_mw/threads_replies.md",
+      "source_blob": "40bb231df391c0a85ac03ede5344766f59c874be",
+      "destination": "atlas/archive/everett_mw/threads_replies.md",
+      "destination_blob": "40bb231df391c0a85ac03ede5344766f59c874be"
+    },
+    {
+      "source": "atlas/archive/everett_mw/where_to_contest_multiverse_realism.md",
+      "source_blob": "9748fd7ece4eeecb365f8ed3a4385046122632eb",
+      "destination": "atlas/archive/everett_mw/where_to_contest_multiverse_realism.md",
+      "destination_blob": "9748fd7ece4eeecb365f8ed3a4385046122632eb"
+    },
+    {
+      "source": "atlas/archive/education/hamilton_noether_sources/two_sheets_v5.pdf",
+      "source_blob": "a5e18acfe507e2d77bb8ba9cb3245fb5aec9cb02",
+      "destination": "atlas/archive/education/hamilton_noether_sources/two_sheets_v5.pdf",
+      "destination_blob": "a5e18acfe507e2d77bb8ba9cb3245fb5aec9cb02"
+    }
+  ],
+  "original_scripts": [
+    {
+      "source": "atlas/archive/education/hamilton_noether_sources/everett/render.py",
+      "blob": "6fd0ed738f21ba1780aad81d62d48498fccc84d0"
+    },
+    {
+      "source": "atlas/archive/everett_mw/check_conjugate_measure.py",
+      "blob": "cb870d63abc44d5f05b45ea210aebabc98fa41ee"
+    },
+    {
+      "source": "atlas/archive/everett_mw/check_everett.py",
+      "blob": "23dea9a88b414bace3d889e61e9fad059940f8dc"
+    },
+    {
+      "source": "atlas/archive/everett_mw/check_math.py",
+      "blob": "886143f0651e74b87bc61a8060a1fef2d874a104"
+    },
+    {
+      "source": "atlas/archive/everett_mw/count_many_worlds.py",
+      "blob": "66295170d3cb6e115119aabac3950139fbe72cbf"
+    },
+    {
+      "source": "atlas/archive/everett_mw/count_replies.py",
+      "blob": "6a0b5d873f6f44c701ae59ced37f9afd0f76ed6a"
+    },
+    {
+      "source": "atlas/archive/everett_mw/count_threads_safe.py",
+      "blob": "c228a158ef5f8a2df16691f6050e2d68553795ff"
+    },
+    {
+      "source": "atlas/archive/everett_mw/test_measurement_boundaries.py",
+      "blob": "689ed4b05cce88bd6ee8309ad4298aa9befef2b2"
+    },
+    {
+      "source": "atlas/archive/everett_mw/test_post_counters.py",
+      "blob": "5485524df1d0b71f744f2dc28d40ce1a058d85c3"
+    }
+  ],
+  "original_replays": [
+    {
+      "source": "atlas/archive/everett_mw/check_conjugate_measure.py",
+      "source_blob": "cb870d63abc44d5f05b45ea210aebabc98fa41ee",
+      "exit": 0,
+      "output": [
+        "Born a^2 = 0.708935, conjugate sigma(a^2) = 0.239162; c^2 = 0.291065, sigma(c^2) = 0.760838. OK"
+      ]
+    },
+    {
+      "source": "atlas/archive/everett_mw/check_everett.py",
+      "source_blob": "23dea9a88b414bace3d889e61e9fad059940f8dc",
+      "exit": 0,
+      "output": [
+        "1.2 pi∘L = id OK",
+        "1.4 q=1 and q=2 both probability vectors, distinct OK",
+        "2.2 general cross-term identity OK",
+        "2.3 same report (1/2,1/2); mixed readouts (1,0) vs (0,1) OK",
+        "2.5 Sorkin I3=0, I2=2Re(c0* c1) OK",
+        "3.3 rho_S = sum c_i c_j* G_ij |i><j| ; 3.4 P(0)=½(|a|²+|b|²+2Re(a* b G_21)) ; global purity OK",
+        "3.5 G=I: readout = |U_ki|² w_i for every unitary OK",
+        "3.4 equal path priors, pure records: V²+D²=1 OK",
+        "3.7 rho_S=I/2 for all phi; <P_+>=(1+cos phi)/2 OK",
+        "4.3 sum_alpha |c r_alpha|² = |c|² OK",
+        "4.4 weights (5±√5)/10 are the roots of 5x²-5x+1, irrational: no m/N up to N=2000 equals w_0: True",
+        "5.5 (|00>+|11>)/√2 = (|++>+|-->)/√2 OK",
+        "5.7 Kraus completeness; coherence 1/2→3/10→9/50→27/250; P(0)=½(1+2ρ01) OK",
+        "5.8 Holevo: S(rho) ≤ log2(dim)= n bits for n qubits (standard theorem; no numeric check needed)",
+        "ALL CHECKS PASSED",
+        "3.7 eraser: P(k|E+)+P(k|E-) = 2 f_U(w)_k OK",
+        "5.4 P1^(k)=½(1+(3/5)^k) OK",
+        "ALL CHECKS PASSED (incl. 3.7, 5.4)",
+        "2.7 row-sparsity: monomial rows descend; a two-entry row does not (|.|^2 = 4,2,0 at theta=0,pi/2,pi) OK",
+        "Cayley (I-A)(I+A)^-1 unitary for A^†=-A; Euler ||(I-A)psi||^2 = ||psi||^2+||A psi||^2 OK",
+        "1.6 generic unitary preserves sum|c|^2, not sum|c| or sum|c|^4 OK",
+        "ALL CHECKS PASSED (incl. 2.7, Cayley, 1.6)",
+        "Phi_1(delta=(1,1,1)) on the triangle: cyclic orientation = 3 (dual y=(1,1,1) certifies), simplicial orientation = 1 OK"
+      ]
+    },
+    {
+      "source": "atlas/archive/everett_mw/check_math.py",
+      "source_blob": "886143f0651e74b87bc61a8060a1fef2d874a104",
+      "exit": 0,
+      "output": [
+        "1. cross-term identity OK",
+        "2. detector-overlap formula OK  (P = |a|^2+|b|^2+2 Re(a* b <dL|dR>))",
+        "2b. reduced-density-matrix route agrees (off-diagonal carries <dL|dR>)",
+        "3. |<dL|dR>|=1: indistinguishable visibility V=1.000",
+        "3. |<dL|dR>|=0: orthogonal        visibility V=0.000",
+        "3. |<dL|dR>|=0.5: partial           visibility V=0.500",
+        "4. Englert pure-marker case: V^2 + D^2 = 1 with V=|<dL|dR>|, D=sqrt(1-|<dL|dR>|^2) OK",
+        "5. (1,1): weights before mixing (np.int64(1), np.int64(1)), after Hadamard mixing (np.int64(4), np.int64(0))",
+        "5. (1,-1): weights before mixing (np.int64(1), np.int64(1)), after Hadamard mixing (np.int64(0), np.int64(4))",
+        "5m. marked (1,1): readout after mixing = (2, 2)  (sign no longer readable)",
+        "5m. marked (1,-1): readout after mixing = (2, 2)  (sign no longer readable)",
+        "5n. normalized two-output formula P(0) = (1 + Re(e^{i phi} <d0|d1>))/2 OK",
+        "6. mean over random phase of cross term: 0.0",
+        "7. eraser subset +: fringe P ranges 0.000..1.000",
+        "7. eraser subset -: fringe P ranges 0.000..1.000",
+        "7. the two conditional fringe sets are shifted by half a period and sum to the flat total: OK"
+      ]
+    },
+    {
+      "source": "atlas/archive/everett_mw/count_many_worlds.py",
+      "source_blob": "66295170d3cb6e115119aabac3950139fbe72cbf",
+      "exit": 0,
+      "output": [
+        "Post 3 (what Many Worlds says): 317 characters (limit 500; heading says 317)",
+        "Post 4 (why it attracts, what it costs): 376 characters (limit 500; heading says 376)",
+        "Post 5 (how I look at it): 351 characters (limit 500; heading says 351)",
+        "Post 6 (what would settle it): 422 characters (limit 500; heading says 422)"
+      ]
+    },
+    {
+      "source": "atlas/archive/everett_mw/count_replies.py",
+      "source_blob": "6a0b5d873f6f44c701ae59ced37f9afd0f76ed6a",
+      "exit": 0,
+      "output": [
+        "Reply 1: 444 characters (limit 500)",
+        "Reply 2: 407 characters (limit 500)"
+      ]
+    },
+    {
+      "source": "atlas/archive/everett_mw/count_threads_safe.py",
+      "source_blob": "c228a158ef5f8a2df16691f6050e2d68553795ff",
+      "exit": 0,
+      "output": [
+        "where_to_contest_multiverse_realism.md: 485 chars (limit 500; annotation says 485)",
+        "marbles_to_everett.md: 426 chars (limit 500; annotation says 426)"
+      ]
+    },
+    {
+      "source": "atlas/archive/everett_mw/test_measurement_boundaries.py",
+      "source_blob": "689ed4b05cce88bd6ee8309ad4298aa9befef2b2",
+      "exit": 0,
+      "output": "Ran 7 tests"
+    },
+    {
+      "source": "atlas/archive/everett_mw/test_post_counters.py",
+      "source_blob": "5485524df1d0b71f744f2dc28d40ce1a058d85c3",
+      "exit": 0,
+      "output": "Ran 13 tests"
+    }
+  ],
+  "represented_links": [
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "target": "two_sheets.pdf",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/two_sheets.pdf"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "target": "../two_sheets_v5.pdf",
+      "destination": "atlas/archive/education/hamilton_noether_sources/two_sheets_v5.pdf"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "target": "../../../everett_mw/README.md",
+      "destination": "atlas/archive/everett_mw/README.md"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/education/hamilton_noether_sources/requirements.txt",
+      "historical_object": "015ccbdcade105b5a3af5588ebae107bf473bc5e"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/education/hamilton_noether_sources/everett/render.py",
+      "historical_object": "6fd0ed738f21ba1780aad81d62d48498fccc84d0"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "target": "review.md",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/review.md"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
+      "target": "response.md",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/response.md"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/response.md",
+      "target": "review.md",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/review.md"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/response.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/7344f2f7ad43a5f38eddaf4522a3f3bf709084ba/atlas/papers/everett_mw/marbles_to_everett.md#L66-L79",
+      "historical_object": "793c745afbee9a95132b1277c5ac532df5eb66bd"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L20-L36",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L54-L64",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L48-L64",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L89-L101",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L8",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L76-L97",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/threads_many_worlds.md#L13-L15",
+      "historical_object": "657904149bb2360a85d0684742543e5ed03e8f96"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L62-L81",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/render.py#L28-L53",
+      "historical_object": "c73c2477b83f54ba0bfd25163b783ec6add6ef85"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L10-L16",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/render.py#L88-L91",
+      "historical_object": "c73c2477b83f54ba0bfd25163b783ec6add6ef85"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L22-L26",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L109-L114",
+      "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/README.md#L3-L7",
+      "historical_object": "e425a47ef511396951a7d562021b537b419cede6"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/three_tweets.txt",
+      "historical_object": "4cccae68e2e8b05ed42455752ec1f74ee4f6fc24"
+    },
+    {
+      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/render.py#L88-L95",
+      "historical_object": "c73c2477b83f54ba0bfd25163b783ec6add6ef85"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "double_slit_measurement_and_interpretation.md",
+      "destination": "atlas/archive/everett_mw/double_slit_measurement_and_interpretation.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "double_slit_research_receipt.md",
+      "destination": "atlas/archive/everett_mw/double_slit_research_receipt.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "everett_from_weights_math_only.md",
+      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "everett_draft_audit.md",
+      "destination": "atlas/archive/everett_mw/everett_draft_audit.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "../education/hamilton_noether_sources/everett/README.md",
+      "destination": "atlas/archive/education/hamilton_noether_sources/everett/README.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "marbles_to_everett.md",
+      "destination": "atlas/archive/everett_mw/marbles_to_everett.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "where_to_contest_multiverse_realism.md",
+      "destination": "atlas/archive/everett_mw/where_to_contest_multiverse_realism.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "refuting_everett_assessment.md",
+      "destination": "atlas/archive/everett_mw/refuting_everett_assessment.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "referee_report_2026-11-02.md",
+      "destination": "atlas/archive/everett_mw/referee_report_2026-11-02.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "threads_replies.md",
+      "destination": "atlas/archive/everett_mw/threads_replies.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "threads_many_worlds.md",
+      "destination": "atlas/archive/everett_mw/threads_many_worlds.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "review_2026-11-02.md",
+      "destination": "atlas/archive/everett_mw/review_2026-11-02.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/everett_mw/test_measurement_boundaries.py",
+      "historical_object": "689ed4b05cce88bd6ee8309ad4298aa9befef2b2"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/everett_mw/test_post_counters.py",
+      "historical_object": "5485524df1d0b71f744f2dc28d40ce1a058d85c3"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "../../../code/rust/tests/tfqm_everett/measurement.rs",
+      "destination": "code/rust/tests/tfqm_everett/measurement.rs"
+    },
+    {
+      "page": "atlas/archive/everett_mw/README.md",
+      "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/everett_mw",
+      "historical_object": "f8bf2b389eff05423b24a2097e941ebb0ba9beed"
+    },
+    {
+      "page": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "target": "refuting_everett_assessment.md",
+      "destination": "atlas/archive/everett_mw/refuting_everett_assessment.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "target": "everett_from_weights_math_only.md",
+      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "target": "referee_report_2026-11-02.md",
+      "destination": "atlas/archive/everett_mw/referee_report_2026-11-02.md"
+    },
+    {
+      "page": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "target": "everett_from_weights_math_only.md",
+      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+    }
+  ],
+  "active_registry_dependency_checksums": 26
+}
