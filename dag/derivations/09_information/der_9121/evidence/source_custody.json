@@ -13,19 +13,19 @@
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
       "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
       "bytes": 3314
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
     },
@@ -37,97 +37,97 @@
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
       "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
       "bytes": 3951
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
       "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
       "bytes": 5729
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
       "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
       "bytes": 1872
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
       "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
       "bytes": 2746
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
       "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
       "bytes": 2488
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
       "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
       "bytes": 3891
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
       "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
       "bytes": 2333
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
       "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
       "bytes": 2782
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
       "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
       "bytes": 5141
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
       "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
       "bytes": 4176
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
       "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
       "bytes": 38627
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
       "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
       "bytes": 2596
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
       "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
       "bytes": 5059
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
       "sha256": "8f8a34fbbdc404a8e51d247aeba8ac6466bb8ca1840ad36ca928482594790bc3",
       "bytes": 5632
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
       "sha256": "4b740cfdeccd91913f9cda2789c930b15902c5f196276340562fa79840adeca9",
       "bytes": 3151
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
-      "destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
       "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
       "bytes": 29616
     }
@@ -141,7 +141,7 @@
     {
       "role": "exact_carrier_definitions_and_two_source_proofs",
       "text_lf": "def carrierKernelPD {Ω : Type u} {P : Type v} (π : Ω → P) :\n    OmegaCore.PrimitiveDifference Ω Prop where\n  δ := fun a b => π a = π b\n  Zero := fun h => h\n  zero_refl := fun _ => rfl\n  zero_symm := fun _ _ h => h.symm\n  zero_trans := fun _ _ _ hxy hyz => hxy.trans hyz\n\ntheorem carrierKernelPD_zeroRel {Ω : Type u} {P : Type v} (π : Ω → P) (a b : Ω) :\n    (carrierKernelPD π).ZeroRel a b ↔ π a = π b :=\n  Iff.rfl\n\n/-- The evaluator induced by a bounded observer carrier: `E_{C_K} = e_K ∘ π_K`. -/\ndef inducedEvaluator {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool) : Ω → Bool :=\n  fun γ => e (π γ)\n\n/-- An evaluator `E` is `C_K`-bounded when it factors through the carrier as\n`e ∘ π_K` for some verdict map `e`. -/\ndef CarrierBounded {Ω : Type u} {P : Type v} (π : Ω → P) (E : Ω → Bool) : Prop :=\n  ∃ e : P → Bool, E = inducedEvaluator π e\n\n/- ---- §11.6.2 Kernel constancy and the finite verdict ceiling ---- -/\n\n/-- Proposition 11.6.4 (Kernel constancy), pointwise: a carrier-bounded evaluator\ntakes equal values on carrier-kernel-related traces. -/\ntheorem kernel_constancy {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool)\n    {γ γ' : Ω} (h : π γ = π γ') :\n    inducedEvaluator π e γ = inducedEvaluator π e γ' := by\n  unfold inducedEvaluator\n  rw [h]",
-      "source_destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "source_destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
       "sha256_lf": "c77ecfdc1d41945aa228fecee21d2af87f79415e24d06b8a7a2048659e96e7a9"
     },
     {
@@ -233,7 +233,7 @@
   "archived_source_audit": {
     "source_slice_text_lf": "def carrierKernelPD {Ω : Type u} {P : Type v} (π : Ω → P) :\n    OmegaCore.PrimitiveDifference Ω Prop where\n  δ := fun a b => π a = π b\n  Zero := fun h => h\n  zero_refl := fun _ => rfl\n  zero_symm := fun _ _ h => h.symm\n  zero_trans := fun _ _ _ hxy hyz => hxy.trans hyz\n\ntheorem carrierKernelPD_zeroRel {Ω : Type u} {P : Type v} (π : Ω → P) (a b : Ω) :\n    (carrierKernelPD π).ZeroRel a b ↔ π a = π b :=\n  Iff.rfl\n\n/-- The evaluator induced by a bounded observer carrier: `E_{C_K} = e_K ∘ π_K`. -/\ndef inducedEvaluator {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool) : Ω → Bool :=\n  fun γ => e (π γ)\n\n/-- An evaluator `E` is `C_K`-bounded when it factors through the carrier as\n`e ∘ π_K` for some verdict map `e`. -/\ndef CarrierBounded {Ω : Type u} {P : Type v} (π : Ω → P) (E : Ω → Bool) : Prop :=\n  ∃ e : P → Bool, E = inducedEvaluator π e\n\n/- ---- §11.6.2 Kernel constancy and the finite verdict ceiling ---- -/\n\n/-- Proposition 11.6.4 (Kernel constancy), pointwise: a carrier-bounded evaluator\ntakes equal values on carrier-kernel-related traces. -/\ntheorem kernel_constancy {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool)\n    {γ γ' : Ω} (h : π γ = π γ') :\n    inducedEvaluator π e γ = inducedEvaluator π e γ' := by\n  unfold inducedEvaluator\n  rw [h]",
     "source_slice_sha256_lf": "c77ecfdc1d41945aa228fecee21d2af87f79415e24d06b8a7a2048659e96e7a9",
-    "source_destination": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+    "source_destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
     "replay_source": "dag/derivations/09_information/der_9121/evidence/LegacyProofAudit.lean",
     "log": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
     "theorems": 4,

@@ -909,6 +909,8 @@ pub enum Runner {
     Test { package: String, name: String },
     /// `cargo test --offline --test <name> -- --nocapture` in the standalone crate `code/cognitive_warfare`.
     CwCrateTest { name: String },
+    /// `cargo test --offline --test <name> -- --nocapture` in the standalone crate `code/rust/lggr`.
+    LggrCrateTest { name: String },
 }
 
 /// The one directory outside `code/rust` whose files count as rust_checks: the test files
@@ -916,10 +918,20 @@ pub enum Runner {
 /// (no subdirectories).
 pub const CW_CRATE_TESTS: &str = "code/cognitive_warfare/tests/";
 
+/// The test directory of the standalone lggr crate.
+pub const LGGR_CRATE_TESTS: &str = "code/rust/lggr/tests/";
+
 /// Whether `check_rel` is a test file directly under `code/cognitive_warfare/tests/`.
 pub fn is_cw_crate_test(check_rel: &str) -> bool {
     check_rel
         .strip_prefix(CW_CRATE_TESTS)
+        .is_some_and(|name| name.ends_with(".rs") && !name.contains(['/', '\\']))
+}
+
+/// Whether `check_rel` is a test file directly under `code/rust/lggr/tests/`.
+pub fn is_lggr_crate_test(check_rel: &str) -> bool {
+    check_rel
+        .strip_prefix(LGGR_CRATE_TESTS)
         .is_some_and(|name| name.ends_with(".rs") && !name.contains(['/', '\\']))
 }
 
@@ -938,6 +950,9 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
     }
     if is_cw_crate_test(check_rel) {
         return Some(Runner::CwCrateTest { name: stem(parts[parts.len() - 1]) });
+    }
+    if is_lggr_crate_test(check_rel) {
+        return Some(Runner::LggrCrateTest { name: stem(parts[parts.len() - 1]) });
     }
     if parts.len() >= 6 && parts[..3] == ["code", "rust", "checks"] {
         let package = parts[3].to_string();
@@ -1037,8 +1052,13 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
             cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
         }
         Runner::CwCrateTest { name } => cmd.args(["test", "--offline", "--test", name, "--", "--nocapture"]),
+        Runner::LggrCrateTest { name } => cmd.args(["test", "--offline", "--test", name, "--", "--nocapture"]),
     };
-    let dir = if matches!(runner, Runner::CwCrateTest { .. }) { "code/cognitive_warfare" } else { "code/rust" };
+    let dir = match runner {
+        Runner::CwCrateTest { .. } => "code/cognitive_warfare",
+        Runner::LggrCrateTest { .. } => "code/rust/lggr",
+        _ => "code/rust",
+    };
     let out = cmd
         .current_dir(root.join(dir))
         .env("OMEGA_CODEX_ROOT", root)
@@ -1047,7 +1067,7 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
     let stdout = String::from_utf8_lossy(&out.stdout).into_owned();
     let stderr = String::from_utf8_lossy(&out.stderr).into_owned();
     let skipped = match runner {
-        Runner::Test { .. } | Runner::CwCrateTest { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
+        Runner::Test { .. } | Runner::CwCrateTest { .. } | Runner::LggrCrateTest { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
         Runner::Bin { .. } => 0,
     };
     Ok(CheckRun { exit_code: out.status.code().unwrap_or(-1), stdout, stderr, skipped })
@@ -1082,6 +1102,12 @@ mod tests {
         );
         assert_eq!(resolve_runner(root, "code/cognitive_warfare/tests/sub/x.rs"), None);
         assert_eq!(resolve_runner(root, "code/cognitive_warfare/src/lib.rs"), None);
+        assert_eq!(
+            resolve_runner(root, "code/rust/lggr/tests/archive_review.rs"),
+            Some(Runner::LggrCrateTest { name: "archive_review".into() })
+        );
+        assert_eq!(resolve_runner(root, "code/rust/lggr/tests/sub/x.rs"), None);
+        assert_eq!(resolve_runner(root, "code/rust/lggr/src/lib.rs"), None);
     }
 
     #[test]

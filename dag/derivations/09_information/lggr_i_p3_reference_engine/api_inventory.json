@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_p3_api_inventory/1",
-  "source": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+  "source": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
   "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
   "api": [
     {
@@ -1849,7 +1849,7 @@
   ],
   "tests": [
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_section_i_finite_census",
       "start_line": 21,
       "end_line": 39,
@@ -1861,7 +1861,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_verdict_ceiling_can_miss_on_the_first_trace",
       "start_line": 42,
       "end_line": 53,
@@ -1873,7 +1873,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_carrier_checks_refuse_separated_or_constant_targets",
       "start_line": 56,
       "end_line": 77,
@@ -1885,7 +1885,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_joint_carrier_refusals_and_green_arms",
       "start_line": 80,
       "end_line": 132,
@@ -1897,7 +1897,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_state_creation_and_properties",
       "start_line": 49,
       "end_line": 58,
@@ -1909,7 +1909,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_trajectory_segment_valid",
       "start_line": 60,
       "end_line": 83,
@@ -1921,7 +1921,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_trajectory_segment_defaults",
       "start_line": 85,
       "end_line": 93,
@@ -1933,7 +1933,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_composed_trajectory_properties_and_aliases",
       "start_line": 95,
       "end_line": 116,
@@ -1945,7 +1945,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_boundary_slice_validation",
       "start_line": 118,
       "end_line": 146,
@@ -1958,7 +1958,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_defect_trichotomy_classification",
       "start_line": 152,
       "end_line": 179,
@@ -1970,7 +1970,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_defect_kind_enum_values",
       "start_line": 181,
       "end_line": 187,
@@ -1982,7 +1982,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_calculate_evaluator_defect_function",
       "start_line": 189,
       "end_line": 224,
@@ -1994,7 +1994,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_canonical_phone_test_exact_values",
       "start_line": 230,
       "end_line": 257,
@@ -2006,7 +2006,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_mathematical_identities_balanced_sample",
       "start_line": 259,
       "end_line": 280,
@@ -2018,7 +2018,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_pure_defect_samples",
       "start_line": 282,
       "end_line": 316,
@@ -2030,7 +2030,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_compute_kernel_basic_and_aliases",
       "start_line": 322,
       "end_line": 346,
@@ -2043,7 +2043,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_evaluate_composition_rke",
       "start_line": 348,
       "end_line": 358,
@@ -2055,7 +2055,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_evaluator_residual_calculation",
       "start_line": 360,
       "end_line": 393,
@@ -2068,7 +2068,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_kernel_composition_theorem_under_g1_g3",
       "start_line": 395,
       "end_line": 455,
@@ -2081,7 +2081,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_hybrid_composition_under_g1_g2_g3_g4",
       "start_line": 457,
       "end_line": 499,
@@ -2094,7 +2094,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_multi_channel_defect_total",
       "start_line": 505,
       "end_line": 521,
@@ -2106,7 +2106,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_product_of_experts",
       "start_line": 527,
       "end_line": 532,
@@ -2119,7 +2119,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_mixture_of_experts",
       "start_line": 534,
       "end_line": 546,
@@ -2132,7 +2132,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_activation_density_first_order_condition",
       "start_line": 548,
       "end_line": 555,
@@ -2145,7 +2145,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_activation_density_curve",
       "start_line": 557,
       "end_line": 568,
@@ -2158,7 +2158,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_optimal_activation_density",
       "start_line": 570,
       "end_line": 579,
@@ -2171,7 +2171,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_detector_adequacy_audits",
       "start_line": 581,
       "end_line": 619,
@@ -2183,7 +2183,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_generate_figures_runs",
       "start_line": 626,
       "end_line": 648,
@@ -2195,7 +2195,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_generate_figures_default_output",
       "start_line": 650,
       "end_line": 658,
@@ -2207,7 +2207,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_generate_figures_module_entrypoint_accepts_output_dir",
       "start_line": 660,
       "end_line": 676,
@@ -2219,7 +2219,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r2_incomplete_cartesian_corpus_caught",
       "start_line": 682,
       "end_line": 710,
@@ -2232,7 +2232,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_g1_rejects_empty_global_family_with_compatible_segments",
       "start_line": 712,
       "end_line": 725,
@@ -2245,7 +2245,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_four_term_contribution_expansion",
       "start_line": 727,
       "end_line": 744,
@@ -2257,7 +2257,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_e2_count_gap_equals_signed_defect_sum",
       "start_line": 746,
       "end_line": 755,
@@ -2269,7 +2269,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_e6_egd_zero_iff_all_zdr",
       "start_line": 757,
       "end_line": 768,
@@ -2281,7 +2281,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_vacuous_local_accepts_collapse_defect_counts",
       "start_line": 770,
       "end_line": 780,
@@ -2293,7 +2293,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r1_cancellation_with_full_cartesian_corpus",
       "start_line": 782,
       "end_line": 805,
@@ -2305,7 +2305,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r3_weighted_kernel_residual_exact_identity",
       "start_line": 807,
       "end_line": 823,
@@ -2318,7 +2318,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r4_pass_rate_gap_distinction_from_rke",
       "start_line": 825,
       "end_line": 834,
@@ -2331,7 +2331,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r5_guard_detects_constant_degeneracies",
       "start_line": 836,
       "end_line": 869,
@@ -2343,7 +2343,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r10_monotone_activation_endpoint_accuracy",
       "start_line": 871,
       "end_line": 875,
@@ -2356,7 +2356,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r11_input_contracts_type_and_domain_safety",
       "start_line": 877,
       "end_line": 913,
@@ -2369,7 +2369,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_undeclared_segments_rejected_in_g1_validation",
       "start_line": 915,
       "end_line": 932,
@@ -2382,7 +2382,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_single_segment_argument_raises_value_error",
       "start_line": 934,
       "end_line": 940,
@@ -2395,7 +2395,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_expert_and_kernel_input_validation",
       "start_line": 942,
       "end_line": 958,
@@ -2408,7 +2408,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_distinct_kernel_modes_and_functions",
       "start_line": 960,
       "end_line": 975,
@@ -2421,7 +2421,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_singleton_interior_cut_vs_terminal_cut_adequacy",
       "start_line": 977,
       "end_line": 1023,
@@ -2433,7 +2433,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_normalized_poe_and_moe_validation",
       "start_line": 1025,
       "end_line": 1068,
@@ -2447,7 +2447,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_g1_duplicate_segment_declarations_rejected",
       "start_line": 1074,
       "end_line": 1100,
@@ -2460,7 +2460,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_poe_verdicts_order_independent_validation",
       "start_line": 1102,
       "end_line": 1111,
@@ -2473,7 +2473,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_moe_weight_and_threshold_contracts",
       "start_line": 1113,
       "end_line": 1141,
@@ -2486,7 +2486,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_normalized_poe_underflow_large_ensemble",
       "start_line": 1143,
       "end_line": 1148,
@@ -2500,7 +2500,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_compute_evaluator_residual_beta_zero_overflow_action",
       "start_line": 1150,
       "end_line": 1170,
@@ -2513,7 +2513,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_verify_identities_rejects_nan_rates",
       "start_line": 1172,
       "end_line": 1184,
@@ -2525,7 +2525,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_validate_report_full_integrity",
       "start_line": 1186,
       "end_line": 1274,
@@ -2537,7 +2537,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_impossible_joint_counts_are_rejected",
       "start_line": 1301,
       "end_line": 1303,
@@ -2549,7 +2549,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_valid_cancellation_report_is_not_rejected",
       "start_line": 1305,
       "end_line": 1307,
@@ -2561,7 +2561,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_exhaustive_small_report_realizability",
       "start_line": 1309,
       "end_line": 1323,
@@ -2573,7 +2573,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_additional_branch_coverage",
       "start_line": 1325,
       "end_line": 1351,
@@ -2588,7 +2588,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_four_term_contribution_nonzero_cases_and_oracle",
       "start_line": 1353,
       "end_line": 1386,
@@ -2600,7 +2600,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_section4_action_residual_independent_of_proposal_mass",
       "start_line": 24,
       "end_line": 65,
@@ -2613,7 +2613,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_residual_mode_differentiation",
       "start_line": 67,
       "end_line": 85,
@@ -2626,7 +2626,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_fail_closed_on_invalid_modes",
       "start_line": 87,
       "end_line": 98,
@@ -2639,7 +2639,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_residual_convenience_aliases",
       "start_line": 100,
       "end_line": 118,
@@ -2652,7 +2652,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_residual_coefficient_validation",
       "start_line": 120,
       "end_line": 141,
@@ -2665,7 +2665,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_undeclared_right_segment_decomposition_violation",
       "start_line": 143,
       "end_line": 153,
@@ -2678,7 +2678,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e3_same_local_count_different_global",
       "start_line": 15,
       "end_line": 22,
@@ -2690,7 +2690,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e4_same_local_product_different_global",
       "start_line": 25,
       "end_line": 30,
@@ -2702,7 +2702,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e5_defect_kind_matches_boolean_classes",
       "start_line": 33,
       "end_line": 39,
@@ -2714,7 +2714,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e9_same_pass_counts_different_partition",
       "start_line": 42,
       "end_line": 55,
@@ -2726,7 +2726,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e11_ngd_count_is_bounded_by_local_passes",
       "start_line": 58,
       "end_line": 68,
@@ -2738,7 +2738,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e12_same_dashboard_same_defect",
       "start_line": 71,
       "end_line": 76,
@@ -2750,7 +2750,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e13_same_defect_different_verdicts",
       "start_line": 79,
       "end_line": 84,
@@ -2762,7 +2762,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e14_defect_plus_local_determines_global",
       "start_line": 87,
       "end_line": 93,
@@ -2774,7 +2774,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e15_defect_kind_agrees_with_defect_value",
       "start_line": 96,
       "end_line": 106,
@@ -2786,7 +2786,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e16_one_boolean_key_collides",
       "start_line": 109,
       "end_line": 118,
@@ -2798,7 +2798,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e17_carrier_collision_agrees",
       "start_line": 121,
       "end_line": 122,
@@ -2810,7 +2810,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e18_h2_failure_partition",
       "start_line": 125,
       "end_line": 141,
@@ -2822,7 +2822,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_vacuous_local_evaluator_break_and_recovery",
       "start_line": 41,
       "end_line": 65,
@@ -2834,7 +2834,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_all_rejecting_evaluator_break_and_recovery",
       "start_line": 67,
       "end_line": 86,
@@ -2846,7 +2846,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tautological_coupling_break_and_recovery",
       "start_line": 88,
       "end_line": 110,
@@ -2858,7 +2858,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_empty_sample_break_and_recovery",
       "start_line": 112,
       "end_line": 127,
@@ -2870,7 +2870,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_boundary_slice_condition_g1_break_and_recovery_by_slice_expansion",
       "start_line": 133,
       "end_line": 170,
@@ -2883,7 +2883,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_boundary_slice_break_and_recovery_by_path_filtering",
       "start_line": 172,
       "end_line": 200,
@@ -2896,7 +2896,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_cancellation_masking_break_and_unmasking_recovery",
       "start_line": 206,
       "end_line": 247,
@@ -2908,7 +2908,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_permutation_invariance_across_random_shuffles",
       "start_line": 253,
       "end_line": 287,
@@ -2920,7 +2920,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_trajectory_segment_order_reversal_break_and_recovery",
       "start_line": 289,
       "end_line": 309,
@@ -2932,7 +2932,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_corrupt_non_binary_verdict_break_and_recovery",
       "start_line": 315,
       "end_line": 331,
@@ -2944,7 +2944,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_corrupt_proposal_probability_break_and_recovery",
       "start_line": 333,
       "end_line": 347,
@@ -2956,7 +2956,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_negative_cost_break_and_recovery",
       "start_line": 353,
       "end_line": 365,
@@ -2968,7 +2968,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_negative_risk_break_and_recovery",
       "start_line": 367,
       "end_line": 379,
@@ -2980,7 +2980,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_moe_weight_length_mismatch_break_and_recovery",
       "start_line": 385,
       "end_line": 394,
@@ -2993,7 +2993,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_moe_threshold_exact_boundary_transitions",
       "start_line": 396,
       "end_line": 414,
@@ -3006,7 +3006,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_moe_all_zero_weights_safe_handling",
       "start_line": 416,
       "end_line": 421,
@@ -3019,7 +3019,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_gpr_lpr_mean_delta_break_and_recovery",
       "start_line": 427,
       "end_line": 458,
@@ -3031,7 +3031,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_partition_unity_break_and_recovery",
       "start_line": 460,
       "end_line": 491,
@@ -3043,7 +3043,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_egd_decomposition_break_and_recovery",
       "start_line": 493,
       "end_line": 524,
@@ -3055,7 +3055,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_signed_count_balance_break_and_recovery",
       "start_line": 526,
       "end_line": 557,
@@ -3067,7 +3067,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_count_gap_break_and_recovery",
       "start_line": 559,
       "end_line": 590,
@@ -3079,7 +3079,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_public_notebooks_are_terse_clean_reader_lessons",
       "start_line": 48,
       "end_line": 74,
@@ -3091,7 +3091,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_public_notebook_claims_match_current_handles",
       "start_line": 77,
       "end_line": 86,
@@ -3103,7 +3103,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_readme_and_quick_start_match_release_surface",
       "start_line": 89,
       "end_line": 103,
@@ -3115,7 +3115,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_notebook_02_names_lake_lean_homes",
       "start_line": 106,
       "end_line": 122,
@@ -3127,7 +3127,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_lean_claim_map_c1_c1b_d4_files",
       "start_line": 125,
       "end_line": 133,
@@ -3139,7 +3139,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_teaching_notebooks_exist",
       "start_line": 136,
       "end_line": 142,
@@ -3151,7 +3151,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_supplemental_notebook_claim_legends_and_exercises",
       "start_line": 145,
       "end_line": 161,
@@ -3163,7 +3163,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_notebook_has_no_machine_local_import_path",
       "start_line": 165,
       "end_line": 176,
@@ -3175,7 +3175,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_package_preflight_and_launchers_exist",
       "start_line": 179,
       "end_line": 189,
@@ -3187,7 +3187,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_import_handles_non_reconfigurable_stdout",
       "start_line": 201,
       "end_line": 206,
@@ -3199,7 +3199,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_import_handles_failed_stdout_reconfigure",
       "start_line": 209,
       "end_line": 216,
@@ -3211,7 +3211,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_package_preflight_identifies_each_missing_surface",
       "start_line": 246,
       "end_line": 258,
@@ -3223,7 +3223,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_package_preflight_rejects_legacy_root_tests",
       "start_line": 261,
       "end_line": 267,
@@ -3235,7 +3235,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_all_mode_runs_every_source_notebook",
       "start_line": 270,
       "end_line": 286,
@@ -3247,7 +3247,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_all_mode_fails_closed_on_empty_directory",
       "start_line": 289,
       "end_line": 299,
@@ -3259,7 +3259,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_import_epk_verifies_resolved_origin",
       "start_line": 302,
       "end_line": 320,
@@ -3271,7 +3271,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_fails_closed_when_public_notebook_is_missing",
       "start_line": 323,
       "end_line": 338,
@@ -3283,7 +3283,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_run_notebook_main_enter_falsify",
       "start_line": 342,
       "end_line": 347,
@@ -3295,7 +3295,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_notebook_executes_headless",
       "start_line": 352,
       "end_line": 364,
@@ -3307,7 +3307,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_manifest_paths_fail_closed",
       "start_line": 50,
       "end_line": 62,
@@ -3317,7 +3317,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_manifest_paths_reject_casefold_duplicates",
       "start_line": 65,
       "end_line": 80,
@@ -3327,7 +3327,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_public_notebook_set_is_exact",
       "start_line": 83,
       "end_line": 100,
@@ -3337,7 +3337,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_release_date_version_and_licences_are_aligned",
       "start_line": 103,
       "end_line": 120,
@@ -3347,7 +3347,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_primary_secondary_descriptions_and_zenodo_parity",
       "start_line": 123,
       "end_line": 137,
@@ -3357,7 +3357,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_ir_uses_host_schema_and_matches_claim_map",
       "start_line": 140,
       "end_line": 154,
@@ -3367,7 +3367,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_canonical_pdflatex_and_dated_archive_contracts",
       "start_line": 157,
       "end_line": 183,
@@ -3377,7 +3377,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_map_names_existing_lean_declarations",
       "start_line": 186,
       "end_line": 200,
@@ -3387,7 +3387,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_map_ids_and_critical_semantic_handles_are_exact",
       "start_line": 203,
       "end_line": 221,
@@ -3397,7 +3397,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_map_python_test_handles_exist",
       "start_line": 224,
       "end_line": 239,
@@ -3407,7 +3407,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_public_math_conditions_match_executable_boundaries",
       "start_line": 242,
       "end_line": 257,
@@ -3417,7 +3417,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_public_prose_has_no_stale_receipt_or_internal_review_language",
       "start_line": 260,
       "end_line": 288,

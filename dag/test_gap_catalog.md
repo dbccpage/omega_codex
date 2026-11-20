@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3566 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3636 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3566 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3636 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3566 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3636 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3566 | 100.0% |
-| Unconditionally Perfected Nodes | 758 | 21.3% |
+| Total Derivation DAG Nodes Audited | 3636 | 100.0% |
+| Unconditionally Perfected Nodes | 755 | 20.8% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 23 | 0.6% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2785 | 78.1% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2858 | 78.6% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -24,8 +24,8 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing End-to-End Test Prescriptions | 1955 | N/A |
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
-| Existing Tests, Execution Evidence Sufficient (verified receipt) | 236 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 208 | not missing |
+| Existing Tests, Execution Evidence Sufficient (verified receipt) | 232 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 212 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -1390,7 +1390,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-162` — LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING: Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing
 
-- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 56 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs', 'code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs', 'code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -1435,8 +1435,8 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_detector_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -7273,7 +7273,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-05` — N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT: Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination
 
-- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `2_SEAL_AND_ZERO_EQUIVALENCE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 62 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/tests/spine/distinction.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -7319,7 +7319,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] Axiom weakening mutation tests (verifying that removing declared hypotheses in DER-05 causes check failure).
 
 **Existing Tests: Execution Evidence**:
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -55054,7 +55054,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-153` — CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR: Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs', 'code/rust/tests/spine/information.rs', 'code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs', 'code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -55099,7 +55099,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs`: `GATED_RECEIPT_RECORDED_UNDER_PYTHON` (insufficient)
-- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs`: `GATED_RECEIPT_STALE` (insufficient)
 - `code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
 
 ---
@@ -59329,6 +59329,777 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+### Layer: 9_INFORMATION_EVALUATOR_DEFECTS (70 Nodes)
+
+#### `DER-16001` — LGGR-C01-A-COLLISION-REFUTES-EVERY-DECODER: LGGR A collision refutes every decoder
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16002` — LGGR-C02-DECODER-OR-COLLISION-DICHOTOMY-ON-A-FINI: LGGR Decoder-or-collision dichotomy on a finite table
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16003` — LGGR-C03-POSTPROCESSING-PRESERVES-COLLISIONS: LGGR Postprocessing preserves collisions
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16004` — LGGR-C04-VERDICT-CEILING-ON-A-COLLIDING-PAIR: LGGR Verdict ceiling on a colliding pair
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16005` — LGGR-C05-BOOLEAN-EVALUATOR-DEFECT-PARTITION: LGGR Boolean evaluator defect partition
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16006` — LGGR-C06-SIGNED-INCREMENTS-TELESCOPE: LGGR Signed increments telescope
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16007` — LGGR-C07-LOCAL-STEP-BOUNDS-DO-NOT-IMPLY-THE-ENDPO: LGGR Local step bounds do not imply the endpoint bound
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16008` — LGGR-C08-EVERY-PREFIX-BOUNDEDNESS-IS-STRICTLY-STR: LGGR Every-prefix boundedness is strictly stronger than endpoint boundedness
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16009` — LGGR-C09-UNSIGNED-STEP-REPORTS-COLLIDE-SIGNED-REP: LGGR Unsigned step reports collide; signed reports separate
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16010` — LGGR-C10-PREFIX-VIOLATIONS-LATCH-ONLINE-EARLY-STO: LGGR Prefix violations latch (online early stopping is sound)
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16011` — LGGR-C11-ONLINE-COLLISION-MONOTONICITY: LGGR Online collision monotonicity
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16012` — LGGR-C12-THE-AUDIT-KEEPS-FIVE-OUTCOMES-SEPARATE: LGGR The audit keeps five outcomes separate
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16013` — LGGR-C13-RECORDED-POLICY-DIGESTS-REPLAY: LGGR Recorded policy digests replay
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16014` — LGGR-C14-WEIGHTED-L1-WEAK-DUALITY-CERTIFICATE: LGGR Weighted-l1 weak duality certificate
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16015` — LGGR-C15-TRIANGLE-L1-PRIMAL-DUAL-OPTIMALITY: LGGR Triangle l1 primal/dual optimality
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16016` — LGGR-C16-FILLED-TRIANGLE-CLOSURE-FAILURE-VS-BUDGE: LGGR Filled triangle: closure failure vs budget exactness
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16017` — LGGR-C17-CYCLE-CLOSURE-NONZERO-CIRCULATION-IS-AN-: LGGR Cycle closure: nonzero circulation is an obstruction, certified by a cycle-flow dual
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16018` — LGGR-C18-OPEN-CHAINS-ARE-EXACT: LGGR Open chains are exact
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16019` — LGGR-C19-A-CHAIN-RETRACTION-REFLECTS-REPAIR-AND-O: LGGR A chain retraction reflects repair and obstruction
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16020` — LGGR-C20-A-LOSSY-PROJECTION-CANNOT-REFLECT-NONREP: LGGR A lossy projection cannot reflect nonrepairability
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16021` — LGGR-C21-TWO-POINT-FIBER-MINIMAX-LOWER-BOUND-INTE: LGGR Two-point fiber minimax lower bound (integer predictors)
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16022` — LGGR-C22-GENERAL-FIBER-MINIMAX-FLOOR-ON-A-FINITE-: LGGR General fiber minimax floor on a finite table
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16023` — LGGR-C23-EVIDENCE-PRESERVING-RECURSION-KEEPS-THE-: LGGR Evidence-preserving recursion keeps the floor
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16024` — LGGR-C24-CHSH-LOCAL-BOUND-AND-PR-BOX-VIOLATION: LGGR CHSH local bound and PR-box violation
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16025` — LGGR-C25-PAIRWISE-COMPATIBLE-ODD-CYCLE-HAS-NO-GLO: LGGR Pairwise-compatible odd cycle has no global section
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16026` — LGGR-C26-MERMIN-PERES-PARITY-OBSTRUCTION: LGGR Mermin-Peres parity obstruction
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16027` — LGGR-C27-CONTEXTUAL-FRACTION-PACKING-BOUND-SCALED: LGGR Contextual-fraction packing bound (scaled arithmetic)
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16028` — LGGR-C28-THREE-PARTY-SEPARATION-CF-P-2-N-MIN-P-AR: LGGR Three-party separation CF(p*) > 2 N_min(p*) (arithmetic on supplied optima)
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16029` — LGGR-C29-BOUNDARY-SUFFICIENT-GLUING-GIVES-ZERO-DE: LGGR Boundary-sufficient gluing gives zero defect (composable LGGG)
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16030` — LGGR-C30-BOUNDARY-INSUFFICIENCY-FORCES-NGD: LGGR Boundary insufficiency forces NGD
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16031` — LGGR-C31-METADATA-REFINEMENT-REMOVES-A-COLLISION: LGGR Metadata refinement removes a collision
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16032` — LGGR-C32-HOST-ELIMINATION-RULE-NO-FALSE-ACCEPT-IN: LGGR Host elimination rule: no false accept in model
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16033` — LGGR-C33-OUT-OF-MODEL-THE-HOST-RULE-CAN-FALSE-ACC: LGGR Out of model, the host rule can false-accept
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16034` — LGGR-C34-THE-LGGR-SELECTOR-QUANTITY-VANISHES-EXAC: LGGR The LGGR selector quantity vanishes exactly at resolution
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16035` — LGGR-C35-EVERY-RECORDED-EXAMPLE-RECEIPT-IS-RE-DER: LGGR Every recorded example receipt is re-derived in Rust
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16036` — LGGR-C36-WORKFLOW-EVENT-LOGS-ARE-INTACT-HASH-CHAI: LGGR Workflow event logs are intact hash chains
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16037` — LGGR-C37-INTEGER-TWO-POINT-OPTIMUM-IS-THE-CEILING: LGGR Integer two-point optimum is the ceiling
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16038` — LGGR-CONSTRUCTIVE-LEAN-INVENTORY-AND-KERNELS: LGGR Constructive Lean Inventory and Retained Execution Kernels
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/lggr/tests/archive_review.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8101` — LGGR-E01-P1-LGGR-EVIDENCE-SELECTION-BEATS-UNCERTA: LGGR P1: LGGR evidence selection beats uncertainty reduction under the host rule
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8102` — LGGR-E02-P2-NO-DIFFERENCE-WITH-LIVE-MODEL-CONTROL: LGGR P2: no difference with live model controllers
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8103` — LGGR-E03-EVERY-FALSE-ACCEPT-CAME-FROM-AN-OUT-OF-M: LGGR Every false accept came from an out-of-model control
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8104` — LGGR-E04-RSI-MEMORY-NO-SIGNIFICANT-EFFECT: LGGR RSI memory: no significant effect
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8105` — LGGR-E05-CONCURRENT-FIVE-AGENT-PILOT-NO-LGGR-ADVA: LGGR Concurrent five-agent pilot: no LGGR advantage
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8106` — LGGR-E06-LIVE-FIVE-AGENT-PILOT-NO-LGGR-ADVANTAGE: LGGR Live five-agent pilot: no LGGR advantage
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8107` — LGGR-E07-CODE-ENGINEERING-SWARM-SCENARIOS-EXHIBIT: LGGR Code-engineering swarm scenarios exhibit local green / global red
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8108` — LGGR-O01-GENERAL-FINITE-DECODER-OR-COLLISION-THEO: LGGR General finite decoder-or-collision theorem in Lean
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8109` — LGGR-O02-GENERAL-WEAK-DUALITY-AND-MULTI-POINT-MIN: LGGR General weak duality and multi-point minimax in Lean
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8110` — LGGR-O03-CONSTRUCTIVE-LEAN-CORE: LGGR Constructive Lean core
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8111` — LGGR-O04-LP-CERTIFICATES-FOR-CF-AND-N-MIN-IN-RUST: LGGR LP certificates for CF and N_min in Rust
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8112` — LGGR-O05-RUST-PORTS-FOR-THE-CODE-SWARM-MONITORS: LGGR Rust ports for the code-swarm monitors
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8113` — LGGR-CHOICE-BEARING-LEAN-DECLARATIONS: LGGR Choice-Bearing and Non-Constructive Lean Inventory Declarations
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8114` — LGGR-PAPER-I: Archived Paper Package I: 010_lggr_i_evaluated_path_kernels
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8115` — LGGR-PAPER-II: Archived Paper Package II: 020_lggr_ii_organizational_gluing
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8116` — LGGR-PAPER-III: Archived Paper Package III: 030_lggr_iii_epk_gtla_overlay
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8117` — LGGR-PAPER-IV: Archived Paper Package IV: 040_lggr_iv_finite_presentations_completion_relative
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8118` — LGGR-PAPER-V: Archived Paper Package V: 050_lggr_v_local_green_global_red
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8119` — LGGR-PAPER-VI: Archived Paper Package VI: 060_lggr_vi_nonlinear_aggregation_and_adjoint_probing
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8120` — LGGR-PAPER-VII: Archived Paper Package VII: 070_lggr_vii_projection_residuals_and_witness_composition
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8121` — LGGR-PAPER-VIII: Archived Paper Package VIII: 080_lggr_viii_online_streaming_discovery_and_runtime_gluing
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8122` — LGGR-PAPER-003: Archived Paper Package 003: 090_representation_abundance_is_not_physical_authority
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8123` — LGGR-PAPER-004: Archived Paper Package 004: 100_role_non_impersonation_and_authority_preservation
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8124` — LGGR-PAPER-009: Archived Paper Package 009: 110_conditional_density_lift_and_dual_witness_xi_functional
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8125` — LGGR-PAPER-013: Archived Paper Package 013: 120_operator_lifts_trace_metrics_and_representation_limits
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8126` — LGGR-PAPER-018: Archived Paper Package 018: 130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8127` — LGGR-PAPER-019: Archived Paper Package 019: 140_observer_robust_control_of_obstruction_diagnostics
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8128` — LGGR-PAPER-026: Archived Paper Package 026: 150_operator_proposal_layer_for_finite_l1_obstruction_systems
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8129` — LGGR-PAPER-027: Archived Paper Package 027: 160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8130` — LGGR-PAPER-028: Archived Paper Package 028: 170_finite_authority_and_non_terminal_computation
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8131` — LGGR-PAPER-029: Archived Paper Package 029: 180_the_anomalon_boundary
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `OWE-8132` — LGGR-PAPER-030: Archived Paper Package 030: 190_authority_firewall_and_verification_limits
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ## 4. Master Cross-Facet Synthesis Matrix
 
 | Node ID | Code | Layer | Tripartite Status | Lean Theorems | Meta Only | Unit Gaps | Integ Gaps | E2E Gaps | Mut Gaps | Total Gaps |
@@ -59346,7 +60117,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-02` | `N04-N08-TORSOR-AND-OPERATIONS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 27 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-03` | `OQ-01-RT-03-N16-CARRIER-BOUNDS-AND-SYMMETRY-FLOOR` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 9 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-04` | `N11-MIRROR-NON-IDENTIFICATION` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 19 | NO | 5 | 4 | 4 | 6 | **19** |
-| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `PERFECTED` | 62 | NO | 5 | 4 | 4 | 6 | **19** |
+| `DER-05` | `N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT` | `2_SEAL_AND_ZERO_EQUIVALENCE` | `NON_PERFECTED` | 62 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-06` | `WDP-CH01-MINIMAL-SEPARATION-REGIME4` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 12 | YES | 5 | 4 | 4 | 6 | **19** |
 | `DER-07` | `OQ-04-RT-01-ARITY-COST-UNIQUENESS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 10 | NO | 5 | 4 | 4 | 6 | **19** |
 | `DER-08` | `OQ-05-RT-09-MULTI-ROUND-CLOSURE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `NON_PERFECTED` | 7 | NO | 5 | 4 | 4 | 6 | **19** |
@@ -59684,7 +60455,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-150` | `PFP-DUAL-WITNESS-CERTIFICATE-COUNTERMODELS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 28 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-151` | `LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-152` | `CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 17 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-153` | `CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 35 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-154` | `CW-REPORT-GROUNDED-IMPROVEMENT-CHARGED-HORIZON` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 14 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-155` | `PFP-SIGNED-GRAPH-BALANCE-CYCLE-PARITY-F2-TRIANGLE-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 43 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-156` | `PFP-SIGN-REVERSING-INVOLUTION-CANCELLATION-SURVIVORS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -59693,7 +60464,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-159` | `WDP-ANNULUS-REPAIR-MINIMUM` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 20 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-160` | `CW-RECORD-RELATIVE-DETERMINATION-OPERATOR` | `6_WDP_CANONICAL_CHAPTER` | `PERFECTED` | 15 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-161` | `WDP-TSEITIN-HANDSHAKE-PARITY` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 25 | NO | 5 | 4 | 4 | 4 | **17** |
-| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
+| `DER-162` | `LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 56 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-163` | `LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-164` | `CW-LGGR-CF-NEGATIVE-MASS-MERMIN-PSTAR-Q58-FIXTURES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `PERFECTED` | 33 | NO | 5 | 4 | 4 | 4 | **17** |
 | `DER-165` | `FINITE-COMPUTATION-OBSTRUCTION-READINGS-CENSUS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 9 | NO | 5 | 4 | 4 | 4 | **17** |
@@ -62899,6 +63670,76 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-15041` | `HYPOTHESIS-H-T3-HAPPY-JOINT-AUDIT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 138 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-15042` | `HYPOTHESIS-H-T3-HAPPY-MECHANISMS-ORBITS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 44 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-15050` | `HYPOTHESIS-H-T4-ENGINE-OBSTRUCTION-GATE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16001` | `LGGR-C01-A-COLLISION-REFUTES-EVERY-DECODER` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16002` | `LGGR-C02-DECODER-OR-COLLISION-DICHOTOMY-ON-A-FINI` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16003` | `LGGR-C03-POSTPROCESSING-PRESERVES-COLLISIONS` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16004` | `LGGR-C04-VERDICT-CEILING-ON-A-COLLIDING-PAIR` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16005` | `LGGR-C05-BOOLEAN-EVALUATOR-DEFECT-PARTITION` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16006` | `LGGR-C06-SIGNED-INCREMENTS-TELESCOPE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16007` | `LGGR-C07-LOCAL-STEP-BOUNDS-DO-NOT-IMPLY-THE-ENDPO` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16008` | `LGGR-C08-EVERY-PREFIX-BOUNDEDNESS-IS-STRICTLY-STR` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16009` | `LGGR-C09-UNSIGNED-STEP-REPORTS-COLLIDE-SIGNED-REP` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16010` | `LGGR-C10-PREFIX-VIOLATIONS-LATCH-ONLINE-EARLY-STO` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16011` | `LGGR-C11-ONLINE-COLLISION-MONOTONICITY` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16012` | `LGGR-C12-THE-AUDIT-KEEPS-FIVE-OUTCOMES-SEPARATE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16013` | `LGGR-C13-RECORDED-POLICY-DIGESTS-REPLAY` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16014` | `LGGR-C14-WEIGHTED-L1-WEAK-DUALITY-CERTIFICATE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16015` | `LGGR-C15-TRIANGLE-L1-PRIMAL-DUAL-OPTIMALITY` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16016` | `LGGR-C16-FILLED-TRIANGLE-CLOSURE-FAILURE-VS-BUDGE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16017` | `LGGR-C17-CYCLE-CLOSURE-NONZERO-CIRCULATION-IS-AN-` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16018` | `LGGR-C18-OPEN-CHAINS-ARE-EXACT` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16019` | `LGGR-C19-A-CHAIN-RETRACTION-REFLECTS-REPAIR-AND-O` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16020` | `LGGR-C20-A-LOSSY-PROJECTION-CANNOT-REFLECT-NONREP` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16021` | `LGGR-C21-TWO-POINT-FIBER-MINIMAX-LOWER-BOUND-INTE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16022` | `LGGR-C22-GENERAL-FIBER-MINIMAX-FLOOR-ON-A-FINITE-` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16023` | `LGGR-C23-EVIDENCE-PRESERVING-RECURSION-KEEPS-THE-` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16024` | `LGGR-C24-CHSH-LOCAL-BOUND-AND-PR-BOX-VIOLATION` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16025` | `LGGR-C25-PAIRWISE-COMPATIBLE-ODD-CYCLE-HAS-NO-GLO` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16026` | `LGGR-C26-MERMIN-PERES-PARITY-OBSTRUCTION` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16027` | `LGGR-C27-CONTEXTUAL-FRACTION-PACKING-BOUND-SCALED` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16028` | `LGGR-C28-THREE-PARTY-SEPARATION-CF-P-2-N-MIN-P-AR` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16029` | `LGGR-C29-BOUNDARY-SUFFICIENT-GLUING-GIVES-ZERO-DE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16030` | `LGGR-C30-BOUNDARY-INSUFFICIENCY-FORCES-NGD` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16031` | `LGGR-C31-METADATA-REFINEMENT-REMOVES-A-COLLISION` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16032` | `LGGR-C32-HOST-ELIMINATION-RULE-NO-FALSE-ACCEPT-IN` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16033` | `LGGR-C33-OUT-OF-MODEL-THE-HOST-RULE-CAN-FALSE-ACC` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16034` | `LGGR-C34-THE-LGGR-SELECTOR-QUANTITY-VANISHES-EXAC` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16035` | `LGGR-C35-EVERY-RECORDED-EXAMPLE-RECEIPT-IS-RE-DER` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16036` | `LGGR-C36-WORKFLOW-EVENT-LOGS-ARE-INTACT-HASH-CHAI` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16037` | `LGGR-C37-INTEGER-TWO-POINT-OPTIMUM-IS-THE-CEILING` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16038` | `LGGR-CONSTRUCTIVE-LEAN-INVENTORY-AND-KERNELS` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8101` | `LGGR-E01-P1-LGGR-EVIDENCE-SELECTION-BEATS-UNCERTA` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8102` | `LGGR-E02-P2-NO-DIFFERENCE-WITH-LIVE-MODEL-CONTROL` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8103` | `LGGR-E03-EVERY-FALSE-ACCEPT-CAME-FROM-AN-OUT-OF-M` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8104` | `LGGR-E04-RSI-MEMORY-NO-SIGNIFICANT-EFFECT` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8105` | `LGGR-E05-CONCURRENT-FIVE-AGENT-PILOT-NO-LGGR-ADVA` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8106` | `LGGR-E06-LIVE-FIVE-AGENT-PILOT-NO-LGGR-ADVANTAGE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8107` | `LGGR-E07-CODE-ENGINEERING-SWARM-SCENARIOS-EXHIBIT` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8108` | `LGGR-O01-GENERAL-FINITE-DECODER-OR-COLLISION-THEO` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8109` | `LGGR-O02-GENERAL-WEAK-DUALITY-AND-MULTI-POINT-MIN` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8110` | `LGGR-O03-CONSTRUCTIVE-LEAN-CORE` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8111` | `LGGR-O04-LP-CERTIFICATES-FOR-CF-AND-N-MIN-IN-RUST` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8112` | `LGGR-O05-RUST-PORTS-FOR-THE-CODE-SWARM-MONITORS` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8113` | `LGGR-CHOICE-BEARING-LEAN-DECLARATIONS` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8114` | `LGGR-PAPER-I` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8115` | `LGGR-PAPER-II` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8116` | `LGGR-PAPER-III` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8117` | `LGGR-PAPER-IV` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8118` | `LGGR-PAPER-V` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8119` | `LGGR-PAPER-VI` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8120` | `LGGR-PAPER-VII` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8121` | `LGGR-PAPER-VIII` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8122` | `LGGR-PAPER-003` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8123` | `LGGR-PAPER-004` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8124` | `LGGR-PAPER-009` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8125` | `LGGR-PAPER-013` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8126` | `LGGR-PAPER-018` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8127` | `LGGR-PAPER-019` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8128` | `LGGR-PAPER-026` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8129` | `LGGR-PAPER-027` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8130` | `LGGR-PAPER-028` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8131` | `LGGR-PAPER-029` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-8132` | `LGGR-PAPER-030` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

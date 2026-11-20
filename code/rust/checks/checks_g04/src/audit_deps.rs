@@ -13,6 +13,9 @@ use crate::pyjson::{self, J};
 use crate::tripartite::AuditDeps;
 use std::collections::BTreeMap;
 use std::path::Path;
+use std::sync::Mutex;
+
+static CACHED_SERDE_NODES: Mutex<Option<(usize, Vec<serde_json::Value>)>> = Mutex::new(None);
 
 /// The audit dependencies backed by the ports in checks_g03, checks_g07 and checks_g08.
 pub struct RepoAuditDeps;
@@ -49,8 +52,13 @@ impl AuditDeps for RepoAuditDeps {
 
     fn node_gated_execution(&self, node: &J, nodes: &[J], root: &Path) -> Result<(String, Vec<J>), String> {
         let node = to_serde(node)?;
-        let nodes = nodes.iter().map(to_serde).collect::<Result<Vec<_>, _>>()?;
-        let (state, records) = checks_g07::gated_execution::node_gated_execution(&node, &nodes, root);
+        let mut cache = CACHED_SERDE_NODES.lock().unwrap();
+        if cache.as_ref().map_or(true, |(len, _)| *len != nodes.len()) {
+            let converted = nodes.iter().map(to_serde).collect::<Result<Vec<_>, _>>()?;
+            *cache = Some((nodes.len(), converted));
+        }
+        let serde_nodes = &cache.as_ref().unwrap().1;
+        let (state, records) = checks_g07::gated_execution::node_gated_execution(&node, serde_nodes, root);
         Ok((state, records.iter().map(from_serde).collect::<Result<Vec<_>, _>>()?))
     }
 

@@ -10,23 +10,23 @@ use std::path::{Path, PathBuf};
 ///
 /// Paper directories are not in this table. [`PAPER_DIRS`] owns that rename.
 /// `map` and `unmap` apply it before this table, so a paper path cannot fall
-/// through to `atlas/archive`.
+/// through to `atlas/archive/papers`.
 const MAP: [(&str, &str); 12] = [
     ("dag/derivation_dag.json", "dag/derivations/lggr/derivation_dag.json"),
     ("dag/derivations", "dag/derivations/lggr"),
-    ("atlas/archive", "atlas/archive/040_lggr"),
+    ("atlas/archive/papers", "atlas/archive/040_lggr"),
     ("atlas/retired_code", "atlas/archive/120_lggr_retired_code"),
-    ("atlas", "atlas/lggr"),
+    ("atlas", "atlas"),
     ("lean4", "lean4/LGGR"),
     ("code/rust", "code/rust/lggr"),
-    ("MANIFEST.sha256", "atlas/lggr/MANIFEST.sha256"),
-    ("provenance.json", "atlas/lggr/provenance.json"),
-    ("README.md", "atlas/lggr/LGGR_README.md"),
-    ("LICENSE", "atlas/lggr/LICENSE"),
-    (".github", "atlas/lggr/.github"),
+    ("MANIFEST.sha256", "dag/derivations/lggr/MANIFEST.sha256"),
+    ("provenance.json", "dag/derivations/lggr/provenance.json"),
+    ("README.md", "dag/derivations/lggr/LGGR_README.md"),
+    ("LICENSE", "dag/derivations/lggr/LICENSE"),
+    (".github", "dag/derivations/lggr/.github"),
 ];
 
-/// (folder under `atlas/archive/papers/`, folder under `atlas/archive/040_lggr/papers/`).
+/// (folder under `atlas/archive/papers/`, folder under `atlas/archive/040_lggr/`).
 /// The left name is the folder from the pinned LGGR commit, so a blob URL built
 /// from it still names the file at that commit. A paper that already carried a
 /// number keeps its title and takes the new number: `003_representation_…`
@@ -80,11 +80,11 @@ fn rename_paper(rest: &str, from_slot: bool) -> Option<String> {
 
 fn map_paper(p: &str) -> Option<String> {
     let rest = p.strip_prefix("atlas/archive/papers/")?;
-    rename_paper(rest, false).map(|tail| format!("atlas/archive/040_lggr/papers/{tail}"))
+    rename_paper(rest, false).map(|tail| format!("atlas/archive/040_lggr/{tail}"))
 }
 
 fn unmap_paper(p: &str) -> Option<String> {
-    let rest = p.strip_prefix("atlas/archive/040_lggr/papers/")?;
+    let rest = p.strip_prefix("atlas/archive/040_lggr/")?;
     rename_paper(rest, true).map(|tail| format!("atlas/archive/papers/{tail}"))
 }
 
@@ -139,13 +139,13 @@ mod tests {
                   "README.md", "MANIFEST.sha256"] {
             assert_eq!(unmap(&map(p)), p, "{p}");
         }
-        assert_eq!(map("atlas/archive"), "atlas/archive/040_lggr");
+        assert_eq!(map("atlas/archive/papers"), "atlas/archive/040_lggr");
         assert_eq!(map("dag/derivations_other"), "dag/derivations_other");
 
         let mut expected = BTreeSet::new();
         for (stem, folder) in PAPER_DIRS {
             let logical = format!("atlas/archive/papers/{stem}");
-            let omega = format!("atlas/archive/040_lggr/papers/{folder}");
+            let omega = format!("atlas/archive/040_lggr/{folder}");
             assert_eq!(map(&logical), omega, "{stem}");
             assert_eq!(unmap(&omega), logical, "{stem}");
             let file = format!("{logical}/claim.md");
@@ -153,13 +153,24 @@ mod tests {
             assert_eq!(unmap(&map(&file)), file, "{stem}");
             assert!(expected.insert((*folder).to_string()), "duplicate paper {stem}");
         }
-        let papers = omega_root().join("atlas/archive/040_lggr/papers");
+        let papers = omega_root().join("atlas/archive/040_lggr");
+        assert!(!papers.join("papers").exists(), "legacy papers/ wrapper must stay removed");
+        assert!(!papers.join("source").exists(), "retired source/ wrapper must stay removed");
+        assert!(
+            !omega_root().join("atlas/archive/050_lggr_local_green_global_red").exists(),
+            "050_lggr_local_green_global_red must stay combined into 040_lggr"
+        );
+        assert!(
+            !omega_root().join("atlas/lggr").exists(),
+            "atlas/lggr must stay integrated into atlas/ and dag/derivations/lggr/"
+        );
         let actual: BTreeSet<_> = std::fs::read_dir(&papers)
             .unwrap_or_else(|err| panic!("read {}: {err}", papers.display()))
             .map(|entry| entry.unwrap())
             .filter(|entry| entry.file_type().unwrap().is_dir())
             .map(|entry| entry.file_name().to_string_lossy().into_owned())
+            .filter(|name| name != "_support")
             .collect();
-        assert_eq!(actual, expected, "paper directories drifted from PAPER_SLOTS");
+        assert_eq!(actual, expected, "paper directories drifted from PAPER_DIRS");
     }
 }

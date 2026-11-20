@@ -1,6 +1,6 @@
 import ast, hashlib, importlib.util, itertools, json, pathlib, struct, sys
 ROOT=pathlib.Path(__file__).resolve().parent.parent
-PREFIX=ROOT/'atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels'
+PREFIX=ROOT/'atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels'
 OUT=ROOT/'dag/derivations/09_information/lggr_i_p3_reference_engine'
 OUT.mkdir(parents=True, exist_ok=True)
 SRC=PREFIX/'code/epk_core.py'

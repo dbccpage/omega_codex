@@ -38,7 +38,7 @@ real host or resolve `OWE-204`.
 ## Provenance
 
 - Upstream historical source: LGGR I section 7.1,
-  `atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md`
+  `atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md`
   at upstream revision `5a132051a6ca5f44eed0d3e72c964d524b04208f`.
 - Reused Omega Codex formal modules (unmodified):
   - `lean4/WitnessedDifference/F2/DyadicSchedules.lean`

@@ -4,8 +4,6 @@ Order and path map: [RENAME_MAP.md](RENAME_MAP.md). Foundations come first, then
 
 This pass inspected one paper. Every other row is not inspected. A zero in a count column would mean the claims were read and none had that status. "Not inspected" means the count is not known.
 
-Nothing was deleted. There is no deletion manifest.
-
 `GENESIS.md` sits beside the programmes. It is a prose spine with its own node citations. It was not inspected and not deleted.
 
 ## 010 Mark I / Mark II
@@ -24,8 +22,7 @@ Checked on scope is 0 as a strongest status. Each of the 13 proved statements wa
 | --- | --- |
 | [020_finite_obstruction_calculus](020_finite_obstruction_calculus) | `010_pregenesis_to_minimal_symbol_systems`, `020_symmetric_groups_and_minimal_symbol_systems`, `030_genesis`, `040_genesis_ongoing`, `050_genesis_ongoing_pin_e38945d`, `060_witnessed_difference_finite_distinction_carriers_and_history_escape`, `070_witnessed_difference_programme`, `080_conditional_density_lift_and_dual_witness_xi_functional`, `090_lggr_quantum_observer_presheaf` |
 | [030_finite_to_continuum](030_finite_to_continuum) | No numbered paper folder. The programme is the holding. |
-| [040_lggr](040_lggr) | Published packages under `papers/`: `010` through `080` for volumes I–VIII, then `090_representation_abundance_is_not_physical_authority`, `100_role_non_impersonation_and_authority_preservation`, `110_conditional_density_lift_and_dual_witness_xi_functional`, `120_operator_lifts_trace_metrics_and_representation_limits`, `130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics`, `140_observer_robust_control_of_obstruction_diagnostics`, `150_operator_proposal_layer_for_finite_l1_obstruction_systems`, `160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems`, `170_finite_authority_and_non_terminal_computation`, `180_the_anomalon_boundary`, `190_authority_firewall_and_verification_limits`. Byte-locked. Not re-layered. |
-| [050_lggr_local_green_global_red](050_lggr_local_green_global_red) | Monograph volumes `010`, `020`, `040`, `050`, `060`. Slot `030` is unused because volume III is not in this tree. |
+| [040_lggr](040_lggr) | Paper folders directly under `040_lggr/`: `010` through `080` for volumes I–VIII, then `090_representation_abundance_is_not_physical_authority`, `100_role_non_impersonation_and_authority_preservation`, `110_conditional_density_lift_and_dual_witness_xi_functional`, `120_operator_lifts_trace_metrics_and_representation_limits`, `130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics`, `140_observer_robust_control_of_obstruction_diagnostics`, `150_operator_proposal_layer_for_finite_l1_obstruction_systems`, `160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems`, `170_finite_authority_and_non_terminal_computation`, `180_the_anomalon_boundary`, `190_authority_firewall_and_verification_limits`, plus `editable_chord_square.md`, `hidden_chord_square.md`, `priced_hidden_chord_square.md`, and `_support/monograph_2026_10_15/` combined from former `050_lggr_local_green_global_red`. Slot `050` is now unused. Byte-locked. Not re-layered. |
 | [060_projection_obstruction](060_projection_obstruction) | `010_projection_obstruction`, `020_coordinate_wise_additivity`, `030_m_compatible_gauge_classification`, `040_so_k_invariant_gauge_classification`, `050_vector_and_quantum_observer_geometries`, `060_covering_edge_descent_to_functorial_presheaves`, `070_higher_cell_cochain_projection_and_retraction_dynamics`, `080_certified_adaptive_quantum_dynamics`, `090_zero_container_relational_spacetime_and_witness_holonomy`, `100_end_to_end_verification_suite` |
 | [070_pea](070_pea) | `010_representation_abundance_is_not_physical_authority`, `020_role_non_impersonation_and_authority_preservation`, `030_conditional_density_lift_and_dual_witness_xi_functional`, `040_operator_lifts_trace_metrics_and_representation_limits`, `050_constraint_level_regulation_via_multi_channel_obstruction_diagnostics`, `060_observer_robust_control_of_obstruction_diagnostics`, `070_operator_proposal_layer_for_finite_l1_obstruction_systems`, `080_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems`, `090_finite_authority_and_non_terminal_computation`, `100_the_anomalon_boundary`, `110_authority_firewall_and_verification_limits` |
 | [080_simplex_normal_forms_source](080_simplex_normal_forms_source) | No numbered paper folder. The programme is the imported package. |
@@ -39,4 +36,5 @@ Checked on scope is 0 as a strongest status. Each of the 13 proved statements wa
 
 ## Deleted
 
-None.
+- `040_lggr/source/research_response.txt` (`edd16bd95779b4d0f1ce17f55bb96c3ac8ae6645a1251b21775afeb158799f39`, 46,343 bytes): 2026-10-23 synthesis and engineer-reply draft, not one of the archived papers or cited by them.
+- `050_lggr_local_green_global_red/` directory removed after combining its 3 chord-square notes, 2 byte-identical lockfiles, and 18 differing 2026-10-15 monograph files into `040_lggr/`.
