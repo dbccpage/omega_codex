@@ -1,0 +1,102 @@
+{
+  "source_repository": "dbccpage/theory_of_finite_quantum_mechanics",
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "omega_comparison_revision": "ef4e96ae4866eaffe2de56a1b6ddb5ad88b68f38",
+  "documents": [
+    {
+      "source": "atlas/README.md",
+      "destination": "atlas/tfqm/README.md",
+      "source_blob": "ec0b14d6d3f4456368c3a9731dca9695ea6155cb",
+      "source_sha256": "6634ce275744348898829f362dfbc495d97bba5b48ec4c516e1c792dc55d13a9",
+      "destination_sha256": "359c591a8790e70bd42fc3fcd58da3ee808a104049457b89c2783ba7862e297c",
+      "links": {
+        "omega": 17,
+        "pinned_tfqm": 12,
+        "existing_url": 9,
+        "same_document": 0
+      }
+    },
+    {
+      "source": "atlas/atlas.md",
+      "destination": "atlas/tfqm/atlas.md",
+      "source_blob": "9e877ba846acd5d271e48ce111917fa424cafc89",
+      "source_sha256": "1715eb20cc3136f4e7b616e44d94a055ede7c5a8e85acba96f148bcbb335fecb",
+      "destination_sha256": "629ff71566d3686b9f72e5848af0d53c7e773dad786bcca0bdc05a026f8d8a8b",
+      "links": {
+        "omega": 2342,
+        "pinned_tfqm": 676,
+        "existing_url": 112,
+        "same_document": 1028
+      }
+    },
+    {
+      "source": "atlas/atlas_claim_ledger.md",
+      "destination": "atlas/tfqm/atlas_claim_ledger.md",
+      "source_blob": "d52b620c514a242436126be92d336bd535587ab3",
+      "source_sha256": "3e4d2882f266db40f86f0a6e398e11c23f4f2b6ea5853b28cef004cb3c2c20fc",
+      "destination_sha256": "e39a2b822443ff5c5cca553ead33a296bb038958a71d2442f3733f23099d8fa0",
+      "links": {
+        "omega": 4590,
+        "pinned_tfqm": 4764,
+        "existing_url": 355,
+        "same_document": 9810
+      }
+    },
+    {
+      "source": "atlas/atlas_change_log.md",
+      "destination": "atlas/tfqm/atlas_change_log.md",
+      "source_blob": "f75595b96043773999e0497e66be07871504fd07",
+      "source_sha256": "7f25e61cf432869023d916db1c405b8c3883440bea00dd3291a64bee89db1783",
+      "destination_sha256": "24b5cc47ad59d59d4ce62d7363f5bf7242ce7346b005016383493ed4cc7ad745",
+      "links": {
+        "omega": 67,
+        "pinned_tfqm": 20,
+        "existing_url": 0,
+        "same_document": 0
+      }
+    }
+  ],
+  "original_data": [
+    {
+      "source": "dag/derivation_dag.json",
+      "destination": "dag/derivations/integration/tfqm/atlas/derivation_dag.json",
+      "git_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+      "sha256": "70f008551680b3b72d2a7eb166a9d10676e1bd0b4d2bf47c34fc08d245ee94bd"
+    },
+    {
+      "source": "atlas/PROVENANCE.json",
+      "destination": "atlas/tfqm/PROVENANCE.json",
+      "git_blob": "61bdaf11ddd70862754eb440c17fc8881e7da910",
+      "sha256": "5b6da8f125444c777fc146c23db512fa8b3f6fe8b9e6c83b84fe22dd1911dbe8"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/claims/gap_register.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/claims/gap_register.yaml",
+      "git_blob": "9b51715c5284f01fdc40f13867bd4bbcba5564ce",
+      "sha256": "722a38e963f9ae31ac005968a71e39dff5964e452f5aca1e5cb4506dc0ece190"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/claims/carrier_contract.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/claims/carrier_contract.yaml",
+      "git_blob": "5e5d2202d10d0d3bd8bb6afc74f6b6074eaf46d7",
+      "sha256": "a1c709630c5a79fef6a8638e8fd9ee2d081643405a1ef49796e99c3b83ab8cb8"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "git_blob": "842c7af07b3b4a8efd4dca6a2c064ae69348d289",
+      "sha256": "0d891e04d6b8ff46e95360a919f7c2a64074a2d4f9732a2e481f868e41c385a7"
+    }
+  ],
+  "shared_node_ids": [
+    "TFQ-0003",
+    "TFQ-0319",
+    "TFQ-0320",
+    "TFQ-0321",
+    "TFQ-0322",
+    "TFQ-0323",
+    "TFQ-0324",
+    "TFQ-0325",
+    "TFQ-0326"
+  ]
+}
