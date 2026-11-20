@@ -6,6 +6,22 @@ The packet verifies four transitions against a fixed manifest and leaves its ter
 
 TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a` supplies the replay library, CLI, two integration suites, their build-time contract checker, and its policy and baseline. The replay has its own Cargo workspace and lockfile. Its source-bound governance crate remains a path build dependency. This keeps the shared workspace manifest and lockfile used by the firmware image byte-stable. The Atlas files retain their source paths so the original manifest, its separate binding record and the four-candidate evidence lookup can run unchanged. The historical PowerShell files are inputs to the digest check. The Cargo dependency graph for these packages has no Anomalon path dependency. [TFQM Rust sources](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/be848a5c3858ec1babe9201464bfc3cb66a2413a/code/rust/src/auth_incompleteness) · [TFQM recovery notes](../../../../atlas/archive/papers/foundations/authorization_incompleteness/RECOVERY_NOTES.md)
 
+## Inherited scoring evidence
+
+The build hook checks the companion schema, source digests, and score floor.
+The score documents also cite historical evidence outside the eight-artifact
+packet. The archived evidence index is copied byte for byte from the pinned
+TFQM source. The pinned rubric has the SHA-256 named by the companions and
+remains a source reference. [Evidence index](../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/README.md) · [Pinned TFQM rubric](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/SCORING.md)
+
+The older `papers/foundations/authorization_incompleteness/evidence/README.md`
+spelling in some companions names the same digest as the archived index.
+TFQM relocated the mutation receipt to `dag/derivations/evidence/` after
+recording the companions. The [preserved mutation receipt](../../evidence/auth_incompleteness/mutation_receipt.json)
+has the cited SHA-256 and records 30 killed mutants at the source. The packet
+verification and its eight artifact digests concern a separate manifest.
+The five unresolved carrier paths remain as reported by the CLI.
+
 ## Relation to Stage 04
 
 TFQ-0331 asks whether a replay can attach evidence to a named terminal while preserving that terminal. This packet exhibits one such policy. The CLI recomputes the transition results, ignores the proposal's self-reported pass flag and returns `authority_effect = None`. The candidate record leaves AIT-DTM0, AIT-PACKET4, PO-022 and PO-023 unselected. The two PO prose sources, their two Lean scaffolds and the GenX lakefile remain unresolved at the original paths.

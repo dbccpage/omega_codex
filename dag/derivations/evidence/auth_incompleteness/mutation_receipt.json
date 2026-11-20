@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-13",
+  "mutants": [
+    {
+      "name": "digest comparison removed",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "parent escape allowed",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "absolute path allowed",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "link traversal allowed",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "extra keys tolerated",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "licensed path not compared",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "licensed kind not compared",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "execution profile not compared",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "proposal schema not compared",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "boolean check relaxed",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "expected booleans not typed",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "countertrace ignores successor",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "clean terminal never broken",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "control report always adequate",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "counterexample compares same answer",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "expectation agreement skipped",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "terminal policy not checked",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "duplicate transition accepted",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "toolchain file not compared",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "artifact count not checked",
+      "killed": true,
+      "file": "replay_packet.rs"
+    },
+    {
+      "name": "selection allowed",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "admission allowed",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "closure basis not required",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "evidence escape allowed",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "field count not checked",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "strict mode ignored",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "inventory not compared",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "direct ceilings not checked",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "ceiling not required",
+      "killed": true,
+      "file": "carrier_candidates.rs"
+    },
+    {
+      "name": "duplicate keys allowed",
+      "killed": true,
+      "file": "strict_json.rs"
+    }
+  ],
+  "killed": 30,
+  "survived": 0,
+  "total": 30,
+  "R": "30/30"
+}
