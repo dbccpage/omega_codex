@@ -252,7 +252,7 @@ fn top_level_bucket_count_mismatch_fails_and_recovers() {
             saved
         },
         |d, saved| derived(d).set("count", saved),
-        &["Bucket count mismatch for DERIVED: declared=999, actual=926"],
+        &["Bucket count mismatch for DERIVED: declared=999, actual=934"],
     );
 }
 
@@ -371,7 +371,7 @@ fn disconnected_bridge_node_deletion_fails_and_recovers() {
                 d.get_mut("terms_catalog").unwrap().set(&k, v);
             }
         },
-        &["Bucket count mismatch for OWED: declared=2704, actual=2703"],
+        &["Bucket count mismatch for OWED: declared=2696, actual=2695"],
     );
 }
 
