@@ -25,6 +25,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
   brings over the exact Rust dossier and registers the rooted rational
   matrix triangle proof in DER-15102.
 - [Authorization replay](../dag/derivations/integration/tfqm/authorization_replay.md) checks the four-configuration packet, its open terminal and the four unselected carrier candidates.
+- [Majorana parity and pairing](../dag/derivations/28_majorana/README.md) connects 46 Stage 28 records to the paper, proof sources and historical replays.
 
 ## Source inventory
 
