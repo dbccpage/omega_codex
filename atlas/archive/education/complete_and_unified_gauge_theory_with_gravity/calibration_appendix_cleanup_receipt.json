@@ -1,0 +1,85 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T19:02:29.0322109Z",
+  "scope": "Removed only the eleven page renders and four executable/debug files created for the calibration appendix review. Original sources, durable audit outputs, existing caches and unrelated worktrees are preserved.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-216.png",
+      "bytes": 268433,
+      "sha256": "b52c72dbef3304f7a087c66a7b68d72bd1b0a8f42654c71999b3f4cd7b3b4a4e"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-217.png",
+      "bytes": 310528,
+      "sha256": "5e12ef6fb4487bc12f8993b873d1b1037e94c20ed36b4c3f8709f8c46282aea8"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-218.png",
+      "bytes": 402614,
+      "sha256": "2b6c5b750035ae1b39c8e07be26d5e3763dec2db23e6f3ae7d14005241138ab6"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-219.png",
+      "bytes": 457891,
+      "sha256": "d20f5f625f0893f7180597cc7698d288f4b4422045954ce62fbd2c261e530c2d"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-220.png",
+      "bytes": 371995,
+      "sha256": "cfb1f2d46c9c8dbed7ad412ec21d8285d2a05f593e1d29c25013245aac61703f"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-221.png",
+      "bytes": 333631,
+      "sha256": "f435657d3274a6d880f687ffdeb290a1c007d9673592faccd6a0a7f25db91555"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-222.png",
+      "bytes": 284346,
+      "sha256": "8d3e7921e1c29de9be6a0c8bda80e2704030f5a9bd83cb4655bdf6cb8c81256e"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-223.png",
+      "bytes": 363716,
+      "sha256": "84887547fe6285ab9f3ce2113dfaeeab4174bdd37954272980e74fdfa263ba79"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-224.png",
+      "bytes": 299768,
+      "sha256": "aa51c12f2fefaabd51e8bd4b35419c82912260d09d5fb75cd1ba4656e76735ee"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-225.png",
+      "bytes": 325950,
+      "sha256": "531565ee7cb7f8b510503c4da5a89edf867b877bda199870ed8c0b6dfe822aa1"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\review_calibration-226.png",
+      "bytes": 397292,
+      "sha256": "3dfa69cb096583dd43165dc98f50b04b4a0f2ac0686085b68a7aa9a98d1cbb5e"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\replay_gauge_appendix.exe",
+      "bytes": 1079808,
+      "sha256": "17b2f2f4f2a1ac4cacef3624dfb843c7a8312a7f4eaa8f0a5c4d6c25409e1a64"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\replay_gauge_appendix.pdb",
+      "bytes": 215674880,
+      "sha256": "af0cb0b6350d6ef9a3088936c41e800bee249b2ee3100d3883dc62c830ce7033"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\replay_gauge_appendix_tests.exe",
+      "bytes": 1224192,
+      "sha256": "9ce4210572c7c2af4dc724f4fbbc6f73575b92e6077d33b9533849cab62f5cff"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\education\\complete_and_unified_gauge_theory_with_gravity\\replay_gauge_appendix_tests.pdb",
+      "bytes": 103305216,
+      "sha256": "9f707c7c5c3d973ef3357ff2224316a3e8472f1790a2001e544ffa5c6438f628"
+    }
+  ],
+  "total_bytes": 325100260,
+  "worktree_created": false,
+  "branch_created": false
+}

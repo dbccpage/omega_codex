@@ -1,0 +1,26 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugeSpectralDeterminantObstruction.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeSpectralDeterminantObstruction.positive_definite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralDeterminantObstruction.equal_determinants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralDeterminantObstruction.unequal_traces' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralDeterminantObstruction.shifted_determinants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralDeterminantObstruction.distinct_eigenvalue_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Two actual Mathlib positive real matrices have equal determinants but unequal traces and eigenvalue-one behavior; their full shifted determinants differ. This finite witness refutes a general reconstruction inference, not the manuscript-specific differential operator or a zeta-determinant theorem.",
+  "recorded_at": "2026-11-13T10:42:27.219944+00:00",
+  "source": "lean4/GaugeSpectralDeterminantObstruction.lean",
+  "source_sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "GaugeSpectralDeterminantObstruction.positive_definite",
+    "GaugeSpectralDeterminantObstruction.equal_determinants",
+    "GaugeSpectralDeterminantObstruction.unequal_traces",
+    "GaugeSpectralDeterminantObstruction.shifted_determinants",
+    "GaugeSpectralDeterminantObstruction.distinct_eigenvalue_one"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge"
+}

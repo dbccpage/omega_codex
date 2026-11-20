@@ -1,0 +1,5 @@
+{
+  "all_passed": true,
+  "declarations_checked": 1078,
+  "errors": []
+}

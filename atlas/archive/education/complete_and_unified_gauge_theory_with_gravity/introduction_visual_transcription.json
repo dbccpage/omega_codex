@@ -1,0 +1,210 @@
+{
+  "schema": "visual_source_transcription.v1",
+  "complete": false,
+  "scope": "Embedded Figure 1 text inspected in the page-6 render. Separate from the raw extracted fragment ledger. No inferred mathematical proof or pixel-exact OCR claim.",
+  "entries": [
+    {
+      "id": "intro_figure1_top_left_heading",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "top-left panel heading",
+      "text": "Nested Hopf fibers",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "intro_figure1_top_left_description",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "under the top-left illustration",
+      "text": "Total space consists of fibers wrapped around the base space (not visible).\nThe base space is the quantum pure-state space.",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_pure_state",
+        "in_visual_total"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_top_right_heading",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "top-right panel heading",
+      "text": "Hopf fibrations",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "intro_figure1_bundle_description",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "top-right explanatory paragraph",
+      "text": "A Hopf fibration organizes a higher-dimensional total space\ninto disjoint fibers over a lower-dimensional base space. Each\npoint of the base corresponds to one complete fiber in the\ntotal space.",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_bundle"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_local_product",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "top-right local statement",
+      "text": "Locally: base × fiber",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_local"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_global_twist",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "top-right global statement",
+      "text": "Globally: the fibers are twisted together.",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_global"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_nesting",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "top-right nesting statement",
+      "text": "Nesting: a fiber may participate in another fibration,\nproducing a hierarchy of fibers, total spaces, and base spaces.",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_nesting"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_handedness",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "center banner",
+      "text": "FIBER HANDEDNESS IMPARTS TORSION & ARROW OF TIME",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_arrow",
+        "in_visual_torsion"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_global_label",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "lower-left Möbius-style drawing label",
+      "text": "Global twist",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "intro_figure1_local_label",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "lower-left cylinder drawing label",
+      "text": "Local product space",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    },
+    {
+      "id": "intro_figure1_entwined_groups",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "under global-twist drawing",
+      "text": "SU(3) ⋈ SU(2) ⋈ U(1)",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_entwine"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_product_groups",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "under local-product drawing",
+      "text": "SU(3) × SU(2) × U(1)",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "provisional_atomic_assessments_in_introduction_claims.json",
+      "claim_ids": [
+        "in_visual_product"
+      ],
+      "semantic_review": "mapped_provisional"
+    },
+    {
+      "id": "intro_figure1_lower_right_heading",
+      "pdf_page": 6,
+      "figure": 1,
+      "location": "lower-right panel heading",
+      "text": "Fibers Twisted Over Base Space",
+      "transcription": "visual; whitespace normalized",
+      "source_kind": "embedded_figure_text",
+      "scientific_assessment": "figure_heading_or_diagram_label_only",
+      "semantic_review": "nonclaim_layout_verified"
+    }
+  ],
+  "caption_source_unit_ids": [
+    "page_006_line_006",
+    "page_006_line_007",
+    "page_006_line_008",
+    "page_006_line_009",
+    "page_006_line_010",
+    "page_006_line_011",
+    "page_006_line_012",
+    "page_006_line_013",
+    "page_006_line_014",
+    "page_006_line_015",
+    "page_006_line_016",
+    "page_006_line_017"
+  ],
+  "limits": [
+    "Region descriptions are qualitative locators, not measured bounding boxes.",
+    "The entwining glyph is transcribed as ⋈; it does not specify a group operation.",
+    "Line breaks/spacing are normalized. Raw extraction and raw figure pixels remain owned by the unchanged PDF.",
+    "Provisional atomic mappings and graph locations are recorded; final atomic completeness, graphical geometry and scientific validity remain unverified."
+  ],
+  "recorded_at": "2026-11-13T20:34:19.792190+00:00",
+  "pdf": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf",
+    "sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3"
+  },
+  "inspected_render": {
+    "path": "tmp/pdfs/intro_review-006.png",
+    "sha256": "93b4da9bbef41911ca402689c507838cc1f7b505bec17165585a19177ad5664c",
+    "command": "pdftoppm -f 1 -l 12 -r 110 -png <source_pdf> tmp/pdfs/intro_review",
+    "subsequent_disposition": "temporary; removed after preserving review and hash"
+  },
+  "atomic_source_mapping_integrated": true,
+  "graph_representation": "Separate visual-source record nodes and non-inferential location links; scientific assessments have their own claim nodes.",
+  "mapping_scope": "Eight substantive figure text blocks map to ten assessments; five headings/diagram labels are classified as layout. This does not certify the claims or recover all graphical geometry."
+}

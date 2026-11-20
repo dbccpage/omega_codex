@@ -1,0 +1,502 @@
+{
+  "schema": "group_gravity_visual_transcription.v1",
+  "scope": "Text embedded in Figures 4–7, visually transcribed separately from raw PDF extraction. These records are not yet atomically mapped.",
+  "complete": false,
+  "pdf_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "reading_receipt": "group_gravity_reading_receipt.json",
+  "normalization": "Unicode superscripts and inline arrow labels preserve visible mathematics; schematic drawings are not literal embeddings.",
+  "entries": [
+    {
+      "id": "group_figure_hierarchy_heading",
+      "pdf_page": 30,
+      "figure": 4,
+      "location": "top",
+      "text": "COMPLEX HOPF SHELL HIERARCHY",
+      "status": "nonclaim_figure_heading_or_repeated_label",
+      "claim_ids": [],
+      "semantic_review": "nonclaim_layout_verified",
+      "scientific_assessment": "Heading or repeated sphere labels; no additional mathematical assertion."
+    },
+    {
+      "id": "group_figure_sphere_labels",
+      "pdf_page": 30,
+      "figure": 4,
+      "location": "concentric diagram",
+      "text": "S¹; S³; S⁵; S⁷; S⁹",
+      "status": "nonclaim_figure_heading_or_repeated_label",
+      "claim_ids": [],
+      "semantic_review": "nonclaim_layout_verified",
+      "scientific_assessment": "Heading or repeated sphere labels; no additional mathematical assertion."
+    },
+    {
+      "id": "group_figure_real_form_labels",
+      "pdf_page": 30,
+      "figure": 4,
+      "location": "diagram right",
+      "text": "S³ : SO(1,3); S⁵ : SO(2,4); S⁹ : SO(9,1)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig4_signatures"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_gauge_table",
+      "pdf_page": 30,
+      "figure": 4,
+      "location": "right table",
+      "text": "S¹ U(1); S³ SU(2); S⁵ SU(3); S⁷ SU(4); S⁹ SU(5)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig4_su2",
+        "gg_fig4_su3",
+        "gg_fig4_su4",
+        "gg_fig4_su5",
+        "gg_fig4_u1"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_sphere_chain",
+      "pdf_page": 30,
+      "figure": 4,
+      "location": "below diagram",
+      "text": "S¹ ⊂ S³ ⊂ S⁵ ⊂ S⁷ ⊂ S⁹",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig4_spheres"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_base_chain",
+      "pdf_page": 30,
+      "figure": 4,
+      "location": "below sphere chain",
+      "text": "CP⁰ ⊂ CP¹ ⊂ CP² ⊂ CP³ ⊂ CP⁴",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig4_bases"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_nested_title",
+      "pdf_page": 37,
+      "figure": 5,
+      "location": "top",
+      "text": "Complex Hopf Fibration as the Unified Gauge Bundle",
+      "status": "nonclaim_figure_heading_or_repeated_label",
+      "claim_ids": [],
+      "semantic_review": "nonclaim_layout_verified",
+      "scientific_assessment": "Heading or repeated sphere labels; no additional mathematical assertion."
+    },
+    {
+      "id": "group_figure_nested_projection",
+      "pdf_page": 37,
+      "figure": 5,
+      "location": "below title",
+      "text": "S¹ ↪ S⁹ →[π] CP⁴",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig5_projection"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_nested_sector_labels",
+      "pdf_page": 37,
+      "figure": 5,
+      "location": "left arrows",
+      "text": "U(1) phase shell; SU(2) weak shell; SU(3) color shell",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig5_em",
+        "gg_fig5_strong",
+        "gg_fig5_weak"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_nested_geometry_labels",
+      "pdf_page": 37,
+      "figure": 5,
+      "location": "right arrows",
+      "text": "Total space S⁹; Circle fiber S¹; Inner base CP⁴; Nested Hopf sub-bundle",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig5_projection"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_nested_schematic",
+      "pdf_page": 37,
+      "figure": 5,
+      "location": "right bottom",
+      "text": "Schematic projection of higher-dimensional geometry",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig5_schematic_limit"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_nested_lower_sequence",
+      "pdf_page": 37,
+      "figure": 5,
+      "location": "bottom",
+      "text": "fiber S¹ → inner base CP⁴ → fibered inner structure (nested Hopf sub-bundle)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig5_recursive_base"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_title",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "top",
+      "text": "Cross-Sections of the Complex Hopf Fibration Reveal Gauge Symmetries",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_gauge_selected"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_instruction",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "top strip",
+      "text": "Take a concentric slice (cross-section) of the total space S^(2n+1). The slice is S^(2k+1) with k ≤ n. That slice inherits a Hopf fibration whose total space symmetry is the gauge symmetry.",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_gauge_selected"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_projection",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "upper left",
+      "text": "The Complex Hopf Fibration: S¹ ↪ S^(2n+1) →[π] CPⁿ",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_hopf_restriction"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_left_labels",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "upper left arrows",
+      "text": "fiber S¹ = U(1); base CPⁿ; total space S^(2n+1)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_hopf_restriction"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_inclusion",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "upper middle",
+      "text": "Take a Cross-Section (Slice): S^(2k+1) ⊂ S^(2n+1)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_hopf_restriction"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_lower_hopf",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "middle annotation",
+      "text": "This slice S^(2k+1) is a lower Hopf shell. This slice is itself the total space of a lower-dimensional Hopf fibration: S¹ ↪ S^(2k+1) →[π_k] CPᵏ",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_hopf_restriction"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_inference",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "upper right",
+      "text": "Gauge Symmetry from Slice: Fiber of slice S¹ ⇒ U(1); Total space of slice S^(2k+1) = SU(k+1)/SU(k) ⇒ SU(k+1)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_gauge_selected"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_product",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "upper right box",
+      "text": "Thus the slice S^(2k+1) reveals gauge symmetry: U(1) × SU(k+1)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_product_action"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_example_heading",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "middle",
+      "text": "Example: Concentric Cross-Sections in S⁵; S¹ ↪ S⁵ →[π] CP²",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_s5_example"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_example_circle",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "lower center left",
+      "text": "Slice S¹ (k=0); Cross-section is a circle (the fiber itself); Symmetry: U(1)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_circle_example"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_example_three",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "lower center",
+      "text": "Slice S³ (k=1); S³ is a slice of S⁵. It is the total space of S¹ ↪ S³ → CP¹ ≅ S²; total space: S³ ≅ SU(2); Symmetry: U(1) × SU(2)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_s3_example",
+        "gg_fig6_u1_su2"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_example_five",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "lower center right",
+      "text": "Slice S⁵ (k=2); S⁵ is the full total space of S¹ ↪ S⁵ → CP²; total space: S⁵ = SU(3)/SU(2); Symmetry: U(1) × SU(3)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_s5_example",
+        "gg_fig6_u1_su3"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_general_pattern",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "right lower",
+      "text": "In S^(2n+1), take a slice S^(2k+1) (k≥0). For k≥1: S^(2k+1)=SU(k+1)/SU(k). SU(k+1) acts transitively on S^(2k+1) with stabilizer SU(k).",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_homogeneous"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_homogeneous_table",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "right lower table",
+      "text": "S³ ≅ SU(2) (k=1); S⁵ = SU(3)/SU(2) (k=2); S⁷ = SU(4)/SU(3) (k=3); S⁹ = SU(5)/SU(4) (k=4)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_homogeneous"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_mirror_chain",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "right lower",
+      "text": "SU(2) ⊂ SU(3) ⊂ SU(4) ⊂ SU(5) ⊂ ⋯ mirrors S³ ⊂ S⁵ ⊂ S⁷ ⊂ S⁹ ⊂ ⋯",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_mirror_towers"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_slice_conclusion",
+      "pdf_page": 41,
+      "figure": 6,
+      "location": "bottom right",
+      "text": "Symmetry revealed: U(1) × SU(k+1) (SU(k+1) is the transitive symmetry of the shell.)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig6_product_action"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_title",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "top",
+      "text": "Beltrami Flow on the Hopf Fibration; Perpendicular to fibers (potential function constant along fibers)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_horizontal_beltrami"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_projection",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "panel 1",
+      "text": "Hopf Fibration; S³ ⊂ C²; Hopf map π; Base space S²",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_hopf_projection"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_flow",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "panel 2",
+      "text": "Beltrami Flow (perpendicular to fibers); Flow lines (Beltrami field); Hopf fibers",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_horizontal_beltrami"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_condition",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "panel 2 inset",
+      "text": "Beltrami condition: ∇ × v = λv (λ ≠ 0 constant)",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_nonzero_lambda"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_potential",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "panel 3",
+      "text": "Potential Function (constant along fibers); Potential Φ:S³→R with Φ(p)=φ(π(p)); φ:S²→R; high; low",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_basic_potential",
+        "gg_fig7_cross_product"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_properties",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "panel 4",
+      "text": "Flow is everywhere perpendicular to Hopf fibers. Potential Φ is constant along fibers: ∇Φ ⊥ fiber direction. Flow lines project to level curves of φ on S². Example: eigenflow of curl on S³ (Moffatt–Kedia flow for suitable λ).",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_horizontal_beltrami",
+        "gg_fig7_level_curves",
+        "gg_fig7_moffatt_kedia"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_projection_caption",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "panel 4 right",
+      "text": "Projection to S²: flow line ↦ level curve of φ",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_level_curves"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_summary",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "bottom strip left",
+      "text": "A Beltrami flow on the Hopf fibration is a divergence-free vector field on S³ satisfying ∇ × v = λv, everywhere perpendicular to the fibers, and generated by a potential function constant along fibers.",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_divergence",
+        "gg_fig7_horizontal_beltrami"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    },
+    {
+      "id": "group_figure_beltrami_formula",
+      "pdf_page": 49,
+      "figure": 7,
+      "location": "bottom strip right",
+      "text": "v = ∇Φ × ξ (ξ = unit fiber direction); ∇ · v = 0, ∇ × v = λv",
+      "status": "initial_atomic_mapping_recorded",
+      "claim_ids": [
+        "gg_fig7_cross_product",
+        "gg_fig7_divergence",
+        "gg_fig7_nonzero_lambda"
+      ],
+      "semantic_review": "mapped_provisional",
+      "scientific_assessment": "Provisional records in group_gravity_spectral_claims.json"
+    }
+  ],
+  "atomic_source_mapping_integrated": true,
+  "mapping_scope": "34 substantive raster-text blocks map to provisional claims; three headings/repeated labels are classified separately. Nineteen claims use only visual anchors. No raw coordinates are fabricated.",
+  "graph_representation": "Separate raster-text nodes with non-inferential location links."
+}

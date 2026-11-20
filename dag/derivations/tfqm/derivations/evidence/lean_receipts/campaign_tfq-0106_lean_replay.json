@@ -1,0 +1,101 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0106",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "CosmologicalCouplingReplay",
+        "dag_node": "TFQ-0106",
+        "source": "lean4/CosmologicalCouplingReplay.lean",
+        "sha256": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677",
+        "sha256_after_build": "8de08af6d7aeaaea483ab30fe18e59193d556d987bd18f396de51c373ddf8677",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "CosmologicalCouplingReplay.rust_cosmological_action_unit_test_replay",
+          "CosmologicalCouplingReplay.cosmological_action_zero_iff_curvature_balance",
+          "CosmologicalCouplingReplay.cosmological_action_scaling_and_invariance",
+          "CosmologicalCouplingReplay.cell_volume_4d_length_rescaling",
+          "CosmologicalCouplingReplay.any_target_lambda_achievable_by_cell_volume_calibration",
+          "CosmologicalCouplingReplay.cell_volume_calibration_injective",
+          "CosmologicalCouplingReplay.immirzi_and_cell_volume_scale_degeneracy",
+          "CosmologicalCouplingReplay.default_valency_scaffold_calibration_spread",
+          "CosmologicalCouplingReplay.four_dim_symmetric_tensor_component_counts",
+          "CosmologicalCouplingReplay.anisotropic_curvature_vanishing_scalar_mean_fence",
+          "CosmologicalCouplingReplay.anisotropic_profile_violates_tensorial_einstein",
+          "CosmologicalCouplingReplay.diagonal_einstein_iff_sq_residual_zero"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "CosmologicalCouplingReplay.rust_cosmological_action_unit_test_replay": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.cosmological_action_zero_iff_curvature_balance": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.cosmological_action_scaling_and_invariance": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.cell_volume_4d_length_rescaling": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.any_target_lambda_achievable_by_cell_volume_calibration": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.cell_volume_calibration_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.immirzi_and_cell_volume_scale_degeneracy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.default_valency_scaffold_calibration_spread": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.four_dim_symmetric_tensor_component_counts": [],
+          "CosmologicalCouplingReplay.anisotropic_curvature_vanishing_scalar_mean_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.anisotropic_profile_violates_tensorial_einstein": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CosmologicalCouplingReplay.diagonal_einstein_iff_sq_residual_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

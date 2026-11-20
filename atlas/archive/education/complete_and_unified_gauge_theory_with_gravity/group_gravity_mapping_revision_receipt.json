@@ -1,0 +1,1247 @@
+{
+  "schema": "group_gravity_mapping_revision_receipt.v1",
+  "recorded_at": "2026-11-13T22:08:13.210629+00:00",
+  "complete": false,
+  "prior_inventory_sha256": "3b8f76f5b93d456ab538aca8017d1e1177f0e04b55f4641a970e000070397577",
+  "prior_review": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/group_gravity_spectral_review.md",
+    "sha256": "ff15963230bc1128fb41dfdbf50df29600d2f20ccd41163b441b15726a01a1fa",
+    "text": "# Group, gravity and initial spectral claims: substantive review\n\nStatus: provisional review, awaiting human review. All 748 extracted source fragments on PDF pages 30–49 have now been read against all twenty page images; Figure 6 was also inspected at higher resolution. This replaces the earlier 47-entry reading note, whose exact text and ledger are preserved in group_gravity_reading_receipt.json. The 47 claim identifiers remain in group_gravity_spectral_claims.json. Exhaustive atomic decomposition and bidirectional source mapping of this range are still pending.\n\nThe findings distinguish valid conditional mathematics, incorrect statements, missing hypotheses, and supplied physical identifications. Eight new Lean declarations check bounded algebraic points. Existing derivative, Hessian, determinant, charge-descent, torsor and spectral results are reused. Neither this pass nor any finite witness certifies the full geometric or physical theory.\n\n## 1. The shell diagram and electromagnetic identification (p.30)\n\nThe coordinate inclusions of odd unit spheres and complex projective spaces are valid after choosing compatible coordinates. Figure 4 mixes three different assertions: round isometry groups, selected real forms, and gauge-sector labels. Its caption gives SO(k,k+2), while its S9 annotation gives SO(9,1); these are not the same formula at k=4. Its uniform SU(k+1) caption also gives SU(1) at k=0, whereas the table correctly labels the circle U(1). A corrected diagram must state the exceptional circle case and the actual signature rule. No particular noncompact real form is selected by a complexified orthogonal group alone.\n\nCorollary 5 inherits the failed charge-implies-nontrivial-holonomy argument and the supplied completeness premise already audited in foundation_review.md. Integral characters of U(1), an integral Chern class, its evaluation on a specified cycle, and a particular connection's holonomy are distinct. The standard electromagnetic connection model is a physical input. A universal bundle classifies pullbacks under the stated classification hypotheses; it is not automatically the actual electromagnetic configuration over physical spacetime.\n\n## 2. Theorem 13: transitivity, effectivity and stabilizers (p.31)\n\nThe theorem does not state all hypotheses used in its proof: connectedness and effectivity are introduced there, and an action preserving the chosen round metric is needed to embed it in SO(4). A compact smooth action can be conjugated by a non-isometric diffeomorphism; effectivity survives while preservation of the fixed round metric need not.\n\nFor the standard action U(2) on the unit sphere in C², transitivity follows by extending any unit vector to a unitary basis. An element fixing every unit vector fixes the standard basis and is the identity, so the action is effective. The stabilizer of (1,0) is diag(1,z), a nontrivial U(1). A stabilizer fixes one point; an ineffective factor fixes every point. They cannot be substituted for each other.\n\nThe action of SU(2)×U(1) through (U,z)↦zU has a finite diagonal kernel, not a whole trivial factor. Each factor acts nontrivially. Thus the proof's exclusion of all higher-dimensional cases fails. The undefined “independent bundle factor” condition prevents treating U(2) as an unconditional counterexample to every possible repaired theorem. The price is a precise action/bundle predicate and an actual classification under it.\n\nThe dimension-three list also omits the torus before transitivity has excluded it; zero-dimensional isotropy does not by itself mean trivial isotropy. A connected covering of the simply connected S³ could repair the latter step, but that argument must be supplied.\n\n## 3. Which SU(2) contains which Hopf circle? (pp.31–32)\n\nDefinition 6 later specifies scalar multiplication on C². The scalar matrix zI has determinant z², so the full scalar Hopf circle is not a subgroup of the standard complex-linear SU(2). For z=i its determinant is −1. GaugeGroupGravityChecks.scalar_phase_determinant and scalar_i_not_in_standard_su2 check these exact statements.\n\nA different real quaternionic action can contain the circle. That possibility is preserved: the finding is about identifying the particular action, not a claim that no circle embeds in SU(2). The proof must distinguish left/right quaternionic actions, the standard complex-linear action, and the action that preserves the stated contact structure.\n\n## 4. Remark 14: subgroup restriction preserves equivariance (p.31)\n\nIf B(g·v)=g·B(v) for all g in G, the same equation holds for every element of a subgroup H. GaugeGroupGravityChecks.equivariance_restricts_to_subgroup proves this using Mathlib subgroup actions. Restricting a representation can make it reducible, but does not change the eigenvalues of the fixed operator. Additional invariant perturbations might split degeneracies; they require a new operator or dynamics.\n\nThe full orientation-preserving round isometry group is SO(4), not a single SU(2). SO(3) is a quotient of SU(2), not the proper subgroup just discussed. Excluding its conjugation action, or observing that half-integer representations do not descend, requires the specified action/representation and does not prove every claimed physical multiplicity.\n\n## 5. Theorem 14 and determinant phase (pp.31–32)\n\nSU(3)/SU(2)≅S⁵ is a valid homogeneous description. It does not identify an arbitrary smooth transitive action with the standard unitary one. The conclusion G⊆U(3) needs a linear unitary realization. The determinant-circle exact sequence and the scalar central circle are also different maps: on scalar matrices det(zI)=z³.\n\nThe displayed central quotient of SU(3)×U(1) is not a proof of an independent factor in an arbitrary principal bundle. Once G is a closed subgroup of SU(3) with stabilizer SU(2), dimension gives dim G=8 and establishes the intended connected conclusion. The missing step is the restriction to that ambient group. This review does not assert that the bare homogeneous-space classification conclusion is false.\n\n## 6. Holonomy, Chern number and Chern–Simons data (p.32)\n\nThe displayed exp(2πic1) at c1=1 is the identity phase. Nonzero integral flux on a closed two-cycle is not a nonidentity phase accumulated around every closed loop. Constant paths have identity transport; small loops have flux-dependent transport. A fiber itself is not a base loop with intrinsic connection holonomy. Nonzero universal c1 does obstruct flatness here because its real cohomology image is nonzero; a blanket claim for arbitrary torsion Chern classes would need qualification.\n\nThe Chern–Simons expression requires a Lie algebra and invariant pairing, normalization, and a global definition modulo the appropriate periods. Level quantization has hypotheses; a chosen c1=1 does not determine k=6. The stated S³ SU(2) partition function needs its level and framing/normalization conventions. Its existence does not identify a quadratic norm action with Chern–Simons: the former uses a metric and has a different variational operator. These are separate obligations, not consequences of “twist.”\n\n## 7. Theorem 15: what the gravity citation actually supplies (pp.32–33)\n\nWitten's original paper distinguishes Euclidean ISO(3), SO(4), and SO(3,1), depending on cosmological constant; positive-curvature Euclidean gravity uses the SU(2)×SU(2) cover. Its Cartan formulation includes a coframe and connection, and discusses degenerate coframes. This does not establish general gravity from a single SU(2) connection or recover four-dimensional Einstein dynamics from a spatial shell. See journal pp.72 and 75 and §2 of [Witten](https://www.fis.uc.cl/~mbanados/Cursos/TopicosRelatividadAvanzada/Witten2.pdf).\n\nThe manuscript calls the theory Euclidean SU(2), then writes the Lorentzian six-dimensional algebra iso(2,1). These are not interchangeable. One must specify dimension, signature, cosmological constant, invariant pairing, coframe and admissible configurations. Identifying the n=1 shell as physical space is another supplied premise.\n\n## 8. Curvature is not torsion; torsion-free is not Einstein (p.33)\n\nWith a specified Cartan connection, F=RᵃJₐ+TᵃPₐ is the standard decomposition, with a cosmological term when applicable. But a U(1) Chern class supplies neither a coframe nor a canonical map into translations. A nonzero Lie algebra map from u(1) to an Abelian translation line need not integrate to a nontrivial homomorphism U(1)→R³: a compact subgroup of the additive vector group is trivial.\n\nThe printed Tᴬ=Dωeᴬ+Πᴬ(A_U(1)) adds a two-form to a one-form. Replacing A by F would fix form degree only, not establish the map, gauge covariance, or noncancellation. A nonzero summand also does not prove that the sum is nonzero.\n\nA Levi–Civita connection is torsion-free for every Riemannian metric; most metrics are not vacuum Einstein solutions. For example the product of a round S² and a flat line has Ricci eigenvalues (1,1,0) at unit radius and is not Einstein. Deriving field equations needs an action and variation. Naming torsion a graviton or a massless n=0 mode additionally needs a linearized mode and observable map.\n\n## 9. Metric and time construction (pp.34–35)\n\nAn affine CP¹ coordinate is not canonical. For the chosen Fubini–Study geometry its metric is proportional to |dz|²/(1+|z|²)², not the flat expression on an entire chart. Pointwise normal coordinates do not repair that global statement. On S³ the contact distribution has real rank two; the total manifold has dimension three. Taking its two projected base coordinates as an independent complex time adds dimensions rather than deriving them.\n\nA product S³×C and its real form require an explicit extension and real structure. The coordinate change z↦iz changes which axis is called real. Real-valued observables alone do not select τ=0. A real pullback/quotient of a positive-definite metric cannot create a timelike direction; GaugeSpectralReductionObstructions already records the corresponding nonnegative-form obstruction. Wick continuation is extra analytic structure.\n\nSO(1,3) is not the split real form of SO(4,C); SO(2,2) is. The literal quarter-turn t↦it squares to −t, not t; two new Lean lemmas check this. Describing a map on the complexified Lie algebra instead requires defining that map and its brackets, not calling the coordinate substitution an involution.\n\nSpatial SO(4) isometries of S³, local SO(4) frame rotations in four Euclidean dimensions, and local Lorentz frames are different actions. The spatial product isometry group does not thereby mix time with a spatial coordinate. Disconnected reflections also need exclusion when writing a full isometry group. Analytic continuation of all predictions requires domains, reconstruction hypotheses and observables.\n\n## 10. Physical shell assignments and cutoff (pp.35–36)\n\nThe shell-to-particle table, atomic-observer argument for 3+1 dimensions, and assignments of confinement and flavor to extra shell coordinates are physical hypotheses. Standard observations of quarks or neutrino oscillations do not independently verify those assignments. A coset SU(n+1)/SU(n) is a homogeneous manifold, not generally a principal structure group.\n\nFinite S⁹→CP⁴ is not the universal U(1) bundle over all bases. It may classify a bounded-dimensional class under appropriate hypotheses. The absence of an assigned Standard Model role for SU(6) does not prove an experimental energy threshold. The printed suppression and the claimed exponentially growing spectral gap are different quantities; the eigenvalue, determinant-to-weight and energy conversions must be established. The later spectral and numerical reviews already record failures of the asserted determinant/suppression formulas. “No free parameters” must also account for the introduced stiffness κ and scale/anchor choices.\n\n## 11. Theorems 16–18: algebra, dynamics and fiber twist (pp.36–37)\n\nThe narrow point in Theorem 16 is correct: an abstract commuting direct sum does not, by itself, specify spacetime derivatives or Maxwell dynamics. It does not follow that overlap is necessary. With a U(1) connection, dF=0 follows locally from F=dA independently of internal/spacetime generator overlap; the sourced equations require an action/source prescription. The prior scope_overreach label concerns that broader use, not rejection of the narrow statement.\n\nTheorem 17's first implication is false: a common nonzero central generator has no nonzero commutator. The new centralLine and central_overlap_without_nonzero_bracket use actual Mathlib matrix Lie subalgebras. They formalize an algebraic counterexample to the unqualified implication; no physical “spacetime” interpretation is asserted for those subalgebras. Even a noncentral common generator does not select an irreducible representation or differential field equation.\n\nTheorem 18 again substitutes an individual fiber's supposed internal twist for global gluing and connection transport. Its flux is evaluated on a chosen two-cycle; nonzero c1 does not make its evaluation nonzero on every cycle. The torsor and charge-descent checks in the earlier modules remain the relevant reuse.\n\n## 12. Figures 5–6 and the missing total group (pp.37–38,41)\n\nThe diagrams expressly describe schematic projections; overlaps in the drawing are not evidence of invalid high-dimensional embeddings. The missing mathematics is the map identifying a further Hopf total bundle “within the base,” and the relation between transitive shell actions and the asserted gauge group.\n\nFigure 6 explicitly displays U(1)×SU(k+1), while the nearby text rejects a product. For the natural combined complex-linear action this product has a diagonal finite kernel; its effective image is U(k+1). This observation also exposes the ineffective-factor error in Theorem 13. It does not establish the separate “entwine” structure.\n\nPage 38 prints a dotted-plus direct vector sum. It must not be misread as a plain sum lacking disjointness. Nevertheless no cross brackets satisfying Jacobi, group integration or principal action are constructed. Approximation signs need a defined map and approximation criterion. A finite-dimensional structure group does not have “the topology of the Hopf bundle itself” without specifying which object and equivalence. A principal Hopf bundle's stated structure group remains U(1).\n\n## 13. Theorem 19: central-extension obstruction (pp.38–39)\n\nA lift obstruction in H²(B;Γ) is meaningful for a specified central extension and specified principal quotient-group bundle. The reduction of the generator of H²(CP∞;Z) is indeed nonzero modulo 2 and 3. The missing bridge identifies that particular class with this bundle's obstruction.\n\nThe universal wording is false: the trivial quotient-group bundle over CP∞ lifts to the trivial covering-group bundle. Even starting with a nontrivial Hopf circle bundle does not fix the problem: extending it along a circle homomorphism into the covering group and then quotienting gives a quotient bundle with a lift by construction. One must supply a different specific induced bundle and compute its class. Base cohomology alone cannot force every bundle's obstruction to (1,1).\n\n## 14. Theorem 20 and Coleman–Mandula (pp.39–40)\n\nThe electromagnetic and unification axioms do not derive the natural bijective representability required for the classification conclusion. “Every admissible topology” requires a separately defined class of admissible objects. The gauge, torsion, nonfactorability and boost conclusions inherit the preceding failures. Repeating them as a dependency chain is not an independent proof.\n\nThe original [Coleman–Mandula paper](https://www.physics.mcgill.ca/~keshav/675/colemanmandula.pdf), p.1251, lists S-matrix symmetry, Poincaré inclusion, spectrum, analyticity, scattering and regularity assumptions. A trivial direct-product principal bundle is not one of them. An actual model without the required scattering setup may lie outside the theorem, but the paper must show that against the real hypotheses. A compact internal shell alone says nothing about physical asymptotic scattering. No claim that Coleman–Mandula refutes this incompletely specified model is made here.\n\n## 15. Theorem 21: retain the full universal-connection construction (pp.41–42)\n\nThe faithful unitary embedding and universal Stiefel connection are appropriate named imports. The 1961 full article endpoint still returns HTTP 403. However [Narasimhan's primary 1962 report](https://dml.cz/manakin/bitstream/handle/10338.dmlcz/700905/Toposym_01-1961-1_68.pdf), p.286, explicitly states universality for bounded-dimensional differentiable bases, universality of the natural Stiefel connections for unitary bundles, and the compact-group construction by unitary embedding. This verifies the stated existence import, not every detail of the inaccessible full proof.\n\nA Plücker point retains its rank-r plane. Keeping the embedded Grassmannian, its tautological rank-r bundle and universal connection, the classifying map, and the G-reduction can retain the non-Abelian data. The prior determinant witness does not refute this stronger construction.\n\nKeeping only the pulled-back Hopf line bundle loses the frame transformation's SU(r) information; GaugeDeterminantInformationLoss proves noninjectivity for actual SU(2). A non-Abelian G-reduction is a reduction of the U(r) bundle, not of a principal U(1) bundle. Also a bundle homomorphism covering a classifying map is not automatically an embedding of the original base or total bundle. The repaired theorem should state precisely the pullback realization with retained rank-r data. Corollary 6's uniqueness still depends on the failed forcing theorem.\n\n## 16. Division-algebra and nesting statements (pp.42–43)\n\nThe norm-only identifications of unit quaternions with S³ and unit octonions with S⁷ are appropriately limited. They do not recover multiplication, and the text explicitly says so. Pairing real coordinates gives the asserted sum of squared complex norms.\n\nDefinition 6 and Proposition 1 give the usual scalar action and quotient. Freeness follows from a nonzero coordinate. The local section expression is invariant under changing a nonzero homogeneous representative, and the displayed transition ratio is consistent with s_b=s_a g_ab. Chern number ±1 needs a choice of orientation and tautological/dual convention; nontriviality is restricted to n≥1. The n=0 case is the trivial circle bundle over a point.\n\nCoordinate inclusions preserve the scalar action and the pullback bundle. The twistor factorization also requires compatible quaternionic/complex action conventions. CP²'s effective connected holomorphic isometry group is PU(3), while SU(3) acts with its central kernel; distinguish an acting cover from the effective isometry group.\n\n## 17. Part II roadmap and claim table (pp.44–45)\n\nThe eighteen table rows are claims and references, including standalone theorem numbers, not disposable layout. They repeat uniqueness, dynamics, spin, gravity, exact solvability and no-parameter assertions that require their own later evidence. The prior torsion-quadratic review already distinguishes separated contractions from simultaneous frame invariance. GaugeTorsionQuadraticObstruction proves a second positive invariant matrix quadratic form under the latter action. This is a bounded representation-level obstruction with its global geometric bridge stated, not an indiscriminate rejection of every possible restricted uniqueness theorem.\n\nThe table cannot replace the derivations. Its “H chosen” entry also needs reconciliation with its “no free choice” chain.\n\n## 18. Hodge identification and the norm action (pp.45–46)\n\nFor a fixed oriented Riemannian three-manifold, Hodge star identifies two-forms and one-forms and preserves the appropriate norm. Internal vector/adjoint indices must remain in the coefficient bundle and its metric. Smooth forms on compact S³ are square integrable; arbitrary L² forms need weak-derivative domains before applying d.\n\nFor A=*T with A as the independent variable, equation (9) is α‖A‖². Its Hessian is twice α times the L² inner product, not curl. GaugeNeutrinoModeObstructions.norm_squared_hessian and norm_squared_hessian_apply already prove the Hilbert-space statement. If instead T depends on a coframe or connection, that dependence must be differentiated and the different variational problem specified.\n\n## 19. Curl, self-adjointness and time evolution (pp.46–47)\n\nOn closed oriented S³, the properly realized curl *d on coexact one-forms is self-adjoint and squares to the nonnegative Hodge Laplacian. Curl is not elliptic on all one-forms; the constrained coexact statement needs its domain. These are valid conditional geometric imports.\n\nThey do not select a time equation. For a real eigenvalue λ, equation (12) gives a(t)=a₀exp(−κλt). Its second derivative is +(κλ)²a, exactly as equation (13) prints with Δ=dδ+δd. This is exponential, not oscillatory. GaugeDarkSectorObstructions.exponentialScale_deriv and exponentialScale_second_deriv apply directly with H=−κλ. Positive_constant_H_accelerates supplies the nonzero positive second-derivative witness.\n\nA complex skew-adjoint generator −iκB, or the separately supplied equation a''+κ²Δa=0, yields oscillations. Either changes the dynamics and needs its action, domain and physical interpretation checked. The printed “wave” label cannot change the sign.\n\n## 20. Hodge decomposition and winding sectors (p.47)\n\nThe exact/coexact/harmonic decomposition is valid with the stated compact closed Riemannian assumptions. H¹(S³)=0 removes harmonic one-forms. The one-form dφ is unique in the decomposition; φ itself is determined only up to a constant. Exact forms have zero curl and helicity. On the coexact sector zero curl would make the form harmonic, hence zero here.\n\nA circle decomposition is indexed by all integer weights. Positive weights alone require an additional restriction; for real fields the negative weights are conjugate partners. The standard Hopf contact form is invariant under the circle, co-closed and therefore coexact on S³, giving a nonzero weight-zero example. Its familiar curl eigenvalue is ±2 with radius/orientation convention. Existing circle Fourier lemmas establish all integer weights on the circle, but are not alone a formalization of this S³ example.\n\nThe local formula a_n(x)e^{inθ} needs transition laws because θ is not global on a nontrivial Hopf bundle. Associated line-bundle sections are the correct global formulation.\n\n## 21. The action changes at the sector decomposition (p.48)\n\nOrthogonality gives α∑‖A_n‖². It does not insert B_n into the diagonal terms, remove α, impose a finite generation cutoff, or restrict to torus-knot orbit types. The boxed formula is a different action unless an additional derivation is supplied. For a unit eigenvector it weights the norm by λ instead of α, so the two quadratic forms disagree whenever λ≠α. Including both curl helicities also removes positivity of this helicity-type quadratic.\n\nA winding number is a representation weight, not automatically an orbit knot invariant. A family of fields constrained by knot type need not be a vector subspace. Independent stationarity and a saddle-point mass require a defined variational domain, measure, normalization and observable map.\n\n## 22. Restriction and operator uniqueness (p.48)\n\nPullback of forms commutes with d. It does not generally commute with Hodge star across dimensions, the codifferential, curl, or spectral projectors. Restriction can also vanish. To infer a nonzero S³ Beltrami mode from a higher-shell mode one needs a typed restriction/intertwining theorem and nonvanishing. A scalar function does not become a vector-field flow without an additional operation.\n\nThe literal uniqueness conditions also permit B+cI for real c: this remains first order, self-adjoint, isometry-equivariant and has the same principal symbol. A principal-symbol normalization or exclusion of zeroth-order terms must be explicit. Even unique symbols do not establish physical mass identifications. These are written operator arguments; a full manifold-operator formalization remains open.\n\n## 23. Figure 7: a basic horizontal field is not the asserted nonzero eigenflow (p.49)\n\nThe figure explicitly writes v=∇Φ×ξ with Φ=φ∘π and ξ the unit fiber direction. It does not say v=∇Φ; an exact-gradient objection would misread it.\n\nFor the standard round Hopf metric, Φ and ξ are circle-invariant. Thus v is horizontal and invariant, and its dual one-form β is basic: β=π*η. Then dβ=π*dη is horizontal of degree two, so *dβ is vertical. If *dβ=λβ with λ≠0, the horizontal and vertical parts force β=0. The new horizontal_vertical_eigenvector_zero checks this last pointwise step; basic-form descent and the Hodge identification remain a written geometric proof. Equivalently β∧dβ is the pullback of a three-form on the two-dimensional base and vanishes, whereas a real nonzero Beltrami field would give λ|β|² volume.\n\nGeneral horizontal curl eigenfields need not be basic. The finding is restricted to the displayed basic-potential construction, not all horizontal fields. The Moffatt–Kedia attribution needs a precise construction with matching metric, manifold and hypotheses before it can support this figure.\n\n## 24. Torsion, potential and vertical distribution (p.49)\n\nHodge star alone does not enforce coexactness. A simple counterexample is T=*df for a nonconstant smooth function on closed S³: *T=df is nonzero exact and therefore cannot also be coexact. To obtain coexact A=*T one needs the appropriate closure condition and absence of harmonic component; internal bundles require covariant versions and their hypotheses.\n\nA tensorial torsion form transforms homogeneously, whereas a connection potential has an inhomogeneous gauge term and reproduction/equivariance requirements. Applying star does not by itself supply a connection or identify its frame bundle. A reference connection plus a correctly typed tensorial difference is a possible additional construction.\n\nDefinition 7's vertical distribution ker dπ is canonical for a smooth principal bundle, and fibers are G-torsors. Identifying those fibers with measured field lines is additional physics. A horizontal distribution is complementary tangent data; it is not, by itself, the total frame bundle.\n\n## Evidence, repair order and remaining work\n\nFirst define the action, structure group, principal bundle, connection, coframe, metric and variational variable consistently. Then state the universal-connection/pullback theorem with all retained data. Only after that can corrected dynamics and spectral-to-observable maps support particle or gravity claims.\n\ngroup_gravity_lean_receipt.json records eight new declarations and allowed axioms. It also binds the unchanged existing modules reused above; their prior kernel receipts are not presented as new builds. group_gravity_visual_transcription.json preserves text embedded in Figures 4–7. transcription_corrections.json adds equations verified against these pages without altering source_transcription.md.\n\nThe source graph, 47-entry partial ledger and source-unit status counts remain unchanged in this substantive pass. The next step is exhaustive atomic mapping of pp.30–49, including every roadmap/table and visual claim, then the remaining pp.56–65 and pp.86–95 gaps. Full semantic citation support, geometric/physical specialization and the final source-faithful edition remain open.\n"
+  },
+  "prior_partial_ledger": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/group_gravity_spectral_claims.json",
+    "sha256": "a34a43df2891598fc02a7e1071375ef5764cde861ee24e38b9d4346120e4804c",
+    "data": {
+      "schema": "atomic_review_claims.v1",
+      "complete": false,
+      "source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+      "page_range": [
+        30,
+        49
+      ],
+      "scope": "47 provisional atomic assessments; this is not exhaustive coverage of the page range. Rendered pages checked: 33, 42.",
+      "claims": [
+        {
+          "id": "electromagnetic_identification",
+          "pdf_page": 30,
+          "source_label": "Corollary 5",
+          "statement": "U(1) connection on the universal bundle is electromagnetism",
+          "verdict": "supplied_physical_identification",
+          "reason": "A bundle-classification theorem does not identify a physical field, action, or observables.",
+          "repair_cost": "Supply the field-to-measurement map and retain completeness as an assumption.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "weak_action_unique",
+          "pdf_page": 31,
+          "source_label": "Theorem 13",
+          "statement": "The three stated conditions uniquely select SU(2) acting on S3",
+          "verdict": "proof_gap",
+          "reason": "The proof's claim that larger transitive groups contain a factor acting trivially is false for the effective U(2) action.",
+          "repair_cost": "Define independent bundle factor precisely and classify the allowed effective actions.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "effective_implies_isometric",
+          "pdf_page": 31,
+          "source_label": "Theorem 13",
+          "statement": "An effective action embeds in the fixed round isometry group",
+          "verdict": "missing_hypothesis",
+          "reason": "Effectivity alone is not preservation of a specified metric.",
+          "repair_cost": "Assume a round-isometric action, or prove compatibility of an invariant metric with the chosen round metric.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "larger_action_trivial_factor",
+          "pdf_page": 31,
+          "source_label": "Theorem 13",
+          "statement": "Every listed higher-dimensional transitive group has a factor acting trivially on S3",
+          "verdict": "counterargument_identified",
+          "reason": "The scalar U(1) and SU(2) actions are both nontrivial; the combined product action has a diagonal finite kernel, not a whole ineffective factor.",
+          "repair_cost": "Use the effective quotient U(2) and reassess the exclusion argument.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "subgroup_equivariance",
+          "pdf_page": 31,
+          "source_label": "Remark 14",
+          "statement": "Restricting an equivariant operator to a subgroup breaks equivariance",
+          "verdict": "false_as_stated",
+          "reason": "Commuting with every group element implies commuting with every element of each subgroup.",
+          "repair_cost": "Separate preservation of equivariance from branching of representations and empirical multiplicities.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "strong_group_unique",
+          "pdf_page": 31,
+          "source_label": "Theorem 14",
+          "statement": "The quotient condition uniquely selects SU(3)",
+          "verdict": "proof_not_established",
+          "reason": "The dimension argument follows only after an unjustified reduction of the candidate group to SU(3). This audit does not claim the bare classification conclusion false.",
+          "repair_cost": "Specify effectiveness, linearity and isometry hypotheses and prove the classification under them.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "transitive_implies_unitary",
+          "pdf_page": 32,
+          "source_label": "Theorem 14",
+          "statement": "A transitive group action on S5 must be linear and unitary in the chosen C3 coordinates",
+          "verdict": "missing_hypothesis",
+          "reason": "A smooth homogeneous action is not by definition a linear Hermitian isometry action.",
+          "repair_cost": "Supply or prove the invariant linear realization.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "determinant_phase_exclusion",
+          "pdf_page": 32,
+          "source_label": "Theorem 14",
+          "statement": "Indecomposability eliminates the determinant U(1) and forces G inside SU(3)",
+          "verdict": "proof_gap",
+          "reason": "A central quotient description of U(3) is not an independent principal-bundle factorization.",
+          "repair_cost": "State the group and bundle conditions that exclude U(3); do not infer them from terminology.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "full_turn_holonomy",
+          "pdf_page": 32,
+          "source_label": "Remark 15",
+          "statement": "The exponential exp(2*pi*i*c1), c1=1, is a nontrivial holonomy",
+          "verdict": "false_as_phase_claim",
+          "reason": "This exponential equals 1. Chern-number nontriviality is not nonidentity of that full-turn phase.",
+          "repair_cost": "Distinguish curvature flux, characteristic class and individual loop holonomy.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "all_loops_full_twist",
+          "pdf_page": 32,
+          "source_label": "Remark 15",
+          "statement": "Every closed base loop produces exactly one full turn",
+          "verdict": "false_as_stated",
+          "reason": "Contractible small loops have flux-dependent phases; the constant loop has identity transport.",
+          "repair_cost": "Use an integral over a closed 2-cycle for the Chern number.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "gravity_from_su2_cs",
+          "pdf_page": 33,
+          "source_label": "Theorem 15",
+          "statement": "A single SU(2) Chern-Simons theory is general Euclidean three-dimensional gravity",
+          "verdict": "citation_scope_error",
+          "reason": "Witten's gauge groups depend on signature and cosmological constant; positive-curvature Euclidean gravity uses SO(4) or its double cover, not a single SU(2).",
+          "repair_cost": "Specify signature, cosmological constant, invariant pairing, coframe and allowed nondegenerate configurations.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "spatial_shell_selection",
+          "pdf_page": 33,
+          "source_label": "Theorem 15",
+          "statement": "The n=1 Hopf total manifold is physical space",
+          "verdict": "supplied_physical_identification",
+          "reason": "Selecting S3 as spatial manifold is not proved by its occurrence in a hierarchy.",
+          "repair_cost": "Supply the spacetime interpretation and relate it to observations.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "curvature_to_torsion",
+          "pdf_page": 33,
+          "source_label": "Theorem 15",
+          "statement": "Nonzero first Chern class forces torsion of a Cartan connection",
+          "verdict": "missing_bridge",
+          "reason": "U(1) curvature and Cartan torsion are different objects; a bundle class does not supply a solder form or translational embedding.",
+          "repair_cost": "Construct the Cartan bundle, coframe and compatible connection, then prove the claimed relation.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "torsion_form_degree",
+          "pdf_page": 33,
+          "source_label": "Theorem 15",
+          "statement": "T = D_omega e + Pi(A_U1) is a typed torsion equation",
+          "verdict": "ill_typed_as_written",
+          "reason": "D_omega e is a 2-form; applying the stated Lie-algebra map Pi to the 1-form A_U1 leaves form degree 1.",
+          "repair_cost": "Provide a degree-changing differential or wedge operation and derive the resulting equation; changing the notation alone is insufficient.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "torsion_free_implies_einstein",
+          "pdf_page": 33,
+          "source_label": "Theorem 15",
+          "statement": "The torsion-free limit gives the Einstein equations",
+          "verdict": "missing_dynamical_premise",
+          "reason": "A torsion-free metric connection is not automatically an Einstein solution.",
+          "repair_cost": "Supply and vary an action, then prove its field equations and the limit.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "kahler_chart_flat_metric",
+          "pdf_page": 34,
+          "source_label": "unlabelled",
+          "statement": "A CP1 affine coordinate has the flat Hermitian metric |dz|^2 as its canonical metric",
+          "verdict": "metric_mismatch",
+          "reason": "The chosen Fubini-Study metric has a coordinate-dependent factor proportional to (1+|z|^2)^(-2).",
+          "repair_cost": "Retain that factor and normalization; distinguish pointwise normal coordinates from a flat chart metric.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "contact_rank_spatial_sphere",
+          "pdf_page": 34,
+          "source_label": "unlabelled",
+          "statement": "The horizontal directions of the n=1 Hopf bundle form an S3",
+          "verdict": "dimension_mismatch",
+          "reason": "The contact distribution on S3 has rank 2; S3 is the total manifold, not the horizontal tangent plane.",
+          "repair_cost": "Keep total manifold, base, fiber and tangent distributions distinct.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "complex_time_product",
+          "pdf_page": 34,
+          "source_label": "unlabelled",
+          "statement": "The fibration canonically gives the product metric g_S3 + dt^2 + d_tau^2",
+          "verdict": "additional_construction",
+          "reason": "Adding a CP1 chart coordinate to S3 as an independent product coordinate adds structure and can double-count projected coordinates.",
+          "repair_cost": "Specify the product/extension manifold and the map from the original bundle.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "real_slice_selected",
+          "pdf_page": 34,
+          "source_label": "unlabelled",
+          "statement": "tau=0 is geometrically selected as the physical real slice",
+          "verdict": "missing_selection_rule",
+          "reason": "A complex chart alone does not single out its real axis under allowed coordinate changes.",
+          "repair_cost": "Supply a real structure, time orientation and compatibility under chart changes.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "wick_rotation_involution",
+          "pdf_page": 35,
+          "source_label": "unlabelled",
+          "statement": "Multiplication t -> i*t is an involution",
+          "verdict": "false_as_stated",
+          "reason": "Its square is t -> -t, not the identity.",
+          "repair_cost": "Distinguish a complex change of variables from conjugations defining real forms.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "lorentz_split_real_form",
+          "pdf_page": 35,
+          "source_label": "unlabelled",
+          "statement": "SO(1,3) is the split real form of SO(4,C)",
+          "verdict": "terminology_error",
+          "reason": "The split form is SO(2,2); SO(1,3) is a different noncompact real form.",
+          "repair_cost": "Correct the real-form classification and recheck generator identifications.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "spectral_lorentzian_continuation",
+          "pdf_page": 35,
+          "source_label": "unlabelled",
+          "statement": "All Lorentzian predictions follow from the Euclidean spectra by analytic continuation",
+          "verdict": "open_analytic_bridge",
+          "reason": "No continuation domain, reconstruction conditions or observable correspondence is established in these paragraphs.",
+          "repair_cost": "Supply analyticity and a reconstruction/continuation theorem for the actual dynamics.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "highest_accessible_shell",
+          "pdf_page": 36,
+          "source_label": "Remark 17",
+          "statement": "S9 is the highest experimentally accessible shell",
+          "verdict": "conditional_empirical_claim",
+          "reason": "This depends on the later spectrum, energy interpretation and stated suppression estimate.",
+          "repair_cost": "Audit those computations and compare with an explicit measurement model.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "maxwell_no_overlap",
+          "pdf_page": 36,
+          "source_label": "Theorem 16",
+          "statement": "Direct-product symmetry cannot supply Maxwell structure",
+          "verdict": "scope_overreach",
+          "reason": "An abstract Lie algebra alone supplies no spacetime differential equations; this does not establish that generator overlap is necessary for Maxwell theory.",
+          "repair_cost": "Distinguish the Bianchi identity from dynamical equations and supply the connection/action.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "shared_generator_noncentral",
+          "pdf_page": 36,
+          "source_label": "Theorem 17",
+          "statement": "A generator in both subalgebras must have a nonzero commutator with some spacetime generator",
+          "verdict": "false_without_extra_hypotheses",
+          "reason": "A shared central nonzero generator commutes with every element.",
+          "repair_cost": "Add a justified noncentrality assumption; this still does not prove irreducibility or Maxwell equations.",
+          "formal_status": "Lean checked a nonzero central-matrix witness; the complete Lie-algebra setting still requires a matched formalization",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited.",
+          "formal_evidence": {
+            "source": "lean4/GaugeDeterminantInformationLoss.lean",
+            "theorem": "GaugeDeterminantInformationLoss.shared_identity_has_no_nonzero_commutator",
+            "receipt": "determinant_lean_receipt.json"
+          }
+        },
+        {
+          "id": "shared_generator_irreducibility",
+          "pdf_page": 36,
+          "source_label": "Theorem 17",
+          "statement": "A shared generator forces an irreducible multiplet",
+          "verdict": "unsupported_inference",
+          "reason": "Nonzero overlap does not determine a representation or its invariant subspaces.",
+          "repair_cost": "Specify the representation and prove irreducibility separately.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "irreducibility_maxwell",
+          "pdf_page": 36,
+          "source_label": "Theorem 17",
+          "statement": "Irreducibility yields Maxwell curl equations",
+          "verdict": "missing_differential_bridge",
+          "reason": "Representation-theoretic covariance alone does not specify spacetime derivatives or dynamics.",
+          "repair_cost": "Supply the curvature identity, action, sources and field equations.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "intrinsic_fiber_twist",
+          "pdf_page": 37,
+          "source_label": "Theorem 18",
+          "statement": "Each individual S1 fiber has nontrivial internal holonomy because c1 is nonzero",
+          "verdict": "object_mismatch",
+          "reason": "A principal-bundle fiber is a torsor; characteristic class measures global gluing over the base. Parallel transport is defined over base paths.",
+          "repair_cost": "State an actual loop and connection, and distinguish bundle gluing from intrinsic fiber properties.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "entwine_group_defined",
+          "pdf_page": 38,
+          "source_label": "unlabelled",
+          "statement": "The displayed entwine defines the actual structure group Gtotal",
+          "verdict": "definition_missing",
+          "reason": "Definition 5 does not specify a group multiplication or cross brackets satisfying Jacobi.",
+          "repair_cost": "Construct the group and Lie algebra before using their classifying objects.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "lifting_obstruction_value",
+          "pdf_page": 38,
+          "source_label": "Theorem 19",
+          "statement": "Every stated Gtotal bundle has obstruction (1,1) and cannot lift",
+          "verdict": "unsupported_universal_claim",
+          "reason": "The theorem needs a specified classifying map and associated central extension; a trivial bundle over the same base lifts.",
+          "repair_cost": "Restrict to a precisely constructed bundle and compute its obstruction naturally.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "canonical_unification_completeness",
+          "pdf_page": 39,
+          "source_label": "Theorem 20",
+          "statement": "Completeness is derived from the two listed axioms",
+          "verdict": "conditional_classifier_checked_completeness_still_supplied",
+          "reason": "The later Lean appendix correctly extracts a pullback witness from a supplied Classifies structure; it does not derive that structure from physical axioms or identify all physical fields with bundle classes.",
+          "repair_cost": "State representability as supplied until proved and construct the physical configuration-to-bundle interpretation.",
+          "formal_status": "The named conditional kernel or exact mathematical obstruction is checked; this does not establish the full physical/statistical assertion.",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited.",
+          "prior_assessments": [
+            {
+              "verdict": "repeated_missing_premise",
+              "reason": "Theorem 7 assumes natural bijective completeness; it does not derive it.",
+              "repair_cost": "Promote completeness to an explicit assumption or provide the missing derivation.",
+              "formal_status": "pending"
+            }
+          ],
+          "continuation_review_file": "formal_bayes_pending_review.md",
+          "continuation_claim_ids": [
+            "fb_every_field_statement",
+            "fb_map_completeness",
+            "fb_classifies_comment"
+          ],
+          "formal_declarations": [
+            "TUFT.every_field_configuration_is_in_the_bundle"
+          ],
+          "formal_evidence": {
+            "source": "lean4/GaugeAuthorForcingCore.lean",
+            "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+            "receipt": "author_forcing_core_lean_receipt.json",
+            "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+            "scope": "Reviewed reconstruction of the author's displayed conditional kernels; no external library imported. This is not the unavailable original author file or a Lean 4.32.2 replay. No topology, bundle-to-field interpretation or physical completeness is proved."
+          }
+        },
+        {
+          "id": "canonical_unification_gauge_gravity",
+          "pdf_page": 39,
+          "source_label": "Theorem 20",
+          "statement": "Group selection and intrinsic gravity follow as stated",
+          "verdict": "dependency_failure",
+          "reason": "This conclusion uses Theorems 13-15 and the unproved bundle/physical identifications.",
+          "repair_cost": "Repair and recheck each prerequisite; failure of this route is not a universal impossibility theorem.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "coleman_mandula_trivial_bundle",
+          "pdf_page": 40,
+          "source_label": "Theorem 20",
+          "statement": "Coleman-Mandula assumes a topologically trivial principal bundle",
+          "verdict": "citation_requires_audit",
+          "reason": "A product conclusion about symmetry must not be silently replaced with a premise about principal-bundle topology. Original theorem audit remains pending.",
+          "repair_cost": "Read the exact original theorem and match each hypothesis to a defined scattering model.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "unitary_universal_connection",
+          "pdf_page": 42,
+          "source_label": "Theorem 21",
+          "statement": "A compact-group connection can be represented via a finite Stiefel universal connection",
+          "verdict": "conditional_import",
+          "reason": "This uses a faithful representation and the universal-connection theorem with its dimensional and smoothness conditions.",
+          "repair_cost": "Retain the Stiefel principal U(r) bundle and its rank-r connection, with the imported theorem explicitly stated.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "plucker_base_embedding",
+          "pdf_page": 42,
+          "source_label": "Theorem 21",
+          "statement": "The Grassmannian embeds in projective exterior-power coordinates",
+          "verdict": "standard_mathematical_import",
+          "reason": "This is a base-manifold embedding, not an identification of frame fibers.",
+          "repair_cost": "Keep the embedding and its rank and dimension assumptions explicit.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "hopf_retains_nonabelian_connection",
+          "pdf_page": 42,
+          "source_label": "Theorem 21",
+          "statement": "The Hopf circle bundle retains the whole non-Abelian connection through the preceding steps",
+          "verdict": "insufficient_if_only_the_circle_bundle_is_retained",
+          "reason": "The Hopf pullback along Plucker is the determinant line (up to dual convention); determinant alone loses SU(2) frame transformations. The original Grassmannian embedding can still encode the rank-r planes. The paper mentions retaining that subgeometry, so its stronger interpretation needs a precise reconstruction statement rather than being dismissed by the determinant witness alone.",
+          "repair_cost": "Retain the rank-r tautological/Stiefel bundle, universal connection and G-reduction as named data. Prove reconstruction with those data, or restrict the result to determinant data. An ambient base embedding is not a principal G-reduction of U(1).",
+          "formal_status": "Lean checked determinant non-injectivity on SU(2); full retained-Grassmannian reconstruction remains open",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited.",
+          "formal_evidence": {
+            "source": "lean4/GaugeDeterminantInformationLoss.lean",
+            "theorem": "GaugeDeterminantInformationLoss.determinant_not_injective",
+            "receipt": "determinant_lean_receipt.json"
+          }
+        },
+        {
+          "id": "all_compact_gauge_unique_hopf",
+          "pdf_page": 42,
+          "source_label": "Corollary 6",
+          "statement": "The Hopf hierarchy is the unique complete realization of every compact gauge field",
+          "verdict": "dependency_failure",
+          "reason": "The stronger connection-preservation assertion is not proved by the base embedding.",
+          "repair_cost": "Narrow to the proved ambient embedding and price the extra rank-r structure.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "division_algebra_norm_identifications",
+          "pdf_page": 43,
+          "source_label": "Theorems 22-23",
+          "statement": "Unit quaternions and octonions give the stated unit spheres after real coordinate pairing",
+          "verdict": "plausible_conditional_identity",
+          "reason": "The paper explicitly avoids claiming multiplication is recovered; this limitation is appropriate.",
+          "repair_cost": "Supply the coordinate pairing and norm equalities; no division-algebra multiplication follows.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "equivariant_nesting",
+          "pdf_page": 43,
+          "source_label": "Theorem 24",
+          "statement": "Coordinate inclusion preserves the complex Hopf U(1) action and bundle restriction",
+          "verdict": "conditional_standard_construction",
+          "reason": "The action must use the specified compatible complex structures; the twistor factorization is a separate imported fact.",
+          "repair_cost": "Formalize the chosen actions and pullback maps, preserving the multiplication limitation.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "hodge_torsion_identification",
+          "pdf_page": 45,
+          "source_label": "unlabelled",
+          "statement": "On an oriented Riemannian 3-manifold star identifies 2-forms and 1-forms",
+          "verdict": "conditional_standard_identity",
+          "reason": "Internal indices remain; coexactness does not follow from Hodge star alone.",
+          "repair_cost": "Supply orientation and metric, retain coefficient bundle, and state an additional condition for coexactness.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "quadratic_norm_action",
+          "pdf_page": 46,
+          "source_label": "equation 9",
+          "statement": "The stated substitution gives S[A]=alpha*integral A wedge star A",
+          "verdict": "conditional_algebra",
+          "reason": "This is a zeroth-order quadratic norm functional in A; its Hessian is not the curl operator.",
+          "repair_cost": "Distinguish this action from a derivative or helicity action before claiming a Beltrami Hessian.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "curl_squared_hodge",
+          "pdf_page": 46,
+          "source_label": "equation 11",
+          "statement": "On the stated coexact domain, curl squared equals the Hodge Laplacian",
+          "verdict": "conditional_standard_identity",
+          "reason": "The domain, metric, orientation and adjoint conventions are necessary; this does not itself supply a time equation.",
+          "repair_cost": "State the self-adjoint realization and distinguish the supplied temporal evolution.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "real_beltrami_flow_oscillates",
+          "pdf_page": 47,
+          "source_label": "equations 12-13",
+          "statement": "The real flow dA/dt=-kappa*B*A is oscillatory",
+          "verdict": "sign_problem",
+          "reason": "For a real nonzero eigenvalue lambda, a mode evolves as exp(-kappa*lambda*t), not an oscillation; its second derivative is +(kappa*lambda)^2 times the mode.",
+          "repair_cost": "Use a skew-adjoint time generator or an explicitly chosen second-order wave dynamics; recheck the action and physical interpretation.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "positive_winding_complete",
+          "pdf_page": 47,
+          "source_label": "unlabelled",
+          "statement": "Every coexact 1-form has the displayed Fourier sum indexed only by positive integers",
+          "verdict": "missing_mode_restriction",
+          "reason": "A general circle decomposition includes zero and negative weights; a positive-frequency restriction is extra data.",
+          "repair_cost": "State the admissible field class, real/complex condition and treatment of omitted sectors.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "winding_action_changes",
+          "pdf_page": 48,
+          "source_label": "unlabelled",
+          "statement": "Orthogonal winding decomposition turns the norm action into the displayed B_n-weighted action",
+          "verdict": "unexplained_action_change",
+          "reason": "Orthogonality removes cross terms but does not insert the operator B_n into each diagonal term.",
+          "repair_cost": "Derive the new action from a stated operation or label it as a new dynamical assumption.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "higher_shell_restriction_beltrami",
+          "pdf_page": 48,
+          "source_label": "unlabelled",
+          "statement": "Restriction of a higher-shell mode determines a Beltrami eigenflow on S3",
+          "verdict": "missing_intertwining_theorem",
+          "reason": "Restriction need not commute with the spectral operators or preserve coexactness/eigenfunction conditions.",
+          "repair_cost": "Specify restriction and prove the required operator identities.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        },
+        {
+          "id": "torsion_star_coexact",
+          "pdf_page": 49,
+          "source_label": "unlabelled",
+          "statement": "The Hodge identification maps a general torsion 2-form to a coexact 1-form",
+          "verdict": "missing_differential_condition",
+          "reason": "Star is a degree-changing isomorphism, not a projection onto the coexact subspace.",
+          "repair_cost": "Supply the closure/orthogonality hypotheses that place the result in the claimed domain.",
+          "formal_status": "pending",
+          "review_scope": "Initial source-text assessment; full hypotheses and later repairs remain to be audited."
+        }
+      ],
+      "mapping_audit": {
+        "formal_bayes_continuation_update": {
+          "review": "formal_bayes_pending_review.md",
+          "updated_assessments": 1,
+          "prior_assessments_preserved": true,
+          "scope": "Later conditional-kernel and Bayesian-appendix findings; original source claims unchanged."
+        }
+      }
+    }
+  },
+  "prior_visual_transcription": {
+    "sha256": "547513c5b88b772d18088696ed8f4209f979a92f1cfb1c4b6aa3fb5b93747974",
+    "data": {
+      "schema": "group_gravity_visual_transcription.v1",
+      "scope": "Text embedded in Figures 4–7, visually transcribed separately from raw PDF extraction. These records are not yet atomically mapped.",
+      "complete": false,
+      "pdf_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+      "reading_receipt": "group_gravity_reading_receipt.json",
+      "normalization": "Unicode superscripts and inline arrow labels preserve visible mathematics; schematic drawings are not literal embeddings.",
+      "entries": [
+        {
+          "id": "group_figure_hierarchy_heading",
+          "pdf_page": 30,
+          "figure": 4,
+          "location": "top",
+          "text": "COMPLEX HOPF SHELL HIERARCHY",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_sphere_labels",
+          "pdf_page": 30,
+          "figure": 4,
+          "location": "concentric diagram",
+          "text": "S¹; S³; S⁵; S⁷; S⁹",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_real_form_labels",
+          "pdf_page": 30,
+          "figure": 4,
+          "location": "diagram right",
+          "text": "S³ : SO(1,3); S⁵ : SO(2,4); S⁹ : SO(9,1)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_gauge_table",
+          "pdf_page": 30,
+          "figure": 4,
+          "location": "right table",
+          "text": "S¹ U(1); S³ SU(2); S⁵ SU(3); S⁷ SU(4); S⁹ SU(5)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_sphere_chain",
+          "pdf_page": 30,
+          "figure": 4,
+          "location": "below diagram",
+          "text": "S¹ ⊂ S³ ⊂ S⁵ ⊂ S⁷ ⊂ S⁹",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_base_chain",
+          "pdf_page": 30,
+          "figure": 4,
+          "location": "below sphere chain",
+          "text": "CP⁰ ⊂ CP¹ ⊂ CP² ⊂ CP³ ⊂ CP⁴",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_nested_title",
+          "pdf_page": 37,
+          "figure": 5,
+          "location": "top",
+          "text": "Complex Hopf Fibration as the Unified Gauge Bundle",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_nested_projection",
+          "pdf_page": 37,
+          "figure": 5,
+          "location": "below title",
+          "text": "S¹ ↪ S⁹ →[π] CP⁴",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_nested_sector_labels",
+          "pdf_page": 37,
+          "figure": 5,
+          "location": "left arrows",
+          "text": "U(1) phase shell; SU(2) weak shell; SU(3) color shell",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_nested_geometry_labels",
+          "pdf_page": 37,
+          "figure": 5,
+          "location": "right arrows",
+          "text": "Total space S⁹; Circle fiber S¹; Inner base CP⁴; Nested Hopf sub-bundle",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_nested_schematic",
+          "pdf_page": 37,
+          "figure": 5,
+          "location": "right bottom",
+          "text": "Schematic projection of higher-dimensional geometry",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_nested_lower_sequence",
+          "pdf_page": 37,
+          "figure": 5,
+          "location": "bottom",
+          "text": "fiber S¹ → inner base CP⁴ → fibered inner structure (nested Hopf sub-bundle)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_title",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "top",
+          "text": "Cross-Sections of the Complex Hopf Fibration Reveal Gauge Symmetries",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_instruction",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "top strip",
+          "text": "Take a concentric slice (cross-section) of the total space S^(2n+1). The slice is S^(2k+1) with k ≤ n. That slice inherits a Hopf fibration whose total space symmetry is the gauge symmetry.",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_projection",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "upper left",
+          "text": "The Complex Hopf Fibration: S¹ ↪ S^(2n+1) →[π] CPⁿ",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_left_labels",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "upper left arrows",
+          "text": "fiber S¹ = U(1); base CPⁿ; total space S^(2n+1)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_inclusion",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "upper middle",
+          "text": "Take a Cross-Section (Slice): S^(2k+1) ⊂ S^(2n+1)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_lower_hopf",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "middle annotation",
+          "text": "This slice S^(2k+1) is a lower Hopf shell. This slice is itself the total space of a lower-dimensional Hopf fibration: S¹ ↪ S^(2k+1) →[π_k] CPᵏ",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_inference",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "upper right",
+          "text": "Gauge Symmetry from Slice: Fiber of slice S¹ ⇒ U(1); Total space of slice S^(2k+1) = SU(k+1)/SU(k) ⇒ SU(k+1)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_product",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "upper right box",
+          "text": "Thus the slice S^(2k+1) reveals gauge symmetry: U(1) × SU(k+1)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_example_heading",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "middle",
+          "text": "Example: Concentric Cross-Sections in S⁵; S¹ ↪ S⁵ →[π] CP²",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_example_circle",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "lower center left",
+          "text": "Slice S¹ (k=0); Cross-section is a circle (the fiber itself); Symmetry: U(1)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_example_three",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "lower center",
+          "text": "Slice S³ (k=1); S³ is a slice of S⁵. It is the total space of S¹ ↪ S³ → CP¹ ≅ S²; total space: S³ ≅ SU(2); Symmetry: U(1) × SU(2)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_example_five",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "lower center right",
+          "text": "Slice S⁵ (k=2); S⁵ is the full total space of S¹ ↪ S⁵ → CP²; total space: S⁵ = SU(3)/SU(2); Symmetry: U(1) × SU(3)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_general_pattern",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "right lower",
+          "text": "In S^(2n+1), take a slice S^(2k+1) (k≥0). For k≥1: S^(2k+1)=SU(k+1)/SU(k). SU(k+1) acts transitively on S^(2k+1) with stabilizer SU(k).",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_homogeneous_table",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "right lower table",
+          "text": "S³ ≅ SU(2) (k=1); S⁵ = SU(3)/SU(2) (k=2); S⁷ = SU(4)/SU(3) (k=3); S⁹ = SU(5)/SU(4) (k=4)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_mirror_chain",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "right lower",
+          "text": "SU(2) ⊂ SU(3) ⊂ SU(4) ⊂ SU(5) ⊂ ⋯ mirrors S³ ⊂ S⁵ ⊂ S⁷ ⊂ S⁹ ⊂ ⋯",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_slice_conclusion",
+          "pdf_page": 41,
+          "figure": 6,
+          "location": "bottom right",
+          "text": "Symmetry revealed: U(1) × SU(k+1) (SU(k+1) is the transitive symmetry of the shell.)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_title",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "top",
+          "text": "Beltrami Flow on the Hopf Fibration; Perpendicular to fibers (potential function constant along fibers)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_projection",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "panel 1",
+          "text": "Hopf Fibration; S³ ⊂ C²; Hopf map π; Base space S²",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_flow",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "panel 2",
+          "text": "Beltrami Flow (perpendicular to fibers); Flow lines (Beltrami field); Hopf fibers",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_condition",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "panel 2 inset",
+          "text": "Beltrami condition: ∇ × v = λv (λ ≠ 0 constant)",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_potential",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "panel 3",
+          "text": "Potential Function (constant along fibers); Potential Φ:S³→R with Φ(p)=φ(π(p)); φ:S²→R; high; low",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_properties",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "panel 4",
+          "text": "Flow is everywhere perpendicular to Hopf fibers. Potential Φ is constant along fibers: ∇Φ ⊥ fiber direction. Flow lines project to level curves of φ on S². Example: eigenflow of curl on S³ (Moffatt–Kedia flow for suitable λ).",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_projection_caption",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "panel 4 right",
+          "text": "Projection to S²: flow line ↦ level curve of φ",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_summary",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "bottom strip left",
+          "text": "A Beltrami flow on the Hopf fibration is a divergence-free vector field on S³ satisfying ∇ × v = λv, everywhere perpendicular to the fibers, and generated by a potential function constant along fibers.",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        },
+        {
+          "id": "group_figure_beltrami_formula",
+          "pdf_page": 49,
+          "figure": 7,
+          "location": "bottom strip right",
+          "text": "v = ∇Φ × ξ (ξ = unit fiber direction); ∇ · v = 0, ∇ × v = λv",
+          "status": "visually_transcribed_pending_atomic_mapping"
+        }
+      ]
+    }
+  },
+  "prior_heading_versions": [
+    {
+      "id": "page_030_line_016",
+      "label": "Corollary 5",
+      "kind": "corollary",
+      "pdf_page": 30,
+      "transcription_line": 1355,
+      "heading": "Corollary 5 (Electromagnetic U (1) on the Hopf fiber). The electromagnetic U (1) gauge762",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1355,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "electromagnetic_identification"
+      ]
+    },
+    {
+      "id": "page_031_line_009",
+      "label": "Theorem 13",
+      "kind": "theorem",
+      "pdf_page": 31,
+      "transcription_line": 1374,
+      "heading": "Theorem 13(Forcing ofSU (2) from the S3 shell). The unique compact Lie group acting776",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1374,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "effective_implies_isometric",
+        "larger_action_trivial_factor",
+        "weak_action_unique"
+      ]
+    },
+    {
+      "id": "page_031_line_023",
+      "label": "Remark 14",
+      "kind": "remark",
+      "pdf_page": 31,
+      "transcription_line": 1388,
+      "heading": "Remark 14 (Why the full isometry group, not a subgroup). A natural question is:790",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1388,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "subgroup_equivariance"
+      ]
+    },
+    {
+      "id": "page_031_line_043",
+      "label": "Theorem 14",
+      "kind": "theorem",
+      "pdf_page": 31,
+      "transcription_line": 1408,
+      "heading": "Theorem 14(Forcing ofSU (3) from the S5 shell). The S5 shell contains S3 ∼= SU (2) as810",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1408,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "strong_group_unique"
+      ]
+    },
+    {
+      "id": "page_032_line_016",
+      "label": "Remark 15",
+      "kind": "remark",
+      "pdf_page": 32,
+      "transcription_line": 1429,
+      "heading": "Remark 15(Chern–Simons theory, holonomy, and twist). Holonomy is the phase (or ro-826",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1429,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "all_loops_full_twist",
+        "full_turn_holonomy"
+      ]
+    },
+    {
+      "id": "page_033_line_005",
+      "label": "Theorem 15",
+      "kind": "theorem",
+      "pdf_page": 33,
+      "transcription_line": 1472,
+      "heading": "Theorem 15 (The Gravitational Sector Is Intrinsic). The universal bundle S∞ → CP∞859",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1472,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "curvature_to_torsion",
+        "gravity_from_su2_cs",
+        "spatial_shell_selection",
+        "torsion_form_degree",
+        "torsion_free_implies_einstein"
+      ]
+    },
+    {
+      "id": "page_033_line_038",
+      "label": "Remark 16",
+      "kind": "remark",
+      "pdf_page": 33,
+      "transcription_line": 1505,
+      "heading": "Remark 16.Gravity in this framework is a consequence of the fiber holonomy. The photon886",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1505,
+      "transcription_column": 1
+    },
+    {
+      "id": "page_036_line_006",
+      "label": "Remark 17",
+      "kind": "remark",
+      "pdf_page": 36,
+      "transcription_line": 1613,
+      "heading": "Remark 17 (Why S9 is the top shell). The universal bundle S1 → S9 → CP4 is the965",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1613,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "highest_accessible_shell"
+      ]
+    },
+    {
+      "id": "page_036_line_021",
+      "label": "Theorem 16",
+      "kind": "theorem",
+      "pdf_page": 36,
+      "transcription_line": 1628,
+      "heading": "Theorem 16. Let h = s ⊕ g with [s, g] = 0 . Then Maxwell’s curl equations cannot be980",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1628,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "maxwell_no_overlap"
+      ]
+    },
+    {
+      "id": "page_036_line_031",
+      "label": "Theorem 17",
+      "kind": "theorem",
+      "pdf_page": 36,
+      "transcription_line": 1638,
+      "heading": "Theorem 17.If a generatorQ lies in both a spacetime subalgebras and a gauge subalgebra989",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1638,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "irreducibility_maxwell",
+        "shared_generator_irreducibility",
+        "shared_generator_noncentral"
+      ]
+    },
+    {
+      "id": "page_037_line_004",
+      "label": "Theorem 18",
+      "kind": "theorem",
+      "pdf_page": 37,
+      "transcription_line": 1654,
+      "heading": "Theorem 18. In the Hopf fibration each fiber carries intrinsic internal twist.999",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1654,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "intrinsic_fiber_twist"
+      ]
+    },
+    {
+      "id": "page_038_line_038",
+      "label": "Theorem 19",
+      "kind": "theorem",
+      "pdf_page": 38,
+      "transcription_line": 1715,
+      "heading": "Theorem 19 (Intrinsic Non-Factorability). Principal Gtotal-bundles over B ≃ CP∞ are1036",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1713,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "lifting_obstruction_value"
+      ]
+    },
+    {
+      "id": "page_039_line_011",
+      "label": "Theorem 20",
+      "kind": "theorem",
+      "pdf_page": 39,
+      "transcription_line": 1736,
+      "heading": "Theorem 20(Canonical Unification). Let (P → B, G) be a principal bundle with compact1050",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1734,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "canonical_unification_completeness",
+        "canonical_unification_gauge_gravity"
+      ]
+    },
+    {
+      "id": "page_041_line_021",
+      "label": "Theorem 21",
+      "kind": "theorem",
+      "pdf_page": 41,
+      "transcription_line": 1818,
+      "heading": "Theorem 21(Universality of the Hopf hierarchy for compact gauge fields). Let (P, A) be1109",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1816,
+      "transcription_column": 1
+    },
+    {
+      "id": "page_042_line_021",
+      "label": "Corollary 6",
+      "kind": "corollary",
+      "pdf_page": 42,
+      "transcription_line": 1847,
+      "heading": "Corollary 6. The complex Hopf hierarchyS1 → S2n+1 → CPn is the unique universal1130",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1845,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "all_compact_gauge_unique_hopf"
+      ]
+    },
+    {
+      "id": "page_042_line_035",
+      "label": "Definition 6",
+      "kind": "definition",
+      "pdf_page": 42,
+      "transcription_line": 1861,
+      "heading": "Definition 6(The complex Hopf fibration). Let Cn+1 carry the standard Hermitian inner1144",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1859,
+      "transcription_column": 1
+    },
+    {
+      "id": "page_042_line_039",
+      "label": "Proposition 1",
+      "kind": "proposition",
+      "pdf_page": 42,
+      "transcription_line": 1865,
+      "heading": "Proposition 1 (πn is a principal U (1)-bundle). The action is free and smooth,πn is a1147",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1863,
+      "transcription_column": 1
+    },
+    {
+      "id": "page_043_line_009",
+      "label": "Lemma 1",
+      "kind": "lemma",
+      "pdf_page": 43,
+      "transcription_line": 1879,
+      "heading": "Lemma 1 (Pairing). Pairing consecutive real coordinates,za = x2a + i x2a+1, identifies1156",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1877,
+      "transcription_column": 1
+    },
+    {
+      "id": "page_043_line_011",
+      "label": "Theorem 22",
+      "kind": "theorem",
+      "pdf_page": 43,
+      "transcription_line": 1881,
+      "heading": "Theorem 22(The unit quaternions are the level-1 complex Hopf fibration). The quater-1158",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1879,
+      "transcription_column": 1
+    },
+    {
+      "id": "page_043_line_020",
+      "label": "Theorem 23",
+      "kind": "theorem",
+      "pdf_page": 43,
+      "transcription_line": 1890,
+      "heading": "Theorem 23(The unit octonions are the level-3 complex Hopf fibration). The octonions1164",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1888,
+      "transcription_column": 1
+    },
+    {
+      "id": "page_043_line_028",
+      "label": "Theorem 24",
+      "kind": "theorem",
+      "pdf_page": 43,
+      "transcription_line": 1898,
+      "heading": "Theorem 24 (Equivariant nesting). The inclusion H = C2 = {(z0, z1, 0, 0)} ⊂C4 = O1171",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 1896,
+      "transcription_column": 1,
+      "atomic_assessments": [
+        "equivariant_nesting"
+      ]
+    },
+    {
+      "id": "page_049_line_018",
+      "label": "Definition 7",
+      "kind": "definition",
+      "pdf_page": 49,
+      "transcription_line": 2142,
+      "heading": "Definition 7 (Field bundle: the vertical structure). Let π : P → M be a principal G-1285",
+      "heading_verified": false,
+      "verdict": "unassessed",
+      "dependencies_reviewed": false,
+      "transcription_lf_line": 2140,
+      "transcription_column": 1
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "Review section 17",
+      "previous": "eighteen table rows",
+      "replacement": "nineteen table rows",
+      "reason": "The nineteen distinct claim rows on p.45 include separate Maxwell and Yang–Mills rows."
+    }
+  ],
+  "limits": [
+    "Earlier 47 claim identities are preserved; their assessments are refined and source-linked, not silently discarded.",
+    "Visual and atomic mapping does not establish final semantic completeness."
+  ]
+}

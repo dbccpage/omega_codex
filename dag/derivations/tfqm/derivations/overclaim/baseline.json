@@ -1,0 +1,356 @@
+{
+ "schema": "overclaim_baseline.v1",
+ "authority_effect": "None",
+ "note": "HIGH findings present when the baseline was written. --strict fails only on a HIGH finding whose key is not listed here. Removing an entry is always safe; adding one needs a reason in the PR.",
+ "high": [
+  {
+   "key": "R1|IMPL-THYMUS-SCREENING-SOUNDNESS|atlas-only",
+   "rule": "R1",
+   "subject": "IMPL-THYMUS-SCREENING-SOUNDNESS"
+  },
+  {
+   "key": "R1|PG-GEN-IRREFLEXIVE-DISTINCT|atlas-only",
+   "rule": "R1",
+   "subject": "PG-GEN-IRREFLEXIVE-DISTINCT"
+  },
+  {
+   "key": "R1|PG-GEN-NO-RETURN|atlas-only",
+   "rule": "R1",
+   "subject": "PG-GEN-NO-RETURN"
+  },
+  {
+   "key": "R1|PG-GEN-ONGOING-FEWEST-CHANGES|atlas-only",
+   "rule": "R1",
+   "subject": "PG-GEN-ONGOING-FEWEST-CHANGES"
+  },
+  {
+   "key": "R1|PG-GEN-ONGOING-OBSTRUCTION|atlas-only",
+   "rule": "R1",
+   "subject": "PG-GEN-ONGOING-OBSTRUCTION"
+  },
+  {
+   "key": "R1|PG-GEN-SUPPLY-ERASURE|atlas-only",
+   "rule": "R1",
+   "subject": "PG-GEN-SUPPLY-ERASURE"
+  },
+  {
+   "key": "R1|PG-GEN-SUPPLY-NO-OP|atlas-only",
+   "rule": "R1",
+   "subject": "PG-GEN-SUPPLY-NO-OP"
+  },
+  {
+   "key": "R1|PG-PREGEN-CONSTRUCTIVE-SUMMARY|atlas-only",
+   "rule": "R1",
+   "subject": "PG-PREGEN-CONSTRUCTIVE-SUMMARY"
+  },
+  {
+   "key": "R1|PG-SN-OFF-IMAGE-REFUSAL|atlas-only",
+   "rule": "R1",
+   "subject": "PG-SN-OFF-IMAGE-REFUSAL"
+  },
+  {
+   "key": "R1|PGW-C2-RUN-FORWARD-EVERY-HISTORY|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-C2-RUN-FORWARD-EVERY-HISTORY"
+  },
+  {
+   "key": "R1|PGW-CANONICAL-KEY-CLASSIFICATION|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-CANONICAL-KEY-CLASSIFICATION"
+  },
+  {
+   "key": "R1|PGW-CHALLENGE0-INERTIA-SECOND-TOKEN|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-CHALLENGE0-INERTIA-SECOND-TOKEN"
+  },
+  {
+   "key": "R1|PGW-CHALLENGE2-ADMITTED-BUT-COLLAPSED|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-CHALLENGE2-ADMITTED-BUT-COLLAPSED"
+  },
+  {
+   "key": "R1|PGW-CHALLENGE3-CURRENT-REGIME-FAILS|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-CHALLENGE3-CURRENT-REGIME-FAILS"
+  },
+  {
+   "key": "R1|PGW-COLLAPSE-WITHOUT-INSTANCES|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-COLLAPSE-WITHOUT-INSTANCES"
+  },
+  {
+   "key": "R1|PGW-COLLECTION-EXTENSIONALITY|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-COLLECTION-EXTENSIONALITY"
+  },
+  {
+   "key": "R1|PGW-CONTEXT-COUNT-FORMULA|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-CONTEXT-COUNT-FORMULA"
+  },
+  {
+   "key": "R1|PGW-COUNT-INVARIANCE-TRANSPORT|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-COUNT-INVARIANCE-TRANSPORT"
+  },
+  {
+   "key": "R1|PGW-D2-INITIAL-POINTED|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-D2-INITIAL-POINTED"
+  },
+  {
+   "key": "R1|PGW-ENDOGENOUS-DEMANDS-EXOGENOUS-PAYMENTS|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-ENDOGENOUS-DEMANDS-EXOGENOUS-PAYMENTS"
+  },
+  {
+   "key": "R1|PGW-FAITHFUL-DESCENT-ROUND-TRIP|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-FAITHFUL-DESCENT-ROUND-TRIP"
+  },
+  {
+   "key": "R1|PGW-FORCED-SEPARATION-LIFT-NOT-UNIQUE|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-FORCED-SEPARATION-LIFT-NOT-UNIQUE"
+  },
+  {
+   "key": "R1|PGW-GO-CONTRACTION-STEP2-STEP3|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-CONTRACTION-STEP2-STEP3"
+  },
+  {
+   "key": "R1|PGW-GO-H1-CANCELLATION-EXCESS|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-H1-CANCELLATION-EXCESS"
+  },
+  {
+   "key": "R1|PGW-GO-H2-STATE-RAISING-GAUGE|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-H2-STATE-RAISING-GAUGE"
+  },
+  {
+   "key": "R1|PGW-GO-H3-TWIN-FILLS-HOLONOMY|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-H3-TWIN-FILLS-HOLONOMY"
+  },
+  {
+   "key": "R1|PGW-GO-LEFTOVER-UNBOUNDEDNESS|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-LEFTOVER-UNBOUNDEDNESS"
+  },
+  {
+   "key": "R1|PGW-GO-MULTIPLICITY-MONOTONE|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-MULTIPLICITY-MONOTONE"
+  },
+  {
+   "key": "R1|PGW-GO-REACH-CEILING|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-REACH-CEILING"
+  },
+  {
+   "key": "R1|PGW-GO-TWO-RELATIONS-SWAP|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-GO-TWO-RELATIONS-SWAP"
+  },
+  {
+   "key": "R1|PGW-INCIDENCE-CONSTRUCTION-BETTI|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-INCIDENCE-CONSTRUCTION-BETTI"
+  },
+  {
+   "key": "R1|PGW-MSSN-CIRCULATION-OBSTRUCTION|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-MSSN-CIRCULATION-OBSTRUCTION"
+  },
+  {
+   "key": "R1|PGW-MU1-ARITY-INDEXED-TIE-FAMILY|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-MU1-ARITY-INDEXED-TIE-FAMILY"
+  },
+  {
+   "key": "R1|PGW-MU1-MINIMUM-NOT-UNIQUE-L|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-MU1-MINIMUM-NOT-UNIQUE-L"
+  },
+  {
+   "key": "R1|PGW-ORBIT-BRANCHING-REPAIRS-LEAST-PAIR|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-ORBIT-BRANCHING-REPAIRS-LEAST-PAIR"
+  },
+  {
+   "key": "R1|PGW-PFP-CARRIER-ORIGIN-NILPOTENCY|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-PFP-CARRIER-ORIGIN-NILPOTENCY"
+  },
+  {
+   "key": "R1|PGW-POLICY-ENDPOINT-ALL-SEPARATED|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-POLICY-ENDPOINT-ALL-SEPARATED"
+  },
+  {
+   "key": "R1|PGW-PRUNING-LEMMAS-COST-TWO|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-PRUNING-LEMMAS-COST-TWO"
+  },
+  {
+   "key": "R1|PGW-QUOTIENT-RETENTION|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-QUOTIENT-RETENTION"
+  },
+  {
+   "key": "R1|PGW-REPLAY-NECESSITY|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-REPLAY-NECESSITY"
+  },
+  {
+   "key": "R1|PGW-RESPONSE-EXISTENCE-MARK-PROGRESS|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-RESPONSE-EXISTENCE-MARK-PROGRESS"
+  },
+  {
+   "key": "R1|PGW-SN-E12-CIRCULATION-FUNCTIONAL|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN-E12-CIRCULATION-FUNCTIONAL"
+  },
+  {
+   "key": "R1|PGW-SN-ENDPOINT-LEMMA|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN-ENDPOINT-LEMMA"
+  },
+  {
+   "key": "R1|PGW-SN-OFF-IMAGE-REFUSAL-PROPOSAL|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN-OFF-IMAGE-REFUSAL-PROPOSAL"
+  },
+  {
+   "key": "R1|PGW-SN-REPRESENTATION-QUOTIENT|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN-REPRESENTATION-QUOTIENT"
+  },
+  {
+   "key": "R1|PGW-SN0-GROUND-INERTIA|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN0-GROUND-INERTIA"
+  },
+  {
+   "key": "R1|PGW-SN1-SUPPLY-NOT-ADMISSION|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN1-SUPPLY-NOT-ADMISSION"
+  },
+  {
+   "key": "R1|PGW-SN2-OPAQUE-COLLAPSE|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN2-OPAQUE-COLLAPSE"
+  },
+  {
+   "key": "R1|PGW-SN3-COST-TWO-UNARY-MARK|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-SN3-COST-TWO-UNARY-MARK"
+  },
+  {
+   "key": "R1|PGW-STAGE-CHANGE-CONTRACT-PROPOSAL-RECORD|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-STAGE-CHANGE-CONTRACT-PROPOSAL-RECORD"
+  },
+  {
+   "key": "R1|PGW-WDP-EXACT-SEQUENCE-H1-Q1|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-WDP-EXACT-SEQUENCE-H1-Q1"
+  },
+  {
+   "key": "R1|PGW-WDP-FILLED-TRIANGLE|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-WDP-FILLED-TRIANGLE"
+  },
+  {
+   "key": "R1|PGW-WDP-POINTED-APARTNESS|atlas-only",
+   "rule": "R1",
+   "subject": "PGW-WDP-POINTED-APARTNESS"
+  },
+  {
+   "key": "R9|OPS-ARC-COVER-NGE-WITNESS|(new node)->COMPUTATIONALLY_CHECKED",
+   "rule": "R9",
+   "subject": "OPS-ARC-COVER-NGE-WITNESS",
+   "reason": "New node whose status is COMPUTATIONALLY_CHECKED by one shared exact script (dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py, run by dag/derivations/implementation/tests/test_foc035_observer_presheaf.py) or by the imported Python gate test; the rule asks for a per-node checks/independent/<id>.py. Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-CECH-COBOUNDARY|(new node)->PROVED_PROSE",
+   "rule": "R9",
+   "subject": "OPS-CECH-COBOUNDARY",
+   "reason": "New node whose status is PROVED_PROSE: the source note proves the statement in prose, so no Lean reference or replay receipt exists to add (FOC-035, sources/atlas). Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-MAXIMAL-COVER-DESCENT|(new node)->PROVED_PROSE",
+   "rule": "R9",
+   "subject": "OPS-MAXIMAL-COVER-DESCENT",
+   "reason": "New node whose status is PROVED_PROSE: the source note proves the statement in prose, so no Lean reference or replay receipt exists to add (FOC-035, sources/atlas). Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-NCF-LHV-EQUIVALENCE|(new node)->PROVED_PROSE",
+   "rule": "R9",
+   "subject": "OPS-NCF-LHV-EQUIVALENCE",
+   "reason": "New node whose status is PROVED_PROSE: the source note proves the statement in prose, so no Lean reference or replay receipt exists to add (FOC-035, sources/atlas). Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-NGE-NOT-CONTEXTUALITY|(new node)->PROVED_PROSE",
+   "rule": "R9",
+   "subject": "OPS-NGE-NOT-CONTEXTUALITY",
+   "reason": "New node whose status is PROVED_PROSE: the source note proves the statement in prose, so no Lean reference or replay receipt exists to add (FOC-035, sources/atlas). Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-NOISY-PR-NCF|(new node)->COMPUTATIONALLY_CHECKED",
+   "rule": "R9",
+   "subject": "OPS-NOISY-PR-NCF",
+   "reason": "New node whose status is COMPUTATIONALLY_CHECKED by one shared exact script (dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py, run by dag/derivations/implementation/tests/test_foc035_observer_presheaf.py) or by the imported Python gate test; the rule asks for a per-node checks/independent/<id>.py. Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-PARITY-CYCLE-DESCENT-NCF|(new node)->COMPUTATIONALLY_CHECKED",
+   "rule": "R9",
+   "subject": "OPS-PARITY-CYCLE-DESCENT-NCF",
+   "reason": "New node whose status is COMPUTATIONALLY_CHECKED by one shared exact script (dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py, run by dag/derivations/implementation/tests/test_foc035_observer_presheaf.py) or by the imported Python gate test; the rule asks for a per-node checks/independent/<id>.py. Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-SELF-CERTIFICATION-PACKET|(new node)->COMPUTATIONALLY_CHECKED",
+   "rule": "R9",
+   "subject": "OPS-SELF-CERTIFICATION-PACKET",
+   "reason": "New node whose status is COMPUTATIONALLY_CHECKED by one shared exact script (dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py, run by dag/derivations/implementation/tests/test_foc035_observer_presheaf.py) or by the imported Python gate test; the rule asks for a per-node checks/independent/<id>.py. Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-STRONG-CONTEXTUALITY-NCF-ZERO|(new node)->PROVED_PROSE",
+   "rule": "R9",
+   "subject": "OPS-STRONG-CONTEXTUALITY-NCF-ZERO",
+   "reason": "New node whose status is PROVED_PROSE: the source note proves the statement in prose, so no Lean reference or replay receipt exists to add (FOC-035, sources/atlas). Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-TEST-482-REPAIR|(new node)->COMPUTATIONALLY_CHECKED",
+   "rule": "R9",
+   "subject": "OPS-TEST-482-REPAIR",
+   "reason": "New node whose status is COMPUTATIONALLY_CHECKED by one shared exact script (dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py, run by dag/derivations/implementation/tests/test_foc035_observer_presheaf.py) or by the imported Python gate test; the rule asks for a per-node checks/independent/<id>.py. Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-THREE-ROLE-GATE|(new node)->COMPUTATIONALLY_CHECKED",
+   "rule": "R9",
+   "subject": "OPS-THREE-ROLE-GATE",
+   "reason": "New node whose status is COMPUTATIONALLY_CHECKED by one shared exact script (dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py, run by dag/derivations/implementation/tests/test_foc035_observer_presheaf.py) or by the imported Python gate test; the rule asks for a per-node checks/independent/<id>.py. Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-UNDERDETERMINATION|(new node)->PROVED_PROSE",
+   "rule": "R9",
+   "subject": "OPS-UNDERDETERMINATION",
+   "reason": "New node whose status is PROVED_PROSE: the source note proves the statement in prose, so no Lean reference or replay receipt exists to add (FOC-035, sources/atlas). Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-VOROBEV-PATH-INSTANCE|(new node)->COMPUTATIONALLY_CHECKED",
+   "rule": "R9",
+   "subject": "OPS-VOROBEV-PATH-INSTANCE",
+   "reason": "New node whose status is COMPUTATIONALLY_CHECKED by one shared exact script (dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py, run by dag/derivations/implementation/tests/test_foc035_observer_presheaf.py) or by the imported Python gate test; the rule asks for a per-node checks/independent/<id>.py. Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  },
+  {
+   "key": "R9|OPS-ZERO-COCYCLE-BLIND|(new node)->PROVED_PROSE",
+   "rule": "R9",
+   "subject": "OPS-ZERO-COCYCLE-BLIND",
+   "reason": "New node whose status is PROVED_PROSE: the source note proves the statement in prose, so no Lean reference or replay receipt exists to add (FOC-035, sources/atlas). Reviewed in dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md."
+  }
+ ]
+}

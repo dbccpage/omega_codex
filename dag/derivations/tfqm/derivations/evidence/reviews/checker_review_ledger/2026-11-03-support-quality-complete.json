@@ -1,0 +1,307 @@
+{
+  "AuthorityEffect": "None",
+  "timestamp": "2026-11-03T05:35:15.083415+00:00",
+  "python": "3.14.7 (main, Aug  7 2026, 02:26:22) [MSC v.1944 64 bit (AMD64)]",
+  "tools": {
+    "mypy": "1.18.2",
+    "hypothesis": "6.170.8",
+    "radon": "6.0.1",
+    "cognitive-complexity": "1.3.0",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "dag/derivations/implementation/checker_support/boundary.py": "80bc02d14a92fded8dffdecee50e5cafb8eebe5ac34b11c56197950f8442c708",
+    "dag/derivations/implementation/checker_support/cases.py": "0b49d210e9c6a80c4ec3f513a4ec75c5f9df47e407c4e7e150b228b243a3210b",
+    "dag/derivations/implementation/checker_support/domains.py": "eda1a8c3119462269574e2045d1af908061db2df23a9d1dc9e8f25aa17b33c73",
+    "dag/derivations/implementation/checker_support/gaussian_matrix2.py": "df37dd6ab6204096f9bd154340591fc859ded52a5566ad228ec71063e12f5693",
+    "dag/derivations/implementation/checker_support/gaussian_rational.py": "82d19219de482a89cf5ad17b5b5d3a13dde8589705c4e8beacd6eaa083d40b76",
+    "dag/derivations/implementation/checker_support/happy_boundary.py": "5b5d7a13c37cdadc7272e2255c71355b0d58a69b8c94fc7fa8079746b3c7190b",
+    "dag/derivations/implementation/checker_support/mutation_case.py": "b9e2e9e560a42cad70c9d61611d17279e5ceac7bd08d529c79f4363324d59d3a",
+    "dag/derivations/implementation/checker_support/outcome.py": "b9aec1bf9505b6deb48be3bde206c8466b129dc939abe7f430830e43126bc42d",
+    "dag/derivations/implementation/checker_support/wilson_operator.py": "6f0778a64a1fbb68e179005643278b3322d313de98c26659d180cba1fa340015",
+    "dag/derivations/implementation/checker_tests/test_checker_support.py": "cc586df1f71db0c1bd41256d7dff20329bf511ced831e6dcf6c9adbafb0648ee",
+    "dag/derivations/implementation/checker_tests/run_support_mutations.py": "07492acec164220928211177329693c321aa3f3ed2903b1100bd8df3476a90bb",
+    "dag/derivations/implementation/checker_tests/test_mutation_campaign.py": "12f9d3ec343ae5dc56dc8f3000d5baba3972f053f4342fdcd381e8193f96cb4c"
+  },
+  "structure": {
+    "dag/derivations/implementation/checker_support/boundary.py": {
+      "max_ccn": 7,
+      "max_cognitive": 6,
+      "max_control_nesting": 1,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/cases.py": {
+      "max_ccn": 9,
+      "max_cognitive": 8,
+      "max_control_nesting": 1,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/domains.py": {
+      "max_ccn": 7,
+      "max_cognitive": 6,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/gaussian_matrix2.py": {
+      "max_ccn": 3,
+      "max_cognitive": 1,
+      "max_control_nesting": 1,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/gaussian_rational.py": {
+      "max_ccn": 2,
+      "max_cognitive": 1,
+      "max_control_nesting": 1,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/happy_boundary.py": {
+      "max_ccn": 8,
+      "max_cognitive": 15,
+      "max_control_nesting": 4,
+      "class_count": 0,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/mutation_case.py": {
+      "max_ccn": 15,
+      "max_cognitive": 14,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/outcome.py": {
+      "max_ccn": 9,
+      "max_cognitive": 8,
+      "max_control_nesting": 1,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/wilson_operator.py": {
+      "max_ccn": 10,
+      "max_cognitive": 15,
+      "max_control_nesting": 3,
+      "class_count": 0,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/test_checker_support.py": {
+      "max_ccn": 10,
+      "max_cognitive": 12,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/run_support_mutations.py": {
+      "max_ccn": 11,
+      "max_cognitive": 5,
+      "max_control_nesting": 3,
+      "class_count": 0,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/test_mutation_campaign.py": {
+      "max_ccn": 3,
+      "max_cognitive": 2,
+      "max_control_nesting": 4,
+      "class_count": 1,
+      "production_assert_count": 0
+    }
+  },
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/implementation/checker_support",
+        "dag/derivations/implementation/checker_tests/test_checker_support.py",
+        "dag/derivations/implementation/checker_tests/run_support_mutations.py",
+        "dag/derivations/implementation/checker_tests/test_mutation_campaign.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 12 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_checker_support.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_boundary_errors_cancellation_and_required_boolean (__main__.CheckerSupportTests.test_boundary_errors_cancellation_and_required_boolean) ... ok\ntest_cases_transactional_admission_and_iteration (__main__.CheckerSupportTests.test_cases_transactional_admission_and_iteration) ... ok\ntest_cli_exit_domain_and_failure_wire_format (__main__.CheckerSupportTests.test_cli_exit_domain_and_failure_wire_format) ... ok\ntest_collection_admission_and_snapshot_ownership (__main__.CheckerSupportTests.test_collection_admission_and_snapshot_ownership) ... ok\ntest_counter_is_invocation_owned_and_counts_failed_obligations (__main__.CheckerSupportTests.test_counter_is_invocation_owned_and_counts_failed_obligations) ... ok\ntest_failure_value_and_exception_bridge (__main__.CheckerSupportTests.test_failure_value_and_exception_bridge) ... ok\ntest_gaussian_field_against_symbolic_complex_arithmetic (__main__.CheckerSupportTests.test_gaussian_field_against_symbolic_complex_arithmetic) ... ok\ntest_gaussian_invalid_components_operands_and_immutability (__main__.CheckerSupportTests.test_gaussian_invalid_components_operands_and_immutability) ... ok\ntest_gaussian_matrix_invariants (__main__.CheckerSupportTests.test_gaussian_matrix_invariants) ... ok\ntest_integer_boundaries (__main__.CheckerSupportTests.test_integer_boundaries) ... ok\ntest_matrix_word_and_permutation_domains (__main__.CheckerSupportTests.test_matrix_word_and_permutation_domains) ... ok\ntest_mutation_request_admission_and_exact_replacement (__main__.CheckerSupportTests.test_mutation_request_admission_and_exact_replacement) ... ok\ntest_outcome_construction_and_nullable_success (__main__.CheckerSupportTests.test_outcome_construction_and_nullable_success) ... ok\ntest_outcome_transitions_preserve_errors (__main__.CheckerSupportTests.test_outcome_transitions_preserve_errors) ... ok\ntest_railway_associativity (__main__.CheckerSupportTests.test_railway_associativity) ... ok\ntest_rank_against_explicit_vector_span (__main__.CheckerSupportTests.test_rank_against_explicit_vector_span) ... ok\ntest_rational_boundaries_and_resource_budget (__main__.CheckerSupportTests.test_rational_boundaries_and_resource_budget) ... ok\ntest_stabilizer_admission_and_cache_snapshot (__main__.CheckerSupportTests.test_stabilizer_admission_and_cache_snapshot) ... ok\ntest_stabilizer_entropy_for_product_and_bell_states (__main__.CheckerSupportTests.test_stabilizer_entropy_for_product_and_bell_states) ... ok\ntest_stabilizer_mincut_independent_assignments (__main__.CheckerSupportTests.test_stabilizer_mincut_independent_assignments) ... ok\ntest_wilson_determinant_independent_symbolic_elimination (__main__.CheckerSupportTests.test_wilson_determinant_independent_symbolic_elimination) ... ok\ntest_wilson_operator_independent_block_construction (__main__.CheckerSupportTests.test_wilson_operator_independent_block_construction) ... ok\ntest_wilson_shapes_and_chirality_boundaries (__main__.CheckerSupportTests.test_wilson_shapes_and_chirality_boundaries) ... ok\ntest_word_replacement_preserves_context (__main__.CheckerSupportTests.test_word_replacement_preserves_context) ... ok\ntest_word_replacement_refusals (__main__.CheckerSupportTests.test_word_replacement_refusals) ... ok\n\n----------------------------------------------------------------------\nRan 25 tests in 1.605s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_mutation_campaign.py"
+      ],
+      "returncode": 0,
+      "stdout": "1/1 counter-fault: killed\n",
+      "stderr": "test_accounting_mutants_are_detected (__main__.MutationCampaignTests.test_accounting_mutants_are_detected) ... ok\ntest_atomic_receipt_failure_retains_previous_bytes (__main__.MutationCampaignTests.test_atomic_receipt_failure_retains_previous_bytes) ... ok\ntest_baseline_timeout_and_cli_resource_translation (__main__.MutationCampaignTests.test_baseline_timeout_and_cli_resource_translation) ... ok\ntest_campaign_baseline_and_cancellation_preserve_accounting (__main__.MutationCampaignTests.test_campaign_baseline_and_cancellation_preserve_accounting) ... ok\ntest_denominator_retains_unrun_and_inconclusive (__main__.MutationCampaignTests.test_denominator_retains_unrun_and_inconclusive) ... ok\ntest_execution_restores_bytes_and_classifies_every_outcome (__main__.MutationCampaignTests.test_execution_restores_bytes_and_classifies_every_outcome) ... ok\ntest_manifest_schema_and_identity_refusal (__main__.MutationCampaignTests.test_manifest_schema_and_identity_refusal) ... ok\ntest_output_cannot_replace_input_and_unknown_source_refused (__main__.MutationCampaignTests.test_output_cannot_replace_input_and_unknown_source_refused) ... ok\ntest_status_attribution_excludes_harness_failures (__main__.MutationCampaignTests.test_status_attribution_excludes_harness_failures) ... ok\ntest_worker_has_a_timeout_and_isolated_interpreter (__main__.MutationCampaignTests.test_worker_has_a_timeout_and_isolated_interpreter) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.260s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 23.369s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_checker_support.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_boundary_errors_cancellation_and_required_boolean (__main__.CheckerSupportTests.test_boundary_errors_cancellation_and_required_boolean) ... ok\ntest_cases_transactional_admission_and_iteration (__main__.CheckerSupportTests.test_cases_transactional_admission_and_iteration) ... ok\ntest_cli_exit_domain_and_failure_wire_format (__main__.CheckerSupportTests.test_cli_exit_domain_and_failure_wire_format) ... ok\ntest_collection_admission_and_snapshot_ownership (__main__.CheckerSupportTests.test_collection_admission_and_snapshot_ownership) ... ok\ntest_counter_is_invocation_owned_and_counts_failed_obligations (__main__.CheckerSupportTests.test_counter_is_invocation_owned_and_counts_failed_obligations) ... ok\ntest_failure_value_and_exception_bridge (__main__.CheckerSupportTests.test_failure_value_and_exception_bridge) ... ok\ntest_gaussian_field_against_symbolic_complex_arithmetic (__main__.CheckerSupportTests.test_gaussian_field_against_symbolic_complex_arithmetic) ... ok\ntest_gaussian_invalid_components_operands_and_immutability (__main__.CheckerSupportTests.test_gaussian_invalid_components_operands_and_immutability) ... ok\ntest_gaussian_matrix_invariants (__main__.CheckerSupportTests.test_gaussian_matrix_invariants) ... ok\ntest_integer_boundaries (__main__.CheckerSupportTests.test_integer_boundaries) ... ok\ntest_matrix_word_and_permutation_domains (__main__.CheckerSupportTests.test_matrix_word_and_permutation_domains) ... ok\ntest_mutation_request_admission_and_exact_replacement (__main__.CheckerSupportTests.test_mutation_request_admission_and_exact_replacement) ... ok\ntest_outcome_construction_and_nullable_success (__main__.CheckerSupportTests.test_outcome_construction_and_nullable_success) ... ok\ntest_outcome_transitions_preserve_errors (__main__.CheckerSupportTests.test_outcome_transitions_preserve_errors) ... ok\ntest_railway_associativity (__main__.CheckerSupportTests.test_railway_associativity) ... ok\ntest_rank_against_explicit_vector_span (__main__.CheckerSupportTests.test_rank_against_explicit_vector_span) ... ok\ntest_rational_boundaries_and_resource_budget (__main__.CheckerSupportTests.test_rational_boundaries_and_resource_budget) ... ok\ntest_stabilizer_admission_and_cache_snapshot (__main__.CheckerSupportTests.test_stabilizer_admission_and_cache_snapshot) ... ok\ntest_stabilizer_entropy_for_product_and_bell_states (__main__.CheckerSupportTests.test_stabilizer_entropy_for_product_and_bell_states) ... ok\ntest_stabilizer_mincut_independent_assignments (__main__.CheckerSupportTests.test_stabilizer_mincut_independent_assignments) ... ok\ntest_wilson_determinant_independent_symbolic_elimination (__main__.CheckerSupportTests.test_wilson_determinant_independent_symbolic_elimination) ... ok\ntest_wilson_operator_independent_block_construction (__main__.CheckerSupportTests.test_wilson_operator_independent_block_construction) ... ok\ntest_wilson_shapes_and_chirality_boundaries (__main__.CheckerSupportTests.test_wilson_shapes_and_chirality_boundaries) ... ok\ntest_word_replacement_preserves_context (__main__.CheckerSupportTests.test_word_replacement_preserves_context) ... ok\ntest_word_replacement_refusals (__main__.CheckerSupportTests.test_word_replacement_refusals) ... ok\n\n----------------------------------------------------------------------\nRan 25 tests in 2.318s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_mutation_campaign.py"
+      ],
+      "returncode": 0,
+      "stdout": "1/1 counter-fault: killed\n",
+      "stderr": "test_accounting_mutants_are_detected (__main__.MutationCampaignTests.test_accounting_mutants_are_detected) ... ok\ntest_atomic_receipt_failure_retains_previous_bytes (__main__.MutationCampaignTests.test_atomic_receipt_failure_retains_previous_bytes) ... ok\ntest_baseline_timeout_and_cli_resource_translation (__main__.MutationCampaignTests.test_baseline_timeout_and_cli_resource_translation) ... ok\ntest_campaign_baseline_and_cancellation_preserve_accounting (__main__.MutationCampaignTests.test_campaign_baseline_and_cancellation_preserve_accounting) ... ok\ntest_denominator_retains_unrun_and_inconclusive (__main__.MutationCampaignTests.test_denominator_retains_unrun_and_inconclusive) ... ok\ntest_execution_restores_bytes_and_classifies_every_outcome (__main__.MutationCampaignTests.test_execution_restores_bytes_and_classifies_every_outcome) ... ok\ntest_manifest_schema_and_identity_refusal (__main__.MutationCampaignTests.test_manifest_schema_and_identity_refusal) ... ok\ntest_output_cannot_replace_input_and_unknown_source_refused (__main__.MutationCampaignTests.test_output_cannot_replace_input_and_unknown_source_refused) ... ok\ntest_status_attribution_excludes_harness_failures (__main__.MutationCampaignTests.test_status_attribution_excludes_harness_failures) ... ok\ntest_worker_has_a_timeout_and_isolated_interpreter (__main__.MutationCampaignTests.test_worker_has_a_timeout_and_isolated_interpreter) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.182s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 32.822s\n\nOK\n"
+    }
+  ],
+  "integration_input_sha256": {
+    "dag/derivations/implementation/mypy.ini": "5165f5293fae5f397d99c840184e5a118ce2a0559c178865285082fa91c05bb0",
+    "dag/derivations/implementation/checker_tests/requirements.txt": "d3e1ca5603559ea4d8a3c7bae2002e4c7232673dd81fad7281d3bd6f877946fa",
+    "dag/derivations/implementation/checker_tests/test_review_repairs.py": "4ee6fe26c56b18955571713cdf43a64e2ca2c93f0618e32afed1783701faf827",
+    ".github/workflows/reviewed-checkers.yml": "c16f338c7506fc9909290155615d08f350afa9fc8a884491d7cc22d43a954ce3",
+    "dag/derivations/32_ads_cft/checks/ads-cft-duality-import.py": "be565a5389729dec0d7c84370bb2433e998bec014754c92a5d0679d52977961f",
+    "dag/derivations/32_ads_cft/checks/ads-happy-toy-not-duality-gap.py": "665357ae57e36ee9d5d3ed3aeb888d48aac7ff1330ddbd72b2da5c26eba8e97b",
+    "dag/derivations/32_ads_cft/checks/ads-regge-area-rt-gap.py": "c6f633774744bbc577d58dea3276164ac3e62c4ee594b6bd95c8c05cb15cde78",
+    "dag/derivations/32_ads_cft/checks/ads-rt-formula-import.py": "ec322834cf16e527936b9bf3ca6ad4e7135809a3845787c09d8e309c86a0f224",
+    "dag/derivations/independent/checks/auth-dtm2-input-request-planned.py": "6f0caa2b67e7061d30e1589f907b09230a86ace97e717706465866a4d627266e",
+    "dag/derivations/29_computation/checks/auth-rice-theorem-import.py": "530a303ec5ed584274b3db519fe2ec50feda842175394ab55813fd2776dada19",
+    "dag/derivations/independent/checks/authf-carrier-admission-gate.py": "5a3606b384ad5197cfdbbb74eca2119074ae2d3cf4701bd1f6be436e557b5223",
+    "dag/derivations/17_finite_qcd/checks/check_tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.py": "67772155cc8e6ea4e0cc0f0c01042165190084b1214b183736d19d797067c843",
+    "dag/derivations/17_finite_qcd/checks/check_tfq_1052_fqcd_strong_coupling_area_law.py": "717559beb95ab183d83fd1a0775ddf0558cbcac652101346d5560a43b683dc86",
+    "dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py": "0846def364cc1a71ab10316d2059bfb501e370a69084537759e8f87888e54a45",
+    "checks/independent/comp-c2-step3-not-word-step.py": "80606470732178cedb6f79651d3b2d772563a315591fa94f5cc541e5220f1964",
+    "checks/independent/comp-c3-no-fixed-bound.py": "2fa93bec84efdec230b996a0cd383c7bb1abe9ea86392e5cb9247bf1666def81",
+    "checks/independent/comp-c6-tm0-output-form-open.py": "42dccce6097785afa0bbd8d82702bc7775b88ba1e1f39b8489751b21464c2422",
+    "checks/independent/comp-c7-encoded-instance-reduction.py": "05cf6566eca559564061cf73917106b2294bf4ac97aa0a4df36cd8e9c7cd71d3",
+    "checks/independent/comp-c7-fixed-target-open.py": "2a46154370f94c36dcc86d7ec24d90ff221c2490c7097612aebee8218163ad8b",
+    "checks/independent/comp-c8-minimality-fence.py": "b9b71c677820433fec06900415ac2cc678ccb4271c7c8fcf5eff24f4a41b9ce1",
+    "dag/derivations/31_causal_qft/checks/cqft-causal-factorization-import.py": "3215e24a50f528ec6298d68511a7f2a7ed8180a89c6ceac0ce64c816740c5da4",
+    "dag/derivations/31_causal_qft/checks/cqft-local-net-axioms-import.py": "a8956e4f8c2113a37d7500a5002402da46dd16f7cd395aa8007bad74d229996a",
+    "dag/derivations/31_causal_qft/checks/cqft-reeh-schlieder-theorem-import.py": "43bad87e03495e9010083f5ea47880d53cc5390281f3cd60ef9dc480061b6d6a",
+    "dag/derivations/30_constructor_theory/checks/ct-information-media-interoperability.py": "6db5849f2df65e0cec2c4aa3adbc5a8018c28d842d49931601fb3d3aa2137e70",
+    "dag/derivations/30_constructor_theory/checks/ct-local-mediator-entanglement-import.py": "3c04275f2b50ebdcbf18ea5708cab3b96f3c44cd23bf10190df8b107e2fb3f09",
+    "dag/derivations/24_dressing_field/checks/dfm-bphz-continuum-fence.py": "7f740de09a98c5baa35dbc226741b6a6e84b8d323f5ecb5c4a1adb9e05dff1a5",
+    "dag/derivations/24_dressing_field/checks/dfm-ckm-physics-fence.py": "911ac822e2d935b78a8edb19a8e35965926660a6e3f5520530bc0f2fa1bfa9d5",
+    "dag/derivations/24_dressing_field/checks/dfm-continuum-interface.py": "998ca54c3b9a15ff79b1fa72254211a2ec7a09e0cd7eb84b828a43fca9808d4d",
+    "dag/derivations/24_dressing_field/checks/dfm-continuum-refinement-limit.py": "57151e569a5622447d8a899c785bf7e744c46f6991ab9873a1d1b73a46d51d50"
+  },
+  "test_only_amendment": {
+    "path": "dag/derivations/implementation/checker_tests/test_checker_support.py",
+    "previous_sha256": "78e34cbc0459ec2507391817491bef2ac7bb1d67bf6f13d97bc823c5f099ba9d",
+    "current_sha256": "cc586df1f71db0c1bd41256d7dff20329bf511ced831e6dcf6c9adbafb0648ee",
+    "added_lines": [
+      "        self.assertEqual(cases.checks, 2)\n",
+      "        self.assertEqual(cases.checks, 3)\n",
+      "        self.refused(cases.require, False, \"counted failure\", kind=\"check\")\n",
+      "        self.assertEqual(cases.checks, 4)\n",
+      "        self.assertEqual(len(cases), 3)\n"
+    ],
+    "explanation": "Only additional named-case/count composition assertions were added after the full suites and mutation snapshot. Removing the listed lines exactly reconstructs that recorded test source. All production and integration sources are unchanged.",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+          "-I",
+          "-B",
+          "-m",
+          "mypy",
+          "--config-file",
+          "dag/derivations/implementation/mypy.ini",
+          "dag/derivations/implementation/checker_support",
+          "dag/derivations/implementation/checker_tests/test_checker_support.py",
+          "dag/derivations/implementation/checker_tests/run_support_mutations.py",
+          "dag/derivations/implementation/checker_tests/test_mutation_campaign.py"
+        ],
+        "returncode": 0,
+        "stdout": "Success: no issues found in 12 source files\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+          "-I",
+          "-B",
+          "-X",
+          "utf8",
+          "checks\\tests\\test_checker_support.py",
+          "CheckerSupportTests.test_cases_transactional_admission_and_iteration"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "test_cases_transactional_admission_and_iteration (__main__.CheckerSupportTests.test_cases_transactional_admission_and_iteration) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      },
+      {
+        "argv": [
+          "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+          "-I",
+          "-B",
+          "-O",
+          "-X",
+          "utf8",
+          "checks\\tests\\test_checker_support.py",
+          "CheckerSupportTests.test_cases_transactional_admission_and_iteration"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "test_cases_transactional_admission_and_iteration (__main__.CheckerSupportTests.test_cases_transactional_admission_and_iteration) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+      }
+    ]
+  }
+}

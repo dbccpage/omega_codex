@@ -1,0 +1,12 @@
+{"check": "point_source_1d", "hj": true, "continuity": true, "schrodinger": true, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "Zero"}, "passed": true}
+{"check": "point_hole_3d", "hj": true, "continuity": true, "schrodinger": true, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "Zero"}, "passed": true}
+{"check": "constant_amplitude_1d", "hj": true, "continuity": true, "schrodinger": true, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "Zero"}, "passed": true}
+{"check": "oscillator_point_source_1d", "hj": true, "continuity": true, "schrodinger": true, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "Zero"}, "passed": true}
+{"check": "gaussian_ensemble_at_rest", "hj": true, "continuity": true, "schrodinger": false, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "NotReducedToZero"}, "passed": true}
+{"check": "gaussian_ensemble_fixed_momentum", "hj": true, "continuity": true, "schrodinger": false, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "NotReducedToZero"}, "passed": true}
+{"check": "stationary_outgoing_radial_2d", "hj": true, "continuity": true, "schrodinger": false, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "NotReducedToZero"}, "passed": true}
+{"check": "free_kernel_2d", "hj": true, "continuity": true, "schrodinger": true, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "Zero"}, "passed": true}
+{"check": "cubic_potential_exact_branch_2d", "hj": true, "continuity": true, "schrodinger": true, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "Zero"}, "passed": true}
+{"check": "constant_start_classical_evolution", "hj": true, "continuity": true, "schrodinger": false, "kinds": {"hj": "Zero", "continuity": "Zero", "schrodinger": "NotReducedToZero"}, "passed": true}
+{"check": "constant_start_residual_closed_form", "hj": true, "continuity": true, "closed_form_identity": true, "kinds": {"hj": "Zero", "continuity": "Zero", "closed_form_identity": "Zero"}, "passed": true, "value": "18/125"}
+{"check": "branch_residuals_cancel", "hj": true, "continuity": true, "branch_sum_and_s4_zero": true, "kinds": {"hj": "Zero", "continuity": "Zero", "branch_sum_and_s4": "Zero"}, "passed": true}

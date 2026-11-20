@@ -1,0 +1,79 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "85cc76d0df01bcd7433a626ba75c38ccc19dd2d7",
+  "result": "Lean module PregenesisWdpBridgeObligations compiles under Lean 4.35.0 with pinned Mathlib v4.35.0, built through lake from the PregenesisWdpBridgeObligations library registered in lean4/lakefile.lean. The module imports no Mathlib. Every printed axiom list is a subset of propext, Classical.choice and Quot.sound. There is no sorry, admit, axiom, native_decide, or unsafe. The node stays OPEN.",
+  "proof_boundary": "Narrowed finite case only. Symmetrised adjacency is false exactly when both directed adjacencies are false. On two vertices it is not a directed-step certificate (edge01 versus edge10). The identity on adjacency is a directed-step certificate for every finite window. No positive integers p, q satisfy p * p = 2 * q * q. Register rows O01-O05 are not discharged, and no source admission system is given a preservation map.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "ce088027f69da6ea65b4a96e8ef0bf0140d84c4bd226329303b7a4376fd21125",
+    "library": "PregenesisWdpBridgeObligations (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PregenesisWdpBridgeObligations",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "PregenesisWdpBridgeObligations",
+        "dag_node": "PG-WDP-GENESIS-BRIDGE-OBLIGATIONS",
+        "source": "lean4/PregenesisWdpBridgeObligations.lean",
+        "sha256": "7bbdcefde37106ab5e3dbbb17f86d94adc167d5036c41a44fe684a6a8d161729",
+        "sha256_after_build": "7bbdcefde37106ab5e3dbbb17f86d94adc167d5036c41a44fe684a6a8d161729",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "PregenesisWdpBridgeObligations.pairDefect_false_iff",
+          "PregenesisWdpBridgeObligations.idAdj_is_certificate",
+          "PregenesisWdpBridgeObligations.some_certificate_exists",
+          "PregenesisWdpBridgeObligations.witness_orientation_swap",
+          "PregenesisWdpBridgeObligations.pairDefect_not_directed_step_certificate",
+          "PregenesisWdpBridgeObligations.no_sq_eq_two_sq",
+          "PregenesisWdpBridgeObligations.one_sq_ne_two",
+          "PregenesisWdpBridgeObligations.one_sq_values",
+          "PregenesisWdpBridgeObligations.no_sq_at_one"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "PregenesisWdpBridgeObligations.pairDefect_false_iff": [
+            "propext"
+          ],
+          "PregenesisWdpBridgeObligations.idAdj_is_certificate": [],
+          "PregenesisWdpBridgeObligations.some_certificate_exists": [],
+          "PregenesisWdpBridgeObligations.witness_orientation_swap": [
+            "propext"
+          ],
+          "PregenesisWdpBridgeObligations.pairDefect_not_directed_step_certificate": [
+            "propext"
+          ],
+          "PregenesisWdpBridgeObligations.no_sq_eq_two_sq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "PregenesisWdpBridgeObligations.one_sq_ne_two": [],
+          "PregenesisWdpBridgeObligations.one_sq_values": [],
+          "PregenesisWdpBridgeObligations.no_sq_at_one": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

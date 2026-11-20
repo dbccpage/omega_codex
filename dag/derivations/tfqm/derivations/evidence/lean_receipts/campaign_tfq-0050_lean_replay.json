@@ -1,0 +1,61 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0050",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "RibbonCategoryCatalog",
+        "dag_node": "TFQ-0050",
+        "source": "lean4/RibbonCategoryCatalog.lean",
+        "sha256": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50",
+        "sha256_after_build": "8414f92c2d445018f7d48673041a0cc2fc029be29f2684180e9cf7d075e85c50",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "RibbonCategoryCatalog.catalog_ribbon_ranks_and_total_squared_dimensions",
+          "RibbonCategoryCatalog.toric_code_vs_three_fermion_topological_spin_twists",
+          "RibbonCategoryCatalog.catalog_cyclotomic_field_admission_and_refusal",
+          "RibbonCategoryCatalog.su3_level1_pointed_z3_fusion_vs_higher_level_nonpointed",
+          "RibbonCategoryCatalog.quantum_double_z3_rank9_not_su3_level_k_fence",
+          "RibbonCategoryCatalog.catalog_self_dual_models_not_su3_conjugate_pair_fence",
+          "RibbonCategoryCatalog.su3_level2_fundamental_quantum_dimension_golden_ratio",
+          "RibbonCategoryCatalog.absence_of_su3_level_rs_is_open_obligation_not_impossibility_theorem_fence",
+          "RibbonCategoryCatalog.catalog_ribbon_categories_do_not_assert_material_host_or_qcd_confinement_fence",
+          "RibbonCategoryCatalog.tfq0050_catalog_and_su3_level_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "RibbonCategoryCatalog.catalog_ribbon_ranks_and_total_squared_dimensions": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "RibbonCategoryCatalog.toric_code_vs_three_fermion_topological_spin_twists": [],
+          "RibbonCategoryCatalog.catalog_cyclotomic_field_admission_and_refusal": [],
+          "RibbonCategoryCatalog.su3_level1_pointed_z3_fusion_vs_higher_level_nonpointed": [],
+          "RibbonCategoryCatalog.quantum_double_z3_rank9_not_su3_level_k_fence": [],
+          "RibbonCategoryCatalog.catalog_self_dual_models_not_su3_conjugate_pair_fence": [],
+          "RibbonCategoryCatalog.su3_level2_fundamental_quantum_dimension_golden_ratio": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "RibbonCategoryCatalog.absence_of_su3_level_rs_is_open_obligation_not_impossibility_theorem_fence": [],
+          "RibbonCategoryCatalog.catalog_ribbon_categories_do_not_assert_material_host_or_qcd_confinement_fence": [],
+          "RibbonCategoryCatalog.tfq0050_catalog_and_su3_level_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

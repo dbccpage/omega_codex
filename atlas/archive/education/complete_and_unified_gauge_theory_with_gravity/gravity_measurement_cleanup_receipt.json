@@ -1,0 +1,51 @@
+{
+  "schema": "owned_temporary_cleanup.v1",
+  "recorded_at": "2026-11-13T14:53:13.4598138+00:00",
+  "scope": "Seven temporary page renders and one detail render removed after saving the continuation review, formula corrections and successful kernel/check receipts. No worktree or branch was created.",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\metric-detail.png",
+      "bytes": 103029,
+      "sha256": "dee6917e443329d7a9f37b377e3f952d454a6e66c04312f6b9b7de9bf4d560f0"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\page-159.png",
+      "bytes": 459791,
+      "sha256": "5dc01282bf997a4523e4054dbb7a111f3e83b07a7dfa0557442d0e7c165e2f84"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\page-160.png",
+      "bytes": 323295,
+      "sha256": "cd91e8222d5345f99171cd21f4de3928c5858cc3726465551175f518448e0426"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\page-161.png",
+      "bytes": 440430,
+      "sha256": "f68e3870e84aa999ce249b9110f0980d6ebf21d341fc0f26730d0f6368a532ab"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\page-162.png",
+      "bytes": 365187,
+      "sha256": "bcfedc3971a129700c622fc31877297104b53da7475a104c598e0c01bcefa0bc"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\page-163.png",
+      "bytes": 436393,
+      "sha256": "a8af0c584a100e142e5a7a049ad43476d58167e92c5f2e380bd089f714cf3275"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\page-164.png",
+      "bytes": 446042,
+      "sha256": "f984a61e0bb94d1e43bd09ef535cb95ab6d0133242e36b718c63459be24d8f99"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_gravity_measurement_audit\\page-165.png",
+      "bytes": 383712,
+      "sha256": "ade136eb6b6b8b97f5bba90d8e14690b09428847cadf6c85e781301be3acc7b7"
+    }
+  ],
+  "removed_bytes": 2957879.0,
+  "render_directory_absent": true,
+  "deliverables_preserved": true,
+  "goal_complete": false
+}

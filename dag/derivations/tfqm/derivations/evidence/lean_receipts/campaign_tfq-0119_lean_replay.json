@@ -1,0 +1,90 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0119",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "DyadicDirectLimitCircle",
+        "dag_node": "TFQ-0119",
+        "source": "lean4/DyadicDirectLimitCircle.lean",
+        "sha256": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331",
+        "sha256_after_build": "16baec29b589ab87af57573a6baeba51a8b1e891b9fe8740f31292799b2a1331",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DyadicDirectLimitCircle.dyadic_direct_limit_step_invariant",
+          "DyadicDirectLimitCircle.dyadic_direct_limit_multi_step_invariant",
+          "DyadicDirectLimitCircle.dyadic_haar_uniform_sum_one",
+          "DyadicDirectLimitCircle.two_pow_mod_three_nonzero",
+          "DyadicDirectLimitCircle.three_mul_ne_two_pow",
+          "DyadicDirectLimitCircle.one_third_not_dyadic_fraction",
+          "DyadicDirectLimitCircle.four_pow_sub_one_mod_three_zero",
+          "DyadicDirectLimitCircle.dyadic_cauchy_approx_one_third_residual",
+          "DyadicDirectLimitCircle.dyadic_cauchy_approx_strictly_below_one_third",
+          "DyadicDirectLimitCircle.dyadic_cauchy_approx_table"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DyadicDirectLimitCircle.dyadic_direct_limit_step_invariant": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.dyadic_direct_limit_multi_step_invariant": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.dyadic_haar_uniform_sum_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.two_pow_mod_three_nonzero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.three_mul_ne_two_pow": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.one_third_not_dyadic_fraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.four_pow_sub_one_mod_three_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.dyadic_cauchy_approx_one_third_residual": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.dyadic_cauchy_approx_strictly_below_one_third": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DyadicDirectLimitCircle.dyadic_cauchy_approx_table": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "637ed588908d",
+  "result": "Lean module LqgEprlVertexImport compiles under Lean 4.35.0. It imports no Mathlib module. The lakefile still pins Mathlib commit 56a005855ea17e0b0958f73ec801ae140b0a1679. Five declarations use only propext, Classical.choice, and Quot.sound. The five-index pair count uses no axioms. These declarations are rational label arithmetic. They do not construct an EPRL-FK vertex, a 15j symbol, a booster, or a continuum, semiclassical, or cosmological-constant limit. The node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "For rational gamma and rational k, j+ = |1 + gamma| k / 2 and j- = |1 - gamma| k / 2. When 0 < gamma < 1 the sum is k and the difference is gamma k. When gamma > 1 the difference is k and the sum is gamma k. The recorded points are gamma = 1/2, k = 2; gamma = 3, k = 2; and gamma = 1, k = 2. The Lorentzian pair is (n, rho) = (2 k, 2 gamma k), and at gamma = 1/2, k = 2 it is (4, 2). Five indices determine 10 unordered pairs. A Spin(4) 15j contraction, boosters, continuum representations, spin sums, and every limit stay outside this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "cc4b344f9daf737f8a4120b093bf5a7363f533d4257f9e6f136e0110bd2e535e",
+    "library": "LqgEprlVertexImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "command": "cd lean4 && lake build LqgEprlVertexImport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "LqgEprlVertexImport",
+        "dag_node": "LQG-EPRL-VERTEX-IMPORT",
+        "source": "lean4/LqgEprlVertexImport.lean",
+        "sha256": "c06cffbac440dd638a872a3f301278a854a804f22aaf922b4933be64f7dcfffa",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "LqgEprlVertexImport.euclidean_below",
+          "LqgEprlVertexImport.euclidean_above",
+          "LqgEprlVertexImport.recorded_euclidean_points",
+          "LqgEprlVertexImport.lorentzian_embedding",
+          "LqgEprlVertexImport.lorentzian_half_two",
+          "LqgEprlVertexImport.five_tetrahedron_pairs"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "LqgEprlVertexImport.euclidean_below": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgEprlVertexImport.euclidean_above": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgEprlVertexImport.recorded_euclidean_points": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgEprlVertexImport.lorentzian_embedding": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgEprlVertexImport.lorentzian_half_two": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgEprlVertexImport.five_tetrahedron_pairs": []
+        },
+        "output": "info: LqgEprlVertexImport.lean:142:0: 'LqgEprlVertexImport.euclidean_below' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgEprlVertexImport.lean:143:0: 'LqgEprlVertexImport.euclidean_above' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgEprlVertexImport.lean:144:0: 'LqgEprlVertexImport.recorded_euclidean_points' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgEprlVertexImport.lean:145:0: 'LqgEprlVertexImport.lorentzian_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgEprlVertexImport.lean:146:0: 'LqgEprlVertexImport.lorentzian_half_two' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgEprlVertexImport.lean:147:0: 'LqgEprlVertexImport.five_tetrahedron_pairs' does not depend on any axioms\nBuild completed successfully (3 jobs).\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

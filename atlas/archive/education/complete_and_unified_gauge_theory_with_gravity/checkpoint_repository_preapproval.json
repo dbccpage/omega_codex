@@ -1,0 +1,61 @@
+{
+  "schema": "review_checkpoint_repository_validation.v2",
+  "base_sha": "cc3e68a9c51984a344c4007d7d2c1fe9980dc883",
+  "checks": [
+    {
+      "argv": [
+        "scripts/score_scope_contracts.py",
+        "check",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"audit\": null,\n  \"passed\": true,\n  \"summary\": {\n    \"sources\": 32,\n    \"valid_contracts_and_scores\": 32,\n    \"invalid_or_missing\": 0,\n    \"invalid_but_grandfathered\": 0,\n    \"blocking_errors\": 0,\n    \"by_language\": {\n      \"Lean 4\": 29,\n      \"Rust\": 3\n    },\n    \"by_preliminary_profile\": {\n      \"Exact\": 3,\n      \"Symbolic/Formal\": 29\n    },\n    \"completed_scores\": 32,\n    \"pinned_boilerplate\": 0,\n    \"incomplete_scores\": 0,\n    \"generated_governance_twins\": 0,\n    \"non_twin_sources\": 32\n  },\n  \"errors\": [],\n  \"scope\": \"in-scope sources changed since cc3e68a9c51984a344c4007d7d2c1fe9980dc883 (merge base cc3e68a9c519), including ordinary untracked files. The tracked audit file is not written. Grades are not read.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "scripts/contract_scores.py",
+        "check",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"originals\": null,\n  \"combined_files\": 32,\n  \"all_passed\": true,\n  \"errors\": [],\n  \"scope\": \"changed files only; the rest of the tree was not read\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "scripts/overclaim_scan.py",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883",
+        "--strict"
+      ],
+      "exit_code": 0,
+      "stdout": "overclaim_scan: scope=changes since cc3e68a9c51984a344c4007d7d2c1fe9980dc883 (merge base cc3e68a9c519); HIGH=0 MEDIUM=0 LOW=0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "governance-check",
+        "--root",
+        ".",
+        "check",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883"
+      ],
+      "binary_sha256": "b34938c161a9060d0364a510ba65a6e2cac81e7a6f5306fa245602cc33378513",
+      "exit_code": 1,
+      "stdout": "changed since cc3e68a9c51984a344c4007d7d2c1fe9980dc883 (cc3e68a9c51984a344c4007d7d2c1fe9980dc883): 463 paths\nchecked 32: 0 pass, 0 grandfathered, 0 boilerplate, 32 failed\nFAIL code/rust/src/wdp/examples/replay_gauge_appendix.rs (new or not grandfathered)\n  code/rust/src/wdp/examples/replay_gauge_appendix.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL code/rust/src/wdp/examples/validate_claim_dag.rs (new or not grandfathered)\n  code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL code/rust/src/wdp/wdp_rust_routes.rs (grandfathering lost: bytes changed since the baseline)\n  code/rust/src/wdp/wdp_rust_routes.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeActionFoundationChecks.lean (new or not grandfathered)\n  lean4/GaugeActionFoundationChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeActionInteractionChecks.lean (new or not grandfathered)\n  lean4/GaugeActionInteractionChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeAuthorForcingCore.lean (new or not grandfathered)\n  lean4/GaugeAuthorForcingCore.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeBlackHoleRegularityObstructions.lean (new or not grandfathered)\n  lean4/GaugeBlackHoleRegularityObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeCalibrationAppendixChecks.lean (new or not grandfathered)\n  lean4/GaugeCalibrationAppendixChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeChargePhaseDescent.lean (new or not grandfathered)\n  lean4/GaugeChargePhaseDescent.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeConnectionMetricChoices.lean (new or not grandfathered)\n  lean4/GaugeConnectionMetricChoices.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeCosmologyWorldlineObstructions.lean (new or not grandfathered)\n  lean4/GaugeCosmologyWorldlineObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeDarkSectorObstructions.lean (new or not grandfathered)\n  lean4/GaugeDarkSectorObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeDeterminantInformationLoss.lean (new or not grandfathered)\n  lean4/GaugeDeterminantInformationLoss.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeFiveSphereObstructions.lean (new or not grandfathered)\n  lean4/GaugeFiveSphereObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeFlavorPhaseObstructions.lean (new or not grandfathered)\n  lean4/GaugeFlavorPhaseObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeFormalBayesChecks.lean (new or not grandfathered)\n  lean4/GaugeFormalBayesChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeFoundationChecks.lean (new or not grandfathered)\n  lean4/GaugeFoundationChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeGravityMeasurementObstructions.lean (new or not grandfathered)\n  lean4/GaugeGravityMeasurementObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeGroupGravityChecks.lean (new or not grandfathered)\n  lean4/GaugeGroupGravityChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeIntroductionChecks.lean (new or not grandfathered)\n  lean4/GaugeIntroductionChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeNeutrinoModeObstructions.lean (new or not grandfathered)\n  lean4/GaugeNeutrinoModeObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugePhaseInformationLoss.lean (new or not grandfathered)\n  lean4/GaugePhaseInformationLoss.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugePrequantizationChecks.lean (new or not grandfathered)\n  lean4/GaugePrequantizationChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeRegularizationAnomalyObstructions.lean (new or not grandfathered)\n  lean4/GaugeRegularizationAnomalyObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeRenormalizationPredictionObstructions.lean (new or not grandfathered)\n  lean4/GaugeRenormalizationPredictionObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeRightActionEquivariance.lean (new or not grandfathered)\n  lean4/GaugeRightActionEquivariance.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeSpectralDeterminantObstruction.lean (new or not grandfathered)\n  lean4/GaugeSpectralDeterminantObstruction.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeSpectralFoundationChecks.lean (new or not grandfathered)\n  lean4/GaugeSpectralFoundationChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\nFAIL lean4/GaugeSpectralReductionObstructions.lean (new or not grandfathered)\n  lean4/GaugeSpectralReductionObstructions.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeTorsionQuadraticObstruction.lean (new or not grandfathered)\n  lean4/GaugeTorsionQuadraticObstruction.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeTorsorOriginObstruction.lean (new or not grandfathered)\n  lean4/GaugeTorsorOriginObstruction.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L2D\nFAIL lean4/GaugeTorusSpectralChecks.lean (new or not grandfathered)\n  lean4/GaugeTorusSpectralChecks.contract.score.yaml: [FLOOR] score: expected a completed token with level >= L4 and grade >= D, found L3D\n",
+      "stderr": ""
+    }
+  ],
+  "assessment_state": "All 32 assessments completed; exact-source support exceptions require explicit approval before merge.",
+  "scope_exclusions": [
+    "No whole-checkout repair.",
+    "Broader atlas/textbook tests were cancelled or unrun after user scope clarification.",
+    "No paid/manual GitHub Actions were dispatched."
+  ],
+  "expected_governance_block": true,
+  "content_checks_pass": true
+}

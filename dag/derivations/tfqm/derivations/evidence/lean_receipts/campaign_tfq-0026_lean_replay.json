@@ -1,0 +1,75 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0026",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "LatticeDiracDoubling",
+        "dag_node": "TFQ-0026",
+        "source": "lean4/LatticeDiracDoubling.lean",
+        "sha256": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2",
+        "sha256_after_build": "c450b87f198e6bdd5920b09cbbee06f24da5bed9fcb7a4e9534d71612bd53ae2",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "LatticeDiracDoubling.euclidean_clifford_anticommutator_relations",
+          "LatticeDiracDoubling.naive_symmetric_difference_vanishes_at_zero_and_pi_modes",
+          "LatticeDiracDoubling.even_vs_odd_period_pi_mode_periodicity",
+          "LatticeDiracDoubling.naive_species_count_values_1d_to_4d",
+          "LatticeDiracDoubling.wilson_term_lifts_nonzero_pi_corners",
+          "LatticeDiracDoubling.wilson_critical_mass_selects_corner_shell",
+          "LatticeDiracDoubling.carrier_dimension_admission_guard_128",
+          "LatticeDiracDoubling.wilson_scalar_mass_breaks_gamma5_anticommutativity_fence",
+          "LatticeDiracDoubling.finite_brillouin_grid_cardinality_fence",
+          "LatticeDiracDoubling.tfq0026_tri_language_replay_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "LatticeDiracDoubling.euclidean_clifford_anticommutator_relations": [],
+          "LatticeDiracDoubling.naive_symmetric_difference_vanishes_at_zero_and_pi_modes": [
+            "propext"
+          ],
+          "LatticeDiracDoubling.even_vs_odd_period_pi_mode_periodicity": [
+            "propext",
+            "Quot.sound"
+          ],
+          "LatticeDiracDoubling.naive_species_count_values_1d_to_4d": [
+            "propext"
+          ],
+          "LatticeDiracDoubling.wilson_term_lifts_nonzero_pi_corners": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "LatticeDiracDoubling.wilson_critical_mass_selects_corner_shell": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "LatticeDiracDoubling.carrier_dimension_admission_guard_128": [
+            "propext"
+          ],
+          "LatticeDiracDoubling.wilson_scalar_mass_breaks_gamma5_anticommutativity_fence": [
+            "propext",
+            "Quot.sound"
+          ],
+          "LatticeDiracDoubling.finite_brillouin_grid_cardinality_fence": [
+            "propext"
+          ],
+          "LatticeDiracDoubling.tfq0026_tri_language_replay_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

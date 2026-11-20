@@ -1,0 +1,742 @@
+{
+  "AuthorityEffect": "None",
+  "baseline": {
+    "output": ".............\n----------------------------------------------------------------------\nRan 13 tests in 9.735s\n\nOK\n",
+    "returncode": 0
+  },
+  "inputs_sha256": {
+    ".review_work/run_hubbard_mutations.py": "f2f135720eb4c2468317e8ec9657485ddb54325ac16cfcc8f8187f9f3d68805f",
+    "dag/derivations/implementation/checker_support/binary_frame_system.py": "843503239990f18ad076a7c5078fd084d73be12cd8314a5e9ae8f20bd6a77eb8",
+    "dag/derivations/implementation/checker_support/binary_sign_cochain.py": "b1540901c370f9464ba425922b3093507bb335c1e2ba3f08029a7b3065fa3e77",
+    "dag/derivations/implementation/checker_support/bond_graph.py": "156c9d929b5cfcfaeb846067c06ed87fd4adcf9df5575f83fbab79d147c86fa4",
+    "dag/derivations/implementation/checker_support/boundary.py": "80bc02d14a92fded8dffdecee50e5cafb8eebe5ac34b11c56197950f8442c708",
+    "dag/derivations/implementation/checker_support/cases.py": "0b49d210e9c6a80c4ec3f513a4ec75c5f9df47e407c4e7e150b228b243a3210b",
+    "dag/derivations/implementation/checker_support/cech_complex.py": "6f973fc65d6fa66ebb9078c6cc1af60683a5150b97b5510ca853517b650227dd",
+    "dag/derivations/implementation/checker_support/diagonal_constraint.py": "0a6fe16223f178f266b9331f05dce342cd72a591a00181b5adb8e600ef6fedeb",
+    "dag/derivations/implementation/checker_support/domains.py": "eda1a8c3119462269574e2045d1af908061db2df23a9d1dc9e8f25aa17b33c73",
+    "dag/derivations/implementation/checker_support/empirical_model.py": "612562ec192efe40b5b9a0bb151486d4e77caf399bd853d2da712f5ca465172c",
+    "dag/derivations/implementation/checker_support/equatorial_ray_geometry.py": "ae4f3583fc892bcbfa5ed5acacdc41b88c09f2f4fe0a4811a12ec48d5c503622",
+    "dag/derivations/implementation/checker_support/exact_json_document.py": "e162590c25fab02fe87d73bc50f1e52e8083580b9faafae14ba4c50b8efb9f8c",
+    "dag/derivations/implementation/checker_support/exact_linear_program.py": "c771280ccd6473deaa011e37ca22c3e1856ccb9fbd2025580c81b87a0513f65f",
+    "dag/derivations/implementation/checker_support/gaussian_matrix2.py": "df37dd6ab6204096f9bd154340591fc859ded52a5566ad228ec71063e12f5693",
+    "dag/derivations/implementation/checker_support/gaussian_rational.py": "82d19219de482a89cf5ad17b5b5d3a13dde8589705c4e8beacd6eaa083d40b76",
+    "dag/derivations/implementation/checker_support/gaussian_vector3.py": "7499bff94cb4a71a8dc8e4fa7ed3e08a00ac3a0e5096f925eb3e10b290f8a23e",
+    "dag/derivations/implementation/checker_support/happy_boundary.py": "5b5d7a13c37cdadc7272e2255c71355b0d58a69b8c94fc7fa8079746b3c7190b",
+    "dag/derivations/implementation/checker_support/hermitian_tomography.py": "df1760dcfb384e13a48fc572613d6d25fe051361d6ab77954dec083f498e2c69",
+    "dag/derivations/implementation/checker_support/hubbard_determinants.py": "9acddc054fa0de08d42e5651a6d444fa0b92a5ff0cbc04d748c70661fa51b5c2",
+    "dag/derivations/implementation/checker_support/hubbard_transfer.py": "71d83a109b587932f961b5e3f82650056ffbe0a2ed30b19e37b5a7cdaa963b39",
+    "dag/derivations/implementation/checker_support/inert_prime_residual.py": "55f11b7d004c29e7feb7b44461117c003821ee7781fd940e973eb8a02f3b57aa",
+    "dag/derivations/implementation/checker_support/integer_quadratic_equation.py": "7c8ae4c920631ff105ba510ce3eea40b223e3eac9af6f30988375d53770fc9d4",
+    "dag/derivations/implementation/checker_support/linear_program_certificate.py": "cfe2167737de71125118fb749a6e9ba5a2501cbee49ebc7828d2d55cc81636dc",
+    "dag/derivations/implementation/checker_support/measurement_scenario.py": "c441ba2036eca8083869d4b0fb4a49fdbc84638ca29b3cd2e90f8a07b5d71a3c",
+    "dag/derivations/implementation/checker_support/mutation_case.py": "b9e2e9e560a42cad70c9d61611d17279e5ceac7bd08d529c79f4363324d59d3a",
+    "dag/derivations/implementation/checker_support/orthogonal_gaussian_pair.py": "e5402c6601acc653d2958eb28e46bf0cc99e7616b2a9bcbc5f82611eba5f78d3",
+    "dag/derivations/implementation/checker_support/outcome.py": "b9aec1bf9505b6deb48be3bde206c8466b129dc939abe7f430830e43126bc42d",
+    "dag/derivations/implementation/checker_support/rational_determinant.py": "ae67cb13fcbb9afc6a7e0ec1ffaa3109ea8fde1d8911cd64b0fa108294257d97",
+    "dag/derivations/implementation/checker_support/rational_inverse.py": "4eadfd4b793e62a415d7d2da05964e4af8c46edfd7e59d54f86b93f29f326b9b",
+    "dag/derivations/implementation/checker_support/rational_matrix.py": "91a6d2d7ac3cdf7693ff863075046fc8dc9a6843fcc9c564a890b942c076b1ce",
+    "dag/derivations/implementation/checker_support/signed_triangle.py": "f5432fcdc944d75bf124bcc8362466a31ac6d647786073d3c03549454304d49f",
+    "dag/derivations/implementation/checker_support/simplex_tableau.py": "c5254540e60b3bd68f8bd7776162878d6a919724f88b2098f9874bb980d2c145",
+    "dag/derivations/implementation/checker_support/wilson_operator.py": "6f0778a64a1fbb68e179005643278b3322d313de98c26659d180cba1fa340015",
+    "dag/derivations/26_fsp/checks/fsp-hubbard-protected-representations.py": "2880ade03fce273dd0b7dea2be1b2deb144cb1ed473d92877fd3cfc56dcbe60c",
+    "dag/derivations/implementation/checker_tests/hubbard_transfer_mutations.json": "addcc1b700e5bdeaadb77cef72723dcd92ce3498dd0baa995a1ee5317c57b0da",
+    "dag/derivations/implementation/checker_tests/run_support_mutations.py": "07492acec164220928211177329693c321aa3f3ed2903b1100bd8df3476a90bb",
+    "dag/derivations/implementation/checker_tests/test_hubbard_transfer.py": "d57a9c3d69868858f83bf233145b4b966ef841c6c8c26e90887ab8fab670b147",
+    "reviews/repository_file_review/2026-11-05-hubbard-initial-review.json": "15d392352c64e464efdbdaf0a2563f21ed45ada8dd98cdb0123b3ac109051035"
+  },
+  "mutants": [
+    {
+      "identity": "site-domain-coercion",
+      "mutant_sha256": "c322cf0ecd4fcf6a0aae914ceba9042a3c71cac3d3286068811dbb6d4c738499",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_graph_domains_normalization_and_ownership (__main__.HubbardTransferTests.test_graph_domains_normalization_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 151, in test_graph_domains_normalization_and_ownership\n    self.refused(evaluate(BondGraph,sites,[]))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "site-budget",
+      "mutant_sha256": "5ef47455559543fbaa4fcf2af5628934b87d3cd4b8cede31919584a6054bd2b4",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_graph_domains_normalization_and_ownership (__main__.HubbardTransferTests.test_graph_domains_normalization_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 152, in test_graph_domains_normalization_and_ownership\n    self.refused(evaluate(BondGraph,5,[]),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "bond-shape",
+      "mutant_sha256": "80f3ed9dd188fad33e2cf423fc9741a7b6739657af978797e32ba3d735a5aeb4",
+      "outcome": "survived",
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n",
+      "returncode": 0,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "bond-endpoint-coercion",
+      "mutant_sha256": "68e4a4f8aafacb4529687c24a5566a19781b51406f8f123861c8cbc13282f374",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_graph_domains_normalization_and_ownership (__main__.HubbardTransferTests.test_graph_domains_normalization_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 154, in test_graph_domains_normalization_and_ownership\n    self.refused(evaluate(BondGraph,3,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "self-bond-admitted",
+      "mutant_sha256": "df1f17c7626f7ab6f615f537c51c0d00e54e717a0b08bde809b580ff01f734f9",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_graph_domains_normalization_and_ownership (__main__.HubbardTransferTests.test_graph_domains_normalization_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 154, in test_graph_domains_normalization_and_ownership\n    self.refused(evaluate(BondGraph,3,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "bond-order",
+      "mutant_sha256": "aa45f314589584c6c186a65e3f60ca45ab5ba3e2e038da54105d99742bc44eb0",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_graph_domains_normalization_and_ownership (__main__.HubbardTransferTests.test_graph_domains_normalization_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 148, in test_graph_domains_normalization_and_ownership\n    self.assertEqual(graph.bonds,((0,1),(0,3),(1,2)))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: ((1, 2), (0, 1), (0, 3)) != ((0, 1), (0, 3), (1, 2))\n\nFirst differing element 0:\n(1, 2)\n(0, 1)\n\n- ((1, 2), (0, 1), (0, 3))\n+ ((0, 1), (0, 3), (1, 2))\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "undirected-normalization",
+      "mutant_sha256": "1e05fe180b54d96329d0fd7c6b2da5cc7ab23b515d23d40e639a7c658a0ec27f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_graph_domains_normalization_and_ownership (__main__.HubbardTransferTests.test_graph_domains_normalization_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 148, in test_graph_domains_normalization_and_ownership\n    self.assertEqual(graph.bonds,((0,1),(0,3),(1,2)))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: ((0, 1), (2, 1), (3, 0)) != ((0, 1), (0, 3), (1, 2))\n\nFirst differing element 1:\n(2, 1)\n(0, 3)\n\n- ((0, 1), (2, 1), (3, 0))\n?           ^  ^    ^  ^\n\n+ ((0, 1), (0, 3), (1, 2))\n?           ^  ^    ^  ^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "duplicate-bonds",
+      "mutant_sha256": "e54e8e6c84f01c5c3b63fe03bd080331e7784eb38ca0fc6236ded41dfdff3472",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_graph_domains_normalization_and_ownership (__main__.HubbardTransferTests.test_graph_domains_normalization_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 156, in test_graph_domains_normalization_and_ownership\n    self.refused(evaluate(BondGraph,3,[(0,1),(1,0)]),'duplicate')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_graph_domains_normalization_and_ownership"
+      ]
+    },
+    {
+      "identity": "bond-shape-budget",
+      "mutant_sha256": "c426d3c8b318badcf7966b7724bd1da5bafd96b69e534547da8e548f0c7ceadc",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_model_preflight_and_refusal_helper_strength (__main__.HubbardTransferTests.test_model_preflight_and_refusal_helper_strength)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 191, in test_model_preflight_and_refusal_helper_strength\n    self.refused(evaluate(BondGraph,4,[(0,1)]*7),'resource')\n                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py\", line 26, in __init__\n    normalized = tuple(sorted(_edge(edge, size) for edge in entries))\n                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py\", line 26, in <genexpr>\n    normalized = tuple(sorted(_edge(edge, size) for edge in entries))\n                              ~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1176, in __call__\n    return self._mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1180, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1241, in _execute_mock_call\n    raise effect\nRuntimeError\n\n----------------------------------------------------------------------\nRan 1 test in 0.007s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/bond_graph.py",
+      "tests": [
+        "test_model_preflight_and_refusal_helper_strength"
+      ]
+    },
+    {
+      "identity": "kinetic-diagonal",
+      "mutant_sha256": "bf06126f21fc4bcb4fcc95f6dd87c33065c5db8b839dbe435ca810bf99463238",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 105, in test_generated_fields_against_independent_symbolic_model\n    self.assertEqual(sp.Matrix(model.kinetic.rows),kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[0, 0],\n[0, 0]]) != Matrix([\n[1, 0],\n[0, 1]])\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=2,\n    edge_mask=1,\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:9\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:10\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:11\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:12\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\hubbard_transfer.py:24\n        (and 21 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 5.992s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "kinetic-off-diagonal",
+      "mutant_sha256": "32f1403c0202ae1a845efc2599c74dbf8652e72386d548b52760ebc97bfe4b98",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 105, in test_generated_fields_against_independent_symbolic_model\n    self.assertEqual(sp.Matrix(model.kinetic.rows),kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[2, 2],\n[2, 2]]) != Matrix([\n[1, 0],\n[0, 1]])\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=2,\n    edge_mask=1,\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:9\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:10\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:11\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:12\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\hubbard_transfer.py:24\n        (and 21 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 7.049s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "kinetic-half-factor",
+      "mutant_sha256": "98b1f658909794303d5d89a8a4e46df8204ab024fb025328e49baafa92925bb1",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 105, in test_generated_fields_against_independent_symbolic_model\n    self.assertEqual(sp.Matrix(model.kinetic.rows),kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[4/9,   0],\n[  0, 4/9]]) != Matrix([\n[1, 0],\n[0, 1]])\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=2,\n    edge_mask=1,\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:9\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:10\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:11\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\bond_graph.py:12\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\hubbard_transfer.py:24\n        (and 22 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 7.037s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "kinetic-forward-only",
+      "mutant_sha256": "2e702d9e220978935c17080cd7e0572ca9ded961dc0f878b104e9dc7051a5f72",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 105, in test_generated_fields_against_independent_symbolic_model\n    self.assertEqual(sp.Matrix(model.kinetic.rows),kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[ 5/4, -3/4],\n[-3/4,  5/4]]) != Matrix([\n[ 17/8, -15/8],\n[-15/8,  17/8]])\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=2,\n    edge_mask=1,\n    slices=1,  # or any other generated value\n    r=Fraction(1, 2),\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\external\\pythonmpq.py:128\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\external\\pythonmpq.py:218\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3733\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5106\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\repmatrix.py:153\n        (and 7 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 6.963s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "potential-field-index",
+      "mutant_sha256": "d6da727408a7469bf8a4622b056aa86c30ae2e8e7d04dea85ef3805d48186414",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(5, 4), Fraction(5, 1), Fraction(25, 4), 0) != (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), 0)\n\nFirst differing element 0:\nFraction(5, 4)\nFraction(2, 1)\n\n- (Fraction(5, 4), Fraction(5, 1), Fraction(25, 4), 0)\n+ (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), 0)\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=2,\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 2),\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=1,\n)\n\n----------------------------------------------------------------------\nRan 1 test in 9.303s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "potential-bit-sign",
+      "mutant_sha256": "9b71356277868fab49270fda621f2f481c64b75d39c2342d8d607b1e39ce7468",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(3, 2), Fraction(3, 1), Fraction(9, 2), -1) != (Fraction(3, 1), Fraction(3, 2), Fraction(9, 2), -1)\n\nFirst differing element 0:\nFraction(3, 2)\nFraction(3, 1)\n\n- (Fraction(3, 2), Fraction(3, 1), Fraction(9, 2), -1)\n?              ^               ^\n\n+ (Fraction(3, 1), Fraction(3, 2), Fraction(9, 2), -1)\n?              ^               ^\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 2),\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 12.437s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "potential-channel",
+      "mutant_sha256": "ef814b5af1898cd665bc265dec4823589f55ba73f5d940d33487123cecece410",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1) != (Fraction(3, 1), Fraction(3, 2), Fraction(9, 2), -1)\n\nFirst differing element 1:\nFraction(3, 1)\nFraction(3, 2)\n\n- (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1)\n?                              ^               ^\n\n+ (Fraction(3, 1), Fraction(3, 2), Fraction(9, 2), -1)\n?                              ^               ^\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test sometimes passed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 2),\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,\n    field=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 8.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "potential-fugacity",
+      "mutant_sha256": "efae6cfd032dd733647d997c7c05b1c5e9b813f93cb9f92ad6f47eca05d126a3",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1) != (Fraction(3, 2), Fraction(3, 2), Fraction(9, 4), -1)\n\nFirst differing element 0:\nFraction(2, 1)\nFraction(3, 2)\n\n- (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1)\n?            ---             ---             ---\n\n+ (Fraction(3, 2), Fraction(3, 2), Fraction(9, 4), -1)\n?           +++             +++             +++\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 2),\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 11.849s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "model-graph-admission",
+      "mutant_sha256": "0e9cb97d00bcc75bf9a4f065598dcc891d299ffbab54378bc213498595c761d8",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 170, in test_model_domains_and_field_mask_preflight\n    self.refused(evaluate(HubbardTransfer,[],1,1,1,1))\n                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\hubbard_transfer.py\", line 68, in __init__\n    kinetic = _kinetic(graph, hopping)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\hubbard_transfer.py\", line 22, in _kinetic\n    result = RationalMatrix.eye(graph.sites)\n                                ^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'sites'\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "slice-coercion",
+      "mutant_sha256": "25d5a2d0a320d554b6ebf7b2be65f5a0cc582d27e8a94465400c1eaf7b33198b",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 172, in test_model_domains_and_field_mask_preflight\n    self.refused(evaluate(HubbardTransfer,graph,slices,1,1,1))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "slice-budget",
+      "mutant_sha256": "6fb6192abb9b4b5e08476bc71f5f2d01eca6948dd12d8a285b6add66ad00ad73",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 173, in test_model_domains_and_field_mask_preflight\n    self.refused(evaluate(HubbardTransfer,graph,5,1,1,1),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "hopping-positive",
+      "mutant_sha256": "795e5e65c20967d401969b1cb1b51962093ffdaf426be1d642c23dc2cc7a0a4f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 178, in test_model_domains_and_field_mask_preflight\n    self.refused(evaluate(HubbardTransfer,graph,1,*parameters))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "coupling-positive",
+      "mutant_sha256": "79a5fc26006323735919b690eb0c0a6c353f8dfade930e5946410ab2a7272c1b",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 178, in test_model_domains_and_field_mask_preflight\n    self.refused(evaluate(HubbardTransfer,graph,1,*parameters))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "fugacity-positive",
+      "mutant_sha256": "e44aac413eb53c047e7af444bb5568769b9df5a0b4395b273a3c023ecc28ba9c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 178, in test_model_domains_and_field_mask_preflight\n    self.refused(evaluate(HubbardTransfer,graph,1,*parameters))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "channel-admission",
+      "mutant_sha256": "e6add66806624adf986a2ec7eeb34d440480d5b164bc99fd8ca1eea4d3e828cf",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 180, in test_model_domains_and_field_mask_preflight\n    self.refused(evaluate(HubbardTransfer,graph,1,1,1,1,channel))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "field-count",
+      "mutant_sha256": "ad61f74fbfa245fb5907cfd88f3c8c8b49395d0ccbcd80c17dcb8107f7b4b109",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 183, in test_model_domains_and_field_mask_preflight\n    self.assertEqual(maximum.field_count,65536)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 16 != 65536\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "field-mask-coercion",
+      "mutant_sha256": "8c935bee62b1d2f70d9446ff3a694c4027b5418d16e277ba3507632983c4ec26",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 165, in test_model_domains_and_field_mask_preflight\n    self.refused(model.determinants(invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "field-mask-upper-bound",
+      "mutant_sha256": "72a2801b894aaf3a9b426e4bbec130db7005f833a7b14000dc92409dff356cb7",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 166, in test_model_domains_and_field_mask_preflight\n    self.refused(model.determinants(16),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "transfer-slices",
+      "mutant_sha256": "7b484e7fc21e87a453b0bdf9d26abb5886598a79a268cfefd8cef3e57ae9832f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1) != (Fraction(3, 2), Fraction(3, 2), Fraction(9, 4), -1)\n\nFirst differing element 0:\nFraction(2, 1)\nFraction(3, 2)\n\n- (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1)\n?            ---             ---             ---\n\n+ (Fraction(3, 2), Fraction(3, 2), Fraction(9, 4), -1)\n?           +++             +++             +++\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test sometimes passed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 2),\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1411\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1623\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1627\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1642\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\external\\pythonmpq.py:124\n        (and 12 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 9.383s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "spin-down-channel",
+      "mutant_sha256": "65ee9f51605fce66ca0df96337ffc611fd535d2c546df9a0bfc8297e578a01b7",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1) != (Fraction(3, 1), Fraction(3, 2), Fraction(9, 2), -1)\n\nFirst differing element 1:\nFraction(3, 1)\nFraction(3, 2)\n\n- (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1)\n?                              ^               ^\n\n+ (Fraction(3, 1), Fraction(3, 2), Fraction(9, 2), -1)\n?                              ^               ^\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test sometimes passed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 2),\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 6.972s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "field-sum-offset",
+      "mutant_sha256": "3891848c2f48f793014b3994b371ba68ba3d4fab03c29ec2f61af23b8501a768",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), 0) != (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1)\n\nFirst differing element 3:\n0\n-1\n\n- (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), 0)\n?                                                  ^\n\n+ (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1)\n?                                                  ^^\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 12.757s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "attractive-prefactor",
+      "mutant_sha256": "c4204dc240e321c9487c967e899de6efe4c5957916aebc84cd7b26af86b1074c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1) != (Fraction(3, 1), Fraction(3, 1), Fraction(9, 2), -1)\n\nFirst differing element 2:\nFraction(9, 1)\nFraction(9, 2)\n\n- (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1)\n?                                              ^\n\n+ (Fraction(3, 1), Fraction(3, 1), Fraction(9, 2), -1)\n?                                              ^\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test sometimes passed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 2),\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=True,\n    field=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 6.146s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "determinant-identity-shift",
+      "mutant_sha256": "ab05b3a774eb2aedf0499b9961f801ecb56d31545068c424669d39cc6a2b4612",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(1, 1), Fraction(2, 1), Fraction(2, 1), -1) != (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1)\n\nFirst differing element 0:\nFraction(1, 1)\nFraction(2, 1)\n\n- (Fraction(1, 1), Fraction(2, 1), Fraction(2, 1), -1)\n+ (Fraction(2, 1), Fraction(2, 1), Fraction(4, 1), -1)\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 1),  # or any other generated value\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 12.690s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "public-refusal-translation",
+      "mutant_sha256": "0b0692f478f569be0746a7ac4c726d05825181c4967beccef71c8d7e299fff66",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_model_domains_and_field_mask_preflight (__main__.HubbardTransferTests.test_model_domains_and_field_mask_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 165, in test_model_domains_and_field_mask_preflight\n    self.refused(model.determinants(invalid))\n                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\hubbard_transfer.py\", line 93, in determinants\n    return Outcome(value=self._determinants(mask))\n                         ~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\hubbard_transfer.py\", line 78, in _determinants\n    field = integer(mask, \"field mask\", 0, self.field_count-1)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\domains.py\", line 55, in integer\n    raise _violation(\"input\", f\"{name} must be an integer, excluding bool\")\nchecker_support.boundary.Violation: field mask must be an integer, excluding bool\n\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_model_domains_and_field_mask_preflight"
+      ]
+    },
+    {
+      "identity": "negative-power-sign",
+      "mutant_sha256": "d757a67fb2985ff1e989e6f52721877b91044d33382b58af7a9d3a534c1b3230",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_result_invariants_and_power_budgets (__main__.HubbardTransferTests.test_result_invariants_and_power_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 205, in test_result_invariants_and_power_budgets\n    self.assertEqual(_power(Q(2),-3),Q(1,8))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Fraction(8, 1) != Fraction(1, 8)\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_result_invariants_and_power_budgets"
+      ]
+    },
+    {
+      "identity": "power-budget",
+      "mutant_sha256": "f6baf4557fa2d3ca0d0b7fc5d3ef83ac8d957595250f7d3b57e1908b337b2479",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_result_invariants_and_power_budgets (__main__.HubbardTransferTests.test_result_invariants_and_power_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 208, in test_result_invariants_and_power_budgets\n    self.refused(evaluate(_power,Q(1<<2048),2),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_transfer.py",
+      "tests": [
+        "test_result_invariants_and_power_budgets"
+      ]
+    },
+    {
+      "identity": "result-up-domain",
+      "mutant_sha256": "5991d1066020323f1a339b4654ed2624137ddb52fea181144ad035a7acd0ac22",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_result_invariants_and_power_budgets (__main__.HubbardTransferTests.test_result_invariants_and_power_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 201, in test_result_invariants_and_power_budgets\n    self.refused(evaluate(HubbardDeterminants,*args))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_determinants.py",
+      "tests": [
+        "test_result_invariants_and_power_budgets"
+      ]
+    },
+    {
+      "identity": "result-prefactor-sign",
+      "mutant_sha256": "af93defdb456dace24c7898e1c408649969f5cc23f52e45c5388121d5f061175",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_result_invariants_and_power_budgets (__main__.HubbardTransferTests.test_result_invariants_and_power_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 201, in test_result_invariants_and_power_budgets\n    self.refused(evaluate(HubbardDeterminants,*args))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_determinants.py",
+      "tests": [
+        "test_result_invariants_and_power_budgets"
+      ]
+    },
+    {
+      "identity": "result-prefactored-product-budget",
+      "mutant_sha256": "91987bf614bc409b541d01391a867a620c228b471d86d8fe6280c8b3598e4013",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_result_invariants_and_power_budgets (__main__.HubbardTransferTests.test_result_invariants_and_power_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 203, in test_result_invariants_and_power_budgets\n    self.refused(evaluate(HubbardDeterminants,2,Q(1,2),maximum,0),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_determinants.py",
+      "tests": [
+        "test_result_invariants_and_power_budgets"
+      ]
+    },
+    {
+      "identity": "result-weight",
+      "mutant_sha256": "aad59a124f0883170b89c5e43a65d4e1bdd1b6a775f0cc22bd64bb8f64b3bfc1",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_result_invariants_and_power_budgets (__main__.HubbardTransferTests.test_result_invariants_and_power_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 197, in test_result_invariants_and_power_budgets\n    self.assertEqual((value.d_up,value.d_down,value.prefactor,value.weight,value.total_s),(Q(2),Q(-3),Q(1,2),Q(-3),-1))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(2, 1), Fraction(-3, 1), Fraction(1, 2), Fraction(2, 1), -1) != (Fraction(2, 1), Fraction(-3, 1), Fraction(1, 2), Fraction(-3, 1), -1)\n\nFirst differing element 3:\nFraction(2, 1)\nFraction(-3, 1)\n\n- (Fraction(2, 1), Fraction(-3, 1), Fraction(1, 2), Fraction(2, 1), -1)\n?                                                            ^\n\n+ (Fraction(2, 1), Fraction(-3, 1), Fraction(1, 2), Fraction(-3, 1), -1)\n?                                                            ^^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_determinants.py",
+      "tests": [
+        "test_result_invariants_and_power_budgets"
+      ]
+    },
+    {
+      "identity": "result-field-sum-domain",
+      "mutant_sha256": "1dd0a6dc5d615e023d7cb13618883a9b7a2c354885ee9a9672f5097abd3475e2",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_result_invariants_and_power_budgets (__main__.HubbardTransferTests.test_result_invariants_and_power_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 201, in test_result_invariants_and_power_budgets\n    self.refused(evaluate(HubbardDeterminants,*args))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/hubbard_determinants.py",
+      "tests": [
+        "test_result_invariants_and_power_budgets"
+      ]
+    },
+    {
+      "identity": "determinant-input-type",
+      "mutant_sha256": "114d166d488936626c23b2effe31d39e1935234be9c6f2d7ad9768d62ae881fc",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_determinant_pivots_shape_and_resource_paths (__main__.HubbardTransferTests.test_determinant_pivots_shape_and_resource_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 135, in test_determinant_pivots_shape_and_resource_paths\n    self.refused(determinant(invalid))\n                 ~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\rational_determinant.py\", line 38, in determinant\n    return evaluate(_determinant, matrix)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\checker_support\\rational_determinant.py\", line 20, in _determinant\n    matrix.require_shape(matrix.shape[0], matrix.shape[0])\n    ^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'require_shape'\n\n----------------------------------------------------------------------\nRan 1 test in 0.179s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-square",
+      "mutant_sha256": "e9757c5f7577d8f2c2df35a644f7923aa0878be528265ed6d822f78547781daf",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_determinant_pivots_shape_and_resource_paths (__main__.HubbardTransferTests.test_determinant_pivots_shape_and_resource_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 135, in test_determinant_pivots_shape_and_resource_paths\n    self.refused(determinant(invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.330s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-factor-budget",
+      "mutant_sha256": "9ded1705c99adf8e31e7dee63e8b805b4fe200567d8493312836542d070c31c1",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_determinant_pivots_shape_and_resource_paths (__main__.HubbardTransferTests.test_determinant_pivots_shape_and_resource_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 142, in test_determinant_pivots_shape_and_resource_paths\n    self.refused(determinant(RationalMatrix(rows)),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.469s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-product-budget",
+      "mutant_sha256": "e433c0f84272d5842dde81b9e2cd04aba7489d75db4e5b8e3a9571cd6215587b",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_determinant_pivots_shape_and_resource_paths (__main__.HubbardTransferTests.test_determinant_pivots_shape_and_resource_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 142, in test_determinant_pivots_shape_and_resource_paths\n    self.refused(determinant(RationalMatrix(rows)),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.545s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-difference-budget",
+      "mutant_sha256": "f686ffc9637b49f62719b312836ec8d50213a7524195a746bbe5c0379ba9b9e9",
+      "outcome": "survived",
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.241s\n\nOK\n",
+      "returncode": 0,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-pivot-prefix-budget",
+      "mutant_sha256": "38ba5c3026fb3991691b53a61e1f0a0562e041e793283139de8c66ea28f99c19",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_determinant_pivots_shape_and_resource_paths (__main__.HubbardTransferTests.test_determinant_pivots_shape_and_resource_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 142, in test_determinant_pivots_shape_and_resource_paths\n    self.refused(determinant(RationalMatrix(rows)),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.288s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-singular",
+      "mutant_sha256": "b3c6e1d37ae1e8aa4add753c90128615df6ef5c60b4d61eb77cb67a57aeebbff",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_determinant_pivots_shape_and_resource_paths (__main__.HubbardTransferTests.test_determinant_pivots_shape_and_resource_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 132, in test_determinant_pivots_shape_and_resource_paths\n    self.assertEqual(self.accepted(determinant(matrix)),exact(sp.Matrix(rows).det()))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Fraction(1, 1) != Fraction(0, 1)\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-swap-sign",
+      "mutant_sha256": "dec6176437859709fd22038b4279fabf22124e24222d7ba7554482f21b5e5131",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_determinant_pivots_shape_and_resource_paths (__main__.HubbardTransferTests.test_determinant_pivots_shape_and_resource_paths)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 132, in test_determinant_pivots_shape_and_resource_paths\n    self.assertEqual(self.accepted(determinant(matrix)),exact(sp.Matrix(rows).det()))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Fraction(1, 1) != Fraction(-1, 1)\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_pivots_shape_and_resource_paths"
+      ]
+    },
+    {
+      "identity": "determinant-ignores-later-pivot",
+      "outcome": "inconclusive",
+      "reason": "30-second worker timeout",
+      "source": "checker_support/rational_determinant.py",
+      "tests": [
+        "test_determinant_against_bareiss"
+      ]
+    },
+    {
+      "identity": "census-attractive-range",
+      "mutant_sha256": "c84cb1c3227e650045ed4e53f56223ac3afd88b7bdf5d7cc214902209aa17afc",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_original_guards_actual_counters_and_repeatability (__main__.HubbardTransferTests.test_original_guards_actual_counters_and_repeatability)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 248, in test_original_guards_actual_counters_and_repeatability\n    self.assertEqual(report,{'attractive_fields':64,'half_filled_fields':256,'negative_witnesses':2,'checks':659,'failures':0})\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 657, 'failures': 0} != {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 659, 'failures': 0}\n  {'attractive_fields': 64,\n-  'checks': 657,\n?              ^\n\n+  'checks': 659,\n?              ^\n\n   'failures': 0,\n   'half_filled_fields': 256,\n   'negative_witnesses': 2}\n\n----------------------------------------------------------------------\nRan 1 test in 1.173s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_original_guards_actual_counters_and_repeatability"
+      ]
+    },
+    {
+      "identity": "census-half-filled-range",
+      "mutant_sha256": "336f93d5ccdf5a54d5504dc25feab1f3a41d6695a8f0253de1778b1e0b1a4708",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_original_guards_actual_counters_and_repeatability (__main__.HubbardTransferTests.test_original_guards_actual_counters_and_repeatability)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 248, in test_original_guards_actual_counters_and_repeatability\n    self.assertEqual(report,{'attractive_fields':64,'half_filled_fields':256,'negative_witnesses':2,'checks':659,'failures':0})\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 657, 'failures': 0} != {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 659, 'failures': 0}\n  {'attractive_fields': 64,\n-  'checks': 657,\n?              ^\n\n+  'checks': 659,\n?              ^\n\n   'failures': 0,\n   'half_filled_fields': 256,\n   'negative_witnesses': 2}\n\n----------------------------------------------------------------------\nRan 1 test in 0.596s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_original_guards_actual_counters_and_repeatability"
+      ]
+    },
+    {
+      "identity": "census-skips-ring-witness",
+      "mutant_sha256": "879f67a4124f61c76d5f13eb4862d4c2234da8143382cd3603f52217d4fba130",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_original_guards_actual_counters_and_repeatability (__main__.HubbardTransferTests.test_original_guards_actual_counters_and_repeatability)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 248, in test_original_guards_actual_counters_and_repeatability\n    self.assertEqual(report,{'attractive_fields':64,'half_filled_fields':256,'negative_witnesses':2,'checks':659,'failures':0})\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 649, 'failures': 0} != {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 659, 'failures': 0}\n  {'attractive_fields': 64,\n-  'checks': 649,\n?             ^\n\n+  'checks': 659,\n?             ^\n\n   'failures': 0,\n   'half_filled_fields': 256,\n   'negative_witnesses': 2}\n\n----------------------------------------------------------------------\nRan 1 test in 0.562s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_original_guards_actual_counters_and_repeatability"
+      ]
+    },
+    {
+      "identity": "census-skips-triangle-witness",
+      "mutant_sha256": "53ff2b5a3eac4a4ca9a822a4898745a31f02aced8ab2da5cd9b2bb3dc056f20d",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_original_guards_actual_counters_and_repeatability (__main__.HubbardTransferTests.test_original_guards_actual_counters_and_repeatability)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 248, in test_original_guards_actual_counters_and_repeatability\n    self.assertEqual(report,{'attractive_fields':64,'half_filled_fields':256,'negative_witnesses':2,'checks':659,'failures':0})\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 650, 'failures': 0} != {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 659, 'failures': 0}\n  {'attractive_fields': 64,\n-  'checks': 650,\n?              ^\n\n+  'checks': 659,\n?              ^\n\n   'failures': 0,\n   'half_filled_fields': 256,\n   'negative_witnesses': 2}\n\n----------------------------------------------------------------------\nRan 1 test in 0.567s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_original_guards_actual_counters_and_repeatability"
+      ]
+    },
+    {
+      "identity": "census-reported-counter",
+      "mutant_sha256": "74f1c76c3fbf1217448b12baad02a97f095bdb1189306b7c3b1cf46d973f1288",
+      "outcome": "survived",
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 1.040s\n\nOK\n",
+      "returncode": 0,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_original_guards_actual_counters_and_repeatability"
+      ]
+    },
+    {
+      "identity": "pairing-guard-removed",
+      "mutant_sha256": "3ed447e8c4cd5e55dc30882e4074614a948bb6f7649d4aaedddc68e9cd106f25",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_original_guards_actual_counters_and_repeatability (__main__.HubbardTransferTests.test_original_guards_actual_counters_and_repeatability)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 248, in test_original_guards_actual_counters_and_repeatability\n    self.assertEqual(report,{'attractive_fields':64,'half_filled_fields':256,'negative_witnesses':2,'checks':659,'failures':0})\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 595, 'failures': 0} != {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 659, 'failures': 0}\n  {'attractive_fields': 64,\n-  'checks': 595,\n?              -\n\n+  'checks': 659,\n?            +\n\n   'failures': 0,\n   'half_filled_fields': 256,\n   'negative_witnesses': 2}\n\n----------------------------------------------------------------------\nRan 1 test in 0.546s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_original_guards_actual_counters_and_repeatability"
+      ]
+    },
+    {
+      "identity": "negative-sign-guard-removed",
+      "mutant_sha256": "13a74cb39f96af0b3f0c87cd4ed597ee9c568c4a026bbd9aadb8ed1f43cbac3b",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_original_guards_actual_counters_and_repeatability (__main__.HubbardTransferTests.test_original_guards_actual_counters_and_repeatability)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 248, in test_original_guards_actual_counters_and_repeatability\n    self.assertEqual(report,{'attractive_fields':64,'half_filled_fields':256,'negative_witnesses':2,'checks':659,'failures':0})\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 658, 'failures': 0} != {'att[39 chars]s': 256, 'negative_witnesses': 2, 'checks': 659, 'failures': 0}\n  {'attractive_fields': 64,\n-  'checks': 658,\n?              ^\n\n+  'checks': 659,\n?              ^\n\n   'failures': 0,\n   'half_filled_fields': 256,\n   'negative_witnesses': 2}\n\n----------------------------------------------------------------------\nRan 1 test in 0.606s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_original_guards_actual_counters_and_repeatability"
+      ]
+    },
+    {
+      "identity": "legacy-float-admission",
+      "mutant_sha256": "68a30dd46344c875310a562df51cb8b54fe53f4ccab065f4f5bbeb140dc3b2a6",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_legacy_exact_adapters (__main__.HubbardTransferTests.test_legacy_exact_adapters)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 236, in test_legacy_exact_adapters\n    self.refused(evaluate(module.kinetic_matrix,2,edges,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 87, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.012s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_legacy_exact_adapters"
+      ]
+    },
+    {
+      "identity": "cli-refusal-status",
+      "mutant_sha256": "861afcabb133d8e30d3fbf0e60bedece6b85ff8eca0b41c8c8ad4c01b96dba95",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_check_failures_typed_resources_and_cancellation (__main__.HubbardTransferTests.test_check_failures_typed_resources_and_cancellation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 264, in test_check_failures_typed_resources_and_cancellation\n    self.assertEqual(module.main(),1)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 1 test in 0.017s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-hubbard-protected-representations.py",
+      "tests": [
+        "test_check_failures_typed_resources_and_cancellation"
+      ]
+    },
+    {
+      "identity": "refusal-helper-disabled",
+      "mutant_sha256": "738d97e1f55846f382a559bac75c26c07800df97c5b14e4b01583b7f96da329c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_model_preflight_and_refusal_helper_strength (__main__.HubbardTransferTests.test_model_preflight_and_refusal_helper_strength)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 185, in test_model_preflight_and_refusal_helper_strength\n    with self.assertRaises(AssertionError):\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: AssertionError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_hubbard_transfer.py",
+      "tests": [
+        "test_model_preflight_and_refusal_helper_strength"
+      ]
+    },
+    {
+      "identity": "rational-oracle-denominator",
+      "mutant_sha256": "e7f4f389e36f5c5664616d75badf1de4ee33f8542da56f7518a345cad8135e6e",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_generated_fields_against_independent_symbolic_model (__main__.HubbardTransferTests.test_generated_fields_against_independent_symbolic_model)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 98, in test_generated_fields_against_independent_symbolic_model\n    @given(st.integers(1,4),st.integers(0,63),st.integers(1,4),POSITIVE,POSITIVE,POSITIVE,\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 108, in test_generated_fields_against_independent_symbolic_model\n    self.check_field(model,field%model.field_count,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(3, 2), Fraction(3, 2), Fraction(9, 4), -1) != (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1)\n\nFirst differing element 0:\nFraction(3, 2)\nFraction(3, 1)\n\n- (Fraction(3, 2), Fraction(3, 2), Fraction(9, 4), -1)\n?              ^               ^               ^\n\n+ (Fraction(3, 1), Fraction(3, 1), Fraction(9, 1), -1)\n?              ^               ^               ^\n\nFailing test case: test_generated_fields_against_independent_symbolic_model(\n    # The test sometimes passed when commented parts were varied together.\n    self=<__main__.HubbardTransferTests testMethod=test_generated_fields_against_independent_symbolic_model>,\n    sites=1,  # or any other generated value\n    edge_mask=0,  # or any other generated value\n    slices=1,  # or any other generated value\n    r=Fraction(1, 1),  # or any other generated value\n    hs=Fraction(1, 1),  # or any other generated value\n    z=Fraction(1, 2),\n    attractive=False,  # or any other generated value\n    field=0,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1411\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1623\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1627\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1642\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\external\\pythonmpq.py:124\n        (and 11 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 6.888s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_hubbard_transfer.py",
+      "tests": [
+        "test_generated_fields_against_independent_symbolic_model"
+      ]
+    },
+    {
+      "identity": "symbolic-oracle-field-order",
+      "mutant_sha256": "4634b151a28f58fc845fdf80315d107931bee749c83d44ff39bbd294b7a8d29c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_all_original_protected_fields_and_witnesses (__main__.HubbardTransferTests.test_all_original_protected_fields_and_witnesses)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 115, in test_all_original_protected_fields_and_witnesses\n    self.check_field(model,mask,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Fraction(1424063029940525, 31701690482688), Fracti[107 chars], -4) != (Fraction(6334837148800225, 63403380965376), Fracti[110 chars], -2)\n\nFirst differing element 0:\nFraction(1424063029940525, 31701690482688)\nFraction(6334837148800225, 63403380965376)\n\n- (Fraction(1424063029940525, 31701690482688),\n-  Fraction(1424063029940525, 31701690482688),\n-  Fraction(2027955513243388602585037275625, 62812323716259432401731584),\n+ (Fraction(6334837148800225, 63403380965376),\n+  Fraction(6334837148800225, 63403380965376),\n+  Fraction(40130161701819364018156960050625, 1004997179460150918427705344),\n-  -4)\n?   ^\n\n+  -2)\n?   ^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.030s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_hubbard_transfer.py",
+      "tests": [
+        "test_all_original_protected_fields_and_witnesses"
+      ]
+    },
+    {
+      "identity": "symbolic-oracle-spin-channel",
+      "mutant_sha256": "029db70ea7ed3f35bfd8e3c818a3df95371509b143932c34ebff5018ffe9ce67",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_all_original_protected_fields_and_witnesses (__main__.HubbardTransferTests.test_all_original_protected_fields_and_witnesses)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 115, in test_all_original_protected_fields_and_witnesses\n    self.check_field(model,mask,kinetic)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\hubbard-mutation-ou2jkx62\\checks\\tests\\test_hubbard_transfer.py\", line 94, in check_field\n    self.assertEqual((value.d_up,value.d_down,value.weight,value.total_s),oracle(model,mask,kinetic))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Frac[69 chars]625, 45137758519296), Fraction(228409352650759[53 chars], -8) != (Frac[69 chars]625, 11555266180939776), Fraction(228409352650[59 chars], -8)\n\nFirst differing element 1:\nFraction(151132178125890625, 45137758519296)\nFraction(151132178125890625, 11555266180939776)\n\n  (Fraction(151132178125890625, 11555266180939776),\n-  Fraction(151132178125890625, 45137758519296),\n?                               ^     -------\n\n+  Fraction(151132178125890625, 11555266180939776),\n?                               ^^ +++++ +++ +\n\n-  Fraction(22840935265075932707910949462890625, 521578814501447328359509917696),\n+  Fraction(22840935265075932707910949462890625, 133524176512370516060034538930176),\n   -8)\n\n----------------------------------------------------------------------\nRan 1 test in 0.171s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_hubbard_transfer.py",
+      "tests": [
+        "test_all_original_protected_fields_and_witnesses"
+      ]
+    }
+  ],
+  "python": "3.14.7 (main, Aug  7 2026, 02:26:22) [MSC v.1944 64 bit (AMD64)]",
+  "summary": {
+    "counts": {
+      "equivalent": 0,
+      "inconclusive": 1,
+      "invalid": 0,
+      "killed": 58,
+      "survived": 3,
+      "unrun": 0
+    },
+    "detected_fraction": 0.9354838709677419,
+    "eligible": 62
+  }
+}

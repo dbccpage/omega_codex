@@ -1,0 +1,249 @@
+{
+  "schema": "bibliography_repository_check_receipt.v1",
+  "complete": false,
+  "scope": "All bibliography entries and detected numeric/placeholder citation occurrences, targeted primary metadata review, exact source coordinates, unchanged claim/graph/formal bindings and cleanup. Citation presence does not establish claim support.",
+  "custody": {
+    "source_coordinates_roundtripped": 11394,
+    "claims_unchanged": 2383,
+    "bidirectional_claims": 2336,
+    "bibliography_entries": 265,
+    "bibliography_entry_fragments": 560,
+    "bibliography_total_fragments": 590,
+    "layout": 29,
+    "heading": 1,
+    "citation_occurrences": 439,
+    "single_line_candidates_accounted_for": 460,
+    "expanded_number_occurrences": 720,
+    "distinct_referenced_entries": 265,
+    "unresolved_placeholder_occurrences": 4,
+    "split_occurrences": 7,
+    "exact_citation_spans_verified": true,
+    "bibliography_reverse_indexes_verified": true,
+    "source_unit_statuses_unchanged": true,
+    "graph_bindings_unchanged": true,
+    "lean_sources_revalidated": 21,
+    "bound_declarations": 352,
+    "prior_artifacts_revalidated_unchanged": 136,
+    "changed_prior_artifacts": [
+      "README.md"
+    ],
+    "removed_temporary_files_absent": 15,
+    "removed_bytes": 3724684,
+    "full_goal_complete": false
+  },
+  "checks": [
+    {
+      "name": "atlas",
+      "command": "$auditCheck = @'\nimport sys,runpy\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "36b3b4",
+      "wall_time_seconds": 1.7847837,
+      "exit_code": 0,
+      "original_token_count": 31,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    {
+      "name": "atlas_tests",
+      "command": "$auditCheck = @'\nimport sys,runpy\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "749325",
+      "wall_time_seconds": 2.9603645,
+      "exit_code": 0,
+      "original_token_count": 207,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.23s\r\n"
+    }
+  ],
+  "cleanup": {
+    "receipt": "bibliography_cleanup_receipt.json",
+    "files_removed": 15,
+    "bytes_removed": 3724684,
+    "new_worktrees": 0,
+    "new_branches": 0,
+    "attached_managed_worktrees": 0
+  },
+  "limitations": [
+    "Source-unit semantic statuses and inference graph are unchanged: all 590 bibliography-region units remain pending classification and semantic graph integration.",
+    "238 entries received no independent metadata verification in this catalog; some other entries only have limited prior review or explicit unavailability notes.",
+    "The index covers numeric brackets, seven inspected split citations and four unresolved-placeholder occurrences. Non-bracket attribution and full semantic citation-to-claim support are incomplete.",
+    "Original external paper versions, missing sources and the Nash–O'Connor journal/erratum text retain their documented availability limits.",
+    "Earlier fragment gaps, full mathematical and physical specialization, fresh Rust dependency build and final readable edition remain open."
+  ],
+  "recorded_at": "2026-11-13T20:12:29.207651+00:00",
+  "previous_inventory_sha256": "bdba816f215403511880f0a55a430b87dc727618d74f638a041e23917fbcefc2",
+  "prior_inventory_bindings_revalidated_unchanged": 136,
+  "changed_prior_artifacts": [
+    "README.md"
+  ],
+  "bindings": {
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl": "6449420cefa578eb83442124808708f20a1f21242bd08a47e08dde8bd3fa82f3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "fbca4cb8fb774b6f2fa3900fd20873fb6bad8f853f55365359d7c16e0d64c825",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "48ec23f01b2376b753478a40cf7b1dd555f741ff1935e484b86ad11db37419ae",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "b32c4a0f4ca091ec39a0353a98f28733da0212cce30ea45d41daf1ba2e4cdadc",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json": "37219e1c9748a0f7095ba1a89d388b6a17c199145220a5453f99c5b8ad16a40e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "7195ed629ea7998e6afcd9c73a42e51a2938bbffac8748877443c4cbe15ee3c4",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/bibliography_inventory.json": "4d985f880c62e4d4f890d922e0ed5485e8bb3b78328755c04c974665ccc700ef",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/bibliography_inventory.md": "a8afa63dfa4492b23f97eb51b255ebb507d11c56d51ebdcc2da8c7f742bbb448",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/bibliography_citations.json": "7f6854ce36dac9ef3b847f97cb4ed2002bceb6130daeb204aeadd79277f563bd",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/bibliography_citations.md": "194bc330440f7e107e9a0233ce49287ba42239ac3c82028f19257c84b47546e6",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/bibliography_pending_review.md": "57e92cd361f19d9ba1a010ddf242d9496545b9b9e1afdcd00378c79542357c0a",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/bibliography_cleanup_receipt.json": "b503a7677c7e171b711e4eee1a0aa2123e942c21d39778dd68e431c4597af4fe",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md": "e70c0462b25bf45c9bfdbd92386e87268fbb80db06f3a507125cf192c0a2d20a",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_pending_review.md": "8b56fe9731da152a3b3f55c84e777a56e189981c6082af98a043dbffca61ee22",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/torus_determinant_pending_review.md": "722bce64055c02c9b7774f0ab7fab33f420e447180b6f0b5b74e52665ccab317",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_pending_review.md": "d2f63a33df569ce35de46f87161f229a31b5dba3a051a009f635fd610c99f57b"
+  },
+  "formal_source_bindings_revalidated": [
+    {
+      "receipt": "black_hole_regularity_lean_receipt.json",
+      "source": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+      "declarations": 33,
+      "source_sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+      "receipt_sha256": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8"
+    },
+    {
+      "receipt": "calibration_appendix_lean_receipt.json",
+      "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+      "declarations": 10,
+      "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+      "receipt_sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71"
+    },
+    {
+      "receipt": "phase_descent_lean_receipt.json",
+      "source": "lean4/GaugeChargePhaseDescent.lean",
+      "declarations": 4,
+      "source_sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+      "receipt_sha256": "3ff4e396d5e3863b70f30e333b2bd841e48414f0fb23b024a6b3b13cd384d685"
+    },
+    {
+      "receipt": "cosmology_worldline_lean_receipt.json",
+      "source": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+      "declarations": 27,
+      "source_sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3",
+      "receipt_sha256": "01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4"
+    },
+    {
+      "receipt": "dark_sector_lean_receipt.json",
+      "source": "lean4/GaugeDarkSectorObstructions.lean",
+      "declarations": 30,
+      "source_sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+      "receipt_sha256": "87feb3f892bd9ae69f4564d89be34332724dde0fe68a0d96ae421be1f2e606dd"
+    },
+    {
+      "receipt": "determinant_lean_receipt.json",
+      "source": "lean4/GaugeDeterminantInformationLoss.lean",
+      "declarations": 4,
+      "source_sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+      "receipt_sha256": "be0d0da7b61ddf5bffc8fcde8e5602ebfb88df2253a80ae6193aa16d8967cd66"
+    },
+    {
+      "receipt": "five_sphere_lean_receipt.json",
+      "source": "lean4/GaugeFiveSphereObstructions.lean",
+      "declarations": 20,
+      "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+      "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a"
+    },
+    {
+      "receipt": "flavor_phase_lean_receipt.json",
+      "source": "lean4/GaugeFlavorPhaseObstructions.lean",
+      "declarations": 30,
+      "source_sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+      "receipt_sha256": "2df61b233ba25f9faac45cdf995cba26a8819e5302099256482fcd92b595cd7a"
+    },
+    {
+      "receipt": "gravity_measurement_lean_receipt.json",
+      "source": "lean4/GaugeGravityMeasurementObstructions.lean",
+      "declarations": 28,
+      "source_sha256": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+      "receipt_sha256": "7d44005f68075f5ece30a738d5715540e06a1d3a9199a771ac6d2cd0d1d8abae"
+    },
+    {
+      "receipt": "neutrino_mode_lean_receipt.json",
+      "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+      "declarations": 16,
+      "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+      "receipt_sha256": "d5feaf5ff1540e8263ea40618f1d195e73f4f475189a5e57d071676cf338be94"
+    },
+    {
+      "receipt": "phase_information_lean_receipt.json",
+      "source": "lean4/GaugePhaseInformationLoss.lean",
+      "declarations": 5,
+      "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+      "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483"
+    },
+    {
+      "receipt": "regularization_anomaly_lean_receipt.json",
+      "source": "lean4/GaugeRegularizationAnomalyObstructions.lean",
+      "declarations": 41,
+      "source_sha256": "891b3646072cb0ff94717c7415e24a50c423f4bc0daf6261293957411a94c7a1",
+      "receipt_sha256": "678a8d82dadaf8404921ae0081e7cd4293156c9d22a787ff8ac836315ddf4a5e"
+    },
+    {
+      "receipt": "renormalization_predictions_lean_receipt.json",
+      "source": "lean4/GaugeRenormalizationPredictionObstructions.lean",
+      "declarations": 23,
+      "source_sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+      "receipt_sha256": "9204f85cc781cec1399b6de21158794ae2769b47f2372ed753912a07d7f9bb21"
+    },
+    {
+      "receipt": "right_action_lean_receipt.json",
+      "source": "lean4/GaugeRightActionEquivariance.lean",
+      "declarations": 3,
+      "source_sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
+      "receipt_sha256": "2b2439c5ed20aec955129a86cff2f592deae9b7a5ba67e2eda894938c5a45d3c"
+    },
+    {
+      "receipt": "spectral_determinant_lean_receipt.json",
+      "source": "lean4/GaugeSpectralDeterminantObstruction.lean",
+      "declarations": 5,
+      "source_sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+      "receipt_sha256": "7aebc8d47f51ce99305e3cc5057d5b52eed740c94cd349da0be32c8f5b3c5dad"
+    },
+    {
+      "receipt": "spectral_reduction_lean_receipt.json",
+      "source": "lean4/GaugeSpectralReductionObstructions.lean",
+      "declarations": 8,
+      "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+      "receipt_sha256": "d869017f7dcf02ac4921e6cb4194b2f7fe668a0cc16d791f50cee3b03f1db96a"
+    },
+    {
+      "receipt": "torsion_quadratic_lean_receipt.json",
+      "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+      "declarations": 8,
+      "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+      "receipt_sha256": "46dfed2d2fecb3cf0a51c6fe76886841ebc9a1ddc2d999bba473b897ed3a78d7"
+    },
+    {
+      "receipt": "torsor_origin_lean_receipt.json",
+      "source": "lean4/GaugeTorsorOriginObstruction.lean",
+      "declarations": 4,
+      "source_sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8",
+      "receipt_sha256": "88b61088f4e0557d6344b1281b806726f0fc5ef045826c4df1297fd77e4f12f7"
+    },
+    {
+      "receipt": "torus_spectral_lean_receipt.json",
+      "source": "lean4/GaugeTorusSpectralChecks.lean",
+      "declarations": 21,
+      "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+      "receipt_sha256": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0"
+    },
+    {
+      "source": "lean4/GaugeAuthorForcingCore.lean",
+      "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+      "receipt": "author_forcing_core_lean_receipt.json",
+      "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+      "declarations": 10
+    },
+    {
+      "source": "lean4/GaugeFormalBayesChecks.lean",
+      "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+      "receipt": "formal_bayes_lean_receipt.json",
+      "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+      "declarations": 22
+    }
+  ],
+  "implementation_changed": false,
+  "graph_changed": false,
+  "lean_rebuilt_in_this_pass": false,
+  "rust_rebuilt_or_replayed_in_this_pass": false,
+  "existing_graph_receipt_revalidated": true
+}

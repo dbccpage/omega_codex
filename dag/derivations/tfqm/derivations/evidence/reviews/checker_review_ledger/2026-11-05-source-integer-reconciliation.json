@@ -1,0 +1,189 @@
+{
+  "AuthorityEffect": "None",
+  "writes": [
+    {
+      "path": "dag/derivations/implementation/checker_support/integer_quadratic_equation.py",
+      "before_sha256": null,
+      "after_sha256": "7c8ae4c920631ff105ba510ce3eea40b223e3eac9af6f30988375d53770fc9d4"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/integer_quadratic_equation.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "000f96dd49ef4c670cd19db2f3632a3f265f22b40e8106772adda1edeb5a3683"
+    },
+    {
+      "path": "dag/derivations/independent/checks/fq-gap-continuum-hilbert-lift.py",
+      "before_sha256": "be8a80956d91bbabee7c04f640e5cc9afb338d255acf59353d06bbf176411cad",
+      "after_sha256": "ac5de287d679bae9ebf16255bebb2619b5360836dcb7e4503a5614491656e503"
+    },
+    {
+      "path": "dag/derivations/independent/checks/fq-gap-continuum-hilbert-lift.contract.score.yaml",
+      "before_sha256": "a10bd03a42bb346e3e159ddf2c2a43e047a17926fbb0f26cc57deb6b226d9a20",
+      "after_sha256": "d9a921f6c64a2f9bf26f5da222a7065cc4e21ebcf7f6156689eff0ed54856efe"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_integer_obstructions.py",
+      "before_sha256": null,
+      "after_sha256": "3707b1e8024f4487aff9eebdc1c959ae94f470874f8ccc1fa9f102cd9387f23b"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_integer_obstructions.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "ca7651c4c92c7a9e6d8854b8b66c3771424a88c2a10f5e05e4fcccf2c43559dc"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/integer_obstructions_mutations.json",
+      "before_sha256": null,
+      "after_sha256": "86b91bbae749ace97655cbdfa07e3ed8198581387d995eb2cd1ef7145b312a99"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-closure-inputs.json",
+      "before_sha256": null,
+      "after_sha256": "5536c69f694f267a5855add560e2e1696db5be5aa34bfa64f8b6fb5623a371e7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-initial-manifest.json",
+      "before_sha256": null,
+      "after_sha256": "37a919911ee6cb7f2224d23bbe85ee393a6f174e5a0c41de5e77160513f52e45"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-initial-quality.json",
+      "before_sha256": null,
+      "after_sha256": "7161cc98d75dc75d81a07289ba2b9344171c8e7fc9dcfc5ab5936d49142cbf72"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-initial-review.json",
+      "before_sha256": null,
+      "after_sha256": "5c4ea0df2dfaaad4bf810793de4fb44f5b53bfb04f12d6823f429e40b0fcfb83"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-initial-test_integer_obstructions.py.txt",
+      "before_sha256": null,
+      "after_sha256": "de4e3b040e5634f8855e69dae1526c32241832b503937cffbb9b3a3f810363b5"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-initial-typing-failure.json",
+      "before_sha256": null,
+      "after_sha256": "a5ea3aed921b4bc86013cb8abe1b32143dc6af3aec0a216ef1614024f01258e8"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-mutations-final.json",
+      "before_sha256": null,
+      "after_sha256": "8c1bbbb994a46e6c28e0778c2cb2136f374e692ad7ddf1bdea2371b1c950c4d7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "4edd8d56ee1d510a4cf7dbb9dd3d45c9798a790f5571b059dc9f4d9c8b36118c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-continuum-hilbert-lift.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "a10bd03a42bb346e3e159ddf2c2a43e047a17926fbb0f26cc57deb6b226d9a20"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-continuum-hilbert-lift.py.txt",
+      "before_sha256": null,
+      "after_sha256": "be8a80956d91bbabee7c04f640e5cc9afb338d255acf59353d06bbf176411cad"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-stone-continuous-time.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "7920c9a78543a44ee51b984742e3aeb347b417b37e99a20fe43ce312e3a76aa8"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-stone-continuous-time.py.txt",
+      "before_sha256": null,
+      "after_sha256": "2b49b9776fbb92c59475e62eec8dba31a27e5439f9de78e80ff66d3761abff9c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-u1-circle.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "27d10bb10578b3eb23a4e9ae451df163dff8787a5e20789d6577fc180ab47a1a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-u1-circle.py.txt",
+      "before_sha256": null,
+      "after_sha256": "3cadf9cad009a4e36b375a1119114491f2524be1d839f6546bbbccfd719c2ba7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-quality.json",
+      "before_sha256": null,
+      "after_sha256": "56226602850f37d5ee02a4377e86507b1b74c3597dadfe8e86409ca0daff1763"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-03-integer-obstructions-requirements.json",
+      "before_sha256": null,
+      "after_sha256": "3a6ce80e7cf7aee02b8aff5f1aabb7e5135a4f6fded28175bedb55cb83e87013"
+    }
+  ],
+  "removed": [
+    {
+      "path": "checks/independent/fq-gap-stone-continuous-time.py",
+      "sha256": "2b49b9776fbb92c59475e62eec8dba31a27e5439f9de78e80ff66d3761abff9c",
+      "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-stone-continuous-time.py.txt"
+    },
+    {
+      "path": "checks/independent/fq-gap-stone-continuous-time.contract.score.yaml",
+      "sha256": "7920c9a78543a44ee51b984742e3aeb347b417b37e99a20fe43ce312e3a76aa8",
+      "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-stone-continuous-time.contract.score.yaml.txt"
+    },
+    {
+      "path": "checks/independent/fq-gap-u1-circle.py",
+      "sha256": "3cadf9cad009a4e36b375a1119114491f2524be1d839f6546bbbccfd719c2ba7",
+      "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-u1-circle.py.txt"
+    },
+    {
+      "path": "checks/independent/fq-gap-u1-circle.contract.score.yaml",
+      "sha256": "27d10bb10578b3eb23a4e9ae451df163dff8787a5e20789d6577fc180ab47a1a",
+      "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-u1-circle.contract.score.yaml.txt"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/implementation/checker_support/integer_quadratic_equation.py",
+        "dag/derivations/independent/checks/fq-gap-continuum-hilbert-lift.py",
+        "dag/derivations/implementation/checker_tests/test_integer_obstructions.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 3 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_integer_obstructions.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "................\n----------------------------------------------------------------------\nRan 16 tests in 0.929s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_integer_obstructions.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "................\n----------------------------------------------------------------------\nRan 16 tests in 1.291s\n\nOK\n"
+    }
+  ]
+}

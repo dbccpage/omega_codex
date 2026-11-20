@@ -1,0 +1,295 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "0ec458389589f4c8c850d751c56198f7ef940f19",
+  "result": "Lean module DressingFieldBphzContinuumFence compiles under Lean 4.35.0 with pinned Mathlib v4.35.0, built through lake from the non-default DressingFieldBphzContinuumFence library. Printed axioms are among propext, Classical.choice and Quot.sound. The outcome is Narrowed: six declared forests and an order-0 numerator identity, not a Feynman integrand and not continuum integration.",
+  "proof_boundary": "General finite subtraction over supplied pairwise commuting additive idempotents, with kernel, fixed-point, idempotence, concatenation and subfamily absorption proofs. Order-zero evaluation is a client. No general forest formula for noncommuting Taylor operators, Feynman integrand or continuum convergence.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "2fc828ac634b2d18751a8fcb94c6d6e17d5517add19a411cb1536abe389b3796",
+    "library": "DressingFieldBphzContinuumFence (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "lake --no-cache -d lean4 build DressingFieldBphzContinuumFence",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DressingFieldBphzContinuumFence",
+        "dag_node": "DFM-BPHZ-CONTINUUM-FENCE",
+        "source": "lean4/DressingFieldBphzContinuumFence.lean",
+        "sha256": "878e25acc8ba9a63eec10dd9d436f8cb5b578fde0e0faca4e6d736b681a0fcaf",
+        "sha256_after_build": "878e25acc8ba9a63eec10dd9d436f8cb5b578fde0e0faca4e6d736b681a0fcaf",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DressingFieldBphzContinuumFence.evaluations_compatible",
+          "DressingFieldBphzContinuumFence.sixSum_is_reduction",
+          "DressingFieldBphzContinuumFence.Subtraction.Projector.kills_remainder",
+          "DressingFieldBphzContinuumFence.Subtraction.map_remainder",
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_fixed",
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_killed",
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_idempotent",
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_fixed_iff",
+          "DressingFieldBphzContinuumFence.Subtraction.kernelProjector",
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_append",
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_absorbs",
+          "DressingFieldBphzContinuumFence.share_edge_two",
+          "DressingFieldBphzContinuumFence.sixSum_eq_inclusion",
+          "DressingFieldBphzContinuumFence.numerator_is_7xy",
+          "DressingFieldBphzContinuumFence.quotient_is_seven",
+          "DressingFieldBphzContinuumFence.threeSum_eq",
+          "DressingFieldBphzContinuumFence.omitted_graph_remainder",
+          "DressingFieldBphzContinuumFence.witness_half_third",
+          "DressingFieldBphzContinuumFence.sector_value",
+          "DressingFieldBphzContinuumFence.sector_ne_seven",
+          "DressingFieldBphzContinuumFence.sector_formal_zero",
+          "DressingFieldBphzContinuumFence.not_compatible_LR",
+          "DressingFieldBphzContinuumFence.compatible_LG",
+          "DressingFieldBphzContinuumFence.compatible_RG",
+          "DressingFieldBphzContinuumFence.overlapping_excluded_iff",
+          "DressingFieldBphzContinuumFence.overlapping_forest_count",
+          "DressingFieldBphzContinuumFence.nested_all_compatible",
+          "DressingFieldBphzContinuumFence.nested_forest_count"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DressingFieldBphzContinuumFence.evaluations_compatible": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.sixSum_is_reduction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.Projector.kills_remainder": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.map_remainder": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_fixed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_killed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_idempotent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_fixed_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.kernelProjector": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_append": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.Subtraction.reduce_absorbs": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.share_edge_two": [
+            "propext"
+          ],
+          "DressingFieldBphzContinuumFence.sixSum_eq_inclusion": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.numerator_is_7xy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.quotient_is_seven": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.threeSum_eq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.omitted_graph_remainder": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.witness_half_third": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.sector_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.sector_ne_seven": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.sector_formal_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldBphzContinuumFence.not_compatible_LR": [],
+          "DressingFieldBphzContinuumFence.compatible_LG": [],
+          "DressingFieldBphzContinuumFence.compatible_RG": [],
+          "DressingFieldBphzContinuumFence.overlapping_excluded_iff": [],
+          "DressingFieldBphzContinuumFence.overlapping_forest_count": [],
+          "DressingFieldBphzContinuumFence.nested_all_compatible": [],
+          "DressingFieldBphzContinuumFence.nested_forest_count": []
+        },
+        "stdout": "\u26a0 [841/842] Built DressingFieldBphzContinuumFence (40s)\nwarning: DressingFieldBphzContinuumFence.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldBphzContinuumFence.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: DressingFieldBphzContinuumFence.lean:285:0: 'DressingFieldBphzContinuumFence.evaluations_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:286:0: 'DressingFieldBphzContinuumFence.sixSum_is_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:287:0: 'DressingFieldBphzContinuumFence.Subtraction.Projector.kills_remainder' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:288:0: 'DressingFieldBphzContinuumFence.Subtraction.map_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:289:0: 'DressingFieldBphzContinuumFence.Subtraction.reduce_fixed' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:290:0: 'DressingFieldBphzContinuumFence.Subtraction.reduce_killed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:291:0: 'DressingFieldBphzContinuumFence.Subtraction.reduce_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:292:0: 'DressingFieldBphzContinuumFence.Subtraction.reduce_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:293:0: 'DressingFieldBphzContinuumFence.Subtraction.kernelProjector' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:294:0: 'DressingFieldBphzContinuumFence.Subtraction.reduce_append' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:295:0: 'DressingFieldBphzContinuumFence.Subtraction.reduce_absorbs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:296:0: 'DressingFieldBphzContinuumFence.share_edge_two' depends on axioms: [propext]\ninfo: DressingFieldBphzContinuumFence.lean:297:0: 'DressingFieldBphzContinuumFence.not_compatible_LR' does not depend on any axioms\ninfo: DressingFieldBphzContinuumFence.lean:298:0: 'DressingFieldBphzContinuumFence.compatible_LG' does not depend on any axioms\ninfo: DressingFieldBphzContinuumFence.lean:299:0: 'DressingFieldBphzContinuumFence.compatible_RG' does not depend on any axioms\ninfo: DressingFieldBphzContinuumFence.lean:300:0: 'DressingFieldBphzContinuumFence.overlapping_excluded_iff' does not depend on any axioms\ninfo: DressingFieldBphzContinuumFence.lean:301:0: 'DressingFieldBphzContinuumFence.overlapping_forest_count' does not depend on any axioms\ninfo: DressingFieldBphzContinuumFence.lean:302:0: 'DressingFieldBphzContinuumFence.nested_all_compatible' does not depend on any axioms\ninfo: DressingFieldBphzContinuumFence.lean:303:0: 'DressingFieldBphzContinuumFence.nested_forest_count' does not depend on any axioms\ninfo: DressingFieldBphzContinuumFence.lean:304:0: 'DressingFieldBphzContinuumFence.sixSum_eq_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:305:0: 'DressingFieldBphzContinuumFence.numerator_is_7xy' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:306:0: 'DressingFieldBphzContinuumFence.quotient_is_seven' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:307:0: 'DressingFieldBphzContinuumFence.threeSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:308:0: 'DressingFieldBphzContinuumFence.omitted_graph_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:309:0: 'DressingFieldBphzContinuumFence.witness_half_third' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:310:0: 'DressingFieldBphzContinuumFence.sector_value' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:311:0: 'DressingFieldBphzContinuumFence.sector_ne_seven' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldBphzContinuumFence.lean:312:0: 'DressingFieldBphzContinuumFence.sector_formal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (842 jobs).\n",
+        "stderr": ""
+      }
+    ],
+    "cwd": "."
+  },
+  "historical_replays": [
+    {
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lakefile_sha256": "7784208de5d6e0c7d725650bcdc0640eab0f69e55a722448100e1f067a77b26a",
+      "library": "DressingFieldBphzContinuumFence (lean_lib in lean4/lakefile.lean; not a default target)",
+      "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+      "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+      "command": "cd lean4 && lake build DressingFieldBphzContinuumFence",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "results": [
+        {
+          "module": "DressingFieldBphzContinuumFence",
+          "dag_node": "DFM-BPHZ-CONTINUUM-FENCE",
+          "source": "lean4/DressingFieldBphzContinuumFence.lean",
+          "sha256": "cd03332ae8a26bce3741327cc8b3c3fe772d23f7e0b4b2dda38cdb26e5b91bcf",
+          "sha256_after_build": "cd03332ae8a26bce3741327cc8b3c3fe772d23f7e0b4b2dda38cdb26e5b91bcf",
+          "source_unchanged_during_build": true,
+          "exit_code": 0,
+          "seconds": 9.1,
+          "admission_scan_passed": true,
+          "axiom_audit_passed": true,
+          "anchors": [
+            "DressingFieldBphzContinuumFence.share_edge_two",
+            "DressingFieldBphzContinuumFence.not_compatible_LR",
+            "DressingFieldBphzContinuumFence.compatible_LG",
+            "DressingFieldBphzContinuumFence.compatible_RG",
+            "DressingFieldBphzContinuumFence.overlapping_excluded_iff",
+            "DressingFieldBphzContinuumFence.overlapping_forest_count",
+            "DressingFieldBphzContinuumFence.nested_all_compatible",
+            "DressingFieldBphzContinuumFence.nested_forest_count",
+            "DressingFieldBphzContinuumFence.sixSum_eq_inclusion",
+            "DressingFieldBphzContinuumFence.numerator_is_7xy",
+            "DressingFieldBphzContinuumFence.quotient_is_seven",
+            "DressingFieldBphzContinuumFence.threeSum_eq",
+            "DressingFieldBphzContinuumFence.omitted_graph_remainder",
+            "DressingFieldBphzContinuumFence.witness_half_third",
+            "DressingFieldBphzContinuumFence.sector_value",
+            "DressingFieldBphzContinuumFence.sector_ne_seven",
+            "DressingFieldBphzContinuumFence.sector_formal_zero"
+          ],
+          "anchors_reported": true,
+          "axioms": {
+            "DressingFieldBphzContinuumFence.share_edge_two": [
+              "propext"
+            ],
+            "DressingFieldBphzContinuumFence.not_compatible_LR": [],
+            "DressingFieldBphzContinuumFence.compatible_LG": [],
+            "DressingFieldBphzContinuumFence.compatible_RG": [],
+            "DressingFieldBphzContinuumFence.overlapping_excluded_iff": [],
+            "DressingFieldBphzContinuumFence.overlapping_forest_count": [],
+            "DressingFieldBphzContinuumFence.nested_all_compatible": [],
+            "DressingFieldBphzContinuumFence.nested_forest_count": [],
+            "DressingFieldBphzContinuumFence.sixSum_eq_inclusion": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.numerator_is_7xy": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.quotient_is_seven": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.threeSum_eq": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.omitted_graph_remainder": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.witness_half_third": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.sector_value": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.sector_ne_seven": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldBphzContinuumFence.sector_formal_zero": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

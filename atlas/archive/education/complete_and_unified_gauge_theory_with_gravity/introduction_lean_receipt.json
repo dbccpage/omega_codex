@@ -1,0 +1,38 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T20:34:19.792190+00:00",
+  "command": "lake env lean GaugeIntroductionChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeIntroductionChecks.normalized_vector_not_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeIntroductionChecks.nonzero_scaled_normalized_vector_not_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeIntroductionChecks.arbitrarily_many_points_fit_two_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeIntroductionChecks.some_three_point_data_have_no_affine_fit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "actual_result": {
+    "chunk_id": "14e756",
+    "wall_time_seconds": 9.8167345,
+    "exit_code": 0,
+    "original_token_count": 129,
+    "output": "'GaugeIntroductionChecks.normalized_vector_not_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeIntroductionChecks.nonzero_scaled_normalized_vector_not_horizontal' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeIntroductionChecks.arbitrarily_many_points_fit_two_coefficients' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeIntroductionChecks.some_three_point_data_have_no_affine_fit' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "scope": "Pointwise linear-functional obstruction to horizontal Reeb identification; arbitrary-size exact two-coefficient fit with distinct abscissas, and a contrasting three-point obstruction. No global contact geometry or physical model-selection history is proved.",
+  "source": "lean4/GaugeIntroductionChecks.lean",
+  "source_sha256": "ecf9433383ccd304865fe68f21531caecb67c063a8aa9ffaf9c6f1c93c8c1fc0",
+  "declarations": [
+    "GaugeIntroductionChecks.normalized_vector_not_horizontal",
+    "GaugeIntroductionChecks.nonzero_scaled_normalized_vector_not_horizontal",
+    "GaugeIntroductionChecks.arbitrarily_many_points_fit_two_coefficients",
+    "GaugeIntroductionChecks.some_three_point_data_have_no_affine_fit"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": [],
+  "repository_acceptance_score": null,
+  "prior_failed_attempts": [
+    "An unused Mathlib.Tactic.Omega import had no cached module; removed.",
+    "An injectivity cast needed explicit unfolding of the lambda; repaired. No failed elaboration is accepted as evidence."
+  ]
+}

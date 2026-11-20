@@ -1,0 +1,68 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T17:40:26.611106+00:00",
+  "review_base": "a8c222166bbc903c3f884fcefd9c15232c20c41e",
+  "source_state": "Working tree including review repairs; source identity is bound by SHA-256.",
+  "proof_boundary": "Campaign: AUTH-DTM2-INPUT-REQUEST-PLANNED — Narrowed: one closed request list and one missing header; status is not promoted. Standalone Lean replay; no Mathlib dependency is imported by this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "lean lean4/ComputabilityDtm2InputRequestPlanned.lean",
+    "cwd": ".",
+    "results": [
+      {
+        "module": "ComputabilityDtm2InputRequestPlanned",
+        "dag_node": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
+        "source": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+        "sha256": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651",
+        "sha256_after_build": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ComputabilityDtm2InputRequestPlanned.oneRequestEncoding",
+          "ComputabilityDtm2InputRequestPlanned.zeroHeadDiffersFromHeader"
+        ],
+        "axioms": {
+          "ComputabilityDtm2InputRequestPlanned.oneRequestEncoding": [],
+          "ComputabilityDtm2InputRequestPlanned.zeroHeadDiffersFromHeader": []
+        },
+        "output": "'ComputabilityDtm2InputRequestPlanned.oneRequestEncoding' does not depend on any axioms\n'ComputabilityDtm2InputRequestPlanned.zeroHeadDiffersFromHeader' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/auth-dtm2-input-request-planned.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.012,
+    "output": "header_is_1: True\nfuel_is_2: True\nmachine_length_is_1: True\nsegment_is_7: True\ninput_is_3_4: True\nencode_request: True\nlength_6: True\nmissing_begins_with_0: True\nzero_differs_from_header: True\nfailures=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pr-review/371/lakefile-reviewed.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 3.32,
+    "output": ""
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

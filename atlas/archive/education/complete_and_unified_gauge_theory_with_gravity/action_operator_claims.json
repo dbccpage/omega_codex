@@ -1,0 +1,4785 @@
+{
+  "schema": "atomic_review_claims.v2",
+  "complete": false,
+  "source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "page_range": [
+    66,
+    75
+  ],
+  "scope": "Provisional source-linked assessment; all substantive extracted fragments in these pages assigned, but atomic completeness and formal coverage remain open.",
+  "claims": [
+    {
+      "id": "action_ym_critical_points",
+      "source_ranges": [
+        [
+          66,
+          3,
+          7
+        ]
+      ],
+      "statement": "Yang-Mills critical points are instantons or anti-instantons classified by the index theorem.",
+      "premises": [
+        "Four-dimensional gauge theory, later applied to odd spheres"
+      ],
+      "verdict": "overbroad_classification",
+      "reason": "Self-duality gives a special class of Yang-Mills solutions. An elliptic index gives a virtual dimension, not all critical connections.",
+      "repair_cost": "Separate the equation, self-dual subclass, deformation complex and any solution-classification theorem.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_003",
+        "page_066_line_004",
+        "page_066_line_005",
+        "page_066_line_006",
+        "page_066_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_003",
+          "pdf_page": 66,
+          "transcription_lf_line": 2927,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_004",
+          "pdf_page": 66,
+          "transcription_lf_line": 2928,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_005",
+          "pdf_page": 66,
+          "transcription_lf_line": 2929,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_006",
+          "pdf_page": 66,
+          "transcription_lf_line": 2930,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_007",
+          "pdf_page": 66,
+          "transcription_lf_line": 2931,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_term_three_degree",
+      "source_ranges": [
+        [
+          66,
+          8,
+          19
+        ]
+      ],
+      "statement": "The contact-curvature monomial is a top form and alpha wedge alpha vanishes.",
+      "premises": [
+        "Contact one-form; curvature two-form; n>=1"
+      ],
+      "verdict": "degree_correct_scalar_typing_missing",
+      "reason": "The degree is 1+2+2(n-1)=2n+1. Non-Abelian F still needs an invariant scalar contraction. An invariant linear functional on a semisimple algebra is zero.",
+      "repair_cost": "Specify a scalar contraction; ordinary trace F cannot supply the asserted non-Abelian vertices.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_008",
+        "page_066_line_009",
+        "page_066_line_010",
+        "page_066_line_011",
+        "page_066_line_012",
+        "page_066_line_013",
+        "page_066_line_014",
+        "page_066_line_015",
+        "page_066_line_016",
+        "page_066_line_017",
+        "page_066_line_018",
+        "page_066_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_008",
+          "pdf_page": 66,
+          "transcription_lf_line": 2932,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_009",
+          "pdf_page": 66,
+          "transcription_lf_line": 2933,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_010",
+          "pdf_page": 66,
+          "transcription_lf_line": 2934,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_011",
+          "pdf_page": 66,
+          "transcription_lf_line": 2935,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_012",
+          "pdf_page": 66,
+          "transcription_lf_line": 2936,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_013",
+          "pdf_page": 66,
+          "transcription_lf_line": 2937,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_014",
+          "pdf_page": 66,
+          "transcription_lf_line": 2938,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_015",
+          "pdf_page": 66,
+          "transcription_lf_line": 2939,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_016",
+          "pdf_page": 66,
+          "transcription_lf_line": 2940,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_017",
+          "pdf_page": 66,
+          "transcription_lf_line": 2941,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_018",
+          "pdf_page": 66,
+          "transcription_lf_line": 2942,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_019",
+          "pdf_page": 66,
+          "transcription_lf_line": 2943,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_degree_exhaustion",
+      "source_ranges": [
+        [
+          66,
+          20,
+          28
+        ]
+      ],
+      "statement": "Higher powers of curvature overshoot the degree; the displayed monomial is unique.",
+      "premises": [
+        "Linearity in F is additionally required"
+      ],
+      "verdict": "extra_restriction_not_derived",
+      "reason": "For n>=2, alpha wedge Tr(F wedge F) wedge (d alpha)^(n-2) has degree 2n+1. Linearity excludes it by assumption, not degree.",
+      "repair_cost": "Justify restricting contact couplings to linear order while the action already permits curvature squared.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_020",
+        "page_066_line_021",
+        "page_066_line_022",
+        "page_066_line_023",
+        "page_066_line_024",
+        "page_066_line_025",
+        "page_066_line_026",
+        "page_066_line_027",
+        "page_066_line_028"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_020",
+          "pdf_page": 66,
+          "transcription_lf_line": 2944,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_021",
+          "pdf_page": 66,
+          "transcription_lf_line": 2945,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_022",
+          "pdf_page": 66,
+          "transcription_lf_line": 2946,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_023",
+          "pdf_page": 66,
+          "transcription_lf_line": 2947,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_024",
+          "pdf_page": 66,
+          "transcription_lf_line": 2948,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_025",
+          "pdf_page": 66,
+          "transcription_lf_line": 2949,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_026",
+          "pdf_page": 66,
+          "transcription_lf_line": 2950,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_027",
+          "pdf_page": 66,
+          "transcription_lf_line": 2951,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_028",
+          "pdf_page": 66,
+          "transcription_lf_line": 2952,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_term_three_matter",
+      "source_ranges": [
+        [
+          66,
+          28,
+          30
+        ],
+        [
+          72,
+          20,
+          33
+        ]
+      ],
+      "statement": "Term III generates every gauge-matter vertex and chirality.",
+      "premises": [
+        "Connection Fourier expansion"
+      ],
+      "verdict": "unsupported_field_identification",
+      "reason": "Equation (32) is linear plus quadratic in connection coefficients. No spinor variables, statistics or map yielding the claimed trilinear matter vertex is supplied.",
+      "repair_cost": "Define matter, representations, scalar contraction and field map, then derive the interaction and coefficients.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_028",
+        "page_066_line_029",
+        "page_066_line_030",
+        "page_072_line_020",
+        "page_072_line_021",
+        "page_072_line_022",
+        "page_072_line_023",
+        "page_072_line_024",
+        "page_072_line_025",
+        "page_072_line_026",
+        "page_072_line_027",
+        "page_072_line_028",
+        "page_072_line_029",
+        "page_072_line_030",
+        "page_072_line_031",
+        "page_072_line_032",
+        "page_072_line_033"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_028",
+          "pdf_page": 66,
+          "transcription_lf_line": 2952,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_029",
+          "pdf_page": 66,
+          "transcription_lf_line": 2953,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_030",
+          "pdf_page": 66,
+          "transcription_lf_line": 2954,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_020",
+          "pdf_page": 72,
+          "transcription_lf_line": 3249,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_021",
+          "pdf_page": 72,
+          "transcription_lf_line": 3250,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_022",
+          "pdf_page": 72,
+          "transcription_lf_line": 3251,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_023",
+          "pdf_page": 72,
+          "transcription_lf_line": 3252,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_024",
+          "pdf_page": 72,
+          "transcription_lf_line": 3253,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_025",
+          "pdf_page": 72,
+          "transcription_lf_line": 3254,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_026",
+          "pdf_page": 72,
+          "transcription_lf_line": 3255,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_027",
+          "pdf_page": 72,
+          "transcription_lf_line": 3256,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_028",
+          "pdf_page": 72,
+          "transcription_lf_line": 3257,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_029",
+          "pdf_page": 72,
+          "transcription_lf_line": 3258,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_030",
+          "pdf_page": 72,
+          "transcription_lf_line": 3259,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_031",
+          "pdf_page": 72,
+          "transcription_lf_line": 3260,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_032",
+          "pdf_page": 72,
+          "transcription_lf_line": 3261,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_033",
+          "pdf_page": 72,
+          "transcription_lf_line": 3262,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_gamma_normalization",
+      "source_ranges": [
+        [
+          66,
+          31,
+          33
+        ]
+      ],
+      "statement": "Gamma is fixed by reproducing standard couplings.",
+      "premises": [
+        "Matching to a target interaction"
+      ],
+      "verdict": "matching_input",
+      "reason": "A coefficient chosen to match a target is an input unless the target value and normalization are independently derived.",
+      "repair_cost": "Label the matching condition and audit Part III for independent elimination of that freedom.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_031",
+        "page_066_line_032",
+        "page_066_line_033"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_031",
+          "pdf_page": 66,
+          "transcription_lf_line": 2955,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_032",
+          "pdf_page": 66,
+          "transcription_lf_line": 2956,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_033",
+          "pdf_page": 66,
+          "transcription_lf_line": 2957,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_chern_simons_identification",
+      "source_ranges": [
+        [
+          66,
+          34,
+          40
+        ]
+      ],
+      "statement": "Alpha wedge F is the Chern-Simons coupling, canonically extended to higher shells.",
+      "premises": [
+        "Contact form and gauge connection"
+      ],
+      "verdict": "missing_identification",
+      "reason": "For an Abelian A=alpha, alpha wedge d alpha is a Chern-Simons density. For unrelated non-Abelian A, alpha wedge F is not Tr(A wedge dA+(2/3)A cubed).",
+      "repair_cost": "Restrict the identity to its Abelian case or supply the transgression polynomial and connection data.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_034",
+        "page_066_line_035",
+        "page_066_line_036",
+        "page_066_line_037",
+        "page_066_line_038",
+        "page_066_line_039",
+        "page_066_line_040"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_034",
+          "pdf_page": 66,
+          "transcription_lf_line": 2958,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_035",
+          "pdf_page": 66,
+          "transcription_lf_line": 2959,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_036",
+          "pdf_page": 66,
+          "transcription_lf_line": 2960,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_037",
+          "pdf_page": 66,
+          "transcription_lf_line": 2961,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_038",
+          "pdf_page": 66,
+          "transcription_lf_line": 2962,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_039",
+          "pdf_page": 66,
+          "transcription_lf_line": 2963,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_040",
+          "pdf_page": 66,
+          "transcription_lf_line": 2964,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_action_exhaustiveness",
+      "source_ranges": [
+        [
+          66,
+          41,
+          50
+        ]
+      ],
+      "statement": "Every admissible density is a combination of Terms I, II and III.",
+      "premises": [
+        "Listed forms, derivative orders and Hodge star"
+      ],
+      "verdict": "not_established",
+      "reason": "Degree partitions do not classify invariant contractions or scalar coefficients. Quadratic contact-curvature terms and mixed torsion contractions have not been excluded.",
+      "repair_cost": "Specify locality, polynomial order, symmetry and field dependence, then classify that class. Chern-Weil cohomology does not classify all metric-dependent actions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_041",
+        "page_066_line_042",
+        "page_066_line_043",
+        "page_066_line_044",
+        "page_066_line_045",
+        "page_066_line_046",
+        "page_066_line_047",
+        "page_066_line_048",
+        "page_066_line_049",
+        "page_066_line_050"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_041",
+          "pdf_page": 66,
+          "transcription_lf_line": 2965,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_042",
+          "pdf_page": 66,
+          "transcription_lf_line": 2966,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_043",
+          "pdf_page": 66,
+          "transcription_lf_line": 2967,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_044",
+          "pdf_page": 66,
+          "transcription_lf_line": 2968,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_045",
+          "pdf_page": 66,
+          "transcription_lf_line": 2969,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_046",
+          "pdf_page": 66,
+          "transcription_lf_line": 2970,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_047",
+          "pdf_page": 66,
+          "transcription_lf_line": 2971,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_048",
+          "pdf_page": 66,
+          "transcription_lf_line": 2972,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_049",
+          "pdf_page": 66,
+          "transcription_lf_line": 2973,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_050",
+          "pdf_page": 66,
+          "transcription_lf_line": 2974,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_canonical_torsion",
+      "source_ranges": [
+        [
+          66,
+          51,
+          53
+        ],
+        [
+          67,
+          3,
+          4
+        ]
+      ],
+      "statement": "The contact datum forces nonzero frame torsion, and a trivial circle bundle makes the action vanish.",
+      "premises": [
+        "A frame connection supposedly induced by alpha and g"
+      ],
+      "verdict": "missing_connection_rule",
+      "reason": "Contact nonintegrability is not torsion of a specified frame connection. The round Levi-Civita connection is torsion-free despite the Hopf contact form. Triviality does not force all connections to be flat or torsion-free.",
+      "repair_cost": "Define the connection construction and admissible variations, then prove its torsion formula.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_066_line_051",
+        "page_066_line_052",
+        "page_066_line_053",
+        "page_067_line_003",
+        "page_067_line_004"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_066_line_051",
+          "pdf_page": 66,
+          "transcription_lf_line": 2975,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_052",
+          "pdf_page": 66,
+          "transcription_lf_line": 2976,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_066_line_053",
+          "pdf_page": 66,
+          "transcription_lf_line": 2977,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_003",
+          "pdf_page": 67,
+          "transcription_lf_line": 2983,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_004",
+          "pdf_page": 67,
+          "transcription_lf_line": 2984,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_torsion_unique",
+      "source_ranges": [
+        [
+          67,
+          5,
+          13
+        ],
+        [
+          67,
+          41,
+          48
+        ]
+      ],
+      "statement": "The torsion norm is the unique positive SO(4)-invariant quadratic action of the permitted order.",
+      "premises": [
+        "Frame-valued torsion two-forms on round S3"
+      ],
+      "verdict": "counterexample_under_standard_tensor_domain",
+      "reason": "After Hodge identification let K be an endomorphism. q0=tr(K^T K) and q1=q0+(tr K)^2 are positive invariant quadratics of identical order and are not proportional. The pointwise result is checked in Lean; the global bridge is written separately.",
+      "repair_cost": "Import and justify independent internal/spatial symmetry or a restricted torsion domain; otherwise retain multiple invariant contractions.",
+      "formal_status": "Eight kernel-checked pointwise real-matrix declarations; tensor, manifold and global-integration bridges remain written.",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "formal_evidence": {
+        "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+        "receipt": "torsion_quadratic_lean_receipt.json"
+      },
+      "source_unit_ids": [
+        "page_067_line_005",
+        "page_067_line_006",
+        "page_067_line_007",
+        "page_067_line_008",
+        "page_067_line_009",
+        "page_067_line_010",
+        "page_067_line_011",
+        "page_067_line_012",
+        "page_067_line_013",
+        "page_067_line_041",
+        "page_067_line_042",
+        "page_067_line_043",
+        "page_067_line_044",
+        "page_067_line_045",
+        "page_067_line_046",
+        "page_067_line_047",
+        "page_067_line_048"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_067_line_005",
+          "pdf_page": 67,
+          "transcription_lf_line": 2985,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_006",
+          "pdf_page": 67,
+          "transcription_lf_line": 2986,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_007",
+          "pdf_page": 67,
+          "transcription_lf_line": 2987,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_008",
+          "pdf_page": 67,
+          "transcription_lf_line": 2988,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_009",
+          "pdf_page": 67,
+          "transcription_lf_line": 2989,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_010",
+          "pdf_page": 67,
+          "transcription_lf_line": 2990,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_011",
+          "pdf_page": 67,
+          "transcription_lf_line": 2991,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_012",
+          "pdf_page": 67,
+          "transcription_lf_line": 2992,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_013",
+          "pdf_page": 67,
+          "transcription_lf_line": 2993,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_041",
+          "pdf_page": 67,
+          "transcription_lf_line": 3021,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_042",
+          "pdf_page": 67,
+          "transcription_lf_line": 3022,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_043",
+          "pdf_page": 67,
+          "transcription_lf_line": 3023,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_044",
+          "pdf_page": 67,
+          "transcription_lf_line": 3024,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_045",
+          "pdf_page": 67,
+          "transcription_lf_line": 3025,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_046",
+          "pdf_page": 67,
+          "transcription_lf_line": 3026,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_047",
+          "pdf_page": 67,
+          "transcription_lf_line": 3027,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_048",
+          "pdf_page": 67,
+          "transcription_lf_line": 3028,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_separated_contraction",
+      "source_ranges": [
+        [
+          67,
+          14,
+          22
+        ]
+      ],
+      "statement": "Every quadratic torsion functional factors into a form operator and separate internal pairing.",
+      "premises": [
+        "Internal frame rotations"
+      ],
+      "verdict": "missing_mixed_contractions",
+      "reason": "The full Hodge-identified representation is V tensor V*. Simultaneous rotations permit squared trace and other mixed contractions. Top degree does not force separability.",
+      "repair_cost": "Classify pairings on the full tensor representation, or explicitly impose independent rotations of its factors.",
+      "formal_status": "Eight kernel-checked pointwise real-matrix declarations; tensor, manifold and global-integration bridges remain written.",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "formal_evidence": {
+        "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+        "receipt": "torsion_quadratic_lean_receipt.json"
+      },
+      "source_unit_ids": [
+        "page_067_line_014",
+        "page_067_line_015",
+        "page_067_line_016",
+        "page_067_line_017",
+        "page_067_line_018",
+        "page_067_line_019",
+        "page_067_line_020",
+        "page_067_line_021",
+        "page_067_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_067_line_014",
+          "pdf_page": 67,
+          "transcription_lf_line": 2994,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_015",
+          "pdf_page": 67,
+          "transcription_lf_line": 2995,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_016",
+          "pdf_page": 67,
+          "transcription_lf_line": 2996,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_017",
+          "pdf_page": 67,
+          "transcription_lf_line": 2997,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_018",
+          "pdf_page": 67,
+          "transcription_lf_line": 2998,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_019",
+          "pdf_page": 67,
+          "transcription_lf_line": 2999,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_020",
+          "pdf_page": 67,
+          "transcription_lf_line": 3000,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_021",
+          "pdf_page": 67,
+          "transcription_lf_line": 3001,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_022",
+          "pdf_page": 67,
+          "transcription_lf_line": 3002,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_torsion_derivative_order",
+      "source_ranges": [
+        [
+          67,
+          23,
+          26
+        ]
+      ],
+      "statement": "T=De is first order in the connection, excluding derivatives in O.",
+      "premises": [
+        "Unspecified dependence of e on omega or alpha"
+      ],
+      "verdict": "variable_dependence_ambiguous",
+      "reason": "With e fixed, T=de+omega wedge e is algebraic in omega. If e depends on other fields, the derivative count depends on that map.",
+      "repair_cost": "State the independent variables and derivative-order convention first.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_067_line_023",
+        "page_067_line_024",
+        "page_067_line_025",
+        "page_067_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_067_line_023",
+          "pdf_page": 67,
+          "transcription_lf_line": 3003,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_024",
+          "pdf_page": 67,
+          "transcription_lf_line": 3004,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_025",
+          "pdf_page": 67,
+          "transcription_lf_line": 3005,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_026",
+          "pdf_page": 67,
+          "transcription_lf_line": 3006,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_spatial_schur",
+      "source_ranges": [
+        [
+          67,
+          27,
+          35
+        ]
+      ],
+      "statement": "Spatial SO(3)-equivariant maps from two-forms to one-forms are multiples of Hodge star.",
+      "premises": [
+        "Only the spatial standard representation in dimension three"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "This irreducible-representation lemma is appropriate for the spatial factor. It does not classify pairings on frame-valued forms.",
+      "repair_cost": "Retain its exact representation scope.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_067_line_027",
+        "page_067_line_028",
+        "page_067_line_029",
+        "page_067_line_030",
+        "page_067_line_031",
+        "page_067_line_032",
+        "page_067_line_033",
+        "page_067_line_034",
+        "page_067_line_035"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_067_line_027",
+          "pdf_page": 67,
+          "transcription_lf_line": 3007,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_028",
+          "pdf_page": 67,
+          "transcription_lf_line": 3008,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_029",
+          "pdf_page": 67,
+          "transcription_lf_line": 3009,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_030",
+          "pdf_page": 67,
+          "transcription_lf_line": 3010,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_031",
+          "pdf_page": 67,
+          "transcription_lf_line": 3011,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_032",
+          "pdf_page": 67,
+          "transcription_lf_line": 3012,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_033",
+          "pdf_page": 67,
+          "transcription_lf_line": 3013,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_034",
+          "pdf_page": 67,
+          "transcription_lf_line": 3014,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_035",
+          "pdf_page": 67,
+          "transcription_lf_line": 3015,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_internal_pairing",
+      "source_ranges": [
+        [
+          67,
+          36,
+          40
+        ]
+      ],
+      "statement": "An invariant symmetric su(2) pairing is a multiple of the Killing form.",
+      "premises": [
+        "Compact simple su(2)"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "Valid for the separate internal factor, with a negative multiple of the compact Killing form for positivity. It does not force total contraction separability.",
+      "repair_cost": "State sign and normalization; retain the separate-factor assumption explicitly.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_067_line_036",
+        "page_067_line_037",
+        "page_067_line_038",
+        "page_067_line_039",
+        "page_067_line_040"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_067_line_036",
+          "pdf_page": 67,
+          "transcription_lf_line": 3016,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_037",
+          "pdf_page": 67,
+          "transcription_lf_line": 3017,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_038",
+          "pdf_page": 67,
+          "transcription_lf_line": 3018,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_039",
+          "pdf_page": 67,
+          "transcription_lf_line": 3019,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_067_line_040",
+          "pdf_page": 67,
+          "transcription_lf_line": 3020,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_teleparallel_identity",
+      "source_ranges": [
+        [
+          68,
+          3,
+          8
+        ]
+      ],
+      "statement": "The torsion norm is the teleparallel action equivalent to Einstein-Hilbert.",
+      "premises": [
+        "Claimed TEGR identification"
+      ],
+      "verdict": "wrong_action_identification",
+      "reason": "TEGR combines three torsion contractions with coefficients 1/4, 1/2 and -1; the curvature identity also includes a divergence. A single norm is not that action for unrestricted torsion.",
+      "repair_cost": "Supply the full combination, flatness conditions, signature, boundary term and variational domain. This changes the proposed action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "primary_source": {
+        "url": "https://arxiv.org/pdf/1303.3897",
+        "location": "Maluf, equations (25)-(26), PDF p. 13",
+        "scope": "TEGR contraction combination and divergence identity."
+      },
+      "source_unit_ids": [
+        "page_068_line_003",
+        "page_068_line_004",
+        "page_068_line_005",
+        "page_068_line_006",
+        "page_068_line_007",
+        "page_068_line_008"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_068_line_003",
+          "pdf_page": 68,
+          "transcription_lf_line": 3034,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_004",
+          "pdf_page": 68,
+          "transcription_lf_line": 3035,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_005",
+          "pdf_page": 68,
+          "transcription_lf_line": 3036,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_006",
+          "pdf_page": 68,
+          "transcription_lf_line": 3037,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_007",
+          "pdf_page": 68,
+          "transcription_lf_line": 3038,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_008",
+          "pdf_page": 68,
+          "transcription_lf_line": 3039,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_coexact_horizontal",
+      "source_ranges": [
+        [
+          68,
+          9,
+          13
+        ]
+      ],
+      "statement": "Coexact one-forms are sections of the horizontal dual distribution.",
+      "premises": [
+        "Round Hopf S3; xi=ker alpha"
+      ],
+      "verdict": "different_constraints",
+      "reason": "Coexactness is differential, horizontality pointwise. The contact form is coexact: star d alpha=2 alpha gives alpha=(1/2)delta(star alpha), yet alpha(R)=1.",
+      "repair_cost": "Define the analytic domain without identifying coexact forms with horizontal forms or a pointwise coexact bundle.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_068_line_009",
+        "page_068_line_010",
+        "page_068_line_011",
+        "page_068_line_012",
+        "page_068_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_068_line_009",
+          "pdf_page": 68,
+          "transcription_lf_line": 3040,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_010",
+          "pdf_page": 68,
+          "transcription_lf_line": 3041,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_011",
+          "pdf_page": 68,
+          "transcription_lf_line": 3042,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_012",
+          "pdf_page": 68,
+          "transcription_lf_line": 3043,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_013",
+          "pdf_page": 68,
+          "transcription_lf_line": 3044,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_curl_properties",
+      "source_ranges": [
+        [
+          68,
+          14,
+          20
+        ]
+      ],
+      "statement": "Curl is first order, essentially self-adjoint, elliptic and SO(4)-equivariant on the coexact sector.",
+      "premises": [
+        "Oriented round S3; suitable L2 realization"
+      ],
+      "verdict": "conditional_domain_result",
+      "reason": "These require an analytic domain and a constrained transverse-symbol meaning of ellipticity. Curl on all one-forms has a longitudinal symbol kernel.",
+      "repair_cost": "State the closed realization and constrained symbol calculus, separately from uniqueness.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_068_line_014",
+        "page_068_line_015",
+        "page_068_line_016",
+        "page_068_line_017",
+        "page_068_line_018",
+        "page_068_line_019",
+        "page_068_line_020"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_068_line_014",
+          "pdf_page": 68,
+          "transcription_lf_line": 3045,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_015",
+          "pdf_page": 68,
+          "transcription_lf_line": 3046,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_016",
+          "pdf_page": 68,
+          "transcription_lf_line": 3047,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_017",
+          "pdf_page": 68,
+          "transcription_lf_line": 3048,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_018",
+          "pdf_page": 68,
+          "transcription_lf_line": 3049,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_019",
+          "pdf_page": 68,
+          "transcription_lf_line": 3050,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_020",
+          "pdf_page": 68,
+          "transcription_lf_line": 3051,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_operator_unique",
+      "source_ranges": [
+        [
+          68,
+          21,
+          34
+        ],
+        [
+          69,
+          16,
+          17
+        ]
+      ],
+      "statement": "These properties determine curl up to scalar.",
+      "premises": [
+        "No exclusion of zeroth-order terms"
+      ],
+      "verdict": "zeroth_order_counterexample",
+      "reason": "B+bI has the same principal symbol, equivariance and coexact domain and preserves self-adjointness for real b. B+I is not proportional to B: eigenvalues +2 and -2 force c=3/2 and c=1/2. Also d delta is second order before restriction.",
+      "repair_cost": "Exclude zeroth-order terms by an additional justified condition and fix normalization.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "primary_source": {
+        "url": "https://arxiv.org/pdf/1702.02044",
+        "location": "Baer, Theorem 5.2",
+        "scope": "Round-sphere nonzero curl spectrum; not a new formal sphere-spectrum proof."
+      },
+      "source_unit_ids": [
+        "page_068_line_021",
+        "page_068_line_022",
+        "page_068_line_023",
+        "page_068_line_024",
+        "page_068_line_025",
+        "page_068_line_026",
+        "page_068_line_027",
+        "page_068_line_028",
+        "page_068_line_029",
+        "page_068_line_030",
+        "page_068_line_031",
+        "page_068_line_032",
+        "page_068_line_033",
+        "page_068_line_034",
+        "page_069_line_016",
+        "page_069_line_017"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_068_line_021",
+          "pdf_page": 68,
+          "transcription_lf_line": 3052,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_022",
+          "pdf_page": 68,
+          "transcription_lf_line": 3053,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_023",
+          "pdf_page": 68,
+          "transcription_lf_line": 3054,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_024",
+          "pdf_page": 68,
+          "transcription_lf_line": 3055,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_025",
+          "pdf_page": 68,
+          "transcription_lf_line": 3056,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_026",
+          "pdf_page": 68,
+          "transcription_lf_line": 3057,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_027",
+          "pdf_page": 68,
+          "transcription_lf_line": 3058,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_028",
+          "pdf_page": 68,
+          "transcription_lf_line": 3059,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_029",
+          "pdf_page": 68,
+          "transcription_lf_line": 3060,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_030",
+          "pdf_page": 68,
+          "transcription_lf_line": 3061,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_031",
+          "pdf_page": 68,
+          "transcription_lf_line": 3062,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_032",
+          "pdf_page": 68,
+          "transcription_lf_line": 3063,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_033",
+          "pdf_page": 68,
+          "transcription_lf_line": 3064,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_034",
+          "pdf_page": 68,
+          "transcription_lf_line": 3065,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_016",
+          "pdf_page": 69,
+          "transcription_lf_line": 3098,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_017",
+          "pdf_page": 69,
+          "transcription_lf_line": 3099,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_orientation_normalization",
+      "source_ranges": [
+        [
+          68,
+          35,
+          40
+        ]
+      ],
+      "statement": "Fiber orientation uniquely selects the sign of curl.",
+      "premises": [
+        "Chosen contact form and orientation convention"
+      ],
+      "verdict": "choice_not_uniqueness",
+      "reason": "Orientation defines star but does not forbid -B or B+bI under the listed conditions. Reversing alpha leaves alpha wedge d alpha unchanged in dimension three.",
+      "repair_cost": "State a normalization convention and distinguish fiber orientation from contact-volume orientation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_068_line_035",
+        "page_068_line_036",
+        "page_068_line_037",
+        "page_068_line_038",
+        "page_068_line_039",
+        "page_068_line_040"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_068_line_035",
+          "pdf_page": 68,
+          "transcription_lf_line": 3066,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_036",
+          "pdf_page": 68,
+          "transcription_lf_line": 3067,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_037",
+          "pdf_page": 68,
+          "transcription_lf_line": 3068,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_038",
+          "pdf_page": 68,
+          "transcription_lf_line": 3069,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_039",
+          "pdf_page": 68,
+          "transcription_lf_line": 3070,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_040",
+          "pdf_page": 68,
+          "transcription_lf_line": 3071,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_norm_hessian",
+      "source_ranges": [
+        [
+          68,
+          41,
+          45
+        ],
+        [
+          69,
+          18,
+          19
+        ]
+      ],
+      "statement": "Under A=star T the Hessian of the torsion norm is star d.",
+      "premises": [
+        "Fixed metric and linear Hodge identification"
+      ],
+      "verdict": "wrong_hessian",
+      "reason": "S(A)=c||A||^2 has Hessian 2cI, not star d. Positive norm Hessians cannot have the two-sided spectrum of curl.",
+      "repair_cost": "A helicity action (1/2)integral A wedge dA gives curl but loses positivity and changes the action. Otherwise retain the actual norm Hessian.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_068_line_041",
+        "page_068_line_042",
+        "page_068_line_043",
+        "page_068_line_044",
+        "page_068_line_045",
+        "page_069_line_018",
+        "page_069_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_068_line_041",
+          "pdf_page": 68,
+          "transcription_lf_line": 3072,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_042",
+          "pdf_page": 68,
+          "transcription_lf_line": 3073,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_043",
+          "pdf_page": 68,
+          "transcription_lf_line": 3074,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_044",
+          "pdf_page": 68,
+          "transcription_lf_line": 3075,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_045",
+          "pdf_page": 68,
+          "transcription_lf_line": 3076,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_018",
+          "pdf_page": 69,
+          "transcription_lf_line": 3100,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_019",
+          "pdf_page": 69,
+          "transcription_lf_line": 3101,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_spectral_no_choice",
+      "source_ranges": [
+        [
+          68,
+          46,
+          48
+        ],
+        [
+          69,
+          3,
+          5
+        ]
+      ],
+      "statement": "Every subsequent mass is forced independently of modeling choices.",
+      "premises": [
+        "Two claimed uniqueness arguments"
+      ],
+      "verdict": "unsupported_dependency",
+      "reason": "Contraction, zeroth-order shift, field identification and action-to-operator choices remain. Geometric eigenvalues are not automatically measured masses.",
+      "repair_cost": "Name these inputs and supply the mass/units map before evaluating predictions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_068_line_046",
+        "page_068_line_047",
+        "page_068_line_048",
+        "page_069_line_003",
+        "page_069_line_004",
+        "page_069_line_005"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_068_line_046",
+          "pdf_page": 68,
+          "transcription_lf_line": 3077,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_047",
+          "pdf_page": 68,
+          "transcription_lf_line": 3078,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_068_line_048",
+          "pdf_page": 68,
+          "transcription_lf_line": 3079,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_003",
+          "pdf_page": 69,
+          "transcription_lf_line": 3085,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_004",
+          "pdf_page": 69,
+          "transcription_lf_line": 3086,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_005",
+          "pdf_page": 69,
+          "transcription_lf_line": 3087,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_horizontal_reeb_flow",
+      "source_ranges": [
+        [
+          69,
+          6,
+          15
+        ],
+        [
+          69,
+          25,
+          27
+        ]
+      ],
+      "statement": "Horizontal parallel transport is the Reeb Beltrami eigenflow.",
+      "premises": [
+        "H=ker alpha; alpha(R)=1"
+      ],
+      "verdict": "vertical_horizontal_confusion",
+      "reason": "Horizontal tangents satisfy alpha=0; the Reeb vector has alpha(R)=1 and is vertical for Hopf. Its curl identity cannot identify it with horizontal transport. This page explicitly makes the identification.",
+      "repair_cost": "Separate horizontal lifts of base curves, vertical Reeb flow and the operator on forms.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_069_line_006",
+        "page_069_line_007",
+        "page_069_line_008",
+        "page_069_line_009",
+        "page_069_line_010",
+        "page_069_line_011",
+        "page_069_line_012",
+        "page_069_line_013",
+        "page_069_line_014",
+        "page_069_line_015",
+        "page_069_line_025",
+        "page_069_line_026",
+        "page_069_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_069_line_006",
+          "pdf_page": 69,
+          "transcription_lf_line": 3088,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_007",
+          "pdf_page": 69,
+          "transcription_lf_line": 3089,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_008",
+          "pdf_page": 69,
+          "transcription_lf_line": 3090,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_009",
+          "pdf_page": 69,
+          "transcription_lf_line": 3091,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_010",
+          "pdf_page": 69,
+          "transcription_lf_line": 3092,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_011",
+          "pdf_page": 69,
+          "transcription_lf_line": 3093,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_012",
+          "pdf_page": 69,
+          "transcription_lf_line": 3094,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_013",
+          "pdf_page": 69,
+          "transcription_lf_line": 3095,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_014",
+          "pdf_page": 69,
+          "transcription_lf_line": 3096,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_015",
+          "pdf_page": 69,
+          "transcription_lf_line": 3097,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_025",
+          "pdf_page": 69,
+          "transcription_lf_line": 3107,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_026",
+          "pdf_page": 69,
+          "transcription_lf_line": 3108,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_027",
+          "pdf_page": 69,
+          "transcription_lf_line": 3109,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_triple_forcing",
+      "source_ranges": [
+        [
+          69,
+          20,
+          24
+        ],
+        [
+          69,
+          28,
+          31
+        ]
+      ],
+      "statement": "The three routes yield the same uniquely forced canonical potential.",
+      "premises": [
+        "Theorems 25, 26, 29, 30 and Example 2"
+      ],
+      "verdict": "invalid_combination",
+      "reason": "A distribution, an eigenfield, an operator and a Hessian are different objects; the offered identifications fail separately.",
+      "repair_cost": "Type the objects and maps and repair each route before claiming equivalence.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_069_line_020",
+        "page_069_line_021",
+        "page_069_line_022",
+        "page_069_line_023",
+        "page_069_line_024",
+        "page_069_line_028",
+        "page_069_line_029",
+        "page_069_line_030",
+        "page_069_line_031"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_069_line_020",
+          "pdf_page": 69,
+          "transcription_lf_line": 3102,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_021",
+          "pdf_page": 69,
+          "transcription_lf_line": 3103,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_022",
+          "pdf_page": 69,
+          "transcription_lf_line": 3104,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_023",
+          "pdf_page": 69,
+          "transcription_lf_line": 3105,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_024",
+          "pdf_page": 69,
+          "transcription_lf_line": 3106,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_028",
+          "pdf_page": 69,
+          "transcription_lf_line": 3110,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_029",
+          "pdf_page": 69,
+          "transcription_lf_line": 3111,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_030",
+          "pdf_page": 69,
+          "transcription_lf_line": 3112,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_031",
+          "pdf_page": 69,
+          "transcription_lf_line": 3113,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_canonical_chain",
+      "source_ranges": [
+        [
+          69,
+          32,
+          41
+        ]
+      ],
+      "statement": "Hopf geometry forces the action, full Lagrangian and every equation and mass.",
+      "premises": [
+        "Theorems 28-31"
+      ],
+      "verdict": "unsupported_dependency",
+      "reason": "The chain uses the horizontal-Reeb error, unproved action uniqueness and incorrect Hessian; it is not an independent derivation.",
+      "repair_cost": "Replace the no-choice conclusion by a conditional model with explicit dynamics.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_069_line_032",
+        "page_069_line_033",
+        "page_069_line_034",
+        "page_069_line_035",
+        "page_069_line_036",
+        "page_069_line_037",
+        "page_069_line_038",
+        "page_069_line_039",
+        "page_069_line_040",
+        "page_069_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_069_line_032",
+          "pdf_page": 69,
+          "transcription_lf_line": 3114,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_033",
+          "pdf_page": 69,
+          "transcription_lf_line": 3115,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_034",
+          "pdf_page": 69,
+          "transcription_lf_line": 3116,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_035",
+          "pdf_page": 69,
+          "transcription_lf_line": 3117,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_036",
+          "pdf_page": 69,
+          "transcription_lf_line": 3118,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_037",
+          "pdf_page": 69,
+          "transcription_lf_line": 3119,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_038",
+          "pdf_page": 69,
+          "transcription_lf_line": 3120,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_039",
+          "pdf_page": 69,
+          "transcription_lf_line": 3121,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_040",
+          "pdf_page": 69,
+          "transcription_lf_line": 3122,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_041",
+          "pdf_page": 69,
+          "transcription_lf_line": 3123,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_complete_dynamics_promise",
+      "source_ranges": [
+        [
+          69,
+          42,
+          47
+        ],
+        [
+          70,
+          3,
+          7
+        ]
+      ],
+      "statement": "The following expansion derives all forces, matter and four-dimensional dynamics.",
+      "premises": [
+        "Universal action and shell decomposition"
+      ],
+      "verdict": "scope_claim_not_yet_supported",
+      "reason": "The following steps have typing, variation and projection gaps. Later detailed sections still require independent review.",
+      "repair_cost": "Keep an obligation for each field equation, interaction, species and projection.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_069_line_042",
+        "page_069_line_043",
+        "page_069_line_044",
+        "page_069_line_045",
+        "page_069_line_046",
+        "page_069_line_047",
+        "page_070_line_003",
+        "page_070_line_004",
+        "page_070_line_005",
+        "page_070_line_006",
+        "page_070_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_069_line_042",
+          "pdf_page": 69,
+          "transcription_lf_line": 3124,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_043",
+          "pdf_page": 69,
+          "transcription_lf_line": 3125,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_044",
+          "pdf_page": 69,
+          "transcription_lf_line": 3126,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_045",
+          "pdf_page": 69,
+          "transcription_lf_line": 3127,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_046",
+          "pdf_page": 69,
+          "transcription_lf_line": 3128,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_069_line_047",
+          "pdf_page": 69,
+          "transcription_lf_line": 3129,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_003",
+          "pdf_page": 70,
+          "transcription_lf_line": 3135,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_004",
+          "pdf_page": 70,
+          "transcription_lf_line": 3136,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_005",
+          "pdf_page": 70,
+          "transcription_lf_line": 3137,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_006",
+          "pdf_page": 70,
+          "transcription_lf_line": 3138,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_007",
+          "pdf_page": 70,
+          "transcription_lf_line": 3139,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_unified_connection_algebra",
+      "source_ranges": [
+        [
+          70,
+          8,
+          11
+        ]
+      ],
+      "statement": "One connection splits into gravity and u(1), su(2), su(3), su(4), su(5) components.",
+      "premises": [
+        "Common ambient Lie algebra and embeddings"
+      ],
+      "verdict": "structure_import",
+      "reason": "Later arguments use both direct-sum ideals and nested subalgebras. The sum needs embeddings and an account of shared generators.",
+      "repair_cost": "Specify intersections, brackets and independent coefficients without double counting nested generators.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_070_line_008",
+        "page_070_line_009",
+        "page_070_line_010",
+        "page_070_line_011"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_070_line_008",
+          "pdf_page": 70,
+          "transcription_lf_line": 3140,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_009",
+          "pdf_page": 70,
+          "transcription_lf_line": 3141,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_010",
+          "pdf_page": 70,
+          "transcription_lf_line": 3142,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_011",
+          "pdf_page": 70,
+          "transcription_lf_line": 3143,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_curvature_expansion",
+      "source_ranges": [
+        [
+          70,
+          12,
+          38
+        ]
+      ],
+      "statement": "Equation (24) expands the curvature of the stated connection.",
+      "premises": [
+        "F=dA+A wedge A and generator conventions"
+      ],
+      "verdict": "conditional_expansion",
+      "reason": "Standard separate terms follow given the brackets. Couplings absent from the displayed A need normalization conventions; omitted inter-shell brackets need a commuting-sector assumption.",
+      "repair_cost": "State where couplings enter and calculate all brackets in the chosen ambient algebra.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_070_line_012",
+        "page_070_line_013",
+        "page_070_line_014",
+        "page_070_line_015",
+        "page_070_line_016",
+        "page_070_line_017",
+        "page_070_line_018",
+        "page_070_line_019",
+        "page_070_line_020",
+        "page_070_line_021",
+        "page_070_line_022",
+        "page_070_line_023",
+        "page_070_line_024",
+        "page_070_line_025",
+        "page_070_line_026",
+        "page_070_line_027",
+        "page_070_line_028",
+        "page_070_line_029",
+        "page_070_line_030",
+        "page_070_line_031",
+        "page_070_line_032",
+        "page_070_line_033",
+        "page_070_line_034",
+        "page_070_line_035",
+        "page_070_line_036",
+        "page_070_line_037",
+        "page_070_line_038"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_070_line_012",
+          "pdf_page": 70,
+          "transcription_lf_line": 3144,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_013",
+          "pdf_page": 70,
+          "transcription_lf_line": 3145,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_014",
+          "pdf_page": 70,
+          "transcription_lf_line": 3146,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_015",
+          "pdf_page": 70,
+          "transcription_lf_line": 3147,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_016",
+          "pdf_page": 70,
+          "transcription_lf_line": 3148,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_017",
+          "pdf_page": 70,
+          "transcription_lf_line": 3149,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_018",
+          "pdf_page": 70,
+          "transcription_lf_line": 3150,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_019",
+          "pdf_page": 70,
+          "transcription_lf_line": 3151,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_020",
+          "pdf_page": 70,
+          "transcription_lf_line": 3152,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_021",
+          "pdf_page": 70,
+          "transcription_lf_line": 3153,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_022",
+          "pdf_page": 70,
+          "transcription_lf_line": 3154,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_023",
+          "pdf_page": 70,
+          "transcription_lf_line": 3155,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_024",
+          "pdf_page": 70,
+          "transcription_lf_line": 3156,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_025",
+          "pdf_page": 70,
+          "transcription_lf_line": 3157,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_026",
+          "pdf_page": 70,
+          "transcription_lf_line": 3158,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_027",
+          "pdf_page": 70,
+          "transcription_lf_line": 3159,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_028",
+          "pdf_page": 70,
+          "transcription_lf_line": 3160,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_029",
+          "pdf_page": 70,
+          "transcription_lf_line": 3161,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_030",
+          "pdf_page": 70,
+          "transcription_lf_line": 3162,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_031",
+          "pdf_page": 70,
+          "transcription_lf_line": 3163,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_032",
+          "pdf_page": 70,
+          "transcription_lf_line": 3164,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_033",
+          "pdf_page": 70,
+          "transcription_lf_line": 3165,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_034",
+          "pdf_page": 70,
+          "transcription_lf_line": 3166,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_035",
+          "pdf_page": 70,
+          "transcription_lf_line": 3167,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_036",
+          "pdf_page": 70,
+          "transcription_lf_line": 3168,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_037",
+          "pdf_page": 70,
+          "transcription_lf_line": 3169,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_038",
+          "pdf_page": 70,
+          "transcription_lf_line": 3170,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_mandatory_cross_term",
+      "source_ranges": [
+        [
+          70,
+          39,
+          41
+        ]
+      ],
+      "statement": "Indecomposability forces a nonzero gravity-gauge commutator which supplies torsion.",
+      "premises": [
+        "Topological non-splitting of the bundle"
+      ],
+      "verdict": "unsupported_algebraic_inference",
+      "reason": "Non-splitting does not itself determine pointwise Lie brackets or force a connection cross-term to be nonzero. A curvature cross-term is not by definition frame torsion De.",
+      "repair_cost": "Supply the Lie action, solder form and exact curvature-to-torsion relation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_070_line_039",
+        "page_070_line_040",
+        "page_070_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_070_line_039",
+          "pdf_page": 70,
+          "transcription_lf_line": 3171,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_040",
+          "pdf_page": 70,
+          "transcription_lf_line": 3172,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_041",
+          "pdf_page": 70,
+          "transcription_lf_line": 3173,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_component_curvatures",
+      "source_ranges": [
+        [
+          70,
+          42,
+          47
+        ]
+      ],
+      "statement": "Equations (25)-(29) give the individual gauge curvatures.",
+      "premises": [
+        "Standard brackets and selected couplings"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "These are conventional component formulas with fixed generator conventions; they do not establish the common bundle or shell identifications.",
+      "repair_cost": "Bind each formula to its representation and normalization.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_070_line_042",
+        "page_070_line_043",
+        "page_070_line_044",
+        "page_070_line_045",
+        "page_070_line_046",
+        "page_070_line_047"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_070_line_042",
+          "pdf_page": 70,
+          "transcription_lf_line": 3174,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_043",
+          "pdf_page": 70,
+          "transcription_lf_line": 3175,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_044",
+          "pdf_page": 70,
+          "transcription_lf_line": 3176,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_045",
+          "pdf_page": 70,
+          "transcription_lf_line": 3177,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_046",
+          "pdf_page": 70,
+          "transcription_lf_line": 3178,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_047",
+          "pdf_page": 70,
+          "transcription_lf_line": 3179,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_shell_orthogonality",
+      "source_ranges": [
+        [
+          70,
+          48,
+          54
+        ],
+        [
+          71,
+          3,
+          4
+        ]
+      ],
+      "statement": "All distinct shell algebras are Killing-orthogonal simple ideals, with a gravity exception.",
+      "premises": [
+        "Direct-sum ideal decomposition"
+      ],
+      "verdict": "incompatible_with_nested_usage",
+      "reason": "Distinct direct-sum ideals commute and are orthogonal; su(3) inside su(4) is not orthogonal to the entire su(4). A separate gravity exception needs a specified larger algebra.",
+      "repair_cost": "Choose direct factors or nested embeddings and recompute the kinetic and cross terms.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_070_line_048",
+        "page_070_line_049",
+        "page_070_line_050",
+        "page_070_line_051",
+        "page_070_line_052",
+        "page_070_line_053",
+        "page_070_line_054",
+        "page_071_line_003",
+        "page_071_line_004"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_070_line_048",
+          "pdf_page": 70,
+          "transcription_lf_line": 3180,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_049",
+          "pdf_page": 70,
+          "transcription_lf_line": 3181,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_050",
+          "pdf_page": 70,
+          "transcription_lf_line": 3182,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_051",
+          "pdf_page": 70,
+          "transcription_lf_line": 3183,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_052",
+          "pdf_page": 70,
+          "transcription_lf_line": 3184,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_053",
+          "pdf_page": 70,
+          "transcription_lf_line": 3185,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_070_line_054",
+          "pdf_page": 70,
+          "transcription_lf_line": 3186,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_003",
+          "pdf_page": 71,
+          "transcription_lf_line": 3192,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_004",
+          "pdf_page": 71,
+          "transcription_lf_line": 3193,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_kinetic_normalizations",
+      "source_ranges": [
+        [
+          71,
+          5,
+          10
+        ]
+      ],
+      "statement": "Killing forms fix all relative kinetic normalizations and couplings.",
+      "premises": [
+        "Invariant total pairing"
+      ],
+      "verdict": "normalization_not_forced",
+      "reason": "The u(1) Killing form is zero; distinct simple factors admit independent coefficients. The display also mixes top forms and scalar densities unless volume factors are implicit.",
+      "repair_cost": "Supply a central pairing, relative scales, signature and density convention; prove any further normalization relation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_005",
+        "page_071_line_006",
+        "page_071_line_007",
+        "page_071_line_008",
+        "page_071_line_009",
+        "page_071_line_010"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_005",
+          "pdf_page": 71,
+          "transcription_lf_line": 3194,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_006",
+          "pdf_page": 71,
+          "transcription_lf_line": 3195,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_007",
+          "pdf_page": 71,
+          "transcription_lf_line": 3196,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_008",
+          "pdf_page": 71,
+          "transcription_lf_line": 3197,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_009",
+          "pdf_page": 71,
+          "transcription_lf_line": 3198,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_010",
+          "pdf_page": 71,
+          "transcription_lf_line": 3199,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_maxwell_kinetic",
+      "source_ranges": [
+        [
+          71,
+          11,
+          13
+        ]
+      ],
+      "statement": "The u(1) kinetic expression is the Maxwell Lagrangian.",
+      "premises": [
+        "Chosen nondegenerate u(1) pairing and spacetime metric"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "The component expression is conventional with these inputs, but cannot follow from the zero abelian Killing form alone.",
+      "repair_cost": "Retain the conditional identification and its pairing and reduction data.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_011",
+        "page_071_line_012",
+        "page_071_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_011",
+          "pdf_page": 71,
+          "transcription_lf_line": 3200,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_012",
+          "pdf_page": 71,
+          "transcription_lf_line": 3201,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_013",
+          "pdf_page": 71,
+          "transcription_lf_line": 3202,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_weak_mixing",
+      "source_ranges": [
+        [
+          71,
+          14,
+          19
+        ]
+      ],
+      "statement": "A shared Cartan subgroup forces the electroweak basis and mixing angle.",
+      "premises": [
+        "Two neutral fields and relative normalizations"
+      ],
+      "verdict": "mass_basis_not_derived",
+      "reason": "The rotation is a field redefinition. A shared subgroup alone does not select a massless combination or determine a mass matrix.",
+      "repair_cost": "Compute the normalized quadratic kinetic and mass operators and their eigenvectors with specified charges.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_014",
+        "page_071_line_015",
+        "page_071_line_016",
+        "page_071_line_017",
+        "page_071_line_018",
+        "page_071_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_014",
+          "pdf_page": 71,
+          "transcription_lf_line": 3203,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_015",
+          "pdf_page": 71,
+          "transcription_lf_line": 3204,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_016",
+          "pdf_page": 71,
+          "transcription_lf_line": 3205,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_017",
+          "pdf_page": 71,
+          "transcription_lf_line": 3206,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_018",
+          "pdf_page": 71,
+          "transcription_lf_line": 3207,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_019",
+          "pdf_page": 71,
+          "transcription_lf_line": 3208,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_strong_sector",
+      "source_ranges": [
+        [
+          71,
+          20,
+          21
+        ]
+      ],
+      "statement": "The su(3) action gives cubic/quartic vertices and asymptotic freedom.",
+      "premises": [
+        "Quantized gauge theory and specified matter"
+      ],
+      "verdict": "partly_conditional",
+      "reason": "Squaring curvature yields the classical vertices. Asymptotic freedom additionally depends on quantum matter representations and multiplicities.",
+      "repair_cost": "Separate the classical expansion from the beta-function calculation for the actual field content.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_020",
+        "page_071_line_021"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_020",
+          "pdf_page": 71,
+          "transcription_lf_line": 3209,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_021",
+          "pdf_page": 71,
+          "transcription_lf_line": 3210,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_color_sector",
+      "source_ranges": [
+        [
+          71,
+          22,
+          24
+        ],
+        [
+          73,
+          22,
+          22
+        ]
+      ],
+      "statement": "The su(4) shell contains massless confined gluons.",
+      "premises": [
+        "Spectral assignment and Proposition 10"
+      ],
+      "verdict": "deferred_physical_claim",
+      "reason": "Algebra inclusion alone supplies neither a zero eigenmode nor confinement; the higher-shell operator and projection need later audit.",
+      "repair_cost": "Specify the domain, nonzero zero-mode witness and confinement observable; inspect Proposition 10 independently.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_022",
+        "page_071_line_023",
+        "page_071_line_024",
+        "page_073_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_022",
+          "pdf_page": 71,
+          "transcription_lf_line": 3211,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_023",
+          "pdf_page": 71,
+          "transcription_lf_line": 3212,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_024",
+          "pdf_page": 71,
+          "transcription_lf_line": 3213,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_022",
+          "pdf_page": 73,
+          "transcription_lf_line": 3312,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_neutrino_sector",
+      "source_ranges": [
+        [
+          71,
+          25,
+          27
+        ],
+        [
+          73,
+          23,
+          23
+        ],
+        [
+          74,
+          3,
+          6
+        ]
+      ],
+      "statement": "The su(5) shell gives suppressed neutrino masses and PMNS mixing.",
+      "premises": [
+        "Theorem 62, projections and universal mass formula"
+      ],
+      "verdict": "deferred_physical_claim",
+      "reason": "An inclusion chain and cohomology ring do not specify a normalized mixing matrix; these numerical predictions are not checked here.",
+      "repair_cost": "Audit the later formulas, propagation maps, inner products and explicit inputs.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_025",
+        "page_071_line_026",
+        "page_071_line_027",
+        "page_073_line_023",
+        "page_074_line_003",
+        "page_074_line_004",
+        "page_074_line_005",
+        "page_074_line_006"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_025",
+          "pdf_page": 71,
+          "transcription_lf_line": 3214,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_026",
+          "pdf_page": 71,
+          "transcription_lf_line": 3215,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_027",
+          "pdf_page": 71,
+          "transcription_lf_line": 3216,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_023",
+          "pdf_page": 73,
+          "transcription_lf_line": 3313,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_003",
+          "pdf_page": 74,
+          "transcription_lf_line": 3337,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_004",
+          "pdf_page": 74,
+          "transcription_lf_line": 3338,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_005",
+          "pdf_page": 74,
+          "transcription_lf_line": 3339,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_006",
+          "pdf_page": 74,
+          "transcription_lf_line": 3340,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_torsion_perturbation_definition",
+      "source_ranges": [
+        [
+          71,
+          28,
+          32
+        ]
+      ],
+      "statement": "The contact three-form defines a torsion perturbation V_T.",
+      "premises": [
+        "Earlier vector-valued torsion two-form; now T=alpha wedge d alpha"
+      ],
+      "verdict": "missing_operator_and_type_map",
+      "reason": "The three-form has no specified action on the coexact Hilbert domain and differs in tensor type from T^A=De^A.",
+      "repair_cost": "Define the operator, domain, contractions and its derivation from the varied action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_028",
+        "page_071_line_029",
+        "page_071_line_030",
+        "page_071_line_031",
+        "page_071_line_032"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_028",
+          "pdf_page": 71,
+          "transcription_lf_line": 3217,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_029",
+          "pdf_page": 71,
+          "transcription_lf_line": 3218,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_030",
+          "pdf_page": 71,
+          "transcription_lf_line": 3219,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_031",
+          "pdf_page": 71,
+          "transcription_lf_line": 3220,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_032",
+          "pdf_page": 71,
+          "transcription_lf_line": 3221,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_kato_rellich",
+      "source_ranges": [
+        [
+          71,
+          33,
+          34
+        ]
+      ],
+      "statement": "Relative boundedness gives essential self-adjointness and discrete spectrum.",
+      "premises": [
+        "Unspecified V_T"
+      ],
+      "verdict": "missing_analytic_hypotheses",
+      "reason": "Kato-Rellich needs symmetry and relative bound less than one. Compact resolvent needs an argument too. Mere relative boundedness allows V_T=-B, leaving a zero operator of infinite multiplicity.",
+      "repair_cost": "Prove the domain conditions, symmetry, bound and compact-resolvent preservation for the actual V_T.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "primary_source": {
+        "url": "https://uol.de/f/5/inst/mathe/personen/konstantin.pankrashkin/spec22/spectral-2022-lectures.pdf",
+        "location": "Pankrashkin, Theorem 4.13, PDF p. 80",
+        "scope": "Symmetry and relative bound less than one."
+      },
+      "source_unit_ids": [
+        "page_071_line_033",
+        "page_071_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_033",
+          "pdf_page": 71,
+          "transcription_lf_line": 3222,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_034",
+          "pdf_page": 71,
+          "transcription_lf_line": 3223,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_spectral_mass_identification",
+      "source_ranges": [
+        [
+          71,
+          35,
+          37
+        ],
+        [
+          72,
+          3,
+          4
+        ]
+      ],
+      "statement": "Eigenvalues are exactly W and Z masses with MZ=MW/cos thetaW.",
+      "premises": [
+        "Geometric eigenvalues identified with physical masses"
+      ],
+      "verdict": "physical_bridge_unproved",
+      "reason": "Naming modes does not supply dimensions, a dynamical mass matrix or an eigenvalue-to-mass map. A tree-level mass relation is not automatically an exact relation of measured masses.",
+      "repair_cost": "Derive the four-dimensional kinetic and mass operator with units and distinguish model identities from measured quantities.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_071_line_035",
+        "page_071_line_036",
+        "page_071_line_037",
+        "page_072_line_003",
+        "page_072_line_004"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_035",
+          "pdf_page": 71,
+          "transcription_lf_line": 3224,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_036",
+          "pdf_page": 71,
+          "transcription_lf_line": 3225,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_037",
+          "pdf_page": 71,
+          "transcription_lf_line": 3226,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_003",
+          "pdf_page": 72,
+          "transcription_lf_line": 3232,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_004",
+          "pdf_page": 72,
+          "transcription_lf_line": 3233,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_unperturbed_zero_modes",
+      "source_ranges": [
+        [
+          71,
+          36,
+          37
+        ],
+        [
+          72,
+          14,
+          19
+        ]
+      ],
+      "statement": "Nonzero coexact curl modes initially have zero eigenvalue and acquire mass.",
+      "premises": [
+        "B=star d on smooth coexact one-forms on round S3"
+      ],
+      "verdict": "no_such_zero_modes",
+      "reason": "BA=0 implies dA=0, while a coexact A is orthogonal to all closed forms, so its norm is zero. Round-sphere nonzero curl eigenvalues begin at +/-2.",
+      "repair_cost": "Change the domain/operator or remove this zero-mode mechanism before computing masses.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "primary_source": {
+        "url": "https://arxiv.org/pdf/1702.02044",
+        "location": "Baer, Theorem 5.2",
+        "scope": "Round-sphere nonzero curl spectrum; not a new formal sphere-spectrum proof."
+      },
+      "source_unit_ids": [
+        "page_071_line_036",
+        "page_071_line_037",
+        "page_072_line_014",
+        "page_072_line_015",
+        "page_072_line_016",
+        "page_072_line_017",
+        "page_072_line_018",
+        "page_072_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_071_line_036",
+          "pdf_page": 71,
+          "transcription_lf_line": 3225,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_071_line_037",
+          "pdf_page": 71,
+          "transcription_lf_line": 3226,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_014",
+          "pdf_page": 72,
+          "transcription_lf_line": 3243,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_015",
+          "pdf_page": 72,
+          "transcription_lf_line": 3244,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_016",
+          "pdf_page": 72,
+          "transcription_lf_line": 3245,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_017",
+          "pdf_page": 72,
+          "transcription_lf_line": 3246,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_018",
+          "pdf_page": 72,
+          "transcription_lf_line": 3247,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_019",
+          "pdf_page": 72,
+          "transcription_lf_line": 3248,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_reeb_invariance",
+      "source_ranges": [
+        [
+          72,
+          5,
+          8
+        ]
+      ],
+      "statement": "The contact form and contact volume are Reeb invariant.",
+      "premises": [
+        "alpha(R)=1 and contraction of d alpha with R vanishes"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "Cartan formula gives Lie_R alpha=0 and invariance of alpha wedge d alpha. This does not yet define an equivariant V_T.",
+      "repair_cost": "Retain the identity and separately prove naturality of the proposed operator construction.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_072_line_005",
+        "page_072_line_006",
+        "page_072_line_007",
+        "page_072_line_008"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_072_line_005",
+          "pdf_page": 72,
+          "transcription_lf_line": 3234,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_006",
+          "pdf_page": 72,
+          "transcription_lf_line": 3235,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_007",
+          "pdf_page": 72,
+          "transcription_lf_line": 3236,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_008",
+          "pdf_page": 72,
+          "transcription_lf_line": 3237,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_commuting_weight_shift",
+      "source_ranges": [
+        [
+          72,
+          8,
+          13
+        ]
+      ],
+      "statement": "V_T commutes with the Reeb generator while shifting its weights by +/-1.",
+      "premises": [
+        "Winding k and m_R are weights of that generator"
+      ],
+      "verdict": "incompatible_if_same_generator",
+      "reason": "If RV=VR and Rv=m v, then R(Vv)=m Vv. A nonzero component at another weight cannot result.",
+      "repair_cost": "Identify the labels and operators; if different symmetries are intended, supply their relation, otherwise withdraw one assertion.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_072_line_008",
+        "page_072_line_009",
+        "page_072_line_010",
+        "page_072_line_011",
+        "page_072_line_012",
+        "page_072_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_072_line_008",
+          "pdf_page": 72,
+          "transcription_lf_line": 3237,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_009",
+          "pdf_page": 72,
+          "transcription_lf_line": 3238,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_010",
+          "pdf_page": 72,
+          "transcription_lf_line": 3239,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_011",
+          "pdf_page": 72,
+          "transcription_lf_line": 3240,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_012",
+          "pdf_page": 72,
+          "transcription_lf_line": 3241,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_013",
+          "pdf_page": 72,
+          "transcription_lf_line": 3242,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_photon_zero_diagonal",
+      "source_ranges": [
+        [
+          72,
+          9,
+          13
+        ]
+      ],
+      "statement": "A zero diagonal perturbation matrix element proves an exactly zero photon eigenvalue.",
+      "premises": [
+        "Unperturbed zero state and selection rule"
+      ],
+      "verdict": "insufficient_condition",
+      "reason": "B=diag(0,1), V=[[0,t],[t,0]] has zero first diagonal expectation but det(B+V)=-t^2. For t nonzero there is no zero eigenvalue. This refutes the inference alone, not a separately proved gauge identity.",
+      "repair_cost": "Prove an invariant kernel or full gauge identity including mixing and all orders.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_072_line_009",
+        "page_072_line_010",
+        "page_072_line_011",
+        "page_072_line_012",
+        "page_072_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_072_line_009",
+          "pdf_page": 72,
+          "transcription_lf_line": 3238,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_010",
+          "pdf_page": 72,
+          "transcription_lf_line": 3239,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_011",
+          "pdf_page": 72,
+          "transcription_lf_line": 3240,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_012",
+          "pdf_page": 72,
+          "transcription_lf_line": 3241,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_013",
+          "pdf_page": 72,
+          "transcription_lf_line": 3242,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_fourier_charge",
+      "source_ranges": [
+        [
+          72,
+          34,
+          36
+        ]
+      ],
+      "statement": "Fourier orthogonality gives integer charge conservation.",
+      "premises": [
+        "Integer weights and specified conjugations"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "The integral is 2pi times the stated Kronecker delta for integer weights; conjugations determine actual signs, and the quadratic action has not supplied a cubic overlap.",
+      "repair_cost": "Retain the identity and derive the interaction to which it applies.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_072_line_034",
+        "page_072_line_035",
+        "page_072_line_036"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_072_line_034",
+          "pdf_page": 72,
+          "transcription_lf_line": 3263,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_035",
+          "pdf_page": 72,
+          "transcription_lf_line": 3264,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_036",
+          "pdf_page": 72,
+          "transcription_lf_line": 3265,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_vertex_degree",
+      "source_ranges": [
+        [
+          72,
+          37,
+          54
+        ]
+      ],
+      "statement": "The three-eigenform overlap produces a nonzero Clifford-valued fermion vertex.",
+      "premises": [
+        "One-form eigenmodes and the ordinary Hodge star"
+      ],
+      "verdict": "form_degree_error",
+      "reason": "On SU(2) the degree is 1+1+(3-1)=4, hence the form vanishes and cannot yield a nonzero three-dimensional integral. On CP^n the analogous degree is 2n+1. Structure constants are coefficients, not Pauli matrices themselves.",
+      "repair_cost": "Replace the formula with a typed contraction and supply spinor representations and Clifford action; this requires a new derivation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_072_line_037",
+        "page_072_line_038",
+        "page_072_line_039",
+        "page_072_line_040",
+        "page_072_line_041",
+        "page_072_line_042",
+        "page_072_line_043",
+        "page_072_line_044",
+        "page_072_line_045",
+        "page_072_line_046",
+        "page_072_line_047",
+        "page_072_line_048",
+        "page_072_line_049",
+        "page_072_line_050",
+        "page_072_line_051",
+        "page_072_line_052",
+        "page_072_line_053",
+        "page_072_line_054"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_072_line_037",
+          "pdf_page": 72,
+          "transcription_lf_line": 3266,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_038",
+          "pdf_page": 72,
+          "transcription_lf_line": 3267,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_039",
+          "pdf_page": 72,
+          "transcription_lf_line": 3268,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_040",
+          "pdf_page": 72,
+          "transcription_lf_line": 3269,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_041",
+          "pdf_page": 72,
+          "transcription_lf_line": 3270,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_042",
+          "pdf_page": 72,
+          "transcription_lf_line": 3271,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_043",
+          "pdf_page": 72,
+          "transcription_lf_line": 3272,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_044",
+          "pdf_page": 72,
+          "transcription_lf_line": 3273,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_045",
+          "pdf_page": 72,
+          "transcription_lf_line": 3274,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_046",
+          "pdf_page": 72,
+          "transcription_lf_line": 3275,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_047",
+          "pdf_page": 72,
+          "transcription_lf_line": 3276,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_048",
+          "pdf_page": 72,
+          "transcription_lf_line": 3277,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_049",
+          "pdf_page": 72,
+          "transcription_lf_line": 3278,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_050",
+          "pdf_page": 72,
+          "transcription_lf_line": 3279,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_051",
+          "pdf_page": 72,
+          "transcription_lf_line": 3280,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_052",
+          "pdf_page": 72,
+          "transcription_lf_line": 3281,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_053",
+          "pdf_page": 72,
+          "transcription_lf_line": 3282,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_054",
+          "pdf_page": 72,
+          "transcription_lf_line": 3283,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_coset_charge",
+      "source_ranges": [
+        [
+          72,
+          55,
+          58
+        ],
+        [
+          73,
+          3,
+          10
+        ]
+      ],
+      "statement": "Coset unit winding fixes weak couplings, CKM/PMNS mixing and CP phases.",
+      "premises": [
+        "su(3) relative to su(2)+u(1); equation (33); later theorems"
+      ],
+      "verdict": "normalization_and_projection_missing",
+      "reason": "The coset representation is complex two-dimensional, but its numerical U(1) weights depend on generator normalization. Vol(S5/S3) requires a defined quotient and metric. Later mixing formulas remain unchecked.",
+      "repair_cost": "Specify the quotient, charge normalization, typed overlaps and maps; audit Theorems 60-62 independently.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_072_line_055",
+        "page_072_line_056",
+        "page_072_line_057",
+        "page_072_line_058",
+        "page_073_line_003",
+        "page_073_line_004",
+        "page_073_line_005",
+        "page_073_line_006",
+        "page_073_line_007",
+        "page_073_line_008",
+        "page_073_line_009",
+        "page_073_line_010"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_072_line_055",
+          "pdf_page": 72,
+          "transcription_lf_line": 3284,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_056",
+          "pdf_page": 72,
+          "transcription_lf_line": 3285,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_057",
+          "pdf_page": 72,
+          "transcription_lf_line": 3286,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_072_line_058",
+          "pdf_page": 72,
+          "transcription_lf_line": 3287,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_003",
+          "pdf_page": 73,
+          "transcription_lf_line": 3293,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_004",
+          "pdf_page": 73,
+          "transcription_lf_line": 3294,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_005",
+          "pdf_page": 73,
+          "transcription_lf_line": 3295,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_006",
+          "pdf_page": 73,
+          "transcription_lf_line": 3296,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_007",
+          "pdf_page": 73,
+          "transcription_lf_line": 3297,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_008",
+          "pdf_page": 73,
+          "transcription_lf_line": 3298,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_009",
+          "pdf_page": 73,
+          "transcription_lf_line": 3299,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_010",
+          "pdf_page": 73,
+          "transcription_lf_line": 3300,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_chirality_sign",
+      "source_ranges": [
+        [
+          73,
+          11,
+          13
+        ]
+      ],
+      "statement": "Alpha -> -alpha makes alpha wedge d alpha odd and forces parity violation.",
+      "premises": [
+        "Exterior derivative linearity"
+      ],
+      "verdict": "sign_error",
+      "reason": "Both factors change sign, so (-alpha) wedge d(-alpha)=alpha wedge d alpha. In dimension 2n+1 contact volume changes by (-1)^(n+1). A separate orientation-reversing map needs its own pullback definition.",
+      "repair_cost": "Correct the sign and derive physical chirality from an explicit representation and action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_073_line_011",
+        "page_073_line_012",
+        "page_073_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_073_line_011",
+          "pdf_page": 73,
+          "transcription_lf_line": 3301,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_012",
+          "pdf_page": 73,
+          "transcription_lf_line": 3302,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_013",
+          "pdf_page": 73,
+          "transcription_lf_line": 3303,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_matter_spectrum",
+      "source_ranges": [
+        [
+          73,
+          14,
+          21
+        ]
+      ],
+      "statement": "Shell spectra yield all matter, spin one-half and three generations.",
+      "premises": [
+        "Peter-Weyl labels and Theorems 39, 41, 45"
+      ],
+      "verdict": "physical_assignment_pending",
+      "reason": "Half-integer labels alone do not provide four-dimensional fermion dynamics or statistics. The table lists lambda=i, needing reconciliation with earlier self-adjointness and dimension-dependent curl conventions.",
+      "repair_cost": "Audit later theorems, defining spinors, statistics, physical mass observables and each shell operator.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_073_line_014",
+        "page_073_line_015",
+        "page_073_line_016",
+        "page_073_line_017",
+        "page_073_line_018",
+        "page_073_line_019",
+        "page_073_line_020",
+        "page_073_line_021"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_073_line_014",
+          "pdf_page": 73,
+          "transcription_lf_line": 3304,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_015",
+          "pdf_page": 73,
+          "transcription_lf_line": 3305,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_016",
+          "pdf_page": 73,
+          "transcription_lf_line": 3306,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_017",
+          "pdf_page": 73,
+          "transcription_lf_line": 3307,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_018",
+          "pdf_page": 73,
+          "transcription_lf_line": 3308,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_019",
+          "pdf_page": 73,
+          "transcription_lf_line": 3309,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_020",
+          "pdf_page": 73,
+          "transcription_lf_line": 3310,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_021",
+          "pdf_page": 73,
+          "transcription_lf_line": 3311,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_four_dimensional_observer",
+      "source_ranges": [
+        [
+          73,
+          25,
+          34
+        ]
+      ],
+      "statement": "S3 times R and tangential restriction supply four-dimensional physics without new choices.",
+      "premises": [
+        "Observer manifold and sphere inclusions"
+      ],
+      "verdict": "geometric_model_import",
+      "reason": "The time factor, evolution, Lorentz metric and observation map are new structure. Inclusion alone does not project a dynamical equation.",
+      "repair_cost": "Name these inputs and prove an operator/observable intertwining result.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_073_line_025",
+        "page_073_line_026",
+        "page_073_line_027",
+        "page_073_line_028",
+        "page_073_line_029",
+        "page_073_line_030",
+        "page_073_line_031",
+        "page_073_line_032",
+        "page_073_line_033",
+        "page_073_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_073_line_025",
+          "pdf_page": 73,
+          "transcription_lf_line": 3315,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_026",
+          "pdf_page": 73,
+          "transcription_lf_line": 3316,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_027",
+          "pdf_page": 73,
+          "transcription_lf_line": 3317,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_028",
+          "pdf_page": 73,
+          "transcription_lf_line": 3318,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_029",
+          "pdf_page": 73,
+          "transcription_lf_line": 3319,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_030",
+          "pdf_page": 73,
+          "transcription_lf_line": 3320,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_031",
+          "pdf_page": 73,
+          "transcription_lf_line": 3321,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_032",
+          "pdf_page": 73,
+          "transcription_lf_line": 3322,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_033",
+          "pdf_page": 73,
+          "transcription_lf_line": 3323,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_034",
+          "pdf_page": 73,
+          "transcription_lf_line": 3324,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_curvature_pullback",
+      "source_ranges": [
+        [
+          73,
+          35,
+          37
+        ]
+      ],
+      "statement": "Tangential restriction preserves the gauge curvature formula.",
+      "premises": [
+        "Smooth inclusion and Lie-algebra-valued connection"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "Pullback commutes with exterior derivative and wedge, so the same curvature formula holds. It does not preserve Hodge stars or eigenvalue equations.",
+      "repair_cost": "Retain this precise pullback statement separately from spectral claims.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_073_line_035",
+        "page_073_line_036",
+        "page_073_line_037"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_073_line_035",
+          "pdf_page": 73,
+          "transcription_lf_line": 3325,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_036",
+          "pdf_page": 73,
+          "transcription_lf_line": 3326,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_037",
+          "pdf_page": 73,
+          "transcription_lf_line": 3327,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_klein_gordon_projection",
+      "source_ranges": [
+        [
+          73,
+          37,
+          38
+        ]
+      ],
+      "statement": "Projected higher-shell modes satisfy four-dimensional Klein-Gordon with the same mass.",
+      "premises": [
+        "Lemma 2 and time evolution"
+      ],
+      "verdict": "intertwining_not_shown",
+      "reason": "Restriction does not generally commute with Laplacians: normal derivatives and geometry matter. Preserving Lie brackets gives no spectral identity.",
+      "repair_cost": "Prove intertwining on a specified domain and provide the time-dependent dynamics.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_073_line_037",
+        "page_073_line_038"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_073_line_037",
+          "pdf_page": 73,
+          "transcription_lf_line": 3327,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_038",
+          "pdf_page": 73,
+          "transcription_lf_line": 3328,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_color_quotient",
+      "source_ranges": [
+        [
+          73,
+          39,
+          41
+        ]
+      ],
+      "statement": "S7/SU(3) is S3 and quotienting establishes confinement.",
+      "premises": [
+        "Unspecified SU(3) action"
+      ],
+      "verdict": "quotient_and_physical_inference_missing",
+      "reason": "For the standard block action on S7 in C3 plus C, the final complex coordinate parametrizes orbits, giving a closed disk, not S3. Another action needs definition. Selecting invariant states is not a dynamical confinement proof.",
+      "repair_cost": "Compute the specified orbit quotient and derive an observable confinement criterion.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_073_line_039",
+        "page_073_line_040",
+        "page_073_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_073_line_039",
+          "pdf_page": 73,
+          "transcription_lf_line": 3329,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_040",
+          "pdf_page": 73,
+          "transcription_lf_line": 3330,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_073_line_041",
+          "pdf_page": 73,
+          "transcription_lf_line": 3331,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_einstein_variational_domain",
+      "source_ranges": [
+        [
+          74,
+          7,
+          19
+        ]
+      ],
+      "statement": "Independent e and omega variations of the universal action derive Einstein-Cartan.",
+      "premises": [
+        "Both fields said to be induced by alpha and g"
+      ],
+      "verdict": "independent_variables_unspecified",
+      "reason": "Independent variations need not preserve the induction constraint. The first coefficient alpha remains ambiguous between a scalar and the contact form.",
+      "repair_cost": "Define independent fields, coefficient notation and constraints, then perform the appropriate variation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_074_line_007",
+        "page_074_line_008",
+        "page_074_line_009",
+        "page_074_line_010",
+        "page_074_line_011",
+        "page_074_line_012",
+        "page_074_line_013",
+        "page_074_line_014",
+        "page_074_line_015",
+        "page_074_line_016",
+        "page_074_line_017",
+        "page_074_line_018",
+        "page_074_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_074_line_007",
+          "pdf_page": 74,
+          "transcription_lf_line": 3341,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_008",
+          "pdf_page": 74,
+          "transcription_lf_line": 3342,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_009",
+          "pdf_page": 74,
+          "transcription_lf_line": 3343,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_010",
+          "pdf_page": 74,
+          "transcription_lf_line": 3344,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_011",
+          "pdf_page": 74,
+          "transcription_lf_line": 3345,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_012",
+          "pdf_page": 74,
+          "transcription_lf_line": 3346,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_013",
+          "pdf_page": 74,
+          "transcription_lf_line": 3347,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_014",
+          "pdf_page": 74,
+          "transcription_lf_line": 3348,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_015",
+          "pdf_page": 74,
+          "transcription_lf_line": 3349,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_016",
+          "pdf_page": 74,
+          "transcription_lf_line": 3350,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_017",
+          "pdf_page": 74,
+          "transcription_lf_line": 3351,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_018",
+          "pdf_page": 74,
+          "transcription_lf_line": 3352,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_019",
+          "pdf_page": 74,
+          "transcription_lf_line": 3353,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_spin_connection_variation",
+      "source_ranges": [
+        [
+          74,
+          20,
+          27
+        ]
+      ],
+      "statement": "The shown omega variation gives epsilon_ABC T^C=kappa^2 sigma_AB.",
+      "premises": [
+        "Fixed e and metric during this variation"
+      ],
+      "verdict": "unsupported_algebraic_step",
+      "reason": "The coefficient of antisymmetric delta omega from the norm is the antisymmetrized e^B wedge star T_A, not the stated epsilon contraction without an extra map. Curvature-squared terms also add differential omega terms.",
+      "repair_cost": "Compute the coefficient and every other variation; do not hide derivative terms in an unspecified algebraic source.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_074_line_020",
+        "page_074_line_021",
+        "page_074_line_022",
+        "page_074_line_023",
+        "page_074_line_024",
+        "page_074_line_025",
+        "page_074_line_026",
+        "page_074_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_074_line_020",
+          "pdf_page": 74,
+          "transcription_lf_line": 3354,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_021",
+          "pdf_page": 74,
+          "transcription_lf_line": 3355,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_022",
+          "pdf_page": 74,
+          "transcription_lf_line": 3356,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_023",
+          "pdf_page": 74,
+          "transcription_lf_line": 3357,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_024",
+          "pdf_page": 74,
+          "transcription_lf_line": 3358,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_025",
+          "pdf_page": 74,
+          "transcription_lf_line": 3359,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_026",
+          "pdf_page": 74,
+          "transcription_lf_line": 3360,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_027",
+          "pdf_page": 74,
+          "transcription_lf_line": 3361,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_coframe_variation",
+      "source_ranges": [
+        [
+          74,
+          28,
+          35
+        ]
+      ],
+      "statement": "Varying e gives -2 alpha integral delta e wedge D star T.",
+      "premises": [
+        "Closed manifold; e determines the metric"
+      ],
+      "verdict": "missing_hodge_variation_and_sign",
+      "reason": "The Hodge star varies with the coframe. Even with fixed star and conventional D, integration by parts of D(delta e) wedge star T gives a plus sign because delta e has degree one.",
+      "repair_cost": "Include Hodge/volume variations, state sign conventions, and vary all action terms.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_074_line_028",
+        "page_074_line_029",
+        "page_074_line_030",
+        "page_074_line_031",
+        "page_074_line_032",
+        "page_074_line_033",
+        "page_074_line_034",
+        "page_074_line_035"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_074_line_028",
+          "pdf_page": 74,
+          "transcription_lf_line": 3362,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_029",
+          "pdf_page": 74,
+          "transcription_lf_line": 3363,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_030",
+          "pdf_page": 74,
+          "transcription_lf_line": 3364,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_031",
+          "pdf_page": 74,
+          "transcription_lf_line": 3365,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_032",
+          "pdf_page": 74,
+          "transcription_lf_line": 3366,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_033",
+          "pdf_page": 74,
+          "transcription_lf_line": 3367,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_034",
+          "pdf_page": 74,
+          "transcription_lf_line": 3368,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_035",
+          "pdf_page": 74,
+          "transcription_lf_line": 3369,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_bianchi_substitution",
+      "source_ranges": [
+        [
+          74,
+          36,
+          39
+        ]
+      ],
+      "statement": "Bianchi converts D star T=tau to R wedge e=tau plus sources.",
+      "premises": [
+        "DT=R wedge e"
+      ],
+      "verdict": "invalid_substitution_and_degree",
+      "reason": "Bianchi controls DT, not D star T. In dimension three the latter and tau are two-forms, while R wedge e is a three-form.",
+      "repair_cost": "Derive a correctly typed equation from a justified action; inserting a Hodge star by hand requires a new proof.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_074_line_036",
+        "page_074_line_037",
+        "page_074_line_038",
+        "page_074_line_039"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_074_line_036",
+          "pdf_page": 74,
+          "transcription_lf_line": 3370,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_037",
+          "pdf_page": 74,
+          "transcription_lf_line": 3371,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_038",
+          "pdf_page": 74,
+          "transcription_lf_line": 3372,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_039",
+          "pdf_page": 74,
+          "transcription_lf_line": 3373,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_bianchi_not_einstein",
+      "source_ranges": [
+        [
+          74,
+          40,
+          43
+        ],
+        [
+          75,
+          3,
+          8
+        ]
+      ],
+      "statement": "Torsion-free R wedge e=0 is the vacuum Einstein equation.",
+      "premises": [
+        "Levi-Civita connection and zero three-dimensional Weyl tensor"
+      ],
+      "verdict": "identity_not_field_equation",
+      "reason": "Bianchi holds for every Levi-Civita metric. Unit round S3 has Ric=2g, scalar curvature 6 and Einstein tensor -g for zero cosmological constant, although R wedge e=0.",
+      "repair_cost": "Derive the Einstein tensor contraction from an actual gravity action; explicitly state any cosmological or matter term.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_074_line_040",
+        "page_074_line_041",
+        "page_074_line_042",
+        "page_074_line_043",
+        "page_075_line_003",
+        "page_075_line_004",
+        "page_075_line_005",
+        "page_075_line_006",
+        "page_075_line_007",
+        "page_075_line_008"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_074_line_040",
+          "pdf_page": 74,
+          "transcription_lf_line": 3374,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_041",
+          "pdf_page": 74,
+          "transcription_lf_line": 3375,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_042",
+          "pdf_page": 74,
+          "transcription_lf_line": 3376,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_043",
+          "pdf_page": 74,
+          "transcription_lf_line": 3377,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_003",
+          "pdf_page": 75,
+          "transcription_lf_line": 3385,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_004",
+          "pdf_page": 75,
+          "transcription_lf_line": 3386,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_005",
+          "pdf_page": 75,
+          "transcription_lf_line": 3387,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_006",
+          "pdf_page": 75,
+          "transcription_lf_line": 3388,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_007",
+          "pdf_page": 75,
+          "transcription_lf_line": 3389,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_008",
+          "pdf_page": 75,
+          "transcription_lf_line": 3390,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_einstein_four_dimensions",
+      "source_ranges": [
+        [
+          74,
+          43,
+          45
+        ]
+      ],
+      "statement": "A time-factor extension yields four-dimensional Einstein-Cartan and a holonomy cosmological term.",
+      "premises": [
+        "Three-dimensional argument and Section 12.2"
+      ],
+      "verdict": "extension_unproved",
+      "reason": "A time factor changes form degrees, metric signature and variables; no four-dimensional action or reduction is supplied here.",
+      "repair_cost": "Provide that action and variation and independently audit Section 12.2.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_074_line_043",
+        "page_074_line_044",
+        "page_074_line_045"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_074_line_043",
+          "pdf_page": 74,
+          "transcription_lf_line": 3377,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_044",
+          "pdf_page": 74,
+          "transcription_lf_line": 3378,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_074_line_045",
+          "pdf_page": 74,
+          "transcription_lf_line": 3379,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_maxwell_equation",
+      "source_ranges": [
+        [
+          75,
+          9,
+          18
+        ]
+      ],
+      "statement": "Variation gives partial_mu F^(mu nu)=J^nu and dF=0.",
+      "premises": [
+        "Maxwell term, current and spacetime metric"
+      ],
+      "verdict": "conditional_equation_with_missing_current",
+      "reason": "dF=0 follows locally from F=dB. The sourced equation needs a specified current; curved-spacetime divergence includes volume factors. Term III has not produced the claimed matter current.",
+      "repair_cost": "Use d star F=star J or metric-covariant divergence and derive J from a defined matter action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_075_line_009",
+        "page_075_line_010",
+        "page_075_line_011",
+        "page_075_line_012",
+        "page_075_line_013",
+        "page_075_line_014",
+        "page_075_line_015",
+        "page_075_line_016",
+        "page_075_line_017",
+        "page_075_line_018"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_075_line_009",
+          "pdf_page": 75,
+          "transcription_lf_line": 3391,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_010",
+          "pdf_page": 75,
+          "transcription_lf_line": 3392,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_011",
+          "pdf_page": 75,
+          "transcription_lf_line": 3393,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_012",
+          "pdf_page": 75,
+          "transcription_lf_line": 3394,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_013",
+          "pdf_page": 75,
+          "transcription_lf_line": 3395,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_014",
+          "pdf_page": 75,
+          "transcription_lf_line": 3396,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_015",
+          "pdf_page": 75,
+          "transcription_lf_line": 3397,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_016",
+          "pdf_page": 75,
+          "transcription_lf_line": 3398,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_017",
+          "pdf_page": 75,
+          "transcription_lf_line": 3399,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_018",
+          "pdf_page": 75,
+          "transcription_lf_line": 3400,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_weak_equation",
+      "source_ranges": [
+        [
+          75,
+          19,
+          23
+        ]
+      ],
+      "statement": "Variation gives SU(2) Yang-Mills with the proposed weak current.",
+      "premises": [
+        "Normalized kinetic term and matter fields"
+      ],
+      "verdict": "conditional_equation_with_missing_current",
+      "reason": "The familiar equation is conditional on the pairing, metric and actual current. Its display does not derive those inputs or their shell origin.",
+      "repair_cost": "Compute the current and spacetime covariant density factors; verify covariance.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_075_line_019",
+        "page_075_line_020",
+        "page_075_line_021",
+        "page_075_line_022",
+        "page_075_line_023"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_075_line_019",
+          "pdf_page": 75,
+          "transcription_lf_line": 3401,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_020",
+          "pdf_page": 75,
+          "transcription_lf_line": 3402,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_021",
+          "pdf_page": 75,
+          "transcription_lf_line": 3403,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_022",
+          "pdf_page": 75,
+          "transcription_lf_line": 3404,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_023",
+          "pdf_page": 75,
+          "transcription_lf_line": 3405,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_strong_equation",
+      "source_ranges": [
+        [
+          75,
+          24,
+          28
+        ]
+      ],
+      "statement": "Variation gives SU(3) Yang-Mills with the proposed color current.",
+      "premises": [
+        "Normalized kinetic term and matter fields"
+      ],
+      "verdict": "conditional_equation_with_missing_current",
+      "reason": "The usual conditional variation applies, but the contact action has not supplied the requisite color-matter source.",
+      "repair_cost": "Derive the source and state gauge and spacetime conventions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_075_line_024",
+        "page_075_line_025",
+        "page_075_line_026",
+        "page_075_line_027",
+        "page_075_line_028"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_075_line_024",
+          "pdf_page": 75,
+          "transcription_lf_line": 3406,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_025",
+          "pdf_page": 75,
+          "transcription_lf_line": 3407,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_026",
+          "pdf_page": 75,
+          "transcription_lf_line": 3408,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_027",
+          "pdf_page": 75,
+          "transcription_lf_line": 3409,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_028",
+          "pdf_page": 75,
+          "transcription_lf_line": 3410,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_variational_exhaustion",
+      "source_ranges": [
+        [
+          75,
+          29,
+          31
+        ]
+      ],
+      "statement": "The displayed equations exhaust the universal action variation.",
+      "premises": [
+        "All preceding field-equation derivations"
+      ],
+      "verdict": "not_established",
+      "reason": "The gravity variation fails; currents and cross-terms remain unspecified. Constraints on induced fields may change the equations.",
+      "repair_cost": "Vary one consistent action with all independent fields and constraints before claiming exhaustiveness.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_075_line_029",
+        "page_075_line_030",
+        "page_075_line_031"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_075_line_029",
+          "pdf_page": 75,
+          "transcription_lf_line": 3411,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_030",
+          "pdf_page": 75,
+          "transcription_lf_line": 3412,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_031",
+          "pdf_page": 75,
+          "transcription_lf_line": 3413,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "action_higgs_comparison",
+      "source_ranges": [
+        [
+          75,
+          32,
+          41
+        ]
+      ],
+      "statement": "The Standard Model Higgs and Yukawa couplings are unrelated external additions.",
+      "premises": [
+        "Conventional Higgs potential, doublet and Yukawa data"
+      ],
+      "verdict": "comparison_requires_precision",
+      "reason": "Potential and Yukawa parameters are inputs, but associated Higgs and spinor fields have specified representations and covariant couplings. Calling them external supplies no replacement derivation.",
+      "repair_cost": "Separate numerical inputs from representation constraints and compare both models using explicit field and prediction accounting.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_075_line_032",
+        "page_075_line_033",
+        "page_075_line_034",
+        "page_075_line_035",
+        "page_075_line_036",
+        "page_075_line_037",
+        "page_075_line_038",
+        "page_075_line_039",
+        "page_075_line_040",
+        "page_075_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_075_line_032",
+          "pdf_page": 75,
+          "transcription_lf_line": 3414,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_033",
+          "pdf_page": 75,
+          "transcription_lf_line": 3415,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_034",
+          "pdf_page": 75,
+          "transcription_lf_line": 3416,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_035",
+          "pdf_page": 75,
+          "transcription_lf_line": 3417,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_036",
+          "pdf_page": 75,
+          "transcription_lf_line": 3418,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_037",
+          "pdf_page": 75,
+          "transcription_lf_line": 3419,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_038",
+          "pdf_page": 75,
+          "transcription_lf_line": 3420,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_039",
+          "pdf_page": 75,
+          "transcription_lf_line": 3421,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_040",
+          "pdf_page": 75,
+          "transcription_lf_line": 3422,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_075_line_041",
+          "pdf_page": 75,
+          "transcription_lf_line": 3423,
+          "transcription_column": 1
+        }
+      ]
+    }
+  ]
+}

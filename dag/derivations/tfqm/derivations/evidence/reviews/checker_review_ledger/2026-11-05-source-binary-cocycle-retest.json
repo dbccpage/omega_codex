@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "writes": [
+    {
+      "path": "dag/derivations/implementation/checker_support/binary_sign_cochain.py",
+      "before_sha256": null,
+      "after_sha256": "b1540901c370f9464ba425922b3093507bb335c1e2ba3f08029a7b3065fa3e77"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/binary_sign_cochain.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "30ceb3c4626d7e72ebbbd44d73e286265d6ca235128da8adf4a8366a68712598"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.py",
+      "before_sha256": "9b1b7c5b3a3ba2735ff1e5bfa6bcd9e918f84c2281b0fa8d1c214e1fc1cf84dc",
+      "after_sha256": "b0f8c454ba96ddbd7ef6fc65a758c125c397b5ab86cd50ce7d34b7f87a2bdfd1"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.contract.score.yaml",
+      "before_sha256": "0a6aba2c60c737804b055497ce525d3dec9d178b3ef8edb3dfebb43637154579",
+      "after_sha256": "ca1b6424ec21267f71b929b35de4a8cea87deed4871b2e9083c5560fffb8d117"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.py",
+      "before_sha256": null,
+      "after_sha256": "0d33c0ccabe6971e7bceff58394c018927a78b6a72bc94c4e04e955cf860726e"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "71fc05fc500cef8d27b5468571b866b2a5f729ebb9dfa9dfe689eb330031895c"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/binary_cocycle_mutations.json",
+      "before_sha256": null,
+      "after_sha256": "744311d34cc09a9389c417b00ae9a2b23ff3a8e6a52d7fd56309133e7f0b6b6d"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-initial-review.json",
+      "before_sha256": null,
+      "after_sha256": "5290440e1e4ea952447dd21e25ce0e4b63f4a546e102e6fe8cfd7d9bc30080ae"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-initial-test-refusals.json",
+      "before_sha256": null,
+      "after_sha256": "172c855a9b98427ec4db1c9f1e25a13379d22592cceb56740673ea2f6a97d226"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-initial-tests.py.txt",
+      "before_sha256": null,
+      "after_sha256": "1b1ba01e8e2ccb49c6eb656819d1093fab3f9f70984de74561a53cfd1d797749"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "0fdb45462ab6611cc766f6b1cad838aa47ef1938ffe3289077c2a0523be2b1a2"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-original-fsp-bf-2group-sign-claim.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "0a6aba2c60c737804b055497ce525d3dec9d178b3ef8edb3dfebb43637154579"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-original-fsp-bf-2group-sign-claim.py.txt",
+      "before_sha256": null,
+      "after_sha256": "9b1b7c5b3a3ba2735ff1e5bfa6bcd9e918f84c2281b0fa8d1c214e1fc1cf84dc"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-quality.json",
+      "before_sha256": null,
+      "after_sha256": "e53e3aa23a1542703fee6534d78087242b0d7aa30d972660bce642806684e4f8"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-requirements.json",
+      "before_sha256": null,
+      "after_sha256": "96a7298c1739c169b0682bfd6dd22da8cabf407a2447082f20438dd6e1a1d60c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-review.md",
+      "before_sha256": null,
+      "after_sha256": "ae63e05c332ca543be494b574d190639d70976c3ffb248856fc87ba20549f936"
+    }
+  ],
+  "validated": [
+    {
+      "path": "dag/derivations/implementation/checker_support/binary_sign_cochain.py",
+      "sha256": "b1540901c370f9464ba425922b3093507bb335c1e2ba3f08029a7b3065fa3e77"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.py",
+      "sha256": "b0f8c454ba96ddbd7ef6fc65a758c125c397b5ab86cd50ce7d34b7f87a2bdfd1"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.py",
+      "sha256": "0d33c0ccabe6971e7bceff58394c018927a78b6a72bc94c4e04e955cf860726e"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/implementation/checker_support/binary_sign_cochain.py",
+        "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.py",
+        "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 3 source files\n",
+      "stderr": "Warning: unused section(s) in dag/derivations/implementation/mypy.ini: [mypy-sympy.*]\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.376s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.472s\n\nOK\n"
+    }
+  ]
+}

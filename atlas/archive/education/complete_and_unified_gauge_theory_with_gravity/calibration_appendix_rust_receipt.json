@@ -1,0 +1,171 @@
+{
+  "schema": "gauge_appendix_rust_replay_receipt.v1",
+  "recorded_at": "2026-11-13T18:59:17.451176+00:00",
+  "complete": false,
+  "scope": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+  "source": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+  "source_sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495",
+  "compiler": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "build_command": [
+    "rustc",
+    "--edition=2021",
+    "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+    "-L",
+    "dependency=code/rust/target/debug/deps",
+    "-C",
+    "debuginfo=0",
+    "-o",
+    "education/complete_and_unified_gauge_theory_with_gravity/replay_gauge_appendix.exe",
+    "--extern",
+    "engine_quantum_physics=code/rust/target/debug/deps/libengine_quantum_physics-97e2574aafd14e75.rlib",
+    "--extern",
+    "engine_kernel=code/rust/target/debug/deps/libengine_kernel-3f2ac13bf57c5278.rlib",
+    "--extern",
+    "num_bigint=code/rust/target/debug/deps/libnum_bigint-be4bf1949bcfb9b0.rlib",
+    "--extern",
+    "num_rational=code/rust/target/debug/deps/libnum_rational-97119ccc774402a0.rlib",
+    "--extern",
+    "num_traits=code/rust/target/debug/deps/libnum_traits-08fde86f378a18f6.rlib",
+    "--extern",
+    "serde_json=code/rust/target/debug/deps/libserde_json-1b4b12728cc836aa.rlib"
+  ],
+  "build_result": {
+    "chunk_id": "a0d43b",
+    "wall_time_seconds": 5.3481236,
+    "exit_code": 0,
+    "original_token_count": 229,
+    "output": "COMMAND ['rustc', '--edition=2021', 'code/rust/src/wdp/examples/replay_gauge_appendix.rs', '-L', 'dependency=code/rust/target/debug/deps', '-C', 'debuginfo=0', '-o', 'education\\\\complete_and_unified_gauge_theory_with_gravity\\\\replay_gauge_appendix.exe', '--extern', 'engine_quantum_physics=code/rust/target/debug/deps/libengine_quantum_physics-97e2574aafd14e75.rlib', '--extern', 'engine_kernel=code\\\\rust\\\\target\\\\debug\\\\deps\\\\libengine_kernel-3f2ac13bf57c5278.rlib', '--extern', 'num_bigint=code\\\\rust\\\\target\\\\debug\\\\deps\\\\libnum_bigint-be4bf1949bcfb9b0.rlib', '--extern', 'num_rational=code\\\\rust\\\\target\\\\debug\\\\deps\\\\libnum_rational-97119ccc774402a0.rlib', '--extern', 'num_traits=code\\\\rust\\\\target\\\\debug\\\\deps\\\\libnum_traits-08fde86f378a18f6.rlib', '--extern', 'serde_json=code\\\\rust\\\\target\\\\debug\\\\deps\\\\libserde_json-1b4b12728cc836aa.rlib']\r\n\r\nwarn: could not canonicalize path C:\\Users\\a343o\r\n\r\nEXIT 0\r\n"
+  },
+  "normal_cargo_build": {
+    "command": "cargo build --offline -p tfqm_wdp --example replay_gauge_appendix",
+    "cwd": "code/rust",
+    "exit_code": 1,
+    "error": "patch location C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/constants does not contain packages matching constants",
+    "config": "code/rust/.cargo/config.toml",
+    "config_sha256": "6bdeda1f553a58262735e73222fdf989377de72b1dfac4b41ecbb50f74a1e995"
+  },
+  "test_build_command": [
+    "rustc",
+    "--test",
+    "--edition=2021",
+    "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+    "-L",
+    "dependency=code/rust/target/debug/deps",
+    "-C",
+    "debuginfo=0",
+    "-o",
+    "education/complete_and_unified_gauge_theory_with_gravity/replay_gauge_appendix.exe",
+    "--extern",
+    "engine_quantum_physics=code/rust/target/debug/deps/libengine_quantum_physics-97e2574aafd14e75.rlib",
+    "--extern",
+    "engine_kernel=code/rust/target/debug/deps/libengine_kernel-3f2ac13bf57c5278.rlib",
+    "--extern",
+    "num_bigint=code/rust/target/debug/deps/libnum_bigint-be4bf1949bcfb9b0.rlib",
+    "--extern",
+    "num_rational=code/rust/target/debug/deps/libnum_rational-97119ccc774402a0.rlib",
+    "--extern",
+    "num_traits=code/rust/target/debug/deps/libnum_traits-08fde86f378a18f6.rlib",
+    "--extern",
+    "serde_json=code/rust/target/debug/deps/libserde_json-1b4b12728cc836aa.rlib"
+  ],
+  "test_build_note": "The -o target was replay_gauge_appendix_tests.exe, not the replay executable.",
+  "tests": {
+    "chunk_id": "86646a",
+    "wall_time_seconds": 0.6171391,
+    "exit_code": 0,
+    "original_token_count": 80,
+    "output": "\nrunning 3 tests\ntest tests::signed_and_extreme_compaction_preserves_bounds ... ok\ntest tests::tiny_square_root_and_negative_exponential_round_trip ... ok\ntest tests::owner_refusals_and_independent_forward_identity ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.98s\n\n"
+  },
+  "replay": {
+    "chunk_id": "522102",
+    "wall_time_seconds": 7.5851104,
+    "exit_code": 0,
+    "original_token_count": 749,
+    "output": "elapsed 7.17 rows 39\r\npi 3.14159265358979 3.14159265358979 \r\nzeta3 1.20205690315959 1.20205690315959 \r\nzeta5 1.03692775514337 1.03692775514337 \r\nalpha_inverse 137.036082448164 137.036082448164 pull 3965.24592083048 .. 3965.24592083048\r\nzeta_prime_0 -0.918938533204673 -0.918938533204673 \r\nzeta_prime_minus2 -0.0304484570583933 -0.0304484570583933 \r\nzeta_prime_minus4 0.00798381145026862 0.00798381145026862 \r\nzeta1_prime_0 0.888490076146279 0.888490076146279 \r\nelectron_mass_MeV 0.512185454295414 0.512185454295414 pull 7415647.53383484 .. 7415647.53383484\r\nmuon_mass_MeV 105.906309508607 105.906309508607 pull 107797.395046357 .. 107797.395046357\r\ntau_mass_MeV 1780.99003156020 1780.99003156020 pull 45.1114617799740 .. 45.1114617799740\r\nmuon_electron_ratio 206.773364257867 206.773364257867 \r\ntau_electron_ratio 3477.23664665607 3477.23664665607 \r\nmuon_anchored_electron_MeV 105.660972166411 105.660972166411 pull 1128.98539615959 .. 1128.98539615959\r\ntau_anchored_electron_MeV 1776.86427774206 1776.86427774206 pull -0.730247310399626 .. -0.730247310399626\r\nW_mass_MeV 80367.0858690432 80367.0858690432 pull -0.158957214795043 .. -0.158957214795043\r\nZ_mass_MeV 91185.1019612358 91185.1019612358 pull -1.44901938212281 .. -1.44901938212281\r\nH_mass_MeV 125221.391742269 125221.391742269 pull 0.194470384262725 .. 0.194470384262725\r\nup_mass_MeV 2.16000546574702 2.16000546574702 pull 0.0000780821002437222 .. 0.0000780821002437222\r\ndown_mass_MeV 4.66417565888801 4.66417565888801 pull -0.0647149012443170 .. -0.0647149012443170\r\nstrange_mass_MeV 93.5650038689433 93.5650038689433 pull 0.206254836179167 .. 0.206254836179167\r\ncharm_mass_MeV 1272.71362444215 1272.71362444215 pull 0.135681222107609 .. 0.135681222107609\r\nbottom_mass_MeV 4172.22155510431 4172.22155510431 pull -0.259281496523120 .. -0.259281496523120\r\ntop_mass_MeV 172864.945224034 172864.945224034 pull 0.349817413446637 .. 0.349817413446637\r\nneutrino1_eV 0.000969545201380588 0.000969545201380588 \r\nneutrino2_eV 0.00870805284475577 0.00870805284475577 \r\nneutrino3_eV 0.0496040122525855 0.0496040122525855 \r\ndm21_eV2 0.0000748901664495389 0.0000748901664495389 pull -0.227685305811723 .. -0.227685305811723\r\ndm31_eV2 0.00245961801365713 0.00245961801365713 pull 0.200545868397996 .. 0.200545868397996\r\nG_SI 6.67478451644570E-11 6.67478451644570E-11 pull 3.23010963801432 .. 3.23010963801432\r\nPlanck_length_m 1.61631368835237E-35 1.61631368835237E-35 \r\nLambda_Planck 2.93961915520728E-122 2.93961915520728E-122 \r\na_e 0.00115965217994917 0.00115965217994917 pull -4.92943932557389 .. -4.92943932557389\r\na_mu 0.00116592082211954 0.00116592082211954 pull 0.733695504597716 .. 0.733695504597716\r\na_tau 0.00117736467389667 0.00117736467389667 \r\nV_us 0.223270183406815 0.223270183406815 pull -1.53727074148183 .. -1.53727074148183\r\nV_cb 0.0426315212296318 0.0426315212296318 pull 0.664401537039774 .. 0.664401537039774\r\nsin2_thetaW_geometric 0.238732414637843 0.238732414637843 \r\nsin2_thetaW_onshell 0.223200985630692 0.223200985630692 \r\n"
+  },
+  "numeric_report": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_numeric_replay.json",
+    "sha256": "f7286758f3a03b327e423d53e67a3379cf0caba6b21375cf75ad8ec06ccd9d15",
+    "rows": 39
+  },
+  "dependency_library_bindings": [
+    {
+      "path": "code/rust/target/debug/deps/libengine_quantum_physics-97e2574aafd14e75.rlib",
+      "sha256": "a190d8345da43cf3faa0d300ee5cf97a3b4e20d897ae747ca174ee77d27a9126",
+      "bytes": 271189246,
+      "provenance": "Existing compiled dependency; source-build provenance not certified in this pass."
+    },
+    {
+      "path": "code/rust/target/debug/deps/libengine_kernel-3f2ac13bf57c5278.rlib",
+      "sha256": "d5c7981d3c910583a234f5073a1f6513295b74ec8ea1e798e0886d56c9db1515",
+      "bytes": 8027292,
+      "provenance": "Existing compiled dependency; source-build provenance not certified in this pass."
+    },
+    {
+      "path": "code/rust/target/debug/deps/libnum_bigint-be4bf1949bcfb9b0.rlib",
+      "sha256": "3a7a9c4f46194f2f9a4a405d87672fac867dd76e6067218aafa5709c29b95055",
+      "bytes": 4743374,
+      "provenance": "Existing compiled dependency; source-build provenance not certified in this pass."
+    },
+    {
+      "path": "code/rust/target/debug/deps/libnum_rational-97119ccc774402a0.rlib",
+      "sha256": "a2f6925d0af3db1822c03fa6ea059113e7eb2a225ce52f6c9ae6984d5f3bda5d",
+      "bytes": 1953528,
+      "provenance": "Existing compiled dependency; source-build provenance not certified in this pass."
+    },
+    {
+      "path": "code/rust/target/debug/deps/libnum_traits-08fde86f378a18f6.rlib",
+      "sha256": "4595ac19219ffd8ba6e518d0989922d60c53d2f35615c1a97e8d07215dee7a19",
+      "bytes": 2032884,
+      "provenance": "Existing compiled dependency; source-build provenance not certified in this pass."
+    },
+    {
+      "path": "code/rust/target/debug/deps/libserde_json-1b4b12728cc836aa.rlib",
+      "sha256": "363f24a05eb80d4828935aedc43117f58ece6b06338b11dbeb045c03092542c5",
+      "bytes": 6828050,
+      "provenance": "Existing compiled dependency; source-build provenance not certified in this pass."
+    }
+  ],
+  "inspected_owning_sources": [
+    {
+      "path": "vendor/engine/engine_kernel/src/elementary.rs",
+      "sha256": "8fb2ab1676dd60ad8e452c5dd20eae6c7003459c5cc35549fc1c6a629ea9e121",
+      "relationship": "Read implementation; these hashes are not asserted to identify the cached-library build inputs."
+    },
+    {
+      "path": "vendor/engine/engine_kernel/src/interval.rs",
+      "sha256": "ab6bfa4e81868b8e3e8208b526b681ae17d320d8eb7f37b3da64d4ea70c052f0",
+      "relationship": "Read implementation; these hashes are not asserted to identify the cached-library build inputs."
+    },
+    {
+      "path": "vendor/engine/engine_quantum_physics/src/quantum_import_finite_maps.rs",
+      "sha256": "d98b3ac9198f20939bdb24faec52b0fcb45f3a09ba301c4befe5fb66bf01af9e",
+      "relationship": "Read implementation; these hashes are not asserted to identify the cached-library build inputs."
+    }
+  ],
+  "temporary_binaries": [
+    {
+      "path": "education/complete_and_unified_gauge_theory_with_gravity/replay_gauge_appendix.exe",
+      "sha256": "17b2f2f4f2a1ac4cacef3624dfb843c7a8312a7f4eaa8f0a5c4d6c25409e1a64",
+      "bytes": 1079808
+    },
+    {
+      "path": "education/complete_and_unified_gauge_theory_with_gravity/replay_gauge_appendix_tests.exe",
+      "sha256": "9ce4210572c7c2af4dc724f4fbbc6f73575b92e6077d33b9533849cab62f5cff",
+      "bytes": 1224192
+    }
+  ],
+  "algorithmic_limits": {
+    "elementary_bits": 96,
+    "sqrt_bits": 224,
+    "dyadic_relative_grid_bits": 128,
+    "zeta3_even_terms": 60,
+    "zeta5_cutoff": 128
+  },
+  "pending": [
+    "Fresh owning dependency build and source-to-binary provenance",
+    "Full engineering score and boundary assessment",
+    "Formal verification of remaining transcendental formulas and physical derivation",
+    "Complete source-claim mapping and later statistics appendix audit"
+  ]
+}

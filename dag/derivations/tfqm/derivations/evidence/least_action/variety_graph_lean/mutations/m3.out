@@ -1,0 +1,3 @@
+evidence/least_action/variety_graph_lean/mutations/m3.lean:297:2: error: unsolved goals
+h : IndiffLt path3 1 0 1
+⊢ False

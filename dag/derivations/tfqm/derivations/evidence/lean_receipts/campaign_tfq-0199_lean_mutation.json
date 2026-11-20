@@ -1,0 +1,64 @@
+{
+  "schema": "omega.lean.mutation.receipt.v1",
+  "node_id": "TFQ-0199",
+  "stage": "IMPLEMENTATION_SIBLING",
+  "generated_at_utc": "2026-10-24T17:33:58Z",
+  "module": "GravityProxyVsReggeSum",
+  "path": "lean4/GravityProxyVsReggeSum.lean",
+  "sha256": "03ee3b321f674486d53e17615cf87e647022b85d938817dcb389068b4428893f",
+  "total_mutations": 6,
+  "killed_mutations": 6,
+  "survived_mutations": 0,
+  "all_killed": true,
+  "authority_effect": "None",
+  "mutations": [
+    {
+      "id": "M1_confuse_2d_and_4d_hinge_count",
+      "target_theorem": "GravityProxyVsReggeSum.simplex_carrier_dimension_separation",
+      "original": "standardSimplexCount 4 2 = 10",
+      "mutant": "standardSimplexCount 4 2 = 1",
+      "exit_code": 1,
+      "killed": true
+    },
+    {
+      "id": "M2_corrupt_equilateral_hinge_area_sq",
+      "target_theorem": "GravityProxyVsReggeSum.orthogonal_pentatope_hinge_areas_squared",
+      "original": "cayleyMengerAreaSq 2 2 2 = 3 / 4",
+      "mutant": "cayleyMengerAreaSq 2 2 2 = 1 / 4",
+      "exit_code": 1,
+      "killed": true
+    },
+    {
+      "id": "M3_admit_sub_cutoff_curvature_as_flat",
+      "target_theorem": "GravityProxyVsReggeSum.exact_flat_fence_rejects_sub_cutoff_curvature",
+      "original": "\u00ac flatChartAdmitted (singleRightHingeProxyAction ((1 : \u211a) / 1000000000))",
+      "mutant": "flatChartAdmitted (singleRightHingeProxyAction ((1 : \u211a) / 1000000000))",
+      "exit_code": 1,
+      "killed": true
+    },
+    {
+      "id": "M4_invert_defect_bound_witness",
+      "target_theorem": "GravityProxyVsReggeSum.defect_bound_exact_rational_witnesses",
+      "original": "\u00ac defectBoundHolds 1 0 1 (1 / 4)",
+      "mutant": "defectBoundHolds 1 0 1 (1 / 4)",
+      "exit_code": 1,
+      "killed": true
+    },
+    {
+      "id": "M5_corrupt_2d_cone_deficit",
+      "target_theorem": "GravityProxyVsReggeSum.regge_2d_vertex_sum_vs_4d_area_sq_scaling",
+      "original": "fan2DCenterDeficitPiUnits 3 = 1",
+      "mutant": "fan2DCenterDeficitPiUnits 3 = 0",
+      "exit_code": 1,
+      "killed": true
+    },
+    {
+      "id": "M6_equate_quaternion_fourth_power_to_identity",
+      "target_theorem": "GravityProxyVsReggeSum.gf2_plaquette_holonomy_vs_rational_quaternion",
+      "original": "((-527 / 625 : \u211a) \u2260 1)",
+      "mutant": "((-527 / 625 : \u211a) = 1)",
+      "exit_code": 1,
+      "killed": true
+    }
+  ]
+}

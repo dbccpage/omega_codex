@@ -1,0 +1,16 @@
+schema_id: finite-qm.code-companion.v1
+subject: dag/sync_pregenesis_to_wdp.py
+source_sha256: e8932ec62cb170d82e3a104ab06b60ec850413755489e019baf109612808c73f
+authority_effect: None
+purpose: Render the pre-genesis to WDP fragment into derivation papers, records, DAG nodes and routes
+  of derivation_dag.json and the owned derivation-index sections, then render the JSONL and Markdown views;
+  --check, --lint and --merge modes.
+design:
+  profile: Standard-library Python over JSON and Markdown text; no floating point.
+  frozen_sources: Custody-pinned papers and external checkouts are read, never written.
+boundaries:
+- Writes no custody-pinned paper; synchronization establishes no mathematical claim.
+- Statuses are copied from the fragment; no status is promoted by rendering.
+evidence:
+- dag/derivations/PREGENESIS_TO_WDP_ROUTE.md
+- dag/derivations/implementation/fragments/pregenesis_to_wdp.json

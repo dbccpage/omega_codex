@@ -1,0 +1,426 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "MSSN_SN",
+  "result": "7 Lean module(s) cited by DAG nodes of stage MSSN_SN; 7 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "Imported.GenesisDerivation.Derivation.MinimalityF",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-SN3-COST-TWO-UNARY-MARK"
+        ],
+        "dag_node_statuses": {
+          "PGW-SN3-COST-TWO-UNARY-MARK": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/GenesisDerivation/Derivation/MinimalityF.lean",
+        "sha256": "d70d5131314c35edb40ce737ca0d1a796944c8d3bc15705436466313294f5214",
+        "sha256_after_build": "d70d5131314c35edb40ce737ca0d1a796944c8d3bc15705436466313294f5214",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "mu2_unique_F"
+        ],
+        "cited_resolution": {
+          "mu2_unique_F": [
+            "Derivation.mu2_unique_F"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "Derivation.mu2_unique_F": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [4/6] Replayed Imported.GenesisDerivation.Derivation.Minimality\nwarning: Imported/GenesisDerivation/Derivation/Minimality.lean:145:16: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/Minimality.lean:149:16: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/Minimality.lean:320:8: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: Imported/GenesisDerivation/Derivation/Minimality.lean:326:6: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: Imported/GenesisDerivation/Derivation/Minimality.lean:399:14: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/Minimality.lean:403:14: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/Minimality.lean:414:18: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/M\n...[truncated 362 chars]...\n: Imported/GenesisDerivation/Derivation/Minimality.lean:442:16: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\n⚠ [6/6] Built Imported.GenesisDerivation.Derivation.MinimalityF (1.8s)\nwarning: Imported/GenesisDerivation/Derivation/MinimalityF.lean:112:14: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/MinimalityF.lean:116:14: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/MinimalityF.lean:125:18: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/MinimalityF.lean:129:18: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/MinimalityF.lean:149:20: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisDerivation/Derivation/MinimalityF.lean:153:16: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nBuild completed successfully (6 jobs).\n",
+        "axiom_audit_output": "AX\tDerivation.mu2_unique_F\tDerivation.mu2_unique_F\t[propext, Quot.sound]\nAX\tmu2_unique_F\tDerivation.mu2_unique_F\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.GenesisDerivation.Derivation.MinimalityF",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.SymmetricGroupPresentations.SnOffImage",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PG-SN-OFF-IMAGE-REFUSAL",
+          "PGW-SN-OFF-IMAGE-REFUSAL-PROPOSAL"
+        ],
+        "dag_node_statuses": {
+          "PG-SN-OFF-IMAGE-REFUSAL": "PROVED_LEAN",
+          "PGW-SN-OFF-IMAGE-REFUSAL-PROPOSAL": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean",
+        "sha256": "f4d0e406b33d90957be82d5dc54a27ccc31c9506e380c1429d30594a30f0bd59",
+        "sha256_after_build": "f4d0e406b33d90957be82d5dc54a27ccc31c9506e380c1429d30594a30f0bd59",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "SnOffImage.accepted_only_from_section",
+          "SnOffImage.nonDescent_iff_off_image",
+          "SnOffImage.old_image_base'",
+          "accepted_only_from_section",
+          "inImage_iff",
+          "nonDescent_iff_off_image",
+          "retraction_stage_strict",
+          "sectionLift_injective"
+        ],
+        "cited_resolution": {
+          "SnOffImage.accepted_only_from_section": [
+            "SnOffImage.accepted_only_from_section"
+          ],
+          "SnOffImage.nonDescent_iff_off_image": [
+            "SnOffImage.nonDescent_iff_off_image"
+          ],
+          "SnOffImage.old_image_base'": [
+            "SnOffImage.old_image_base'"
+          ],
+          "accepted_only_from_section": [
+            "SnOffImage.accepted_only_from_section"
+          ],
+          "inImage_iff": [
+            "SnOffImage.inImage_iff"
+          ],
+          "nonDescent_iff_off_image": [
+            "SnOffImage.nonDescent_iff_off_image"
+          ],
+          "retraction_stage_strict": [
+            "SnOffImage.retraction_stage_strict"
+          ],
+          "sectionLift_injective": [
+            "SnOffImage.sectionLift_injective"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "SnOffImage.accepted_only_from_section": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SnOffImage.nonDescent_iff_off_image": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SnOffImage.old_image_base'": [
+            "propext"
+          ],
+          "SnOffImage.inImage_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SnOffImage.retraction_stage_strict": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SnOffImage.sectionLift_injective": [
+            "propext"
+          ]
+        },
+        "output": "ℹ [5/5] Built Imported.SymmetricGroupPresentations.SnOffImage (1.5s)\ninfo: Imported/SymmetricGroupPresentations/SnOffImage.lean:252:0: 'SnOffImage.old_image_base'' depends on axioms: [propext]\ninfo: Imported/SymmetricGroupPresentations/SnOffImage.lean:253:0: 'SnOffImage.accepted_only_from_section' depends on axioms: [propext, Quot.sound]\ninfo: Imported/SymmetricGroupPresentations/SnOffImage.lean:254:0: 'SnOffImage.nonDescent_iff_off_image' depends on axioms: [propext, Quot.sound]\ninfo: Imported/SymmetricGroupPresentations/SnOffImage.lean:255:0: 'SnOffImage.sectionLift_injective' depends on axioms: [propext]\ninfo: Imported/SymmetricGroupPresentations/SnOffImage.lean:256:0: 'SnOffImage.retraction_stage_strict' depends on axioms: [propext, Quot.sound]\ninfo: Imported/SymmetricGroupPresentations/SnOffImage.lean:257:0: 'SnOffImage.inImage_iff' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (5 jobs).\n",
+        "axiom_audit_output": "AX\tSnOffImage.accepted_only_from_section\tSnOffImage.accepted_only_from_section\t[propext, Quot.sound]\nAX\tSnOffImage.inImage_iff\tSnOffImage.inImage_iff\t[propext, Quot.sound]\nAX\tSnOffImage.nonDescent_iff_off_image\tSnOffImage.nonDescent_iff_off_image\t[propext, Quot.sound]\nAX\tSnOffImage.old_image_base'\tSnOffImage.old_image_base'\t[propext]\nAX\tSnOffImage.retraction_stage_strict\tSnOffImage.retraction_stage_strict\t[propext, Quot.sound]\nAX\tSnOffImage.sectionLift_injective\tSnOffImage.sectionLift_injective\t[propext]\nAX\taccepted_only_from_section\tSnOffImage.accepted_only_from_section\t[propext, Quot.sound]\nAX\tinImage_iff\tSnOffImage.inImage_iff\t[propext, Quot.sound]\nAX\tnonDescent_iff_off_image\tSnOffImage.nonDescent_iff_off_image\t[propext, Quot.sound]\nAX\tretraction_stage_strict\tSnOffImage.retraction_stage_strict\t[propext, Quot.sound]\nAX\tsectionLift_injective\tSnOffImage.sectionLift_injective\t[propext]\n",
+        "build_command": "cd lean4 && lake build Imported.SymmetricGroupPresentations.SnOffImage",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.SymmetricGroupPresentations.SnTheorems",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-SN-ENDPOINT-LEMMA",
+          "PGW-SN0-GROUND-INERTIA"
+        ],
+        "dag_node_statuses": {
+          "PGW-SN-ENDPOINT-LEMMA": "PROVED_LEAN",
+          "PGW-SN0-GROUND-INERTIA": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean",
+        "sha256": "1c2c2b2a0774d7bc849eb584d2b135353e6d7ceb0d77041e70c175182ef93016",
+        "sha256_after_build": "1c2c2b2a0774d7bc849eb584d2b135353e6d7ceb0d77041e70c175182ef93016",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "ground_carrier_empty",
+          "ground_presentation_vs_carrier",
+          "irrefl_witness_distinct"
+        ],
+        "cited_resolution": {
+          "ground_carrier_empty": [
+            "SnTheorems.ground_carrier_empty"
+          ],
+          "ground_presentation_vs_carrier": [
+            "SnTheorems.ground_presentation_vs_carrier"
+          ],
+          "irrefl_witness_distinct": [
+            "SnTheorems.irrefl_witness_distinct"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "SnTheorems.ground_carrier_empty": [],
+          "SnTheorems.ground_presentation_vs_carrier": [],
+          "SnTheorems.irrefl_witness_distinct": []
+        },
+        "output": "✔ [4/4] Built Imported.SymmetricGroupPresentations.SnTheorems (3.1s)\nBuild completed successfully (4 jobs).\n",
+        "axiom_audit_output": "AX\tSnTheorems.ground_carrier_empty\tSnTheorems.ground_carrier_empty\t[]\nAX\tSnTheorems.ground_presentation_vs_carrier\tSnTheorems.ground_presentation_vs_carrier\t[]\nAX\tSnTheorems.irrefl_witness_distinct\tSnTheorems.irrefl_witness_distinct\t[]\nAX\tground_carrier_empty\tSnTheorems.ground_carrier_empty\t[]\nAX\tground_presentation_vs_carrier\tSnTheorems.ground_presentation_vs_carrier\t[]\nAX\tirrefl_witness_distinct\tSnTheorems.irrefl_witness_distinct\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.SymmetricGroupPresentations.SnTheorems",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.PreGenesisToMssn.Cochain",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-SN-E12-CIRCULATION-FUNCTIONAL"
+        ],
+        "dag_node_statuses": {
+          "PGW-SN-E12-CIRCULATION-FUNCTIONAL": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/PreGenesisToMssn/Cochain.lean",
+        "sha256": "cf023d13e4f326637fdf44fcde7c8a76d47d4db40d969301885673b4b1573f9c",
+        "sha256_after_build": "cf023d13e4f326637fdf44fcde7c8a76d47d4db40d969301885673b4b1573f9c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "triangle_repair_exact_iff",
+          "triangle_repair_invariant"
+        ],
+        "cited_resolution": {
+          "triangle_repair_exact_iff": [
+            "PreMssn.Cochain.triangle_repair_exact_iff"
+          ],
+          "triangle_repair_invariant": [
+            "PreMssn.Cochain.triangle_repair_invariant"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "PreMssn.Cochain.triangle_repair_exact_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "PreMssn.Cochain.triangle_repair_invariant": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [7/7] Built Imported.PreGenesisToMssn.Cochain (3.8s)\nBuild completed successfully (7 jobs).\n",
+        "axiom_audit_output": "AX\tPreMssn.Cochain.triangle_repair_exact_iff\tPreMssn.Cochain.triangle_repair_exact_iff\t[propext, Quot.sound]\nAX\tPreMssn.Cochain.triangle_repair_invariant\tPreMssn.Cochain.triangle_repair_invariant\t[propext, Quot.sound]\nAX\ttriangle_repair_exact_iff\tPreMssn.Cochain.triangle_repair_exact_iff\t[propext, Quot.sound]\nAX\ttriangle_repair_invariant\tPreMssn.Cochain.triangle_repair_invariant\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.PreGenesisToMssn.Cochain",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.PreGenesisToMssn.SnCarrier",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PG-SN-CARRIER"
+        ],
+        "dag_node_statuses": {
+          "PG-SN-CARRIER": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/PreGenesisToMssn/SnCarrier.lean",
+        "sha256": "260e999d08f1be537c217e8eb257699dd559b2ed3d6f742fe7fb6c6c99529d3e",
+        "sha256_after_build": "260e999d08f1be537c217e8eb257699dd559b2ed3d6f742fe7fb6c6c99529d3e",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "BasePresentation",
+          "RetractOutcome",
+          "retractionDownMap",
+          "sectionLift"
+        ],
+        "cited_resolution": {
+          "BasePresentation": [
+            "SnCarrier.BasePresentation"
+          ],
+          "RetractOutcome": [
+            "SnCarrier.RetractOutcome"
+          ],
+          "retractionDownMap": [
+            "SnCarrier.retractionDownMap"
+          ],
+          "sectionLift": [
+            "SnCarrier.sectionLift"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "SnCarrier.BasePresentation": [],
+          "SnCarrier.RetractOutcome": [],
+          "SnCarrier.retractionDownMap": [
+            "propext"
+          ],
+          "SnCarrier.sectionLift": []
+        },
+        "output": "✔ [3/3] Built Imported.PreGenesisToMssn.SnCarrier (5.2s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tBasePresentation\tSnCarrier.BasePresentation\t[]\nAX\tRetractOutcome\tSnCarrier.RetractOutcome\t[]\nAX\tSnCarrier.BasePresentation\tSnCarrier.BasePresentation\t[]\nAX\tSnCarrier.RetractOutcome\tSnCarrier.RetractOutcome\t[]\nAX\tSnCarrier.retractionDownMap\tSnCarrier.retractionDownMap\t[propext]\nAX\tSnCarrier.sectionLift\tSnCarrier.sectionLift\t[]\nAX\tretractionDownMap\tSnCarrier.retractionDownMap\t[propext]\nAX\tsectionLift\tSnCarrier.sectionLift\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.PreGenesisToMssn.SnCarrier",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.PreGenesisToMssn.SnTheorems",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PG-SN-CARRIER"
+        ],
+        "dag_node_statuses": {
+          "PG-SN-CARRIER": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/PreGenesisToMssn/SnTheorems.lean",
+        "sha256": "6663ad7c6dbfb2bc041774fb9a259f3f487c511c901e8e85a9c5dc043710dcaf",
+        "sha256_after_build": "6663ad7c6dbfb2bc041774fb9a259f3f487c511c901e8e85a9c5dc043710dcaf",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "ground_carrier_empty",
+          "old_image_base"
+        ],
+        "cited_resolution": {
+          "ground_carrier_empty": [
+            "SnTheorems.ground_carrier_empty"
+          ],
+          "old_image_base": [
+            "SnTheorems.old_image_base"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "SnTheorems.ground_carrier_empty": [],
+          "SnTheorems.old_image_base": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [4/4] Built Imported.PreGenesisToMssn.SnTheorems (3.5s)\nBuild completed successfully (4 jobs).\n",
+        "axiom_audit_output": "AX\tSnTheorems.ground_carrier_empty\tSnTheorems.ground_carrier_empty\t[]\nAX\tSnTheorems.old_image_base\tSnTheorems.old_image_base\t[propext, Classical.choice, Quot.sound]\nAX\tground_carrier_empty\tSnTheorems.ground_carrier_empty\t[]\nAX\told_image_base\tSnTheorems.old_image_base\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.PreGenesisToMssn.SnTheorems",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.ComplexTensorBalancing",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-SN-REPRESENTATION-QUOTIENT"
+        ],
+        "dag_node_statuses": {
+          "PGW-SN-REPRESENTATION-QUOTIENT": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean",
+        "sha256": "fb81fdb117503c720c1f6c9c9a99b26b8ea0c3c9465407456a58a594059bf5be",
+        "sha256_after_build": "fb81fdb117503c720c1f6c9c9a99b26b8ea0c3c9465407456a58a594059bf5be",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "balance_kernel_iff",
+          "balance_section",
+          "twice_project_square"
+        ],
+        "cited_resolution": {
+          "balance_kernel_iff": [
+            "WitnessedDifference.ComplexTensorBalancing.balance_kernel_iff"
+          ],
+          "balance_section": [
+            "WitnessedDifference.ComplexTensorBalancing.balance_section"
+          ],
+          "twice_project_square": [
+            "WitnessedDifference.ComplexTensorBalancing.twice_project_square"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.ComplexTensorBalancing.balance_kernel_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WitnessedDifference.ComplexTensorBalancing.balance_section": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WitnessedDifference.ComplexTensorBalancing.twice_project_square": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built Imported.WitnessedDifference.WitnessedDifference.ComplexTensorBalancing (5.1s)\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:138:0: 'WitnessedDifference.ComplexTensorBalancing.balance_section' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:139:0: 'WitnessedDifference.ComplexTensorBalancing.twice_project_square' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:140:0: 'WitnessedDifference.ComplexTensorBalancing.balance_kernel_iff' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:141:0: 'WitnessedDifference.ComplexTensorBalancing.j_left_square' depends on axioms: [propext]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:142:0: 'WitnessedDifference.ComplexTensorBalancing.j_right_square' depends on axioms: [propext]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:143:0: 'WitnessedDifference.ComplexTensorBalancing.local_structures_commute' depends on axioms: [propext]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:144:0: 'WitnessedDifference.ComplexTensorBalancing.balance_intertwines_left' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:145:0: 'WitnessedDifference.ComplexTensorBalancing.balance_intertwines_right' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:146:0: 'WitnessedDifference.ComplexTensorBalancing.twice_project_formula' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:147:0: 'WitnessedDifference.ComplexTensorBalancing.balance_annihilates_relation' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:148:0: 'WitnessedDifference.ComplexTensorBalancing.kernel_is_relation_image' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:149:0: 'WitnessedDifference.ComplexTensorBalancing.balance_left_action' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:150:0: 'WitnessedDifference.ComplexTensorBalancing.balance_right_action' depends on axioms: [propext, Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean:151:0: 'WitnessedDifference.ComplexTensorBalancing.balance_associativity' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.ComplexTensorBalancing.balance_kernel_iff\tWitnessedDifference.ComplexTensorBalancing.balance_kernel_iff\t[propext, Quot.sound]\nAX\tWitnessedDifference.ComplexTensorBalancing.balance_section\tWitnessedDifference.ComplexTensorBalancing.balance_section\t[propext, Quot.sound]\nAX\tWitnessedDifference.ComplexTensorBalancing.twice_project_square\tWitnessedDifference.ComplexTensorBalancing.twice_project_square\t[propext, Quot.sound]\nAX\tbalance_kernel_iff\tWitnessedDifference.ComplexTensorBalancing.balance_kernel_iff\t[propext, Quot.sound]\nAX\tbalance_section\tWitnessedDifference.ComplexTensorBalancing.balance_section\t[propext, Quot.sound]\nAX\ttwice_project_square\tWitnessedDifference.ComplexTensorBalancing.twice_project_square\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.ComplexTensorBalancing",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 7,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

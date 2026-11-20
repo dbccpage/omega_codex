@@ -1,0 +1,479 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "dag/sync_foc035_observer_presheaf.py",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "dag/sync_foc035_observer_presheaf.py",
+      "sha256": "f1a0dc12c1292b9fe4530a5482f3fca83de4d34f1ccfcbca142e7e179dc17c87"
+    },
+    "boundaries": [
+      "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+      "A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted."
+    ],
+    "claim": "Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.",
+    "contract_id": "pr-392-review-sync_foc035_observer_presheaf",
+    "contract_urn": "urn:tfqm:pr208-repair:sync_foc035_observer_presheaf",
+    "evidence": [
+      {
+        "path": "dag/research/pr_392_validator_regression.json",
+        "sha256": "c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a"
+      }
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "validate",
+      "generated_files",
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1716,
+      "original_paths": [
+        "dag\\sync_foc035_observer_presheaf.contract.score.yaml#pr208-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"boundaries\": [\n    \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted.\"\n  ],\n  \"claim\": \"Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:sync_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"validate\",\n    \"generated_files\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "boundaries": [
+          "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted."
+        ],
+        "claim": "Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.",
+        "contract_urn": "urn:tfqm:pr208-repair:sync_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "validate",
+          "generated_files",
+          "main"
+        ]
+      },
+      "sha256": "2ca0d011ca52ce909c38873cc306df9f2f4756c25dc83851c95d6c577bd804be"
+    },
+    {
+      "bytes": 1716,
+      "original_paths": [
+        "dag/sync_foc035_observer_presheaf.py#final-source-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"boundaries\": [\n    \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted.\"\n  ],\n  \"claim\": \"Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:sync_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"validate\",\n    \"generated_files\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "boundaries": [
+          "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted."
+        ],
+        "claim": "Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.",
+        "contract_urn": "urn:tfqm:pr208-repair:sync_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "validate",
+          "generated_files",
+          "main"
+        ]
+      },
+      "sha256": "980c4b5e6d402fdeebbce9a9922c489fc548b915f083d54823570a475cf719e0"
+    },
+    {
+      "bytes": 1164,
+      "original_paths": [
+        "dag/sync_foc035_observer_presheaf.py#pr-392-current-review-sync_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"83a29dac000a12a91706d641e7d96e6f99f83914a6cfba7f9810a684d5cf08db\"\n  },\n  \"boundaries\": [\n    \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted.\"\n  ],\n  \"claim\": \"Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.\",\n  \"contract_id\": \"pr-392-review-sync_foc035_observer_presheaf\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:sync_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"validate\",\n    \"generated_files\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "83a29dac000a12a91706d641e7d96e6f99f83914a6cfba7f9810a684d5cf08db"
+        },
+        "boundaries": [
+          "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted."
+        ],
+        "claim": "Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.",
+        "contract_id": "pr-392-review-sync_foc035_observer_presheaf",
+        "contract_urn": "urn:tfqm:pr208-repair:sync_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "validate",
+          "generated_files",
+          "main"
+        ]
+      },
+      "sha256": "faef948b87c40206ad31b10dd3c676543419a150d14a5762caa11d0cfecbc00c"
+    },
+    {
+      "bytes": 1164,
+      "original_paths": [
+        "dag/sync_foc035_observer_presheaf.py#pr-392-current-review-sync_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"f1a0dc12c1292b9fe4530a5482f3fca83de4d34f1ccfcbca142e7e179dc17c87\"\n  },\n  \"boundaries\": [\n    \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted.\"\n  ],\n  \"claim\": \"Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.\",\n  \"contract_id\": \"pr-392-review-sync_foc035_observer_presheaf\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:sync_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"validate\",\n    \"generated_files\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "f1a0dc12c1292b9fe4530a5482f3fca83de4d34f1ccfcbca142e7e179dc17c87"
+        },
+        "boundaries": [
+          "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted."
+        ],
+        "claim": "Validate the owned foc035_observer_presheaf fragment and prepare deterministic graph, record and paper outputs; --check compares without publication.",
+        "contract_id": "pr-392-review-sync_foc035_observer_presheaf",
+        "contract_urn": "urn:tfqm:pr208-repair:sync_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "validate",
+          "generated_files",
+          "main"
+        ]
+      },
+      "sha256": "e372e7193755472668c7669603677d953cded6f6ff04f595b0edac520052a9ea"
+    }
+  ],
+  "current_contract": "e372e7193755472668c7669603677d953cded6f6ff04f595b0edac520052a9ea",
+  "current_scoring": "31a3137d5b022e7b69d4081596617ac8e2a42bd5209e8f3d4f1459e2124c5d59",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 3157,
+      "original_paths": [
+        "dag\\sync_foc035_observer_presheaf.contract.score.yaml#pr208-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.\",\n    \"G2\": \"Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.\",\n    \"G3\": \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"G4\": \"117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.\",\n    \"G5\": \"Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T16:31:30.106667+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.\",\n  \"metrics\": {\n    \"ccn_max\": 32,\n    \"cognitive_max\": 28,\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"open_higher_grade_findings\": [\n    \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.",
+          "G2": "Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.",
+          "G3": "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "G4": "117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.",
+          "G5": "Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T16:31:30.106667+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.",
+        "metrics": {
+          "ccn_max": 32,
+          "cognitive_max": 28,
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "open_higher_grade_findings": [
+          "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "b9c5925ece452df95a583c5d16972ed81b11cae45d48b05b6901015bb4e45caf"
+    },
+    {
+      "bytes": 3157,
+      "original_paths": [
+        "dag/sync_foc035_observer_presheaf.py#final-source-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.\",\n    \"G2\": \"Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.\",\n    \"G3\": \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"G4\": \"117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.\",\n    \"G5\": \"Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T16:31:30.106667+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.\",\n  \"metrics\": {\n    \"ccn_max\": 32,\n    \"cognitive_max\": 28,\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"open_higher_grade_findings\": [\n    \"Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.\",\n    \"A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.",
+          "G2": "Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.",
+          "G3": "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "G4": "117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.",
+          "G5": "Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T16:31:30.106667+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.",
+        "metrics": {
+          "ccn_max": 32,
+          "cognitive_max": 28,
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "open_higher_grade_findings": [
+          "Assessment is for repository-local schema-conforming inputs and the named owned stage; arbitrary hostile JSON, crash-atomic multifile publication and concurrency are not guaranteed.",
+          "A generator IO failure can leave stale derived views; rerun the owning sync and all validation checks. No theorem or node status is promoted."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a3da146ead4a1f87c0753ac6b30927a55dcfb7a0632ef66e50cd5cbdcb0cda13"
+    },
+    {
+      "bytes": 2364,
+      "original_paths": [
+        "dag/sync_foc035_observer_presheaf.py#pr-392-current-review-sync_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"83a29dac000a12a91706d641e7d96e6f99f83914a6cfba7f9810a684d5cf08db\"\n  },\n  \"assessment_id\": \"pr-392-current-review-sync_foc035_observer_presheaf\",\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Exact source and scoped ownership are bound to the current regression receipt.\",\n    \"G2\": \"The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.\",\n    \"G3\": \"Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.\",\n    \"G4\": \"Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.\",\n    \"G5\": \"The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-26T00:04:13.022477+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.\",\n  \"metrics\": {\n    \"ccn_max\": 32,\n    \"cognitive_max\": 28,\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"open_higher_grade_findings\": [\n    \"Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "83a29dac000a12a91706d641e7d96e6f99f83914a6cfba7f9810a684d5cf08db"
+        },
+        "assessment_id": "pr-392-current-review-sync_foc035_observer_presheaf",
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Exact source and scoped ownership are bound to the current regression receipt.",
+          "G2": "The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.",
+          "G3": "Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.",
+          "G4": "Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.",
+          "G5": "The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-26T00:04:13.022477+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.",
+        "metrics": {
+          "ccn_max": 32,
+          "cognitive_max": 28,
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "open_higher_grade_findings": [
+          "Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "f264fde5d51ee4a5e4136a35ecc3a526c61b36265feafe07a5a351a038cfc9c5"
+    },
+    {
+      "bytes": 2364,
+      "original_paths": [
+        "dag/sync_foc035_observer_presheaf.py#pr-392-current-review-sync_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/sync_foc035_observer_presheaf.py\",\n    \"sha256\": \"f1a0dc12c1292b9fe4530a5482f3fca83de4d34f1ccfcbca142e7e179dc17c87\"\n  },\n  \"assessment_id\": \"pr-392-current-review-sync_foc035_observer_presheaf\",\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Exact source and scoped ownership are bound to the current regression receipt.\",\n    \"G2\": \"The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.\",\n    \"G3\": \"Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.\",\n    \"G4\": \"Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.\",\n    \"G5\": \"The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-26T00:07:40.370128+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.\",\n  \"metrics\": {\n    \"ccn_max\": 32,\n    \"cognitive_max\": 28,\n    \"sha256\": \"656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9\"\n  },\n  \"open_higher_grade_findings\": [\n    \"Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/sync_foc035_observer_presheaf.py",
+          "sha256": "f1a0dc12c1292b9fe4530a5482f3fca83de4d34f1ccfcbca142e7e179dc17c87"
+        },
+        "assessment_id": "pr-392-current-review-sync_foc035_observer_presheaf",
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Exact source and scoped ownership are bound to the current regression receipt.",
+          "G2": "The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.",
+          "G3": "Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.",
+          "G4": "Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.",
+          "G5": "The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-26T00:07:40.370128+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Repository integration API with explicit ownership, preparation/validation before publication, source-bound receipts or structured refusals; assessed at the concrete API boundary named in the contract, not by topic or line count.",
+        "metrics": {
+          "ccn_max": 32,
+          "cognitive_max": 28,
+          "sha256": "656f508ceb770426bae0a475ead199d23b6b3048ab5d8360d42d6da6a56fbdf9"
+        },
+        "open_higher_grade_findings": [
+          "Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "31a3137d5b022e7b69d4081596617ac8e2a42bd5209e8f3d4f1459e2124c5d59"
+    }
+  ]
+}

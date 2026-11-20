@@ -1,0 +1,90 @@
+{
+  "AuthorityEffect": "None",
+  "files": [
+    {
+      "path": "checks/independent/comp-c2-step3-not-word-step.py",
+      "sha256": "80606470732178cedb6f79651d3b2d772563a315591fa94f5cc541e5220f1964",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c2-step3-not-word-step.py.txt",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c2-step3-not-word-step.contract.score.yaml",
+      "sha256": "6df634eb43edfb356362b6ea5ace03e22bfd562673faf3499ab7f482363eb323",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c2-step3-not-word-step.contract.score.yaml",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c3-no-fixed-bound.py",
+      "sha256": "2fa93bec84efdec230b996a0cd383c7bb1abe9ea86392e5cb9247bf1666def81",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c3-no-fixed-bound.py.txt",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c3-no-fixed-bound.contract.score.yaml",
+      "sha256": "9f4a01bde3813426e12fba5a23921a95771102a34635b53cad4ab932f2150989",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c3-no-fixed-bound.contract.score.yaml",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c6-tm0-output-form-open.py",
+      "sha256": "42dccce6097785afa0bbd8d82702bc7775b88ba1e1f39b8489751b21464c2422",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c6-tm0-output-form-open.py.txt",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c6-tm0-output-form-open.contract.score.yaml",
+      "sha256": "ff8578a49b8bc11d8c08d6323f57b5198043f034973f6038a4a1df868e37b3c7",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c6-tm0-output-form-open.contract.score.yaml",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c7-encoded-instance-reduction.py",
+      "sha256": "05cf6566eca559564061cf73917106b2294bf4ac97aa0a4df36cd8e9c7cd71d3",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c7-encoded-instance-reduction.py.txt",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c7-encoded-instance-reduction.contract.score.yaml",
+      "sha256": "2e38339bb5fedc0ec812bdf464af7c104de19d3d3b9c945c5cf6edd36bec1e18",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c7-encoded-instance-reduction.contract.score.yaml",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c7-fixed-target-open.py",
+      "sha256": "2a46154370f94c36dcc86d7ec24d90ff221c2490c7097612aebee8218163ad8b",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c7-fixed-target-open.py.txt",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c7-fixed-target-open.contract.score.yaml",
+      "sha256": "484bc315a155876efd3c18efedc5fac69d7cf2ad0514bbacca66963fb8f922a0",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c7-fixed-target-open.contract.score.yaml",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c8-minimality-fence.py",
+      "sha256": "b9b71c677820433fec06900415ac2cc678ccb4271c7c8fcf5eff24f4a41b9ce1",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c8-minimality-fence.py.txt",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    },
+    {
+      "path": "checks/independent/comp-c8-minimality-fence.contract.score.yaml",
+      "sha256": "2a836a5d1e33b446336e8e36c43a28789e9b8a5331189eb9c51eb2202ab38975",
+      "archive": "reviews/repository_file_review/retired_computation_sources/comp-c8-minimality-fence.contract.score.yaml",
+      "replacement": "dag/derivations/independent/checks/comp-finite-model-controls.py",
+      "status": "archived_before_composition"
+    }
+  ],
+  "history_policy": "Every old source/companion byte is preserved; historical review/replay paths and scientific claim statuses are not rewritten. The active regression harness now loads the combined checker."
+}

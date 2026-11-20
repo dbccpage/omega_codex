@@ -1,0 +1,100 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T21:56:30.603427+00:00",
+  "reviewed_pr": 387,
+  "reviewed_head": "9166821292678afd82d1d5d4a303e4f7fa13a601",
+  "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+  "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit387.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "results": [
+      {
+        "module": "ObserverPresheafAxis3Relabeling",
+        "dag_node": "OPS-AXIS3-RELABELING",
+        "source": "lean4/ObserverPresheafAxis3Relabeling.lean",
+        "sha256": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e",
+        "sha256_after_build": "99444c08ffc63267c995294241821245327485cbc0334f463d340b4a864ab24e",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ObserverPresheafAxis3Relabeling.lengthMapInvariant",
+          "ObserverPresheafAxis3Relabeling.lengthVerdictRelabel",
+          "ObserverPresheafAxis3Relabeling.swap01",
+          "ObserverPresheafAxis3Relabeling.exportVerdictRelabel"
+        ],
+        "axioms": {
+          "ObserverPresheafAxis3Relabeling.lengthMapInvariant": [
+            "propext"
+          ],
+          "ObserverPresheafAxis3Relabeling.lengthVerdictRelabel": [
+            "propext"
+          ],
+          "ObserverPresheafAxis3Relabeling.swap01": [],
+          "ObserverPresheafAxis3Relabeling.exportVerdictRelabel": []
+        },
+        "output": "'ObserverPresheafAxis3Relabeling.swap01' does not depend on any axioms\n'ObserverPresheafAxis3Relabeling.exportVerdictRelabel' does not depend on any axioms\n'ObserverPresheafAxis3Relabeling.lengthMapInvariant' depends on axioms: [propext]\n'ObserverPresheafAxis3Relabeling.lengthVerdictRelabel' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "ObserverPresheafAxis3Relabeling"
+    ],
+    "exit_code": 0,
+    "seconds": 0.658,
+    "output": "ℹ [2/3] Built ObserverPresheafAxis3Relabeling (449ms)\ninfo: ObserverPresheafAxis3Relabeling.lean:34:0: 'ObserverPresheafAxis3Relabeling.exportVerdictRelabel' does not depend on any axioms\ninfo: ObserverPresheafAxis3Relabeling.lean:35:0: 'ObserverPresheafAxis3Relabeling.lengthMapInvariant' depends on axioms: [propext]\ninfo: ObserverPresheafAxis3Relabeling.lean:36:0: 'ObserverPresheafAxis3Relabeling.lengthVerdictRelabel' depends on axioms: [propext]\nBuild completed successfully (3 jobs).\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/ops-axis3-relabeling.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.038,
+    "output": "bound=3\nlists=17\nswap01(0)=1\nswap01(1)=0\nswap01(2)=2\nswap01(3)=3\nfailures=0\n"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit387.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "input_path": "Audit387.lean",
+    "input_contents": "import ObserverPresheafAxis3Relabeling\n#print axioms ObserverPresheafAxis3Relabeling.swap01\n#print axioms ObserverPresheafAxis3Relabeling.exportVerdictRelabel\n#print axioms ObserverPresheafAxis3Relabeling.lengthMapInvariant\n#print axioms ObserverPresheafAxis3Relabeling.lengthVerdictRelabel\n",
+    "input_sha256": "c4c92e537897c417bbe1c72b9111d2c6b2939cffeacd342dab12b19ee6f937a2",
+    "exit_code": 0,
+    "output": "'ObserverPresheafAxis3Relabeling.swap01' does not depend on any axioms\n'ObserverPresheafAxis3Relabeling.exportVerdictRelabel' does not depend on any axioms\n'ObserverPresheafAxis3Relabeling.lengthMapInvariant' depends on axioms: [propext]\n'ObserverPresheafAxis3Relabeling.lengthVerdictRelabel' depends on axioms: [propext]\n"
+  },
+  "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+  "scratch_package": {
+    "lakefile": "name = \"review_core\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"ContinuumHilbertLiftIntegerSlice\"\n\n[[lean_lib]]\nname = \"WittenPairing\"\n\n[[lean_lib]]\nname = \"PregenesisWdpPhiWellDefinedL1Duality\"\n\n[[lean_lib]]\nname = \"KitaevSectorBlock\"\n\n[[lean_lib]]\nname = \"LaughlinRootAmbiguity\"\n\n[[lean_lib]]\nname = \"ReportFiberDescent\"\n\n[[lean_lib]]\nname = \"InformationProductBoundary\"\n\n[[lean_lib]]\nname = \"MajoranaLegacyCarrierRetraction\"\n\n[[lean_lib]]\nname = \"ComputationC3NoFixedBound\"\n\n[[lean_lib]]\nname = \"ObserverDeclarationRefusal\"\n\n[[lean_lib]]\nname = \"ObserverPresheafAxis3Relabeling\"\n",
+    "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

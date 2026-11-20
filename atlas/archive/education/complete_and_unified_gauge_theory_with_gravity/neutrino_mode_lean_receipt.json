@@ -1,0 +1,37 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugeNeutrinoModeObstructions.lean",
+  "cwd": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeNeutrinoModeObstructions.norm_squared_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.norm_squared_hessian_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.printed_neutrino_coefficient_lt' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeNeutrinoModeObstructions.common_prefactor_forces_same_slope' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeNeutrinoModeObstructions.printed_neutrino_prefactor_impossible' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeNeutrinoModeObstructions.circle_fourier_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.circle_second_mode_not_first_eigenvalue' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeNeutrinoModeObstructions.circle_all_modes_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.imaginary_eigenvalue_has_nonzero_square' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeNeutrinoModeObstructions.printed_neutrino_splittings' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.neutrino_splitting_index_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeNeutrinoModeObstructions.rounded_neutrino_delta32_below_pdg' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeNeutrinoModeObstructions.supplied_s9_spectrum_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.s9_multiplicity_centering' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.lowest_s9_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeNeutrinoModeObstructions.ambient_and_tangent_three_form_counts' does not depend on any axioms\n",
+  "scope": "Sixteen kernel-checked declarations: actual Frechet Hessian of the squared Hilbert norm; a coefficient and common-prefactor obstruction using the actual real exponential; actual Fourier maps on the quotient circle and their derivatives; exact supplied mass splittings and a rounding-robust comparison with the supplied 2024 PDG interval; conditional S9 spectral arithmetic and component counts. Smooth field realizations, action domains, spin/statistics, geometric spectral derivations, physical observables and the empirical inputs are not proved here.",
+  "recorded_at": "2026-11-13T13:16:58.319259+00:00",
+  "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+  "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": [
+    "GaugeNeutrinoModeObstructions.norm_squared_hessian",
+    "GaugeNeutrinoModeObstructions.norm_squared_hessian_apply",
+    "GaugeNeutrinoModeObstructions.printed_neutrino_coefficient_lt",
+    "GaugeNeutrinoModeObstructions.common_prefactor_forces_same_slope",
+    "GaugeNeutrinoModeObstructions.printed_neutrino_prefactor_impossible",
+    "GaugeNeutrinoModeObstructions.circle_fourier_derivative",
+    "GaugeNeutrinoModeObstructions.circle_second_mode_not_first_eigenvalue",
+    "GaugeNeutrinoModeObstructions.circle_all_modes_nonzero",
+    "GaugeNeutrinoModeObstructions.imaginary_eigenvalue_has_nonzero_square",
+    "GaugeNeutrinoModeObstructions.printed_neutrino_splittings",
+    "GaugeNeutrinoModeObstructions.neutrino_splitting_index_identity",
+    "GaugeNeutrinoModeObstructions.rounded_neutrino_delta32_below_pdg",
+    "GaugeNeutrinoModeObstructions.supplied_s9_spectrum_gap",
+    "GaugeNeutrinoModeObstructions.s9_multiplicity_centering",
+    "GaugeNeutrinoModeObstructions.lowest_s9_multiplicity",
+    "GaugeNeutrinoModeObstructions.ambient_and_tangent_three_form_counts"
+  ],
+  "repository_acceptance_score": "Not assessed; no merge-readiness or complete manuscript certification."
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "foundation_mapping_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T21:34:42.3913880+00:00",
+  "total_files": 2,
+  "total_bytes": 300768,
+  "removed": [
+    {
+      "path": "tmp/pdfs/foundation_sum_detail20.png",
+      "pdf_page": 20,
+      "bytes": 140937,
+      "sha256": "942370c276e5918fff4629cb08650f0eddac53f3eb1303d1e360e73c6276baf1"
+    },
+    {
+      "path": "tmp/pdfs/foundation_sum_detail25.png",
+      "pdf_page": 25,
+      "bytes": 159831,
+      "sha256": "7c6d9c3b450e75b52a63a313ec86906c1e556eaa40d8e18093424b07f45ea7bc"
+    }
+  ],
+  "cleanup_method": "Verified absolute targets remain under the workspace tmp/pdfs directory, compared length and SHA-256 to the reading receipt, removed exact files with PowerShell Remove-Item -LiteralPath, then checked absence.",
+  "branches_or_worktrees_created": false,
+  "attached_worktrees": [],
+  "former_review_branches_absent": [
+    "review/pr621",
+    "review/classical_action_external_review"
+  ],
+  "preserved": [
+    "Source PDF",
+    "Source transcription and fragment ledger",
+    "Review and formal evidence",
+    "Unrelated working-tree edits",
+    "Existing worktrees and shared caches"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "AuthorityEffect": "None",
+  "scope": "Scalar admission repair stage; full temporal-cycle L4B review remains in progress",
+  "sources_sha256": {
+    "dag/derivations/implementation/checker_support/gaussian_expression.py": "90aae7959a8ef6c30cc177a0322597334a8cae7d6abe0f9e771ce5ef5b19236d",
+    "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py": "2042bc6ad45443009332e7e6c4cb8ed89443146c50f9f787fc4b8572a60e9208",
+    "dag/derivations/implementation/checker_tests/test_temporal_cycles.py": "082ed7c36750105350dbe94f98c17dd8548bd6e1721c58560bac75171b5f0fe7"
+  },
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/implementation/checker_support/gaussian_expression.py",
+        "dag/derivations/implementation/checker_tests/test_temporal_cycles.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 2 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_temporal_cycles.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.646s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"schema_version\": \"campaign_independent.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"node\": \"FSP-IMAGINARY-MU-REAL-DET\",\n  \"field\": \"Q(i); Q(zeta_12) for center orbit\",\n  \"lattice_cases\": 27,\n  \"determinant_examples\": [\n    {\n      \"sites\": 2,\n      \"mass\": \"1\",\n      \"z\": \"1\",\n      \"det\": \"209/100\"\n    },\n    {\n      \"sites\": 2,\n      \"mass\": \"1\",\n      \"z\": \"I\",\n      \"det\": \"209/50\"\n    },\n    {\n      \"sites\": 2,\n      \"mass\": \"1\",\n      \"z\": \"3/5 + 4*I/5\",\n      \"det\": \"149281/62500\"\n    }\n  ],\n  \"gamma_only_determinant\": \"-1\",\n  \"zero_mass_determinant\": \"0\",\n  \"real_fugacity_determinant\": \"2457/4096 + 315*I/256\",\n  \"boundary_polynomial\": \"t**3/64 - 3*t**2/32 - 3*I*t**2/16 - 37*t/64 + 9*I*t/8 + 57/16 - 37/(64*t) - 9*I/(8*t) - 3/(32*t**2) + 3*I/(16*t**2) + 1/(64*t**3)\",\n  \"center_sum_at_one\": \"345/32\",\n  \"rejected_inputs\": [\n    \"odd cycle\",\n    \"oversize cycle\",\n    \"mutable links\",\n    \"nonunitary link\",\n    \"wrong determinant\",\n    \"zero fugacity\",\n    \"nonreal mass\",\n    \"float entry\",\n    \"boolean entry\"\n  ],\n  \"result\": \"PASS\",\n  \"scope\": \"Finite 1D cycles; finite center-orbit sum, not a QCD measure or continuation.\"\n}\n",
+      "stderr": "",
+      "original_stdout_equal": true
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_temporal_cycles.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 1.499s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"schema_version\": \"campaign_independent.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"node\": \"FSP-IMAGINARY-MU-REAL-DET\",\n  \"field\": \"Q(i); Q(zeta_12) for center orbit\",\n  \"lattice_cases\": 27,\n  \"determinant_examples\": [\n    {\n      \"sites\": 2,\n      \"mass\": \"1\",\n      \"z\": \"1\",\n      \"det\": \"209/100\"\n    },\n    {\n      \"sites\": 2,\n      \"mass\": \"1\",\n      \"z\": \"I\",\n      \"det\": \"209/50\"\n    },\n    {\n      \"sites\": 2,\n      \"mass\": \"1\",\n      \"z\": \"3/5 + 4*I/5\",\n      \"det\": \"149281/62500\"\n    }\n  ],\n  \"gamma_only_determinant\": \"-1\",\n  \"zero_mass_determinant\": \"0\",\n  \"real_fugacity_determinant\": \"2457/4096 + 315*I/256\",\n  \"boundary_polynomial\": \"t**3/64 - 3*t**2/32 - 3*I*t**2/16 - 37*t/64 + 9*I*t/8 + 57/16 - 37/(64*t) - 9*I/(8*t) - 3/(32*t**2) + 3*I/(16*t**2) + 1/(64*t**3)\",\n  \"center_sum_at_one\": \"345/32\",\n  \"rejected_inputs\": [\n    \"odd cycle\",\n    \"oversize cycle\",\n    \"mutable links\",\n    \"nonunitary link\",\n    \"wrong determinant\",\n    \"zero fugacity\",\n    \"nonreal mass\",\n    \"float entry\",\n    \"boolean entry\"\n  ],\n  \"result\": \"PASS\",\n  \"scope\": \"Finite 1D cycles; finite center-orbit sum, not a QCD measure or continuation.\"\n}\n",
+      "stderr": "",
+      "original_stdout_equal": true
+    }
+  ]
+}

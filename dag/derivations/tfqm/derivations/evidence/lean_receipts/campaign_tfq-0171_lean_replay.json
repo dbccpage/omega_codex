@@ -1,0 +1,72 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0171",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/BooleanValuationVsSimplex.lean",
+        "module": "BooleanValuationVsSimplex",
+        "sha256": "092d3771a4dbb894db5648500d8b442e1edf653c4e8b7e7ec703008c3e2dd695",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "BooleanValuationVsSimplex.boolean_valuation_empty_carrier_and_unnormalized_mass",
+          "BooleanValuationVsSimplex.boolean_valuation_disjoint_additivity_and_atom_reconstruction",
+          "BooleanValuationVsSimplex.scaled_integer_simplex_grid_vs_rational_simplex_separation",
+          "BooleanValuationVsSimplex.signed_valuation_negativity_and_expectation_bound",
+          "BooleanValuationVsSimplex.marginal_compatibility_and_local_deterministic_normalization",
+          "BooleanValuationVsSimplex.unnormalized_valuation_cannot_stand_in_for_probability_simplex_fence",
+          "BooleanValuationVsSimplex.empty_carrier_valuation_rejected_by_fin_n_and_simplex_fence",
+          "BooleanValuationVsSimplex.scaled_integer_grid_not_ordinary_rational_simplex_fence",
+          "BooleanValuationVsSimplex.sibling_modules_distinct_carrier_contracts_fence",
+          "BooleanValuationVsSimplex.tfq0171_unnormalized_valuation_and_simplex_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "BooleanValuationVsSimplex.boolean_valuation_empty_carrier_and_unnormalized_mass": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "BooleanValuationVsSimplex.boolean_valuation_disjoint_additivity_and_atom_reconstruction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "BooleanValuationVsSimplex.scaled_integer_simplex_grid_vs_rational_simplex_separation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "BooleanValuationVsSimplex.signed_valuation_negativity_and_expectation_bound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "BooleanValuationVsSimplex.marginal_compatibility_and_local_deterministic_normalization": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "BooleanValuationVsSimplex.unnormalized_valuation_cannot_stand_in_for_probability_simplex_fence": [],
+          "BooleanValuationVsSimplex.empty_carrier_valuation_rejected_by_fin_n_and_simplex_fence": [],
+          "BooleanValuationVsSimplex.scaled_integer_grid_not_ordinary_rational_simplex_fence": [],
+          "BooleanValuationVsSimplex.sibling_modules_distinct_carrier_contracts_fence": [],
+          "BooleanValuationVsSimplex.tfq0171_unnormalized_valuation_and_simplex_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

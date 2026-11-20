@@ -1,0 +1,127 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T07:32:10Z",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "proof_boundary": "Right-multiplication by the integer matrix J = (0, -1, 1, 0) has order 4, and for every natural number k the power equals the representative of k modulo 4. Continuity, local tomography, and a U(1) fiber stay outside this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": "cd lean4 && lake build U1ResiduesOrderFour",
+    "cwd": "lean4",
+    "results": [
+      {
+        "module": "U1ResiduesOrderFour",
+        "dag_node": "DS-QM062-U1-RESIDUES-IMPORT",
+        "source": "lean4/U1ResiduesOrderFour.lean",
+        "sha256": "e0cea83454141a891b39b8f1276fd453ef959066755a4bcd6a9430b01fcf9e4d",
+        "sha256_after_build": "e0cea83454141a891b39b8f1276fd453ef959066755a4bcd6a9430b01fcf9e4d",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "U1ResiduesOrderFour.alias4",
+          "U1ResiduesOrderFour.rem0",
+          "U1ResiduesOrderFour.rem1",
+          "U1ResiduesOrderFour.rem2",
+          "U1ResiduesOrderFour.rem3",
+          "U1ResiduesOrderFour.rem4",
+          "U1ResiduesOrderFour.stepNeg",
+          "U1ResiduesOrderFour.stepBack",
+          "U1ResiduesOrderFour.sq",
+          "U1ResiduesOrderFour.cu",
+          "U1ResiduesOrderFour.fourth",
+          "U1ResiduesOrderFour.jayNe",
+          "U1ResiduesOrderFour.jay2Ne",
+          "U1ResiduesOrderFour.jay3Ne",
+          "U1ResiduesOrderFour.eye_entries",
+          "U1ResiduesOrderFour.jay_entries",
+          "U1ResiduesOrderFour.jay2_entries",
+          "U1ResiduesOrderFour.jay3_entries",
+          "U1ResiduesOrderFour.mod_succ",
+          "U1ResiduesOrderFour.rep_step",
+          "U1ResiduesOrderFour.pow_rep",
+          "U1ResiduesOrderFour.rep_eye",
+          "U1ResiduesOrderFour.pow_eye",
+          "U1ResiduesOrderFour.pow_period",
+          "U1ResiduesOrderFour.pow1",
+          "U1ResiduesOrderFour.pow2",
+          "U1ResiduesOrderFour.pow3",
+          "U1ResiduesOrderFour.pow4"
+        ],
+        "axioms": {
+          "U1ResiduesOrderFour.alias4": [
+            "propext"
+          ],
+          "U1ResiduesOrderFour.rem0": [],
+          "U1ResiduesOrderFour.rem1": [],
+          "U1ResiduesOrderFour.rem2": [],
+          "U1ResiduesOrderFour.rem3": [],
+          "U1ResiduesOrderFour.rem4": [],
+          "U1ResiduesOrderFour.stepNeg": [],
+          "U1ResiduesOrderFour.stepBack": [],
+          "U1ResiduesOrderFour.sq": [],
+          "U1ResiduesOrderFour.cu": [],
+          "U1ResiduesOrderFour.fourth": [],
+          "U1ResiduesOrderFour.jayNe": [],
+          "U1ResiduesOrderFour.jay2Ne": [],
+          "U1ResiduesOrderFour.jay3Ne": [],
+          "U1ResiduesOrderFour.eye_entries": [],
+          "U1ResiduesOrderFour.jay_entries": [],
+          "U1ResiduesOrderFour.jay2_entries": [],
+          "U1ResiduesOrderFour.jay3_entries": [],
+          "U1ResiduesOrderFour.mod_succ": [
+            "propext"
+          ],
+          "U1ResiduesOrderFour.rep_step": [
+            "propext",
+            "Quot.sound"
+          ],
+          "U1ResiduesOrderFour.pow_rep": [
+            "propext",
+            "Quot.sound"
+          ],
+          "U1ResiduesOrderFour.rep_eye": [
+            "propext",
+            "Quot.sound"
+          ],
+          "U1ResiduesOrderFour.pow_eye": [
+            "propext",
+            "Quot.sound"
+          ],
+          "U1ResiduesOrderFour.pow_period": [
+            "propext",
+            "Quot.sound"
+          ],
+          "U1ResiduesOrderFour.pow1": [],
+          "U1ResiduesOrderFour.pow2": [],
+          "U1ResiduesOrderFour.pow3": [],
+          "U1ResiduesOrderFour.pow4": []
+        },
+        "output": "'U1ResiduesOrderFour.alias4' depends on axioms: [propext]\n'U1ResiduesOrderFour.rem0' does not depend on any axioms\n'U1ResiduesOrderFour.rem1' does not depend on any axioms\n'U1ResiduesOrderFour.rem2' does not depend on any axioms\n'U1ResiduesOrderFour.rem3' does not depend on any axioms\n'U1ResiduesOrderFour.rem4' does not depend on any axioms\n'U1ResiduesOrderFour.stepNeg' does not depend on any axioms\n'U1ResiduesOrderFour.stepBack' does not depend on any axioms\n'U1ResiduesOrderFour.sq' does not depend on any axioms\n'U1ResiduesOrderFour.cu' does not depend on any axioms\n'U1ResiduesOrderFour.fourth' does not depend on any axioms\n'U1ResiduesOrderFour.jayNe' does not depend on any axioms\n'U1ResiduesOrderFour.jay2Ne' does not depend on any axioms\n'U1ResiduesOrderFour.jay3Ne' does not depend on any axioms\n'U1ResiduesOrderFour.eye_entries' does not depend on any axioms\n'U1ResiduesOrderFour.jay_entries' does not depend on any axioms\n'U1ResiduesOrderFour.jay2_entries' does not depend on any axioms\n'U1ResiduesOrderFour.jay3_entries' does not depend on any axioms\n'U1ResiduesOrderFour.mod_succ' depends on axioms: [propext]\n'U1ResiduesOrderFour.rep_step' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow_rep' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.rep_eye' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow_eye' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow_period' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow1' does not depend on any axioms\n'U1ResiduesOrderFour.pow2' does not depend on any axioms\n'U1ResiduesOrderFour.pow3' does not depend on any axioms\n'U1ResiduesOrderFour.pow4' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "U1ResiduesOrderFour"
+    ],
+    "cwd": "lean4",
+    "exit_code": 0,
+    "seconds": 0.8,
+    "output": "Built U1ResiduesOrderFour (799ms)\n'U1ResiduesOrderFour.alias4' depends on axioms: [propext]\n'U1ResiduesOrderFour.rem0' does not depend on any axioms\n'U1ResiduesOrderFour.rem1' does not depend on any axioms\n'U1ResiduesOrderFour.rem2' does not depend on any axioms\n'U1ResiduesOrderFour.rem3' does not depend on any axioms\n'U1ResiduesOrderFour.rem4' does not depend on any axioms\n'U1ResiduesOrderFour.stepNeg' does not depend on any axioms\n'U1ResiduesOrderFour.stepBack' does not depend on any axioms\n'U1ResiduesOrderFour.sq' does not depend on any axioms\n'U1ResiduesOrderFour.cu' does not depend on any axioms\n'U1ResiduesOrderFour.fourth' does not depend on any axioms\n'U1ResiduesOrderFour.jayNe' does not depend on any axioms\n'U1ResiduesOrderFour.jay2Ne' does not depend on any axioms\n'U1ResiduesOrderFour.jay3Ne' does not depend on any axioms\n'U1ResiduesOrderFour.eye_entries' does not depend on any axioms\n'U1ResiduesOrderFour.jay_entries' does not depend on any axioms\n'U1ResiduesOrderFour.jay2_entries' does not depend on any axioms\n'U1ResiduesOrderFour.jay3_entries' does not depend on any axioms\n'U1ResiduesOrderFour.mod_succ' depends on axioms: [propext]\n'U1ResiduesOrderFour.rep_step' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow_rep' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.rep_eye' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow_eye' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow_period' depends on axioms: [propext, Quot.sound]\n'U1ResiduesOrderFour.pow1' does not depend on any axioms\n'U1ResiduesOrderFour.pow2' does not depend on any axioms\n'U1ResiduesOrderFour.pow3' does not depend on any axioms\n'U1ResiduesOrderFour.pow4' does not depend on any axioms\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

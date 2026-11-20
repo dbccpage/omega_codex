@@ -1,0 +1,204 @@
+{
+  "schema": "single-paper-support-exception-proposal/v1",
+  "status": "approved_by_maintainer",
+  "authority_effect": "None",
+  "reason": "These sources have bounded L2/L3 capability and completed grade D assessments. They cannot honestly be promoted to production L4 solely to meet the repository floor.",
+  "proposed_changes": "Add 32 exact path/SHA-256 support exceptions using the existing categories; leave the default floor unchanged. A changed source hash invalidates its exception.",
+  "pins": [
+    {
+      "path": "lean4/GaugeActionFoundationChecks.lean",
+      "sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeActionInteractionChecks.lean",
+      "sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeAuthorForcingCore.lean",
+      "sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+      "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeCalibrationAppendixChecks.lean",
+      "sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeChargePhaseDescent.lean",
+      "sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeConnectionMetricChoices.lean",
+      "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+      "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeDarkSectorObstructions.lean",
+      "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeDeterminantInformationLoss.lean",
+      "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeFiveSphereObstructions.lean",
+      "sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeFlavorPhaseObstructions.lean",
+      "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeFormalBayesChecks.lean",
+      "sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeFoundationChecks.lean",
+      "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeGravityMeasurementObstructions.lean",
+      "sha256": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeGroupGravityChecks.lean",
+      "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeIntroductionChecks.lean",
+      "sha256": "ecf9433383ccd304865fe68f21531caecb67c063a8aa9ffaf9c6f1c93c8c1fc0",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeNeutrinoModeObstructions.lean",
+      "sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugePhaseInformationLoss.lean",
+      "sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugePrequantizationChecks.lean",
+      "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeRegularizationAnomalyObstructions.lean",
+      "sha256": "891b3646072cb0ff94717c7415e24a50c423f4bc0daf6261293957411a94c7a1",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeRenormalizationPredictionObstructions.lean",
+      "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeRightActionEquivariance.lean",
+      "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeSpectralDeterminantObstruction.lean",
+      "sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeSpectralFoundationChecks.lean",
+      "sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "lean4/GaugeSpectralReductionObstructions.lean",
+      "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeTorsionQuadraticObstruction.lean",
+      "sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeTorsorOriginObstruction.lean",
+      "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8",
+      "category": "finite_proof_example",
+      "score_token": "L2D"
+    },
+    {
+      "path": "lean4/GaugeTorusSpectralChecks.lean",
+      "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+      "category": "finite_proof_example",
+      "score_token": "L3D"
+    },
+    {
+      "path": "code/rust/src/wdp/wdp_rust_routes.rs",
+      "sha256": "35c702b6f6c7b60151c6f8529c13af882de46369c5d96c4f8b7476e8aef7f4b2",
+      "category": "reviewed_bounded_research_runtime",
+      "score_token": "L3D"
+    },
+    {
+      "path": "code/rust/src/wdp/examples/validate_claim_dag.rs",
+      "sha256": "af81aa50b4ada54faa5ff1913dc181706e91e3890837cb139704d291aa11b63c",
+      "category": "reviewed_bounded_research_runtime",
+      "score_token": "L2D"
+    },
+    {
+      "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+      "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495",
+      "category": "reviewed_bounded_research_runtime",
+      "score_token": "L3D"
+    }
+  ],
+  "approval_review_result": "Initial automatic approval rejection preserved; the maintainer subsequently explicitly approved this exact 32-source scope.",
+  "approval_record": "../../../../governance/approvals/nielsen_review_checkpoint_20261114.json",
+  "approval_reply": "Approve these 32 exact-source exceptions"
+}

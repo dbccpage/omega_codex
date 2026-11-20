@@ -1,0 +1,1434 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+  "assurance": "Completed L4B assessment of exact source and declared finite interfaces; earlier records remain intact.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+      "sha256": "77618e514855b104a320980f413fbd88e69eec35ce988f53b0ccb675510a4619"
+    },
+    "audited_consumers": [
+      {
+        "path": "dag/research/campaign_tfq-1052_correction_validation.json",
+        "sha256": "1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140"
+      },
+      {
+        "path": "dag/research/pr492_review/validation.json",
+        "sha256": "5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0"
+      },
+      {
+        "path": "dag/operads/fqcd_strong_coupling_area_law.yaml",
+        "sha256": "805da66f1efa6cb0b16b4120dabb0182d933969d748c981c43c7d86c78e7bf26"
+      },
+      {
+        "path": "atlas/papers/drafts/finite_lattice_gauge_theory_yang_mills_qcd.md",
+        "sha256": "dc388eaf79ed91e73233db79e15204ea6d67ba06bc5c30867589d745af7ae5f6"
+      },
+      {
+        "path": "checks/tests/test_strong_coupling_checker.py",
+        "sha256": "24d77bbe62c19f9d4b087f6bd8a4f29623c651ea1f4ff964a5a7e2717b46013e",
+        "state": "new contract suite"
+      },
+      {
+        "path": ".github/workflows/reviewed-checkers.yml",
+        "sha256": "2fab1db102e19565d3fa4d66e4c3e8f63e1ba71eff64d7715a8a484809a05eab",
+        "state": "proposed workflow"
+      }
+    ],
+    "boundaries": [
+      "No general physical screening, continuum area law, Lean build or hosted CI execution is inferred.",
+      "The formal expectation structures supply cluster/center bounds as hypotheses; the 2D theorem unfolds a defined scalar formula. Python does not discharge those assumptions.",
+      "Shared determinant helpers are dependencies; separate Bareiss/matrix tests provide independent oracles.",
+      "Historical records retain their bytes and scope; label 5 is a retention decision."
+    ],
+    "bounded_context": "Exact finite strong-coupling fixture verification, admitted arithmetic work and typed invariant-table/case ownership. No physical or continuum promotion.",
+    "consumer_boundary": "Standalone script path and JSON schema/count are preserved. The two mixed table APIs are now validated value objects; repository-wide callsite inspection found their consumers only inside this independent checker. Same-named code/python tests import a separate production fqcd implementation. beta0 now encloses the actual factor-40 Lean threshold; it is neither the factor-8 OS scale nor the separate beta0Rational freezing proxy. Lean expectation structures assume the physical cluster/center bounds; this Python checker does not discharge those hypotheses.",
+    "contract_urn": "urn:tfqm:checker-review:2026-11-03:check_tfq_1052_fqcd_strong_coupling_area_law",
+    "evidence": [
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-checker.md",
+        "sha256": "a2c0f8c040c67cd7311f550e1d5e55fc2463ffc917bd3b561427cc09c873f8bb"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-requirements.json",
+        "sha256": "31ecc641f9d50d6ad468c3514d311815a363a8b70703afb65985179bd04ded6c"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-quality.json",
+        "sha256": "d3789b568024602934b54a6afbf4d038d4b6fa47f12acc6ed6845feb36582706"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations.json",
+        "sha256": "7618b5806c0399bd9b4d5c59da33aa876ad86e3bc983a46afa47cc0dd1a6bcc6"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-initial-manifest.json",
+        "sha256": "cb3a6ca40be6d19b97af211f98617247b7ad8e749d26955b2c40c86a87df69b4"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure.json",
+        "sha256": "24128bd1532a2f2c6b16e4fe7912d8e1c71f2db2e46fe03b38127f7b8581e77a"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure-manifest.json",
+        "sha256": "bae26ff4492039d723db887086aa257b917150a9063cca32b21ca703f15c25a6"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-strong-coupling-recorder-mutation.json",
+        "sha256": "f6297e5467dfebad1b58b061d8b6169b85e8bd524a64109e897f44babfd3a456"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-support-quality-complete.json",
+        "sha256": "3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json",
+        "sha256": "a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      },
+      {
+        "path": "checks/tests/strong_coupling_mutations.json",
+        "sha256": "d54934e1263dc146243b7d09ff6520adf4c8094f6da66cc21938f366b8223e6f"
+      }
+    ],
+    "failure_policy": "Exact input/schema gates reject unadmitted values before dependent operations. Large powers require a conservative work estimate. Cases rejects malformed or duplicate rows. Expected input/resource/check/duplicate failures use evaluate/Outcome and nonzero CLI diagnostics; failed mathematical cases remain named receipt failures. Cancellation and unexpected programming errors propagate. Owned tables are immutable snapshots; test captures and mocks are context-managed.",
+    "operational_cost": "Integer parameters <=4096; rational input components <=4096 bits; combined exponent estimates <=65536 bits; phase uses O(log |q|) integer products. Direct overlap is fixed 2x2. Invariant tables admit <=32 scalar and <=32 interval rows with <=128-character unique names. Default run has 250 named obligations and fixed independent 8x8 determinant cases.",
+    "origin": {
+      "path": "lean4/FQCD/StrongCouplingAreaLaw.lean",
+      "sha256": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b"
+    },
+    "owned_invariants": [
+      "The strong-coupling beta0 enclosure uses factor 40, distinct from factor-8 beta0_OS and the separate formal freezing proxy.",
+      "Exactly 250 named default obligations; each conjunction is one obligation and every failed row remains visible.",
+      "Exact arithmetic and admitted input/component/combined power bounds; no float or bool coercion.",
+      "One class per file at most, no production assert, strict pinned typing and immutable validated table carriers.",
+      "Supplied character/degree data remain conditional fixtures, not independent group enumeration."
+    ],
+    "requirements": [
+      {
+        "requirement": "Validate exact scalar/interval rows, natural invariant values, unique bounded names and strict interval order; detach immutable snapshots and use distinct scalar/interval accessors with typed refusal.",
+        "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-1",
+        "symbols": [
+          "_invariant_name",
+          "SubgroupInvariantTable",
+          "SubgroupInvariantTable.__post_init__",
+          "SubgroupInvariantTable._claim_name",
+          "SubgroupInvariantTable.value",
+          "SubgroupInvariantTable.bounds"
+        ],
+        "tests": [
+          "StrongCouplingCheckerTests.test_invariant_table_refusals",
+          "StrongCouplingCheckerTests.test_invariant_table_snapshots_and_accessor_separation",
+          "StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values"
+        ]
+      },
+      {
+        "requirement": "Compute the exact unit phase (c-i*s)^q using integer exponentiation by squaring. Admit |q| <= 4096 and reject combined numerator/denominator power estimates over 65536 bits before exponentiation.",
+        "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-2",
+        "symbols": [
+          "_power_budget",
+          "_complex_product",
+          "_complex_power",
+          "theta_phase"
+        ],
+        "tests": [
+          "StrongCouplingCheckerTests.test_theta_phase_against_linear_complex_products",
+          "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries",
+          "StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic"
+        ]
+      },
+      {
+        "requirement": "Admit bounded integer geometry and compute coordination/area/perimeter/normal counts exactly; enclose the factor-40 Lean beta0, distinct from the factor-8 OS scale, with a rational midpoint rather than claiming an exact value of e.",
+        "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-3",
+        "symbols": [
+          "delta_coordination",
+          "spanning_area",
+          "perimeter",
+          "normal_directions",
+          "beta0_rational_bounds",
+          "beta0_rational_midpoint"
+        ],
+        "tests": [
+          "StrongCouplingCheckerTests.test_geometry_and_thresholds",
+          "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries"
+        ]
+      },
+      {
+        "requirement": "Compute the geometric tail on 0<=mu<1, exact area decay, signed algebraic decimation and positive collar bounds; enforce component and combined bit budgets before powers.",
+        "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-4",
+        "symbols": [
+          "cluster_sum_rational",
+          "area_law_bound_rational",
+          "collar_contraction_rational",
+          "general_collar_contraction_rational",
+          "twod_decimation_rational",
+          "d4_multi_plaquette_collar_bound"
+        ],
+        "tests": [
+          "StrongCouplingCheckerTests.test_cluster_series_recurrence_and_partial_sums",
+          "StrongCouplingCheckerTests.test_decimation_and_collar_products",
+          "StrongCouplingCheckerTests.test_multi_plaquette_bound_from_repeated_factors",
+          "StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic",
+          "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries"
+        ]
+      },
+      {
+        "requirement": "Admit exact nonzero spacing and rational c,b before constructing and squaring the two-by-two modified chirality matrix. Nonunit c,b remain valid algebraic inputs.",
+        "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-5",
+        "symbols": [
+          "direct_modified_chirality_square"
+        ],
+        "tests": [
+          "StrongCouplingCheckerTests.test_modified_chirality_square_for_nonunit_inputs",
+          "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries"
+        ]
+      },
+      {
+        "requirement": "Evaluate only the supplied finite character and defect tables, retaining class-pairing explanations and exact scalar/interval fields. These functions do not construct groups, enumerate characters or prove physical screening.",
+        "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-6",
+        "symbols": [
+          "s3_cubic_sum_rational",
+          "q8_cubic_sum_rational",
+          "s4_cubic_invariants_rational",
+          "a5_cubic_invariants_rational",
+          "binary_icosahedral_2i_invariants_rational",
+          "valentiner_sigma1080_invariants_rational",
+          "freezing_plaquette_defect_rational_bounds",
+          "su2_ade_binary_polyhedral_tower_rational",
+          "su3_subgroup_tower_and_freezing_scales_rational"
+        ],
+        "tests": [
+          "StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values",
+          "StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults"
+        ]
+      },
+      {
+        "requirement": "Compose trusted finite fixtures through a typed recorder; count all 250 default named obligations, retain every failure, reject malformed or duplicate rows, compare determinants through the shared independent matrix component and emit nonzero CLI failures. A conjunction is one obligation. Preserve cancellation and distinguish resource failures.",
+        "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-7",
+        "symbols": [
+          "check_coordination",
+          "check_thresholds",
+          "check_loop_geometry",
+          "check_cluster_bound",
+          "check_cubic_screening",
+          "check_decimation",
+          "check_higher_cubic_tables",
+          "check_collars",
+          "check_icosahedral_tables",
+          "check_subgroup_tables",
+          "check_freezing_separation",
+          "check_klein_table",
+          "check_quartic_tables",
+          "check_hessian_tables",
+          "check_higher_spin",
+          "check_crystal_hierarchy",
+          "check_mednykh_genus_two",
+          "check_mednykh_genus_three",
+          "check_casimir_ratios",
+          "check_pachner_counts",
+          "check_wilson_fixture",
+          "check_chemical_potential",
+          "check_overlap_fixture",
+          "check_theta_fixture",
+          "run_checks",
+          "main"
+        ],
+        "tests": [
+          "StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults",
+          "StrongCouplingCheckerTests.test_receipt_counts_every_generated_case",
+          "StrongCouplingCheckerTests.test_railway_faults_and_recorder_errors_are_not_swallowed"
+        ]
+      }
+    ],
+    "role": "Bounded exact strong-coupling verification application with an immutable subgroup invariant table, conservative arithmetic work admission and invocation-owned typed case/CLI protocol",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SubgroupInvariantTable",
+      "SubgroupInvariantTable.__post_init__",
+      "SubgroupInvariantTable._claim_name",
+      "SubgroupInvariantTable.bounds",
+      "SubgroupInvariantTable.value",
+      "_complex_power",
+      "_complex_product",
+      "_invariant_name",
+      "_power_budget",
+      "a5_cubic_invariants_rational",
+      "area_law_bound_rational",
+      "beta0_rational_bounds",
+      "beta0_rational_midpoint",
+      "binary_icosahedral_2i_invariants_rational",
+      "check_casimir_ratios",
+      "check_chemical_potential",
+      "check_cluster_bound",
+      "check_collars",
+      "check_coordination",
+      "check_crystal_hierarchy",
+      "check_cubic_screening",
+      "check_decimation",
+      "check_freezing_separation",
+      "check_hessian_tables",
+      "check_higher_cubic_tables",
+      "check_higher_spin",
+      "check_icosahedral_tables",
+      "check_klein_table",
+      "check_loop_geometry",
+      "check_mednykh_genus_three",
+      "check_mednykh_genus_two",
+      "check_overlap_fixture",
+      "check_pachner_counts",
+      "check_quartic_tables",
+      "check_subgroup_tables",
+      "check_theta_fixture",
+      "check_thresholds",
+      "check_wilson_fixture",
+      "cluster_sum_rational",
+      "collar_contraction_rational",
+      "d4_multi_plaquette_collar_bound",
+      "delta_coordination",
+      "direct_modified_chirality_square",
+      "freezing_plaquette_defect_rational_bounds",
+      "general_collar_contraction_rational",
+      "main",
+      "normal_directions",
+      "perimeter",
+      "q8_cubic_sum_rational",
+      "run_checks",
+      "s3_cubic_sum_rational",
+      "s4_cubic_invariants_rational",
+      "spanning_area",
+      "su2_ade_binary_polyhedral_tower_rational",
+      "su3_subgroup_tower_and_freezing_scales_rational",
+      "theta_phase",
+      "twod_decimation_rational",
+      "valentiner_sigma1080_invariants_rational"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 708,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#tfq1052-contract"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"authority_effect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"cc3fea58807da4230c11684ec86add4eb1710ba6f16c3274aeb307f04a06dfb4\",\n    \"language\": \"Python\"\n  },\n  \"contract_urn\": \"urn:tfqm:fqcd-strong-coupling-area-law:check_tfq_1052_fqcd_strong_coupling_area_law\",\n  \"symbols\": [\n    \"FQCD-STRONG-COUPLING-AREA-LAW\"\n  ],\n  \"owned_invariants\": [\n    \"Exact finite-group strong-coupling area-law, S_4/A_5/2I/Sigma(168)/Sigma(1080) invariants, ADE/SU(3) towers, d=4 collar bounds, and regime separation for TFQ-1052.\",\n    \"AuthorityEffect None; scoped to CONDITIONAL DAG status.\"\n  ]\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "cc3fea58807da4230c11684ec86add4eb1710ba6f16c3274aeb307f04a06dfb4"
+        },
+        "authority_effect": "None",
+        "contract_urn": "urn:tfqm:fqcd-strong-coupling-area-law:check_tfq_1052_fqcd_strong_coupling_area_law",
+        "owned_invariants": [
+          "Exact finite-group strong-coupling area-law, S_4/A_5/2I/Sigma(168)/Sigma(1080) invariants, ADE/SU(3) towers, d=4 collar bounds, and regime separation for TFQ-1052.",
+          "AuthorityEffect None; scoped to CONDITIONAL DAG status."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FQCD-STRONG-COUPLING-AREA-LAW"
+        ]
+      },
+      "sha256": "2630d525b45b02921de46ccc85635615ec02ecee440fa19738c3b74b588c8970"
+    },
+    {
+      "bytes": 1514,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#fqcd-corrective-followup-contract"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4dbe4970291570258243271ebe764521639376026ab89a6075c4185825821d73\",\n    \"language\": \"Python\"\n  },\n  \"contract_urn\": \"urn:tfqm:fqcd-correction:checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n  \"claim\": \"249 standalone exact checks including direct 8x8 elimination and actual 2x2 overlap multiplication; zero repository imports.\",\n  \"owned_invariants\": [\n    \"249 standalone exact checks including direct 8x8 elimination and actual 2x2 overlap multiplication; zero repository imports.\"\n  ],\n  \"boundaries\": [\n    \"Only the declared finite checks or exact quantified statements are claimed.\",\n    \"No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.\",\n    \"No whole-repository acceptance or scientific DAG status promotion follows.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_validation.json\",\n      \"sha256\": \"1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_mutations.json\",\n      \"sha256\": \"479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4dbe4970291570258243271ebe764521639376026ab89a6075c4185825821d73"
+        },
+        "boundaries": [
+          "Only the declared finite checks or exact quantified statements are claimed.",
+          "No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.",
+          "No whole-repository acceptance or scientific DAG status promotion follows."
+        ],
+        "claim": "249 standalone exact checks including direct 8x8 elimination and actual 2x2 overlap multiplication; zero repository imports.",
+        "contract_urn": "urn:tfqm:fqcd-correction:checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_validation.json",
+            "sha256": "1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_mutations.json",
+            "sha256": "479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad"
+          }
+        ],
+        "owned_invariants": [
+          "249 standalone exact checks including direct 8x8 elimination and actual 2x2 overlap multiplication; zero repository imports."
+        ],
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "10e041989a2b422252b8257072ca1e214406db60690d347dc736299a9c403928"
+    },
+    {
+      "bytes": 2061,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#pr492-review-contract"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03\",\n    \"language\": \"Python\"\n  },\n  \"contract_urn\": \"urn:tfqm:pr492-review:checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n  \"claim\": \"Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.\",\n  \"owned_invariants\": [\n    \"Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.\",\n    \"Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.\",\n    \"Scientific descriptions are confined to the actual declared carriers and supplied assumptions.\"\n  ],\n  \"boundaries\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03"
+        },
+        "boundaries": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ],
+        "claim": "Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.",
+        "contract_urn": "urn:tfqm:pr492-review:checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551"
+          }
+        ],
+        "owned_invariants": [
+          "Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.",
+          "Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.",
+          "Scientific descriptions are confined to the actual declared carriers and supplied assumptions."
+        ],
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "ea36794d101c679c16cb7960b9c4d6f78bbe9c01a99f5358ba45234d36254aa7"
+    },
+    {
+      "bytes": 2061,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#pr492-review-contract"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03\",\n    \"language\": \"Python\"\n  },\n  \"contract_urn\": \"urn:tfqm:pr492-review:checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n  \"claim\": \"Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.\",\n  \"owned_invariants\": [\n    \"Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.\",\n    \"Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.\",\n    \"Scientific descriptions are confined to the actual declared carriers and supplied assumptions.\"\n  ],\n  \"boundaries\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03"
+        },
+        "boundaries": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ],
+        "claim": "Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.",
+        "contract_urn": "urn:tfqm:pr492-review:checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9"
+          }
+        ],
+        "owned_invariants": [
+          "Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.",
+          "Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.",
+          "Scientific descriptions are confined to the actual declared carriers and supplied assumptions."
+        ],
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "8dadc8269756563f2d33e690fbbe1dfff7a2fa5b2b1f212644f07fa6f05dbe7a"
+    },
+    {
+      "bytes": 2447,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.contract.score.yaml#systematic-file-review-tfq-1052-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03\"\n  },\n  \"boundaries\": [\n    \"Evaluating supplied constants does not independently establish the character tables, generic group uniqueness, or the general area-law theorem.\",\n    \"This checker does not itself perform Lean axiom replay or provide a generic holonomy-input interface.\",\n    \"This contract records requirements, not a claim all requirements are satisfied.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:file-review:2026-11-02:tfq-1052\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-fqcd-1052.md\",\n      \"sha256\": \"aa33177c2997ef142456b15cf244b52cb8289ea7d75854b61c6881a78d0c8f33\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The CLI reports the outcomes of a finite set of rational fixture calculations and exits nonzero on a detected failure.\",\n    \"Scientific descriptions must match the inequalities actually evaluated and identify supplied versus derived data.\",\n    \"Exact-domain helper inputs should reject floats, booleans and unsupported values through explicit typed failures; current deviations are recorded.\"\n  ],\n  \"purpose\": \"Standalone exact arithmetic checks of finite strong-coupling, group-character, topology and lattice fixtures.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"direct_wilson_determinant\",\n    \"direct_modified_chirality_square\",\n    \"delta_coordination\",\n    \"beta0_rational_midpoint\",\n    \"beta0_rational_bounds\",\n    \"spanning_area\",\n    \"perimeter\",\n    \"cluster_sum_rational\",\n    \"area_law_bound_rational\",\n    \"s3_cubic_sum_rational\",\n    \"q8_cubic_sum_rational\",\n    \"collar_contraction_rational\",\n    \"twod_decimation_rational\",\n    \"s4_cubic_invariants_rational\",\n    \"a5_cubic_invariants_rational\",\n    \"general_collar_contraction_rational\",\n    \"normal_directions\",\n    \"d4_multi_plaquette_collar_bound\",\n    \"binary_icosahedral_2i_invariants_rational\",\n    \"valentiner_sigma1080_invariants_rational\",\n    \"freezing_plaquette_defect_rational_bounds\",\n    \"su2_ade_binary_polyhedral_tower_rational\",\n    \"su3_subgroup_tower_and_freezing_scales_rational\",\n    \"run_checks\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03"
+        },
+        "boundaries": [
+          "Evaluating supplied constants does not independently establish the character tables, generic group uniqueness, or the general area-law theorem.",
+          "This checker does not itself perform Lean axiom replay or provide a generic holonomy-input interface.",
+          "This contract records requirements, not a claim all requirements are satisfied."
+        ],
+        "contract_urn": "urn:tfqm:file-review:2026-11-02:tfq-1052",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-fqcd-1052.md",
+            "sha256": "aa33177c2997ef142456b15cf244b52cb8289ea7d75854b61c6881a78d0c8f33"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "The CLI reports the outcomes of a finite set of rational fixture calculations and exits nonzero on a detected failure.",
+          "Scientific descriptions must match the inequalities actually evaluated and identify supplied versus derived data.",
+          "Exact-domain helper inputs should reject floats, booleans and unsupported values through explicit typed failures; current deviations are recorded."
+        ],
+        "purpose": "Standalone exact arithmetic checks of finite strong-coupling, group-character, topology and lattice fixtures.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "direct_wilson_determinant",
+          "direct_modified_chirality_square",
+          "delta_coordination",
+          "beta0_rational_midpoint",
+          "beta0_rational_bounds",
+          "spanning_area",
+          "perimeter",
+          "cluster_sum_rational",
+          "area_law_bound_rational",
+          "s3_cubic_sum_rational",
+          "q8_cubic_sum_rational",
+          "collar_contraction_rational",
+          "twod_decimation_rational",
+          "s4_cubic_invariants_rational",
+          "a5_cubic_invariants_rational",
+          "general_collar_contraction_rational",
+          "normal_directions",
+          "d4_multi_plaquette_collar_bound",
+          "binary_icosahedral_2i_invariants_rational",
+          "valentiner_sigma1080_invariants_rational",
+          "freezing_plaquette_defect_rational_bounds",
+          "su2_ade_binary_polyhedral_tower_rational",
+          "su3_subgroup_tower_and_freezing_scales_rational",
+          "run_checks",
+          "main"
+        ]
+      },
+      "sha256": "dd204e4f13893e54db0be81d021846d72969c7affee13ace961ac808ec0a52c7"
+    },
+    {
+      "bytes": 5437,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"a1c99234c3d3197e0ee59edd610b38a12075ca4103338a7a3b00fe9a89c36fab\"\n  },\n  \"boundaries\": [\n    \"Finite supplied models do not discharge unimplemented general, continuum or physical statements.\",\n    \"Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.\",\n    \"This contract does not establish the requested L4B acceptance floor or hosted-CI success.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:review-repair:2026-11-02:check_tfq_1052_fqcd_strong_coupling_area_law\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"imports\": [\n    \"__future__\",\n    \"checker_support.boundary\",\n    \"checker_support.cases\",\n    \"checker_support.domains\",\n    \"checker_support.violation\",\n    \"checker_support.wilson_determinant\",\n    \"fractions\",\n    \"json\",\n    \"pathlib\",\n    \"sys\",\n    \"typing\"\n  ],\n  \"owned_invariants\": [\n    \"Current source identity and callable scope are bound by this contract and the exact retest receipt.\",\n    \"Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.\",\n    \"No executable assertions are relied on; regression verifies normal and optimized Python.\",\n    \"Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries.\"\n  ],\n  \"purpose\": \"Independent verification checker for Record TFQ-1052 (FQCD-STRONG-COUPLING-AREA-LAW).\\n\\nTarget node: FQCD-STRONG-COUPLING-AREA-LAW\\nAuthorityEffect: None\\nImports checker infrastructure only; no production implementation.\\n\\nChecks arithmetic conditional on supplied finite character/degree tables.\\nIt does not enumerate the groups, derive their tables, or prove the continuum area law.\\nAll uniqueness labels below concern only the displayed comparison set.\\n\\nVerifies:\\n1. Exact coordination numbers: Delta_d = 2d(d-1) for d >= 2.\\n2. Exact closed-form strong-coupling threshold: beta_0(N, d) = [8 e Delta_d (N-1)]^{-1} > 0\\n   and certified rational lower/upper bounds using 19/7 < e < 193/71.\\n3. Exact constants: K = 1, sigma_0 = ln(4) > 0 with exact rational decay bound (1/4)^Area.\\n4. Minimal spanning area Area(C) = L * T and perimeter Perimeter(C) = 2(L + T).\\n5. Geometric cluster series area-law bound:\\n   sum_{A >= Area(C)} (8 e Delta_d (N-1) beta)^A <= K exp(-sigma_0 Area(C)) for beta <= beta_0 / 5.\\n6. Finite group cubic invariants & screening vs center parity protection:\\n   - S_3 cubic character invariant sum_{g in S_3} chi_2(g)^3 / 6 = 1.0 (exact Fraction(1, 1));\\n     collar tube tensor contraction c_X = 2^{-E_off} > 0 mediating screening for L >= 17.\\n   - Q_8 cubic character invariant sum_{g in Q_8} chi_2(g)^3 / 8 = 0.0 (exact Fraction(0, 1));\\n     center parity {+1, -1} with chi_2(-1) = -2 protecting spanning surface against screening.\\n7. Exact 2D character decimation area law:\\n   <W_R(C)> = (dim R)^{1 - Area(C)} * (a_R(beta)/a_0(beta))^{Area(C)}.\",\n  \"role\": \"independent finite checker\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"direct_modified_chirality_square\",\n    \"delta_coordination\",\n    \"beta0_rational_midpoint\",\n    \"beta0_rational_bounds\",\n    \"spanning_area\",\n    \"perimeter\",\n    \"cluster_sum_rational\",\n    \"area_law_bound_rational\",\n    \"s3_cubic_sum_rational\",\n    \"q8_cubic_sum_rational\",\n    \"collar_contraction_rational\",\n    \"twod_decimation_rational\",\n    \"s4_cubic_invariants_rational\",\n    \"a5_cubic_invariants_rational\",\n    \"general_collar_contraction_rational\",\n    \"normal_directions\",\n    \"d4_multi_plaquette_collar_bound\",\n    \"binary_icosahedral_2i_invariants_rational\",\n    \"valentiner_sigma1080_invariants_rational\",\n    \"freezing_plaquette_defect_rational_bounds\",\n    \"su2_ade_binary_polyhedral_tower_rational\",\n    \"su3_subgroup_tower_and_freezing_scales_rational\",\n    \"theta_phase\",\n    \"check_coordination\",\n    \"check_thresholds\",\n    \"check_loop_geometry\",\n    \"check_cluster_bound\",\n    \"check_cubic_screening\",\n    \"check_decimation\",\n    \"check_higher_cubic_tables\",\n    \"check_collars\",\n    \"check_icosahedral_tables\",\n    \"check_subgroup_tables\",\n    \"check_freezing_separation\",\n    \"check_klein_table\",\n    \"check_quartic_tables\",\n    \"check_hessian_tables\",\n    \"check_higher_spin\",\n    \"check_crystal_hierarchy\",\n    \"check_mednykh_genus_two\",\n    \"check_mednykh_genus_three\",\n    \"check_casimir_ratios\",\n    \"check_pachner_counts\",\n    \"check_wilson_fixture\",\n    \"check_chemical_potential\",\n    \"check_overlap_fixture\",\n    \"check_theta_fixture\",\n    \"run_checks\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "a1c99234c3d3197e0ee59edd610b38a12075ca4103338a7a3b00fe9a89c36fab"
+        },
+        "boundaries": [
+          "Finite supplied models do not discharge unimplemented general, continuum or physical statements.",
+          "Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.",
+          "This contract does not establish the requested L4B acceptance floor or hosted-CI success."
+        ],
+        "contract_urn": "urn:tfqm:review-repair:2026-11-02:check_tfq_1052_fqcd_strong_coupling_area_law",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "imports": [
+          "__future__",
+          "checker_support.boundary",
+          "checker_support.cases",
+          "checker_support.domains",
+          "checker_support.violation",
+          "checker_support.wilson_determinant",
+          "fractions",
+          "json",
+          "pathlib",
+          "sys",
+          "typing"
+        ],
+        "owned_invariants": [
+          "Current source identity and callable scope are bound by this contract and the exact retest receipt.",
+          "Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.",
+          "No executable assertions are relied on; regression verifies normal and optimized Python.",
+          "Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries."
+        ],
+        "purpose": "Independent verification checker for Record TFQ-1052 (FQCD-STRONG-COUPLING-AREA-LAW).\n\nTarget node: FQCD-STRONG-COUPLING-AREA-LAW\nAuthorityEffect: None\nImports checker infrastructure only; no production implementation.\n\nChecks arithmetic conditional on supplied finite character/degree tables.\nIt does not enumerate the groups, derive their tables, or prove the continuum area law.\nAll uniqueness labels below concern only the displayed comparison set.\n\nVerifies:\n1. Exact coordination numbers: Delta_d = 2d(d-1) for d >= 2.\n2. Exact closed-form strong-coupling threshold: beta_0(N, d) = [8 e Delta_d (N-1)]^{-1} > 0\n   and certified rational lower/upper bounds using 19/7 < e < 193/71.\n3. Exact constants: K = 1, sigma_0 = ln(4) > 0 with exact rational decay bound (1/4)^Area.\n4. Minimal spanning area Area(C) = L * T and perimeter Perimeter(C) = 2(L + T).\n5. Geometric cluster series area-law bound:\n   sum_{A >= Area(C)} (8 e Delta_d (N-1) beta)^A <= K exp(-sigma_0 Area(C)) for beta <= beta_0 / 5.\n6. Finite group cubic invariants & screening vs center parity protection:\n   - S_3 cubic character invariant sum_{g in S_3} chi_2(g)^3 / 6 = 1.0 (exact Fraction(1, 1));\n     collar tube tensor contraction c_X = 2^{-E_off} > 0 mediating screening for L >= 17.\n   - Q_8 cubic character invariant sum_{g in Q_8} chi_2(g)^3 / 8 = 0.0 (exact Fraction(0, 1));\n     center parity {+1, -1} with chi_2(-1) = -2 protecting spanning surface against screening.\n7. Exact 2D character decimation area law:\n   <W_R(C)> = (dim R)^{1 - Area(C)} * (a_R(beta)/a_0(beta))^{Area(C)}.",
+        "role": "independent finite checker",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "direct_modified_chirality_square",
+          "delta_coordination",
+          "beta0_rational_midpoint",
+          "beta0_rational_bounds",
+          "spanning_area",
+          "perimeter",
+          "cluster_sum_rational",
+          "area_law_bound_rational",
+          "s3_cubic_sum_rational",
+          "q8_cubic_sum_rational",
+          "collar_contraction_rational",
+          "twod_decimation_rational",
+          "s4_cubic_invariants_rational",
+          "a5_cubic_invariants_rational",
+          "general_collar_contraction_rational",
+          "normal_directions",
+          "d4_multi_plaquette_collar_bound",
+          "binary_icosahedral_2i_invariants_rational",
+          "valentiner_sigma1080_invariants_rational",
+          "freezing_plaquette_defect_rational_bounds",
+          "su2_ade_binary_polyhedral_tower_rational",
+          "su3_subgroup_tower_and_freezing_scales_rational",
+          "theta_phase",
+          "check_coordination",
+          "check_thresholds",
+          "check_loop_geometry",
+          "check_cluster_bound",
+          "check_cubic_screening",
+          "check_decimation",
+          "check_higher_cubic_tables",
+          "check_collars",
+          "check_icosahedral_tables",
+          "check_subgroup_tables",
+          "check_freezing_separation",
+          "check_klein_table",
+          "check_quartic_tables",
+          "check_hessian_tables",
+          "check_higher_spin",
+          "check_crystal_hierarchy",
+          "check_mednykh_genus_two",
+          "check_mednykh_genus_three",
+          "check_casimir_ratios",
+          "check_pachner_counts",
+          "check_wilson_fixture",
+          "check_chemical_potential",
+          "check_overlap_fixture",
+          "check_theta_fixture",
+          "run_checks",
+          "main"
+        ]
+      },
+      "sha256": "3775a78e2062436948ea2289e78a56e100c5a6eee5857ab5e6b9b05b4371f1ed"
+    },
+    {
+      "bytes": 15043,
+      "original_paths": [
+        "strong-coupling-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"77618e514855b104a320980f413fbd88e69eec35ce988f53b0ccb675510a4619\"\n  },\n  \"audited_consumers\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_validation.json\",\n      \"sha256\": \"1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140\"\n    },\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0\"\n    },\n    {\n      \"path\": \"dag/operads/fqcd_strong_coupling_area_law.yaml\",\n      \"sha256\": \"805da66f1efa6cb0b16b4120dabb0182d933969d748c981c43c7d86c78e7bf26\"\n    },\n    {\n      \"path\": \"atlas/papers/drafts/finite_lattice_gauge_theory_yang_mills_qcd.md\",\n      \"sha256\": \"dc388eaf79ed91e73233db79e15204ea6d67ba06bc5c30867589d745af7ae5f6\"\n    },\n    {\n      \"path\": \"checks/tests/test_strong_coupling_checker.py\",\n      \"sha256\": \"24d77bbe62c19f9d4b087f6bd8a4f29623c651ea1f4ff964a5a7e2717b46013e\",\n      \"state\": \"new contract suite\"\n    },\n    {\n      \"path\": \".github/workflows/reviewed-checkers.yml\",\n      \"sha256\": \"2fab1db102e19565d3fa4d66e4c3e8f63e1ba71eff64d7715a8a484809a05eab\",\n      \"state\": \"proposed workflow\"\n    }\n  ],\n  \"boundaries\": [\n    \"No general physical screening, continuum area law, Lean build or hosted CI execution is inferred.\",\n    \"The formal expectation structures supply cluster/center bounds as hypotheses; the 2D theorem unfolds a defined scalar formula. Python does not discharge those assumptions.\",\n    \"Shared determinant helpers are dependencies; separate Bareiss/matrix tests provide independent oracles.\",\n    \"Historical records retain their bytes and scope; label 5 is a retention decision.\"\n  ],\n  \"bounded_context\": \"Exact finite strong-coupling fixture verification, admitted arithmetic work and typed invariant-table/case ownership. No physical or continuum promotion.\",\n  \"consumer_boundary\": \"Standalone script path and JSON schema/count are preserved. The two mixed table APIs are now validated value objects; repository-wide callsite inspection found their consumers only inside this independent checker. Same-named code/python tests import a separate production fqcd implementation. beta0 now encloses the actual factor-40 Lean threshold; it is neither the factor-8 OS scale nor the separate beta0Rational freezing proxy. Lean expectation structures assume the physical cluster/center bounds; this Python checker does not discharge those hypotheses.\",\n  \"contract_urn\": \"urn:tfqm:checker-review:2026-11-03:check_tfq_1052_fqcd_strong_coupling_area_law\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-checker.md\",\n      \"sha256\": \"a2c0f8c040c67cd7311f550e1d5e55fc2463ffc917bd3b561427cc09c873f8bb\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-requirements.json\",\n      \"sha256\": \"31ecc641f9d50d6ad468c3514d311815a363a8b70703afb65985179bd04ded6c\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-quality.json\",\n      \"sha256\": \"d3789b568024602934b54a6afbf4d038d4b6fa47f12acc6ed6845feb36582706\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations.json\",\n      \"sha256\": \"7618b5806c0399bd9b4d5c59da33aa876ad86e3bc983a46afa47cc0dd1a6bcc6\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations-initial-manifest.json\",\n      \"sha256\": \"cb3a6ca40be6d19b97af211f98617247b7ad8e749d26955b2c40c86a87df69b4\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure.json\",\n      \"sha256\": \"24128bd1532a2f2c6b16e4fe7912d8e1c71f2db2e46fe03b38127f7b8581e77a\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure-manifest.json\",\n      \"sha256\": \"bae26ff4492039d723db887086aa257b917150a9063cca32b21ca703f15c25a6\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-recorder-mutation.json\",\n      \"sha256\": \"f6297e5467dfebad1b58b061d8b6169b85e8bd524a64109e897f44babfd3a456\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-quality-complete.json\",\n      \"sha256\": \"3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json\",\n      \"sha256\": \"a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/strong_coupling_mutations.json\",\n      \"sha256\": \"d54934e1263dc146243b7d09ff6520adf4c8094f6da66cc21938f366b8223e6f\"\n    }\n  ],\n  \"failure_policy\": \"Exact input/schema gates reject unadmitted values before dependent operations. Large powers require a conservative work estimate. Cases rejects malformed or duplicate rows. Expected input/resource/check/duplicate failures use evaluate/Outcome and nonzero CLI diagnostics; failed mathematical cases remain named receipt failures. Cancellation and unexpected programming errors propagate. Owned tables are immutable snapshots; test captures and mocks are context-managed.\",\n  \"operational_cost\": \"Integer parameters <=4096; rational input components <=4096 bits; combined exponent estimates <=65536 bits; phase uses O(log |q|) integer products. Direct overlap is fixed 2x2. Invariant tables admit <=32 scalar and <=32 interval rows with <=128-character unique names. Default run has 250 named obligations and fixed independent 8x8 determinant cases.\",\n  \"origin\": {\n    \"path\": \"lean4/FQCD/StrongCouplingAreaLaw.lean\",\n    \"sha256\": \"9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b\"\n  },\n  \"owned_invariants\": [\n    \"The strong-coupling beta0 enclosure uses factor 40, distinct from factor-8 beta0_OS and the separate formal freezing proxy.\",\n    \"Exactly 250 named default obligations; each conjunction is one obligation and every failed row remains visible.\",\n    \"Exact arithmetic and admitted input/component/combined power bounds; no float or bool coercion.\",\n    \"One class per file at most, no production assert, strict pinned typing and immutable validated table carriers.\",\n    \"Supplied character/degree data remain conditional fixtures, not independent group enumeration.\"\n  ],\n  \"requirements\": [\n    {\n      \"requirement\": \"Validate exact scalar/interval rows, natural invariant values, unique bounded names and strict interval order; detach immutable snapshots and use distinct scalar/interval accessors with typed refusal.\",\n      \"requirement_id\": \"TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-1\",\n      \"symbols\": [\n        \"_invariant_name\",\n        \"SubgroupInvariantTable\",\n        \"SubgroupInvariantTable.__post_init__\",\n        \"SubgroupInvariantTable._claim_name\",\n        \"SubgroupInvariantTable.value\",\n        \"SubgroupInvariantTable.bounds\"\n      ],\n      \"tests\": [\n        \"StrongCouplingCheckerTests.test_invariant_table_refusals\",\n        \"StrongCouplingCheckerTests.test_invariant_table_snapshots_and_accessor_separation\",\n        \"StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values\"\n      ]\n    },\n    {\n      \"requirement\": \"Compute the exact unit phase (c-i*s)^q using integer exponentiation by squaring. Admit |q| <= 4096 and reject combined numerator/denominator power estimates over 65536 bits before exponentiation.\",\n      \"requirement_id\": \"TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-2\",\n      \"symbols\": [\n        \"_power_budget\",\n        \"_complex_product\",\n        \"_complex_power\",\n        \"theta_phase\"\n      ],\n      \"tests\": [\n        \"StrongCouplingCheckerTests.test_theta_phase_against_linear_complex_products\",\n        \"StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries\",\n        \"StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic\"\n      ]\n    },\n    {\n      \"requirement\": \"Admit bounded integer geometry and compute coordination/area/perimeter/normal counts exactly; enclose the factor-40 Lean beta0, distinct from the factor-8 OS scale, with a rational midpoint rather than claiming an exact value of e.\",\n      \"requirement_id\": \"TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-3\",\n      \"symbols\": [\n        \"delta_coordination\",\n        \"spanning_area\",\n        \"perimeter\",\n        \"normal_directions\",\n        \"beta0_rational_bounds\",\n        \"beta0_rational_midpoint\"\n      ],\n      \"tests\": [\n        \"StrongCouplingCheckerTests.test_geometry_and_thresholds\",\n        \"StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries\"\n      ]\n    },\n    {\n      \"requirement\": \"Compute the geometric tail on 0<=mu<1, exact area decay, signed algebraic decimation and positive collar bounds; enforce component and combined bit budgets before powers.\",\n      \"requirement_id\": \"TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-4\",\n      \"symbols\": [\n        \"cluster_sum_rational\",\n        \"area_law_bound_rational\",\n        \"collar_contraction_rational\",\n        \"general_collar_contraction_rational\",\n        \"twod_decimation_rational\",\n        \"d4_multi_plaquette_collar_bound\"\n      ],\n      \"tests\": [\n        \"StrongCouplingCheckerTests.test_cluster_series_recurrence_and_partial_sums\",\n        \"StrongCouplingCheckerTests.test_decimation_and_collar_products\",\n        \"StrongCouplingCheckerTests.test_multi_plaquette_bound_from_repeated_factors\",\n        \"StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic\",\n        \"StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries\"\n      ]\n    },\n    {\n      \"requirement\": \"Admit exact nonzero spacing and rational c,b before constructing and squaring the two-by-two modified chirality matrix. Nonunit c,b remain valid algebraic inputs.\",\n      \"requirement_id\": \"TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-5\",\n      \"symbols\": [\n        \"direct_modified_chirality_square\"\n      ],\n      \"tests\": [\n        \"StrongCouplingCheckerTests.test_modified_chirality_square_for_nonunit_inputs\",\n        \"StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries\"\n      ]\n    },\n    {\n      \"requirement\": \"Evaluate only the supplied finite character and defect tables, retaining class-pairing explanations and exact scalar/interval fields. These functions do not construct groups, enumerate characters or prove physical screening.\",\n      \"requirement_id\": \"TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-6\",\n      \"symbols\": [\n        \"s3_cubic_sum_rational\",\n        \"q8_cubic_sum_rational\",\n        \"s4_cubic_invariants_rational\",\n        \"a5_cubic_invariants_rational\",\n        \"binary_icosahedral_2i_invariants_rational\",\n        \"valentiner_sigma1080_invariants_rational\",\n        \"freezing_plaquette_defect_rational_bounds\",\n        \"su2_ade_binary_polyhedral_tower_rational\",\n        \"su3_subgroup_tower_and_freezing_scales_rational\"\n      ],\n      \"tests\": [\n        \"StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values\",\n        \"StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults\"\n      ]\n    },\n    {\n      \"requirement\": \"Compose trusted finite fixtures through a typed recorder; count all 250 default named obligations, retain every failure, reject malformed or duplicate rows, compare determinants through the shared independent matrix component and emit nonzero CLI failures. A conjunction is one obligation. Preserve cancellation and distinguish resource failures.\",\n      \"requirement_id\": \"TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-7\",\n      \"symbols\": [\n        \"check_coordination\",\n        \"check_thresholds\",\n        \"check_loop_geometry\",\n        \"check_cluster_bound\",\n        \"check_cubic_screening\",\n        \"check_decimation\",\n        \"check_higher_cubic_tables\",\n        \"check_collars\",\n        \"check_icosahedral_tables\",\n        \"check_subgroup_tables\",\n        \"check_freezing_separation\",\n        \"check_klein_table\",\n        \"check_quartic_tables\",\n        \"check_hessian_tables\",\n        \"check_higher_spin\",\n        \"check_crystal_hierarchy\",\n        \"check_mednykh_genus_two\",\n        \"check_mednykh_genus_three\",\n        \"check_casimir_ratios\",\n        \"check_pachner_counts\",\n        \"check_wilson_fixture\",\n        \"check_chemical_potential\",\n        \"check_overlap_fixture\",\n        \"check_theta_fixture\",\n        \"run_checks\",\n        \"main\"\n      ],\n      \"tests\": [\n        \"StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults\",\n        \"StrongCouplingCheckerTests.test_receipt_counts_every_generated_case\",\n        \"StrongCouplingCheckerTests.test_railway_faults_and_recorder_errors_are_not_swallowed\"\n      ]\n    }\n  ],\n  \"role\": \"Bounded exact strong-coupling verification application with an immutable subgroup invariant table, conservative arithmetic work admission and invocation-owned typed case/CLI protocol\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SubgroupInvariantTable\",\n    \"SubgroupInvariantTable.__post_init__\",\n    \"SubgroupInvariantTable._claim_name\",\n    \"SubgroupInvariantTable.bounds\",\n    \"SubgroupInvariantTable.value\",\n    \"_complex_power\",\n    \"_complex_product\",\n    \"_invariant_name\",\n    \"_power_budget\",\n    \"a5_cubic_invariants_rational\",\n    \"area_law_bound_rational\",\n    \"beta0_rational_bounds\",\n    \"beta0_rational_midpoint\",\n    \"binary_icosahedral_2i_invariants_rational\",\n    \"check_casimir_ratios\",\n    \"check_chemical_potential\",\n    \"check_cluster_bound\",\n    \"check_collars\",\n    \"check_coordination\",\n    \"check_crystal_hierarchy\",\n    \"check_cubic_screening\",\n    \"check_decimation\",\n    \"check_freezing_separation\",\n    \"check_hessian_tables\",\n    \"check_higher_cubic_tables\",\n    \"check_higher_spin\",\n    \"check_icosahedral_tables\",\n    \"check_klein_table\",\n    \"check_loop_geometry\",\n    \"check_mednykh_genus_three\",\n    \"check_mednykh_genus_two\",\n    \"check_overlap_fixture\",\n    \"check_pachner_counts\",\n    \"check_quartic_tables\",\n    \"check_subgroup_tables\",\n    \"check_theta_fixture\",\n    \"check_thresholds\",\n    \"check_wilson_fixture\",\n    \"cluster_sum_rational\",\n    \"collar_contraction_rational\",\n    \"d4_multi_plaquette_collar_bound\",\n    \"delta_coordination\",\n    \"direct_modified_chirality_square\",\n    \"freezing_plaquette_defect_rational_bounds\",\n    \"general_collar_contraction_rational\",\n    \"main\",\n    \"normal_directions\",\n    \"perimeter\",\n    \"q8_cubic_sum_rational\",\n    \"run_checks\",\n    \"s3_cubic_sum_rational\",\n    \"s4_cubic_invariants_rational\",\n    \"spanning_area\",\n    \"su2_ade_binary_polyhedral_tower_rational\",\n    \"su3_subgroup_tower_and_freezing_scales_rational\",\n    \"theta_phase\",\n    \"twod_decimation_rational\",\n    \"valentiner_sigma1080_invariants_rational\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "77618e514855b104a320980f413fbd88e69eec35ce988f53b0ccb675510a4619"
+        },
+        "audited_consumers": [
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_validation.json",
+            "sha256": "1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140"
+          },
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0"
+          },
+          {
+            "path": "dag/operads/fqcd_strong_coupling_area_law.yaml",
+            "sha256": "805da66f1efa6cb0b16b4120dabb0182d933969d748c981c43c7d86c78e7bf26"
+          },
+          {
+            "path": "atlas/papers/drafts/finite_lattice_gauge_theory_yang_mills_qcd.md",
+            "sha256": "dc388eaf79ed91e73233db79e15204ea6d67ba06bc5c30867589d745af7ae5f6"
+          },
+          {
+            "path": "checks/tests/test_strong_coupling_checker.py",
+            "sha256": "24d77bbe62c19f9d4b087f6bd8a4f29623c651ea1f4ff964a5a7e2717b46013e",
+            "state": "new contract suite"
+          },
+          {
+            "path": ".github/workflows/reviewed-checkers.yml",
+            "sha256": "2fab1db102e19565d3fa4d66e4c3e8f63e1ba71eff64d7715a8a484809a05eab",
+            "state": "proposed workflow"
+          }
+        ],
+        "boundaries": [
+          "No general physical screening, continuum area law, Lean build or hosted CI execution is inferred.",
+          "The formal expectation structures supply cluster/center bounds as hypotheses; the 2D theorem unfolds a defined scalar formula. Python does not discharge those assumptions.",
+          "Shared determinant helpers are dependencies; separate Bareiss/matrix tests provide independent oracles.",
+          "Historical records retain their bytes and scope; label 5 is a retention decision."
+        ],
+        "bounded_context": "Exact finite strong-coupling fixture verification, admitted arithmetic work and typed invariant-table/case ownership. No physical or continuum promotion.",
+        "consumer_boundary": "Standalone script path and JSON schema/count are preserved. The two mixed table APIs are now validated value objects; repository-wide callsite inspection found their consumers only inside this independent checker. Same-named code/python tests import a separate production fqcd implementation. beta0 now encloses the actual factor-40 Lean threshold; it is neither the factor-8 OS scale nor the separate beta0Rational freezing proxy. Lean expectation structures assume the physical cluster/center bounds; this Python checker does not discharge those hypotheses.",
+        "contract_urn": "urn:tfqm:checker-review:2026-11-03:check_tfq_1052_fqcd_strong_coupling_area_law",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-checker.md",
+            "sha256": "a2c0f8c040c67cd7311f550e1d5e55fc2463ffc917bd3b561427cc09c873f8bb"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-requirements.json",
+            "sha256": "31ecc641f9d50d6ad468c3514d311815a363a8b70703afb65985179bd04ded6c"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-quality.json",
+            "sha256": "d3789b568024602934b54a6afbf4d038d4b6fa47f12acc6ed6845feb36582706"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations.json",
+            "sha256": "7618b5806c0399bd9b4d5c59da33aa876ad86e3bc983a46afa47cc0dd1a6bcc6"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-initial-manifest.json",
+            "sha256": "cb3a6ca40be6d19b97af211f98617247b7ad8e749d26955b2c40c86a87df69b4"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure.json",
+            "sha256": "24128bd1532a2f2c6b16e4fe7912d8e1c71f2db2e46fe03b38127f7b8581e77a"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure-manifest.json",
+            "sha256": "bae26ff4492039d723db887086aa257b917150a9063cca32b21ca703f15c25a6"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-recorder-mutation.json",
+            "sha256": "f6297e5467dfebad1b58b061d8b6169b85e8bd524a64109e897f44babfd3a456"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-quality-complete.json",
+            "sha256": "3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json",
+            "sha256": "a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/strong_coupling_mutations.json",
+            "sha256": "d54934e1263dc146243b7d09ff6520adf4c8094f6da66cc21938f366b8223e6f"
+          }
+        ],
+        "failure_policy": "Exact input/schema gates reject unadmitted values before dependent operations. Large powers require a conservative work estimate. Cases rejects malformed or duplicate rows. Expected input/resource/check/duplicate failures use evaluate/Outcome and nonzero CLI diagnostics; failed mathematical cases remain named receipt failures. Cancellation and unexpected programming errors propagate. Owned tables are immutable snapshots; test captures and mocks are context-managed.",
+        "operational_cost": "Integer parameters <=4096; rational input components <=4096 bits; combined exponent estimates <=65536 bits; phase uses O(log |q|) integer products. Direct overlap is fixed 2x2. Invariant tables admit <=32 scalar and <=32 interval rows with <=128-character unique names. Default run has 250 named obligations and fixed independent 8x8 determinant cases.",
+        "origin": {
+          "path": "lean4/FQCD/StrongCouplingAreaLaw.lean",
+          "sha256": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b"
+        },
+        "owned_invariants": [
+          "The strong-coupling beta0 enclosure uses factor 40, distinct from factor-8 beta0_OS and the separate formal freezing proxy.",
+          "Exactly 250 named default obligations; each conjunction is one obligation and every failed row remains visible.",
+          "Exact arithmetic and admitted input/component/combined power bounds; no float or bool coercion.",
+          "One class per file at most, no production assert, strict pinned typing and immutable validated table carriers.",
+          "Supplied character/degree data remain conditional fixtures, not independent group enumeration."
+        ],
+        "requirements": [
+          {
+            "requirement": "Validate exact scalar/interval rows, natural invariant values, unique bounded names and strict interval order; detach immutable snapshots and use distinct scalar/interval accessors with typed refusal.",
+            "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-1",
+            "symbols": [
+              "_invariant_name",
+              "SubgroupInvariantTable",
+              "SubgroupInvariantTable.__post_init__",
+              "SubgroupInvariantTable._claim_name",
+              "SubgroupInvariantTable.value",
+              "SubgroupInvariantTable.bounds"
+            ],
+            "tests": [
+              "StrongCouplingCheckerTests.test_invariant_table_refusals",
+              "StrongCouplingCheckerTests.test_invariant_table_snapshots_and_accessor_separation",
+              "StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values"
+            ]
+          },
+          {
+            "requirement": "Compute the exact unit phase (c-i*s)^q using integer exponentiation by squaring. Admit |q| <= 4096 and reject combined numerator/denominator power estimates over 65536 bits before exponentiation.",
+            "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-2",
+            "symbols": [
+              "_power_budget",
+              "_complex_product",
+              "_complex_power",
+              "theta_phase"
+            ],
+            "tests": [
+              "StrongCouplingCheckerTests.test_theta_phase_against_linear_complex_products",
+              "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries",
+              "StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic"
+            ]
+          },
+          {
+            "requirement": "Admit bounded integer geometry and compute coordination/area/perimeter/normal counts exactly; enclose the factor-40 Lean beta0, distinct from the factor-8 OS scale, with a rational midpoint rather than claiming an exact value of e.",
+            "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-3",
+            "symbols": [
+              "delta_coordination",
+              "spanning_area",
+              "perimeter",
+              "normal_directions",
+              "beta0_rational_bounds",
+              "beta0_rational_midpoint"
+            ],
+            "tests": [
+              "StrongCouplingCheckerTests.test_geometry_and_thresholds",
+              "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries"
+            ]
+          },
+          {
+            "requirement": "Compute the geometric tail on 0<=mu<1, exact area decay, signed algebraic decimation and positive collar bounds; enforce component and combined bit budgets before powers.",
+            "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-4",
+            "symbols": [
+              "cluster_sum_rational",
+              "area_law_bound_rational",
+              "collar_contraction_rational",
+              "general_collar_contraction_rational",
+              "twod_decimation_rational",
+              "d4_multi_plaquette_collar_bound"
+            ],
+            "tests": [
+              "StrongCouplingCheckerTests.test_cluster_series_recurrence_and_partial_sums",
+              "StrongCouplingCheckerTests.test_decimation_and_collar_products",
+              "StrongCouplingCheckerTests.test_multi_plaquette_bound_from_repeated_factors",
+              "StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic",
+              "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries"
+            ]
+          },
+          {
+            "requirement": "Admit exact nonzero spacing and rational c,b before constructing and squaring the two-by-two modified chirality matrix. Nonunit c,b remain valid algebraic inputs.",
+            "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-5",
+            "symbols": [
+              "direct_modified_chirality_square"
+            ],
+            "tests": [
+              "StrongCouplingCheckerTests.test_modified_chirality_square_for_nonunit_inputs",
+              "StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries"
+            ]
+          },
+          {
+            "requirement": "Evaluate only the supplied finite character and defect tables, retaining class-pairing explanations and exact scalar/interval fields. These functions do not construct groups, enumerate characters or prove physical screening.",
+            "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-6",
+            "symbols": [
+              "s3_cubic_sum_rational",
+              "q8_cubic_sum_rational",
+              "s4_cubic_invariants_rational",
+              "a5_cubic_invariants_rational",
+              "binary_icosahedral_2i_invariants_rational",
+              "valentiner_sigma1080_invariants_rational",
+              "freezing_plaquette_defect_rational_bounds",
+              "su2_ade_binary_polyhedral_tower_rational",
+              "su3_subgroup_tower_and_freezing_scales_rational"
+            ],
+            "tests": [
+              "StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values",
+              "StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults"
+            ]
+          },
+          {
+            "requirement": "Compose trusted finite fixtures through a typed recorder; count all 250 default named obligations, retain every failure, reject malformed or duplicate rows, compare determinants through the shared independent matrix component and emit nonzero CLI failures. A conjunction is one obligation. Preserve cancellation and distinguish resource failures.",
+            "requirement_id": "TFQM-STRONG-REVIEW-CHECK-TFQ-1052-FQCD-STRONG-COUPLING-AREA-LAW-7",
+            "symbols": [
+              "check_coordination",
+              "check_thresholds",
+              "check_loop_geometry",
+              "check_cluster_bound",
+              "check_cubic_screening",
+              "check_decimation",
+              "check_higher_cubic_tables",
+              "check_collars",
+              "check_icosahedral_tables",
+              "check_subgroup_tables",
+              "check_freezing_separation",
+              "check_klein_table",
+              "check_quartic_tables",
+              "check_hessian_tables",
+              "check_higher_spin",
+              "check_crystal_hierarchy",
+              "check_mednykh_genus_two",
+              "check_mednykh_genus_three",
+              "check_casimir_ratios",
+              "check_pachner_counts",
+              "check_wilson_fixture",
+              "check_chemical_potential",
+              "check_overlap_fixture",
+              "check_theta_fixture",
+              "run_checks",
+              "main"
+            ],
+            "tests": [
+              "StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults",
+              "StrongCouplingCheckerTests.test_receipt_counts_every_generated_case",
+              "StrongCouplingCheckerTests.test_railway_faults_and_recorder_errors_are_not_swallowed"
+            ]
+          }
+        ],
+        "role": "Bounded exact strong-coupling verification application with an immutable subgroup invariant table, conservative arithmetic work admission and invocation-owned typed case/CLI protocol",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SubgroupInvariantTable",
+          "SubgroupInvariantTable.__post_init__",
+          "SubgroupInvariantTable._claim_name",
+          "SubgroupInvariantTable.bounds",
+          "SubgroupInvariantTable.value",
+          "_complex_power",
+          "_complex_product",
+          "_invariant_name",
+          "_power_budget",
+          "a5_cubic_invariants_rational",
+          "area_law_bound_rational",
+          "beta0_rational_bounds",
+          "beta0_rational_midpoint",
+          "binary_icosahedral_2i_invariants_rational",
+          "check_casimir_ratios",
+          "check_chemical_potential",
+          "check_cluster_bound",
+          "check_collars",
+          "check_coordination",
+          "check_crystal_hierarchy",
+          "check_cubic_screening",
+          "check_decimation",
+          "check_freezing_separation",
+          "check_hessian_tables",
+          "check_higher_cubic_tables",
+          "check_higher_spin",
+          "check_icosahedral_tables",
+          "check_klein_table",
+          "check_loop_geometry",
+          "check_mednykh_genus_three",
+          "check_mednykh_genus_two",
+          "check_overlap_fixture",
+          "check_pachner_counts",
+          "check_quartic_tables",
+          "check_subgroup_tables",
+          "check_theta_fixture",
+          "check_thresholds",
+          "check_wilson_fixture",
+          "cluster_sum_rational",
+          "collar_contraction_rational",
+          "d4_multi_plaquette_collar_bound",
+          "delta_coordination",
+          "direct_modified_chirality_square",
+          "freezing_plaquette_defect_rational_bounds",
+          "general_collar_contraction_rational",
+          "main",
+          "normal_directions",
+          "perimeter",
+          "q8_cubic_sum_rational",
+          "run_checks",
+          "s3_cubic_sum_rational",
+          "s4_cubic_invariants_rational",
+          "spanning_area",
+          "su2_ade_binary_polyhedral_tower_rational",
+          "su3_subgroup_tower_and_freezing_scales_rational",
+          "theta_phase",
+          "twod_decimation_rational",
+          "valentiner_sigma1080_invariants_rational"
+        ]
+      },
+      "sha256": "ec3ad583f79717ed35ef8958edcdba4accf190fdc7949dec53ba236fd84e669f"
+    }
+  ],
+  "current_contract": "ec3ad583f79717ed35ef8958edcdba4accf190fdc7949dec53ba236fd84e669f",
+  "current_scoring": "98011c3a5c4de98031412289b3a6c0214286804d8a23c5923439b3e040b09cc0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#fqcd-corrective-followup-contract": "10e041989a2b422252b8257072ca1e214406db60690d347dc736299a9c403928",
+    "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#fqcd-corrective-followup-scoring": "8fcfef75d111f8da2656d11662273a0c1df092466bea97df982ffc0da012a9a1",
+    "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#pr492-review-contract": "8dadc8269756563f2d33e690fbbe1dfff7a2fa5b2b1f212644f07fa6f05dbe7a",
+    "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#pr492-review-scoring": "297ce4bf92e07a479057662dc89db9b6d7ceba8868f8b8fc127e5c34e3c1c92e",
+    "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#tfq1052-contract": "2630d525b45b02921de46ccc85635615ec02ecee440fa19738c3b74b588c8970",
+    "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#tfq1052-scoring": "4394a1d40dbf137a78223799b380ff20a8ddb7011a06da1312c12e3ab5b48862"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 454,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#tfq1052-scoring"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"authority_effect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"cc3fea58807da4230c11684ec86add4eb1710ba6f16c3274aeb307f04a06dfb4\",\n    \"language\": \"Python\"\n  },\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "cc3fea58807da4230c11684ec86add4eb1710ba6f16c3274aeb307f04a06dfb4"
+        },
+        "authority_effect": "None",
+        "composite_grade": "D",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "4394a1d40dbf137a78223799b380ff20a8ddb7011a06da1312c12e3ab5b48862"
+    },
+    {
+      "bytes": 2463,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#fqcd-corrective-followup-scoring"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4dbe4970291570258243271ebe764521639376026ab89a6075c4185825821d73\",\n    \"language\": \"Python\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Existing L4 classification retained for the bounded FQCD module or its exact verification harness; no capability-level promotion.\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Source-bound claim narrowed to the actual formulas, statements and retained evidence. Historical receipts remain historical.\",\n    \"G2\": \"Exact rational/symbolic comparisons or exact-byte/name checks; targeted old formulas and bad evidence are rejected.\",\n    \"G3\": \"Nonzero spacing is explicit; kernel axiom allowlist and unchanged source pins fail closed. Scope remains bounded.\",\n    \"G4\": \"Retained FQCD Python, Rust, independent-check and pinned Lean replay results; support-boundary regression tests. No whole-repository pass is inferred.\",\n    \"G5\": \"Existing module organization retained; local helpers have fixed matrix sizes and replay uses managed temporary-file cleanup. No broad performance qualification.\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"assessment_id\": \"fqcd-corrective-followup-2026-10-31\",\n  \"evaluation_timestamp\": \"2026-10-31T19:09:25.166671+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_validation.json\",\n      \"sha256\": \"1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_mutations.json\",\n      \"sha256\": \"479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the declared finite checks or exact quantified statements are claimed.\",\n    \"No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.\",\n    \"No whole-repository acceptance or scientific DAG status promotion follows.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4dbe4970291570258243271ebe764521639376026ab89a6075c4185825821d73"
+        },
+        "assessment_id": "fqcd-corrective-followup-2026-10-31",
+        "basis": {
+          "G1": "Source-bound claim narrowed to the actual formulas, statements and retained evidence. Historical receipts remain historical.",
+          "G2": "Exact rational/symbolic comparisons or exact-byte/name checks; targeted old formulas and bad evidence are rejected.",
+          "G3": "Nonzero spacing is explicit; kernel axiom allowlist and unchanged source pins fail closed. Scope remains bounded.",
+          "G4": "Retained FQCD Python, Rust, independent-check and pinned Lean replay results; support-boundary regression tests. No whole-repository pass is inferred.",
+          "G5": "Existing module organization retained; local helpers have fixed matrix sizes and replay uses managed temporary-file cleanup. No broad performance qualification."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-31T19:09:25.166671+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_validation.json",
+            "sha256": "1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_mutations.json",
+            "sha256": "479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Existing L4 classification retained for the bounded FQCD module or its exact verification harness; no capability-level promotion.",
+        "limitations": [
+          "Only the declared finite checks or exact quantified statements are claimed.",
+          "No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.",
+          "No whole-repository acceptance or scientific DAG status promotion follows."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "8fcfef75d111f8da2656d11662273a0c1df092466bea97df982ffc0da012a9a1"
+    },
+    {
+      "bytes": 2751,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#pr492-review-scoring"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03\",\n    \"language\": \"Python\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.\",\n    \"G2\": \"Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.\",\n    \"G3\": \"Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.\",\n    \"G4\": \"Current retained 100 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.\",\n    \"G5\": \"Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"assessment_id\": \"pr492-review-2026-10-31\",\n  \"evaluation_timestamp\": \"2026-10-31T19:35:24.826489+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03"
+        },
+        "assessment_id": "pr492-review-2026-10-31",
+        "basis": {
+          "G1": "Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.",
+          "G2": "Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.",
+          "G3": "Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.",
+          "G4": "Current retained 100 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.",
+          "G5": "Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-31T19:35:24.826489+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.",
+        "limitations": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "2b42ca011cefe8432833f8b2e94ca86d695cc5b6d9407d932b213ac18748c668"
+    },
+    {
+      "bytes": 2751,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py#pr492-review-scoring"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03\",\n    \"language\": \"Python\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.\",\n    \"G2\": \"Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.\",\n    \"G3\": \"Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.\",\n    \"G4\": \"Current retained 101 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.\",\n    \"G5\": \"Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"assessment_id\": \"pr492-review-2026-10-31\",\n  \"evaluation_timestamp\": \"2026-10-31T19:41:29.704076+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03"
+        },
+        "assessment_id": "pr492-review-2026-10-31",
+        "basis": {
+          "G1": "Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.",
+          "G2": "Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.",
+          "G3": "Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.",
+          "G4": "Current retained 101 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.",
+          "G5": "Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-31T19:41:29.704076+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.",
+        "limitations": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "297ce4bf92e07a479057662dc89db9b6d7ceba8868f8b8fc127e5c34e3c1c92e"
+    },
+    {
+      "bytes": 1820,
+      "original_paths": [
+        "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.contract.score.yaml#systematic-file-review-tfq-1052-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03\"\n  },\n  \"assessment_id\": \"systematic-file-review-tfq-1052-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Prior generic contract misstates source responsibilities; two replay evidence pins are stale.\",\n    \"G2\": \"Exact helper entry points silently accept floating point, boolean and non-integral values.\",\n    \"G3\": \"Complete typed failure behavior and resource bounds have not been assessed.\",\n    \"G4\": \"250 checks and selected adversarial probes were run; full verification and mutation evidence remains unassessed.\",\n    \"G5\": \"Radon 6.0.1 reports run_checks CCN 89, exceeding the E threshold of 51 in SCORING.md.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T03:49:41.860721+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-fqcd-1052.md\",\n      \"sha256\": \"aa33177c2997ef142456b15cf244b52cb8289ea7d75854b61c6881a78d0c8f33\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Nontrivial exact finite domain calculations but a monolithic fixture runner with unvalidated domain boundaries; the prior L4 claim is not supported by this review.\",\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"At least one gate is unassessed. The known G5 E finding remains visible; the requested L4B floor is not established and no completed token is asserted.\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "4a52a452a579123daee7ec9cb00627fbe9e21ce3aeed37aef1a84eb9463e7c03"
+        },
+        "assessment_id": "systematic-file-review-tfq-1052-2026-11-02",
+        "basis": {
+          "G1": "Prior generic contract misstates source responsibilities; two replay evidence pins are stale.",
+          "G2": "Exact helper entry points silently accept floating point, boolean and non-integral values.",
+          "G3": "Complete typed failure behavior and resource bounds have not been assessed.",
+          "G4": "250 checks and selected adversarial probes were run; full verification and mutation evidence remains unassessed.",
+          "G5": "Radon 6.0.1 reports run_checks CCN 89, exceeding the E threshold of 51 in SCORING.md."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T03:49:41.860721+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-fqcd-1052.md",
+            "sha256": "aa33177c2997ef142456b15cf244b52cb8289ea7d75854b61c6881a78d0c8f33"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": null,
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Nontrivial exact finite domain calculations but a monolithic fixture runner with unvalidated domain boundaries; the prior L4 claim is not supported by this review.",
+        "profile": "Exact",
+        "refusal_reason": "At least one gate is unassessed. The known G5 E finding remains visible; the requested L4B floor is not established and no completed token is asserted.",
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "149ee66ee3dd8cf97ab3570f3938db3ec20d5680537c60981f44d35e2865b03a"
+    },
+    {
+      "bytes": 3182,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"a1c99234c3d3197e0ee59edd610b38a12075ca4103338a7a3b00fe9a89c36fab\"\n  },\n  \"assessment_id\": \"review-repair-retest-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.\",\n    \"G2\": \"Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.\",\n    \"G3\": \"Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.\",\n    \"G4\": \"24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.\",\n    \"G5\": \"Maximum Radon cyclomatic complexity 13; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T04:29:31.832008+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.\",\n  \"open_findings\": [\n    \"Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted.\"\n  ],\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.\",\n  \"resolved_findings\": [\n    \"Split the CCN-89 runner into 24 named domain checks with explicit dependencies. Fixed the reversed inequality description. Exact unit-phase powers handle charges -4096..4096, including +/-4. Added exact/domain/resource boundaries and unique case IDs. Character tables are declared supplied data; the two omitted 2I cancellation groups are each 24 elements, giving total 120. Uniqueness is limited to displayed comparisons.\"\n  ],\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "a1c99234c3d3197e0ee59edd610b38a12075ca4103338a7a3b00fe9a89c36fab"
+        },
+        "assessment_id": "review-repair-retest-2026-11-02",
+        "basis": {
+          "G1": "Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.",
+          "G2": "Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.",
+          "G3": "Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.",
+          "G4": "24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.",
+          "G5": "Maximum Radon cyclomatic complexity 13; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T04:29:31.832008+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.",
+        "open_findings": [
+          "Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted."
+        ],
+        "profile": "Exact",
+        "refusal_reason": "The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.",
+        "resolved_findings": [
+          "Split the CCN-89 runner into 24 named domain checks with explicit dependencies. Fixed the reversed inequality description. Exact unit-phase powers handle charges -4096..4096, including +/-4. Added exact/domain/resource boundaries and unique case IDs. Character tables are declared supplied data; the two omitted 2I cancellation groups are each 24 elements, giving total 120. Uniqueness is limited to displayed comparisons."
+        ],
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "104f2f5d3a5679a9a64f42fb489737daa826b02186b68edb57c31510be6dc76e"
+    },
+    {
+      "bytes": 4664,
+      "original_paths": [
+        "strong-coupling-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py\",\n    \"sha256\": \"77618e514855b104a320980f413fbd88e69eec35ce988f53b0ccb675510a4619\"\n  },\n  \"assessment_id\": \"strong-coupling-production-review-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Every declaration is mapped bidirectionally to tests/requirements. Formal scale definitions and physical assumptions are audited, supplied-table and consumer boundaries explicit, and origins/evidence digest-bound.\",\n    \"G2\": \"Exact integer/rational admission, factor-40 threshold matched to the formal definition, independently computed factorial/product/phase oracles, typed scalar/interval carriers, strict ordering and nonunit overlap properties.\",\n    \"G3\": \"Expected failures are typed; unsafe power work is refused before evaluation; zero divisors excluded; snapshots detach caller state. False checks, duplicate/malformed cases, recorder errors, resource failure and cancellation are exercised.\",\n    \"G4\": \"15 contract groups with deterministic generated properties, all 24 first-25 integration groups, strict pinned typing and normal/optimized runs pass. Of 73 retained mutants, 72 are killed and one is algebraically equivalent; raw survivors and test/manifest amendments remain auditable.\",\n    \"G5\": \"CCN 13, cognitive 6, nesting 2; at most one class. Integer parameters <=4096; rational input components <=4096 bits; combined exponent estimates <=65536 bits; phase uses O(log |q|) integer products. Direct overlap is fixed 2x2. Invariant tables admit <=32 scalar and <=32 interval rows with <=128-character unique names. Default run has 250 named obligations and fixed independent 8x8 determinant cases.\"\n  },\n  \"composite_grade\": \"B\",\n  \"evaluation_timestamp\": \"2026-11-03T07:14:21.627263+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-checker.md\",\n      \"sha256\": \"a2c0f8c040c67cd7311f550e1d5e55fc2463ffc917bd3b561427cc09c873f8bb\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-requirements.json\",\n      \"sha256\": \"31ecc641f9d50d6ad468c3514d311815a363a8b70703afb65985179bd04ded6c\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-quality.json\",\n      \"sha256\": \"d3789b568024602934b54a6afbf4d038d4b6fa47f12acc6ed6845feb36582706\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations.json\",\n      \"sha256\": \"7618b5806c0399bd9b4d5c59da33aa876ad86e3bc983a46afa47cc0dd1a6bcc6\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations-initial-manifest.json\",\n      \"sha256\": \"cb3a6ca40be6d19b97af211f98617247b7ad8e749d26955b2c40c86a87df69b4\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure.json\",\n      \"sha256\": \"24128bd1532a2f2c6b16e4fe7912d8e1c71f2db2e46fe03b38127f7b8581e77a\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure-manifest.json\",\n      \"sha256\": \"bae26ff4492039d723db887086aa257b917150a9063cca32b21ca703f15c25a6\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-strong-coupling-recorder-mutation.json\",\n      \"sha256\": \"f6297e5467dfebad1b58b061d8b6169b85e8bd524a64109e897f44babfd3a456\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-quality-complete.json\",\n      \"sha256\": \"3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json\",\n      \"sha256\": \"a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/strong_coupling_mutations.json\",\n      \"sha256\": \"d54934e1263dc146243b7d09ff6520adf4c8094f6da66cc21938f366b8223e6f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"B\",\n    \"G2\": \"B\",\n    \"G3\": \"B\",\n    \"G4\": \"B\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"B\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Bounded exact strong-coupling verification application with an immutable subgroup invariant table, conservative arithmetic work admission and invocation-owned typed case/CLI protocol. API grain, exact refusal/work budgets, immutable snapshot ownership and verified composition justify the capability; the topic and test count do not.\",\n  \"open_findings\": [],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4B\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+          "sha256": "77618e514855b104a320980f413fbd88e69eec35ce988f53b0ccb675510a4619"
+        },
+        "assessment_id": "strong-coupling-production-review-2026-11-03",
+        "basis": {
+          "G1": "Every declaration is mapped bidirectionally to tests/requirements. Formal scale definitions and physical assumptions are audited, supplied-table and consumer boundaries explicit, and origins/evidence digest-bound.",
+          "G2": "Exact integer/rational admission, factor-40 threshold matched to the formal definition, independently computed factorial/product/phase oracles, typed scalar/interval carriers, strict ordering and nonunit overlap properties.",
+          "G3": "Expected failures are typed; unsafe power work is refused before evaluation; zero divisors excluded; snapshots detach caller state. False checks, duplicate/malformed cases, recorder errors, resource failure and cancellation are exercised.",
+          "G4": "15 contract groups with deterministic generated properties, all 24 first-25 integration groups, strict pinned typing and normal/optimized runs pass. Of 73 retained mutants, 72 are killed and one is algebraically equivalent; raw survivors and test/manifest amendments remain auditable.",
+          "G5": "CCN 13, cognitive 6, nesting 2; at most one class. Integer parameters <=4096; rational input components <=4096 bits; combined exponent estimates <=65536 bits; phase uses O(log |q|) integer products. Direct overlap is fixed 2x2. Invariant tables admit <=32 scalar and <=32 interval rows with <=128-character unique names. Default run has 250 named obligations and fixed independent 8x8 determinant cases."
+        },
+        "composite_grade": "B",
+        "evaluation_timestamp": "2026-11-03T07:14:21.627263+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-checker.md",
+            "sha256": "a2c0f8c040c67cd7311f550e1d5e55fc2463ffc917bd3b561427cc09c873f8bb"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-requirements.json",
+            "sha256": "31ecc641f9d50d6ad468c3514d311815a363a8b70703afb65985179bd04ded6c"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-quality.json",
+            "sha256": "d3789b568024602934b54a6afbf4d038d4b6fa47f12acc6ed6845feb36582706"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations.json",
+            "sha256": "7618b5806c0399bd9b4d5c59da33aa876ad86e3bc983a46afa47cc0dd1a6bcc6"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-initial-manifest.json",
+            "sha256": "cb3a6ca40be6d19b97af211f98617247b7ad8e749d26955b2c40c86a87df69b4"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure.json",
+            "sha256": "24128bd1532a2f2c6b16e4fe7912d8e1c71f2db2e46fe03b38127f7b8581e77a"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-mutations-closure-manifest.json",
+            "sha256": "bae26ff4492039d723db887086aa257b917150a9063cca32b21ca703f15c25a6"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-strong-coupling-recorder-mutation.json",
+            "sha256": "f6297e5467dfebad1b58b061d8b6169b85e8bd524a64109e897f44babfd3a456"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-quality-complete.json",
+            "sha256": "3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json",
+            "sha256": "a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/strong_coupling_mutations.json",
+            "sha256": "d54934e1263dc146243b7d09ff6520adf4c8094f6da66cc21938f366b8223e6f"
+          }
+        ],
+        "gates": {
+          "G1": "B",
+          "G2": "B",
+          "G3": "B",
+          "G4": "B",
+          "G5": "B"
+        },
+        "grade_ceiling": "B",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Bounded exact strong-coupling verification application with an immutable subgroup invariant table, conservative arithmetic work admission and invocation-owned typed case/CLI protocol. API grain, exact refusal/work budgets, immutable snapshot ownership and verified composition justify the capability; the topic and test count do not.",
+        "open_findings": [],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L4B"
+      },
+      "sha256": "98011c3a5c4de98031412289b3a6c0214286804d8a23c5923439b3e040b09cc0"
+    }
+  ]
+}

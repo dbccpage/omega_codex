@@ -1,0 +1,141 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "75235df56",
+  "result": "Lean module AdsRtFormulaImport compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the AdsRtFormulaImport library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/AdsRtFormulaImport.lean type-checks and which axioms its #print axioms lines report. It establishes the rational Ryu-Takayanagi / Brown-Henneaux coupling elimination, submodular Strong Subadditivity, 380-interval HaPPY complement symmetry, BakerCitedInput entropy dichotomy fence, and TFQ-0100 rational Regge proxy non-equivalence fences.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "2ada3c9345beba3c3dafa9d154d02590c47e7d161f7f1895d0e7f1bd4b066020",
+    "library": "AdsRtFormulaImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build AdsRtFormulaImport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "AdsRtFormulaImport",
+        "dag_node": "ADS-RT-FORMULA-IMPORT",
+        "source": "lean4/AdsRtFormulaImport.lean",
+        "sha256": "3c2f558eef58018b8667ea9933648b6caa70ace6f6e37388cd7dc2edfe32c29c",
+        "sha256_after_build": "3c2f558eef58018b8667ea9933648b6caa70ace6f6e37388cd7dc2edfe32c29c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "AdsRtFormulaImport.rt_ads3_reproduces_calabrese_cardy",
+          "AdsRtFormulaImport.rt_over_brown_henneaux_eliminates_couplings",
+          "AdsRtFormulaImport.rtLeadingEntropy_linear_in_area",
+          "AdsRtFormulaImport.cut_pasting_strong_subadditivity_from_submodularity",
+          "AdsRtFormulaImport.happy_mincut_and_entropy_complement_symmetry_all_380",
+          "AdsRtFormulaImport.rtLeadingEntropy_realCast_isAlgebraic",
+          "AdsRtFormulaImport.no_rational_rt_area_for_mixed_algebraic_spectrum",
+          "AdsRtFormulaImport.rational_rt_match_iff_pure_and_zero_area",
+          "AdsRtFormulaImport.stabilizer_bits_to_nats_transcendental_conversion",
+          "AdsRtFormulaImport.orthogonal_pentatope_hinge_areas_sq",
+          "AdsRtFormulaImport.nat_dvd_three_of_sq_mul_four_eq_three_mul_sq",
+          "AdsRtFormulaImport.no_rational_linear_area_for_equilateral_pentatope_hinge",
+          "AdsRtFormulaImport.reggeProxy_zero_on_flat_chart",
+          "AdsRtFormulaImport.happy_all_380_intervals_pos_entropy_and_mincut",
+          "AdsRtFormulaImport.cayleyMengerTriangleAreaSq_homogeneous_deg4_in_length",
+          "AdsRtFormulaImport.no_scale_invariant_regge_to_rt_dictionary"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "AdsRtFormulaImport.rt_ads3_reproduces_calabrese_cardy": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.rt_over_brown_henneaux_eliminates_couplings": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.rtLeadingEntropy_linear_in_area": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.cut_pasting_strong_subadditivity_from_submodularity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.happy_mincut_and_entropy_complement_symmetry_all_380": [
+            "propext"
+          ],
+          "AdsRtFormulaImport.rtLeadingEntropy_realCast_isAlgebraic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.no_rational_rt_area_for_mixed_algebraic_spectrum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.rational_rt_match_iff_pure_and_zero_area": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.stabilizer_bits_to_nats_transcendental_conversion": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.orthogonal_pentatope_hinge_areas_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.nat_dvd_three_of_sq_mul_four_eq_three_mul_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.no_rational_linear_area_for_equilateral_pentatope_hinge": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.reggeProxy_zero_on_flat_chart": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.happy_all_380_intervals_pos_entropy_and_mincut": [
+            "propext"
+          ],
+          "AdsRtFormulaImport.cayleyMengerTriangleAreaSq_homogeneous_deg4_in_length": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsRtFormulaImport.no_scale_invariant_regge_to_rt_dictionary": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

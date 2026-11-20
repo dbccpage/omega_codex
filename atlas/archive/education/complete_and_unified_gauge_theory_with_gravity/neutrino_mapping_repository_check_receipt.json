@@ -1,0 +1,58 @@
+{
+  "scope": "Current scoped contract and append-only history checks after the pp.136-145 claim mapping and structural graph replays. Lean and Rust source bytes are unchanged in this continuation. The prior atlas and five-test results remain in neutrino_repository_check_receipt.json; no source-triggered checks were repeated. Full engineering acceptance remains incomplete.",
+  "complete": false,
+  "recorded_at": "2026-11-13T13:32:37.212296+00:00",
+  "inputs": {
+    "lean4/GaugeNeutrinoModeObstructions.lean": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+    "code/rust/src/wdp/examples/validate_claim_dag.rs": "af81aa50b4ada54faa5ff1913dc181706e91e3890837cb139704d291aa11b63c",
+    "code/rust/src/wdp/wdp_rust_routes.rs": "35c702b6f6c7b60151c6f8529c13af882de46369c5d96c4f8b7476e8aef7f4b2",
+    "lean4/GaugeNeutrinoModeObstructions.contract.score.yaml": "828444fc74719124febd6ad67763dbbb2be05149cd457e3f0e337b26ec395996",
+    "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml": "5b124ccdd844ce8900ed0feee5ddd3326e36d1463190b011e41fd9b019e8eeb4",
+    "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml": "94979b4f9a909b1cd34a475181631c98c89d3dfbf502d5dd9a486610c0565f9c"
+  },
+  "checks": {
+    "source_contracts": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/score_scope_contracts.py'); sys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve() for x in ['lean4/GaugeNeutrinoModeObstructions.lean', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'code/rust/src/wdp/wdp_rust_routes.rs']],'Explicit source scope; no repository-wide acceptance claim'))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"audit\": null,\n  \"passed\": true,\n  \"summary\": {\n    \"sources\": 3,\n    \"valid_contracts_and_scores\": 3,\n    \"invalid_or_missing\": 0,\n    \"invalid_but_grandfathered\": 0,\n    \"blocking_errors\": 0,\n    \"by_language\": {\n      \"Lean 4\": 1,\n      \"Rust\": 2\n    },\n    \"by_preliminary_profile\": {\n      \"Non-Numeric\": 2,\n      \"Symbolic/Formal\": 1\n    },\n    \"completed_scores\": 0,\n    \"pinned_boilerplate\": 0,\n    \"incomplete_scores\": 3,\n    \"generated_governance_twins\": 0,\n    \"non_twin_sources\": 3\n  },\n  \"errors\": [],\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\n}\n"
+    },
+    "contract_history": {
+      "command": [
+        "py",
+        "-3.12",
+        "-I",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/contract_scores.py'); sys.exit(m['check'](set(['lean4/GaugeNeutrinoModeObstructions.lean', 'code/rust/src/wdp/examples/validate_claim_dag.rs', 'code/rust/src/wdp/wdp_rust_routes.rs', 'lean4/GaugeNeutrinoModeObstructions.contract.score.yaml', 'code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml', 'code/rust/src/wdp/wdp_rust_routes.contract.score.yaml'])))"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"originals\": null,\n  \"combined_files\": 3,\n  \"all_passed\": true,\n  \"errors\": [],\n  \"scope\": \"changed files only; the rest of the tree was not read\"\n}\n"
+    },
+    "tracked_diff_whitespace": {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "--",
+        "lean4/GaugeNeutrinoModeObstructions.lean",
+        "code/rust/src/wdp/examples/validate_claim_dag.rs",
+        "code/rust/src/wdp/wdp_rust_routes.rs",
+        "lean4/GaugeNeutrinoModeObstructions.contract.score.yaml",
+        "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml",
+        "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml",
+        "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  }
+}

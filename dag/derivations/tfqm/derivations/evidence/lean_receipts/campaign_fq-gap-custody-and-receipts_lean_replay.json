@@ -1,0 +1,54 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "db7b836997721d17ca705f12e168630d1c44cfb8",
+  "checked_at": "2026-10-25",
+  "proof_boundary": "Three Nat identities on the numerals named by the prior custody sentence: 48 - 24 = 24, 53 - 22 = 31, and 22 < 53. The ledger recount, missing libraries, Mathlib claims, Classical.choice dependency, provenance pointers, Zenodo status, and README check are not run here. Status stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "9d0a7af681a59067d6feedec98ee398f78cfe7522f60752b509ee440e0a12c4d",
+    "library": "CustodyReceiptNumerals (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; gitignored)",
+    "dependency_packages": "Read-only junction lean4/.lake/packages to the pinned cache. No download and no write into that cache.",
+    "command": "lake --no-cache -d lean4 build CustodyReceiptNumerals",
+    "cwd": ".",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "CustodyReceiptNumerals",
+        "dag_node": "FQ-GAP-CUSTODY-AND-RECEIPTS",
+        "source": "lean4/CustodyReceiptNumerals.lean",
+        "sha256": "c339d7f806140b1b2e9a957e4b7b03067ce6371df0bb9a34603bb5df43562502",
+        "sha256_after_build": "c339d7f806140b1b2e9a957e4b7b03067ce6371df0bb9a34603bb5df43562502",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "CustodyReceiptNumerals.untypedRowNumeralGap",
+          "CustodyReceiptNumerals.coverageNumeralRemainder",
+          "CustodyReceiptNumerals.coverageIsProper"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "CustodyReceiptNumerals.untypedRowNumeralGap": [],
+          "CustodyReceiptNumerals.coverageNumeralRemainder": [],
+          "CustodyReceiptNumerals.coverageIsProper": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

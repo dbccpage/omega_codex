@@ -1,0 +1,173 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23T12:00:00+00:00",
+  "source_base": "4a1e551210459ca8b410fada1e8eddb75e7b052c",
+  "source_commit": "7eb2b5d696eb93a0daa3fa7b4b929b5b672cd684",
+  "proof_boundary": "Arbitrary-group supplied rooted-path API with computed conservative edge footprint, agreement and changed-label certificates; original finite closed-star countermodel. No spanning-tree construction, minimal footprint or continuum result.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "lake_version": "Lake 5.0.0-src+eb6cafb",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "a4769c90d0c14c6da636ea307a3f3c276e45d2f8a072d7fa33a0dc5316be977b",
+    "command": "lake --no-cache -d lean4 build DressingFieldContinuumInterface",
+    "cwd": ".",
+    "library": "DressingFieldContinuumInterface (non-default lean_lib)",
+    "build_directory": "lean4/b (removed before commit)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed before commit)",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "results": [
+      {
+        "module": "DressingFieldContinuumInterface",
+        "dag_node": "DFM-CONTINUUM-INTERFACE",
+        "source": "lean4/DressingFieldContinuumInterface.lean",
+        "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b",
+        "sha256_after_build": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DressingFieldContinuumInterface.Dependency.transport_agrees",
+          "DressingFieldContinuumInterface.Dependency.Plan.evaluate_formula",
+          "DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees",
+          "DressingFieldContinuumInterface.Dependency.Plan.changed_label",
+          "DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees_on_superset",
+          "DressingFieldContinuumInterface.witness_plan_evaluate",
+          "DressingFieldContinuumInterface.outer_in_footprint",
+          "DressingFieldContinuumInterface.dressed_chord_formula",
+          "DressingFieldContinuumInterface.dressed_chord_witness",
+          "DressingFieldContinuumInterface.not_star_local",
+          "DressingFieldContinuumInterface.witness_star_agrees",
+          "DressingFieldContinuumInterface.witness_two_five",
+          "DressingFieldContinuumInterface.witness_two_ne_five",
+          "DressingFieldContinuumInterface.outer_misses_star"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DressingFieldContinuumInterface.Dependency.transport_agrees": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.Dependency.Plan.evaluate_formula": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.Dependency.Plan.changed_label": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees_on_superset": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.witness_plan_evaluate": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.outer_in_footprint": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.dressed_chord_formula": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.dressed_chord_witness": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.not_star_local": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.witness_star_agrees": [
+            "propext"
+          ],
+          "DressingFieldContinuumInterface.witness_two_five": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldContinuumInterface.witness_two_ne_five": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldContinuumInterface.outer_misses_star": []
+        },
+        "stdout": "\u26a0 [766/768] Built FiniteGraphDressing (19s)\nwarning: FiniteGraphDressing.lean: imports `Mathlib.Algebra.Group.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGraphDressing.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: FiniteGraphDressing.lean:134:0: 'FiniteGraphDressing.neutralizable_iff_closed_walks' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:135:0: 'FiniteGraphDressing.neutralizable_iff_closed_walks_forest' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:136:0: 'FiniteGraphDressing.tree_dressing_iff' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:137:0: 'FiniteGraphDressing.change_dressing' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:138:0: 'FiniteGraphDressing.neutralizers_constant' depends on axioms: [propext]\n\u26a0 [767/768] Built DressingFieldContinuumInterface (9.0s)\nwarning: DressingFieldContinuumInterface.lean: imports `Mathlib.Algebra.Group.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldContinuumInterface.lean: imports `Mathlib.Algebra.Group.TypeTags.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldContinuumInterface.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldContinuumInterface.lean:83:2: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\ninfo: DressingFieldContinuumInterface.lean:237:0: 'DressingFieldContinuumInterface.Dependency.transport_agrees' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:238:0: 'DressingFieldContinuumInterface.Dependency.Plan.evaluate_formula' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:239:0: 'DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:240:0: 'DressingFieldContinuumInterface.Dependency.Plan.changed_label' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldContinuumInterface.lean:241:0: 'DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees_on_superset' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:242:0: 'DressingFieldContinuumInterface.witness_plan_evaluate' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:243:0: 'DressingFieldContinuumInterface.outer_in_footprint' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:244:0: 'DressingFieldContinuumInterface.dressed_chord_formula' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:245:0: 'DressingFieldContinuumInterface.dressed_chord_witness' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:246:0: 'DressingFieldContinuumInterface.not_star_local' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:247:0: 'DressingFieldContinuumInterface.witness_star_agrees' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:248:0: 'DressingFieldContinuumInterface.outer_misses_star' does not depend on any axioms\ninfo: DressingFieldContinuumInterface.lean:249:0: 'DressingFieldContinuumInterface.witness_two_five' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldContinuumInterface.lean:250:0: 'DressingFieldContinuumInterface.witness_two_ne_five' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (768 jobs).\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "historical_replays": [
+    {
+      "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+      "lake_version": "Lake 5.0.0-src+eb6cafb",
+      "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lakefile_sha256": "a4769c90d0c14c6da636ea307a3f3c276e45d2f8a072d7fa33a0dc5316be977b",
+      "command": "lake build DressingFieldContinuumInterface",
+      "cwd": "lean4",
+      "library": "DressingFieldContinuumInterface (non-default lean_lib)",
+      "build_directory": "lean4/b (removed before commit)",
+      "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed before commit)",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "results": [
+        {
+          "module": "DressingFieldContinuumInterface",
+          "dag_node": "DFM-CONTINUUM-INTERFACE",
+          "source": "lean4/DressingFieldContinuumInterface.lean",
+          "sha256": "251415c6989141c8c9414b1b41d6c80169d272fb0f05fd8bd01bb2a5a962bb0d",
+          "hash_basis": "LF bytes of lean4/DressingFieldContinuumInterface.lean; identical to the file compiled by lake build",
+          "exit_code": 0,
+          "admission_scan_passed": true,
+          "axiom_audit_passed": true,
+          "anchors": [
+            "DressingFieldContinuumInterface.dressed_chord_formula",
+            "DressingFieldContinuumInterface.dressed_chord_witness",
+            "DressingFieldContinuumInterface.not_star_local",
+            "DressingFieldContinuumInterface.witness_star_agrees",
+            "DressingFieldContinuumInterface.outer_misses_star",
+            "DressingFieldContinuumInterface.witness_two_five",
+            "DressingFieldContinuumInterface.witness_two_ne_five"
+          ],
+          "anchors_reported": true,
+          "axioms": {
+            "DressingFieldContinuumInterface.dressed_chord_formula": [
+              "propext"
+            ],
+            "DressingFieldContinuumInterface.dressed_chord_witness": [
+              "propext"
+            ],
+            "DressingFieldContinuumInterface.not_star_local": [
+              "propext"
+            ],
+            "DressingFieldContinuumInterface.witness_star_agrees": [
+              "propext"
+            ],
+            "DressingFieldContinuumInterface.outer_misses_star": [],
+            "DressingFieldContinuumInterface.witness_two_five": [
+              "propext",
+              "Quot.sound"
+            ],
+            "DressingFieldContinuumInterface.witness_two_ne_five": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          "output": "Build completed successfully. dressed_chord_formula, dressed_chord_witness, not_star_local and witness_star_agrees depend only on propext. outer_misses_star depends on no axioms. witness_two_five and witness_two_ne_five depend on propext and Quot.sound. No sorry, admit, axiom declaration, native_decide or unsafe."
+        }
+      ]
+    }
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

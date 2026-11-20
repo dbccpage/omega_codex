@@ -1,0 +1,112 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to one triangle with unit integer weights. The unit l1 distance to integer coboundaries equals the absolute face value, and the coboundary length 2 of vertex values (0, 1, 0) is not the quotient value 0 of the edge triple (1, -1, 0). The 2026-10-25 lake build of PregenesisWdpHandoffToL1 exited 0. Printed axioms are among propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/PregenesisWdpHandoffToL1.lean type-checks with no Mathlib import. The proved arithmetic is the face of every coboundary, the unit l1 lower bound, the two repairs that meet it, the zero-face coboundary, the separation 2 versus 0, the face value 1, two verdict instances, and two fibre instances. No weighted rational certificate, bounded circulation on a general carrier, LGGR adapter, sector weight, or L1 stage is in the module. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "0761916feb2a9424ddc09c16bcaa445f6f9361ec399599e3100db528e8a4a729",
+    "library": "PregenesisWdpHandoffToL1 (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PregenesisWdpHandoffToL1",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 3805,
+    "module_job_ms": 875,
+    "results": [
+      {
+        "module": "PregenesisWdpHandoffToL1",
+        "dag_node": "PGW-WDP-HANDOFF-TO-L1",
+        "source": "lean4/PregenesisWdpHandoffToL1.lean",
+        "sha256": "76c53d24a47e5ccda8f2c96488dabea2430d984caf7221e2beb3a69dcc221c85",
+        "sha256_after_build": "76c53d24a47e5ccda8f2c96488dabea2430d984caf7221e2beb3a69dcc221c85",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "d0_components",
+          "face_of_coboundary",
+          "l1_ge_face",
+          "distance_at_least",
+          "repair_residual_neg",
+          "repair_residual_nonneg",
+          "meet_neg",
+          "meet_nonneg",
+          "leakage_of_repair_vertex",
+          "coboundary_of_repair_vertex",
+          "quotient_of_that_coboundary",
+          "leakage_is_not_quotient",
+          "face_of_obstruction",
+          "obstructed_verdict",
+          "closed_verdict",
+          "face_zero_is_coboundary",
+          "equal_report_passes",
+          "unequal_report_fails",
+          "repair_picks_neg",
+          "repair_picks_nonneg"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "d0_components": [],
+          "face_of_coboundary": [
+            "propext",
+            "Quot.sound"
+          ],
+          "l1_ge_face": [
+            "propext",
+            "Quot.sound"
+          ],
+          "distance_at_least": [
+            "propext",
+            "Quot.sound"
+          ],
+          "repair_residual_neg": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "repair_residual_nonneg": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "meet_neg": [
+            "propext",
+            "Quot.sound"
+          ],
+          "meet_nonneg": [
+            "propext",
+            "Quot.sound"
+          ],
+          "leakage_of_repair_vertex": [],
+          "coboundary_of_repair_vertex": [],
+          "quotient_of_that_coboundary": [],
+          "leakage_is_not_quotient": [],
+          "face_of_obstruction": [],
+          "obstructed_verdict": [],
+          "closed_verdict": [],
+          "face_zero_is_coboundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "equal_report_passes": [],
+          "unequal_report_fails": [],
+          "repair_picks_neg": [],
+          "repair_picks_nonneg": []
+        },
+        "output": "info: PregenesisWdpHandoffToL1.lean:231:0: 'd0_components' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:232:0: 'face_of_coboundary' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:233:0: 'l1_ge_face' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:234:0: 'distance_at_least' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:235:0: 'repair_residual_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:236:0: 'repair_residual_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:237:0: 'meet_neg' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:238:0: 'meet_nonneg' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:239:0: 'leakage_of_repair_vertex' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:240:0: 'coboundary_of_repair_vertex' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:241:0: 'quotient_of_that_coboundary' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:242:0: 'leakage_is_not_quotient' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:243:0: 'face_of_obstruction' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:244:0: 'obstructed_verdict' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:245:0: 'closed_verdict' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:246:0: 'face_zero_is_coboundary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: PregenesisWdpHandoffToL1.lean:247:0: 'equal_report_passes' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:248:0: 'unequal_report_fails' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:249:0: 'repair_picks_neg' does not depend on any axioms\ninfo: PregenesisWdpHandoffToL1.lean:250:0: 'repair_picks_nonneg' does not depend on any axioms\n"
+      }
+    ]
+  }
+}

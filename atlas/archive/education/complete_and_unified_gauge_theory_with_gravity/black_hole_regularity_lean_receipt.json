@@ -1,0 +1,83 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T16:57:23.500Z",
+  "command": "lake env lean GaugeBlackHoleRegularityObstructions.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeBlackHoleRegularityObstructions.oscillation_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.expansion_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.table_normalization_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.oscillation_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.oscillation_positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.quoted_Hubble_intervals_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.quoted_Hubble_combined_variance_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.printed_density_fractions_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.entropy_term_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.finite_entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.existing_entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.area_level_relation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.logarithmic_count_sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.claimed_area_leading_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.proposedPage_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.proposedPage_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.proposedPage_odd_two_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.tensor_count_exceeds_initial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.productProjector_marginal' depends on axioms: [Quot.sound]\n'GaugeBlackHoleRegularityObstructions.productProjector_normalized' does not depend on any axioms\n'GaugeBlackHoleRegularityObstructions.productProjector_idempotent' depends on axioms: [Quot.sound]\n'GaugeBlackHoleRegularityObstructions.product_spectrum_entropy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.product_state_not_proposed_Page' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.erasure_Kraus_completeness' depends on axioms: [Quot.sound]\n'GaugeBlackHoleRegularityObstructions.erase_two_distinct_pure_inputs' depends on axioms: [Quot.sound]\n'GaugeBlackHoleRegularityObstructions.erase_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.scaledZeta_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.logdet_scale_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.nonzero_kernel_scale_dependence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.zero_kernel_scale_independence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.unconstrained_zero_mode_integral_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.vacuum_equation_of_state' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeBlackHoleRegularityObstructions.zero_density_ratio_not_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "output_capture": "Normalized declaration/axiom lines from successful session 13879; tool line wrapping omitted. No errors or warnings in the completed output.",
+  "scope": "Thirty-three declarations: normalized oscillatory expansion and exact printed-table arithmetic; an entropy bound for arbitrary nonnegative real probabilities and its existing entropy interface; area/count asymptotic mismatch; proposed Page-function arithmetic; tensor-count obstruction; reused product-state/partial-trace witnesses; erasure Kraus identities and noninjectivity; actual differentiable zeta rescaling, kernel-dependent scale shift and divergent unconstrained zero-mode integral; conditional vacuum equation of state. Physical states, operators, cosmology and evaporation dynamics remain supplied hypotheses or open constructions.",
+  "source": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+  "declarations": [
+    "GaugeBlackHoleRegularityObstructions.oscillation_at_zero",
+    "GaugeBlackHoleRegularityObstructions.expansion_normalization",
+    "GaugeBlackHoleRegularityObstructions.table_normalization_counterexample",
+    "GaugeBlackHoleRegularityObstructions.oscillation_derivative",
+    "GaugeBlackHoleRegularityObstructions.oscillation_positive",
+    "GaugeBlackHoleRegularityObstructions.quoted_Hubble_intervals_disjoint",
+    "GaugeBlackHoleRegularityObstructions.quoted_Hubble_combined_variance_ratios",
+    "GaugeBlackHoleRegularityObstructions.printed_density_fractions_normalized",
+    "GaugeBlackHoleRegularityObstructions.entropy_term_upper",
+    "GaugeBlackHoleRegularityObstructions.finite_entropy_bound",
+    "GaugeBlackHoleRegularityObstructions.existing_entropy_bound",
+    "GaugeBlackHoleRegularityObstructions.area_level_relation",
+    "GaugeBlackHoleRegularityObstructions.logarithmic_count_sublinear",
+    "GaugeBlackHoleRegularityObstructions.claimed_area_leading_ratio",
+    "GaugeBlackHoleRegularityObstructions.proposedPage_endpoints",
+    "GaugeBlackHoleRegularityObstructions.proposedPage_reflection",
+    "GaugeBlackHoleRegularityObstructions.proposedPage_odd_two_peaks",
+    "GaugeBlackHoleRegularityObstructions.tensor_count_exceeds_initial",
+    "GaugeBlackHoleRegularityObstructions.productProjector_marginal",
+    "GaugeBlackHoleRegularityObstructions.productProjector_normalized",
+    "GaugeBlackHoleRegularityObstructions.productProjector_idempotent",
+    "GaugeBlackHoleRegularityObstructions.product_spectrum_entropy_zero",
+    "GaugeBlackHoleRegularityObstructions.product_state_not_proposed_Page",
+    "GaugeBlackHoleRegularityObstructions.erasure_Kraus_completeness",
+    "GaugeBlackHoleRegularityObstructions.erase_two_distinct_pure_inputs",
+    "GaugeBlackHoleRegularityObstructions.erase_not_injective",
+    "GaugeBlackHoleRegularityObstructions.scaledZeta_derivative",
+    "GaugeBlackHoleRegularityObstructions.logdet_scale_shift",
+    "GaugeBlackHoleRegularityObstructions.nonzero_kernel_scale_dependence",
+    "GaugeBlackHoleRegularityObstructions.zero_kernel_scale_independence",
+    "GaugeBlackHoleRegularityObstructions.unconstrained_zero_mode_integral_diverges",
+    "GaugeBlackHoleRegularityObstructions.vacuum_equation_of_state",
+    "GaugeBlackHoleRegularityObstructions.zero_density_ratio_not_minus_one"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "local_imports": [
+    {
+      "source": "lean4/EntropyDichotomy.lean",
+      "source_sha256": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c",
+      "compiled_artifact": "lean4/.lake/build/lib/lean/EntropyDichotomy.olean",
+      "compiled_artifact_sha256": "ff484868c09a39889c3a99e5c00284e5b4a75354ba6b29d351072ff544f33a8a",
+      "scope": "Existing implementation reused without source changes. The compiled object is a temporary prerequisite; its hash is historical after cleanup."
+    },
+    {
+      "source": "lean4/NoSignalling.lean",
+      "source_sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2",
+      "compiled_artifact": "lean4/.lake/build/lib/lean/NoSignalling.olean",
+      "compiled_artifact_sha256": "00b588067d14bac227aeb19c92a8f8d4c767e64b9767d990417c3f1fc551aadb",
+      "scope": "Existing implementation reused without source changes. The compiled object is a temporary prerequisite; its hash is historical after cleanup."
+    }
+  ],
+  "build_prerequisites": [
+    {
+      "command": "lake env lean -o .lake/build/lib/lean/EntropyDichotomy.olean EntropyDichotomy.lean",
+      "cwd": "lean4",
+      "exit_code": 0
+    },
+    {
+      "command": "lake env lean -o .lake/build/lib/lean/NoSignalling.olean NoSignalling.lean",
+      "cwd": "lean4",
+      "exit_code": 0
+    }
+  ],
+  "source_sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1"
+}

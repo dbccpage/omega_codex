@@ -1,0 +1,262 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "7e8b2213511494fb91d9f5296d663dedfa30a514",
+  "checked_at": "2026-10-23",
+  "proof_boundary": "Supplied commutative-group diagonal action on nonzero labels: canonical representatives, constructive orbit equivalence, finite decision correctness and coordinate equivalence. Gaussian-rational units are an exact instance. This is not unit-modulus rephasing, unitarity, a CKM or Yukawa derivation; the physical node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "b97223a34e419f77d5b610a869c0a14f7cb5b502f4274b8a7a19d36ec403e668",
+    "library": "DressingFieldCkmPhysicsFence (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; gitignored)",
+    "dependency_packages": "Existing pinned cache through existing junction; no download or cache restoration by this repair.",
+    "command": "lake --no-cache -d lean4 build DressingFieldCkmPhysicsFence",
+    "cwd": ".",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DressingFieldCkmPhysicsFence",
+        "dag_node": "DFM-CKM-PHYSICS-FENCE",
+        "source": "lean4/DressingFieldCkmPhysicsFence.lean",
+        "sha256": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf",
+        "sha256_after_build": "8366d62e75f6c93527df44a35fa92ae53754237c9a7602f205b5279360f9acdf",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DressingFieldCkmPhysicsFence.cpCount_from_difference",
+          "DressingFieldCkmPhysicsFence.constraintCount_sum",
+          "DressingFieldCkmPhysicsFence.count_table",
+          "DressingFieldCkmPhysicsFence.three_generation_split",
+          "DressingFieldCkmPhysicsFence.quartet_real_value",
+          "DressingFieldCkmPhysicsFence.quartet_imag_value",
+          "DressingFieldCkmPhysicsFence.quartets_differ",
+          "DressingFieldCkmPhysicsFence.count_misses_one_quartet",
+          "DressingFieldCkmPhysicsFence.Rephasing.act_compose",
+          "DressingFieldCkmPhysicsFence.Rephasing.act_inverse",
+          "DressingFieldCkmPhysicsFence.Rephasing.normalize_boundary",
+          "DressingFieldCkmPhysicsFence.Rephasing.normalize_idempotent",
+          "DressingFieldCkmPhysicsFence.Rephasing.normalize_invariant",
+          "DressingFieldCkmPhysicsFence.Rephasing.related_iff_normalize",
+          "DressingFieldCkmPhysicsFence.Rephasing.coordinatesEquiv",
+          "DressingFieldCkmPhysicsFence.Rephasing.decideRelated_correct",
+          "DressingFieldCkmPhysicsFence.Rephasing.checkedLabel_none_iff",
+          "DressingFieldCkmPhysicsFence.Rephasing.checkedLabel_value",
+          "DressingFieldCkmPhysicsFence.Rephasing.free_coordinate_count"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DressingFieldCkmPhysicsFence.cpCount_from_difference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.constraintCount_sum": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.count_table": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.three_generation_split": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.quartet_real_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.quartet_imag_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.quartets_differ": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.count_misses_one_quartet": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.act_compose": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.act_inverse": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.normalize_boundary": [
+            "propext"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.normalize_idempotent": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.normalize_invariant": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.related_iff_normalize": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.coordinatesEquiv": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.decideRelated_correct": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.checkedLabel_none_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.checkedLabel_value": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldCkmPhysicsFence.Rephasing.free_coordinate_count": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "stdout": "\u26a0 [964/966] Built BornGaussRat (25s)\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Algebra.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.CharZero.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Ring.Unbundled.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Star.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: BornGaussRat.lean:313:0: 'BornFinite.GaussRat.instCommRing' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:314:0: 'BornFinite.GaussRat.instStarRing' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:315:0: 'BornFinite.GaussRat.instAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:316:0: 'BornFinite.GaussRat.instField' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:317:0: 'BornFinite.GaussRat.instNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:318:0: 'BornFinite.GaussRat.instCharZero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:319:0: 'BornFinite.GaussRat.re_zero' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:320:0: 'BornFinite.GaussRat.im_zero' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:321:0: 'BornFinite.GaussRat.re_one' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:322:0: 'BornFinite.GaussRat.im_one' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:323:0: 'BornFinite.GaussRat.re_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:324:0: 'BornFinite.GaussRat.im_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:325:0: 'BornFinite.GaussRat.re_neg' does not depend on any axioms\ninfo: BornGaussRat.lean:326:0: 'BornFinite.GaussRat.im_neg' does not depend on any axioms\ninfo: BornGaussRat.lean:327:0: 'BornFinite.GaussRat.re_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:328:0: 'BornFinite.GaussRat.im_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:329:0: 'BornFinite.GaussRat.re_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:330:0: 'BornFinite.GaussRat.im_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:331:0: 'BornFinite.GaussRat.re_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:332:0: 'BornFinite.GaussRat.im_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:333:0: 'BornFinite.GaussRat.re_star' does not depend on any axioms\ninfo: BornGaussRat.lean:334:0: 'BornFinite.GaussRat.im_star' does not depend on any axioms\ninfo: BornGaussRat.lean:335:0: 'BornFinite.GaussRat.re_I' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:336:0: 'BornFinite.GaussRat.im_I' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:337:0: 'BornFinite.GaussRat.re_natCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:338:0: 'BornFinite.GaussRat.im_natCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:339:0: 'BornFinite.GaussRat.re_intCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:340:0: 'BornFinite.GaussRat.im_intCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:341:0: 'BornFinite.GaussRat.re_ratCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:342:0: 'BornFinite.GaussRat.im_ratCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:343:0: 'BornFinite.GaussRat.smul_mk' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:344:0: 'BornFinite.GaussRat.re_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:345:0: 'BornFinite.GaussRat.im_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:346:0: 'BornFinite.GaussRat.re_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:347:0: 'BornFinite.GaussRat.im_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:348:0: 'BornFinite.GaussRat.re_ofNat' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:349:0: 'BornFinite.GaussRat.im_ofNat' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:350:0: 'BornFinite.GaussRat.star_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:351:0: 'BornFinite.GaussRat.re_ofRat' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:352:0: 'BornFinite.GaussRat.im_ofRat' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:353:0: 'BornFinite.GaussRat.re_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:354:0: 'BornFinite.GaussRat.im_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:355:0: 'BornFinite.GaussRat.algebraMap_eq_ratCast' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:356:0: 'BornFinite.GaussRat.I_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:357:0: 'BornFinite.GaussRat.mk_eq_add_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:358:0: 'BornFinite.GaussRat.normSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:359:0: 'BornFinite.GaussRat.normSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:360:0: 'BornFinite.GaussRat.normSq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:361:0: 'BornFinite.GaussRat.normSq_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:362:0: 'BornFinite.GaussRat.star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:363:0: 'BornFinite.GaussRat.re_star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:364:0: 'BornFinite.GaussRat.im_star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:365:0: 'BornFinite.GaussRat.re_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:366:0: 'BornFinite.GaussRat.im_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:367:0: 'BornFinite.GaussRat.re_star_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:368:0: 'BornFinite.GaussRat.im_star_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:369:0: 'BornFinite.GaussRat.re_smul_rat' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:370:0: 'BornFinite.GaussRat.re_algebraMap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:371:0: 'BornFinite.GaussRat.reAddMonoidHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:372:0: 'BornFinite.GaussRat.imAddMonoidHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:373:0: 'BornFinite.GaussRat.re_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:374:0: 'BornFinite.GaussRat.im_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:375:0: 'BornFinite.GaussRat.re_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:376:0: 'BornFinite.GaussRat.im_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:377:0: 'BornFinite.GaussRat.inv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:378:0: 'BornFinite.GaussRat.mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u26a0 [965/966] Built DressingFieldCkmPhysicsFence (20s)\nwarning: DressingFieldCkmPhysicsFence.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldCkmPhysicsFence.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldCkmPhysicsFence.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldCkmPhysicsFence.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: DressingFieldCkmPhysicsFence.lean:111:0: 'DressingFieldCkmPhysicsFence.cpCount_from_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:112:0: 'DressingFieldCkmPhysicsFence.constraintCount_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:113:0: 'DressingFieldCkmPhysicsFence.count_table' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:114:0: 'DressingFieldCkmPhysicsFence.three_generation_split' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:115:0: 'DressingFieldCkmPhysicsFence.quartet_real_value' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:116:0: 'DressingFieldCkmPhysicsFence.quartet_imag_value' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:117:0: 'DressingFieldCkmPhysicsFence.quartets_differ' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:118:0: 'DressingFieldCkmPhysicsFence.count_misses_one_quartet' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:268:0: 'DressingFieldCkmPhysicsFence.Rephasing.act_compose' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:269:0: 'DressingFieldCkmPhysicsFence.Rephasing.act_inverse' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:270:0: 'DressingFieldCkmPhysicsFence.Rephasing.normalize_boundary' depends on axioms: [propext]\ninfo: DressingFieldCkmPhysicsFence.lean:271:0: 'DressingFieldCkmPhysicsFence.Rephasing.normalize_idempotent' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:272:0: 'DressingFieldCkmPhysicsFence.Rephasing.normalize_invariant' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:273:0: 'DressingFieldCkmPhysicsFence.Rephasing.related_iff_normalize' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:274:0: 'DressingFieldCkmPhysicsFence.Rephasing.coordinatesEquiv' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:275:0: 'DressingFieldCkmPhysicsFence.Rephasing.decideRelated_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:276:0: 'DressingFieldCkmPhysicsFence.Rephasing.checkedLabel_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:277:0: 'DressingFieldCkmPhysicsFence.Rephasing.checkedLabel_value' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:278:0: 'DressingFieldCkmPhysicsFence.Rephasing.free_coordinate_count' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (966 jobs).\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 8,
+    "expected_declarations": [
+      "DressingFieldCkmPhysicsFence.cpCount_from_difference",
+      "DressingFieldCkmPhysicsFence.constraintCount_sum",
+      "DressingFieldCkmPhysicsFence.count_table",
+      "DressingFieldCkmPhysicsFence.three_generation_split",
+      "DressingFieldCkmPhysicsFence.quartet_real_value",
+      "DressingFieldCkmPhysicsFence.quartet_imag_value",
+      "DressingFieldCkmPhysicsFence.quartets_differ",
+      "DressingFieldCkmPhysicsFence.count_misses_one_quartet"
+    ],
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "historical_replays": [
+    {
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lakefile_sha256": "b97223a34e419f77d5b610a869c0a14f7cb5b502f4274b8a7a19d36ec403e668",
+      "library": "DressingFieldCkmPhysicsFence (lean_lib in lean4/lakefile.lean; not a default target)",
+      "build_directory": "lean4/b (lakefile buildDir; gitignored)",
+      "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache; junction removed before commit",
+      "command": "lake build DressingFieldCkmPhysicsFence",
+      "cwd": "lean4",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "results": [
+        {
+          "module": "DressingFieldCkmPhysicsFence",
+          "dag_node": "DFM-CKM-PHYSICS-FENCE",
+          "source": "lean4/DressingFieldCkmPhysicsFence.lean",
+          "sha256": "6cf59912891b90b93acc025f4b153d623873abe7c1e3f45824a977f306f741df",
+          "sha256_after_build": "6cf59912891b90b93acc025f4b153d623873abe7c1e3f45824a977f306f741df",
+          "source_unchanged_during_build": true,
+          "exit_code": 0,
+          "seconds": 18,
+          "admission_scan_passed": true,
+          "axiom_audit_passed": true,
+          "anchors": [
+            "DressingFieldCkmPhysicsFence.cpCount_from_difference",
+            "DressingFieldCkmPhysicsFence.constraintCount_sum",
+            "DressingFieldCkmPhysicsFence.count_table",
+            "DressingFieldCkmPhysicsFence.three_generation_split",
+            "DressingFieldCkmPhysicsFence.quartet_real_value",
+            "DressingFieldCkmPhysicsFence.quartet_imag_value",
+            "DressingFieldCkmPhysicsFence.quartets_differ",
+            "DressingFieldCkmPhysicsFence.count_misses_one_quartet"
+          ],
+          "anchors_reported": true,
+          "axioms": {
+            "DressingFieldCkmPhysicsFence.cpCount_from_difference": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldCkmPhysicsFence.constraintCount_sum": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldCkmPhysicsFence.count_table": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldCkmPhysicsFence.three_generation_split": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldCkmPhysicsFence.quartet_real_value": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldCkmPhysicsFence.quartet_imag_value": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldCkmPhysicsFence.quartets_differ": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldCkmPhysicsFence.count_misses_one_quartet": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          "hash_basis": "LF source bytes, equal to the compiled source",
+          "output": "info: DressingFieldCkmPhysicsFence.lean:108:0: 'DressingFieldCkmPhysicsFence.cpCount_from_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:109:0: 'DressingFieldCkmPhysicsFence.constraintCount_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:110:0: 'DressingFieldCkmPhysicsFence.count_table' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:111:0: 'DressingFieldCkmPhysicsFence.three_generation_split' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:112:0: 'DressingFieldCkmPhysicsFence.quartet_real_value' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:113:0: 'DressingFieldCkmPhysicsFence.quartet_imag_value' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:114:0: 'DressingFieldCkmPhysicsFence.quartets_differ' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldCkmPhysicsFence.lean:115:0: 'DressingFieldCkmPhysicsFence.count_misses_one_quartet' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (842 jobs).\n"
+        }
+      ]
+    }
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "db7b836997721d17ca705f12e168630d1c44cfb8",
+  "checked_at": "2026-10-25",
+  "proof_boundary": "Ten target-numeral runs of length 25 from 301 through 550, the ten clause-list lengths summing to 21 with last length 5 strictly above the earlier lengths, and five pairwise distinct Block 10 labels. Original target contracts and evidence files are not run here. Status stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "698f65828ecf90e5e8c6f79bbe62b2db5b163353b005b3b1b0591553906c1c4e",
+    "library": "OriginalTargetNumerals (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; gitignored)",
+    "dependency_packages": "Read-only junction lean4/.lake/packages to the pinned cache. No download and no write into that cache.",
+    "command": "lake --no-cache -d lean4 build OriginalTargetNumerals",
+    "cwd": ".",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "OriginalTargetNumerals",
+        "dag_node": "FQ-GAP-C500-ORIGINAL-TARGETS",
+        "source": "lean4/OriginalTargetNumerals.lean",
+        "sha256": "c7b1a08231d1dc7417cf9b12e6f76b13f24c5dfb0e6e0aa0126e3f27d2bf8be6",
+        "sha256_after_build": "c7b1a08231d1dc7417cf9b12e6f76b13f24c5dfb0e6e0aa0126e3f27d2bf8be6",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "OriginalTargetNumerals.spanLen",
+          "OriginalTargetNumerals.abut",
+          "OriginalTargetNumerals.tenRunEndpoints",
+          "OriginalTargetNumerals.tenRunCover",
+          "OriginalTargetNumerals.clauseCountsLength",
+          "OriginalTargetNumerals.clauseCountSum",
+          "OriginalTargetNumerals.lastClauseCountStrict",
+          "OriginalTargetNumerals.block10ClauseCount",
+          "OriginalTargetNumerals.block10ClausesNodup"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "OriginalTargetNumerals.spanLen": [
+            "propext",
+            "Quot.sound"
+          ],
+          "OriginalTargetNumerals.abut": [
+            "propext",
+            "Quot.sound"
+          ],
+          "OriginalTargetNumerals.tenRunEndpoints": [],
+          "OriginalTargetNumerals.tenRunCover": [],
+          "OriginalTargetNumerals.clauseCountsLength": [],
+          "OriginalTargetNumerals.clauseCountSum": [],
+          "OriginalTargetNumerals.lastClauseCountStrict": [],
+          "OriginalTargetNumerals.block10ClauseCount": [],
+          "OriginalTargetNumerals.block10ClausesNodup": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

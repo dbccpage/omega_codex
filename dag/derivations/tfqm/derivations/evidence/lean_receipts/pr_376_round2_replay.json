@@ -1,0 +1,137 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T21:41:06.962097+00:00",
+  "reviewed_pr": 376,
+  "reviewed_head": "f4a3ade8331bee58c584896105b18502331b97b8",
+  "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+  "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred. The zero_index_with_ground_modes statement has no explicit list-membership or count proposition and is not counted as node-level evidence; zero-mode occupancy in fifteen constructed examples is checked independently.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit376.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "results": [
+      {
+        "module": "WittenPairing",
+        "dag_node": "FSP-WITTEN-INDEX-INVARIANCE",
+        "source": "lean4/WittenPairing.lean",
+        "sha256": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
+        "sha256_after_build": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "WittenPairing.trace_append",
+          "WittenPairing.trace_zero_modes",
+          "WittenPairing.paired_trace",
+          "WittenPairing.weight_independent",
+          "WittenPairing.zero_index_with_ground_modes",
+          "WittenPairing.traceWeight"
+        ],
+        "axioms": {
+          "WittenPairing.trace_append": [
+            "propext"
+          ],
+          "WittenPairing.trace_zero_modes": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.paired_trace": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.weight_independent": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.zero_index_with_ground_modes": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.traceWeight": []
+        },
+        "output": "'WittenPairing.traceWeight' does not depend on any axioms\n'WittenPairing.trace_append' depends on axioms: [propext]\n'WittenPairing.trace_zero_modes' depends on axioms: [propext, Quot.sound]\n'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\n'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\n'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "ContinuumHilbertLiftIntegerSlice",
+      "WittenPairing",
+      "PregenesisWdpPhiWellDefinedL1Duality",
+      "KitaevSectorBlock",
+      "LaughlinRootAmbiguity",
+      "ReportFiberDescent",
+      "InformationProductBoundary",
+      "MajoranaLegacyCarrierRetraction",
+      "ComputationC3NoFixedBound",
+      "ObserverDeclarationRefusal"
+    ],
+    "exit_code": 0,
+    "seconds": 2.255,
+    "output": "ℹ [1/15] Built LaughlinRootAmbiguity (597ms)\ninfo: LaughlinRootAmbiguity.lean:24:0: 'LaughlinRootAmbiguity.two_distinct_exchange_roots' depends on axioms: [propext, Quot.sound]\ninfo: LaughlinRootAmbiguity.lean:25:0: 'LaughlinRootAmbiguity.monodromy_not_injective' depends on axioms: [propext, Quot.sound]\ninfo: LaughlinRootAmbiguity.lean:26:0: 'LaughlinRootAmbiguity.roots_at_third_filling' does not depend on any axioms\nℹ [3/19] Built ContinuumHilbertLiftIntegerSlice (707ms)\ninfo: ContinuumHilbertLiftIntegerSlice.lean:76:0: 'ContinuumHilbertLiftIntegerSlice.twoMulNeOne' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertLiftIntegerSlice.lean:77:0: 'ContinuumHilbertLiftIntegerSlice.discIdentity' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertLiftIntegerSlice.lean:78:0: 'ContinuumHilbertLiftIntegerSlice.intSqNeFive' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertLiftIntegerSlice.lean:79:0: 'ContinuumHilbertLiftIntegerSlice.intPolyNeZero' depends on axioms: [propext, Quot.sound]\nℹ [5/19] Built PregenesisWdpPhiWellDefinedL1Duality (664ms)\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:93:0: 'PregenesisWdpPhiWellDefinedL1Duality.d0_linear' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:94:0: 'PregenesisWdpPhiWellDefinedL1Duality.residual_shift' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:95:0: 'PregenesisWdpPhiWellDefinedL1Duality.absSum_shift' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:96:0: 'PregenesisWdpPhiWellDefinedL1Duality.pair_d0_zero' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:97:0: 'PregenesisWdpPhiWellDefinedL1Duality.pair_residual' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:98:0: 'PregenesisWdpPhiWellDefinedL1Duality.natAbs_pair_le_absSum' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:99:0: 'PregenesisWdpPhiWellDefinedL1Duality.absSum_ge_two' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:100:0: 'PregenesisWdpPhiWellDefinedL1Duality.absSum_attained' depends on axioms: [propext]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:101:0: 'PregenesisWdpPhiWellDefinedL1Duality.shifted_ge' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpPhiWellDefinedL1Duality.lean:102:0: 'PregenesisWdpPhiWellDefinedL1Duality.shifted_attained' depends on axioms: [propext, Quot.sound]\nℹ [8/21] Built WittenPairing (1.0s)\ninfo: WittenPairing.lean:40:0: 'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\ninfo: WittenPairing.lean:41:0: 'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\ninfo: WittenPairing.lean:42:0: 'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\nℹ [10/21] Built KitaevSectorBlock (946ms)\ninfo: KitaevSectorBlock.lean:31:0: 'KitaevSectorBlock.flux_involution' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:32:0: 'KitaevSectorBlock.hopping_involution' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:33:0: 'KitaevSectorBlock.flux_commutes_hopping' does not depend on any axioms\ninfo: KitaevSectorBlock.lean:34:0: 'KitaevSectorBlock.project_commutes_hopping' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:35:0: 'KitaevSectorBlock.sector_decomposition' depends on axioms: [propext]\ninfo: KitaevSectorBlock.lean:36:0: 'KitaevSectorBlock.restricted_hopping' does not depend on any axioms\ninfo: KitaevSectorBlock.lean:37:0: 'KitaevSectorBlock.sectors_distinct' does not depend on any axioms\nℹ [12/21] Built ReportFiberDescent (476ms)\ninfo: ReportFiberDescent.lean:42:0: 'ReportFiberDescent.unique_decoder_iff' depends on axioms: [Classical.choice, Quot.sound]\ninfo: ReportFiberDescent.lean:43:0: 'ReportFiberDescent.postprocess_obstruction' does not depend on any axioms\ninfo: ReportFiberDescent.lean:44:0: 'ReportFiberDescent.joint_report_sufficient' does not depend on any axioms\ninfo: ReportFiberDescent.lean:45:0: 'ReportFiberDescent.lost_bit_obstruction' does not depend on any axioms\nℹ [14/21] Built MajoranaLegacyCarrierRetraction (385ms)\ninfo: MajoranaLegacyCarrierRetraction.lean:44:0: 'MajoranaLegacyCarrierRetraction.d0_id' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:45:0: 'MajoranaLegacyCarrierRetraction.nilpotent' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:46:0: 'MajoranaLegacyCarrierRetraction.all_cocycle' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:47:0: 'MajoranaLegacyCarrierRetraction.all_exact' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:48:0: 'MajoranaLegacyCarrierRetraction.no_closed' does not depend on any axioms\ninfo: MajoranaLegacyCarrierRetraction.lean:49:0: 'MajoranaLegacyCarrierRetraction.window_no_closed' does not depend on any axioms\nℹ [16/21] Built InformationProductBoundary (540ms)\ninfo: InformationProductBoundary.lean:31:0: 'InformationProductBoundary.clones_product' depends on axioms: [propext]\ninfo: InformationProductBoundary.lean:32:0: 'InformationProductBoundary.controlledFlip_involution' does not depend on any axioms\ninfo: InformationProductBoundary.lean:33:0: 'InformationProductBoundary.controlledFlip_not_product' depends on axioms: [propext]\nℹ [18/21] Built ComputationC3NoFixedBound (360ms)\ninfo: ComputationC3NoFixedBound.lean:53:0: 'ComputationC3NoFixedBound.reach_eq' does not depend on any axioms\ninfo: ComputationC3NoFixedBound.lean:54:0: 'ComputationC3NoFixedBound.reaches_self' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:55:0: 'ComputationC3NoFixedBound.start_in' depends on axioms: [propext, Quot.sound]\ninfo: ComputationC3NoFixedBound.lean:56:0: 'ComputationC3NoFixedBound.empty_in' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:57:0: 'ComputationC3NoFixedBound.long_len' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:58:0: 'ComputationC3NoFixedBound.long_out' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:59:0: 'ComputationC3NoFixedBound.not_long' depends on axioms: [propext]\ninfo: ComputationC3NoFixedBound.lean:60:0: 'ComputationC3NoFixedBound.not_empty' depends on axioms: [propext]\nℹ [20/21] Built ObserverDeclarationRefusal (1.2s)\ninfo: ObserverDeclarationRefusal.lean:205:0: 'ObserverDeclarationRefusal.blank_on_accepted' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ObserverDeclarationRefusal.lean:206:0: 'ObserverDeclarationRefusal.mismatch_on_accepted' depends on axioms: [propext]\ninfo: ObserverDeclarationRefusal.lean:207:0: 'ObserverDeclarationRefusal.accepted_draft_class' depends on axioms: [propext]\ninfo: ObserverDeclarationRefusal.lean:208:0: 'ObserverDeclarationRefusal.accepted_authority' depends on axioms: [propext]\nBuild completed successfully (21 jobs).\ninfo: review_core: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/review-round2/independent-venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-witten-index-invariance.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.316,
+    "output": "80 independently constructed spectral pairs: symbolic polynomial and four exact weights pass; 15 zero-index pairs have explicitly counted ground modes\n",
+    "source": "checks/independent/fsp-witten-index-invariance.py",
+    "sha256": "e61e0ba0575adfe8eeb6ee651d947c1dc1cfe0428a841d33351bd6beb78a0d20"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit376.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "input_path": "Audit376.lean",
+    "input_contents": "import WittenPairing\n#print axioms WittenPairing.traceWeight\n#print axioms WittenPairing.trace_append\n#print axioms WittenPairing.trace_zero_modes\n#print axioms WittenPairing.paired_trace\n#print axioms WittenPairing.weight_independent\n#print axioms WittenPairing.zero_index_with_ground_modes\n",
+    "input_sha256": "33b5d3a0c0a72ac20ee6cbf31641249b5da27329f1cba86412b855c2ca7adf35",
+    "exit_code": 0,
+    "output": "'WittenPairing.traceWeight' does not depend on any axioms\n'WittenPairing.trace_append' depends on axioms: [propext]\n'WittenPairing.trace_zero_modes' depends on axioms: [propext, Quot.sound]\n'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\n'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\n'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\n"
+  },
+  "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+  "scratch_package": {
+    "lakefile": "name = \"review_core\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"ContinuumHilbertLiftIntegerSlice\"\n\n[[lean_lib]]\nname = \"WittenPairing\"\n\n[[lean_lib]]\nname = \"PregenesisWdpPhiWellDefinedL1Duality\"\n\n[[lean_lib]]\nname = \"KitaevSectorBlock\"\n\n[[lean_lib]]\nname = \"LaughlinRootAmbiguity\"\n\n[[lean_lib]]\nname = \"ReportFiberDescent\"\n\n[[lean_lib]]\nname = \"InformationProductBoundary\"\n\n[[lean_lib]]\nname = \"MajoranaLegacyCarrierRetraction\"\n\n[[lean_lib]]\nname = \"ComputationC3NoFixedBound\"\n\n[[lean_lib]]\nname = \"ObserverDeclarationRefusal\"\n",
+    "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+  },
+  "superseded_independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-witten-index-invariance.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.36,
+    "output": "80 independently constructed spectral pairs: symbolic polynomial and four exact weights pass; zero index can coexist with ground modes\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

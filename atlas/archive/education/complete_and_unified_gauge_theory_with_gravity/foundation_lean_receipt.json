@@ -1,0 +1,60 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T21:12:37.332425+00:00",
+  "command": "lake env lean GaugeFoundationChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeFoundationChecks.circle_bundle_has_global_chart' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.circle_section_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.circle_section_projects' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.product_fiber_unique_translation' depends on axioms: [propext]\n'GaugeFoundationChecks.affine_matrix_lie' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affineAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affine_members_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affine_sector_spans_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affine_cross_bracket_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.each_affine_sector_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.product_cocycle_splits' does not depend on any axioms\n'GaugeFoundationChecks.constantToIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.distinct_maps_are_homotopic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivatives_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "actual_result": {
+    "chunk_id": "b267b2",
+    "wall_time_seconds": 1.09e-05,
+    "exit_code": 0,
+    "original_token_count": 531,
+    "output": "'GaugeFoundationChecks.circle_bundle_has_global_chart' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.circle_section_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.circle_section_projects' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.product_fiber_unique_translation' depends on axioms: [propext]\n'GaugeFoundationChecks.affine_matrix_lie' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affineAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affine_members_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affine_sector_spans_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.affine_cross_bracket_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.each_affine_sector_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFoundationChecks.product_cocycle_splits' does not depend on any axioms\n'GaugeFoundationChecks.constantToIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.distinct_maps_are_homotopic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivatives_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFoundationChecks.line_derivative_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "scope": "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+  "source": "lean4/GaugeFoundationChecks.lean",
+  "source_sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+  "declarations": [
+    "GaugeFoundationChecks.circle_bundle_has_global_chart",
+    "GaugeFoundationChecks.circle_section_continuous",
+    "GaugeFoundationChecks.circle_section_projects",
+    "GaugeFoundationChecks.product_fiber_unique_translation",
+    "GaugeFoundationChecks.affine_matrix_lie",
+    "GaugeFoundationChecks.affineAlgebra",
+    "GaugeFoundationChecks.affine_members_decompose",
+    "GaugeFoundationChecks.affine_sector_spans_disjoint",
+    "GaugeFoundationChecks.affine_cross_bracket_nonzero",
+    "GaugeFoundationChecks.each_affine_sector_commutes",
+    "GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket",
+    "GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint",
+    "GaugeFoundationChecks.product_cocycle_splits",
+    "GaugeFoundationChecks.constantToIdentity",
+    "GaugeFoundationChecks.distinct_maps_are_homotopic",
+    "GaugeFoundationChecks.line_derivative_zero",
+    "GaugeFoundationChecks.line_derivative_one",
+    "GaugeFoundationChecks.line_derivatives_distinct",
+    "GaugeFoundationChecks.line_derivative_add",
+    "GaugeFoundationChecks.line_derivative_leibniz"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": [],
+  "repository_acceptance_score": null,
+  "prior_failed_attempts": [
+    "Missing Circle nontriviality instance replaced with explicit distinct points; associative LieRing instance made local; derivative-add import and function-form derivative lemmas supplied.",
+    "Real scalar commutativity added to the affine bracket simplification. No failed elaboration or error-generated placeholder is accepted."
+  ],
+  "limits": [
+    "No new principal-connection/exterior-curvature implementation.",
+    "Matrix Lie subalgebra construction is actual Mathlib LieSubalgebra, not a finite test; only this affine witness is formalized.",
+    "Cocycle theorem proves pointwise component equations; the global principal-bundle splitting is a written gluing argument.",
+    "No physical completeness, metric, action, spectrum or observed-charge conclusion is proved."
+  ]
+}

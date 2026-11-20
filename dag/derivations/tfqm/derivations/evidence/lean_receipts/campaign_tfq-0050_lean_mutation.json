@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0050",
+  "lean_file": "lean4/RibbonCategoryCatalog.lean",
+  "sha256": "7319707f698375f2c23f7f5a6124baeee4f5d5154cff4e5b15194a870802c61a",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_ising_total_dim_sq_three_instead_of_four",
+        "description": "Mutate isingTotalDimSq from 1 + 2 + 1 to 1 + 1 + 1, falsifying catalog_ribbon_ranks_and_total_squared_dimensions.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp9wl9ka5p.lean:80:10: error: unsolved goals\n\u22a2 False\n'RibbonCategoryCatalog.catalog_ribbon_ranks_and_total_squared_dimensions' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'RibbonCategoryCatalog.toric_code_vs_three_fermion_topological_spin_twists' does not depend on any axioms\n'RibbonCategoryCatalog.catalog_cyclotomic_field_admission_and_"
+      },
+      {
+        "id": "M2_toric_code_spin_parity_swap_with_three_fermion",
+        "description": "Mutate toricCodeSpinParity to add x0 * 1 * x0, falsifying toric_code_vs_three_fermion_topological_spin_twists.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpyisbtx4g.lean:99:2: error: Tactic `decide` proved that the proposition\n  (toricCodeSpinParity 0 0, toricCodeSpinParity 1 0, toricCodeSpinParity 0 1, toricCodeSpinParity 1 1) = (0, 0, 0, 1) \u2227\n    (threeFermionSpinParity 0 0, threeFermionSpinParity 1 0, threeFermionSpinParity 0 1, threeFermionSpinParity 1 1) =\n        (0, 1, 1, 1) \u2227\n      toricCodeSpinParity 1 0 \u2260 threeFermionSpinParity 1 0\nis fa"
+      },
+      {
+        "id": "M3_ising_root_order_eight_instead_of_sixteen",
+        "description": "Mutate isingRootOrder from 16 to 8, falsifying catalog_cyclotomic_field_admission_and_refusal.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpek1yrf69.lean:128:2: error: Tactic `decide` proved that the proposition\n  fieldAdmitsRootOrder 8 isingRootOrder = false \u2227\n    fieldAdmitsRootOrder 8 fibonacciRootOrder = false \u2227\n      fieldAdmitsRootOrder 8 (su2LevelRootOrder 3) = false \u2227\n        fieldAdmitsRootOrder 16 isingRootOrder = true \u2227\n          fieldAdmitsRootOrder 16 semionRootOrder = true \u2227\n            fieldAdmitsRootOrder 40 fibonac"
+      },
+      {
+        "id": "M4_su3_level2_dim10_drop_phi",
+        "description": "Mutate su3Level2Dim10 from <0, 1> to <1, 0>, falsifying su3_level2_fundamental_quantum_dimension_golden_ratio.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpqehu9rcg.lean:189:54: error: unsolved goals\ncase left.b\n\u22a2 False\n\ncase right.b\n\u22a2 False\n'RibbonCategoryCatalog.catalog_ribbon_ranks_and_total_squared_dimensions' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'RibbonCategoryCatalog.toric_code_vs_three_fermion_topological_spin_twists' does not depend on any axioms\n'RibbonCategoryCatalog.catalog_cyclot"
+      },
+      {
+        "id": "M5_su3_level_classification_claim_negative_theorem",
+        "description": "Mutate su3LevelRepoClassification to NegativeImpossibilityTheorem, falsifying absence_of_su3_level_rs_is_open_obligation_not_impossibility_theorem_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpn7k6dbnf.lean:209:2: error: Tactic `decide` proved that the proposition\n  su3LevelRepoClassification = ObligationEpistemicKind.OpenImplementationObligation \u2227\n    su3LevelRepoClassification \u2260 ObligationEpistemicKind.DischargedInRepo \u2227\n      su3LevelRepoClassification \u2260 ObligationEpistemicKind.NegativeImpossibilityTheorem\nis false\n'RibbonCategoryCatalog.catalog_ribbon_ranks_and_total_s"
+      },
+      {
+        "id": "M6_repo_ledger_claim_su3_level_file_exists",
+        "description": "Mutate tfq0050RepoLedger hasSu3LevelFile from false to true, falsifying tfq0050_catalog_and_su3_level_scope_ledger_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp4g85lzct.lean:256:2: error: Tactic `decide` proved that the proposition\n  tfq0050RepoLedger.hasCatalogRibbonModels = true \u2227\n    tfq0050RepoLedger.hasFieldTooSmallRefusal = true \u2227\n      tfq0050RepoLedger.hasSu2LevelRacah = true \u2227\n        tfq0050RepoLedger.hasSu3LevelFile = false \u2227\n          tfq0050RepoLedger.assertsMaterialHost = false \u2227\n            tfq0050RepoLedger.isNegativeTheoremOnFusionCat"
+      }
+    ]
+  }
+}

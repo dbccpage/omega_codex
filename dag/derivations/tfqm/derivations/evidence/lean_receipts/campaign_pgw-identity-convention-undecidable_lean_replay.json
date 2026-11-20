@@ -1,0 +1,133 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T02:34:11.300877+00:00",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed; original status retained. For arbitrary observer families, equality of all observations is an equivalence relation. Forgetting observers preserves indistinguishability, an empty observer family identifies every pair, and adjoining an exact-identity observer makes indistinguishability equivalent to equality. The supplied inscription `<a>` after `<>` is new relative to the exact observer and not new relative to the empty observer family. No single proposition agrees with both novelty answers.",
+  "proof_boundary": "The observer family and interpretation of identity are declared. This is logical dependence on a convention, not a computability undecidability theorem, a preferred identity convention, or a replay of the historical model responses. It grants no operational or physical authority.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five-2/pgw-identity-convention-undecidable/lake",
+    "results": [
+      {
+        "module": "IdentityConvention",
+        "dag_node": "PGW-IDENTITY-CONVENTION-UNDECIDABLE",
+        "source": "lean4/IdentityConvention.lean",
+        "sha256": "3a3d58657a3f1ce6a385da5e3afe1e74bbce3eb37257582f8359e197e9388fda",
+        "sha256_after_build": "3a3d58657a3f1ce6a385da5e3afe1e74bbce3eb37257582f8359e197e9388fda",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "IdentityConvention.Indistinguishable",
+          "IdentityConvention.IsNew",
+          "IdentityConvention.observational_equivalence",
+          "IdentityConvention.forgetting_preserves_indistinguishability",
+          "IdentityConvention.empty_family_identifies_all",
+          "IdentityConvention.withIdentity",
+          "IdentityConvention.adding_identity_separates",
+          "IdentityConvention.opaqueObserver",
+          "IdentityConvention.exactObserver",
+          "IdentityConvention.exact_observer_sees_new",
+          "IdentityConvention.opaque_observer_sees_no_new",
+          "IdentityConvention.exact_inscription_is_new",
+          "IdentityConvention.opaque_inscription_is_not_new",
+          "IdentityConvention.no_convention_independent_answer"
+        ],
+        "axioms": {
+          "IdentityConvention.Indistinguishable": [],
+          "IdentityConvention.IsNew": [],
+          "IdentityConvention.observational_equivalence": [],
+          "IdentityConvention.forgetting_preserves_indistinguishability": [],
+          "IdentityConvention.empty_family_identifies_all": [],
+          "IdentityConvention.withIdentity": [],
+          "IdentityConvention.adding_identity_separates": [],
+          "IdentityConvention.opaqueObserver": [],
+          "IdentityConvention.exactObserver": [],
+          "IdentityConvention.exact_observer_sees_new": [],
+          "IdentityConvention.opaque_observer_sees_no_new": [],
+          "IdentityConvention.exact_inscription_is_new": [],
+          "IdentityConvention.opaque_inscription_is_not_new": [],
+          "IdentityConvention.no_convention_independent_answer": []
+        },
+        "output": "'IdentityConvention.Indistinguishable' does not depend on any axioms\n'IdentityConvention.IsNew' does not depend on any axioms\n'IdentityConvention.observational_equivalence' does not depend on any axioms\n'IdentityConvention.forgetting_preserves_indistinguishability' does not depend on any axioms\n'IdentityConvention.empty_family_identifies_all' does not depend on any axioms\n'IdentityConvention.withIdentity' does not depend on any axioms\n'IdentityConvention.adding_identity_separates' does not depend on any axioms\n'IdentityConvention.opaqueObserver' does not depend on any axioms\n'IdentityConvention.exactObserver' does not depend on any axioms\n'IdentityConvention.exact_observer_sees_new' does not depend on any axioms\n'IdentityConvention.opaque_observer_sees_no_new' does not depend on any axioms\n'IdentityConvention.exact_inscription_is_new' does not depend on any axioms\n'IdentityConvention.opaque_inscription_is_not_new' does not depend on any axioms\n'IdentityConvention.no_convention_independent_answer' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "--no-cache",
+      "build",
+      "IdentityConvention"
+    ],
+    "exit_code": 0,
+    "seconds": 0.549,
+    "output": "ℹ [2/3] Built IdentityConvention (439ms)\ninfo: IdentityConvention.lean:67:0: 'IdentityConvention.observational_equivalence' does not depend on any axioms\ninfo: IdentityConvention.lean:68:0: 'IdentityConvention.forgetting_preserves_indistinguishability' does not depend on any axioms\ninfo: IdentityConvention.lean:69:0: 'IdentityConvention.empty_family_identifies_all' does not depend on any axioms\ninfo: IdentityConvention.lean:70:0: 'IdentityConvention.adding_identity_separates' does not depend on any axioms\ninfo: IdentityConvention.lean:71:0: 'IdentityConvention.exact_observer_sees_new' does not depend on any axioms\ninfo: IdentityConvention.lean:72:0: 'IdentityConvention.opaque_observer_sees_no_new' does not depend on any axioms\ninfo: IdentityConvention.lean:73:0: 'IdentityConvention.exact_inscription_is_new' does not depend on any axioms\ninfo: IdentityConvention.lean:74:0: 'IdentityConvention.opaque_inscription_is_not_new' does not depend on any axioms\ninfo: IdentityConvention.lean:75:0: 'IdentityConvention.no_convention_independent_answer' does not depend on any axioms\nBuild completed successfully (3 jobs).\ninfo: campaign_replay: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/pgw-identity-convention-undecidable.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.018,
+    "output": "observer_families=16 restrictions=81 empty_relation_pairs=4 exact_relation_pairs=2 failures=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/next-five-2/pgw-identity-convention-undecidable/registered-lakefile.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 4.376,
+    "output": ""
+  },
+  "build_scope": "Exact-source minimal package. The full repository Lean workspace was not built.",
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five-2/pgw-identity-convention-undecidable/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import IdentityConvention\n#print axioms IdentityConvention.Indistinguishable\n#print axioms IdentityConvention.IsNew\n#print axioms IdentityConvention.observational_equivalence\n#print axioms IdentityConvention.forgetting_preserves_indistinguishability\n#print axioms IdentityConvention.empty_family_identifies_all\n#print axioms IdentityConvention.withIdentity\n#print axioms IdentityConvention.adding_identity_separates\n#print axioms IdentityConvention.opaqueObserver\n#print axioms IdentityConvention.exactObserver\n#print axioms IdentityConvention.exact_observer_sees_new\n#print axioms IdentityConvention.opaque_observer_sees_no_new\n#print axioms IdentityConvention.exact_inscription_is_new\n#print axioms IdentityConvention.opaque_inscription_is_not_new\n#print axioms IdentityConvention.no_convention_independent_answer\n",
+    "input_sha256": "df13f8a499a8271ca3aefa08b646b73f97e147bf3b21c5a60f4f16190c30d872",
+    "module_source_sha256": "fa42557ad55d2b9150bea0a4c9d38a205d41e2d688115bb71091d0b96c6f8ff6",
+    "exit_code": 0,
+    "output": "'IdentityConvention.Indistinguishable' does not depend on any axioms\n'IdentityConvention.IsNew' does not depend on any axioms\n'IdentityConvention.observational_equivalence' does not depend on any axioms\n'IdentityConvention.forgetting_preserves_indistinguishability' does not depend on any axioms\n'IdentityConvention.empty_family_identifies_all' does not depend on any axioms\n'IdentityConvention.withIdentity' does not depend on any axioms\n'IdentityConvention.adding_identity_separates' does not depend on any axioms\n'IdentityConvention.opaqueObserver' does not depend on any axioms\n'IdentityConvention.exactObserver' does not depend on any axioms\n'IdentityConvention.exact_observer_sees_new' does not depend on any axioms\n'IdentityConvention.opaque_observer_sees_no_new' does not depend on any axioms\n'IdentityConvention.exact_inscription_is_new' does not depend on any axioms\n'IdentityConvention.opaque_inscription_is_not_new' does not depend on any axioms\n'IdentityConvention.no_convention_independent_answer' does not depend on any axioms\n",
+    "scratch_package": {
+      "lakefile": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"IdentityConvention\"\n",
+      "lean_toolchain": "leanprover/lean4:v4.35.0\n",
+      "source_copy": {
+        "from": "lean4/IdentityConvention.lean",
+        "to": "IdentityConvention.lean",
+        "sha256": "fa42557ad55d2b9150bea0a4c9d38a205d41e2d688115bb71091d0b96c6f8ff6"
+      }
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

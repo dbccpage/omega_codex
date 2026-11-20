@@ -1,0 +1,479 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "WDP",
+  "result": "8 Lean module(s) cited by DAG nodes of stage WDP; 8 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.BehavioralQuotient",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-WDP-RETENTION-PACKET"
+        ],
+        "dag_node_statuses": {
+          "PGW-WDP-RETENTION-PACKET": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean",
+        "sha256": "a7502f388dd68413470b77cf61617a7caeecbb0a5998589cf240e10323436ba5",
+        "sha256_after_build": "a7502f388dd68413470b77cf61617a7caeecbb0a5998589cf240e10323436ba5",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "greatest_invariant_relation"
+        ],
+        "cited_resolution": {
+          "greatest_invariant_relation": [
+            "WitnessedDifference.BehavioralQuotient.greatest_invariant_relation"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.BehavioralQuotient.greatest_invariant_relation": []
+        },
+        "output": "ℹ [2/2] Built Imported.WitnessedDifference.WitnessedDifference.BehavioralQuotient (3.9s)\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:341:0: 'WitnessedDifference.BehavioralQuotient.run' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:342:0: 'WitnessedDifference.BehavioralQuotient.BehavioralEq' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:343:0: 'WitnessedDifference.BehavioralQuotient.BoundedBehavioralEq' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:344:0: 'WitnessedDifference.BehavioralQuotient.BehavioralState' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:345:0: 'WitnessedDifference.BehavioralQuotient.behavioral_eq_observation' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:346:0: 'WitnessedDifference.BehavioralQuotient.behavioral_eq_action' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:347:0: 'WitnessedDifference.BehavioralQuotient.greatest_invariant_relation' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:348:0: 'WitnessedDifference.BehavioralQuotient.bounded_zero_iff_observation' does not depend on any axiom\n...[truncated 2027 chars]...\n [Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:360:0: 'WitnessedDifference.BehavioralQuotient.congruenceAction' depends on axioms: [Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:361:0: 'WitnessedDifference.BehavioralQuotient.congruenceObserve' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:362:0: 'WitnessedDifference.BehavioralQuotient.comparison_preserves_readout' depends on axioms: [Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:363:0: 'WitnessedDifference.BehavioralQuotient.comparison_intertwines_action' depends on axioms: [Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:364:0: 'WitnessedDifference.BehavioralQuotient.comparison_commutes' depends on axioms: [Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:365:0: 'WitnessedDifference.BehavioralQuotient.comparison_surjective' depends on axioms: [Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:366:0: 'WitnessedDifference.BehavioralQuotient.comparison_unique' depends on axioms: [Quot.sound]\ninfo: Imported/WitnessedDifference/WitnessedDifference/BehavioralQuotient.lean:367:0: 'WitnessedDifference.BehavioralQuotient.quotient_is_observable' depends on axioms: [Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.BehavioralQuotient.greatest_invariant_relation\tWitnessedDifference.BehavioralQuotient.greatest_invariant_relation\t[]\nAX\tgreatest_invariant_relation\tWitnessedDifference.BehavioralQuotient.greatest_invariant_relation\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.BehavioralQuotient",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.FoundationalBridges",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-WDP-GENESIS-BRIDGES-LEDGER"
+        ],
+        "dag_node_statuses": {
+          "PGW-WDP-GENESIS-BRIDGES-LEDGER": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean",
+        "sha256": "8161a0b6da00a7cc263adf34016c92abd78e79111d981f81c42e4c493e8e6683",
+        "sha256_after_build": "8161a0b6da00a7cc263adf34016c92abd78e79111d981f81c42e4c493e8e6683",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "triangle_parity_pairwise_distinct"
+        ],
+        "cited_resolution": {
+          "triangle_parity_pairwise_distinct": [
+            "WitnessedDifference.FoundationalBridges.triangle_parity_pairwise_distinct"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.FoundationalBridges.triangle_parity_pairwise_distinct": []
+        },
+        "output": "⚠ [2/2] Built Imported.WitnessedDifference.WitnessedDifference.FoundationalBridges (4.3s)\nwarning: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:140:55: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:149:55: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:157:55: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:161:57: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:164:56: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:165:56: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:1\n...[truncated 2497 chars]...\ndDifference/FoundationalBridges.lean:232:0: 'WitnessedDifference.FoundationalBridges.triangle_parity_equal_ab' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:233:0: 'WitnessedDifference.FoundationalBridges.triangle_parity_equal_bc' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:234:0: 'WitnessedDifference.FoundationalBridges.triangle_parity_equal_ac' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:235:0: 'WitnessedDifference.FoundationalBridges.triangle_parity_pairwise_distinct' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:236:0: 'WitnessedDifference.FoundationalBridges.l1_attainment_at_zero' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:237:0: 'WitnessedDifference.FoundationalBridges.zero_curvature_of_nilpotent' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:238:0: 'WitnessedDifference.FoundationalBridges.frustrated_spin_cycle_no_joint_assignment' does not depend on any axioms\ninfo: Imported/WitnessedDifference/WitnessedDifference/FoundationalBridges.lean:239:0: 'WitnessedDifference.FoundationalBridges.deterministic_unique_successor' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.FoundationalBridges.triangle_parity_pairwise_distinct\tWitnessedDifference.FoundationalBridges.triangle_parity_pairwise_distinct\t[]\nAX\ttriangle_parity_pairwise_distinct\tWitnessedDifference.FoundationalBridges.triangle_parity_pairwise_distinct\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.FoundationalBridges",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.ObserverResolution",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY"
+        ],
+        "dag_node_statuses": {
+          "PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/ObserverResolution.lean",
+        "sha256": "880cf8f70ac1b583e07438f834cc52c2ce9f5e7eeeb2f4829a5393546658e6af",
+        "sha256_after_build": "880cf8f70ac1b583e07438f834cc52c2ce9f5e7eeeb2f4829a5393546658e6af",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "declared_family_order",
+          "grammar_resolution_bound"
+        ],
+        "cited_resolution": {
+          "declared_family_order": [
+            "WitnessedDifference.ObserverResolution.declared_family_order"
+          ],
+          "grammar_resolution_bound": [
+            "WitnessedDifference.ObserverResolution.grammar_resolution_bound"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.ObserverResolution.declared_family_order": [],
+          "WitnessedDifference.ObserverResolution.grammar_resolution_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [3/3] Built Imported.WitnessedDifference.WitnessedDifference.ObserverResolution (1.9s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.ObserverResolution.declared_family_order\tWitnessedDifference.ObserverResolution.declared_family_order\t[]\nAX\tWitnessedDifference.ObserverResolution.grammar_resolution_bound\tWitnessedDifference.ObserverResolution.grammar_resolution_bound\t[propext, Classical.choice, Quot.sound]\nAX\tdeclared_family_order\tWitnessedDifference.ObserverResolution.declared_family_order\t[]\nAX\tgrammar_resolution_bound\tWitnessedDifference.ObserverResolution.grammar_resolution_bound\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.ObserverResolution",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.Obstruction",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PG-WDP-DEGREE1-WINDOW",
+          "PG-WDP-QUOTIENT-EXACT-SEQUENCE",
+          "PGW-WDP-CLOSURE-NEEDS-DEGREE",
+          "PGW-WDP-EXACT-SEQUENCE-H1-Q1",
+          "PGW-WDP-FILLED-TRIANGLE",
+          "PGW-WDP-GRAPH-COCHAIN-HOST",
+          "PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY",
+          "PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY",
+          "PGW-WDP-QUOTIENT-DEFECT-ROOT-P"
+        ],
+        "dag_node_statuses": {
+          "PG-WDP-DEGREE1-WINDOW": "DEFINITION",
+          "PG-WDP-QUOTIENT-EXACT-SEQUENCE": "PROVED_LEAN",
+          "PGW-WDP-CLOSURE-NEEDS-DEGREE": "DEFINITION",
+          "PGW-WDP-EXACT-SEQUENCE-H1-Q1": "PROVED_LEAN",
+          "PGW-WDP-FILLED-TRIANGLE": "PROVED_LEAN",
+          "PGW-WDP-GRAPH-COCHAIN-HOST": "DEFINITION",
+          "PGW-WDP-OBSERVER-QUOTIENT-PASSIVITY": "DEFINITION",
+          "PGW-WDP-PHI-WELL-DEFINED-L1-DUALITY": "CONDITIONAL",
+          "PGW-WDP-QUOTIENT-DEFECT-ROOT-P": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean",
+        "sha256": "b5adb85d12297d203151348422a0400482d6cac0397e8fcc5381c9c8a54c9885",
+        "sha256_after_build": "b5adb85d12297d203151348422a0400482d6cac0397e8fcc5381c9c8a54c9885",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "Q1",
+          "Repair",
+          "closure_ratio_le_opnorm",
+          "closure_ratio_nonneg",
+          "dual_certificate_lower_bound",
+          "filled_triangle_signature",
+          "kappa",
+          "kappa_exact_sequence",
+          "kappa_mk",
+          "kappa_well_defined",
+          "observer_passivity_of_infimum"
+        ],
+        "cited_resolution": {
+          "Q1": [
+            "WitnessedDifference.Obstruction.Q1"
+          ],
+          "Repair": [
+            "WitnessedDifference.Obstruction.Repair"
+          ],
+          "closure_ratio_le_opnorm": [
+            "WitnessedDifference.Obstruction.closure_ratio_le_opnorm"
+          ],
+          "closure_ratio_nonneg": [
+            "WitnessedDifference.Obstruction.closure_ratio_nonneg"
+          ],
+          "dual_certificate_lower_bound": [
+            "WitnessedDifference.Obstruction.dual_certificate_lower_bound"
+          ],
+          "filled_triangle_signature": [
+            "WitnessedDifference.Obstruction.filled_triangle_signature"
+          ],
+          "kappa": [
+            "WitnessedDifference.Obstruction.kappa"
+          ],
+          "kappa_exact_sequence": [
+            "WitnessedDifference.Obstruction.kappa_exact_sequence"
+          ],
+          "kappa_mk": [
+            "WitnessedDifference.Obstruction.kappa_mk"
+          ],
+          "kappa_well_defined": [
+            "WitnessedDifference.Obstruction.kappa_well_defined"
+          ],
+          "observer_passivity_of_infimum": [
+            "WitnessedDifference.Obstruction.observer_passivity_of_infimum"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.Obstruction.Q1": [],
+          "WitnessedDifference.Obstruction.Repair": [],
+          "WitnessedDifference.Obstruction.closure_ratio_le_opnorm": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WitnessedDifference.Obstruction.closure_ratio_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WitnessedDifference.Obstruction.dual_certificate_lower_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WitnessedDifference.Obstruction.filled_triangle_signature": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WitnessedDifference.Obstruction.kappa": [],
+          "WitnessedDifference.Obstruction.kappa_exact_sequence": [],
+          "WitnessedDifference.Obstruction.kappa_mk": [],
+          "WitnessedDifference.Obstruction.kappa_well_defined": [],
+          "WitnessedDifference.Obstruction.observer_passivity_of_infimum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [3/3] Built Imported.WitnessedDifference.WitnessedDifference.Obstruction (4.1s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tQ1\tWitnessedDifference.Obstruction.Q1\t[]\nAX\tRepair\tWitnessedDifference.Obstruction.Repair\t[]\nAX\tWitnessedDifference.Obstruction.Q1\tWitnessedDifference.Obstruction.Q1\t[]\nAX\tWitnessedDifference.Obstruction.Repair\tWitnessedDifference.Obstruction.Repair\t[]\nAX\tWitnessedDifference.Obstruction.closure_ratio_le_opnorm\tWitnessedDifference.Obstruction.closure_ratio_le_opnorm\t[propext, Classical.choice, Quot.sound]\nAX\tWitnessedDifference.Obstruction.closure_ratio_nonneg\tWitnessedDifference.Obstruction.closure_ratio_nonneg\t[propext, Classical.choice, Quot.sound]\nAX\tWitnessedDifference.Obstruction.dual_certificate_lower_bound\tWitnessedDifference.Obstruction.dual_certificate_lower_bound\t[propext, Classical.choice, Quot.sound]\nAX\tWitnessedDifference.Obstruction.filled_triangle_signature\tWitnessedDifference.Obstruction.filled_triangle_signature\t[propext, Classical.choice, Quot.sound]\nAX\tWitnessedDifference.Obstruction.kappa\tWitnessedDifference.Obstruction.kappa\t[]\nAX\tWitnessedDifference.Obstruction.kappa_exact_sequence\tWitnessedDifference.Obstruction.kappa_exact_sequence\t[]\nAX\tWitnessedDifference.Obstruction.kappa_mk\tWitnessedDifference.Obstruction.kappa_mk\t[]\nAX\tWitnessedDifference.Obstruction.kappa_well_defined\tWitnessedDifference.Obstruction.kappa_well_defined\t[]\nAX\tWitnessedDifference.Obstruction.observer_passivity_of_infimum\tWitnessedDifference.Obstruction.observer_passivity_of_infimum\t[propext, Classical.choice, Quot.sound]\nAX\tclosure_ratio_le_opnorm\tWitnessedDifference.Obstruction.closure_ratio_le_opnorm\t[propext, Classical.choice, Quot.sound]\nAX\tclosure_ratio_nonneg\tWitnessedDifference.Obstruction.closure_ratio_nonneg\t[propext, Classical.choice, Quot.sound]\nAX\tdual_certificate_lower_bound\tWitnessedDifference.Obstruction.dual_certificate_lower_bound\t[propext, Classical.choice, Quot.sound]\nAX\tfilled_triangle_signature\tWitnessedDifference.Obstruction.filled_triangle_signature\t[propext, Classical.choice, Quot.sound]\nAX\tkappa\tWitnessedDifference.Obstruction.kappa\t[]\nAX\tkappa_exact_sequence\tWitnessedDifference.Obstruction.kappa_exact_sequence\t[]\nAX\tkappa_mk\tWitnessedDifference.Obstruction.kappa_mk\t[]\nAX\tkappa_well_defined\tWitnessedDifference.Obstruction.kappa_well_defined\t[]\nAX\tobserver_passivity_of_infimum\tWitnessedDifference.Obstruction.observer_passivity_of_infimum\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.Obstruction",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.Probability",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-WDP-FINITE-VALUATIONS"
+        ],
+        "dag_node_statuses": {
+          "PGW-WDP-FINITE-VALUATIONS": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/Probability.lean",
+        "sha256": "a61e58a20ff2fa0853e927e9877bdb5b7f7b5398901deb1c961cc58abf275fae",
+        "sha256_after_build": "a61e58a20ff2fa0853e927e9877bdb5b7f7b5398901deb1c961cc58abf275fae",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "sum_normalizedMultiplicity"
+        ],
+        "cited_resolution": {
+          "sum_normalizedMultiplicity": [
+            "WitnessedDifference.Probability.sum_normalizedMultiplicity"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.Probability.sum_normalizedMultiplicity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [3/3] Built Imported.WitnessedDifference.WitnessedDifference.Probability (2.1s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.Probability.sum_normalizedMultiplicity\tWitnessedDifference.Probability.sum_normalizedMultiplicity\t[propext, Classical.choice, Quot.sound]\nAX\tsum_normalizedMultiplicity\tWitnessedDifference.Probability.sum_normalizedMultiplicity\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.Probability",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.Routing",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PG-WDP-DIAGNOSTIC-NOT-ROUTING"
+        ],
+        "dag_node_statuses": {
+          "PG-WDP-DIAGNOSTIC-NOT-ROUTING": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/Routing.lean",
+        "sha256": "4fa11b70e328f2c42e32c89548b8970033b8f2da996181f2526febe6dcfca324",
+        "sha256_after_build": "4fa11b70e328f2c42e32c89548b8970033b8f2da996181f2526febe6dcfca324",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "outside_profile_ne_refuted",
+          "route"
+        ],
+        "cited_resolution": {
+          "outside_profile_ne_refuted": [
+            "WitnessedDifference.Routing.outside_profile_ne_refuted"
+          ],
+          "route": [
+            "WitnessedDifference.Routing.route"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.Routing.outside_profile_ne_refuted": [],
+          "WitnessedDifference.Routing.route": []
+        },
+        "output": "✔ [3/3] Built Imported.WitnessedDifference.WitnessedDifference.Routing (2.5s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.Routing.outside_profile_ne_refuted\tWitnessedDifference.Routing.outside_profile_ne_refuted\t[]\nAX\tWitnessedDifference.Routing.route\tWitnessedDifference.Routing.route\t[]\nAX\toutside_profile_ne_refuted\tWitnessedDifference.Routing.outside_profile_ne_refuted\t[]\nAX\troute\tWitnessedDifference.Routing.route\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.Routing",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.Succession",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS",
+          "PGW-WDP-SUCCESSION-STRICT-ORDER"
+        ],
+        "dag_node_statuses": {
+          "PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS": "DEFINITION",
+          "PGW-WDP-SUCCESSION-STRICT-ORDER": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/Succession.lean",
+        "sha256": "c9551ca491fb26fe0a6936a44fef4c5cd4da11454fe6e545b390cc76ca0b78c9",
+        "sha256_after_build": "c9551ca491fb26fe0a6936a44fef4c5cd4da11454fe6e545b390cc76ca0b78c9",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "chain_constitutive_order_separates_immediate_succession",
+          "constitutiveOrder_trans",
+          "duration_append",
+          "exact_duration_path_independent"
+        ],
+        "cited_resolution": {
+          "chain_constitutive_order_separates_immediate_succession": [
+            "WitnessedDifference.chain_constitutive_order_separates_immediate_succession"
+          ],
+          "constitutiveOrder_trans": [
+            "WitnessedDifference.constitutiveOrder_trans"
+          ],
+          "duration_append": [
+            "WitnessedDifference.FinitePath.duration_append"
+          ],
+          "exact_duration_path_independent": [
+            "WitnessedDifference.FinitePath.exact_duration_path_independent"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.chain_constitutive_order_separates_immediate_succession": [],
+          "WitnessedDifference.constitutiveOrder_trans": [],
+          "WitnessedDifference.FinitePath.duration_append": [
+            "propext"
+          ],
+          "WitnessedDifference.FinitePath.exact_duration_path_independent": []
+        },
+        "output": "✔ [3/3] Built Imported.WitnessedDifference.WitnessedDifference.Succession (2.8s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.FinitePath.duration_append\tWitnessedDifference.FinitePath.duration_append\t[propext]\nAX\tWitnessedDifference.FinitePath.exact_duration_path_independent\tWitnessedDifference.FinitePath.exact_duration_path_independent\t[]\nAX\tWitnessedDifference.chain_constitutive_order_separates_immediate_succession\tWitnessedDifference.chain_constitutive_order_separates_immediate_succession\t[]\nAX\tWitnessedDifference.constitutiveOrder_trans\tWitnessedDifference.constitutiveOrder_trans\t[]\nAX\tchain_constitutive_order_separates_immediate_succession\tWitnessedDifference.chain_constitutive_order_separates_immediate_succession\t[]\nAX\tconstitutiveOrder_trans\tWitnessedDifference.constitutiveOrder_trans\t[]\nAX\tduration_append\tWitnessedDifference.FinitePath.duration_append\t[propext]\nAX\texact_duration_path_independent\tWitnessedDifference.FinitePath.exact_duration_path_independent\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.Succession",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.WitnessedDifference.WitnessedDifference.Symmetry",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PG-WDP-PROTECTED-QUESTIONS",
+          "PGW-WDP-ASYMMETRY-INJECTION-LEDGER"
+        ],
+        "dag_node_statuses": {
+          "PG-WDP-PROTECTED-QUESTIONS": "PROVED_LEAN",
+          "PGW-WDP-ASYMMETRY-INJECTION-LEDGER": "DEFINITION"
+        },
+        "source": "lean4/Imported/WitnessedDifference/WitnessedDifference/Symmetry.lean",
+        "sha256": "3ce0aff3e18ce1934e1aba37e3a0f0e1687c8c9cff2bac911e0727c112e912b9",
+        "sha256_after_build": "3ce0aff3e18ce1934e1aba37e3a0f0e1687c8c9cff2bac911e0727c112e912b9",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "no_fully_invariant_point",
+          "no_invariant_oriented_edge"
+        ],
+        "cited_resolution": {
+          "no_fully_invariant_point": [
+            "WitnessedDifference.Symmetry.no_fully_invariant_point"
+          ],
+          "no_invariant_oriented_edge": [
+            "WitnessedDifference.Symmetry.no_invariant_oriented_edge"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WitnessedDifference.Symmetry.no_fully_invariant_point": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WitnessedDifference.Symmetry.no_invariant_oriented_edge": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [3/3] Built Imported.WitnessedDifference.WitnessedDifference.Symmetry (2.3s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tWitnessedDifference.Symmetry.no_fully_invariant_point\tWitnessedDifference.Symmetry.no_fully_invariant_point\t[propext, Classical.choice, Quot.sound]\nAX\tWitnessedDifference.Symmetry.no_invariant_oriented_edge\tWitnessedDifference.Symmetry.no_invariant_oriented_edge\t[propext, Classical.choice, Quot.sound]\nAX\tno_fully_invariant_point\tWitnessedDifference.Symmetry.no_fully_invariant_point\t[propext, Classical.choice, Quot.sound]\nAX\tno_invariant_oriented_edge\tWitnessedDifference.Symmetry.no_invariant_oriented_edge\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.WitnessedDifference.WitnessedDifference.Symmetry",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 8,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

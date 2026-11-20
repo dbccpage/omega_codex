@@ -1,0 +1,233 @@
+Mutation accounting for code/rust/src/least_action_replay/lib.rs (unit tests: cargo test --offline -p least_action_replay --lib).
+Campaign: 127 hand-chosen single-edit mutants of decision points of the library code (the test module is not mutated). Each edit was applied to the source, the unit tests were run, and the source was restored. A mutant whose edit pattern matched other than once, or that did not compile, would be listed as invalid; none was.
+Outcomes after the final test set: killed 127, survived 0, equivalent 0, invalid 0, inconclusive 0, unrun 0. R = 127/127 over this selected campaign only; it is not a full-source ratio. The schema v2 round (mutants x*, listed after a15) adds 40 more, all killed after one fix (see History); counted together 167/167, again over selected mutants only.
+History. The first version of the harness (commit 696a642d) had a 15-mutant campaign, 15/15 killed after closing 7 survivors. The first adversarial review found 13 further surviving mutants (r1-r10, r12, r13, r14; r12 mutated a line-start axiom test that no longer exists, the others are repeated below); the second campaign (65 mutants) was 65/65 killed. The second adversarial review rejected that revision because two payloads (n1, n2 of the review) defeated the scan: an escaped quote in an interpolated string desynchronised the string-aware stripper, and an `init`-attributed initializer printed the expected reports. The scan was then replaced by an allow-list (no strings, guillemets, backticks, character literals, attributes or other `#` commands in the four modules; only comments are lexed), and this campaign was rerun on the new code.
+Changes to the campaign: the mutants of the string-aware stripper (raw strings, interpolated strings, guillemet names, interpolation braces, brace depth, plain-string escapes, raw-string closing marks, character-literal width) were retired with that code; their cases are now refusals tested by the scanner tests. Mutants s1-s38 are new: the comment lexer, the refused characters, words and `#` lines, the character-literal rule, the glued-opener rule, line numbering of hits, the group kill after every run (M2), the axiom-key check of --check (M3) and the per-half closing message (M1). Two mutants survived the first pass of the round-2 campaign: s13 (an equivalent form of the line-start test; the code was rewritten with checked_sub so that the redundant guard no longer exists, and the mutant rewritten against the new code) and s16 (the second word of `#print axioms` was not tested with three words; a case `#print foo bar` was added). The full campaign was rerun after both changes: all killed. The mutants named m10, n10, n11, n23 and n35 were rerun in a second pass of five (all killed). The count of error variants of ReplayError is 27 (the schema v2 round added Metadata).
+
+Round 3 (third review: accept with fixes). The reviewer's 20 mutants (x1-x20) found one survivor, x3 (a dash counted as a plain predecessor of a comment opener; no test had a block opener directly after a dash). A test (`x -/- c -/`, also `x //- c -/`) was added and the mutant, kept here as t4, is killed. The words `native` and `stop` were added to the refused words, every non-ASCII character became a word separator, the closing message now reads the files after the run, and a failed receipt write now withdraws the receipt. The whole campaign was rerun on the changed code (mutants t1-t17 are new; s22 was rewritten for the ASCII word rule). The reviewer's script was adapted to this tree and rerun: 19 killed, 1 invalid (x14, the apostrophe-as-word-character mutant, whose edit pattern changed with the ASCII rule; s22 covers it and is killed).
+
+Round 4 (source hashes in the Rust record). The campaign was extended by a1-a15 for the new code (the list of crate sources, the recomputation in --check, the refusal of a source edited during the run, and a crate without sources not counting as passed). One mutant survived its first run: a11 (a repeated path in the recorded source list accepted); a test with a repeated entry was added and a10 and a11 were rerun: killed. The earlier mutants t1-t17, s1-s38, etc. were run on the code before this change and were not rerun; the changes of this round only add code (source hashing), add a lock and a unique scratch folder to the test module, and edit tests.
+
+r1   forbidden-axiom check applied to the first anchor only                         killed
+r2   check_lean: row-count check deleted                                            killed
+r3   check_row: exit_code == 0 dropped from the row-flag test                       killed
+r4   check_row: admission_scan_passed dropped from the row-flag test                killed
+r5   kill_group: the group is not signalled                                         killed
+r6   test_run: non-zero cargo exit treated as success                               killed
+r7   rust_one: NoTestsRan never raised                                              killed
+r8   check_rust: "passed": true no longer required                                  killed
+r9   build: SourceChanged comparison deleted                                        killed
+r10  audit: exit status of the audit run ignored                                    killed
+r11  check_row: after-build hash ignored                                            killed
+r13  check_expected: an empty recorded hash accepted                                killed
+r14  check_row: anchors-versus-table comparison deleted                             killed
+r15  run_lean: withdrawal on refusal skipped                                        killed
+r16  parser: axioms not sorted                                                      killed
+m1   toolchain version equality inverted                                            killed
+m2   forbidden-axiom test inverted                                                  killed
+m3   source-changed comparison inverted                                             killed
+m4   word "unsafe" renamed in the word list                                         killed
+m5   at-least-one-passed-case rule weakened                                         killed
+m6   deadline comparison inverted                                                   killed
+m7   calendar month boundary off by one                                             killed
+m8   check_row hash conjunction replaced by disjunction                             killed
+m9   expected-file hash comparison inverted                                         killed
+m11  duplicate-axiom removal deleted                                                killed
+m13  admission-hit test inverted in the module build                                killed
+m14  lean-toolchain version test inverted                                           killed
+m15  receipt withdrawal tolerance for an absent file inverted                       killed
+n1   module build: compiler-diagnostics refusal deleted                             killed
+n2   diagnostics test sees only "error"                                             killed
+n3   diagnostics test sees only "warning"                                           killed
+n4   import rule deleted from the scan                                              killed
+n12  audit: repeated report accepted                                                killed
+n13  audit: report for a name that is not an anchor accepted                        killed
+n14  audit reads standard error as well                                             killed
+n15  reader wait not bounded by the deadline                                        killed
+n16  child not put in its own process group                                         killed
+n17  receipt written in place, not by rename                                        killed
+n18  root not canonicalised                                                         killed
+n19  check_import_hash: imported-base hash check deleted                            killed
+n20  check_lean: toolchain test deleted                                             killed
+n21  check_lean: reported-version test deleted                                      killed
+n22  check_row: allowed-axiom test deleted                                          killed
+n24  run_rust: record not withdrawn when it cannot be written                       killed
+n25  check_rust: run ok flags not required                                          killed
+n26  check_rust: zero passed cases accepted                                         killed
+n27  relative program not made absolute                                             killed
+n28  import of the base module never detected                                       killed
+n29  word "sorryAx" renamed in the word list                                        killed
+n30  check_import_hash: spurious import hash accepted                               killed
+n33  module build: compiler exit status ignored                                     killed
+n34  check_lean: row-not-in-table report deleted                                    killed
+s1   comment opener after a symbol not reported                                     killed
+s2   opener_is_plain: closing brackets no longer plain                              killed
+s3   opener_is_plain: blank space not plain                                         killed
+s4   opener_is_plain: identifier characters not plain                               killed
+s5   previous character after a comment kept as the comment's last character        killed
+s6   block comment opener not recognised                                            killed
+s7   block comments do not nest                                                     killed
+s8   backtick not refused                                                           killed
+s9   left guillemet not refused                                                     killed
+s10  right guillemet not refused                                                    killed
+s11  double quote not refused                                                       killed
+s12  attribute marker not recognised                                                killed
+s13  character literal at the start of a line accepted                              killed
+s14  primed-identifier test narrowed to letters                                     killed
+s15  hash check deleted                                                             killed
+s16  #print axioms: second word not checked                                         killed
+s17  #print axioms: trailing text accepted                                          killed
+s18  #print axioms: name characters unchecked                                       killed
+s19  #print axioms: dot not allowed in the name                                     killed
+s20  glued-opener hits not reported per line                                        killed
+s21  words split on blanks only                                                     killed
+s22  primes not word characters                                                     killed
+s23  line count not advanced in comments                                            killed
+s24  line count not advanced in code                                                killed
+s25  word `init` removed from the list                                              killed
+s26  word `IO` removed from the list                                                killed
+s27  word `guard_msgs` removed from the list                                        killed
+s28  word `attribute` removed from the list                                         killed
+s29  word `dbg_trace` removed from the list                                         killed
+s30  kill_group after the child has exited removed                                  killed
+s31  M3: axiom keys not compared with the anchors                                   killed
+s32  M3: anchor list not sorted before comparison                                   killed
+s33  M1: refusal flag of the Lean half not set                                      killed
+s34  M1: Rust refusal flag not set                                                  killed
+s35  M4: withdrawn message replaced by the absent message                           killed
+s36  M1: Rust passed message says refused                                           killed
+s37  M1: summary of passed halves dropped from the failure                          killed
+s38  import line allowed with extra words                                           killed
+m10  JSON comma rule inverted                                                       killed
+n10  parser: trailing text accepted                                                 killed
+n11  parser: text before a report accepted                                          killed
+n23  run_rust: no record on a failed tool version                                   killed
+n35  word "axiom" renamed in the word list                                          killed
+t1   non-ASCII characters counted as word characters                                killed
+t2   word `native` renamed in the word list                                         killed
+t3   word `stop` renamed in the word list                                           killed
+t4   opener_is_plain: dash counted as plain                                         killed
+t5   opener_is_plain: slash counted as plain                                        killed
+t6   opener_is_plain: less-than counted as plain                                    killed
+t7   closing: Lean could-not-remove case reported as withdrawn                      killed
+t8   closing: Rust passed-false message replaced                                    killed
+t9   closing: Rust withdrawn message replaced                                       killed
+t10  closing: Rust older-record case replaced                                       killed
+t11  Lean receipt write failure does not withdraw                                   killed
+t12  Lean receipt state after the run not read                                      killed
+t13  Lean receipt state before the run not read                                     killed
+t14  Rust record state before the run not read                                      killed
+t15  Rust record state after the run not read                                       killed
+t16  unreadable record counted as passed                                            killed
+t17  absent record counted as present                                               killed
+a1   crate_sources: target folder not skipped                                       killed
+a2   crate_sources: .rs extension renamed                                           killed
+a3   crate_sources: Cargo.toml not listed                                           killed
+a4   crate_sources: list not sorted                                                 killed
+a5   crate_sources: subfolders not entered                                          killed
+a6   check_sources: hash difference not reported                                    killed
+a7   check_sources: unlisted source file accepted                                   killed
+a8   check_sources: recorded file that is gone accepted                             killed
+a9   check_sources: empty source list accepted                                      killed
+a10  check_sources: unsorted list accepted                                          killed
+a11  check_sources: repeated path accepted                                          killed
+a12  rust_one: source change during the run accepted                                killed
+a13  passed(): a crate without sources is a success                                 killed
+a14  check_rust: source check not called                                            killed
+a15  verification record: sources not written                                       killed
+xb1   build_inputs: lockfile not listed                                                killed
+xb2   build_inputs: workspace manifest not listed                                      killed
+xb3   build_inputs: local dependency directories not walked                            killed
+xb4   build_inputs: optional build files (.cargo/config.toml, toolchain files) not hashed killed
+xb5   build_inputs: list not sorted                                                    killed
+xl1   local_dependencies: only normal dependency edges followed                        killed
+xl2   local_dependencies: build-kind edges not followed                                killed
+xl3   local_dependencies: dev-kind edges not followed                                  killed
+xl4   local_dependencies: registry package not skipped                                 killed
+xl5   local_dependencies: only direct dependencies                                     killed
+xl6   local_dependencies: the crate itself listed                                      killed
+xl7   local_dependencies: any package with a given name taken as start, registry included killed
+xc1   check_rust: build inputs not checked                                             killed
+xc2   compare_files: hash difference not reported                                      killed
+xc3   compare_files: file not in the record accepted                                   killed
+xc4   compare_files: recorded file that is gone accepted                               killed
+xc5   check_build_inputs: required lockfile/manifest not demanded                      killed
+xc6   check_build_inputs: empty build_inputs accepted                                  killed
+xc7   check_build_inputs: gone local dependency directory not reported                 killed
+xc8   check_build_inputs: any directory text accepted                                  killed
+xc9   check_build_inputs: unsorted local dependency list accepted                      killed
+xc10  check_build_inputs: missing local_dependencies key accepted                      killed
+xc11  check_rust: empty expected_outputs accepted                                      killed
+xc12  check_rust: undeclared or repeated expected file accepted                        killed
+xc13  run_ok: an absent run counted as ok                                              killed
+xc14  check_rust: toolchain report not checked                                         killed
+xc15  check_toolchain: report without commit hash accepted                             killed
+xr1   rust_one: build input change during the run accepted                             killed
+xr2   rust_one: local dependencies of the crate not used                               killed
+xr3   tool_version: --version asked instead of -vV                                     killed
+xr4   cargo_metadata: --offline left out                                               killed
+xr5   cargo_metadata: failing exit status accepted                                     killed
+xr6   CrateResult::passed: empty build inputs accepted                                 killed
+xr7   crate_json: build_inputs not written                                             killed
+xr8   crate_json: local_dependencies not written                                       killed
+xr9   VERIFICATION_SCHEMA still v1                                                     killed
+xw1   walk_sources: target folder not skipped                                          killed
+xw2   walk_sources: .rs extension renamed                                              killed
+xw3   walk_sources: Cargo.toml not listed                                              killed
+xw4   walk_sources: subfolders not entered                                             killed
+i1   include_literals: word-boundary test before the macro name deleted              killed
+i2   include_literals: blanks between the name and ! not skipped                     killed
+i3   include_literals: backslash not a stop                                          killed
+i4   include_literals: text after the literal not checked                            killed
+i5   include_literals: square and curly argument lists refused                       killed
+i6   include_target: a path leaving the repository accepted                          killed
+i7   include_target: absolute path accepted                                          killed
+i8   include_target: backslash accepted                                              killed
+i9   include_target: empty result accepted                                           killed
+i10  crate_includes: declared-file test deleted                                      killed
+i11  crate_includes: only expected files count as declared                           killed
+i12  crate_includes: a non-literal argument skipped, not refused                     killed
+i13  crate_includes: an unresolvable path skipped                                    killed
+i14  crate_includes: include_bytes not scanned                                       killed
+i15  rust_one: included files not compared after the runs                            killed
+i16  rust_one: expected files not compared after the runs                            killed
+i17  rust_one: NoTestsRan counts ignored passes again                                killed
+i18  CrateResult::passed: ignored passes count again                                 killed
+i19  check_rust: ignored passes count for the default run                            killed
+i20  cargo_command: WRITE_EVIDENCE not removed                                       killed
+i21  cargo_command: TFQM_WRITE_EVIDENCE not removed                                  killed
+i22  cargo_command: no variable removed                                              killed
+i23  crate_json: included_files not written                                          killed
+i24  check_rust: included files not checked                                          killed
+i25  check_included: an absent list accepted                                         killed
+i26  check_included: compared against nothing                                        killed
+i27  rust_one: refused includes recorded but the crate still run                     killed
+i28  rust_one: expected files hashed after the runs, not before                      killed
+
+Schema v2 round (build inputs, local dependencies, toolchain reports, check-mode refusals of empty expected outputs and missing runs). 40 single-edit mutants of the new and changed code (x-prefixed ids: xb build_inputs, xl local_dependencies, xc check mode, xr the Rust run and the record, xw the shared source walk), each applied alone, the unit tests run, the source restored. First pass of 38 mutants: 35 killed, 1 survived (xc15: a toolchain report that has a host line but no commit hash was accepted; the test now also feeds a report with only the host line and one with only the commit hash), 2 whose edit text matched other than once (xr9, xw2; the edit text was made exact, no code change). Second pass of the survivor, the two corrected edits and two mutants added then (xw3, xw4): all killed. Not covered by a mutant: the removal of duplicate paths in build_inputs (it only matters when two recorded local dependency directories overlap, which no table crate does); whether the list of local dependencies equals the real closure is not decided in check mode (it needs cargo), only the real run decides it.
+
+Included-files round (test inputs bound, default-run rule, cargo environment, bound files hashed around the runs). 28 single-edit mutants of the new and changed code (i-prefixed ids: the include scanner, the path resolution, the declared-file rule, the record field and its check, the default-run rule, the removal of the two write switches, the before-and-after hash of expected and included files), each applied alone, the unit tests run, the source restored. Outcome: 27 killed at the first pass, 1 survived (i27: a refused include did not stop the crate from being run; the test of an undeclared include now also requires that the record lists no row for that crate) and was rerun with i10 and i12: all killed. Counted with the earlier rounds: 195/195 over selected mutants only. The count of error variants of ReplayError is now 28 (UndeclaredInclude added). Not covered by a mutant: the order of the results of include_literals (only their order, not their content, depends on it). Not decided by the scanner: comments and strings are not told apart from code, so a mention of an include macro in a comment counts; a file reached by a path built at build time or by a symbolic link is outside what it can see (a non-literal argument is refused).
+
+Paths through a real Lean binary (compile and #print axioms output) are covered by the real run that writes the receipt (rerun for this revision as part of the default two-half run: 6 rows passed) and by unit tests with a stand-in executable that prints Lean-format lines; the stand-in does not test the real compiler's wording. The two payloads of the second review were substituted for lean4/VarietyGraph.lean in a scratch copy of the tree and refused by the admission scan before any compilation (run for the previous revision; the unit tests of this revision refuse both). Paths that call cargo are covered by unit tests with a stand-in cargo and, for the refusal path, with the real cargo on a tree without crates. The real Rust half was run on this tree on 2026-11-11 (the time is in evidence/least_action/verification.json): all three crates passed both runs; see evidence/least_action/README.md.
+
+Final-head round (records with errors, include! and #[path] in table crates, the cargo environment). 19 single-edit mutants of the new and changed code (k-prefixed ids), each applied alone, the unit tests run, the source restored:
+k1   check_rust: an absent errors key accepted                                        killed
+k2   check_rust: a non-empty errors array accepted                                    killed
+k3   check_rust: the empty-array test inverted                                        killed
+k4   forbidden_source_forms: include! not detected                                    killed
+k5   forbidden_source_forms: blanks after #[ not skipped                              killed
+k6   crate_includes: the form scan run on an empty text                               killed
+k7   forbidden_source_forms: word-boundary test before include deleted                killed
+k8   forbidden_source_forms: #[path] not detected                                     killed
+k9   COMPILER_SWITCHES: CARGO_BUILD_RUSTDOC dropped                                   killed
+k10  COMPILER_SWITCHES: RUSTC_WRAPPER dropped                                         killed
+k11  clean_environment: CARGO_TARGET_DIR removed as well                              killed
+k12  CLEANED_PREFIXES: CARGO_PROFILE_ dropped                                         killed
+k13  version_command: the -vV calls not cleaned                                       killed
+k14  cargo_command: not cleaned                                                       killed
+k15  CLEANED_PREFIXES: CARGO_TARGET_ dropped                                          killed
+k16  clean_environment: the write switches not removed                                killed
+k17  forbidden_source_forms: #[cfg_attr(..., path = ...)] not detected                killed
+k18  forbidden_source_forms: cfg_attr scan not stopped at the closing bracket         killed
+k19  version_command: replaced by an uncleaned command in tool_version                killed
+Outcome: at the first pass k7, k13 and k18 survived and four list mutants did not compile (the lists were fixed-length arrays); the lists became slices, a negative case (reinclude!) was added for k7, a test of the -vV command for k13 and a negative case with a later `path =` for k18; then all 19 were killed. Counted with the earlier rounds: 214/214 over selected mutants only. Not decided by the scan: a manifest target path ([lib] path, [[test]] path) and an include in a dependency's sources are not checked by the harness (the overclaim scanner refuses a manifest path outside the crate folder); RUSTUP_TOOLCHAIN, CARGO_HOME, PATH and the other CARGO_* variables still reach cargo.

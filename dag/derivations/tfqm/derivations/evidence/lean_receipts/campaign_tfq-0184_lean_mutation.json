@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0184",
+  "lean_file": "lean4/MajoranaEvaluatorControls.lean",
+  "sha256": "b9f249022cef6dcc96a2071a07f990767d4aac2f590b9f6ebd7d9e3934afe02c",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_compute_dim_h1_ignore_rank_d1",
+        "description": "Mutate computeDimH1 to ignore rankD1, falsifying tetron_gf2_homology_requires_boundary_rank_difference_not_enum_rfl.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmphdn0ta6y.lean:77:47: error: unsolved goals\n\u22a2 False\n'MajoranaEvaluatorControls.gaussian_elimination_exact_flop_count_vs_cubic_reflexivity_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'MajoranaEvaluatorControls.tetron_gf2_homology_requires_boundary_rank_difference_not_enum_rfl' depends on axioms: [propext,\n sorryAx]\n'CampaignTfq0184ImplementationSiblin"
+      },
+      {
+        "id": "M2_reflexivity_claim_measured_tetron_homology",
+        "description": "Mutate classifyPaper009Declaration NatLeReflCubicBound to MeasuredTetronHomology, falsifying reflexivity_declaration_is_not_measured_tetron_homology_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpmh5md73y.lean:146:2: error: Tactic `decide` proved that the proposition\n  classifyPaper009Declaration DeclarationKind.NatLeReflCubicBound =\n      HomologyEvidenceClass.SyntacticReflexivityNotHomology \u2227\n    classifyPaper009Declaration DeclarationKind.EnumTagReflDeclaration =\n        HomologyEvidenceClass.SyntacticReflexivityNotHomology \u2227\n      classifyPaper009Declaration DeclarationKind.Computed"
+      },
+      {
+        "id": "M3_f004_status_claim_gap_closed",
+        "description": "Mutate f004MajoranaStatus to RealizationPacketClosed, falsifying f004_realization_packet_gap_remains_open_and_separate_from_noise_sweeps_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpy4j_bttp.lean:172:2: error: Tactic `decide` proved that the proposition\n  f004MajoranaStatus = F004MajoranaProgramStatus.RealizationPacketGapOpen \u2227\n    f004MajoranaStatus \u2260 F004MajoranaProgramStatus.RealizationPacketClosed \u2227\n      noiseSweepRelation = NoiseSweepProgramRelation.SeparateDiagnosticProgram \u2227\n        noiseSweepRelation \u2260 NoiseSweepProgramRelation.ClosesRealizationPacketGap\nis false\n"
+      },
+      {
+        "id": "M4_majorana_evaluator_claim_closes_gap",
+        "description": "Mutate majoranaEvaluatorRole to ClosesRealizationPacketGap, falsifying majorana_evaluator_is_companion_control_not_gap_closure_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp7j0_259h.lean:188:2: error: Tactic `decide` proved that the proposition\n  majoranaEvaluatorRole = CompanionControlRole.AlgebraicCompanionControlOnly \u2227\n    majoranaEvaluatorRole \u2260 CompanionControlRole.ClosesRealizationPacketGap\nis false\n'MajoranaEvaluatorControls.gaussian_elimination_exact_flop_count_vs_cubic_reflexivity_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sou"
+      },
+      {
+        "id": "M5_wdp_carrier_claim_measured_device_homology",
+        "description": "Mutate wdpCarrierScope from <true, false> to <true, true>, falsifying wdp_carrier_manifest_homology_conversion_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpo61tqca5.lean:204:2: error: Tactic `decide` proved that the proposition\n  wdpCarrierScope.convertsFiniteChainComplex = true \u2227 wdpCarrierScope.claimsMeasuredDeviceHomology = false\nis false\n'MajoranaEvaluatorControls.gaussian_elimination_exact_flop_count_vs_cubic_reflexivity_bound' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'MajoranaEvaluatorControls.tetron"
+      },
+      {
+        "id": "M6_repo_ledger_claim_rfl_is_measured_homology",
+        "description": "Mutate tfq0184RepoLedger readsRflAsMeasuredTetronHomology from false to true, falsifying tfq0184_paper009_reflexivity_and_evaluator_scope_ledger_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp9907zcqd.lean:229:2: error: Tactic `decide` proved that the proposition\n  tfq0184RepoLedger.withholdsHomologyReadingFromReflexivity = true \u2227\n    tfq0184RepoLedger.keepsF004RealizationGapOpen = true \u2227\n      tfq0184RepoLedger.keepsNoiseSweepsSeparateProgram = true \u2227\n        tfq0184RepoLedger.scopesMajoranaEvaluatorAsCompanionControl = true \u2227\n          tfq0184RepoLedger.readsRflAsMeasuredTetronHom"
+      }
+    ]
+  }
+}

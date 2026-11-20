@@ -1,0 +1,22 @@
+[
+  {
+    "id": "E-PRES",
+    "statement": "Each engine case presents a function by generators, a derivation table and relations, not by the function itself; that the presentation is realized by the intended real function is supplied. The engine reproduces the flags of 12 of the 27 Python checks from hand-derived derivative tables.",
+    "source": "code/rust/src/classical_action_wave/cases.rs; evidence/classical_action_wave/checks/classical_action_wave_check.py",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Exact normal-form zero test over the stated derivations and relations; the four rows that expect a nonzero Schroedinger residual (gaussian_ensemble_at_rest, gaussian_ensemble_fixed_momentum, stationary_outgoing_radial_2d, constant_start_classical_evolution) also carry a rational witness point at which the unreduced residual evaluates to a nonzero value (-1/2, -1/2, 1/4, 36/125 under the doubled convention).",
+    "node": null
+  },
+  {
+    "id": "E-NOTPORTED",
+    "statement": "Scope exclusion: 15 of the 27 Python checks are not reproduced by this engine (listed in lib.rs with reasons): identity_1d, identity_3d (arbitrary functions, in Lean), the two *_density_is_path_integral_2_6 checks (integrals), composed_time_chain_rule (arbitrary functions), the two spreading_gaussian_* checks (complex square root, absolute value), the four step_* checks (sp.solve), the two Example 3.7 reflection-branch checks (trigonometric sum-to-product), the two quaternion_* checks (quaternions).",
+    "source": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Remain checked by the Python output recorded in evidence/classical_action_wave/verification.json.",
+    "node": null
+  }
+]

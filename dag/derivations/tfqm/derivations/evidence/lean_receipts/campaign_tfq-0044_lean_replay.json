@@ -1,0 +1,73 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0044",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "AnyonRibbonRacahGauge",
+        "dag_node": "TFQ-0044",
+        "source": "lean4/AnyonRibbonRacahGauge.lean",
+        "sha256": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24",
+        "sha256_after_build": "39f8a36fa43272bc4f3c357108855c43cd5fbbe485edef064253e24a0bb1da24",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "AnyonRibbonRacahGauge.su2_level_rank_and_root_order_bounds",
+          "AnyonRibbonRacahGauge.su2_level_central_charge_and_level3_fibonacci_subring",
+          "AnyonRibbonRacahGauge.qphi_golden_ratio_identities",
+          "AnyonRibbonRacahGauge.racah_level3_fibonacci_f_matrix_not_euclidean_orthonormal",
+          "AnyonRibbonRacahGauge.racah_level3_fibonacci_f_matrix_weighted_metric_unitarity",
+          "AnyonRibbonRacahGauge.su2_level_quantum_dimensions_not_su3_casimirs_fence",
+          "AnyonRibbonRacahGauge.su2_weight_lattice_rank1_not_su3_rank2_color_fusion_fence",
+          "AnyonRibbonRacahGauge.su2_vs_su3_level_simple_object_count_separation",
+          "AnyonRibbonRacahGauge.su2_level_budget_and_field_refusal_predicates",
+          "AnyonRibbonRacahGauge.tfq0044_su2_level_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "AnyonRibbonRacahGauge.su2_level_rank_and_root_order_bounds": [],
+          "AnyonRibbonRacahGauge.su2_level_central_charge_and_level3_fibonacci_subring": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "AnyonRibbonRacahGauge.qphi_golden_ratio_identities": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "AnyonRibbonRacahGauge.racah_level3_fibonacci_f_matrix_not_euclidean_orthonormal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "AnyonRibbonRacahGauge.racah_level3_fibonacci_f_matrix_weighted_metric_unitarity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "AnyonRibbonRacahGauge.su2_level_quantum_dimensions_not_su3_casimirs_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "AnyonRibbonRacahGauge.su2_weight_lattice_rank1_not_su3_rank2_color_fusion_fence": [],
+          "AnyonRibbonRacahGauge.su2_vs_su3_level_simple_object_count_separation": [],
+          "AnyonRibbonRacahGauge.su2_level_budget_and_field_refusal_predicates": [],
+          "AnyonRibbonRacahGauge.tfq0044_su2_level_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "148707a40",
+  "result": "Lean module ReehSchliederImport compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the ReehSchliederImport library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/ReehSchliederImport.lean type-checks and which axioms its #print axioms lines report. It establishes dimension-independent cyclicity-implies-separating commutant duality, the complete 3-qubit and 4-qubit stabilizer subsystem cyclicity census discharging the open finite items of TFQ-2107, and the discrete cyclic translation aliasing fence.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "cef2ea68fc456296bb1d58d549053b362d6a80cdf93d1ab8cf12da9c98160091",
+    "library": "ReehSchliederImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build ReehSchliederImport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "ReehSchliederImport",
+        "dag_node": "CQFT-REEH-SCHLIEDER-THEOREM-IMPORT",
+        "source": "lean4/ReehSchliederImport.lean",
+        "sha256": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f",
+        "sha256_after_build": "34c147dbf411a7fdd93b93047c5cd71071211a6b60abc2420fe3c530225dd88f",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ReehSchliederImport.cyclic_implies_separating",
+          "ReehSchliederImport.not_cyclic_of_right_kernel",
+          "ReehSchliederImport.no_left_inverse_of_zero_column",
+          "ReehSchliederImport.not_cyclic_of_zero_column",
+          "ReehSchliederImport.single_site_not_cyclic_all_three_states",
+          "ReehSchliederImport.prod3_pair_not_cyclic_and_no_left_inverse",
+          "ReehSchliederImport.ghz3_and_w3_pair_cyclic_and_separating",
+          "ReehSchliederImport.full_three_site_cyclic_all_three_states",
+          "ReehSchliederImport.four_qubit_half_system_cyclicity_dichotomy",
+          "ReehSchliederImport.cyclicShift_periodic_aliasing",
+          "ReehSchliederImport.translation_invariant_zero_momentum_diff",
+          "ReehSchliederImport.translation_invariant_product_vacuum_not_cyclic_for_proper_subsystems"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ReehSchliederImport.cyclic_implies_separating": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.not_cyclic_of_right_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.no_left_inverse_of_zero_column": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.not_cyclic_of_zero_column": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.single_site_not_cyclic_all_three_states": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.prod3_pair_not_cyclic_and_no_left_inverse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.ghz3_and_w3_pair_cyclic_and_separating": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.full_three_site_cyclic_all_three_states": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.four_qubit_half_system_cyclicity_dichotomy": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.cyclicShift_periodic_aliasing": [
+            "propext"
+          ],
+          "ReehSchliederImport.translation_invariant_zero_momentum_diff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ReehSchliederImport.translation_invariant_product_vacuum_not_cyclic_for_proper_subsystems": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

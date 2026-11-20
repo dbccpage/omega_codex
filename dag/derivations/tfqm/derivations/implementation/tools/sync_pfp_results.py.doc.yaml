@@ -1,0 +1,16 @@
+schema_id: finite-qm.code-companion.v1
+subject: dag/sync_pfp_results.py
+source_sha256: c44a7c9f6aaae363336b85006b567253dc6d61e7d8c84fc11445fc1d493a6a61
+authority_effect: None
+purpose: Write the pfp_review object and the curated review decisions onto the reviewed DAG nodes and
+  pfp_review_refs onto the base records of derivation_dag.json, then render the JSONL and Markdown views;
+  --check and --report modes.
+design:
+  profile: Standard-library Python over JSON text; no floating point.
+  frozen_sources: Review files, sealed runs and batch manifests are read and hashed, never written.
+boundaries:
+- Writes no review, run or manifest file; synchronization establishes no mathematical claim.
+- A status is never raised; a decision that would raise one is refused.
+evidence:
+- dag/derivations/implementation/fragments/pfp_review_decisions.json
+- dag/derivation_dag_reading_note.md

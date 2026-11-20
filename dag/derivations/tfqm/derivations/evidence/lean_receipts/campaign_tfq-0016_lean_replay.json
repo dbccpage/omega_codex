@@ -1,0 +1,114 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "source_base": "3ae125daf5039f997cbffb2c686307fa2221295b",
+  "result": "The 2026-10-22 lake build of B2SemidirectDressing exited 0 (842 jobs) on the source that still contained the vacuous declaration no_lean_twin_of_qm213_in_finiteqm. This receipt sha256 is the repaired source, which deletes that declaration. Lake was not re-run for the deletion. The printed axiom lists from that build, excluding the deleted declaration, are subsets of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/B2SemidirectDressing.lean type-checks and which axioms its #print axioms lines report. The outcome is Derived for the B2(Q) semidirect factorization, the two-stage hierarchical dressing on the diamond graph, and discrete poset curvature. The module does not prove that FiniteQM.lean lacks a QM-213 twin. That check is a substring search in checks/independent/tfq-0016.py. b2_color_dimension_mismatch is only (2 : Nat) ≠ 3.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "8ad0d63f25c798728a42537ef694ba4906059d6a8f1daefd108d4b3ba679b3ee",
+    "library": "B2SemidirectDressing (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build B2SemidirectDressing",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "B2SemidirectDressing",
+        "dag_node": "TFQ-0016",
+        "source": "lean4/B2SemidirectDressing.lean",
+        "sha256": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d",
+        "sha256_after_build": "df3c8fc372b044e275d3424208862dff9efbc65d55fd6e629eb7c5c5260ba08d",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "B2SemidirectDressing.UpperTri2.b2_semidirect_factorization",
+          "B2SemidirectDressing.UpperTri2.b2_factorization_unique",
+          "B2SemidirectDressing.UpperTri2.unipotent_subgroup_normal",
+          "B2SemidirectDressing.stage1_preserves_quotient_projection",
+          "B2SemidirectDressing.stage1_tree_edges_diagonal",
+          "B2SemidirectDressing.stage1_residual_first_kind_torus",
+          "B2SemidirectDressing.two_stage_factorization",
+          "B2SemidirectDressing.stage2_reproduces_residual",
+          "B2SemidirectDressing.b_squared_zero",
+          "B2SemidirectDressing.discrete_bianchi_identity",
+          "B2SemidirectDressing.curvature_gauge_covariance",
+          "B2SemidirectDressing.b2_color_dimension_mismatch"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "B2SemidirectDressing.UpperTri2.b2_semidirect_factorization": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.UpperTri2.b2_factorization_unique": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.UpperTri2.unipotent_subgroup_normal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.stage1_preserves_quotient_projection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.stage1_tree_edges_diagonal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.stage1_residual_first_kind_torus": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.two_stage_factorization": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.stage2_reproduces_residual": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.b_squared_zero": [
+            "propext"
+          ],
+          "B2SemidirectDressing.discrete_bianchi_identity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.curvature_gauge_covariance": [
+            "Quot.sound",
+            "propext"
+          ],
+          "B2SemidirectDressing.b2_color_dimension_mismatch": []
+        },
+        "output": "Build completed successfully (842 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

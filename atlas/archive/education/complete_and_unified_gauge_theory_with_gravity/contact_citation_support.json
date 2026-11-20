@@ -1,0 +1,116 @@
+{
+  "schema": "contact_citation_support.v1",
+  "recorded_at": "2026-11-14T02:20:13.004698+00:00",
+  "scope": "Targeted support and metadata audit of references 73, 94 and 97 at the restored contact/transport passages; not completion of all citation support.",
+  "complete": false,
+  "source_pdf_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "records": [
+    {
+      "reference_number": 73,
+      "metadata_status": "primary_identity_and_targeted_theorem_checked",
+      "metadata_note": "Author publication page confirms Nonlinearity 13 (2000), 441–458. The inspected PDF is the author-hosted 20-page version, not a separately checked publisher layout.",
+      "primary_sources": [
+        {
+          "url": "https://etnyre.math.gatech.edu/preprints/hydro.html",
+          "locator": "publication heading"
+        },
+        {
+          "url": "https://etnyre.math.gatech.edu/preprints/papers/hydro.pdf",
+          "locator": "Theorem 2.1, PDF pp.7–8; odd-dimensional extension remark on p.8"
+        }
+      ],
+      "source_result": "The correspondence concerns smooth nonsingular rotational Beltrami fields and rescaled Reeb fields. The converse permits a chosen metric; the paper also distinguishes its selected volume form from the metric volume and notes odd-dimensional extensions.",
+      "reviewer_application": "This supports the qualified Reeb correspondence already retained in the review. It does not identify every Hopf-horizontal curve with a curl eigenfield or supply the manuscript’s linear star-d-on-one-forms equation in all odd dimensions.",
+      "claim_ids": [
+        "contact_reeb_beltrami_import",
+        "contact_horizontal_beltrami",
+        "contact_potential_operator_type",
+        "contact_higher_reeb_curl"
+      ],
+      "audited_citation_occurrence_ids": [
+        "citation_page_054_line_020_col_022",
+        "citation_page_054_line_025_col_035",
+        "citation_page_054_line_035_col_040",
+        "citation_page_054_line_040_col_037",
+        "citation_page_055_line_044_col_029",
+        "citation_page_055_line_046_col_034"
+      ],
+      "other_occurrences_not_audited_here": [
+        "citation_page_056_line_018_col_001",
+        "citation_page_091_line_010_col_012",
+        "citation_page_101_line_030_col_059"
+      ],
+      "mathematical_verdict_changed": false
+    },
+    {
+      "reference_number": 94,
+      "metadata_status": "publisher_metadata_mismatch_verified",
+      "metadata_note": "Correct title/author, but the printed journal, year and locator are wrong: the publisher gives Revue Roumaine de Mathématiques Pures et Appliquées 63(2), 75–89 (2018).",
+      "primary_sources": [
+        {
+          "url": "https://imar.ro/journals/Revue_Mathematique/pdfs/2018/2/2.pdf",
+          "locator": "printed p.75 header/footer and Eq.(1.2); final printed p.89",
+          "sha256": "dc5460eb5b43733540858c1dd2fef3a5389f6725df3a9a1526daa2502be39289",
+          "pdf_pages": 15
+        },
+        {
+          "url": "https://arxiv.org/abs/1712.09539v1",
+          "locator": "2017 author preprint record; distinct from the published 2018 pagination"
+        }
+      ],
+      "source_result": "Equation (1.2) gives the ternary heap operation induced by an existing group operation.",
+      "reviewer_application": "This supplies an algebraic construction, not a preferred point of an unpointed torsor. Preserve the valid chosen-origin identity laws and the separate checked translation obstruction.",
+      "claim_ids": [
+        "contact_heap_origin",
+        "contact_chosen_identity"
+      ],
+      "audited_citation_occurrence_ids": [
+        "citation_page_055_line_029_col_075"
+      ],
+      "other_occurrences_not_audited_here": [],
+      "source_error_verified_visually": {
+        "pdf_page": 238,
+        "source_unit_ids": [
+          "page_238_line_029",
+          "page_238_line_030"
+        ],
+        "render_sha256": "979c9eb482b2ce991f8693128fdac2460da062b4ba4fc977c636baea907fd126"
+      },
+      "mathematical_verdict_changed": false
+    },
+    {
+      "reference_number": 97,
+      "metadata_status": "primary_identity_and_targeted_theorem_checked",
+      "metadata_note": "Publisher confirms Nagoya Mathematical Journal 13, 1–19 (June 1958); the 2016 online-hosting date is separate.",
+      "primary_sources": [
+        {
+          "url": "https://www.cambridge.org/core/journals/nagoya-mathematical-journal/article/on-invariant-connections-over-a-principal-fibre-bundle/7AC585E9DDCEF66E15F24C3481EEF592",
+          "locator": "publication information"
+        },
+        {
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7AC585E9DDCEF66E15F24C3481EEF592/S0027763000023461a.pdf/on_invariant_connections_over_a_principal_fibre_bundle.pdf",
+          "locator": "Theorem 1, printed p.8; Corollary 3, printed p.10"
+        }
+      ],
+      "source_result": "For a supplied fibre-transitive automorphism group, invariant connections correspond to Lie-algebra maps satisfying isotropy equivariance and restriction conditions. The reductive case parametrizes them by compatible maps on a complement.",
+      "reviewer_application": "The classification does not by itself select a unique map. A Hopf uniqueness claim must specify the symmetry action and establish uniqueness in that class; a fixed invariant metric can separately select its orthogonal connection. Neither proves topology-only selection.",
+      "claim_ids": [
+        "contact_chern_forces_contact",
+        "contact_metric_can_distinguish",
+        "contact_connection_additional_datum"
+      ],
+      "audited_citation_occurrence_ids": [
+        "citation_page_055_line_037_col_008",
+        "citation_page_055_line_048_col_081"
+      ],
+      "other_occurrences_not_audited_here": [],
+      "mathematical_verdict_changed": false
+    }
+  ],
+  "limits": [
+    "Source statements were read, not fully formalized as external Lean libraries.",
+    "Reviewed citation occurrences refer only to these three references within the listed passages; other sources in a multi-citation bracket remain separately unverified.",
+    "No claim that all pages 50–55 now have final atomic decomposition.",
+    "The original bibliography text remains unchanged; corrected metadata appears only in review fields."
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "B-N7",
+    "statement": "Exact enumeration of the Barbour-Smolin graph model for N = 7: all 2097152 labelled graphs, Leibnizian test checked against the automorphism count on every connected one. This does not leave the finite: it is a finite computation.",
+    "source": "TFQ-2640 Limits (N = 7 not run); arXiv:hep-th/9203041 Sec. 4",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "render_census_report(7, ..) in code/rust/src/variety_graph/lib.rs, text committed in evidence/least_action/variety_graph_engine/n7_output.txt and pinned by the ignored test seven_points_pinned: 1866256 connected, 725760 labelled Leibnizian = 725760 with trivial automorphism group, 0 disagreements, 144 unlabelled, max V' = 7.",
+    "node": "VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC"
+  }
+]

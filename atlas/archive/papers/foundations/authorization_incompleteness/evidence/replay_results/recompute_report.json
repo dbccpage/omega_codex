@@ -1,0 +1,163 @@
+{
+ "produced": "2026-11-13",
+ "hash_checks": [
+  {
+   "object": "lean4/genx/lakefile.lean",
+   "recorded": "effb0d05e11f801d91b9fe0f038b6be787d731517ddd0a29b6dc67e244c36577",
+   "status": "not_recovered"
+  },
+  {
+   "object": "lean4/genx/lean-toolchain",
+   "recorded": "2bdc48adfa58d0017e538a0ad117c5d73d35deec879978f909406a80c8037273",
+   "actual": "2bdc48adfa58d0017e538a0ad117c5d73d35deec879978f909406a80c8037273",
+   "status": "match_reconstructed"
+  },
+  {
+   "object": "lean4/genx/lake-manifest.json",
+   "recorded": "f1e22d27087fb5b1bf9752a4a8a670c253f9f37564232d4a341345249f0ba14c",
+   "status": "not_recovered"
+  },
+  {
+   "object": "formal/authorization_incompleteness_core.lean",
+   "recorded": "80776d087b1800e0c917fd0cc9dfd6068126f49f38bf7376a6e956b5d0ad2991",
+   "actual": "80776d087b1800e0c917fd0cc9dfd6068126f49f38bf7376a6e956b5d0ad2991",
+   "status": "match"
+  },
+  {
+   "object": "formal/direct_turing_machine_models.lean",
+   "recorded": "0fb0e2bd0688bd926904235e3e666504b82ab45d4a72f7d53e3ddfcec46402c9",
+   "actual": "0fb0e2bd0688bd926904235e3e666504b82ab45d4a72f7d53e3ddfcec46402c9",
+   "status": "match"
+  },
+  {
+   "object": "formal/direct_turing_machine_token_code_models.lean",
+   "recorded": "6d3aecf402c15951b53eccf49e1609180346bac425496f3cd85264e6ba527153",
+   "actual": "6d3aecf402c15951b53eccf49e1609180346bac425496f3cd85264e6ba527153",
+   "status": "match"
+  },
+  {
+   "object": "formal/global_computability_lift_models.lean",
+   "recorded": "c3a3d2a9ba5fb5a78f1a36ebdb3e3e754510956143097a8af4831df74fddb18d",
+   "actual": "c3a3d2a9ba5fb5a78f1a36ebdb3e3e754510956143097a8af4831df74fddb18d",
+   "status": "match"
+  },
+  {
+   "object": "formal/logical_externality_models.lean",
+   "recorded": "4955e53d4dfedb619b9da91eefcc510975a7ecbeffad2d9dc804dd3ce496f35a",
+   "actual": "4955e53d4dfedb619b9da91eefcc510975a7ecbeffad2d9dc804dd3ce496f35a",
+   "status": "match"
+  },
+  {
+   "object": "formal/primitive_difference_authorization_models.lean",
+   "recorded": "4178e928eac8f349a98cc03d7f9b13604296f12d57f5f221d09fc6436c410d47",
+   "actual": "4178e928eac8f349a98cc03d7f9b13604296f12d57f5f221d09fc6436c410d47",
+   "status": "match"
+  },
+  {
+   "object": "formal/primitive_difference_p0_bridge.lean",
+   "recorded": "205df3a04fbf7e6850e919e9f40b635c14b23b1e2bccda71bba35390bd2b7e51",
+   "actual": "1aa8c85662b188f97b2702ffc43bd0d5e9969978a9eb4ba6b59bd80e0a431a95",
+   "status": "MISMATCH"
+  },
+  {
+   "object": "formal/replay_packet_binding_models.lean",
+   "recorded": "a0d50e28e7c5fb67468ecc34f24ccf6b101542e94377969e97c963f02310ebdb",
+   "actual": "a0d50e28e7c5fb67468ecc34f24ccf6b101542e94377969e97c963f02310ebdb",
+   "status": "match"
+  },
+  {
+   "object": "formal/tape_control_authorization_models.lean",
+   "recorded": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+   "actual": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+   "status": "match"
+  },
+  {
+   "object": "formal/tape_transition_invariant_models.lean",
+   "recorded": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0",
+   "actual": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0",
+   "status": "match"
+  },
+  {
+   "object": "formal/terminal_authorization_boundary_models.lean",
+   "recorded": "a0ac0eec152cf48147a6294c3e4c84d933b71c3032e76e19ea51e10735d954d3",
+   "actual": "a0ac0eec152cf48147a6294c3e4c84d933b71c3032e76e19ea51e10735d954d3",
+   "status": "match"
+  },
+  {
+   "object": "code/replay_packet/packet_manifest.json",
+   "recorded": "c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08",
+   "actual": "c4447fd3a86c4763c51b67f759d3ee9af58772b672f2ee6b5685396fab721b08",
+   "status": "match"
+  },
+  {
+   "object": "code/replay_packet/replay_packet.psm1",
+   "recorded": "7b55c23f76d76da4b43b3a20618f5d927becbe8057ac78f557eaef3845076edc",
+   "actual": "7b55c23f76d76da4b43b3a20618f5d927becbe8057ac78f557eaef3845076edc",
+   "status": "match"
+  },
+  {
+   "object": "code/replay_packet/verify_transition_packet.ps1",
+   "recorded": "8281bb577bba3947a0577860e7592bb966133f64953c7839c23001c81ad654fd",
+   "actual": "8281bb577bba3947a0577860e7592bb966133f64953c7839c23001c81ad654fd",
+   "status": "match"
+  },
+  {
+   "object": "code/tests/test_replay_packet.ps1",
+   "recorded": "47178b94b33d690d7bfbc1ae3141e90e1a63ed70c00091ac319bd7abe596284a",
+   "actual": "47178b94b33d690d7bfbc1ae3141e90e1a63ed70c00091ac319bd7abe596284a",
+   "status": "match"
+  },
+  {
+   "object": "code/integration_tests/test_transition_packet_integration.ps1",
+   "recorded": "a9f55e60791238ccb1319b825e1c68340ce7fdc2ab31bfb6b6fc6db603c80305",
+   "actual": "a9f55e60791238ccb1319b825e1c68340ce7fdc2ab31bfb6b6fc6db603c80305",
+   "status": "match"
+  },
+  {
+   "object": "computability_carrier_candidates.json",
+   "recorded": "8f951b3afd30a62ffe0a6e667b8a171ee513e821cb75bc3aaa0552eca0c39f29",
+   "actual": "4af4d2ba26a0ea47b0f184523a2d7238d4e91d317cb526968e5ebe9bcbb1d102",
+   "status": "MISMATCH"
+  },
+  {
+   "object": "code/tests/test_computability_carrier_candidates.ps1",
+   "recorded": "bb8f3ab228c887a0dcea97eecbfdb27231b72b252c8f06c52b6ca618a6b230e7",
+   "actual": "ee9547bee4d92530d08003bb461efc3e9be0eb8efc3a9eba59b5359d6976c4ed",
+   "status": "MISMATCH"
+  }
+ ],
+ "packet_replay": {
+  "status": "verified",
+  "terminal": "open",
+  "control_only_authorization": "open_due_to_inadequate_report",
+  "marked_countertraces": [
+   "runningMarked",
+   "haltedMarked"
+  ],
+  "control_only_counterexample": {
+   "first": "haltedBlank",
+   "report": "stay",
+   "second": "haltedMarked"
+  }
+ },
+ "carrier_candidates": {
+  "candidates": [
+   "AIT-DTM0",
+   "AIT-PACKET4",
+   "PO-022",
+   "PO-023"
+  ],
+  "scaffold_ceiling_check": "not_rerunnable_po022_po023_sources_not_recovered",
+  "unresolved_evidence": [
+   "coda_university/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.md",
+   "coda_university/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.md",
+   "lean4/coda_research/projection_obstruction/022_finite_presentation_calculus_for_computation/finite_presentation_calculus_for_computation.lean",
+   "lean4/coda_research/projection_obstruction/023_halting_as_a_non_faithful_quotient/halting_as_a_non_faithful_quotient.lean",
+   "lean4/genx/lakefile.lean"
+  ]
+ },
+ "axioms": {
+  "declarations": 58,
+  "deviations_from_recorded_ceilings": []
+ }
+}

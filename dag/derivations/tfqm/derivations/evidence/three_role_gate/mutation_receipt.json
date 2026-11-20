@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-13",
+  "mutants": [
+    {
+      "name": "scope check removed",
+      "killed": true
+    },
+    {
+      "name": "root check removed",
+      "killed": true
+    },
+    {
+      "name": "shared-principal check removed",
+      "killed": true
+    },
+    {
+      "name": "shared principal compares identifiers only",
+      "killed": true
+    },
+    {
+      "name": "pair list skips evaluator-authorizer",
+      "killed": true
+    },
+    {
+      "name": "self-authorization check removed",
+      "killed": true
+    },
+    {
+      "name": "evaluator-is-authorizer compares proposer",
+      "killed": true
+    },
+    {
+      "name": "separation enforced under weak policy",
+      "killed": true
+    },
+    {
+      "name": "self-attested verdict admits",
+      "killed": true
+    },
+    {
+      "name": "unknown fields ignored",
+      "killed": true
+    },
+    {
+      "name": "blank string accepted as identifier",
+      "killed": true
+    },
+    {
+      "name": "missing field reported as malformed",
+      "killed": true
+    },
+    {
+      "name": "missing observer component defaults",
+      "killed": true
+    },
+    {
+      "name": "role slot not checked",
+      "killed": true
+    },
+    {
+      "name": "verdict authority effect not checked",
+      "killed": true
+    },
+    {
+      "name": "rejection without reason accepted",
+      "killed": true
+    },
+    {
+      "name": "empty root set accepted",
+      "killed": true
+    },
+    {
+      "name": "policy read after claim id",
+      "killed": true
+    }
+  ],
+  "killed": 18,
+  "survived": 0,
+  "total": 18,
+  "R": "18/18"
+}

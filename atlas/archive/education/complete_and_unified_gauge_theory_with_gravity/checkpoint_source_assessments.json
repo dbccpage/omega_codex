@@ -1,0 +1,1450 @@
+{
+  "schema": "single-paper-source-assessment/v1",
+  "authority_effect": "None",
+  "assessed_at": "2026-11-14T05:27:10.886381+00:00",
+  "scope": "Only the supporting sources for this one paper; not the full checkout.",
+  "source_changed_by_checkpoint_repair": false,
+  "records": [
+    {
+      "path": "lean4/GaugeActionFoundationChecks.lean",
+      "sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Actual Mathlib Killing and invariant forms on an Abelian algebra, a bracket-spanning obstruction to invariant linear functionals, matrix commutator trace and a symmetric-derivative kinetic witness, exact lepton/quark vector-axial coefficients, and one derivative for a written trivial-bundle example. No full principal-bundle, differential-form, integration, quantum-field or Standard Model theorem is asserted.",
+      "boundaries": [
+        "Actual Mathlib Killing and invariant forms on an Abelian algebra, a bracket-spanning obstruction to invariant linear functionals, matrix commutator trace and a symmetric-derivative kinetic witness, exact lepton/quark vector-axial coefficients, and one derivative for a written trivial-bundle example. No full principal-bundle, differential-form, integration, quantum-field or Standard Model theorem is asserted.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 129,
+        "imports": [
+          "Mathlib.Algebra.Lie.TraceForm",
+          "Mathlib.Algebra.Lie.Matrix",
+          "Mathlib.LinearAlgebra.Matrix.Trace",
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
+          "Mathlib.Tactic.FinCases",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 12,
+        "elapsed_seconds": 73.782,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeActionInteractionChecks.lean",
+      "sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Exact local gluon and electroweak curvature-square component algebra, normalized charged products, conjugation and weighted index exchange, plus real derivatives, positivity and nonquadraticity of an explicit nonlinear density. Smooth bundles, the functional variation/integration bridge and physical interpretations remain written or open; no full field-theory formalization.",
+      "boundaries": [
+        "Exact local gluon and electroweak curvature-square component algebra, normalized charged products, conjugation and weighted index exchange, plus real derivatives, positivity and nonquadraticity of an explicit nonlinear density. Smooth bundles, the functional variation/integration bridge and physical interpretations remain written or open; no full field-theory formalization.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 190,
+        "imports": [
+          "Mathlib.Analysis.Calculus.Deriv.Pow",
+          "Mathlib.Analysis.Calculus.Deriv.Mul",
+          "Mathlib.Analysis.Calculus.Deriv.Add",
+          "Mathlib.Basic.Complex.Basic",
+          "Mathlib.Algebra.BigOperators.Field",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 16,
+        "elapsed_seconds": 64.719,
+        "warnings": 10
+      }
+    },
+    {
+      "path": "lean4/GaugeAuthorForcingCore.lean",
+      "sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Reviewed reconstruction of the author's displayed conditional kernels; no external library imported. This is not the unavailable original author file or a Lean 4.32.2 replay. No topology, bundle-to-field interpretation or physical completeness is proved.",
+      "boundaries": [
+        "Reviewed reconstruction of the author's displayed conditional kernels; no external library imported. This is not the unavailable original author file or a Lean 4.32.2 replay. No topology, bundle-to-field interpretation or physical completeness is proved.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 170,
+        "imports": [],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 10,
+        "elapsed_seconds": 4.109,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+      "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195.",
+      "boundaries": [
+        "Thirty-three declarations: normalized oscillatory expansion and exact printed-table arithmetic; an entropy bound for arbitrary nonnegative real probabilities and its existing entropy interface; area/count asymptotic mismatch; proposed Page-function arithmetic; tensor-count obstruction; reused product-state/partial-trace witnesses; erasure Kraus identities and noninjectivity; actual differentiable zeta rescaling, kernel-dependent scale shift and divergent unconstrained zero-mode integral; conditional vacuum equation of state. Physical states, operators, cosmology and evaporation dynamics remain supplied hypotheses or open constructions.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 293,
+        "imports": [
+          "Mathlib",
+          "EntropyDichotomy",
+          "NoSignalling"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 33,
+        "elapsed_seconds": 204.812,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeCalibrationAppendixChecks.lean",
+      "sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Actual positive-root printed alpha formula, its inverse fourth power and a strict decimal enclosure using Mathlib pi bounds; two supplied reference pulls exceed 3965; exact percentage/uncertainty and scale/anchor identities. Experimental inputs and physical identifications are not proved.",
+      "boundaries": [
+        "Actual positive-root printed alpha formula, its inverse fourth power and a strict decimal enclosure using Mathlib pi bounds; two supplied reference pulls exceed 3965; exact percentage/uncertainty and scale/anchor identities. Experimental inputs and physical identifications are not proved.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 98,
+        "imports": [
+          "Mathlib.Analysis.Real.Pi.Bounds",
+          "Mathlib.Analysis.SpecialFunctions.Sqrt",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 10,
+        "elapsed_seconds": 29.766,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeChargePhaseDescent.lean",
+      "sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Check representative dependence in the supplied charge definition and characterize exact descent.",
+      "boundaries": [
+        "Exact real-circle phase descent and its integer-charge repair; no physical, topological bundle, or full-manuscript certification.",
+        "Engineering score remains incomplete; compilation is not repository acceptance."
+      ],
+      "structure": {
+        "source_lines": 54,
+        "imports": [
+          "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 4,
+        "elapsed_seconds": 35.969,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeConnectionMetricChoices.lean",
+      "sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Global real-coordinate model of the trivial additive-R principal bundle: smooth free fibre-transitive action, projection and orbit derivatives, invariant connection complements, a fixed-metric counterexample, and smooth positive definite adapted bilinear metrics. The standard identification with a principal bundle is explained in prose; no general principal-bundle API, full affine-space classification, Hopf-specific connection theorem or physical selection is claimed.",
+      "boundaries": [
+        "Global real-coordinate model of the trivial additive-R principal bundle: smooth free fibre-transitive action, projection and orbit derivatives, invariant connection complements, a fixed-metric counterexample, and smooth positive definite adapted bilinear metrics. The standard identification with a principal bundle is explained in prose; no general principal-bundle API, full affine-space classification, Hopf-specific connection theorem or physical selection is claimed.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 260,
+        "imports": [
+          "Mathlib.Analysis.Calculus.ContDiff.Operations",
+          "Mathlib.Analysis.Calculus.FDeriv.Add",
+          "Mathlib.Analysis.Calculus.FDeriv.Prod",
+          "Mathlib.LinearAlgebra.Projection",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 32,
+        "elapsed_seconds": 33.437,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+      "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+      "boundaries": [
+        "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 259,
+        "imports": [
+          "Mathlib.Analysis.InnerProductSpace.PiL2",
+          "Mathlib.Analysis.Real.Pi.Bounds",
+          "Mathlib.Analysis.SpecialFunctions.Complex.Circle",
+          "Mathlib.LinearAlgebra.Projectivization.Basic",
+          "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.Topology.Order.Compact",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 27,
+        "elapsed_seconds": 65.672,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeDarkSectorObstructions.lean",
+      "sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Check concrete mathematical steps and obstructions in the manuscript horizon, dark-sector and cosmic-structure claims on pp.176-185.",
+      "boundaries": [
+        "Thirty declarations: continuous discrete invariants; conditional Raychaudhuri reduction; actual exponential/coasting derivatives; exact bias identity and interval average; actual distance-integral derivative and inverse-slope inference; deceleration sign and counterexample; inverse-square-root velocity limit and scaling; Cartesian divergence-of-curl second-derivative cancellation; supplied SI exponent arithmetic; all five rotation-table percentages; and the supplied trefoil ratio and rounding interval. Full bundle geometry, field equations, data provenance and physical/empirical identifications remain open.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 269,
+        "imports": [
+          "Mathlib.Analysis.Calculus.FDeriv.Symmetric",
+          "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+          "Mathlib.Analysis.Complex.ExponentialBounds",
+          "Mathlib.Topology.LocallyConstant.Basic",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 30,
+        "elapsed_seconds": 30.844,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeDeterminantInformationLoss.lean",
+      "sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Check exact determinant information loss and the central-overlap obstruction to a proposed commutator inference.",
+      "boundaries": [
+        "Exact SU(2) determinant non-injectivity and a central-matrix witness. This does not formalize the universal connection, Plucker geometry, or the complete Lie-algebra hypotheses of Theorem 17.",
+        "Engineering score remains incomplete; compilation is not repository acceptance."
+      ],
+      "structure": {
+        "source_lines": 55,
+        "imports": [
+          "Mathlib.LinearAlgebra.UnitaryGroup",
+          "Mathlib.Analysis.Complex.Basic",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 4,
+        "elapsed_seconds": 16.344,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeFiveSphereObstructions.lean",
+      "sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Twenty declarations checking exterior-algebra parity, conditional Leibniz/Stokes consequences, real skew-operator obstructions, transitive invariant subsets, actual zeta derivative and bounds, the printed coefficient mismatch, a concrete exact cellular complex and basis ratio, and supplied numerical comparison. Manifold Stokes, adjoint domains, SU(3) transitivity on S5, Hopf-exterior identification, physical observables and empirical values are not established by these proofs.",
+      "boundaries": [
+        "Twenty declarations checking exterior-algebra parity, conditional Leibniz/Stokes consequences, real skew-operator obstructions, transitive invariant subsets, actual zeta derivative and bounds, the printed coefficient mismatch, a concrete exact cellular complex and basis ratio, and supplied numerical comparison. Manifold Stokes, adjoint domains, SU(3) transitivity on S5, Hopf-exterior identification, physical observables and empirical values are not established by these proofs.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 249,
+        "imports": [
+          "Mathlib.LinearAlgebra.ExteriorPower.Basic",
+          "Mathlib.Analysis.InnerProductSpace.Basic",
+          "Mathlib.GroupTheory.GroupAction.Basic",
+          "Mathlib.NumberTheory.Harmonic.ZetaAsymp",
+          "Mathlib.NumberTheory.ZetaValues",
+          "Mathlib.Analysis.Real.Pi.Bounds",
+          "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.FinCases",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 20,
+        "elapsed_seconds": 99.797,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeFlavorPhaseObstructions.lean",
+      "sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Thirty kernel-checked declarations: contact normalization; actual alternating forms in dimension three; commuting-map weight constraints; real spectral diagonalizers and common phase removal for the entire displayed Hermitian matrix family, with actual complex exponential phases and vanishing mixing quartets; determinant consistency; exact supplied decimal and orbifold arithmetic; volume-scale homogeneity; and an actual SO(10) matrix that changes Mathlib standard J, with tangent directions at a fixed unit point. Smooth Hopf/contact identifications, operator domains, spectral regularization, physical currents, measured inputs and the full manuscript are not thereby formalized.",
+      "boundaries": [
+        "Thirty kernel-checked declarations: contact normalization; actual alternating forms in dimension three; commuting-map weight constraints; real spectral diagonalizers and common phase removal for the entire displayed Hermitian matrix family, with actual complex exponential phases and vanishing mixing quartets; determinant consistency; exact supplied decimal and orbifold arithmetic; volume-scale homogeneity; and an actual SO(10) matrix that changes Mathlib standard J, with tangent directions at a fixed unit point. Smooth Hopf/contact identifications, operator domains, spectral regularization, physical currents, measured inputs and the full manuscript are not thereby formalized.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 320,
+        "imports": [
+          "Mathlib.Analysis.Matrix.Spectrum",
+          "Mathlib.Analysis.Complex.Exponential",
+          "Mathlib.Analysis.Real.Pi.Bounds",
+          "Mathlib.LinearAlgebra.Alternating.Basic",
+          "Mathlib.LinearAlgebra.Dimension.Finrank",
+          "Mathlib.LinearAlgebra.SymplecticGroup",
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.Tactic.FinCases",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 30,
+        "elapsed_seconds": 29.859,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeFormalBayesChecks.lean",
+      "sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Exact abstraction countermodels, real affine-difference identity, constraint counts, sum-of-squares identity, actual Mathlib Gaussian density ratio, conditional Bayes-factor bounds and posterior arithmetic. The numerical inputs are supplied; no physical likelihood, covariance, completeness or theory probability is established.",
+      "boundaries": [
+        "Exact abstraction countermodels, real affine-difference identity, constraint counts, sum-of-squares identity, actual Mathlib Gaussian density ratio, conditional Bayes-factor bounds and posterior arithmetic. The numerical inputs are supplied; no physical likelihood, covariance, completeness or theory probability is established.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 192,
+        "imports": [
+          "GaugeAuthorForcingCore",
+          "Mathlib.Probability.Distributions.Gaussian.Real",
+          "Mathlib.Algebra.Order.Chebyshev",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Positivity",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.FieldSimp"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 22,
+        "elapsed_seconds": 40.64,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeFoundationChecks.lean",
+      "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+      "boundaries": [
+        "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 213,
+        "imports": [
+          "Mathlib.Topology.FiberBundle.Constructions",
+          "Mathlib.Analysis.Complex.Circle",
+          "Mathlib.Topology.Homotopy.Basic",
+          "Mathlib.Algebra.Lie.Matrix",
+          "Mathlib.Algebra.Lie.Subalgebra",
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.LinearAlgebra.Span.Basic",
+          "Mathlib.Analysis.Calculus.Deriv.Mul",
+          "Mathlib.Analysis.Calculus.Deriv.Add",
+          "Mathlib.Tactic.FinCases",
+          "Mathlib.Tactic.FunProp",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 20,
+        "elapsed_seconds": 14.281,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeGravityMeasurementObstructions.lean",
+      "sha256": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Twenty-eight kernel-checked declarations: conditional Planck/c-power identities; actual 16-entry determinants, traces and an invariant nonconstant vector for a specified involution; a bilinear sign identity; failure of real-part descent on actual Mathlib CP4 and RP4; the specified 1+1 Minkowski boost and future-causal positivity; a nonunitary imaginary-time factor; and two real-time unitary matrix evolutions whose equal mixture dephases and revives. Full bundle geometry, physical units, gauge equivalences, field-operator domains, general relativity, quantum measurement postulates and the complete manuscript are not thereby formalized.",
+      "boundaries": [
+        "Twenty-eight kernel-checked declarations: conditional Planck/c-power identities; actual 16-entry determinants, traces and an invariant nonconstant vector for a specified involution; a bilinear sign identity; failure of real-part descent on actual Mathlib CP4 and RP4; the specified 1+1 Minkowski boost and future-causal positivity; a nonunitary imaginary-time factor; and two real-time unitary matrix evolutions whose equal mixture dephases and revives. Full bundle geometry, physical units, gauge equivalences, field-operator domains, general relativity, quantum measurement postulates and the complete manuscript are not thereby formalized.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 248,
+        "imports": [
+          "Mathlib.LinearAlgebra.Projectivization.Basic",
+          "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+          "Mathlib.LinearAlgebra.Matrix.Trace",
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.Analysis.Complex.Exponential",
+          "Mathlib.Analysis.Complex.Circle",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 28,
+        "elapsed_seconds": 22.594,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeGroupGravityChecks.lean",
+      "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+      "boundaries": [
+        "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 99,
+        "imports": [
+          "Mathlib.GroupTheory.GroupAction.SubMulAction",
+          "Mathlib.LinearAlgebra.UnitaryGroup",
+          "Mathlib.Analysis.Complex.Basic",
+          "Mathlib.Algebra.Lie.Matrix",
+          "Mathlib.Algebra.Lie.Subalgebra",
+          "Mathlib.LinearAlgebra.Projection",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 8,
+        "elapsed_seconds": 11.468,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeIntroductionChecks.lean",
+      "sha256": "ecf9433383ccd304865fe68f21531caecb67c063a8aa9ffaf9c6f1c93c8c1fc0",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Pointwise linear-functional obstruction to horizontal Reeb identification; arbitrary-size exact two-coefficient fit with distinct abscissas, and a contrasting three-point obstruction. No global contact geometry or physical model-selection history is proved.",
+      "boundaries": [
+        "Pointwise linear-functional obstruction to horizontal Reeb identification; arbitrary-size exact two-coefficient fit with distinct abscissas, and a contrasting three-point obstruction. No global contact geometry or physical model-selection history is proved.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 66,
+        "imports": [
+          "Mathlib.LinearAlgebra.Projection",
+          "Mathlib.Basic.Real.Basic",
+          "Mathlib.Data.Fin.Basic",
+          "Mathlib.Tactic.NormNum"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 4,
+        "elapsed_seconds": 9.546,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeNeutrinoModeObstructions.lean",
+      "sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Sixteen kernel-checked declarations: actual Frechet Hessian of the squared Hilbert norm; a coefficient and common-prefactor obstruction using the actual real exponential; actual Fourier maps on the quotient circle and their derivatives; exact supplied mass splittings and a rounding-robust comparison with the supplied 2024 PDG interval; conditional S9 spectral arithmetic and component counts. Smooth field realizations, action domains, spin/statistics, geometric spectral derivations, physical observables and the empirical inputs are not proved here.",
+      "boundaries": [
+        "Sixteen kernel-checked declarations: actual Frechet Hessian of the squared Hilbert norm; a coefficient and common-prefactor obstruction using the actual real exponential; actual Fourier maps on the quotient circle and their derivatives; exact supplied mass splittings and a rounding-robust comparison with the supplied 2024 PDG interval; conditional S9 spectral arithmetic and component counts. Smooth field realizations, action domains, spin/statistics, geometric spectral derivations, physical observables and the empirical inputs are not proved here.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 140,
+        "imports": [
+          "Mathlib.Analysis.InnerProductSpace.Calculus",
+          "Mathlib.Analysis.Fourier.AddCircle",
+          "Mathlib.Analysis.SpecialFunctions.Exp",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Tactic.FieldSimp"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 16,
+        "elapsed_seconds": 22.672,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugePhaseInformationLoss.lean",
+      "sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Actual Mathlib complex unit-circle action and rank-one matrices: global-phase invariance, Hermitian property, normalized idempotence and trace, and invariance of finite normalized phase averages. No Hopf-bundle, partial-trace, continuous phase-integral or von Neumann entropy theorem is claimed.",
+      "boundaries": [
+        "Actual Mathlib complex unit-circle action and rank-one matrices: global-phase invariance, Hermitian property, normalized idempotence and trace, and invariance of finite normalized phase averages. No Hopf-bundle, partial-trace, continuous phase-integral or von Neumann entropy theorem is claimed.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 63,
+        "imports": [
+          "Mathlib.Analysis.Complex.Circle",
+          "Mathlib.LinearAlgebra.Matrix.Trace",
+          "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 5,
+        "elapsed_seconds": 46.437,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugePrequantizationChecks.lean",
+      "sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Twenty declarations on the full complex polynomial algebra in two variables verify Poisson identities, the prequantum commutator for all polynomial observables and sections, the curvature parameter equivalence, the supplied covariant-derivative formula, and coordinate polarization identities. Five separate exact complex-matrix declarations verify a normalized-state counterexample to nonzero commutator implying nonzero expectation. No manifold-bundle API, general Hilbert-domain/self-adjointness theorem, general uncertainty theorem, or physical derivation is claimed.",
+      "boundaries": [
+        "Twenty declarations on the full complex polynomial algebra in two variables verify Poisson identities, the prequantum commutator for all polynomial observables and sections, the curvature parameter equivalence, the supplied covariant-derivative formula, and coordinate polarization identities. Five separate exact complex-matrix declarations verify a normalized-state counterexample to nonzero commutator implying nonzero expectation. No manifold-bundle API, general Hilbert-domain/self-adjointness theorem, general uncertainty theorem, or physical derivation is claimed.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 220,
+        "imports": [
+          "Mathlib.Algebra.MvPolynomial.PDeriv",
+          "Mathlib.Basic.Complex.Basic",
+          "Mathlib.LinearAlgebra.Matrix.Hermitian",
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 25,
+        "elapsed_seconds": 41.094,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeRegularizationAnomalyObstructions.lean",
+      "sha256": "891b3646072cb0ff94717c7415e24a50c423f4bc0daf6261293957411a94c7a1",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Check concrete steps and obstructions in the manuscript torsion source, regularization, anomaly and quantization claims on pp.196-205.",
+      "boundaries": [
+        "Forty-one declarations: reused smooth Cartesian div-curl source obstruction; actual logarithmic derivatives and conditional cylindrical/spherical radial Laplacians; speed and source normalization; mass/core-radius algebra; non-summability of the supplied sphere Green-trace sequence and the separate zeta-two sum; exact numerical offsets; actual sphere flux/energy integrals; polynomial ODE blowup witnesses; Hermitian, cubic-anomaly and polynomial Chern-class counterexamples; complex eta/action exponentials; actual incompatible probability marginals; expectation normalization and a denominator obstruction. Full geometric operators, bundle/cohomology identifications, chiral reductions, physical dynamics and infinite-dimensional quantization remain written imports or open constructions.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 321,
+        "imports": [
+          "Mathlib",
+          "GaugeDarkSectorObstructions"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 41,
+        "elapsed_seconds": 211.719,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeRenormalizationPredictionObstructions.lean",
+      "sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Check concrete steps and obstructions in the manuscript renormalization, normalization and prediction claims on pp.206-215.",
+      "boundaries": [
+        "Twenty-three kernel-checked declarations: actual second derivatives of reused circle Fourier modes, their positive gap and unbounded eigenvalues; finite-difference and scale-coordinate beta obstructions; scalar trace normalization; an actual complex Hopf vertical normalization witness; exact Planck-time ratio; an operator/kernel counterexample; a conditional Hermitian quantum-tensor negative quadratic witness; fifteen exact table rounding bounds; reused neutrino-splitting comparisons; electron uncertainty and rounding bounds; supplied muon comparisons. Physical identifications, source measurements, full geometric constructions, renormalization, scattering and experimental response remain supplied or open.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 220,
+        "imports": [
+          "GaugeNeutrinoModeObstructions",
+          "Mathlib.LinearAlgebra.Matrix.Trace",
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.Analysis.Complex.Basic",
+          "Mathlib.Tactic.FinCases"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 23,
+        "elapsed_seconds": 73.719,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeRightActionEquivariance.lean",
+      "sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Exact real-matrix inverse and adjoint identities. The bridge identifying derivatives of principal-action curves with matrix products remains written, not formalized in this module.",
+      "boundaries": [
+        "Exact real-matrix inverse and adjoint identities. The bridge identifying derivatives of principal-action curves with matrix products remains written, not formalized in this module.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 48,
+        "imports": [
+          "Mathlib.LinearAlgebra.Matrix.Notation",
+          "Mathlib.Data.Matrix.Mul",
+          "Mathlib.Basic.Real.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.FinCases"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 3,
+        "elapsed_seconds": 28.531,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeSpectralDeterminantObstruction.lean",
+      "sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Two actual Mathlib positive real matrices have equal determinants but unequal traces and eigenvalue-one behavior; their full shifted determinants differ. This finite witness refutes a general reconstruction inference, not the manuscript-specific differential operator or a zeta-determinant theorem.",
+      "boundaries": [
+        "Two actual Mathlib positive real matrices have equal determinants but unequal traces and eigenvalue-one behavior; their full shifted determinants differ. This finite witness refutes a general reconstruction inference, not the manuscript-specific differential operator or a zeta-determinant theorem.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 59,
+        "imports": [
+          "Mathlib.LinearAlgebra.Matrix.PosDef",
+          "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+          "Mathlib.LinearAlgebra.Matrix.Trace",
+          "Mathlib.Algebra.Order.Star.Real",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.FinCases",
+          "Mathlib.Tactic.Linarith"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 5,
+        "elapsed_seconds": 20.453,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeSpectralFoundationChecks.lean",
+      "sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Actual Mathlib representations and intertwining maps with explicit kernel-action hypotheses; a central matrix identity; arithmetic consequences of supplied curl/Dirac formulas; linear-map eigenvalue squaring; negative real mass-square exclusion; and the density and variance of the actual Mathlib Gaussian measure. Analytic spectra, geometric spin modules, path integrals and physical mass maps are not formalized.",
+      "boundaries": [
+        "Actual Mathlib representations and intertwining maps with explicit kernel-action hypotheses; a central matrix identity; arithmetic consequences of supplied curl/Dirac formulas; linear-map eigenvalue squaring; negative real mass-square exclusion; and the density and variance of the actual Mathlib Gaussian measure. Analytic spectra, geometric spin modules, path integrals and physical mass maps are not formalized.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 104,
+        "imports": [
+          "Mathlib.RepresentationTheory.Intertwining",
+          "Mathlib.Probability.Distributions.Gaussian.Real",
+          "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+          "Mathlib.Tactic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 10,
+        "elapsed_seconds": 38.547,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeSpectralReductionObstructions.lean",
+      "sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Exact pointwise quadratic-form signature obstruction, positive-eigenvector sign obstruction, counterexample to the printed eigenlevel inequality implication, all-positive-level threshold failure, and inverse-square-root exponent algebra. No manifold submersion, KAM, spectral branching, zeta asymptotic, knot theorem or physical mass map is formalized.",
+      "boundaries": [
+        "Exact pointwise quadratic-form signature obstruction, positive-eigenvector sign obstruction, counterexample to the printed eigenlevel inequality implication, all-positive-level threshold failure, and inverse-square-root exponent algebra. No manifold submersion, KAM, spectral branching, zeta asymptotic, knot theorem or physical mass map is formalized.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 85,
+        "imports": [
+          "Mathlib.LinearAlgebra.QuadraticForm.Basic",
+          "Mathlib.Basic.Real.Basic",
+          "Mathlib.Data.Fin.VecNotation",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 8,
+        "elapsed_seconds": 27.906,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeTorsionQuadraticObstruction.lean",
+      "sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Actual real 3x3 matrix representation: positive quadratic norm-plus-trace-squared, orthogonal conjugation invariance, homogeneity, parallelogram law and nonproportionality. Tensor/Hodge interpretation, global integration and connection realization remain written bridges; no full geometric or Einstein formalization.",
+      "boundaries": [
+        "Actual real 3x3 matrix representation: positive quadratic norm-plus-trace-squared, orthogonal conjugation invariance, homogeneity, parallelogram law and nonproportionality. Tensor/Hodge interpretation, global integration and connection realization remain written bridges; no full geometric or Einstein formalization.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 95,
+        "imports": [
+          "Mathlib.LinearAlgebra.Matrix.PosDef",
+          "Mathlib.Algebra.Order.Star.Real",
+          "Mathlib.Basic.Real.Basic",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 8,
+        "elapsed_seconds": 31.953,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeTorsorOriginObstruction.lean",
+      "sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Exact additive torsor argument. A chosen identity and a translation-invariant origin are distinguished. No classification of Hopf connections or proof of their affine model is included.",
+      "boundaries": [
+        "Exact additive torsor argument. A chosen identity and a translation-invariant origin are distinguished. No classification of Hopf connections or proof of their affine model is included.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 47,
+        "imports": [
+          "Mathlib.Algebra.Torsor.Basic"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 4,
+        "elapsed_seconds": 14.281,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "lean4/GaugeTorusSpectralChecks.lean",
+      "sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Kernel checks of the positive-branch Dirichlet series and its analytic derivative, plus the actual cutoff family printed in (89): continuation by finite subtraction, derivative, recurrence and exact determinant ratios at n=2,3. Also checks finite-circle invariance versus weight, quadratic scaling, evolution versus heat, a unit-modulus framing phase versus positive dressing, group translation invariance, the trefoil quadratic other-root count, and an exact muon rounding-interval inequality. Geometric operator identification, integral/physical bridges, full torsion theory and empirical numerical inputs remain written imports or open; no combined theory-error significance is asserted.",
+      "boundaries": [
+        "Kernel checks of the positive-branch Dirichlet series and its analytic derivative, plus the actual cutoff family printed in (89): continuation by finite subtraction, derivative, recurrence and exact determinant ratios at n=2,3. Also checks finite-circle invariance versus weight, quadratic scaling, evolution versus heat, a unit-modulus framing phase versus positive dressing, group translation invariance, the trefoil quadratic other-root count, and an exact muon rounding-interval inequality. Geometric operator identification, integral/physical bridges, full torsion theory and empirical numerical inputs remain written imports or open; no combined theory-error significance is asserted.",
+        "Full engineering assessment and manuscript formalization remain incomplete."
+      ],
+      "structure": {
+        "source_lines": 302,
+        "imports": [
+          "Mathlib.NumberTheory.Harmonic.ZetaAsymp",
+          "Mathlib.Analysis.Real.Pi.Bounds",
+          "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+          "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+          "Mathlib.Analysis.Complex.Circle",
+          "Mathlib.LinearAlgebra.QuadraticForm.Basic",
+          "Mathlib.Tactic.FieldSimp",
+          "Mathlib.Tactic.NormNum",
+          "Mathlib.Tactic.Linarith",
+          "Mathlib.Tactic.Ring",
+          "Mathlib.Tactic.LinearCombination"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "C"
+      },
+      "basis": {
+        "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+        "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+        "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+        "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+        "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+      },
+      "validation": {
+        "receipt": "checkpoint_lean_validation.json",
+        "printed_axiom_reports": 21,
+        "elapsed_seconds": 200.672,
+        "warnings": 0
+      }
+    },
+    {
+      "path": "code/rust/src/wdp/wdp_rust_routes.rs",
+      "sha256": "35c702b6f6c7b60151c6f8529c13af882de46369c5d96c4f8b7476e8aef7f4b2",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Validate typed claim graphs with default or explicit aggregate bounds using one structural implementation.",
+      "boundaries": [
+        "Graph structure and declared binding shapes only; no file-content or semantic certification.",
+        "Caller selects finite aggregate budgets; parsing, memory allocation and operating-system resources need their own bounds.",
+        "The adapter separately bounds input bytes. Engineering acceptance remains incomplete.",
+        "Current spectral-foundation mapping replay: 4823 nodes and 5531 edges in the condensed view; all 1489 decomposition records and 4033 external relationships checked against the raw view. All 321 provisional pp.86-95 assessments are mapped to 592 substantive fragments, with 49 layout fragments separately classified. Initial coverage now includes all 247 pages; all earlier claim ledgers remain preserved. Explicit named references, asserted source inferences, figure arrows and non-inferential source continuity remain distinct. Both reference components, fifteen internal edges and nine membership links remain preserved. Structural custody is not scientific or engineering certification."
+      ],
+      "structure": {
+        "source_lines": 598,
+        "imports": [
+          "engine_types::authority::AuthorityEffect",
+          "serde::{Deserialize, Serialize}",
+          "sha2::{Digest, Sha256}",
+          "std::collections::{BTreeMap, BTreeSet, VecDeque}"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "D"
+      },
+      "basis": {
+        "G1": "Explicit research helper contract and exact-source replay receipt; graph structure is not mathematical validity, and formula evaluation is not physical derivation.",
+        "G2": "Graph counting uses checked metadata accumulation and the unchanged structural validator; numerical adapter uses exact rational interval owners with outward rounding. Original default graph limits remain unchanged.",
+        "G3": "Graph CLI uses bounded input and Result refusals. Numerical example accepts no runtime parameters and still uses assertions/expect for fixed-source invariants; it is not an arbitrary-input service.",
+        "G4": "Targeted boundary tests and actual paper replays passed; malformed graph controls reject duplicate identity, missing endpoint and cycle. Numeric tests cover rounding and selected owner identities. No exhaustive mutation, all-package or production-service qualification is claimed.",
+        "G5": "Locally bounded research code reuses existing owners; the DAG walk is iterative with ordered maps and the numeric row set is fixed. Full allocator bounds, performance benchmarks and automated cognitive-complexity measurements are absent."
+      },
+      "validation": {
+        "receipt": "checkpoint_rust_validation.json",
+        "scope": "Nine limit tests, one bounded-read test, three interval tests; actual graph acceptance/refusal and 39-row replay as applicable."
+      }
+    },
+    {
+      "path": "code/rust/src/wdp/examples/validate_claim_dag.rs",
+      "sha256": "af81aa50b4ada54faa5ff1913dc181706e91e3890837cb139704d291aa11b63c",
+      "level": "L2",
+      "score_token": "L2D",
+      "scope": "Replay the manuscript claim graph using the owning Rust validator and exercise three mutation refusals.",
+      "boundaries": [
+        "Structure of the supplied graph and three refusal controls only. Open-obligation counts refer to typed graph records, not the outstanding review work; zero is not a completeness claim. The owning validator checks declared hash shape but does not read PDF bytes.",
+        "Requires at least one node and one edge for the mutation controls; this is a review-fixture CLI, not a general empty-graph validator.",
+        "No independent validator implementation is introduced. Engineering acceptance remains incomplete.",
+        "Input bytes are capped at 64 MiB; graph aggregate limits are 32768 rows and 16 MiB metadata. Refusal-control mutations must also fit these bounds. No total-heap bound is claimed.",
+        "Current spectral-foundation mapping replay: 4823 nodes and 5531 edges in the condensed view; all 1489 decomposition records and 4033 external relationships checked against the raw view. All 321 provisional pp.86-95 assessments are mapped to 592 substantive fragments, with 49 layout fragments separately classified. Initial coverage now includes all 247 pages; all earlier claim ledgers remain preserved. Explicit named references, asserted source inferences, figure arrows and non-inferential source continuity remain distinct. Both reference components, fifteen internal edges and nine membership links remain preserved. Structural custody is not scientific or engineering certification."
+      ],
+      "structure": {
+        "source_lines": 127,
+        "imports": [
+          "sha2::{Digest, Sha256}",
+          "std::{\n    error::Error,\n    fs::File,\n    io::{self, Read},\n}",
+          "tfqm_wdp::wdp_rust_routes::{\n    validate_dag_with_limits, DagError, DagRecord, DagValidationLimits, MAX_DAG_METADATA_BYTES,\n}"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "C",
+        "G4": "D",
+        "G5": "D"
+      },
+      "basis": {
+        "G1": "Explicit research helper contract and exact-source replay receipt; graph structure is not mathematical validity, and formula evaluation is not physical derivation.",
+        "G2": "Graph counting uses checked metadata accumulation and the unchanged structural validator; numerical adapter uses exact rational interval owners with outward rounding. Original default graph limits remain unchanged.",
+        "G3": "Graph CLI uses bounded input and Result refusals. Numerical example accepts no runtime parameters and still uses assertions/expect for fixed-source invariants; it is not an arbitrary-input service.",
+        "G4": "Targeted boundary tests and actual paper replays passed; malformed graph controls reject duplicate identity, missing endpoint and cycle. Numeric tests cover rounding and selected owner identities. No exhaustive mutation, all-package or production-service qualification is claimed.",
+        "G5": "Locally bounded research code reuses existing owners; the DAG walk is iterative with ordered maps and the numeric row set is fixed. Full allocator bounds, performance benchmarks and automated cognitive-complexity measurements are absent."
+      },
+      "validation": {
+        "receipt": "checkpoint_rust_validation.json",
+        "scope": "Nine limit tests, one bounded-read test, three interval tests; actual graph acceptance/refusal and 39-row replay as applicable."
+      }
+    },
+    {
+      "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+      "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495",
+      "level": "L3",
+      "score_token": "L3D",
+      "scope": "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+      "boundaries": [
+        "Bounded exact-rational real-expression replay; printed formulas and measurement inputs supplied. Cached dependency binaries are trusted imports; a fresh dependency source build is pending. Not whole-manuscript or repository acceptance.",
+        "Full engineering assessment remains incomplete."
+      ],
+      "structure": {
+        "source_lines": 255,
+        "imports": [
+          "engine_kernel::{elementary as e, interval::Interval}",
+          "engine_quantum_physics::quantum_import_finite_maps::{zeta3_big_interval, zeta5_big_interval}",
+          "num_bigint::BigInt",
+          "num_rational::BigRational as Q",
+          "num_traits::{One, Signed, Zero}",
+          "serde_json::{json, Value}",
+          "std::ops::{Add, Div, Mul, Neg, Sub}"
+        ],
+        "max_declared_heartbeat_setting": [],
+        "measured_heartbeats": null,
+        "imperative_complexity_score": null
+      },
+      "gates": {
+        "G1": "C",
+        "G2": "C",
+        "G3": "D",
+        "G4": "D",
+        "G5": "D"
+      },
+      "basis": {
+        "G1": "Explicit research helper contract and exact-source replay receipt; graph structure is not mathematical validity, and formula evaluation is not physical derivation.",
+        "G2": "Graph counting uses checked metadata accumulation and the unchanged structural validator; numerical adapter uses exact rational interval owners with outward rounding. Original default graph limits remain unchanged.",
+        "G3": "Graph CLI uses bounded input and Result refusals. Numerical example accepts no runtime parameters and still uses assertions/expect for fixed-source invariants; it is not an arbitrary-input service.",
+        "G4": "Targeted boundary tests and actual paper replays passed; malformed graph controls reject duplicate identity, missing endpoint and cycle. Numeric tests cover rounding and selected owner identities. No exhaustive mutation, all-package or production-service qualification is claimed.",
+        "G5": "Locally bounded research code reuses existing owners; the DAG walk is iterative with ordered maps and the numeric row set is fixed. Full allocator bounds, performance benchmarks and automated cognitive-complexity measurements are absent."
+      },
+      "validation": {
+        "receipt": "checkpoint_rust_validation.json",
+        "scope": "Nine limit tests, one bounded-read test, three interval tests; actual graph acceptance/refusal and 39-row replay as applicable."
+      }
+    }
+  ],
+  "limits": [
+    "Levels describe bounded utility/research scope; no L4 production qualification is asserted.",
+    "These are engineering assessments of helper sources, not ratings of the paper or author.",
+    "A completed assessment means each gate was assessed; it does not mean the scientific review is complete."
+  ]
+}

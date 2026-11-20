@@ -1,0 +1,757 @@
+{
+  "schema_version": "genesis_to_higher.v1",
+  "authority_effect": "None",
+  "stages": [
+    "GENESIS_TO_HIGHER"
+  ],
+  "segment_note": "Genesis to higher categories added 2026-10-22. One stage, GENESIS_TO_HIGHER, records open steps and named imports from the Genesis admission gate PGW-GO-ADMISSION-GATE toward a finite semi-simplicial or globular shadow, truncation, horn fillers, a finite identity-type model without univalence, three infinite imports, and a priced-import language. GAP_NO_DERIVATION marks a link that no source derives. GTH-LANG-LIMITS is PROVED_PROSE for the Goedel-Rosser and Tarski limit under hypotheses (i), (ii) and (iii), which do not mention the unfinished language; its route is RECORD_PARENT, reading order only. Nothing in the stage is PROVED_LEAN.",
+  "citations": {
+    "hott2013": {
+      "ref": "external:book:The-Univalent-Foundations-Program-2013-Homotopy-Type-Theory",
+      "text": "The Univalent Foundations Program, Homotopy Type Theory: Univalent Foundations of Mathematics, Institute for Advanced Study, 2013."
+    },
+    "joyal2002": {
+      "ref": "external:doi:10.1016/S0022-4049(02)00135-4",
+      "text": "A. Joyal, Quasi-categories and Kan complexes, Journal of Pure and Applied Algebra 175 (2002) 207-222, doi:10.1016/S0022-4049(02)00135-4."
+    },
+    "lurie2009": {
+      "ref": "external:arXiv:math/0608040",
+      "text": "J. Lurie, Higher Topos Theory, arXiv:math/0608040 (v4, 2008-07-31); Annals of Mathematics Studies 170, Princeton University Press, 2009."
+    },
+    "boardmanvogt1973": {
+      "ref": "external:book:Boardman-Vogt-1973-Lecture-Notes-in-Mathematics-347",
+      "text": "J. M. Boardman and R. M. Vogt, Homotopy Invariant Algebraic Structures on Topological Spaces, Lecture Notes in Mathematics 347, Springer, 1973."
+    },
+    "goedel1931": {
+      "ref": "external:doi:10.1007/BF01700692",
+      "text": "K. Goedel, Ueber formal unentscheidbare Saetze der Principia Mathematica und verwandter Systeme I, Monatshefte fuer Mathematik und Physik 38 (1931) 173-198, doi:10.1007/BF01700692."
+    },
+    "rosser1936": {
+      "ref": "external:doi:10.2307/2269028",
+      "text": "B. Rosser, Extensions of some theorems of Goedel and Church, Journal of Symbolic Logic 1 (1936) 87-91, doi:10.2307/2269028."
+    },
+    "tarski1935": {
+      "ref": "external:book:Tarski-1935-Wahrheitsbegriff-Studia-Philosophica-1",
+      "text": "A. Tarski, Der Wahrheitsbegriff in den formalisierten Sprachen, Studia Philosophica 1 (1935) 261-405. No DOI was confirmed for this printing."
+    }
+  },
+  "nodes": [
+    {
+      "id": "GTH-SHADOW",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. One triangle and one reach map are recorded. No finite semi-simplicial or globular set is defined from PGW-GO-ADMISSION-GATE.",
+      "statement": "No construction turns PGW-GO-ADMISSION-GATE into a finite semi-simplicial set or a finite globular set. That gate keeps a two-valued admission record with a reached result: reaching leaves not-admitted, and admission is not one of the four kinds of change. A finite semi-simplicial set of dimension at most N is finite sets X_0, ..., X_N and face maps d_i from X_n to X_{n-1} such that d_i composed with d_j equals d_{j-1} composed with d_i whenever i < j. It carries no degeneracy maps. A finite globular set is finite sets with source and target maps s, t from X_{n+1} to X_n such that s composed with s equals s composed with t, and t composed with t equals t composed with s. Neither family is defined from the admission record.",
+      "source": [
+        "dag/derivations/independent/gth_shadow.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2400_gth_shadow.md",
+        "dag/derivations/34_genesis_to_higher/checks/gth-shadow.py",
+        "lean4/GenesisToHigherShadow.lean",
+        "dag/derivations/evidence/lean_receipts/campaign_gth-shadow_lean_replay.json"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "No construction turns the admission gate into a finite semi-simplicial set or a finite globular set. The two-valued record's four kinds of change, degeneracy maps, and every complex other than this triangle and this pair of edges stay open. The node lean list stays empty because this stage rejects a Lean citation.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2400"
+      ],
+      "see_also": [
+        "PG-GEN-REGIME-EVENTS",
+        "PGW-ADMISSION-BEFORE-DISTINCTION"
+      ]
+    },
+    {
+      "id": "GTH-TRUNC",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. Path components, a finite fundamental groupoid and a finite n-type presentation are undefined until a shadow exists.",
+      "statement": "Let a finite shadow be a finite semi-simplicial set or a finite globular set as in GTH-SHADOW. Its set of path components, pi_0, is the quotient of the 0-cells by the equivalence relation generated by finite 1-zigzags. Its finite fundamental groupoid has the 0-cells as objects and, as morphisms, equivalence classes of finite 1-paths, the equivalence being the one generated by the 2-cells when 2-cells are part of the shadow. A finite n-type presentation keeps cells and face data through dimension n and stops there. None of these quotients or presentations is constructed, because no shadow is constructed from the admission gate.",
+      "source": [
+        "dag/derivations/independent/gth_trunc.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2401_gth_trunc.md"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "pi_0, the finite fundamental groupoid and a finite n-type presentation stay undefined while GTH-SHADOW has no construction.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2401"
+      ],
+      "see_also": [
+        "GTH-SHADOW"
+      ]
+    },
+    {
+      "id": "GTH-HORNS",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. No horn filler and no counterexample is derived, because no shadow is constructed. The inner-horn notion is the one in the Joyal citation.",
+      "statement": "The horn Lambda^k[n] is the union of all faces of the standard n-simplex except the face opposite vertex k. The horn is inner when 0 < k < n and outer when k = 0 or k = n. A Kan condition asks for a filler of every horn. A quasicategory asks for a filler of every inner horn, in the sense of Joyal, Journal of Pure and Applied Algebra 175 (2002) 207-222. Which of these fillers a finite object derived from Genesis admission would have is open. No filler is exhibited and no counterexample is exhibited, because no such finite object is constructed.",
+      "source": [
+        "dag/derivations/independent/gth_horns.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2402_gth_horns.md",
+        "external:doi:10.1016/S0022-4049(02)00135-4"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Which horns would have fillers is open. There is no object of which a filler or a missing filler could be shown.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2402"
+      ],
+      "see_also": [
+        "GTH-TRUNC"
+      ]
+    },
+    {
+      "id": "GTH-HOTT-MODEL",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. No deep embedding and no finite identity-type model is constructed. Univalence is not part of the fragment.",
+      "statement": "No deep embedding of a dependent type theory, and no finite model of such a theory, is constructed. The fragment in view has identity types and does not include univalence. Lean's impredicative proof-irrelevant Prop is a different theory; this node does not add univalence to that theory and does not interpret it. An intended interpretation would send contexts to finite sets or to finite semi-simplicial data and would send identity types to a stated path relation. No such interpretation is defined, and no soundness statement is derived.",
+      "source": [
+        "dag/derivations/independent/gth_hott_model.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2403_gth_hott_model.md",
+        "external:book:The-Univalent-Foundations-Program-2013-Homotopy-Type-Theory"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "No deep embedding, no finite model and no soundness statement. The fragment excludes univalence. Lean Prop is a different theory.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2403"
+      ],
+      "see_also": [
+        "GTH-HORNS"
+      ]
+    },
+    {
+      "id": "GTH-IMPORT-UNIVALENT-UNIVERSE",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "IMPORTED_ASSUMPTION",
+      "source_status": "Imported assumption. The cited book is the name of the assumption. This repository does not derive a univalent universe, and a finite model would be only an approximation.",
+      "statement": "Assumed, and not derived from Genesis admission or from any finite model: a univalent universe in the sense of the Homotopy Type Theory book (The Univalent Foundations Program, Institute for Advanced Study, 2013), a type U together with a map from the identity type Id_U(A, B) to the type of equivalences between A and B that is itself an equivalence. Such a universe is not a finite set and is not a finite semi-simplicial set of bounded dimension. A finite model of a fragment with identity types, were one later defined, would be only an approximation of this assumption: the assumption is an infinite object, and the finite model would not contain it.",
+      "source": [
+        "dag/derivations/independent/gth_import_univalent_universe.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2404_gth_import_univalent_universe.md",
+        "external:book:The-Univalent-Foundations-Program-2013-Homotopy-Type-Theory"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [
+        "univalent universe (assumption; not finite; finite model is only an approximation)"
+      ],
+      "bottleneck": "The assumption is a univalent universe. It is not finite, it is not derived, and any finite identity-type model is only an approximation of it.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2404",
+        "external-import"
+      ],
+      "see_also": [
+        "GTH-HOTT-MODEL"
+      ]
+    },
+    {
+      "id": "GTH-IMPORT-INFTY-GROUPOID",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "IMPORTED_ASSUMPTION",
+      "source_status": "Imported assumption. The cited book is the name of the assumption. An infinity-groupoid is not finite and is not derived here. A finite truncation is only an approximation.",
+      "statement": "Assumed, and not derived: an infinity-groupoid in the sense of a Kan complex, a simplicial set in which every horn has a filler, as used for infinity-groupoids in Lurie, Higher Topos Theory, arXiv:math/0608040. An infinity-groupoid has cells in every finite dimension. It is not a finite semi-simplicial set of bounded dimension. A finite n-type presentation is only an approximation of this assumption: it stops at a fixed dimension and does not supply fillers in all higher dimensions.",
+      "source": [
+        "dag/derivations/independent/gth_import_infty_groupoid.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2405_gth_import_infty_groupoid.md",
+        "external:arXiv:math/0608040"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [
+        "infinity-groupoid as a Kan complex (assumption; not finite; finite truncation is only an approximation)"
+      ],
+      "bottleneck": "The assumption is an infinity-groupoid (Kan complex, fillers for every horn). It is not finite, it is not derived, and a finite n-type is only an approximation.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2405",
+        "external-import"
+      ],
+      "see_also": [
+        "GTH-HOTT-MODEL"
+      ]
+    },
+    {
+      "id": "GTH-IMPORT-INFTY-1-CATEGORY",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "IMPORTED_ASSUMPTION",
+      "source_status": "Imported assumption. The cited papers are the name of the assumption. An (infinity,1)-category is not finite and is not derived here. A finite inner-horn condition would be only an approximation.",
+      "statement": "Assumed, and not derived: an (infinity,1)-category in the sense of a quasicategory, a simplicial set in which every inner horn has a filler. Joyal, Journal of Pure and Applied Algebra 175 (2002) 207-222, isolates that inner-horn condition and its relation to Kan complexes. Boardman and Vogt, Lecture Notes in Mathematics 347 (1973), introduced the weak Kan complexes of which this is the later name. Lurie, Higher Topos Theory, arXiv:math/0608040, develops the theory. An (infinity,1)-category is not a finite semi-simplicial set. A finite inner-horn condition on a finite complex, were one stated, would be only an approximation of this assumption.",
+      "source": [
+        "dag/derivations/independent/gth_import_infty_1_category.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2406_gth_import_infty_1_category.md",
+        "external:doi:10.1016/S0022-4049(02)00135-4",
+        "external:arXiv:math/0608040",
+        "external:book:Boardman-Vogt-1973-Lecture-Notes-in-Mathematics-347"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [
+        "(infinity,1)-category as a quasicategory (assumption; not finite; finite inner-horn data would be only an approximation)"
+      ],
+      "bottleneck": "The assumption is an (infinity,1)-category (inner horn fillers). It is not finite, it is not derived, and a finite inner-horn condition is only an approximation.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2406",
+        "external-import"
+      ],
+      "see_also": [
+        "GTH-HOTT-MODEL"
+      ]
+    },
+    {
+      "id": "GTH-LANG-CORE",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. One integer regime carrier is recorded in GenesisToHigherLangCore. The priced admission language still has no syntax. The node lean list stays empty.",
+      "statement": "The priced admission language is not defined. The reading intended for its primitives, which this node does not derive, is: a two-valued admission record kept with a reached result (PGW-GO-ADMISSION-GATE); a regime as a tuple of admitted data, forms, instances, rules and requirements, with state change only through an admission event or impose, and with supply external (PG-GEN-REGIME-EVENTS); and the two boxed laws that S(n+1) may contain only structure forced by an unresolved obstruction at S(n), and that a realization has no authority to extend S(n) (PGW-SN-TWO-BOXED-LAWS). No syntax, no typing judgement and no deep embedding is given. Alphabet declarations of the MSS-N grammar are not a primitive derived from those three nodes.",
+      "source": [
+        "dag/derivations/independent/gth_lang_core.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2407_gth_lang_core.md",
+        "lean4/GenesisToHigherLangCore.lean",
+        "dag/derivations/34_genesis_to_higher/checks/gth-lang-core.py",
+        "dag/derivations/evidence/lean_receipts/campaign_gth-lang-core_lean_replay.json"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "No syntax, typing judgement or deep embedding of a priced admission language is defined. The two boxed laws, the MSS-N alphabet, and every regime other than this one carrier stay open. The node lean list stays empty because this stage rejects a Lean citation.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2407"
+      ],
+      "see_also": [
+        "PGW-MSSN-SYNTAX-NOT-DECODING"
+      ]
+    },
+    {
+      "id": "GTH-LANG-REFLECT",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. No quotation layer and no soundness statement for a represented fragment.",
+      "statement": "No quotation layer for the priced admission language is defined, because that language is not defined. Reflection here means a later layer that can name codes of sentences of the core and state a soundness sentence for a represented fragment. No such layer is constructed, and no soundness statement is derived.",
+      "source": [
+        "dag/derivations/independent/gth_lang_reflect.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2408_gth_lang_reflect.md"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "No codes of sentences and no soundness statement, because the core language is not defined.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2408"
+      ],
+      "see_also": [
+        "GTH-LANG-CORE"
+      ]
+    },
+    {
+      "id": "GTH-LANG-INTERPRET",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. Martin-Lof type theory with identity types, finite simplicial or globular structure, and hereditarily finite sets are targets, not theorems.",
+      "statement": "The following three items are targets, not theorems. (a) A stated fragment of Martin-Lof type theory with identity types. (b) Finite semi-simplicial or globular structure, once a shadow exists, together with whatever horn fillers are recorded. (c) Hereditarily finite sets. No interpretation function into any of these targets is defined. Faithfulness, soundness and conservativity of any such function are open.",
+      "source": [
+        "dag/derivations/independent/gth_lang_interpret.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2409_gth_lang_interpret.md",
+        "external:book:The-Univalent-Foundations-Program-2013-Homotopy-Type-Theory"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Martin-Lof type theory with identity types, finite simplicial or globular structure, and hereditarily finite sets are named as targets. They are not theorems of this stage.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2409"
+      ],
+      "see_also": [
+        "GTH-LANG-REFLECT"
+      ]
+    },
+    {
+      "id": "GTH-LANG-IMPORT",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "OPEN",
+      "source_status": "Open. An import record is specified as a name, a cost and a conservativity status. Writing it down is not a derivation.",
+      "statement": "An import record for the priced admission language names a theory, the axioms added, the cost as the sentences the core does not derive, and a conservativity status that is either established or still open. Writing that record does not derive the added axioms from the core. No format for the record is defined. The language is not shown to state, of itself, a sentence it does not derive.",
+      "source": [
+        "dag/derivations/independent/gth_lang_import.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2410_gth_lang_import.md"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "An import record names axioms, cost and a conservativity status (established or open). The record is not a derivation of those axioms. No record format is defined.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2410"
+      ],
+      "see_also": [
+        "GTH-LANG-INTERPRET"
+      ]
+    },
+    {
+      "id": "GTH-LANG-LIMITS",
+      "stage": "GENESIS_TO_HIGHER",
+      "status": "PROVED_PROSE",
+      "source_status": "Prose under hypotheses (i), (ii) and (iii) in the statement. Those hypotheses do not mention the priced admission language. No Lean declaration.",
+      "statement": "Let S be a theory in classical first-order logic with a primitive recursive coding of its syntax. Write code(psi) for the code of a sentence psi and num(n) for the numeral of a natural number n. Assume (i) consistency: there is no sentence psi such that S derives both psi and the negation of psi. Assume (ii) a primitive recursive relation Proof such that psi is a theorem of S exactly when Proof(p, code(psi)) holds for some natural number p, and Proof is represented at standard numerals: for all natural numbers p and s, S derives the sentence expressing Proof(num(p), num(s)) when the relation holds and derives its negation when the relation fails. Assume (iii) that S derives every true Delta_0 sentence of this coding; that the substitution function subst, sending the code of a formula with one free variable and a number n to the code of the sentence obtained by substituting num(n) for that variable, is represented in S; that the primitive recursive function neg on codes, with neg(code(psi)) equal to code(the negation of psi), is represented in S; and that for each standard natural number n, S derives both that every w with w < num(n) equals one of num(0), ..., num(n-1), and that every w satisfies w < num(n) or w = num(n) or num(n) < w. Then there is a sentence phi such that S derives neither phi nor the negation of phi. The diagonal lemma from representation of subst supplies, for the negation of the Rosser formula RosserProv(v) given by existence of a u such that Proof(u, v) and such that Proof(w, neg(v)) fails for every w < u, a sentence phi such that S derives the biconditional of phi and the negation of RosserProv(num(code(phi))). If S derives phi, a standard derivation code p, clause (i), numeral-wise representation of Proof, and the schema that every number below num(p) equals one of num(0), ..., num(p-1), yield a derivation of RosserProv(num(code(phi))) and then of the negation of phi. If S derives the negation of phi, a least standard derivation code q of that negation, numeral-wise representation of Proof, the same bounded schema at q, and the schema that every number is below num(q), equal to num(q), or above num(q), yield a derivation of the negation of RosserProv(num(code(phi))) and then of phi. Either case contradicts (i). Separately, drop (i) and (ii) and keep (iii): if a formula Tr(x) is such that S derives the biconditional of Tr(num(code(psi))) and psi for every sentence psi, the same diagonal lemma applied to the negation of Tr supplies a sentence lambda for which those biconditionals yield a derivation of both lambda and its negation, so S is inconsistent. Both conclusions use only the hypotheses just stated and classical first-order logic.",
+      "source": [
+        "dag/derivations/independent/gth_lang_limits.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2411_gth_lang_limits.md",
+        "external:doi:10.1007/BF01700692",
+        "external:doi:10.2307/2269028",
+        "external:book:Tarski-1935-Wahrheitsbegriff-Studia-Philosophica-1"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "The two limit statements are conditional on the hypotheses in the statement. The priced admission language is not defined and is not shown to meet (i), (ii) or (iii). Nothing is formalised in Lean. Admitting a later theory is a priced import record, not a derivation from the core.",
+      "tags": [
+        "genesis-to-higher",
+        "TFQ-2411"
+      ],
+      "see_also": [
+        "GTH-LANG-IMPORT"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "GTH-R-GTH-SHADOW",
+      "inputs": [
+        "PGW-GO-ADMISSION-GATE"
+      ],
+      "output": "GTH-SHADOW",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "No construction turns the admission gate into a finite semi-simplicial set or a finite globular set. The route records the missing derivation."
+    },
+    {
+      "id": "GTH-R-GTH-TRUNC",
+      "inputs": [
+        "GTH-SHADOW"
+      ],
+      "output": "GTH-TRUNC",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "Path components, a finite fundamental groupoid and a finite n-type presentation are not defined, because no shadow is constructed."
+    },
+    {
+      "id": "GTH-R-GTH-HORNS",
+      "inputs": [
+        "GTH-TRUNC"
+      ],
+      "output": "GTH-HORNS",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "Which horn fillers would hold is open, because no finite shadow is constructed. The route records that gap."
+    },
+    {
+      "id": "GTH-R-GTH-HOTT-MODEL",
+      "inputs": [
+        "GTH-HORNS"
+      ],
+      "output": "GTH-HOTT-MODEL",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "No deep embedding and no finite model of a fragment with identity types is constructed. Univalence is not added."
+    },
+    {
+      "id": "GTH-R-GTH-IMPORT-UNIVALENT-UNIVERSE",
+      "inputs": [
+        "GTH-HOTT-MODEL"
+      ],
+      "output": "GTH-IMPORT-UNIVALENT-UNIVERSE",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "A univalent universe is named as an import. It is not finite and is not derived. The route does not derive it from a finite model."
+    },
+    {
+      "id": "GTH-R-GTH-IMPORT-INFTY-GROUPOID",
+      "inputs": [
+        "GTH-HOTT-MODEL"
+      ],
+      "output": "GTH-IMPORT-INFTY-GROUPOID",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "An infinity-groupoid is named as an import. It is not finite and is not derived. A finite truncation is only an approximation, and this route does not construct one."
+    },
+    {
+      "id": "GTH-R-GTH-IMPORT-INFTY-1-CATEGORY",
+      "inputs": [
+        "GTH-HOTT-MODEL"
+      ],
+      "output": "GTH-IMPORT-INFTY-1-CATEGORY",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "An (infinity,1)-category is named as an import. It is not finite and is not derived. The route does not supply inner horn fillers."
+    },
+    {
+      "id": "GTH-R-GTH-LANG-CORE",
+      "inputs": [
+        "PGW-GO-ADMISSION-GATE",
+        "PG-GEN-REGIME-EVENTS",
+        "PGW-SN-TWO-BOXED-LAWS"
+      ],
+      "output": "GTH-LANG-CORE",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "The priced admission language is not defined. The three inputs are the intended reading of admission, regime events and the two boxed laws. No syntax is derived from them. The infinite imports are not inputs of this route."
+    },
+    {
+      "id": "GTH-R-GTH-LANG-REFLECT",
+      "inputs": [
+        "GTH-LANG-CORE"
+      ],
+      "output": "GTH-LANG-REFLECT",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "No quotation layer is defined from the core, because the core is not defined."
+    },
+    {
+      "id": "GTH-R-GTH-LANG-INTERPRET",
+      "inputs": [
+        "GTH-LANG-REFLECT"
+      ],
+      "output": "GTH-LANG-INTERPRET",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "The listed interpretation targets are not theorems, and no interpretation function is derived from reflection."
+    },
+    {
+      "id": "GTH-R-GTH-LANG-IMPORT",
+      "inputs": [
+        "GTH-LANG-INTERPRET"
+      ],
+      "output": "GTH-LANG-IMPORT",
+      "status": "GAP_NO_DERIVATION",
+      "mechanism": "An import record is not a derivation. No format of such a record is derived from the interpretation targets."
+    },
+    {
+      "id": "GTH-R-GTH-LANG-LIMITS",
+      "inputs": [
+        "GTH-LANG-IMPORT"
+      ],
+      "output": "GTH-LANG-LIMITS",
+      "status": "RECORD_PARENT",
+      "mechanism": "Reading-order attachment to GTH-LANG-IMPORT. The prose note derives the two limit statements from hypotheses (i), (ii) and (iii). The route does not derive them from Genesis admission or from the unfinished language.",
+      "source": [
+        "dag/derivations/independent/gth_lang_limits.md",
+        "dag/derivations/34_genesis_to_higher/tfq_2411_gth_lang_limits.md"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-SHADOW"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2400_gth_shadow.md"
+      ],
+      "id": "TFQ-2400",
+      "lean4": [],
+      "local_id": "GTH-SHADOW",
+      "name": "Finite semi-simplicial or globular shadow of Genesis admission",
+      "obligation": "No construction turns the admission gate into a finite semi-simplicial set or a finite globular set. The two-valued record's four kinds of change, degeneracy maps, and every complex other than this triangle and this pair of edges stay open. The node lean list stays empty because this stage rejects a Lean citation.",
+      "parent_id": "TFQ-0481",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "No construction turns PGW-GO-ADMISSION-GATE into a finite semi-simplicial set or a finite globular set. That gate keeps a two-valued admission record with a reached result: reaching leaves not-admitted, and admission is not one of the four kinds of change. A finite semi-simplicial set of dimension at most N is finite sets X_0, ..., X_N and face maps d_i from X_n to X_{n-1} such that d_i composed with d_j equals d_{j-1} composed with d_i whenever i < j. It carries no degeneracy maps. A finite globular set is finite sets with source and target maps s, t from X_{n+1} to X_n such that s composed with s equals s composed with t, and t composed with t equals t composed with s. Neither family is defined from the admission record.",
+      "uuid": "b6bc4fd0-1df2-5665-9d37-42402d1e7b89"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-TRUNC"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2401_gth_trunc.md"
+      ],
+      "id": "TFQ-2401",
+      "lean4": [],
+      "local_id": "GTH-TRUNC",
+      "name": "Truncation: components, finite fundamental groupoid, finite n-type presentation",
+      "obligation": "pi_0, the finite fundamental groupoid and a finite n-type presentation stay undefined while GTH-SHADOW has no construction.",
+      "parent_id": "TFQ-2400",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "Let a finite shadow be a finite semi-simplicial set or a finite globular set as in GTH-SHADOW. Its set of path components, pi_0, is the quotient of the 0-cells by the equivalence relation generated by finite 1-zigzags. Its finite fundamental groupoid has the 0-cells as objects and, as morphisms, equivalence classes of finite 1-paths, the equivalence being the one generated by the 2-cells when 2-cells are part of the shadow. A finite n-type presentation keeps cells and face data through dimension n and stops there. None of these quotients or presentations is constructed, because no shadow is constructed from the admission gate.",
+      "uuid": "4469b8a8-1254-5df8-9da6-0d29c742b794"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-HORNS"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2402_gth_horns.md"
+      ],
+      "id": "TFQ-2402",
+      "lean4": [],
+      "local_id": "GTH-HORNS",
+      "name": "Horn fillers of a finite shadow",
+      "obligation": "Which horns would have fillers is open. There is no object of which a filler or a missing filler could be shown.",
+      "parent_id": "TFQ-2401",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "The horn Lambda^k[n] is the union of all faces of the standard n-simplex except the face opposite vertex k. The horn is inner when 0 < k < n and outer when k = 0 or k = n. A Kan condition asks for a filler of every horn. A quasicategory asks for a filler of every inner horn, in the sense of Joyal, Journal of Pure and Applied Algebra 175 (2002) 207-222. Which of these fillers a finite object derived from Genesis admission would have is open. No filler is exhibited and no counterexample is exhibited, because no such finite object is constructed.",
+      "uuid": "c5980de6-3c2c-5a02-acd2-422d8ac51445"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-HOTT-MODEL"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2403_gth_hott_model.md"
+      ],
+      "id": "TFQ-2403",
+      "lean4": [],
+      "local_id": "GTH-HOTT-MODEL",
+      "name": "Finite model of a fragment with identity types, without univalence",
+      "obligation": "No deep embedding, no finite model and no soundness statement. The fragment excludes univalence. Lean Prop is a different theory.",
+      "parent_id": "TFQ-2402",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "No deep embedding of a dependent type theory, and no finite model of such a theory, is constructed. The fragment in view has identity types and does not include univalence. Lean's impredicative proof-irrelevant Prop is a different theory; this node does not add univalence to that theory and does not interpret it. An intended interpretation would send contexts to finite sets or to finite semi-simplicial data and would send identity types to a stated path relation. No such interpretation is defined, and no soundness statement is derived.",
+      "uuid": "31a9cd9f-ffc2-5709-85ff-3afabc5c2746"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-IMPORT-UNIVALENT-UNIVERSE"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2404_gth_import_univalent_universe.md"
+      ],
+      "id": "TFQ-2404",
+      "lean4": [],
+      "local_id": "GTH-IMPORT-UNIVALENT-UNIVERSE",
+      "name": "Imported: a univalent universe is not finite",
+      "obligation": "The assumption is a univalent universe. It is not finite, it is not derived, and any finite identity-type model is only an approximation of it.",
+      "parent_id": "TFQ-2403",
+      "python": [],
+      "record_status": "IMPORTED_ASSUMPTION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "Assumed, and not derived from Genesis admission or from any finite model: a univalent universe in the sense of the Homotopy Type Theory book (The Univalent Foundations Program, Institute for Advanced Study, 2013), a type U together with a map from the identity type Id_U(A, B) to the type of equivalences between A and B that is itself an equivalence. Such a universe is not a finite set and is not a finite semi-simplicial set of bounded dimension. A finite model of a fragment with identity types, were one later defined, would be only an approximation of this assumption: the assumption is an infinite object, and the finite model would not contain it.",
+      "uuid": "b40ff37b-4f62-5a02-9915-49457792dbac"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-IMPORT-INFTY-GROUPOID"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2405_gth_import_infty_groupoid.md"
+      ],
+      "id": "TFQ-2405",
+      "lean4": [],
+      "local_id": "GTH-IMPORT-INFTY-GROUPOID",
+      "name": "Imported: an infinity-groupoid is not finite",
+      "obligation": "The assumption is an infinity-groupoid (Kan complex, fillers for every horn). It is not finite, it is not derived, and a finite n-type is only an approximation.",
+      "parent_id": "TFQ-2403",
+      "python": [],
+      "record_status": "IMPORTED_ASSUMPTION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "Assumed, and not derived: an infinity-groupoid in the sense of a Kan complex, a simplicial set in which every horn has a filler, as used for infinity-groupoids in Lurie, Higher Topos Theory, arXiv:math/0608040. An infinity-groupoid has cells in every finite dimension. It is not a finite semi-simplicial set of bounded dimension. A finite n-type presentation is only an approximation of this assumption: it stops at a fixed dimension and does not supply fillers in all higher dimensions.",
+      "uuid": "c9c11e95-8a54-5c42-ae4f-42d504ce29c6"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-IMPORT-INFTY-1-CATEGORY"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2406_gth_import_infty_1_category.md"
+      ],
+      "id": "TFQ-2406",
+      "lean4": [],
+      "local_id": "GTH-IMPORT-INFTY-1-CATEGORY",
+      "name": "Imported: an (infinity,1)-category is not finite",
+      "obligation": "The assumption is an (infinity,1)-category (inner horn fillers). It is not finite, it is not derived, and a finite inner-horn condition is only an approximation.",
+      "parent_id": "TFQ-2403",
+      "python": [],
+      "record_status": "IMPORTED_ASSUMPTION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "Assumed, and not derived: an (infinity,1)-category in the sense of a quasicategory, a simplicial set in which every inner horn has a filler. Joyal, Journal of Pure and Applied Algebra 175 (2002) 207-222, isolates that inner-horn condition and its relation to Kan complexes. Boardman and Vogt, Lecture Notes in Mathematics 347 (1973), introduced the weak Kan complexes of which this is the later name. Lurie, Higher Topos Theory, arXiv:math/0608040, develops the theory. An (infinity,1)-category is not a finite semi-simplicial set. A finite inner-horn condition on a finite complex, were one stated, would be only an approximation of this assumption.",
+      "uuid": "b64e0258-26bd-5e8b-b98c-1c34456c3edf"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-LANG-CORE"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2407_gth_lang_core.md"
+      ],
+      "id": "TFQ-2407",
+      "lean4": [],
+      "local_id": "GTH-LANG-CORE",
+      "name": "Priced-import language core",
+      "obligation": "No syntax, typing judgement or deep embedding of a priced admission language is defined. The two boxed laws, the MSS-N alphabet, and every regime other than this one carrier stay open. The node lean list stays empty because this stage rejects a Lean citation.",
+      "parent_id": "TFQ-2406",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "The priced admission language is not defined. The reading intended for its primitives, which this node does not derive, is: a two-valued admission record kept with a reached result (PGW-GO-ADMISSION-GATE); a regime as a tuple of admitted data, forms, instances, rules and requirements, with state change only through an admission event or impose, and with supply external (PG-GEN-REGIME-EVENTS); and the two boxed laws that S(n+1) may contain only structure forced by an unresolved obstruction at S(n), and that a realization has no authority to extend S(n) (PGW-SN-TWO-BOXED-LAWS). No syntax, no typing judgement and no deep embedding is given. Alphabet declarations of the MSS-N grammar are not a primitive derived from those three nodes.",
+      "uuid": "79a3dfe3-fd21-5a61-a617-71b19feb5e0c"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-LANG-REFLECT"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2408_gth_lang_reflect.md"
+      ],
+      "id": "TFQ-2408",
+      "lean4": [],
+      "local_id": "GTH-LANG-REFLECT",
+      "name": "Reflection of the language",
+      "obligation": "No codes of sentences and no soundness statement, because the core language is not defined.",
+      "parent_id": "TFQ-2407",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "No quotation layer for the priced admission language is defined, because that language is not defined. Reflection here means a later layer that can name codes of sentences of the core and state a soundness sentence for a represented fragment. No such layer is constructed, and no soundness statement is derived.",
+      "uuid": "ed89450b-6a78-5e09-8cd4-59e864e1ddf1"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-LANG-INTERPRET"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2409_gth_lang_interpret.md"
+      ],
+      "id": "TFQ-2409",
+      "lean4": [],
+      "local_id": "GTH-LANG-INTERPRET",
+      "name": "Interpretation targets, not theorems",
+      "obligation": "Martin-Lof type theory with identity types, finite simplicial or globular structure, and hereditarily finite sets are named as targets. They are not theorems of this stage.",
+      "parent_id": "TFQ-2408",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "The following three items are targets, not theorems. (a) A stated fragment of Martin-Lof type theory with identity types. (b) Finite semi-simplicial or globular structure, once a shadow exists, together with whatever horn fillers are recorded. (c) Hereditarily finite sets. No interpretation function into any of these targets is defined. Faithfulness, soundness and conservativity of any such function are open.",
+      "uuid": "e32eb90d-6dd6-542c-af7a-7e2367566b32"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-LANG-IMPORT"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2410_gth_lang_import.md"
+      ],
+      "id": "TFQ-2410",
+      "lean4": [],
+      "local_id": "GTH-LANG-IMPORT",
+      "name": "Import records are not derivations",
+      "obligation": "An import record names axioms, cost and a conservativity status (established or open). The record is not a derivation of those axioms. No record format is defined.",
+      "parent_id": "TFQ-2409",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "An import record for the priced admission language names a theory, the axioms added, the cost as the sentences the core does not derive, and a conservativity status that is either established or still open. Writing that record does not derive the added axioms from the core. No format for the record is defined. The language is not shown to state, of itself, a sentence it does not derive.",
+      "uuid": "bb72698e-6b51-52b1-94ee-bd533bc8b7b9"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "GTH-LANG-LIMITS"
+      ],
+      "f004_refs": [
+        "dag/derivations/34_genesis_to_higher/tfq_2411_gth_lang_limits.md"
+      ],
+      "id": "TFQ-2411",
+      "lean4": [],
+      "local_id": "GTH-LANG-LIMITS",
+      "name": "Goedel-Rosser and Tarski limit",
+      "obligation": "The two limit statements are conditional on the hypotheses in the statement. The priced admission language is not defined and is not shown to meet (i), (ii) or (iii). Nothing is formalised in Lean. Admitting a later theory is a priced import record, not a derivation from the core.",
+      "parent_id": "TFQ-2410",
+      "python": [],
+      "record_status": "PROVED_PROSE",
+      "rust": [],
+      "source_slice": "genesis_to_higher",
+      "stage": "GENESIS_TO_HIGHER",
+      "summary": "Let S be a theory in classical first-order logic with a primitive recursive coding of its syntax. Write code(psi) for the code of a sentence psi and num(n) for the numeral of a natural number n. Assume (i) consistency: there is no sentence psi such that S derives both psi and the negation of psi. Assume (ii) a primitive recursive relation Proof such that psi is a theorem of S exactly when Proof(p, code(psi)) holds for some natural number p, and Proof is represented at standard numerals: for all natural numbers p and s, S derives the sentence expressing Proof(num(p), num(s)) when the relation holds and derives its negation when the relation fails. Assume (iii) that S derives every true Delta_0 sentence of this coding; that the substitution function subst, sending the code of a formula with one free variable and a number n to the code of the sentence obtained by substituting num(n) for that variable, is represented in S; that the primitive recursive function neg on codes, with neg(code(psi)) equal to code(the negation of psi), is represented in S; and that for each standard natural number n, S derives both that every w with w < num(n) equals one of num(0), ..., num(n-1), and that every w satisfies w < num(n) or w = num(n) or num(n) < w. Then there is a sentence phi such that S derives neither phi nor the negation of phi. The diagonal lemma from representation of subst supplies, for the negation of the Rosser formula RosserProv(v) given by existence of a u such that Proof(u, v) and such that Proof(w, neg(v)) fails for every w < u, a sentence phi such that S derives the biconditional of phi and the negation of RosserProv(num(code(phi))). If S derives phi, a standard derivation code p, clause (i), numeral-wise representation of Proof, and the schema that every number below num(p) equals one of num(0), ..., num(p-1), yield a derivation of RosserProv(num(code(phi))) and then of the negation of phi. If S derives the negation of phi, a least standard derivation code q of that negation, numeral-wise representation of Proof, the same bounded schema at q, and the schema that every number is below num(q), equal to num(q), or above num(q), yield a derivation of the negation of RosserProv(num(code(phi))) and then of phi. Either case contradicts (i). Separately, drop (i) and (ii) and keep (iii): if a formula Tr(x) is such that S derives the biconditional of Tr(num(code(psi))) and psi for every sentence psi, the same diagonal lemma applied to the negation of Tr supplies a sentence lambda for which those biconditionals yield a derivation of both lambda and its negation, so S is inconsistent. Both conclusions use only the hypotheses just stated and classical first-order logic.",
+      "uuid": "f29d7a07-2d64-5106-9467-9253a955987e"
+    }
+  ],
+  "paper_cites": {
+    "GTH-SHADOW": [],
+    "GTH-TRUNC": [],
+    "GTH-HORNS": [
+      "joyal2002"
+    ],
+    "GTH-HOTT-MODEL": [
+      "hott2013"
+    ],
+    "GTH-IMPORT-UNIVALENT-UNIVERSE": [
+      "hott2013"
+    ],
+    "GTH-IMPORT-INFTY-GROUPOID": [
+      "lurie2009"
+    ],
+    "GTH-IMPORT-INFTY-1-CATEGORY": [
+      "joyal2002",
+      "lurie2009",
+      "boardmanvogt1973"
+    ],
+    "GTH-LANG-CORE": [],
+    "GTH-LANG-REFLECT": [],
+    "GTH-LANG-INTERPRET": [
+      "hott2013"
+    ],
+    "GTH-LANG-IMPORT": [],
+    "GTH-LANG-LIMITS": [
+      "goedel1931",
+      "rosser1936",
+      "tarski1935"
+    ]
+  }
+}

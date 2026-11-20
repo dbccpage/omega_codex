@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "authority_effect": "None",
+  "phase": "Phase 4 - Continuum Gleason Development",
+  "lean_module": {
+    "path": "lean4/GleasonContinuumDevelopment.lean",
+    "sha256": "955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225"
+  },
+  "parts": {
+    "part_a_d3_complex_density_and_rayleigh": {
+      "verified": true,
+      "frob_norm_sq_pure": "4",
+      "frob_norm_sq_mixed": "8",
+      "trace_pure": "1",
+      "trace_mixed": "1",
+      "max_rayleigh_diff_tested": "1/8",
+      "entry_l1_upper_bound": "5/2",
+      "nine_ray_polarization_separates_pure_and_mixed": true
+    },
+    "part_b_all_finite_dimensions": {
+      "verified": true,
+      "d0_vacuously_unique": true,
+      "d1_constant_one": true,
+      "d2_frames_checked": 6,
+      "d2_obstruction_vector": "(2, 1)",
+      "d2_forced_quadratic_value": "4/5",
+      "d2_counterexample_value": "1/2",
+      "d2_two_frame_obstruction_vector": "(1, -2)",
+      "d2_two_frame_forced_value": "-1/5",
+      "d4_submatrix3D_overlap_verified": true,
+      "d4_polarization_uniqueness_verified": true
+    },
+    "part_c_continuum_automatic_regularity": {
+      "verified": true,
+      "piron_subadditivity_sum_uv": "5/8",
+      "complement_ray_weight_w": "3/8",
+      "pole_value_at_e0": "1",
+      "orthogonal_value_at_e1": "0"
+    },
+    "part_d_infinite_dimensional_and_trace_escape": {
+      "verified": true,
+      "tight_compression_N5": "31/32",
+      "tight_compression_N10": "1023/1024",
+      "tight_tail_5_to_10": "31/1024",
+      "escape_fixed_cutoff_N": 6,
+      "escape_compression_for_k_ge_N": "0",
+      "escape_full_stage_normalization": "1"
+    },
+    "part_e_dim_d_subspace_lift": {
+      "verified": true,
+      "c4_isometric_embed3D_verified": true,
+      "c5_isometric_embed3D_verified": true,
+      "replaceBasis3D_orthonormal_verified": true,
+      "replaceBasis3D_noncontiguous_slots_verified": true,
+      "subspace_3frame_trace_preserved": "3/4",
+      "subspaceMatrix3D_rayleigh_match_verified": true,
+      "parallelogram_law_d4_value": "6283/420",
+      "coordinate_embed3D_matches_submatrix3D": true,
+      "pure_state_subspace3D_born_rule_verified": true,
+      "pure_state_subspace3D_partial_weight": "3/5"
+    },
+    "part_f_tfq_1059_extrema_and_deflation": {
+      "verified": true,
+      "tfq1059_declarations_count": 36,
+      "sphere3_sInf_sSup_sandwich_verified": true,
+      "sphere3_sandwich_values": "0 <= 1/6 <= 1/3 <= 1/2 <= 1",
+      "sphereC_sInf_sSup_sandwich_verified": true,
+      "sphereC_sandwich_values": "0 <= 1/6 <= 1/3 <= 1/2 <= 1",
+      "real_triaxial_spectral_ordering_verified": true,
+      "complex_triaxial_spectral_ordering_verified": true,
+      "spectral_families_tested": 5,
+      "common_normal_equator_min_verified": true,
+      "deflateIso_real_weight": "2/5",
+      "deflateIsoC_complex_weight": "2/5",
+      "axisymmetric_mixed_state_real_verified": true,
+      "axisymmetric_mixed_state_complex_verified": true,
+      "triaxial_hResidual_six_circles_zero_verified": true,
+      "six_normals_tight_diff_r_minus_a": "-4"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T19:21:52.377602+00:00",
+  "source_base": "03280c3e3761a07cdc1571b5fe31d27129956200",
+  "result": "Narrowed: integer outer-product determinant; original CONDITIONAL node retained. Every 2 by 2 outer product of integer vectors has determinant zero; the identity matrix has determinant one and is not such an outer product.",
+  "proof_boundary": "This integer coefficient-matrix obstruction does not select a tensor product or establish state/effect-cone reconstruction. Previously verified conditional reconstruction and measurement results remain separately cited; local complex QM, tomography, calibrated reversible interactions and saturation hypotheses remain supplied.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/review-open-20261026/442/lake",
+    "results": [
+      {
+        "module": "TensorUniquenessOuterProducts",
+        "dag_node": "FQ-GAP-TENSOR-UNIQUENESS",
+        "source": "lean4/TensorUniquenessOuterProducts.lean",
+        "sha256": "704f7257117a184fde850bb9fe6ff1c9d642db392ff75379b2b0f50806b0e43c",
+        "sha256_after_build": "704f7257117a184fde850bb9fe6ff1c9d642db392ff75379b2b0f50806b0e43c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "TensorUniquenessOuterProducts.productsEq",
+          "TensorUniquenessOuterProducts.outerDet",
+          "TensorUniquenessOuterProducts.identityDet",
+          "TensorUniquenessOuterProducts.identityNotOuter",
+          "TensorUniquenessOuterProducts.det"
+        ],
+        "axioms": {
+          "TensorUniquenessOuterProducts.productsEq": [
+            "propext"
+          ],
+          "TensorUniquenessOuterProducts.outerDet": [
+            "propext"
+          ],
+          "TensorUniquenessOuterProducts.identityDet": [
+            "propext"
+          ],
+          "TensorUniquenessOuterProducts.identityNotOuter": [
+            "propext"
+          ],
+          "TensorUniquenessOuterProducts.det": []
+        },
+        "output": "'TensorUniquenessOuterProducts.det' does not depend on any axioms\n'TensorUniquenessOuterProducts.productsEq' depends on axioms: [propext]\n'TensorUniquenessOuterProducts.outerDet' depends on axioms: [propext]\n'TensorUniquenessOuterProducts.identityDet' depends on axioms: [propext]\n'TensorUniquenessOuterProducts.identityNotOuter' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "--no-cache",
+      "build",
+      "TensorUniquenessOuterProducts"
+    ],
+    "exit_code": 0,
+    "seconds": 0.347,
+    "output": "ℹ [2/3] Built TensorUniquenessOuterProducts (296ms)\ninfo: TensorUniquenessOuterProducts.lean:45:0: 'TensorUniquenessOuterProducts.productsEq' depends on axioms: [propext]\ninfo: TensorUniquenessOuterProducts.lean:46:0: 'TensorUniquenessOuterProducts.outerDet' depends on axioms: [propext]\ninfo: TensorUniquenessOuterProducts.lean:47:0: 'TensorUniquenessOuterProducts.identityDet' depends on axioms: [propext]\ninfo: TensorUniquenessOuterProducts.lean:48:0: 'TensorUniquenessOuterProducts.identityNotOuter' depends on axioms: [propext]\nBuild completed successfully (3 jobs).\ninfo: campaign_replay: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fq-gap-tensor-uniqueness.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.035,
+    "output": "{\"checks\": 7212, \"failed\": 0, \"input_vectors\": 2403, \"negative_controls\": 3, \"identity_det\": 1, \"scope\": \"Exact finite census with independent elimination; the universal integer identity is separately Lean checked.\"}\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/review-open-20261026/442/registered-lakefile.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 5.751,
+    "output": ""
+  },
+  "build_scope": "Fresh core-only Lean package. All five explicit declarations audited; no full repository build.",
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/review-open-20261026/442/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import TensorUniquenessOuterProducts\n#print axioms TensorUniquenessOuterProducts.det\n#print axioms TensorUniquenessOuterProducts.productsEq\n#print axioms TensorUniquenessOuterProducts.outerDet\n#print axioms TensorUniquenessOuterProducts.identityDet\n#print axioms TensorUniquenessOuterProducts.identityNotOuter\n",
+    "input_sha256": "41a0608e9d8e9e7673e2d3f02ebf85f43f6ebbc3510b512511e1871889c9d527",
+    "module_source_sha256": "e49a61cbcdcbd8f885d757b2cb03962e3db9ec07a5dcb1573308d0ebd2f3a971",
+    "exit_code": 0,
+    "output": "'TensorUniquenessOuterProducts.det' does not depend on any axioms\n'TensorUniquenessOuterProducts.productsEq' depends on axioms: [propext]\n'TensorUniquenessOuterProducts.outerDet' depends on axioms: [propext]\n'TensorUniquenessOuterProducts.identityDet' depends on axioms: [propext]\n'TensorUniquenessOuterProducts.identityNotOuter' depends on axioms: [propext]\n",
+    "scratch_package": {
+      "lakefile": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"TensorUniquenessOuterProducts\"\n",
+      "lean_toolchain": "leanprover/lean4:v4.35.0\n",
+      "source_copy": {
+        "from": "lean4/TensorUniquenessOuterProducts.lean",
+        "to": "TensorUniquenessOuterProducts.lean",
+        "sha256": "e49a61cbcdcbd8f885d757b2cb03962e3db9ec07a5dcb1573308d0ebd2f3a971"
+      }
+    }
+  },
+  "independent_optimized_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-O",
+      "-X",
+      "utf8",
+      "checks/independent/fq-gap-tensor-uniqueness.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.088,
+    "output": "{\"checks\": 7212, \"failed\": 0, \"input_vectors\": 2403, \"negative_controls\": 3, \"identity_det\": 1, \"scope\": \"Exact finite census with independent elimination; the universal integer identity is separately Lean checked.\"}\n"
+  },
+  "prior_receipt": {
+    "scope": "Original pre-repair replay; exact UTF-8 bytes retained as historical evidence.",
+    "sha256": "a108cb228bfd1cde62d50ee423dc689fd0f6882042a7022c1ee71c9a8ff516ce",
+    "utf8": "{\n  \"schema_version\": \"campaign_lean_replay.v1\",\n  \"authority_effect\": \"None\",\n  \"checked_at\": \"2026-10-26T19:30:00Z\",\n  \"source_base\": \"e34adcea1d312a26cb65ef37fd08026d78bcd7c8\",\n  \"result\": \"Lean module TensorUniquenessOuterProducts compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the TensorUniquenessOuterProducts library registered in lean4/lakefile.lean; every printed axiom list is propext.\",\n  \"proof_boundary\": \"This receipt records that lean4/TensorUniquenessOuterProducts.lean type-checks and which axioms its #print axioms lines report. The module records that every integer 2 by 2 outer product has coefficient determinant 0, and that the matrix with entries 1, 0, 0 and 1 has determinant 1 and is not such an outer product. It does not select a tensor product. The node stays CONDITIONAL. The Lean file was built on 867c667201efccec701ce3d4e6a418aece5dde96 and was not edited again. The lakefile sha is the file after one rebase onto e34adcea1d312a26cb65ef37fd08026d78bcd7c8.\",\n  \"lean_replay\": {\n    \"lean_version\": \"Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)\",\n    \"lake_version\": \"Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)\",\n    \"mathlib_source_sha\": \"56a005855ea17e0b0958f73ec801ae140b0a1679\",\n    \"lakefile_sha256\": \"e47aca90ff8e120223da0f2f8179599f93051577f5f6f3883a3671cff0d682fc\",\n    \"library\": \"TensorUniquenessOuterProducts (lean_lib in lean4/lakefile.lean; not a default target)\",\n    \"build_directory\": \"lean4/b\",\n    \"dependency_packages\": \"read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache\",\n    \"command\": \"cd lean4 && lake build TensorUniquenessOuterProducts\",\n    \"allowed_axioms\": [\n      \"propext\",\n      \"Classical.choice\",\n      \"Quot.sound\"\n    ],\n    \"results\": [\n      {\n        \"module\": \"TensorUniquenessOuterProducts\",\n        \"dag_node\": \"FQ-GAP-TENSOR-UNIQUENESS\",\n        \"source\": \"lean4/TensorUniquenessOuterProducts.lean\",\n        \"sha256\": \"e49a61cbcdcbd8f885d757b2cb03962e3db9ec07a5dcb1573308d0ebd2f3a971\",\n        \"sha256_after_build\": \"e49a61cbcdcbd8f885d757b2cb03962e3db9ec07a5dcb1573308d0ebd2f3a971\",\n        \"source_unchanged_during_build\": true,\n        \"exit_code\": 0,\n        \"seconds\": 11.658,\n        \"module_job_ms\": 1000,\n        \"admission_scan_passed\": true,\n        \"axiom_audit_passed\": true,\n        \"anchors\": [\n          \"TensorUniquenessOuterProducts.productsEq\",\n          \"TensorUniquenessOuterProducts.outerDet\",\n          \"TensorUniquenessOuterProducts.identityDet\",\n          \"TensorUniquenessOuterProducts.identityNotOuter\"\n        ],\n        \"anchors_reported\": true,\n        \"axioms\": {\n          \"TensorUniquenessOuterProducts.productsEq\": [\n            \"propext\"\n          ],\n          \"TensorUniquenessOuterProducts.outerDet\": [\n            \"propext\"\n          ],\n          \"TensorUniquenessOuterProducts.identityDet\": [\n            \"propext\"\n          ],\n          \"TensorUniquenessOuterProducts.identityNotOuter\": [\n            \"propext\"\n          ]\n        },\n        \"output\": \"TensorUniquenessOuterProducts.productsEq depends on axioms: [propext]\\nTensorUniquenessOuterProducts.outerDet depends on axioms: [propext]\\nTensorUniquenessOuterProducts.identityDet depends on axioms: [propext]\\nTensorUniquenessOuterProducts.identityNotOuter depends on axioms: [propext]\\n\"\n      }\n    ]\n  }\n}\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

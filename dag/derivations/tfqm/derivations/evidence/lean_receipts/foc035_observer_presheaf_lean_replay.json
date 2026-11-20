@@ -1,0 +1,334 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23T05:47:37.544424+00:00",
+  "scope": "Natural-number list weights and positive-length Boolean parity cycles only; not rational distribution functors or cohomology.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "LggrFiniteResults.lean"
+    ],
+    "cwd": "C:\\gw\\tp205\\lean4",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "LggrFiniteResults",
+        "dag_node": "OPS-PUSHFORWARD-FUNCTOR-LEAN",
+        "source": "lean4/LggrFiniteResults.lean",
+        "sha256": "ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de",
+        "sha256_after_build": "ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "LggrFiniteResults.push_id",
+          "LggrFiniteResults.push_comp",
+          "LggrFiniteResults.mass_push",
+          "LggrFiniteResults.weightAt_push"
+        ],
+        "axiom_reports": [
+          {
+            "declaration": "LggrFiniteResults.push_id",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.push_comp",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.mass_push",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.weightAt_push",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.matching_on_overlap",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.matching_weights_on_overlap",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.section_exists_iff_holonomy_zero",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.no_joint_measure_when_holonomy_one",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.odd_triangle_has_no_section",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.even_triangle_has_section",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.satCount3_le_two",
+            "axioms": []
+          },
+          {
+            "declaration": "LggrFiniteResults.totalSatWeight3_le_two_mul_mass",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.odd_triangle_lp_dual_defect_pos",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          }
+        ],
+        "output": "'LggrFiniteResults.push_id' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.push_comp' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.mass_push' depends on axioms: [propext]\n'LggrFiniteResults.weightAt_push' depends on axioms: [propext]\n'LggrFiniteResults.matching_on_overlap' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.matching_weights_on_overlap' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.section_exists_iff_holonomy_zero' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.no_joint_measure_when_holonomy_one' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.odd_triangle_has_no_section' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.even_triangle_has_section' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.satCount3_le_two' does not depend on any axioms\n'LggrFiniteResults.totalSatWeight3_le_two_mul_mass' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.odd_triangle_lp_dual_defect_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass' depends on axioms: [propext, Quot.sound]\n"
+      },
+      {
+        "module": "LggrFiniteResults",
+        "dag_node": "OPS-PARITY-HOLONOMY-LEAN",
+        "source": "lean4/LggrFiniteResults.lean",
+        "sha256": "ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de",
+        "sha256_after_build": "ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "LggrFiniteResults.section_exists_iff_holonomy_zero",
+          "LggrFiniteResults.no_joint_measure_when_holonomy_one"
+        ],
+        "axiom_reports": [
+          {
+            "declaration": "LggrFiniteResults.push_id",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.push_comp",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.mass_push",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.weightAt_push",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.matching_on_overlap",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.matching_weights_on_overlap",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.section_exists_iff_holonomy_zero",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.no_joint_measure_when_holonomy_one",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.odd_triangle_has_no_section",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.even_triangle_has_section",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.satCount3_le_two",
+            "axioms": []
+          },
+          {
+            "declaration": "LggrFiniteResults.totalSatWeight3_le_two_mul_mass",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.odd_triangle_lp_dual_defect_pos",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          }
+        ],
+        "output": "'LggrFiniteResults.push_id' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.push_comp' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.mass_push' depends on axioms: [propext]\n'LggrFiniteResults.weightAt_push' depends on axioms: [propext]\n'LggrFiniteResults.matching_on_overlap' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.matching_weights_on_overlap' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.section_exists_iff_holonomy_zero' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.no_joint_measure_when_holonomy_one' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.odd_triangle_has_no_section' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.even_triangle_has_section' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.satCount3_le_two' does not depend on any axioms\n'LggrFiniteResults.totalSatWeight3_le_two_mul_mass' depends on axioms: [propext, Quot.sound]\n'LggrFiniteResults.odd_triangle_lp_dual_defect_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass' depends on axioms: [propext, Quot.sound]\n"
+      },
+      {
+        "module": "ObserverPresheafReceiptLimits",
+        "dag_node": "OPS-RUST-RECEIPTS-AND-LIMITS",
+        "source": "lean4/ObserverPresheafReceiptLimits.lean",
+        "sha256": "e7f9d80c2edcf7fa3b94ae44f0a345c42ad37a37d91ad0c09c2b34a0c4b96514",
+        "sha256_after_build": "e7f9d80c2edcf7fa3b94ae44f0a345c42ad37a37d91ad0c09c2b34a0c4b96514",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ObserverPresheafReceiptLimits.maxGlobal_eq_pow",
+          "ObserverPresheafReceiptLimits.maxGlobal_eq_decimal",
+          "ObserverPresheafReceiptLimits.maxLp_eq_pow",
+          "ObserverPresheafReceiptLimits.maxLp_eq_decimal",
+          "ObserverPresheafReceiptLimits.sixty_four_assignments_above",
+          "ObserverPresheafReceiptLimits.twenty_one_sections_eq",
+          "ObserverPresheafReceiptLimits.twenty_one_sections_above",
+          "ObserverPresheafReceiptLimits.ten_rows",
+          "ObserverPresheafReceiptLimits.ten_assignments",
+          "ObserverPresheafReceiptLimits.ten_entries",
+          "ObserverPresheafReceiptLimits.ten_assignments_inside",
+          "ObserverPresheafReceiptLimits.ten_entries_inside"
+        ],
+        "axiom_reports": [
+          {
+            "declaration": "ObserverPresheafReceiptLimits.maxGlobal_eq_pow",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.maxGlobal_eq_decimal",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.maxLp_eq_pow",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.maxLp_eq_decimal",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.sixty_four_assignments_above",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.twenty_one_sections_eq",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.twenty_one_sections_above",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.ten_rows",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.ten_assignments",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.ten_entries",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.ten_assignments_inside",
+            "axioms": []
+          },
+          {
+            "declaration": "ObserverPresheafReceiptLimits.ten_entries_inside",
+            "axioms": []
+          }
+        ],
+        "output": "'ObserverPresheafReceiptLimits.maxGlobal_eq_decimal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxGlobal_eq_pow' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp_eq_decimal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp_eq_pow' does not depend on any axioms\n'ObserverPresheafReceiptLimits.sixty_four_assignments_above' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_assignments' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_assignments_inside' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_entries' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_entries_inside' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_rows' does not depend on any axioms\n'ObserverPresheafReceiptLimits.twenty_one_sections_above' does not depend on any axioms\n'ObserverPresheafReceiptLimits.twenty_one_sections_eq' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

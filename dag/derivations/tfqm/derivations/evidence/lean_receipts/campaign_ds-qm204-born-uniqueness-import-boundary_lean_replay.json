@@ -1,0 +1,104 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed to the integer pair-sum identity, the rotation identity for every integer quadruple, and two splits of the pair (3, 4). The 2026-10-26 lake build of BornUniquenessIntegerSlice exited 0 in 15854 ms, with the module job at 799 ms. Printed axioms are among propext and Quot.sound. The node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "This receipt records that lean4/BornUniquenessIntegerSlice.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is A + B = (A + B) * 1, the values 7, 25, 337, 3033, 2025, 75, 63 and 625, and the rotation identity. Gleason uniqueness and L^p measure pairings stay outside this module. The node stays IMPORTED_ASSUMPTION.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "b84f7273020d88932c0eafb24ad587edff2b39d97b8f4a959fd227c97f8875c0",
+    "library": "BornUniquenessIntegerSlice (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build BornUniquenessIntegerSlice",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "BornUniquenessIntegerSlice",
+        "dag_node": "DS-QM204-BORN-UNIQUENESS-IMPORT-BOUNDARY",
+        "source": "lean4/BornUniquenessIntegerSlice.lean",
+        "sha256": "b864a81a1b53f2fbd8c94d77ee31217f7b487fec0470f158d1c79c9388422b14",
+        "sha256_after_build": "b864a81a1b53f2fbd8c94d77ee31217f7b487fec0470f158d1c79c9388422b14",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "BornUniquenessIntegerSlice.sqPair",
+          "BornUniquenessIntegerSlice.cross",
+          "BornUniquenessIntegerSlice.addSq",
+          "BornUniquenessIntegerSlice.subSq",
+          "BornUniquenessIntegerSlice.expandRight",
+          "BornUniquenessIntegerSlice.rot",
+          "BornUniquenessIntegerSlice.pairNorm",
+          "BornUniquenessIntegerSlice.denom34",
+          "BornUniquenessIntegerSlice.squares34",
+          "BornUniquenessIntegerSlice.fourths34",
+          "BornUniquenessIntegerSlice.quarticSeparates",
+          "BornUniquenessIntegerSlice.linearSeparates",
+          "BornUniquenessIntegerSlice.rotWitness"
+        ],
+        "axioms": {
+          "BornUniquenessIntegerSlice.sqPair": [
+            "propext"
+          ],
+          "BornUniquenessIntegerSlice.cross": [
+            "propext"
+          ],
+          "BornUniquenessIntegerSlice.addSq": [
+            "propext"
+          ],
+          "BornUniquenessIntegerSlice.subSq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "BornUniquenessIntegerSlice.expandRight": [
+            "propext"
+          ],
+          "BornUniquenessIntegerSlice.rot": [
+            "propext",
+            "Quot.sound"
+          ],
+          "BornUniquenessIntegerSlice.pairNorm": [
+            "propext"
+          ],
+          "BornUniquenessIntegerSlice.denom34": [],
+          "BornUniquenessIntegerSlice.squares34": [],
+          "BornUniquenessIntegerSlice.fourths34": [],
+          "BornUniquenessIntegerSlice.quarticSeparates": [],
+          "BornUniquenessIntegerSlice.linearSeparates": [],
+          "BornUniquenessIntegerSlice.rotWitness": []
+        },
+        "output": "'BornUniquenessIntegerSlice.sqPair' depends on axioms: [propext]\n'BornUniquenessIntegerSlice.cross' depends on axioms: [propext]\n'BornUniquenessIntegerSlice.addSq' depends on axioms: [propext]\n'BornUniquenessIntegerSlice.subSq' depends on axioms: [propext, Quot.sound]\n'BornUniquenessIntegerSlice.expandRight' depends on axioms: [propext]\n'BornUniquenessIntegerSlice.rot' depends on axioms: [propext, Quot.sound]\n'BornUniquenessIntegerSlice.pairNorm' depends on axioms: [propext]\n'BornUniquenessIntegerSlice.denom34' does not depend on any axioms\n'BornUniquenessIntegerSlice.squares34' does not depend on any axioms\n'BornUniquenessIntegerSlice.fourths34' does not depend on any axioms\n'BornUniquenessIntegerSlice.quarticSeparates' does not depend on any axioms\n'BornUniquenessIntegerSlice.linearSeparates' does not depend on any axioms\n'BornUniquenessIntegerSlice.rotWitness' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": "cd lean4 && lake build BornUniquenessIntegerSlice",
+    "exit_code": 0,
+    "seconds": 15.854,
+    "module_job_ms": 799,
+    "output": "ℹ [2/3] Built BornUniquenessIntegerSlice (799ms)\ninfo: BornUniquenessIntegerSlice.lean:71:0: 'BornUniquenessIntegerSlice.sqPair' depends on axioms: [propext]\ninfo: BornUniquenessIntegerSlice.lean:72:0: 'BornUniquenessIntegerSlice.cross' depends on axioms: [propext]\ninfo: BornUniquenessIntegerSlice.lean:73:0: 'BornUniquenessIntegerSlice.addSq' depends on axioms: [propext]\ninfo: BornUniquenessIntegerSlice.lean:74:0: 'BornUniquenessIntegerSlice.subSq' depends on axioms: [propext, Quot.sound]\ninfo: BornUniquenessIntegerSlice.lean:75:0: 'BornUniquenessIntegerSlice.expandRight' depends on axioms: [propext]\ninfo: BornUniquenessIntegerSlice.lean:76:0: 'BornUniquenessIntegerSlice.rot' depends on axioms: [propext, Quot.sound]\ninfo: BornUniquenessIntegerSlice.lean:77:0: 'BornUniquenessIntegerSlice.pairNorm' depends on axioms: [propext]\ninfo: BornUniquenessIntegerSlice.lean:78:0: 'BornUniquenessIntegerSlice.denom34' does not depend on any axioms\ninfo: BornUniquenessIntegerSlice.lean:79:0: 'BornUniquenessIntegerSlice.squares34' does not depend on any axioms\ninfo: BornUniquenessIntegerSlice.lean:80:0: 'BornUniquenessIntegerSlice.fourths34' does not depend on any axioms\ninfo: BornUniquenessIntegerSlice.lean:81:0: 'BornUniquenessIntegerSlice.quarticSeparates' does not depend on any axioms\ninfo: BornUniquenessIntegerSlice.lean:82:0: 'BornUniquenessIntegerSlice.linearSeparates' does not depend on any axioms\ninfo: BornUniquenessIntegerSlice.lean:83:0: 'BornUniquenessIntegerSlice.rotWitness' does not depend on any axioms\nBuild completed successfully (3 jobs).\n"
+  },
+  "independent_check": {
+    "command": "python -I -X utf8 checks/independent/ds-qm204-born-uniqueness-import-boundary.py",
+    "exit_code": 0,
+    "output": "pair_norm_box: True\ndenom: True\nsquares_parts 9 16 25 25\nsquares: True\nfourths_parts 81 256 337\nfourths: True\nquartic_split 3033 != 2025\nquartic_split: True\nlinear_split 75 != 63\nlinear_split: True\nrotation_box: True\nwitness_parts -7 24 49 576 625 625\nwitness: True\nchecked pair-sum, squares 25, fourths 337, splits 3033!=2025 and 75!=63, rotation box, witness 625\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

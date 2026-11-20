@@ -1,0 +1,71 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T18:21:10.781800+00:00",
+  "review_base": "257e12245bb87256d0b9cc4c7fae686480ce3de0",
+  "source_state": "Working tree including review repairs; source identity is bound by SHA-256.",
+  "proof_boundary": "Campaign: FQ-GAP-STONE-CONTINUOUS-TIME — Narrowed: the 3-4-5 integer equation; status is not promoted. Standalone Lean replay; no Mathlib dependency is imported by this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "lean lean4/StoneContinuousTimeIntegerSlice.lean",
+    "cwd": ".",
+    "results": [
+      {
+        "module": "StoneContinuousTimeIntegerSlice",
+        "dag_node": "FQ-GAP-STONE-CONTINUOUS-TIME",
+        "source": "lean4/StoneContinuousTimeIntegerSlice.lean",
+        "sha256": "515389319bd41d8a4ed33375efafc1e42654552641b45a82430d30614b9bde4c",
+        "sha256_after_build": "515389319bd41d8a4ed33375efafc1e42654552641b45a82430d30614b9bde4c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "StoneContinuousTimeIntegerSlice.fiveMulSqEqFourMulSq",
+          "StoneContinuousTimeIntegerSlice.pythagorean345"
+        ],
+        "axioms": {
+          "StoneContinuousTimeIntegerSlice.fiveMulSqEqFourMulSq": [
+            "Quot.sound",
+            "propext"
+          ],
+          "StoneContinuousTimeIntegerSlice.pythagorean345": []
+        },
+        "output": "'StoneContinuousTimeIntegerSlice.pythagorean345' does not depend on any axioms\n'StoneContinuousTimeIntegerSlice.fiveMulSqEqFourMulSq' depends on axioms: [propext, Quot.sound]\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fq-gap-stone-continuous-time.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.013,
+    "output": "checked 3*3 + 4*4 = 25 = 5*5\nchecked squares mod 5 on residues 0, 1, 2, 3, 4 are 0, 1, 4, 4, 1\nchecked a square is 0 mod 5 only for residue 0\nchecked 4 times a square is 0 mod 5 only for residue 0\nchecked descent on (0, 0) returns (0, 0)\nchecked 5*(5*s)*(5*s) = 125*s*s and 4*(5*s)*(5*s) = 100*s*s for s = 0, 1, 2, 3, 4, 5\nchecked the equation on a = 0..30 and b = 0..30 holds only at (0, 0), by the same descent\nfailures=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pr-review/373/lakefile-reviewed.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 3.253,
+    "output": ""
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

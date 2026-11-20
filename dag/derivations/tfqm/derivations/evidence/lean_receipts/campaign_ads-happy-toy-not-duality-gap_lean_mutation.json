@@ -1,0 +1,66 @@
+{
+  "campaign_node": "ADS-HAPPY-TOY-NOT-DUALITY-GAP",
+  "record_id": "TFQ-2212",
+  "source_id": "ADS-07",
+  "file": "lean4/AdsHappyToyNotDualityGap.lean",
+  "file_sha256": "366442e8e299e822f7543f6353e7ebf7330540782de8b234c9534d6524154bff",
+  "total_mutants": 6,
+  "killed_mutants": 6,
+  "survived_mutants": 0,
+  "mutations": [
+    {
+      "id": "mut_1_perturb_cft_renyi_factor",
+      "description": "Changing cftRenyiFactor from (1 + 1/n)/2 to (1 - 1/n)/2 breaks n=1 normalization and concrete CFT Renyi factors.",
+      "target": "def cftRenyiFactor (n : \u211a) : \u211a :=\n  (1 + 1 / n) / 2",
+      "replacement": "def cftRenyiFactor (n : \u211a) : \u211a :=\n  (1 - 1 / n) / 2",
+      "exit_code": 1,
+      "killed": true,
+      "Diagnostic": "<stdin>:69:73: error: unsolved goals\n\u22a2 False\n<stdin>:81:41: error: unsolved goals\n\u22a2 False\nTry this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\n<stdin>:88:46: error: unsolved goals\nn : \u211a\n\u22a2 n\u207b\u00b9 * (-1 / 2) = n\u207b\u00b9 * (1 / 2)\nTry this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `r"
+    },
+    {
+      "id": "mut_2_drop_gt_one_guard_in_renyi_defect",
+      "description": "Weakening 1 < n to 0 < n in renyiSpectrumDefect_pos_of_gt_one fails because n=1 has zero defect.",
+      "target": "theorem renyiSpectrumDefect_pos_of_gt_one (n S1 : \u211a) (hn : 1 < n) (hS : 0 < S1) :",
+      "replacement": "theorem renyiSpectrumDefect_pos_of_gt_one (n S1 : \u211a) (hn : 0 < n) (hS : 0 < S1) :",
+      "exit_code": 1,
+      "killed": true,
+      "Diagnostic": "<stdin>:106:30: error: linarith failed to find a contradiction\nn S1 : \u211a\nhn : 0 < n\nhS : 0 < S1\nhn0 : n \u2260 0\na\u271d : n - 1 \u2264 0\n\u22a2 False\nfailed\n<stdin>:114:54: error: Application type mismatch: The argument\n  hn\nhas type\n  1 < n\nbut is expected to have type\n  0 < n\nin the application\n  renyiSpectrumDefect_pos_of_gt_one n S1 hn\n'AdsHappyToyNotDualityGap.cftRenyiFactor_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdsHappyToyNotDualityGap.recorded_cft_vs_stabilizer_renyi_factors' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CampaignAdsHappyToyNotDuali"
+    },
+    {
+      "id": "mut_3_assert_exact_mincut_at_witness_2_8",
+      "description": "Asserting intervalEntropy 2 8 = 5 (matching mincut 5) fails decide because intervalEntropy 2 8 = 4.",
+      "target": "theorem happy_witness_start2_len8_deficit :\n    intervalEntropy 2 8 = 4 \u2227",
+      "replacement": "theorem happy_witness_start2_len8_deficit :\n    intervalEntropy 2 8 = 5 \u2227",
+      "exit_code": 1,
+      "killed": true,
+      "Diagnostic": "<stdin>:157:2: error: Tactic `decide` proved that the proposition\n  intervalEntropy 2 8 = 5 \u2227 intervalMincut 2 8 = 5 \u2227 intervalEntropy 2 8 < intervalMincut 2 8\nis false\n'AdsHappyToyNotDualityGap.cftRenyiFactor_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdsHappyToyNotDualityGap.recorded_cft_vs_stabilizer_renyi_factors' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'AdsHappyToyNotDualityGap.cftRenyiFactor_sub_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdsHappyToyNotDualityGap.renyiSpectrumDefect_formula' "
+    },
+    {
+      "id": "mut_4_wrong_deficit_distribution_tuple",
+      "description": "Asserting deficitCountAtLength 8 = 10 instead of 5 fails decide on the 6-pentagon HaPPY patch.",
+      "target": "theorem happy_deficit_distribution_by_length :\n    deficitCountAtLength 8 = 5 \u2227",
+      "replacement": "theorem happy_deficit_distribution_by_length :\n    deficitCountAtLength 8 = 10 \u2227",
+      "exit_code": 1,
+      "killed": true,
+      "Diagnostic": "<stdin>:200:2: error: Tactic `decide` proved that the proposition\n  deficitCountAtLength 8 = 10 \u2227\n    deficitCountAtLength 9 = 10 \u2227\n      deficitCountAtLength 10 = 10 \u2227\n        deficitCountAtLength 11 = 10 \u2227\n          deficitCountAtLength 12 = 5 \u2227\n            deficitCountAtLength 8 + deficitCountAtLength 9 + deficitCountAtLength 10 + deficitCountAtLength 11 +\n                deficitCountAtLength 12 =\n              40\nis false\n'AdsHappyToyNotDualityGap.cftRenyiFactor_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdsHappyToyNotDualityGap.recorded_cft_vs_stabili"
+    },
+    {
+      "id": "mut_5_assert_nonzero_separated_pentagon_mi",
+      "description": "Asserting mutual information 1 instead of 0 between separated outer pentagons P0 and P2 fails decide.",
+      "target": "regionMutualInformation [0, 1, 2, 3] [8, 9, 10, 11] = 0 \u2227",
+      "replacement": "regionMutualInformation [0, 1, 2, 3] [8, 9, 10, 11] = 1 \u2227",
+      "exit_code": 1,
+      "killed": true,
+      "Diagnostic": "<stdin>:244:2: error: Tactic `decide` proved that the proposition\n  regionEntropy [0] = 1 \u2227\n    regionEntropy [8] = 1 \u2227\n      regionMutualInformation [0] [8] = 0 \u2227\n        regionEntropy [0, 1, 2, 3] = 1 \u2227\n          regionEntropy [8, 9, 10, 11] = 1 \u2227\n            regionEntropy [0, 1, 2, 3, 8, 9, 10, 11] = 2 \u2227\n              regionMutualInformation [0, 1, 2, 3] [8, 9, 10, 11] = 1 \u2227\n                regionEntropy [0, 1] = 2 \u2227\n                  regionEntropy [2, 3] = 2 \u2227\n                    regionMutualInformation [0, 1] [2, 3] = 3 \u2227\n                      regionEntropy [0, 1, 2, 3, 4, 5, 6, 7] = 2 \u2227\n"
+    },
+    {
+      "id": "mut_6_drop_strict_lt_in_hilbert_codimension",
+      "description": "Replacing nBulk < nBdry with nBulk <= nBdry in code_subspace_strict_codimension fails when nBulk = nBdry.",
+      "target": "theorem code_subspace_strict_codimension {nBulk nBdry : Nat} (h : nBulk < nBdry) :",
+      "replacement": "theorem code_subspace_strict_codimension {nBulk nBdry : Nat} (h : nBulk \u2264 nBdry) :",
+      "exit_code": 1,
+      "killed": true,
+      "Diagnostic": "<stdin>:262:79: error: Application type mismatch: The argument\n  h\nhas type\n  nBulk \u2264 nBdry\nbut is expected to have type\n  nBulk < nBdry\nin the application\n  Nat.pow_lt_pow_right ?m.39 h\n'AdsHappyToyNotDualityGap.cftRenyiFactor_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdsHappyToyNotDualityGap.recorded_cft_vs_stabilizer_renyi_factors' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'AdsHappyToyNotDualityGap.cftRenyiFactor_sub_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AdsHappyToyNotDualityGap.renyiSpectr"
+    }
+  ]
+}

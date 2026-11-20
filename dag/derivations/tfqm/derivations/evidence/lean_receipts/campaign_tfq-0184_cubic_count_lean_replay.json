@@ -1,0 +1,87 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T20:28:11Z",
+  "source_base": "92a639ddc0676a202bee5c837c35a7460e55f2fe",
+  "result": "Narrowed to Nat arithmetic. For every natural number n, n * n * n is at most n * n * n. For every n at least 1, 2 * (n * n * n) = (n - 1) * n * (2 * n - 1) + n * (3 * n - 1), the first product is strictly below twice the cube, and the gap n * (3 * n - 1) is at least 2. At n = 4 the cube is 64, the sum of squares is 14, the quotient (3 * 4 * 7) / 6 is 14, and 14 < 64. The 2026-10-26 lake build of CubicReflexivityCount exited 0 in 13.456 seconds, with the module job at 2200 ms. Printed axioms are empty, or propext and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/CubicReflexivityCount.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is cubic reflexivity, the elimination split for every n at least 1, the gap bound 2, the strict comparison with twice the cube, and the n = 4 values 64, 14, 14, and 14 < 64. A measured tetron-homology reading, custody of the Paper 009 README title, the F004 realization-packet gap, noise sweeps, and the evaluator role stay outside this module. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "098a8328aaf0ee2a0cf97acda10cfd99636fb75ce37483bbb5b6f9bc8025c9dd",
+    "library": "CubicReflexivityCount (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build CubicReflexivityCount",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "CubicReflexivityCount",
+        "dag_node": "TFQ-0184",
+        "source": "lean4/CubicReflexivityCount.lean",
+        "sha256": "5523235f3c108519dc4d758ae660a6d3a603b07b18febe5b3e1d43717c0a69de",
+        "sha256_after_build": "5523235f3c108519dc4d758ae660a6d3a603b07b18febe5b3e1d43717c0a69de",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 2200,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "CubicReflexivityCount.cubicReflexivity",
+          "CubicReflexivityCount.eliminationSplit",
+          "CubicReflexivityCount.gapAtLeastTwo",
+          "CubicReflexivityCount.eliminationBelowTwiceCube",
+          "CubicReflexivityCount.fourCube",
+          "CubicReflexivityCount.fourSumOfSquares",
+          "CubicReflexivityCount.fourClosedForm",
+          "CubicReflexivityCount.fourCountBelowCube"
+        ],
+        "axioms": {
+          "CubicReflexivityCount.cubicReflexivity": [],
+          "CubicReflexivityCount.eliminationSplit": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CubicReflexivityCount.gapAtLeastTwo": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CubicReflexivityCount.eliminationBelowTwiceCube": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CubicReflexivityCount.fourCube": [],
+          "CubicReflexivityCount.fourSumOfSquares": [],
+          "CubicReflexivityCount.fourClosedForm": [],
+          "CubicReflexivityCount.fourCountBelowCube": []
+        },
+        "output": "'CubicReflexivityCount.cubicReflexivity' does not depend on any axioms\n'CubicReflexivityCount.eliminationSplit' depends on axioms: [propext, Quot.sound]\n'CubicReflexivityCount.gapAtLeastTwo' depends on axioms: [propext, Quot.sound]\n'CubicReflexivityCount.eliminationBelowTwiceCube' depends on axioms: [propext, Quot.sound]\n'CubicReflexivityCount.fourCube' does not depend on any axioms\n'CubicReflexivityCount.fourSumOfSquares' does not depend on any axioms\n'CubicReflexivityCount.fourClosedForm' does not depend on any axioms\n'CubicReflexivityCount.fourCountBelowCube' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/tfq-0184.py"
+    ],
+    "exit_code": 0,
+    "output": "cubic reflexivity and split for n=1..29; n=4 cube=64 sumsq=14 closed=14 below=14<64\nTFQ-0184 INDEPENDENT CHECKER PASSED: checks=604 failed=0\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

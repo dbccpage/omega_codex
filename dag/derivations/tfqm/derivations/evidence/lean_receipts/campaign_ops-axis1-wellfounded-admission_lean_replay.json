@@ -1,0 +1,81 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Lean module ObserverPresheafAxis1WellfoundedAdmission compiles under Lean 4.35.0. Each printed axiom list is a subset of propext, Classical.choice and Quot.sound. The finite chain is checked. The Genesis theorem collapsed_of_no_insts is not re-run, and the node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "This receipt records that lean4/ObserverPresheafAxis1WellfoundedAdmission.lean type-checks and which axioms its #print axioms lines report. It records the three-candidate predecessor table, the admission equations for every base assignment, and the two closed base assignments. It does not re-run collapsed_of_no_insts and it does not relate that theorem to the admission gate.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "2d779288c1f3c072c4c14a2de756032026750f0ed53ee7f8fbe10006850332c9",
+    "library": "ObserverPresheafAxis1WellfoundedAdmission (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build ObserverPresheafAxis1WellfoundedAdmission",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "ObserverPresheafAxis1WellfoundedAdmission",
+        "dag_node": "OPS-AXIS1-WELLFOUNDED-ADMISSION",
+        "source": "lean4/ObserverPresheafAxis1WellfoundedAdmission.lean",
+        "sha256": "8fb9fa4432cc9e8b8255d3b6d5c7fb67ef18630b4fa9dc5c6626526a621e6056",
+        "sha256_after_build": "8fb9fa4432cc9e8b8255d3b6d5c7fb67ef18630b4fa9dc5c6626526a621e6056",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 770,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ObserverPresheafAxis1WellfoundedAdmission.pred0",
+          "ObserverPresheafAxis1WellfoundedAdmission.pred1",
+          "ObserverPresheafAxis1WellfoundedAdmission.pred2",
+          "ObserverPresheafAxis1WellfoundedAdmission.adm0",
+          "ObserverPresheafAxis1WellfoundedAdmission.adm1",
+          "ObserverPresheafAxis1WellfoundedAdmission.adm2",
+          "ObserverPresheafAxis1WellfoundedAdmission.none0",
+          "ObserverPresheafAxis1WellfoundedAdmission.none1",
+          "ObserverPresheafAxis1WellfoundedAdmission.none2",
+          "ObserverPresheafAxis1WellfoundedAdmission.zb0",
+          "ObserverPresheafAxis1WellfoundedAdmission.zb1",
+          "ObserverPresheafAxis1WellfoundedAdmission.zb2",
+          "ObserverPresheafAxis1WellfoundedAdmission.zero0",
+          "ObserverPresheafAxis1WellfoundedAdmission.zero1",
+          "ObserverPresheafAxis1WellfoundedAdmission.zero2"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ObserverPresheafAxis1WellfoundedAdmission.pred0": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.pred1": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.pred2": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.adm0": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.adm1": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.adm2": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.none0": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.none1": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.none2": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.zb0": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.zb1": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.zb2": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.zero0": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.zero1": ["propext"],
+          "ObserverPresheafAxis1WellfoundedAdmission.zero2": ["propext"]
+        },
+        "output": "ObserverPresheafAxis1WellfoundedAdmission.pred0 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.pred1 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.pred2 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.adm0 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.adm1 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.adm2 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.none0 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.none1 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.none2 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.zb0 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.zb1 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.zb2 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.zero0 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.zero1 depends on axioms: [propext]\nObserverPresheafAxis1WellfoundedAdmission.zero2 depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

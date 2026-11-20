@@ -1,0 +1,203 @@
+{
+  "schema": "foundation_reading_receipt.v1",
+  "complete": false,
+  "recorded_at": "2026-11-13T21:08:21.425285+00:00",
+  "pdf": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf",
+    "sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3"
+  },
+  "pages_read_and_visually_inspected": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "source_fragments_read": 720,
+  "prior_inventory_sha256": "d63fa804fc8120aa530d41a048318bef9b4223d84e0891dd084f170adb25a984",
+  "prior_artifact_bindings_revalidated": 155,
+  "prior_lean_modules_revalidated": 22,
+  "prior_review": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/foundation_review.md",
+    "sha256": "25ea4b80caf1698c08648032d45d4b9ff09e995faaa2181615af0b9f9aef0567",
+    "text": "# Foundational claims: review in progress\n\nStatus: automated draft, awaiting human review. This is a partial audit, not a verdict on all 247 pages. The paper is the supplied August 14, 2026 manuscript by Jennifer Lorraine Nielsen, SHA-256 `73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3`.\n\nThe source transcription preserves PDF page boundaries and extracted line numbers. Mathematical typography still needs visual comparison. Page 22 was rendered and checked: the disputed real-charge definition and fundamental-group domain are present in the PDF itself. Other entries below are source-text findings awaiting page-image comparison and formalization unless explicitly stated otherwise.\n\nThe distinctions used here follow the supplied example: what the paper calculates, what it assumes, and what it claims. An assumption is not an error merely because it is supplied. An inference is defective when its stated premises do not establish its conclusion. The cost of a repair is the additional structure, restriction, theorem, or empirical input it needs.\n\n## 1. The field-to-bundle construction needs gluing data\n\n**Location:** Definition 1 and Theorem 1, PDF pp. 13–15, printed lines 267–313.\n\nThe data list gives a smooth manifold of values at each point and calls the selected assignment smooth. It does not specify the topology or smooth structure on the disjoint union relative to which that assignment is smooth. In the proof, smoothly varying local identifications and transition maps valued in the selected group are introduced by an appeal to local physical description. Those are additional compatibility data, not consequences of the fibers being individually diffeomorphic.\n\n**Repair and price:** supply a compatible local trivialization atlas (or transition cocycle with its smoothness and gluing hypotheses), construct the bundle, then define smooth sections. This gives a conditional reconstruction theorem. It does not derive a gauge group or bundle topology from the bare concept of a field. Mathlib's `FiberBundleCore` already provides the appropriate construction interface; do not duplicate it. Formalization pending.\n\n## 2. A nontrivial structure group does not make a bundle nontrivial\n\n**Location:** Remark 1, PDF p. 15, printed lines 314–321.\n\nThe claimed implication fails for the product principal bundle `M × U(1) → M`. The group acts freely on the second coordinate and is nontrivial; the bundle has the global section `x ↦ (x,1)` and is trivial by construction. Group nontriviality, nonzero curvature, nontrivial holonomy, and nontrivial bundle topology are four distinct properties.\n\n**Repair and price:** replace the implication with an explicit topological obstruction, such as an appropriate nonzero characteristic class. Such an obstruction must be established for the particular bundle. Formalization pending.\n\n## 3. The derivative formula uses more than an arbitrary smooth fiber\n\n**Location:** Theorem 2, PDF pp. 15–16, printed lines 330–346.\n\nDefinition 1 allows any smooth manifold as fiber. The displayed difference of two fiber values and division by a real parameter are not defined on a general manifold. A horizontal distribution can define a vertical component of the derivative of a section, but that is not the displayed subtraction formula. The local expression `∂ + A` acting linearly on field values additionally needs a representation and a vector bundle.\n\n**Repair and price:** either restrict the statement to vector bundles with linear connections, or write the general Ehresmann-connection derivative as a vertical tangent vector. Distinguish a connection on the whole bundle from knowledge of the derivative of one selected section. Formalization pending.\n\n## 4. Lie algebra coupling does not imply a topologically nontrivial bundle\n\n**Location:** Theorem 5, PDF pp. 20–21, and Theorem 9, p. 25.\n\nThe curvature expansion is a legitimate algebraic calculation under the stated local conventions. The inference from its nonzero cross bracket to topological nontriviality is not.\n\nA concrete test uses the two-dimensional real affine Lie algebra. Let `X = diag(1,0)` and `Y = E₁₂`; then `[X,Y] = Y ≠ 0`. Their one-dimensional spans are Lie subalgebras and their vector-space sum is direct. On the **trivial** principal affine-group bundle over `R²`, take the global potential `A = X dx + Y dy`. Its curvature is `Y dx ∧ dy`, with a nonzero cross-sector term. The global product bundle remains trivial. This directly tests the implication in Theorem 9, without requiring a compact-group assumption absent from that theorem's antecedent.\n\n**Repair and price:** retain the local curvature decomposition, state the dimension and connection-extension hypotheses, and remove the equivalence with bundle triviality. A separate topological premise is needed for any topological conclusion. Existing exact matrix and Lie-algebra operations in `code/rust/src/lie_theory/lie_algebra.rs` can check this witness; no new matrix implementation is needed. Formal and Rust replay pending.\n\n## 5. Vanishing cross brackets are not absence of all interaction\n\n**Location:** Corollary 2 and the surrounding argument, PDF p. 21; Remark 13, p. 28.\n\nThe zero cross brackets of a direct-product Lie algebra establish a split curvature expression. They do not exclude a matter field charged under both factors. For example, the supplied representation and kinetic term `|dφ + i(q₁A₁ + q₂A₂)φ|²` couple a scalar to both Abelian potentials even though the two Lie algebras commute. This is an alternative dynamical model, not a claim that the manuscript has supplied that matter sector.\n\n**Repair and price:** restrict the result to the particular cross-curvature term, or explicitly exclude all shared matter representations and other gauge-invariant couplings. The exclusion is additional physical structure. Formalization pending.\n\n## 6. Definition 2 has a representative-dependent charge test\n\n**Location:** PDF p. 22, printed lines 493–505; visually confirmed against the PDF.\n\nThe formula permits real `q` and specifies each holonomy angle only modulo `2π`. The same identity element has representatives `0` and `2π`. At `q = 1/2`, the proposed identity test yields `exp(iq·0) = 1` but `exp(iq·2π) = -1`. It therefore does not define a predicate of the holonomy element as written. The proof of Theorem 6 also applies `χ_q` to a circle element although the paper has just defined its domain as the real cover and noted the descent restriction.\n\n**Exact formal target:** `lean4/GaugeChargePhaseDescent.lean` uses Mathlib's real circle exponential, rather than a finite surrogate. It proves that the half-charge rule does not descend, and characterizes descent for every real `q`: a function on the circle with the stated representative formula exists exactly when `q` is an integer. The kernel receipt is recorded separately; the module says nothing about bundle topology or measured charges.\n\n**Repair and price:** use integer characters of `U(1)` (with an explicit physical charge unit), or explicitly supply a lift and accept that the rule depends on that extra choice. Merely restricting to integers does **not** save Theorem 6 as stated: trivial holonomy then allows all integer charges, a proper discrete subset of the reals, while the holonomy remains trivial. The definition, the theorem, and downstream uses must be revised together.\n\n## 7. Ordinary fundamental-group holonomy needs an additional hypothesis\n\n**Location:** Definition 2, PDF p. 22, printed lines 493–495; visually confirmed.\n\nAn arbitrary connection does not give the stated representation of ordinary based homotopy classes. On the trivial `U(1)` bundle over `R²`, a connection with real potential `x dy` has curvature `dx ∧ dy`. A contractible unit-square loop has phase `exp(i)` (or its inverse under the opposite sign convention), while a constant loop has phase `1`. The loops represent the same fundamental-group element but have different holonomy.\n\n**Repair and price:** impose flatness when using ordinary fundamental-group representations, or use a path-based holonomy construction with an appropriate equivalence relation. The flat restriction cannot silently replace the curved Hopf connection later used in the paper. David Duncan's [Flat connections and holonomy](https://users.math.msu.edu/users/duncan42/FlatConnectionsAndHolonomy.pdf), §1, explicitly makes this flatness hypothesis. The differential-geometric counterexample has not yet been formalized here.\n\n## 8. Completeness is a separate premise, and classification does not select geometry\n\n**Location:** PDF pp. 21–24 and 28, Theorems 7 and 12.\n\nTheorem 7 explicitly assumes natural bijections from homotopy classes of maps to bundle isomorphism classes for every admissible base. Its inverse-map argument is the appropriate representability argument, subject to the chosen category and classification theorem. The surrounding prose does not derive that strong assumption from the existence of one unified gauge theory. Page 23 itself calls completeness a physical premise.\n\n**Repair and price:** list completeness as supplied, with its full quantifiers. A classifying object classifies bundles; it does not by this theorem supply a preferred metric, contact form, connection, dynamical action, spacetime interpretation, or mass operator. Each of those needs its own node. Do not turn homotopy equivalence into a preferred geometric identification. Formalization and category-hypothesis audit pending.\n\n## 9. Product structure groups split principal bundles over the same base\n\n**Location:** Definition 4 and Theorem 8, PDF pp. 24–25.\n\nFor a principal `G₁ × G₂` bundle, take the two associated quotient bundles and reconstruct the original as their fiber product over the **same** base. In local trivializations, split each transition function into its two components; the component cocycle identities follow immediately, and recombining them recovers the original cocycle. Neither a product decomposition of the base nor a tensor decomposition of its cohomology is required. Consequently the proposed cohomology-of-the-base obstruction in Theorem 8 does not establish failure of this principal-bundle factorization. The factors may individually be nontrivial.\n\n**Repair and price:** distinguish product base, product total bundle, fiber product over a fixed base, and reduction of structure group. If an obstruction to reducing a different group to a product subgroup is intended, specify that different reduction problem. Formalization pending; the review is not claiming a new classification theorem.\n\n## 10. The proposed intersection is not an intersection\n\n**Location:** Definition 5 and Remark 11, PDF p. 25, printed lines 610–624.\n\nA vector-space direct sum has zero intersection. Its cross Lie bracket can nevertheless be nonzero: the affine example in item 4 has zero intersection of the two one-dimensional spans but bracket span equal to the span of `Y`. Naming the cross bracket an intersection does not make the inclusion–exclusion equation a vector-space construction. The subtraction of subspaces in that formula is also unspecified.\n\n**Repair and price:** define an actual matched pair, semidirect product, quotient, or another specified algebraic construction and prove the required compatibility identities. It cannot be obtained merely by renaming a bracket. Formalization pending.\n\n## Dependency consequences and limits\n\nThe paper's own arrows from Theorem 6 and Theorem 7 to Theorem 12 are retained in `claim_dag.json`. An arrow records a cited dependence, not a valid implication. Failure of one offered proof does not prove its downstream conclusion false; it leaves that route unsupported. Independently claimed later proofs must still be inspected.\n\nNext: classify the introduction and its tables, visually audit pp. 13–29 beyond p. 22, split compound named statements, and continue with the group-selection and gravity claims on p. 30 onward. All later spectrum, generation, cosmology, anomaly, and ultraviolet claims remain unassessed. No numerical agreement or global no-parameter claim has been certified.\n\n## Lean and Bayesian appendix continuation\n\nThe formal_bayes_pending_review.md continuation checks the reconstructed conditional classifier and ring/holonomy kernels without promoting them to physical completeness. The Bayesian appendix is now read: its listed counts total 22 rather than 30, its residual vector and covariance are absent, its likelihood convention and category factors are inconsistent, and its posterior gap is arithmetically wrong. The valid conditional lower bound is retained. Eight earlier ledger assessments preserve their prior versions alongside these findings; the introductory/foundation fragment and full physical-specialization audits remain open.\n"
+  },
+  "render_command": "pdftoppm -f 13 -l 29 -r 110 -png <source_pdf> tmp/pdfs/foundation_review",
+  "inspected_renders": [
+    {
+      "path": "tmp/pdfs/foundation_review-013.png",
+      "pdf_page": 13,
+      "bytes": 276795,
+      "sha256": "d53fb7652f69f59c5448a9c52fadafb4e6fc39577c13ea83186492401547a860"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-014.png",
+      "pdf_page": 14,
+      "bytes": 281821,
+      "sha256": "10f91a2dcf28c9175b5cec446b08105961f167fb0110f4a3735b3efa6bd5bc41"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-015.png",
+      "pdf_page": 15,
+      "bytes": 311896,
+      "sha256": "c483f0a5d3c53c9d4a9c2d6f16ecc9ddd53e6e627a18820180d4689d74b26d66"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-016.png",
+      "pdf_page": 16,
+      "bytes": 259260,
+      "sha256": "5584745641fed0f1de2dbf138b42f9e74517e1447e90747f0b68cd82d45b4b5e"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-017.png",
+      "pdf_page": 17,
+      "bytes": 245810,
+      "sha256": "60769ec9cc2deac2930b079b6d849a982d3388a2b31db5ce319bc88dcff776b7"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-018.png",
+      "pdf_page": 18,
+      "bytes": 228672,
+      "sha256": "bdb773a30c73a5388dccbfdea0876f37574ea7efd847f6aa372df52c111fd2dc"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-019.png",
+      "pdf_page": 19,
+      "bytes": 242829,
+      "sha256": "fdc93fbe05984cda68eaf90115fb9ceda94682c4fcd7aa7aad69998576f392f5"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-020.png",
+      "pdf_page": 20,
+      "bytes": 241742,
+      "sha256": "60566afde90db20460636d4a6e1937e588d1b95cb38a874cde156e46dee444d8"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-021.png",
+      "pdf_page": 21,
+      "bytes": 305727,
+      "sha256": "9149df3f4c08e023af22c8ba75bfec956a5a41771bcbbba058d538f2d5ce5570"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-022.png",
+      "pdf_page": 22,
+      "bytes": 314623,
+      "sha256": "d019eac7609f6449850f2f018d322bc200bf8399be25ac45cd47afba2a8dc37a"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-023.png",
+      "pdf_page": 23,
+      "bytes": 270106,
+      "sha256": "6b15be842b4248f8920d998d5a2161490599a9513e4b85a7b400230f7a5509fc"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-024.png",
+      "pdf_page": 24,
+      "bytes": 291223,
+      "sha256": "cede492480190a0da15a8cf5d871d1e16374a9b80c37614e7e549cd6e523391e"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-025.png",
+      "pdf_page": 25,
+      "bytes": 318290,
+      "sha256": "2d498604a1204a735ae8ebd1696bd05f7d6805d6bd030c6603682d6a8363cdea"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-026.png",
+      "pdf_page": 26,
+      "bytes": 251349,
+      "sha256": "cb2656875dcbed3eec11575ebd4047f532459e48f5c5e3e27f2181ec080cfc73"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-027.png",
+      "pdf_page": 27,
+      "bytes": 283690,
+      "sha256": "47bd0cdf57f695bbfdf6741734fb0a878a15976d1666dcca8b65073d3adf5aeb"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-028.png",
+      "pdf_page": 28,
+      "bytes": 290143,
+      "sha256": "a7f768628c6b6de79e58cfdc62dc9239e74ec775e10ec49ca36a420040329302"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-029.png",
+      "pdf_page": 29,
+      "bytes": 103402,
+      "sha256": "768b12fa7cb832d4f44d7bf3b3e21f242042120297c23a91752293301c87a2e2"
+    }
+  ],
+  "detail_render": {
+    "path": "tmp/pdfs/foundation_figure3_detail.png",
+    "pdf_page": 14,
+    "bytes": 504732,
+    "sha256": "9af114cc5fe9bd974707a4f4902228d161e204747836ed5dafc05542e375918f",
+    "command": "pdftoppm -f 14 -l 14 -singlefile -r 180 -png <source_pdf> tmp/pdfs/foundation_figure3_detail"
+  },
+  "limits": [
+    "This records substantive reading and visual inspection, not complete atomic mapping.",
+    "The last rows of the p.18 table overlap the footer; the layout defect is retained.",
+    "Theorem 5 and Definition 5 print a vector sum +, not a direct-sum hypothesis. Earlier direct-sum wording is corrected in the review.",
+    "Figure 3 is a schematic projection; apparent crossings in the drawing are not a counterexample to disjoint Hopf fibers.",
+    "Thirteen source-formula transcription corrections and fifteen visual blocks are recorded. Full fragment/graph integration remains pending."
+  ],
+  "updated_review_sha256": "0018cb301bc23b682102e5f9e310df11380b74ff2602479cde5b6db0f9745f3d",
+  "new_lean_receipt": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json",
+    "sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe"
+  },
+  "visual_transcription": {
+    "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/foundation_visual_transcription.json",
+    "sha256": "31a52068a7956e7831a792060da1f882ea15fb59b22f170f2faa5ba397ef25a3"
+  },
+  "new_transcription_correction_ids": [
+    "foundation_cocycle_sum_hypothesis",
+    "foundation_sector_curvature_and_cross_term",
+    "foundation_curvature_expansion",
+    "foundation_entwine_printed_definition",
+    "foundation_first_chern_factor_sum",
+    "foundation_product_homotopy_as_printed",
+    "foundation_integral_kunneth_as_printed",
+    "foundation_gauge_coboundary",
+    "foundation_first_chern_integral_as_printed",
+    "foundation_classification_and_hopf_classes",
+    "foundation_hopf_fundamental_group_witness",
+    "foundation_all_chern_degrees_as_printed",
+    "foundation_universal_bundle_and_cohomology"
+  ],
+  "primary_sources_checked": [
+    {
+      "url": "https://users.math.msu.edu/users/duncan42/FlatConnectionsAndHolonomy.pdf",
+      "locator": "opening notation and section 1",
+      "support": "Connections on a fixed bundle versus gauge quotient; flatness hypothesis for ordinary fundamental-group holonomy."
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-th/0009058",
+      "locator": "Theorem 2 equation (18), printed p.6; equation (24), printed p.7",
+      "support": "Noether identities relate Lagrange expressions; electromagnetic double-divergence identity."
+    },
+    {
+      "url": "https://pi.math.cornell.edu/~hatcher/VBKT/VB.pdf",
+      "locator": "Theorem 3.2 printed p.78, PDF p.82; Chern character discussion printed p.111",
+      "support": "Chern rank restriction, total class beginning at one, and universal first-Chern generator."
+    }
+  ],
+  "unavailable_primary_source_attempts": [
+    {
+      "url": "https://math.ecnu.edu.cn/~bliu/files/Complex_manifolds_and_Kaehler_geometry/4.%20Chern%20class.pdf",
+      "result": "Fetch timed out; not accepted as inspected evidence."
+    }
+  ]
+}

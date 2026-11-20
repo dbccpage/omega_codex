@@ -1,0 +1,14 @@
+evidence/least_action/variety_graph_lean/mutations/m4.lean:116:37: error: Application type mismatch: The argument
+  Nat.zero_le k
+has type
+  0 ≤ k
+but is expected to have type
+  1 ≤ k
+in the application
+  Nat.succ_le_succ (Nat.zero_le k)
+evidence/least_action/variety_graph_lean/mutations/m4.lean:122:2: error: Type mismatch
+  k_ge_one hj
+has type
+  2 ≤ r
+but is expected to have type
+  1 ≤ r

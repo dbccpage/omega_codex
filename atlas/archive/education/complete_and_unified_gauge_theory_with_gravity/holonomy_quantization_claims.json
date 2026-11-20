@@ -1,0 +1,5081 @@
+{
+  "schema": "atomic_review_claims.v2",
+  "complete": false,
+  "source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "page_range": [
+    76,
+    85
+  ],
+  "scope": "Provisional source-linked assessments; all substantive extracted fragments assigned, but several component coefficients explicitly remain unverified and atomic completeness is not established.",
+  "claims": [
+    {
+      "id": "holonomy_higgs_analogy",
+      "source_ranges": [
+        [
+          76,
+          3,
+          9
+        ]
+      ],
+      "statement": "The Higgs potential is a single-frequency version of the full Beltrami geometry.",
+      "premises": [
+        "Standing-wave analogy; unspecified V_T"
+      ],
+      "verdict": "analogy_not_derivation",
+      "reason": "A scalar polynomial on field amplitudes and a differential operator on forms have different domains and types. An analogy supplies no map between them.",
+      "repair_cost": "Specify an effective-action reduction and a field/amplitude map; keep the analogy separate from its proof.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_076_line_003",
+        "page_076_line_004",
+        "page_076_line_005",
+        "page_076_line_006",
+        "page_076_line_007",
+        "page_076_line_008",
+        "page_076_line_009"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_076_line_003",
+          "pdf_page": 76,
+          "transcription_lf_line": 3429,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_004",
+          "pdf_page": 76,
+          "transcription_lf_line": 3430,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_005",
+          "pdf_page": 76,
+          "transcription_lf_line": 3431,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_006",
+          "pdf_page": 76,
+          "transcription_lf_line": 3432,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_007",
+          "pdf_page": 76,
+          "transcription_lf_line": 3433,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_008",
+          "pdf_page": 76,
+          "transcription_lf_line": 3434,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_009",
+          "pdf_page": 76,
+          "transcription_lf_line": 3435,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_higgs_projection",
+      "source_ranges": [
+        [
+          76,
+          10,
+          17
+        ]
+      ],
+      "statement": "Yukawa and Dirac structures are low-resolution substitutes for Beltrami overlaps and intrinsic spin.",
+      "premises": [
+        "Theorem 39 and Term III"
+      ],
+      "verdict": "unsupported_dependency",
+      "reason": "The proposed overlaps have a degree defect and the spinor identification is unproved. No coarse-graining map or approximation estimate is supplied.",
+      "repair_cost": "Derive a typed reduction with error control; independently audit Theorem 39.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_076_line_010",
+        "page_076_line_011",
+        "page_076_line_012",
+        "page_076_line_013",
+        "page_076_line_014",
+        "page_076_line_015",
+        "page_076_line_016",
+        "page_076_line_017"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_076_line_010",
+          "pdf_page": 76,
+          "transcription_lf_line": 3436,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_011",
+          "pdf_page": 76,
+          "transcription_lf_line": 3437,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_012",
+          "pdf_page": 76,
+          "transcription_lf_line": 3438,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_013",
+          "pdf_page": 76,
+          "transcription_lf_line": 3439,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_014",
+          "pdf_page": 76,
+          "transcription_lf_line": 3440,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_015",
+          "pdf_page": 76,
+          "transcription_lf_line": 3441,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_016",
+          "pdf_page": 76,
+          "transcription_lf_line": 3442,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_017",
+          "pdf_page": 76,
+          "transcription_lf_line": 3443,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_scalar_eigenmode",
+      "source_ranges": [
+        [
+          76,
+          18,
+          22
+        ]
+      ],
+      "statement": "The Higgs is the lowest scalar Beltrami eigenmode on S3.",
+      "premises": [
+        "B=star d on coexact one-forms"
+      ],
+      "verdict": "domain_mismatch",
+      "reason": "This operator acts on one-forms, not scalar functions. If scalar means a physical spin-zero representation rather than form degree, that representation and its mode must be specified.",
+      "repair_cost": "Define the physical scalar sector and its operator, eigenfunction and couplings.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_076_line_018",
+        "page_076_line_019",
+        "page_076_line_020",
+        "page_076_line_021",
+        "page_076_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_076_line_018",
+          "pdf_page": 76,
+          "transcription_lf_line": 3444,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_019",
+          "pdf_page": 76,
+          "transcription_lf_line": 3445,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_020",
+          "pdf_page": 76,
+          "transcription_lf_line": 3446,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_021",
+          "pdf_page": 76,
+          "transcription_lf_line": 3447,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_022",
+          "pdf_page": 76,
+          "transcription_lf_line": 3448,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_higgs_scale_prediction",
+      "source_ranges": [
+        [
+          76,
+          23,
+          31
+        ]
+      ],
+      "statement": "V_T resonates at v=246220 MeV, whose local quadratic approximation is the Higgs quartic and predicts 125 GeV.",
+      "premises": [
+        "Unspecified V_T; measured electroweak scale; free mu and lambda"
+      ],
+      "verdict": "unsupported_numerical_and_type_claim",
+      "reason": "No calculation of the resonance or effective potential appears here. A quartic is not a quadratic Taylor polynomial in the scalar amplitude. In the conventional normalization m_H^2=2 lambda v^2, so v alone does not predict m_H while lambda is free.",
+      "repair_cost": "Define and compute V_T and its effective scalar action, identifying numerical inputs and the expansion variable. Check later numerical sections independently.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_076_line_023",
+        "page_076_line_024",
+        "page_076_line_025",
+        "page_076_line_026",
+        "page_076_line_027",
+        "page_076_line_028",
+        "page_076_line_029",
+        "page_076_line_030",
+        "page_076_line_031"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_076_line_023",
+          "pdf_page": 76,
+          "transcription_lf_line": 3449,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_024",
+          "pdf_page": 76,
+          "transcription_lf_line": 3450,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_025",
+          "pdf_page": 76,
+          "transcription_lf_line": 3451,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_026",
+          "pdf_page": 76,
+          "transcription_lf_line": 3452,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_027",
+          "pdf_page": 76,
+          "transcription_lf_line": 3453,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_028",
+          "pdf_page": 76,
+          "transcription_lf_line": 3454,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_029",
+          "pdf_page": 76,
+          "transcription_lf_line": 3455,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_030",
+          "pdf_page": 76,
+          "transcription_lf_line": 3456,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_031",
+          "pdf_page": 76,
+          "transcription_lf_line": 3457,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_contact_orientation",
+      "source_ranges": [
+        [
+          76,
+          32,
+          35
+        ]
+      ],
+      "statement": "The contact volume gives a global orientation and alpha wedge d alpha is its torsion.",
+      "premises": [
+        "Contact alpha on S^(2n+1)"
+      ],
+      "verdict": "partly_conditional",
+      "reason": "Nonvanishing alpha wedge (d alpha)^n gives an orientation. Calling alpha wedge d alpha connection torsion needs a chosen tensor identification; it is a volume form only when n=1.",
+      "repair_cost": "Retain the orientation result and separately define the relevant connection and torsion.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_076_line_032",
+        "page_076_line_033",
+        "page_076_line_034",
+        "page_076_line_035"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_076_line_032",
+          "pdf_page": 76,
+          "transcription_lf_line": 3458,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_033",
+          "pdf_page": 76,
+          "transcription_lf_line": 3459,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_034",
+          "pdf_page": 76,
+          "transcription_lf_line": 3460,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_035",
+          "pdf_page": 76,
+          "transcription_lf_line": 3461,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_projected_torsion",
+      "source_ranges": [
+        [
+          76,
+          36,
+          44
+        ]
+      ],
+      "statement": "Nontrivial fiber holonomy forces D_omega A_Q nonzero and induces projected spacetime torsion.",
+      "premises": [
+        "Unified so(N) connection and undefined projection Pi"
+      ],
+      "verdict": "missing_map_and_invalid_holonomy_inference",
+      "reason": "A flat connection can have nontrivial holonomy. Moreover D_omega e is a vector-valued two-form while Pi(A_Q) has no stated degree or representation. Curvature and holonomy do not alone define this sum.",
+      "repair_cost": "Specify the embedding, projection, degrees and solder form; prove the result for this actual connection rather than using holonomy alone.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_076_line_036",
+        "page_076_line_037",
+        "page_076_line_038",
+        "page_076_line_039",
+        "page_076_line_040",
+        "page_076_line_041",
+        "page_076_line_042",
+        "page_076_line_043",
+        "page_076_line_044"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_076_line_036",
+          "pdf_page": 76,
+          "transcription_lf_line": 3462,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_037",
+          "pdf_page": 76,
+          "transcription_lf_line": 3463,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_038",
+          "pdf_page": 76,
+          "transcription_lf_line": 3464,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_039",
+          "pdf_page": 76,
+          "transcription_lf_line": 3465,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_040",
+          "pdf_page": 76,
+          "transcription_lf_line": 3466,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_041",
+          "pdf_page": 76,
+          "transcription_lf_line": 3467,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_042",
+          "pdf_page": 76,
+          "transcription_lf_line": 3468,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_043",
+          "pdf_page": 76,
+          "transcription_lf_line": 3469,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_076_line_044",
+          "pdf_page": 76,
+          "transcription_lf_line": 3470,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_chirality_reversal",
+      "source_ranges": [
+        [
+          76,
+          45,
+          45
+        ],
+        [
+          77,
+          3,
+          6
+        ],
+        [
+          78,
+          13,
+          16
+        ]
+      ],
+      "statement": "Alpha reversal negates its torsion three-form and forces chirality and a time arrow.",
+      "premises": [
+        "T=alpha wedge d alpha"
+      ],
+      "verdict": "repeated_sign_error",
+      "reason": "Both alpha and d alpha reverse, so their wedge is unchanged. A conjugate line bundle may negate c1, but this does not negate that three-form or prove physical chirality or time asymmetry.",
+      "repair_cost": "Correct the sign; define the field transformation and a separate dynamical argument. Section 12.4 remains to be audited.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_076_line_045",
+        "page_077_line_003",
+        "page_077_line_004",
+        "page_077_line_005",
+        "page_077_line_006",
+        "page_078_line_013",
+        "page_078_line_014",
+        "page_078_line_015",
+        "page_078_line_016"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_076_line_045",
+          "pdf_page": 76,
+          "transcription_lf_line": 3471,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_003",
+          "pdf_page": 77,
+          "transcription_lf_line": 3477,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_004",
+          "pdf_page": 77,
+          "transcription_lf_line": 3478,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_005",
+          "pdf_page": 77,
+          "transcription_lf_line": 3479,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_006",
+          "pdf_page": 77,
+          "transcription_lf_line": 3480,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_013",
+          "pdf_page": 78,
+          "transcription_lf_line": 3533,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_014",
+          "pdf_page": 78,
+          "transcription_lf_line": 3534,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_015",
+          "pdf_page": 78,
+          "transcription_lf_line": 3535,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_016",
+          "pdf_page": 78,
+          "transcription_lf_line": 3536,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_charge_conjugation",
+      "source_ranges": [
+        [
+          77,
+          7,
+          12
+        ]
+      ],
+      "statement": "Fiber reversal realizes charge conjugation and may not be a bundle symmetry.",
+      "premises": [
+        "Integer U(1) character; fixed base and group conventions"
+      ],
+      "verdict": "conditional_character_identity",
+      "reason": "Precomposing a character with inversion changes its weight sign. Full spinor charge conjugation also needs the conjugate representation and an antilinear spinor map. Bundle equivalence depends on whether base and group automorphisms are allowed.",
+      "repair_cost": "State the permitted automorphisms and construct the spinor transformation; do not infer a physical symmetry violation from a fixed-base bundle comparison alone.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_077_line_007",
+        "page_077_line_008",
+        "page_077_line_009",
+        "page_077_line_010",
+        "page_077_line_011",
+        "page_077_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_077_line_007",
+          "pdf_page": 77,
+          "transcription_lf_line": 3481,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_008",
+          "pdf_page": 77,
+          "transcription_lf_line": 3482,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_009",
+          "pdf_page": 77,
+          "transcription_lf_line": 3483,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_010",
+          "pdf_page": 77,
+          "transcription_lf_line": 3484,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_011",
+          "pdf_page": 77,
+          "transcription_lf_line": 3485,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_012",
+          "pdf_page": 77,
+          "transcription_lf_line": 3486,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_vertical_horizontal_roles",
+      "source_ranges": [
+        [
+          77,
+          13,
+          21
+        ]
+      ],
+      "statement": "Fibers are vertical phase lines while Beltrami potential lines are horizontal.",
+      "premises": [
+        "Hopf connection; earlier Reeb Beltrami example"
+      ],
+      "verdict": "partly_definition_inconsistent_identification",
+      "reason": "Vertical versus horizontal is a valid connection distinction. The previously used Reeb Beltrami eigenfield is vertical, so it cannot also establish the claimed horizontal flow.",
+      "repair_cost": "Specify a horizontal vector field or base curve and distinguish it from the Reeb field and the operator.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_077_line_013",
+        "page_077_line_014",
+        "page_077_line_015",
+        "page_077_line_016",
+        "page_077_line_017",
+        "page_077_line_018",
+        "page_077_line_019",
+        "page_077_line_020",
+        "page_077_line_021"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_077_line_013",
+          "pdf_page": 77,
+          "transcription_lf_line": 3487,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_014",
+          "pdf_page": 77,
+          "transcription_lf_line": 3488,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_015",
+          "pdf_page": 77,
+          "transcription_lf_line": 3489,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_016",
+          "pdf_page": 77,
+          "transcription_lf_line": 3490,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_017",
+          "pdf_page": 77,
+          "transcription_lf_line": 3491,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_018",
+          "pdf_page": 77,
+          "transcription_lf_line": 3492,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_019",
+          "pdf_page": 77,
+          "transcription_lf_line": 3493,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_020",
+          "pdf_page": 77,
+          "transcription_lf_line": 3494,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_021",
+          "pdf_page": 77,
+          "transcription_lf_line": 3495,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_twist_rate",
+      "source_ranges": [
+        [
+          77,
+          22,
+          26
+        ]
+      ],
+      "statement": "Every horizontal traversal spirals at a rate fixed by c1; trivial bundles have closing horizontal lifts.",
+      "premises": [
+        "Chern class used as local connection data"
+      ],
+      "verdict": "topology_does_not_fix_holonomy_rate",
+      "reason": "The Chern number fixes a total curvature period, not the holonomy of each loop or a speed. A trivial bundle can carry nonflat connections with nontrivial loop holonomy.",
+      "repair_cost": "Use a specified connection and path, compute holonomy, and give a temporal parametrization separately.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_077_line_022",
+        "page_077_line_023",
+        "page_077_line_024",
+        "page_077_line_025",
+        "page_077_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_077_line_022",
+          "pdf_page": 77,
+          "transcription_lf_line": 3496,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_023",
+          "pdf_page": 77,
+          "transcription_lf_line": 3497,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_024",
+          "pdf_page": 77,
+          "transcription_lf_line": 3498,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_025",
+          "pdf_page": 77,
+          "transcription_lf_line": 3499,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_026",
+          "pdf_page": 77,
+          "transcription_lf_line": 3500,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_phase_equals_time",
+      "source_ranges": [
+        [
+          77,
+          27,
+          30
+        ]
+      ],
+      "statement": "Schrodinger evolution is the Hopf phase action and Wick rotation maps its generator to time.",
+      "premises": [
+        "Hamiltonian identified with a scalar phase generator"
+      ],
+      "verdict": "generator_identification_unproved",
+      "reason": "Generic Hamiltonians change relative phases and move the projective state; a common phase acts trivially on it. No specified analytic continuation maps a compact periodic fiber to noncompact time.",
+      "repair_cost": "Define the Hamiltonian and continuation, its domain and observables; supply the extra dynamical/time structure.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_077_line_027",
+        "page_077_line_028",
+        "page_077_line_029",
+        "page_077_line_030"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_077_line_027",
+          "pdf_page": 77,
+          "transcription_lf_line": 3501,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_028",
+          "pdf_page": 77,
+          "transcription_lf_line": 3502,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_029",
+          "pdf_page": 77,
+          "transcription_lf_line": 3503,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_030",
+          "pdf_page": 77,
+          "transcription_lf_line": 3504,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_reeb_uniqueness",
+      "source_ranges": [
+        [
+          77,
+          31,
+          34
+        ],
+        [
+          77,
+          39,
+          43
+        ]
+      ],
+      "statement": "The Reeb field is the unique globally defined preferred vector field and unique complement to xi.",
+      "premises": [
+        "Fixed contact form"
+      ],
+      "verdict": "overstated_uniqueness",
+      "reason": "The two Reeb equations uniquely determine R for fixed alpha. A complement to ker alpha is not unique: R+X is transverse for every horizontal X. c1 alone does not select alpha, its scale or all these fields.",
+      "repair_cost": "Restrict uniqueness to the Reeb equations for supplied alpha and distinguish transversality, normalization and naturality requirements.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_077_line_031",
+        "page_077_line_032",
+        "page_077_line_033",
+        "page_077_line_034",
+        "page_077_line_039",
+        "page_077_line_040",
+        "page_077_line_041",
+        "page_077_line_042",
+        "page_077_line_043"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_077_line_031",
+          "pdf_page": 77,
+          "transcription_lf_line": 3505,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_032",
+          "pdf_page": 77,
+          "transcription_lf_line": 3506,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_033",
+          "pdf_page": 77,
+          "transcription_lf_line": 3507,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_034",
+          "pdf_page": 77,
+          "transcription_lf_line": 3508,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_039",
+          "pdf_page": 77,
+          "transcription_lf_line": 3513,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_040",
+          "pdf_page": 77,
+          "transcription_lf_line": 3514,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_041",
+          "pdf_page": 77,
+          "transcription_lf_line": 3515,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_042",
+          "pdf_page": 77,
+          "transcription_lf_line": 3516,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_043",
+          "pdf_page": 77,
+          "transcription_lf_line": 3517,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_wick_time_arrow",
+      "source_ranges": [
+        [
+          77,
+          35,
+          36
+        ],
+        [
+          78,
+          3,
+          12
+        ]
+      ],
+      "statement": "A preferred contact orientation must become the temporal direction and arrow under Wick rotation.",
+      "premises": [
+        "Assumed reflection symmetry of spatial directions and orientation of time"
+      ],
+      "verdict": "physical_premises_inserted",
+      "reason": "The proof imports a spatial/temporal distinction, parity condition and time orientation rather than deriving them. A screw analogy is not an analytic continuation or an entropy law.",
+      "repair_cost": "Specify the Lorentzian continuation and dynamics, and list orientation and thermodynamic assumptions independently.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_077_line_035",
+        "page_077_line_036",
+        "page_078_line_003",
+        "page_078_line_004",
+        "page_078_line_005",
+        "page_078_line_006",
+        "page_078_line_007",
+        "page_078_line_008",
+        "page_078_line_009",
+        "page_078_line_010",
+        "page_078_line_011",
+        "page_078_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_077_line_035",
+          "pdf_page": 77,
+          "transcription_lf_line": 3509,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_036",
+          "pdf_page": 77,
+          "transcription_lf_line": 3510,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_003",
+          "pdf_page": 78,
+          "transcription_lf_line": 3523,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_004",
+          "pdf_page": 78,
+          "transcription_lf_line": 3524,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_005",
+          "pdf_page": 78,
+          "transcription_lf_line": 3525,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_006",
+          "pdf_page": 78,
+          "transcription_lf_line": 3526,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_007",
+          "pdf_page": 78,
+          "transcription_lf_line": 3527,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_008",
+          "pdf_page": 78,
+          "transcription_lf_line": 3528,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_009",
+          "pdf_page": 78,
+          "transcription_lf_line": 3529,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_010",
+          "pdf_page": 78,
+          "transcription_lf_line": 3530,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_011",
+          "pdf_page": 78,
+          "transcription_lf_line": 3531,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_012",
+          "pdf_page": 78,
+          "transcription_lf_line": 3532,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_fixed_holonomy",
+      "source_ranges": [
+        [
+          77,
+          37,
+          38
+        ],
+        [
+          78,
+          17,
+          23
+        ]
+      ],
+      "statement": "Every closed base curve fails to close by 2pi c1=2pi, giving one forward time unit.",
+      "premises": [
+        "Hopf bundle c1=1"
+      ],
+      "verdict": "wrong_loop_period_and_identity_phase",
+      "reason": "Curvature integrates to 2pi over a generating closed two-cycle, not every spanning disk. A loop can have arbitrary small holonomy. A 2pi U(1) phase is the identity, so it does not make its horizontal lift fail to close.",
+      "repair_cost": "Distinguish total Chern period, loop holonomy and a chosen real lift of phase. Remove the universal rate and temporal conclusion.",
+      "formal_status": "The existing theorem equates the circle phases at zero and 2*pi. It does not calculate connection holonomy on arbitrary loops, identify time evolution, or derive an arrow of time.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "formal_evidence": [
+        {
+          "declaration": "GaugeChargePhaseDescent.same_circle_phase",
+          "source": "lean4/GaugeChargePhaseDescent.lean",
+          "source_sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+          "receipt": "phase_descent_lean_receipt.json",
+          "receipt_sha256": "3ff4e396d5e3863b70f30e333b2bd841e48414f0fb23b024a6b3b13cd384d685",
+          "scope": "The existing theorem equates the circle phases at zero and 2*pi. It does not calculate connection holonomy on arbitrary loops, identify time evolution, or derive an arrow of time."
+        }
+      ],
+      "source_unit_ids": [
+        "page_077_line_037",
+        "page_077_line_038",
+        "page_078_line_017",
+        "page_078_line_018",
+        "page_078_line_019",
+        "page_078_line_020",
+        "page_078_line_021",
+        "page_078_line_022",
+        "page_078_line_023"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_077_line_037",
+          "pdf_page": 77,
+          "transcription_lf_line": 3511,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_077_line_038",
+          "pdf_page": 77,
+          "transcription_lf_line": 3512,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_017",
+          "pdf_page": 78,
+          "transcription_lf_line": 3537,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_018",
+          "pdf_page": 78,
+          "transcription_lf_line": 3538,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_019",
+          "pdf_page": 78,
+          "transcription_lf_line": 3539,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_020",
+          "pdf_page": 78,
+          "transcription_lf_line": 3540,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_021",
+          "pdf_page": 78,
+          "transcription_lf_line": 3541,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_022",
+          "pdf_page": 78,
+          "transcription_lf_line": 3542,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_023",
+          "pdf_page": 78,
+          "transcription_lf_line": 3543,
+          "transcription_column": 1
+        }
+      ],
+      "formal_declarations": [
+        "GaugeChargePhaseDescent.same_circle_phase"
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_phase_projection_entropy",
+      "source_ranges": [
+        [
+          78,
+          24,
+          27
+        ]
+      ],
+      "statement": "Discarding the Hopf fiber phase produces a mixed reduced state via a partial trace.",
+      "premises": [
+        "For the checked matrix counterexample: a finite complex vector with unit norm and phases in the actual complex unit circle.",
+        "A physical finite mixture additionally requires nonnegative weights summing to one; the checked affine-average identity only needs their sum to be one.",
+        "A tensor-product decomposition, physical partial-trace map, entropy functional and dynamics must be separately supplied for the broader source claim."
+      ],
+      "verdict": "quotient_not_tensor_trace",
+      "reason": "The Hopf phase quotient identifies a normalized vector with its ray. Its rank-one matrix is unchanged by every global phase and by phase averaging. Partial trace instead requires a Hilbert tensor factorization and an actual state on it.",
+      "repair_cost": "Define subsystem, tensor product, state and channel if a partial trace is intended; phase quotient alone preserves purity.",
+      "formal_status": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "formal_evidence": [
+        {
+          "declaration": "GaugePhaseInformationLoss.circle_outer_invariant",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.outer_hermitian",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.normalized_outer_idempotent",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.normalized_outer_trace",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.finite_phase_average",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        }
+      ],
+      "source_unit_ids": [
+        "page_078_line_024",
+        "page_078_line_025",
+        "page_078_line_026",
+        "page_078_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_078_line_024",
+          "pdf_page": 78,
+          "transcription_lf_line": 3544,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_025",
+          "pdf_page": 78,
+          "transcription_lf_line": 3545,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_026",
+          "pdf_page": 78,
+          "transcription_lf_line": 3546,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_027",
+          "pdf_page": 78,
+          "transcription_lf_line": 3547,
+          "transcription_column": 1
+        }
+      ],
+      "formal_declarations": [
+        "GaugePhaseInformationLoss.circle_outer_invariant",
+        "GaugePhaseInformationLoss.outer_hermitian",
+        "GaugePhaseInformationLoss.normalized_outer_idempotent",
+        "GaugePhaseInformationLoss.normalized_outer_trace",
+        "GaugePhaseInformationLoss.finite_phase_average"
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_topological_entropy_bound",
+      "source_ranges": [
+        [
+          78,
+          28,
+          34
+        ]
+      ],
+      "statement": "Nonzero c1 forces measurement disturbance, entanglement and a positive entropy lower bound.",
+      "premises": [
+        "For the checked matrix counterexample: a finite complex vector with unit norm and phases in the actual complex unit circle.",
+        "A physical finite mixture additionally requires nonnegative weights summing to one; the checked affine-average identity only needs their sum to be one.",
+        "A tensor-product decomposition, physical partial-trace map, entropy functional and dynamics must be separately supplied for the broader source claim."
+      ],
+      "verdict": "state_and_channel_missing",
+      "reason": "A nontrivial bundle does not specify a density operator, measurement instrument, subsystem factorization or entropy functional. The nontrivial Hopf bundle of normalized pure states maps precisely to pure ray projectors.",
+      "repair_cost": "Supply the state family, measurement/channel and entropy definition, then prove a bound with its quantifiers; do not infer it from c1 alone.",
+      "formal_status": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "formal_evidence": [
+        {
+          "declaration": "GaugePhaseInformationLoss.circle_outer_invariant",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.outer_hermitian",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.normalized_outer_idempotent",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.normalized_outer_trace",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.finite_phase_average",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        }
+      ],
+      "source_unit_ids": [
+        "page_078_line_028",
+        "page_078_line_029",
+        "page_078_line_030",
+        "page_078_line_031",
+        "page_078_line_032",
+        "page_078_line_033",
+        "page_078_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_078_line_028",
+          "pdf_page": 78,
+          "transcription_lf_line": 3548,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_029",
+          "pdf_page": 78,
+          "transcription_lf_line": 3549,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_030",
+          "pdf_page": 78,
+          "transcription_lf_line": 3550,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_031",
+          "pdf_page": 78,
+          "transcription_lf_line": 3551,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_032",
+          "pdf_page": 78,
+          "transcription_lf_line": 3552,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_033",
+          "pdf_page": 78,
+          "transcription_lf_line": 3553,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_034",
+          "pdf_page": 78,
+          "transcription_lf_line": 3554,
+          "transcription_column": 1
+        }
+      ],
+      "formal_declarations": [
+        "GaugePhaseInformationLoss.circle_outer_invariant",
+        "GaugePhaseInformationLoss.outer_hermitian",
+        "GaugePhaseInformationLoss.normalized_outer_idempotent",
+        "GaugePhaseInformationLoss.normalized_outer_trace",
+        "GaugePhaseInformationLoss.finite_phase_average"
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_second_law",
+      "source_ranges": [
+        [
+          78,
+          35,
+          39
+        ]
+      ],
+      "statement": "Every fiber revolution irreversibly adds entropy, deriving the second law.",
+      "premises": [
+        "For the checked matrix counterexample: a finite complex vector with unit norm and phases in the actual complex unit circle.",
+        "A physical finite mixture additionally requires nonnegative weights summing to one; the checked affine-average identity only needs their sum to be one.",
+        "A tensor-product decomposition, physical partial-trace map, entropy functional and dynamics must be separately supplied for the broader source claim."
+      ],
+      "verdict": "dynamics_and_monotonicity_missing",
+      "reason": "A full phase revolution returns the same ray and density matrix. A monotone entropy law needs specified dynamics, coarse graining and initial-state assumptions; topology alone supplies none.",
+      "repair_cost": "Define a physical evolution and entropy, and prove monotonicity under explicit assumptions, including what records phase winding.",
+      "formal_status": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "formal_evidence": [
+        {
+          "declaration": "GaugePhaseInformationLoss.circle_outer_invariant",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.outer_hermitian",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.normalized_outer_idempotent",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.normalized_outer_trace",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        },
+        {
+          "declaration": "GaugePhaseInformationLoss.finite_phase_average",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt": "phase_information_lean_receipt.json",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "scope": "Five existing kernel-checked matrix/circle identities show that global phase and finite normalized phase averages preserve the same Hermitian trace-one idempotent. The interpretation as a pure quantum state and the entropy conclusion are written bridges; no continuous partial trace, entropy functional or thermodynamic law is formalized."
+        }
+      ],
+      "source_unit_ids": [
+        "page_078_line_035",
+        "page_078_line_036",
+        "page_078_line_037",
+        "page_078_line_038",
+        "page_078_line_039"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_078_line_035",
+          "pdf_page": 78,
+          "transcription_lf_line": 3555,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_036",
+          "pdf_page": 78,
+          "transcription_lf_line": 3556,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_037",
+          "pdf_page": 78,
+          "transcription_lf_line": 3557,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_038",
+          "pdf_page": 78,
+          "transcription_lf_line": 3558,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_039",
+          "pdf_page": 78,
+          "transcription_lf_line": 3559,
+          "transcription_column": 1
+        }
+      ],
+      "formal_declarations": [
+        "GaugePhaseInformationLoss.circle_outer_invariant",
+        "GaugePhaseInformationLoss.outer_hermitian",
+        "GaugePhaseInformationLoss.normalized_outer_idempotent",
+        "GaugePhaseInformationLoss.normalized_outer_trace",
+        "GaugePhaseInformationLoss.finite_phase_average"
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_effective_curvature",
+      "source_ranges": [
+        [
+          78,
+          40,
+          46
+        ]
+      ],
+      "statement": "Projecting fiber curvature modifies Einstein equations without matter.",
+      "premises": [
+        "R_eff=R_LC+Pi(F_S1)"
+      ],
+      "verdict": "undefined_projection",
+      "reason": "The map Pi, tensor types, action and effective equation have not been defined; nonzero topology does not determine a local stress tensor.",
+      "repair_cost": "Derive a reduction with typed curvature maps and calculate the resulting effective action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_078_line_040",
+        "page_078_line_041",
+        "page_078_line_042",
+        "page_078_line_043",
+        "page_078_line_044",
+        "page_078_line_045",
+        "page_078_line_046"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_078_line_040",
+          "pdf_page": 78,
+          "transcription_lf_line": 3560,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_041",
+          "pdf_page": 78,
+          "transcription_lf_line": 3561,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_042",
+          "pdf_page": 78,
+          "transcription_lf_line": 3562,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_043",
+          "pdf_page": 78,
+          "transcription_lf_line": 3563,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_044",
+          "pdf_page": 78,
+          "transcription_lf_line": 3564,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_045",
+          "pdf_page": 78,
+          "transcription_lf_line": 3565,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_078_line_046",
+          "pdf_page": 78,
+          "transcription_lf_line": 3566,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_noncontractible_hopf_loops",
+      "source_ranges": [
+        [
+          79,
+          3,
+          7
+        ]
+      ],
+      "statement": "Nonzero c1 produces noncontractible cycles with nontrivial phase transport.",
+      "premises": [
+        "Hopf base CP^n or total S^(2n+1), n>=1"
+      ],
+      "verdict": "wrong_topological_explanation",
+      "reason": "Both base and total are simply connected for n>=1. Holonomy can occur along contractible loops because curvature is nonzero. The fiber is a circle, but its loops are contractible in the total sphere.",
+      "repair_cost": "Identify the path domain and use curvature-dependent holonomy rather than nonexistent base or total pi1 classes.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_079_line_003",
+        "page_079_line_004",
+        "page_079_line_005",
+        "page_079_line_006",
+        "page_079_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_003",
+          "pdf_page": 79,
+          "transcription_lf_line": 3572,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_004",
+          "pdf_page": 79,
+          "transcription_lf_line": 3573,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_005",
+          "pdf_page": 79,
+          "transcription_lf_line": 3574,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_006",
+          "pdf_page": 79,
+          "transcription_lf_line": 3575,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_007",
+          "pdf_page": 79,
+          "transcription_lf_line": 3576,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_cosmological_fiber_integral",
+      "source_ranges": [
+        [
+          79,
+          8,
+          13
+        ]
+      ],
+      "statement": "The integral of F_S1 over a circle is a topology-fixed cosmological constant.",
+      "premises": [
+        "Curvature two-form; integration over S1"
+      ],
+      "verdict": "degree_and_reduction_error",
+      "reason": "An ordinary two-form pulls back to zero on a one-dimensional circle and cannot give the claimed nonzero scalar integral. Fiber integration of a two-form would instead produce a one-form on the base.",
+      "repair_cost": "Specify a contraction, measure and effective-action calculation with units. Neither operation is the printed integral.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_079_line_008",
+        "page_079_line_009",
+        "page_079_line_010",
+        "page_079_line_011",
+        "page_079_line_012",
+        "page_079_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_008",
+          "pdf_page": 79,
+          "transcription_lf_line": 3577,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_009",
+          "pdf_page": 79,
+          "transcription_lf_line": 3578,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_010",
+          "pdf_page": 79,
+          "transcription_lf_line": 3579,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_011",
+          "pdf_page": 79,
+          "transcription_lf_line": 3580,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_012",
+          "pdf_page": 79,
+          "transcription_lf_line": 3581,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_013",
+          "pdf_page": 79,
+          "transcription_lf_line": 3582,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_verlinde_novelty",
+      "source_ranges": [
+        [
+          79,
+          14,
+          18
+        ]
+      ],
+      "statement": "The geometric foundation of the Verlinde formula was previously unidentified.",
+      "premises": [
+        "Historical claim about the literature"
+      ],
+      "verdict": "overbroad_novelty",
+      "reason": "Witten 1989 already gives a geometric Chern-Simons/surgery account, including Hopf-link amplitudes and a derivation of the fusion formula. This does not validate a new generalization to the manuscript action.",
+      "repair_cost": "Narrow the claimed novelty to a precise new theorem and compare it with the existing construction.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "primary_source": {
+        "url": "https://www.ias.edu/sites/default/files/sns/%5B115%5DCommMathPhys121-1989.pdf",
+        "location": "Witten 1989, sections 1, 3 and 4.5; equations (4.38)-(4.39)",
+        "scope": "Original pure Chern-Simons construction and its quantum observables, not the manuscript action."
+      },
+      "source_unit_ids": [
+        "page_079_line_014",
+        "page_079_line_015",
+        "page_079_line_016",
+        "page_079_line_017",
+        "page_079_line_018"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_014",
+          "pdf_page": 79,
+          "transcription_lf_line": 3583,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_015",
+          "pdf_page": 79,
+          "transcription_lf_line": 3584,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_016",
+          "pdf_page": 79,
+          "transcription_lf_line": 3585,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_017",
+          "pdf_page": 79,
+          "transcription_lf_line": 3586,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_018",
+          "pdf_page": 79,
+          "transcription_lf_line": 3587,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_total_verlinde",
+      "source_ranges": [
+        [
+          79,
+          19,
+          29
+        ],
+        [
+          81,
+          5,
+          11
+        ]
+      ],
+      "statement": "Verlinde computes the full interacting theory for every shell and compact gauge group.",
+      "premises": [
+        "All fields assigned to the same Hopf shell"
+      ],
+      "verdict": "missing_theory_equivalence",
+      "reason": "Sharing a manifold does not equate two actions or their quantizations. The manuscript includes metric-dependent norm terms; no reduction to a pure Chern-Simons theory or equivalent modular category is proved.",
+      "repair_cost": "Specify the quantum theory and prove the reduction or restrict the result to a justified topological sector.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "primary_source": {
+        "url": "https://www.ias.edu/sites/default/files/sns/%5B115%5DCommMathPhys121-1989.pdf",
+        "location": "Witten 1989, sections 1, 3 and 4.5; equations (4.38)-(4.39)",
+        "scope": "Original pure Chern-Simons construction and its quantum observables, not the manuscript action."
+      },
+      "source_unit_ids": [
+        "page_079_line_019",
+        "page_079_line_020",
+        "page_079_line_021",
+        "page_079_line_022",
+        "page_079_line_023",
+        "page_079_line_024",
+        "page_079_line_025",
+        "page_079_line_026",
+        "page_079_line_027",
+        "page_079_line_028",
+        "page_079_line_029",
+        "page_081_line_005",
+        "page_081_line_006",
+        "page_081_line_007",
+        "page_081_line_008",
+        "page_081_line_009",
+        "page_081_line_010",
+        "page_081_line_011"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_019",
+          "pdf_page": 79,
+          "transcription_lf_line": 3588,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_020",
+          "pdf_page": 79,
+          "transcription_lf_line": 3589,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_021",
+          "pdf_page": 79,
+          "transcription_lf_line": 3590,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_022",
+          "pdf_page": 79,
+          "transcription_lf_line": 3591,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_023",
+          "pdf_page": 79,
+          "transcription_lf_line": 3592,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_024",
+          "pdf_page": 79,
+          "transcription_lf_line": 3593,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_025",
+          "pdf_page": 79,
+          "transcription_lf_line": 3594,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_026",
+          "pdf_page": 79,
+          "transcription_lf_line": 3595,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_027",
+          "pdf_page": 79,
+          "transcription_lf_line": 3596,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_028",
+          "pdf_page": 79,
+          "transcription_lf_line": 3597,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_029",
+          "pdf_page": 79,
+          "transcription_lf_line": 3598,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_005",
+          "pdf_page": 81,
+          "transcription_lf_line": 3690,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_006",
+          "pdf_page": 81,
+          "transcription_lf_line": 3691,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_007",
+          "pdf_page": 81,
+          "transcription_lf_line": 3692,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_008",
+          "pdf_page": 81,
+          "transcription_lf_line": 3693,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_009",
+          "pdf_page": 81,
+          "transcription_lf_line": 3694,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_010",
+          "pdf_page": 81,
+          "transcription_lf_line": 3695,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_011",
+          "pdf_page": 81,
+          "transcription_lf_line": 3696,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_compact_group_embedding",
+      "source_ranges": [
+        [
+          79,
+          30,
+          31
+        ]
+      ],
+      "statement": "Every compact Lie group embeds faithfully into some SU(N).",
+      "premises": [
+        "Compact Lie group, not arbitrary compact topological group"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "A faithful finite-dimensional unitary representation can be made determinant one by adjoining its inverse determinant. This establishes an embedding, not equality of gauge theories or quantum partition functions.",
+      "repair_cost": "Retain the embedding lemma with the dimension adjustment and Lie-group hypothesis; separately prove any dynamical use.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_079_line_030",
+        "page_079_line_031"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_030",
+          "pdf_page": 79,
+          "transcription_lf_line": 3599,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_031",
+          "pdf_page": 79,
+          "transcription_lf_line": 3600,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_chern_sign",
+      "source_ranges": [
+        [
+          79,
+          32,
+          34
+        ]
+      ],
+      "statement": "Each Hopf bundle is the tautological circle bundle with c1=1 by definition.",
+      "premises": [
+        "Choice of generator and circle-action convention"
+      ],
+      "verdict": "normalization_requires_convention",
+      "reason": "The usual tautological line has c1=-h for the positive hyperplane generator h. Dualizing or reversing the circle-action convention changes the sign. For n>1 a Chern number also specifies the evaluated two-cycle.",
+      "repair_cost": "Fix sign and normalization consistently, and name the generator/cycle instead of treating the convention as a physical asymmetry.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_079_line_032",
+        "page_079_line_033",
+        "page_079_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_032",
+          "pdf_page": 79,
+          "transcription_lf_line": 3601,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_033",
+          "pdf_page": 79,
+          "transcription_lf_line": 3602,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_034",
+          "pdf_page": 79,
+          "transcription_lf_line": 3603,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_fiber_linking",
+      "source_ranges": [
+        [
+          79,
+          35,
+          38
+        ]
+      ],
+      "statement": "Disjoint fibers imply linking number one in every Hopf sphere.",
+      "premises": [
+        "Two circular fibers in S^(2N-1)"
+      ],
+      "verdict": "invalid_linking_inference",
+      "reason": "Disjoint circles need not link even in dimension three. The usual linking number for p- and q-cycles requires p+q=m-1; two circles have that complementary dimension only in S3, not higher Hopf spheres.",
+      "repair_cost": "Restrict to the S3 Hopf-link calculation or define a different higher-dimensional invariant and prove its relation to c1.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_079_line_035",
+        "page_079_line_036",
+        "page_079_line_037",
+        "page_079_line_038"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_035",
+          "pdf_page": 79,
+          "transcription_lf_line": 3604,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_036",
+          "pdf_page": 79,
+          "transcription_lf_line": 3605,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_037",
+          "pdf_page": 79,
+          "transcription_lf_line": 3606,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_038",
+          "pdf_page": 79,
+          "transcription_lf_line": 3607,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_twist_is_verlinde",
+      "source_ranges": [
+        [
+          79,
+          39,
+          47
+        ]
+      ],
+      "statement": "Setting linking number one in a Casimir twist phase yields the Verlinde formula.",
+      "premises": [
+        "A level, representation and framing convention"
+      ],
+      "verdict": "different_modular_data",
+      "reason": "A representation twist phase is not the fusion-coefficient sum. Mutual linking and framing twist also need distinct definitions. Equation (42), not the single exponential, is the familiar fusion formula under its modular assumptions.",
+      "repair_cost": "Define the category, level, framing, twist and modular S data separately and prove their required identities.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_079_line_039",
+        "page_079_line_040",
+        "page_079_line_041",
+        "page_079_line_042",
+        "page_079_line_043",
+        "page_079_line_044",
+        "page_079_line_045",
+        "page_079_line_046",
+        "page_079_line_047"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_039",
+          "pdf_page": 79,
+          "transcription_lf_line": 3608,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_040",
+          "pdf_page": 79,
+          "transcription_lf_line": 3609,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_041",
+          "pdf_page": 79,
+          "transcription_lf_line": 3610,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_042",
+          "pdf_page": 79,
+          "transcription_lf_line": 3611,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_043",
+          "pdf_page": 79,
+          "transcription_lf_line": 3612,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_044",
+          "pdf_page": 79,
+          "transcription_lf_line": 3613,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_045",
+          "pdf_page": 79,
+          "transcription_lf_line": 3614,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_046",
+          "pdf_page": 79,
+          "transcription_lf_line": 3615,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_047",
+          "pdf_page": 79,
+          "transcription_lf_line": 3616,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_su2_modular_matrix",
+      "source_ranges": [
+        [
+          79,
+          48,
+          55
+        ]
+      ],
+      "statement": "Equation (41) is the SU(2) level-k modular S matrix.",
+      "premises": [
+        "Nonnegative integer k and half-integer labels 0 through k/2"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "The displayed sine matrix has the conventional SU(2) form. Importing that modular data does not derive it from the proposed torsion action.",
+      "repair_cost": "State the representation-theoretic input and retain half-integer indexing explicitly.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_079_line_048",
+        "page_079_line_049",
+        "page_079_line_050",
+        "page_079_line_051",
+        "page_079_line_052",
+        "page_079_line_053",
+        "page_079_line_054",
+        "page_079_line_055"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_079_line_048",
+          "pdf_page": 79,
+          "transcription_lf_line": 3617,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_049",
+          "pdf_page": 79,
+          "transcription_lf_line": 3618,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_050",
+          "pdf_page": 79,
+          "transcription_lf_line": 3619,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_051",
+          "pdf_page": 79,
+          "transcription_lf_line": 3620,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_052",
+          "pdf_page": 79,
+          "transcription_lf_line": 3621,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_053",
+          "pdf_page": 79,
+          "transcription_lf_line": 3622,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_054",
+          "pdf_page": 79,
+          "transcription_lf_line": 3623,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_079_line_055",
+          "pdf_page": 79,
+          "transcription_lf_line": 3624,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_fusion_coefficients",
+      "source_ranges": [
+        [
+          80,
+          3,
+          9
+        ]
+      ],
+      "statement": "Equation (42) computes SU(2) fusion coefficients.",
+      "premises": [
+        "The stated modular S matrix and valid integrable labels"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "This is the usual modular fusion expression with conjugation and denominator. The result concerns the specified fusion category, not arbitrary interacting correlation functions.",
+      "repair_cost": "Keep the domain and category explicit and prove any equivalence to the proposed physical theory.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_080_line_003",
+        "page_080_line_004",
+        "page_080_line_005",
+        "page_080_line_006",
+        "page_080_line_007",
+        "page_080_line_008",
+        "page_080_line_009"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_003",
+          "pdf_page": 80,
+          "transcription_lf_line": 3630,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_004",
+          "pdf_page": 80,
+          "transcription_lf_line": 3631,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_005",
+          "pdf_page": 80,
+          "transcription_lf_line": 3632,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_006",
+          "pdf_page": 80,
+          "transcription_lf_line": 3633,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_007",
+          "pdf_page": 80,
+          "transcription_lf_line": 3634,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_008",
+          "pdf_page": 80,
+          "transcription_lf_line": 3635,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_009",
+          "pdf_page": 80,
+          "transcription_lf_line": 3636,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_total_partition_formula",
+      "source_ranges": [
+        [
+          80,
+          10,
+          22
+        ]
+      ],
+      "statement": "Equation (43) gives the full partition function with Beltrami multiplicities as exponents.",
+      "premises": [
+        "Integrable weights, roots and unexplained m_alpha"
+      ],
+      "verdict": "formula_not_derived",
+      "reason": "The expression inserts spectral multiplicities into a quantum-dimension-like product without a state-sum or path-integral derivation. Its dependence on genus, manifold, insertions and framing is unspecified.",
+      "repair_cost": "Define m_alpha, the observable and its quantization, then derive the formula and its specializations.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_080_line_010",
+        "page_080_line_011",
+        "page_080_line_012",
+        "page_080_line_013",
+        "page_080_line_014",
+        "page_080_line_015",
+        "page_080_line_016",
+        "page_080_line_017",
+        "page_080_line_018",
+        "page_080_line_019",
+        "page_080_line_020",
+        "page_080_line_021",
+        "page_080_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_010",
+          "pdf_page": 80,
+          "transcription_lf_line": 3637,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_011",
+          "pdf_page": 80,
+          "transcription_lf_line": 3638,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_012",
+          "pdf_page": 80,
+          "transcription_lf_line": 3639,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_013",
+          "pdf_page": 80,
+          "transcription_lf_line": 3640,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_014",
+          "pdf_page": 80,
+          "transcription_lf_line": 3641,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_015",
+          "pdf_page": 80,
+          "transcription_lf_line": 3642,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_016",
+          "pdf_page": 80,
+          "transcription_lf_line": 3643,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_017",
+          "pdf_page": 80,
+          "transcription_lf_line": 3644,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_018",
+          "pdf_page": 80,
+          "transcription_lf_line": 3645,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_019",
+          "pdf_page": 80,
+          "transcription_lf_line": 3646,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_020",
+          "pdf_page": 80,
+          "transcription_lf_line": 3647,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_021",
+          "pdf_page": 80,
+          "transcription_lf_line": 3648,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_022",
+          "pdf_page": 80,
+          "transcription_lf_line": 3649,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_partition_count",
+      "source_ranges": [
+        [
+          80,
+          23,
+          26
+        ]
+      ],
+      "statement": "For SU(2) on S3 the partition function is k+1.",
+      "premises": [
+        "Counting half-integer integrable labels"
+      ],
+      "verdict": "count_not_partition_function",
+      "reason": "There are k+1 such labels; this does not identify a sphere partition function. In standard SU(2) Chern-Simons normalization Z(S3)=sqrt(2/(k+2))*sin(pi/(k+2)), whereas k+1 is the torus state count. At k=1 these are 1/sqrt(2) and 2.",
+      "repair_cost": "Specify the manifold and observable and retain the correct normalization; do not replace a partition function by a label count.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "primary_source": {
+        "url": "https://www.ias.edu/sites/default/files/sns/%5B115%5DCommMathPhys121-1989.pdf",
+        "location": "Witten 1989, sections 1, 3 and 4.5; equations (4.38)-(4.39)",
+        "scope": "Original pure Chern-Simons construction and its quantum observables, not the manuscript action."
+      },
+      "source_unit_ids": [
+        "page_080_line_023",
+        "page_080_line_024",
+        "page_080_line_025",
+        "page_080_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_023",
+          "pdf_page": 80,
+          "transcription_lf_line": 3650,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_024",
+          "pdf_page": 80,
+          "transcription_lf_line": 3651,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_025",
+          "pdf_page": 80,
+          "transcription_lf_line": 3652,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_026",
+          "pdf_page": 80,
+          "transcription_lf_line": 3653,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_unique_physical_tower",
+      "source_ranges": [
+        [
+          80,
+          27,
+          35
+        ]
+      ],
+      "statement": "Electromagnetism forces all gauge structure to be the complex Hopf tower.",
+      "premises": [
+        "U(1) electromagnetism and compatibility with other groups"
+      ],
+      "verdict": "compatibility_redefined_as_conclusion",
+      "reason": "A product U(1) times G gauge theory or an associated bundle can coexist with electromagnetism without having a sphere total bundle. The inference defines compatibility to mean the desired Hopf construction.",
+      "repair_cost": "State the extra universal-bundle, sphere and reduction hypotheses as inputs and prove the relevant classification without claiming empirical necessity.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_080_line_027",
+        "page_080_line_028",
+        "page_080_line_029",
+        "page_080_line_030",
+        "page_080_line_031",
+        "page_080_line_032",
+        "page_080_line_033",
+        "page_080_line_034",
+        "page_080_line_035"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_027",
+          "pdf_page": 80,
+          "transcription_lf_line": 3654,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_028",
+          "pdf_page": 80,
+          "transcription_lf_line": 3655,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_029",
+          "pdf_page": 80,
+          "transcription_lf_line": 3656,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_030",
+          "pdf_page": 80,
+          "transcription_lf_line": 3657,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_031",
+          "pdf_page": 80,
+          "transcription_lf_line": 3658,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_032",
+          "pdf_page": 80,
+          "transcription_lf_line": 3659,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_033",
+          "pdf_page": 80,
+          "transcription_lf_line": 3660,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_034",
+          "pdf_page": 80,
+          "transcription_lf_line": 3661,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_035",
+          "pdf_page": 80,
+          "transcription_lf_line": 3662,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_finite_hilbert",
+      "source_ranges": [
+        [
+          80,
+          36,
+          39
+        ]
+      ],
+      "statement": "The quantum Hilbert space of the full shell theory is finite of dimension V(k).",
+      "premises": [
+        "Theorem 34 and a Chern-Simons level"
+      ],
+      "verdict": "not_established",
+      "reason": "Compact manifolds can have infinite-dimensional L2 state spaces and infinitely many eigenmodes. A finite integrable-label set in a topological quantization does not truncate the stated field theory.",
+      "repair_cost": "Construct the physical Hilbert space with constraints and prove the finite-dimensional reduction.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_080_line_036",
+        "page_080_line_037",
+        "page_080_line_038",
+        "page_080_line_039"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_036",
+          "pdf_page": 80,
+          "transcription_lf_line": 3663,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_037",
+          "pdf_page": 80,
+          "transcription_lf_line": 3664,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_038",
+          "pdf_page": 80,
+          "transcription_lf_line": 3665,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_039",
+          "pdf_page": 80,
+          "transcription_lf_line": 3666,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_metric_independence",
+      "source_ranges": [
+        [
+          80,
+          40,
+          42
+        ]
+      ],
+      "statement": "The full action is topological and its closed-manifold partition function equals Hilbert dimension.",
+      "premises": [
+        "Norm terms with a Hodge star; arbitrary closed shell"
+      ],
+      "verdict": "wrong_scope_and_trace_identity",
+      "reason": "The star-dependent kinetic terms depend on the metric. Even a topological theory relates dimension to a trace on a product Sigma times S1, not every closed manifold partition function.",
+      "repair_cost": "Prove metric independence or remove it, specify the boundary/time decomposition and use the correct trace or gluing relation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "primary_source": {
+        "url": "https://www.ias.edu/sites/default/files/sns/%5B115%5DCommMathPhys121-1989.pdf",
+        "location": "Witten 1989, sections 1, 3 and 4.5; equations (4.38)-(4.39)",
+        "scope": "Original pure Chern-Simons construction and its quantum observables, not the manuscript action."
+      },
+      "source_unit_ids": [
+        "page_080_line_040",
+        "page_080_line_041",
+        "page_080_line_042"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_040",
+          "pdf_page": 80,
+          "transcription_lf_line": 3667,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_041",
+          "pdf_page": 80,
+          "transcription_lf_line": 3668,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_042",
+          "pdf_page": 80,
+          "transcription_lf_line": 3669,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_level_quantization",
+      "source_ranges": [
+        [
+          80,
+          43,
+          45
+        ]
+      ],
+      "statement": "Compactness quantizes k to a nonnegative integer and ensures finite dimension.",
+      "premises": [
+        "A compact shell"
+      ],
+      "verdict": "wrong_source_of_quantization",
+      "reason": "Chern-Simons level quantization comes from the transformation of the exponentiated action under large gauge transformations with a chosen normalization. Compactness alone gives no such law; nonnegativity is an additional convention/unitarity choice.",
+      "repair_cost": "Define the action, gauge group/global form and normalization and derive its admissible levels.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "primary_source": {
+        "url": "https://www.ias.edu/sites/default/files/sns/%5B115%5DCommMathPhys121-1989.pdf",
+        "location": "Witten 1989, sections 1, 3 and 4.5; equations (4.38)-(4.39)",
+        "scope": "Original pure Chern-Simons construction and its quantum observables, not the manuscript action."
+      },
+      "source_unit_ids": [
+        "page_080_line_043",
+        "page_080_line_044",
+        "page_080_line_045"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_043",
+          "pdf_page": 80,
+          "transcription_lf_line": 3670,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_044",
+          "pdf_page": 80,
+          "transcription_lf_line": 3671,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_045",
+          "pdf_page": 80,
+          "transcription_lf_line": 3672,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_exact_solvability",
+      "source_ranges": [
+        [
+          80,
+          46,
+          55
+        ],
+        [
+          81,
+          3,
+          4
+        ]
+      ],
+      "statement": "Each of the spectral theorem, Verlinde formula and algebraic torsion equation solves every interacting field exactly.",
+      "premises": [
+        "Three allegedly independent mechanisms"
+      ],
+      "verdict": "unsupported_solvability_inference",
+      "reason": "A spectral theorem does not compute an unknown spectrum or all interacting correlators. Fusion data do not solve arbitrary matter dynamics; the purported algebraic gravity equation was not derived.",
+      "repair_cost": "Specify the observables and provide constructive calculations or a proven equivalence for each claimed solution.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_080_line_046",
+        "page_080_line_047",
+        "page_080_line_048",
+        "page_080_line_049",
+        "page_080_line_050",
+        "page_080_line_051",
+        "page_080_line_052",
+        "page_080_line_053",
+        "page_080_line_054",
+        "page_080_line_055",
+        "page_081_line_003",
+        "page_081_line_004"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_080_line_046",
+          "pdf_page": 80,
+          "transcription_lf_line": 3673,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_047",
+          "pdf_page": 80,
+          "transcription_lf_line": 3674,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_048",
+          "pdf_page": 80,
+          "transcription_lf_line": 3675,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_049",
+          "pdf_page": 80,
+          "transcription_lf_line": 3676,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_050",
+          "pdf_page": 80,
+          "transcription_lf_line": 3677,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_051",
+          "pdf_page": 80,
+          "transcription_lf_line": 3678,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_052",
+          "pdf_page": 80,
+          "transcription_lf_line": 3679,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_053",
+          "pdf_page": 80,
+          "transcription_lf_line": 3680,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_054",
+          "pdf_page": 80,
+          "transcription_lf_line": 3681,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_080_line_055",
+          "pdf_page": 80,
+          "transcription_lf_line": 3682,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_003",
+          "pdf_page": 81,
+          "transcription_lf_line": 3688,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_004",
+          "pdf_page": 81,
+          "transcription_lf_line": 3689,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_equivalence",
+      "source_ranges": [
+        [
+          81,
+          12,
+          17
+        ],
+        [
+          81,
+          23,
+          24
+        ],
+        [
+          82,
+          19,
+          23
+        ]
+      ],
+      "statement": "The expanded action contains every Standard Model term with identical structure.",
+      "premises": [
+        "Standard Physical Identifications; claimed universal action"
+      ],
+      "verdict": "unproved_equivalence",
+      "reason": "Identifying names and displaying target vertices does not supply a field redefinition preserving kinetic terms, representations, constraints and interactions. Several claimed input derivations already fail.",
+      "repair_cost": "Construct a term-by-term dictionary and derive every coefficient, with assumptions and residual differences recorded.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_012",
+        "page_081_line_013",
+        "page_081_line_014",
+        "page_081_line_015",
+        "page_081_line_016",
+        "page_081_line_017",
+        "page_081_line_023",
+        "page_081_line_024",
+        "page_082_line_019",
+        "page_082_line_020",
+        "page_082_line_021",
+        "page_082_line_022",
+        "page_082_line_023"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_012",
+          "pdf_page": 81,
+          "transcription_lf_line": 3697,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_013",
+          "pdf_page": 81,
+          "transcription_lf_line": 3698,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_014",
+          "pdf_page": 81,
+          "transcription_lf_line": 3699,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_015",
+          "pdf_page": 81,
+          "transcription_lf_line": 3700,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_016",
+          "pdf_page": 81,
+          "transcription_lf_line": 3701,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_017",
+          "pdf_page": 81,
+          "transcription_lf_line": 3702,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_023",
+          "pdf_page": 81,
+          "transcription_lf_line": 3708,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_024",
+          "pdf_page": 81,
+          "transcription_lf_line": 3709,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_019",
+          "pdf_page": 82,
+          "transcription_lf_line": 3752,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_020",
+          "pdf_page": 82,
+          "transcription_lf_line": 3753,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_021",
+          "pdf_page": 82,
+          "transcription_lf_line": 3754,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_022",
+          "pdf_page": 82,
+          "transcription_lf_line": 3755,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_023",
+          "pdf_page": 82,
+          "transcription_lf_line": 3756,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_no_free_parameters",
+      "source_ranges": [
+        [
+          81,
+          18,
+          19
+        ]
+      ],
+      "statement": "Only the scale v=246220 MeV is a free input.",
+      "premises": [
+        "Relative pairings, level, shell choice and physical identifications"
+      ],
+      "verdict": "input_accounting_incomplete",
+      "reason": "These pages do not derive all normalization choices, the level k, field assignments or perturbation V_T. A units convention is distinct from fixing a dimensionless physical coupling.",
+      "repair_cost": "List every continuous/discrete input and identify the theorem or measurement fixing it; audit Part III values independently.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_018",
+        "page_081_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_018",
+          "pdf_page": 81,
+          "transcription_lf_line": 3703,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_019",
+          "pdf_page": 81,
+          "transcription_lf_line": 3704,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_enhancements",
+      "source_ranges": [
+        [
+          81,
+          20,
+          22
+        ]
+      ],
+      "statement": "The theory additionally derives gravity, extra gauge sectors, replacement masses and theta=0.",
+      "premises": [
+        "Earlier action and topology arguments"
+      ],
+      "verdict": "unsupported_dependencies",
+      "reason": "The new claims inherit distinct missing derivations; none follows from merely adding their symbols to a Lagrangian.",
+      "repair_cost": "Resolve each action, field and topology obligation independently; do not use this summary as new evidence.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_020",
+        "page_081_line_021",
+        "page_081_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_020",
+          "pdf_page": 81,
+          "transcription_lf_line": 3705,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_021",
+          "pdf_page": 81,
+          "transcription_lf_line": 3706,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_022",
+          "pdf_page": 81,
+          "transcription_lf_line": 3707,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_gauge_groups",
+      "source_ranges": [
+        [
+          81,
+          25,
+          27
+        ]
+      ],
+      "statement": "The shell hierarchy derives the Standard Model gauge groups.",
+      "premises": [
+        "Theorems 13,14,20 and Corollary 5"
+      ],
+      "verdict": "unsupported_identification",
+      "reason": "A sphere isometry or transitive action does not by itself select an internal gauge group and its matter representations. Earlier embedding/non-splitting arguments remain defective.",
+      "repair_cost": "Give the principal bundles, group embeddings and reduction/selection rule with their imported assumptions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_025",
+        "page_081_line_026",
+        "page_081_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_025",
+          "pdf_page": 81,
+          "transcription_lf_line": 3710,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_026",
+          "pdf_page": 81,
+          "transcription_lf_line": 3711,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_027",
+          "pdf_page": 81,
+          "transcription_lf_line": 3712,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_kinetic",
+      "source_ranges": [
+        [
+          81,
+          28,
+          33
+        ]
+      ],
+      "statement": "The Yang-Mills shell expansion gives exactly the SM kinetic/self-interaction terms.",
+      "premises": [
+        "Theorem 28 and Killing orthogonality"
+      ],
+      "verdict": "conditional_form_not_derivation",
+      "reason": "Given suitable independent gauge algebras and pairings the familiar expansion follows, but those choices and the abelian pairing have not been fixed by the argument. The displayed full action also omits a Maxwell cross derivative.",
+      "repair_cost": "Bind the algebra and pairing, and verify the expanded action including gauge-fixing conventions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_028",
+        "page_081_line_029",
+        "page_081_line_030",
+        "page_081_line_031",
+        "page_081_line_032",
+        "page_081_line_033"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_028",
+          "pdf_page": 81,
+          "transcription_lf_line": 3713,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_029",
+          "pdf_page": 81,
+          "transcription_lf_line": 3714,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_030",
+          "pdf_page": 81,
+          "transcription_lf_line": 3715,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_031",
+          "pdf_page": 81,
+          "transcription_lf_line": 3716,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_032",
+          "pdf_page": 81,
+          "transcription_lf_line": 3717,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_033",
+          "pdf_page": 81,
+          "transcription_lf_line": 3718,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_mixing_mass",
+      "source_ranges": [
+        [
+          81,
+          34,
+          38
+        ]
+      ],
+      "statement": "Cartan mixing and torsion give SM vector masses and an annihilated photon generator.",
+      "premises": [
+        "Previous mixing and zero-mode arguments"
+      ],
+      "verdict": "stronger_kernel_claim_unproved",
+      "reason": "Earlier text only gave a zero diagonal expectation; annihilating a state is stronger. The mass matrix and physical field identification remain undefined.",
+      "repair_cost": "Define V_T and prove its kernel and mass-eigenvector statements rather than upgrading an expectation to an operator identity.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_034",
+        "page_081_line_035",
+        "page_081_line_036",
+        "page_081_line_037",
+        "page_081_line_038"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_034",
+          "pdf_page": 81,
+          "transcription_lf_line": 3719,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_035",
+          "pdf_page": 81,
+          "transcription_lf_line": 3720,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_036",
+          "pdf_page": 81,
+          "transcription_lf_line": 3721,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_037",
+          "pdf_page": 81,
+          "transcription_lf_line": 3722,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_038",
+          "pdf_page": 81,
+          "transcription_lf_line": 3723,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_fermion_vertices",
+      "source_ranges": [
+        [
+          81,
+          39,
+          43
+        ]
+      ],
+      "statement": "The overlaps supply Dirac matrices and chirality projector (1+gamma5).",
+      "premises": [
+        "Theorem 39 and alpha reversal"
+      ],
+      "verdict": "typing_and_normalization_gaps",
+      "reason": "The source overlap is a four-form on a three-manifold and the orientation sign is wrong. For gamma5 squared=1, (1+gamma5)/2 is a projector; (1+gamma5) alone is twice it.",
+      "repair_cost": "Repair the overlap, spinor representation and chirality derivation; account consistently for the factor two in coefficients.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_039",
+        "page_081_line_040",
+        "page_081_line_041",
+        "page_081_line_042",
+        "page_081_line_043"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_039",
+          "pdf_page": 81,
+          "transcription_lf_line": 3724,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_040",
+          "pdf_page": 81,
+          "transcription_lf_line": 3725,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_041",
+          "pdf_page": 81,
+          "transcription_lf_line": 3726,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_042",
+          "pdf_page": 81,
+          "transcription_lf_line": 3727,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_043",
+          "pdf_page": 81,
+          "transcription_lf_line": 3728,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_fermion_operator",
+      "source_ranges": [
+        [
+          81,
+          44,
+          45
+        ],
+        [
+          82,
+          3,
+          4
+        ]
+      ],
+      "statement": "A form Beltrami bilinear simultaneously replaces the Dirac kinetic and fermion mass terms.",
+      "premises": [
+        "Identification of form modes with spinors"
+      ],
+      "verdict": "operator_equivalence_missing",
+      "reason": "The bundles, principal symbols, Clifford action, time derivative and fermion statistics must agree under an explicit map; Peter-Weyl labels alone do not establish this.",
+      "repair_cost": "Construct the spinor/form map and show it intertwines the physical Dirac operator, mass term and inner product.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_081_line_044",
+        "page_081_line_045",
+        "page_082_line_003",
+        "page_082_line_004"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_081_line_044",
+          "pdf_page": 81,
+          "transcription_lf_line": 3729,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_081_line_045",
+          "pdf_page": 81,
+          "transcription_lf_line": 3730,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_003",
+          "pdf_page": 82,
+          "transcription_lf_line": 3736,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_004",
+          "pdf_page": 82,
+          "transcription_lf_line": 3737,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_higgs_vertices",
+      "source_ranges": [
+        [
+          82,
+          5,
+          8
+        ]
+      ],
+      "statement": "Every Higgs interaction, including quartic terms, comes from Term III overlaps.",
+      "premises": [
+        "Higgs identified as a mode; quadratic connection-curvature expansion"
+      ],
+      "verdict": "interaction_order_not_derived",
+      "reason": "The stated Term III expansion is at most quadratic in connection coefficients, while the target includes cubic and quartic interactions. A nonlinear field map or integrating out fields could change orders, but neither is supplied.",
+      "repair_cost": "Define that map or reduction and compute each interaction instead of assigning existing SM vertices to an overlap.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_005",
+        "page_082_line_006",
+        "page_082_line_007",
+        "page_082_line_008"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_005",
+          "pdf_page": 82,
+          "transcription_lf_line": 3738,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_006",
+          "pdf_page": 82,
+          "transcription_lf_line": 3739,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_007",
+          "pdf_page": 82,
+          "transcription_lf_line": 3740,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_008",
+          "pdf_page": 82,
+          "transcription_lf_line": 3741,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_flavor",
+      "source_ranges": [
+        [
+          82,
+          9,
+          11
+        ]
+      ],
+      "statement": "Cohomology overlaps give CKM/PMNS and fiber phases give CP violation.",
+      "premises": [
+        "Theorems 60-62"
+      ],
+      "verdict": "deferred_quantitative_claim",
+      "reason": "The actual matrices, normalization, phases and observables are not derived on these pages; later calculations must be checked independently.",
+      "repair_cost": "Audit the cited theorems and preserve all fitted or measured inputs.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_009",
+        "page_082_line_010",
+        "page_082_line_011"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_009",
+          "pdf_page": 82,
+          "transcription_lf_line": 3742,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_010",
+          "pdf_page": 82,
+          "transcription_lf_line": 3743,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_011",
+          "pdf_page": 82,
+          "transcription_lf_line": 3744,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sm_gravity",
+      "source_ranges": [
+        [
+          82,
+          12,
+          13
+        ]
+      ],
+      "statement": "Theorem 32 supplies Einstein-Cartan from Term I.",
+      "premises": [
+        "Earlier gravity derivation"
+      ],
+      "verdict": "repeated_invalid_dependency",
+      "reason": "The cited proof replaces D star T with DT, mismatches form degrees and treats Bianchi as a field equation. This summary does not repair it.",
+      "repair_cost": "Reconstruct the actual gravity action and variation with all independent variables.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_012",
+        "page_082_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_012",
+          "pdf_page": 82,
+          "transcription_lf_line": 3745,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_013",
+          "pdf_page": 82,
+          "transcription_lf_line": 3746,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_strong_cp",
+      "source_ranges": [
+        [
+          82,
+          14,
+          18
+        ]
+      ],
+      "statement": "A U(1) structure group has c2=0, so the color Pontryagin term vanishes and theta=0.",
+      "premises": [
+        "Line-bundle c2 and separate SU(3) color curvature"
+      ],
+      "verdict": "wrong_bundle_and_characteristic_class",
+      "reason": "c2 of a line bundle vanishes, but its F wedge F can represent c1 squared. Neither statement constrains the second characteristic class or theta parameter of a separately introduced color bundle.",
+      "repair_cost": "Define the actual color bundle, topological sectors and quantum phases; prove any relation rather than importing the line-bundle identity.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_014",
+        "page_082_line_015",
+        "page_082_line_016",
+        "page_082_line_017",
+        "page_082_line_018"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_014",
+          "pdf_page": 82,
+          "transcription_lf_line": 3747,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_015",
+          "pdf_page": 82,
+          "transcription_lf_line": 3748,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_016",
+          "pdf_page": 82,
+          "transcription_lf_line": 3749,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_017",
+          "pdf_page": 82,
+          "transcription_lf_line": 3750,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_018",
+          "pdf_page": 82,
+          "transcription_lf_line": 3751,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_no_gauge_fixing",
+      "source_ranges": [
+        [
+          82,
+          23,
+          28
+        ]
+      ],
+      "statement": "Compact total geometry removes the need for gauge fixing and ghosts.",
+      "premises": [
+        "Compact shell and geometric replacements"
+      ],
+      "verdict": "gauge_redundancy_not_removed",
+      "reason": "A compact base still admits infinitely many gauge transformations. Compactness does not by itself construct a gauge-invariant quantization or remove redundant connection variables.",
+      "repair_cost": "Specify a reduced-variable or other consistent quantization; state when gauge fixing or ghost variables are used, rather than claiming compactness eliminates the issue.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_023",
+        "page_082_line_024",
+        "page_082_line_025",
+        "page_082_line_026",
+        "page_082_line_027",
+        "page_082_line_028"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_023",
+          "pdf_page": 82,
+          "transcription_lf_line": 3756,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_024",
+          "pdf_page": 82,
+          "transcription_lf_line": 3757,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_025",
+          "pdf_page": 82,
+          "transcription_lf_line": 3758,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_026",
+          "pdf_page": 82,
+          "transcription_lf_line": 3759,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_027",
+          "pdf_page": 82,
+          "transcription_lf_line": 3760,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_028",
+          "pdf_page": 82,
+          "transcription_lf_line": 3761,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_coefficient_promise",
+      "source_ranges": [
+        [
+          82,
+          29,
+          30
+        ]
+      ],
+      "statement": "Part III numerically evaluates every coefficient.",
+      "premises": [
+        "Future calculations"
+      ],
+      "verdict": "deferred_validation_obligation",
+      "reason": "No coefficient is certified by this forward reference. Each claimed prediction requires an explicit input/output and uncertainty account.",
+      "repair_cost": "Track each mass, coupling, mixing angle and constant to its later computation and measurements.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_029",
+        "page_082_line_030"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_029",
+          "pdf_page": 82,
+          "transcription_lf_line": 3762,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_030",
+          "pdf_page": 82,
+          "transcription_lf_line": 3763,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_all_shell_connection",
+      "source_ranges": [
+        [
+          82,
+          31,
+          37
+        ]
+      ],
+      "statement": "Every Hopf shell has A=cos^2(theta)dphi and F=-sin(2theta)dtheta wedge dphi.",
+      "premises": [
+        "The same two-coordinate formula used for every n"
+      ],
+      "verdict": "rank_deficient_if_full_curvature",
+      "reason": "This is a possible local CP1 potential after conventions, not a full connection on every higher shell. A decomposable two-form has F wedge F=0, whereas the Hopf curvature on CP^n must have nonzero top power for n>=2. A principal connection also needs its vertical component.",
+      "repair_cost": "Mark this as a restricted chart/slice or give the full multicoordinate connection and transitions; verify contact nondegeneracy.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_031",
+        "page_082_line_032",
+        "page_082_line_033",
+        "page_082_line_034",
+        "page_082_line_035",
+        "page_082_line_036",
+        "page_082_line_037"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_031",
+          "pdf_page": 82,
+          "transcription_lf_line": 3764,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_032",
+          "pdf_page": 82,
+          "transcription_lf_line": 3765,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_033",
+          "pdf_page": 82,
+          "transcription_lf_line": 3766,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_034",
+          "pdf_page": 82,
+          "transcription_lf_line": 3767,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_035",
+          "pdf_page": 82,
+          "transcription_lf_line": 3768,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_036",
+          "pdf_page": 82,
+          "transcription_lf_line": 3769,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_037",
+          "pdf_page": 82,
+          "transcription_lf_line": 3770,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_spin10_sphere_action",
+      "source_ranges": [
+        [
+          82,
+          38,
+          45
+        ],
+        [
+          83,
+          39,
+          40
+        ]
+      ],
+      "statement": "Spin(10) acts transitively on S9 and the displayed homogeneous quotient describes it.",
+      "premises": [
+        "Round S9 and the covering of SO(10)"
+      ],
+      "verdict": "conditional_standard_result_with_bundle_gap",
+      "reason": "The round-sphere transitive action and stabilizer Spin(9) are appropriate. General SO(10) rotations do not preserve the chosen complex Hopf fibers: preserving their vertical distribution requires QJ=+/-JQ.",
+      "repair_cost": "Separate round isometries from Hopf-bundle automorphisms and prove the action on the actual connection/contact structure.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_038",
+        "page_082_line_039",
+        "page_082_line_040",
+        "page_082_line_041",
+        "page_082_line_042",
+        "page_082_line_043",
+        "page_082_line_044",
+        "page_082_line_045",
+        "page_083_line_039",
+        "page_083_line_040"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_038",
+          "pdf_page": 82,
+          "transcription_lf_line": 3771,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_039",
+          "pdf_page": 82,
+          "transcription_lf_line": 3772,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_040",
+          "pdf_page": 82,
+          "transcription_lf_line": 3773,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_041",
+          "pdf_page": 82,
+          "transcription_lf_line": 3774,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_042",
+          "pdf_page": 82,
+          "transcription_lf_line": 3775,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_043",
+          "pdf_page": 82,
+          "transcription_lf_line": 3776,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_044",
+          "pdf_page": 82,
+          "transcription_lf_line": 3777,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_045",
+          "pdf_page": 82,
+          "transcription_lf_line": 3778,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_039",
+          "pdf_page": 83,
+          "transcription_lf_line": 3823,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_040",
+          "pdf_page": 83,
+          "transcription_lf_line": 3824,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_fifth_shell_selection",
+      "source_ranges": [
+        [
+          82,
+          46,
+          48
+        ],
+        [
+          83,
+          3,
+          11
+        ],
+        [
+          84,
+          18,
+          21
+        ]
+      ],
+      "statement": "S9 is the minimum shell capable of the required gauge, spin and time structures.",
+      "premises": [
+        "Dimensional capacity and chosen Spin(10) construction"
+      ],
+      "verdict": "selection_not_proved",
+      "reason": "Lower spheres have spin structures and their symmetry algebras satisfy Jacobi. A preferred 16-component unification representation is an extra representation requirement, not absence of spin or consistent brackets at lower dimensions.",
+      "repair_cost": "State the exact allowed representations and selection criteria, then prove minimality within that class; avoid inferring physical time from coordinate count.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_082_line_046",
+        "page_082_line_047",
+        "page_082_line_048",
+        "page_083_line_003",
+        "page_083_line_004",
+        "page_083_line_005",
+        "page_083_line_006",
+        "page_083_line_007",
+        "page_083_line_008",
+        "page_083_line_009",
+        "page_083_line_010",
+        "page_083_line_011",
+        "page_084_line_018",
+        "page_084_line_019",
+        "page_084_line_020",
+        "page_084_line_021"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_082_line_046",
+          "pdf_page": 82,
+          "transcription_lf_line": 3779,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_047",
+          "pdf_page": 82,
+          "transcription_lf_line": 3780,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_082_line_048",
+          "pdf_page": 82,
+          "transcription_lf_line": 3781,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_003",
+          "pdf_page": 83,
+          "transcription_lf_line": 3787,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_004",
+          "pdf_page": 83,
+          "transcription_lf_line": 3788,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_005",
+          "pdf_page": 83,
+          "transcription_lf_line": 3789,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_006",
+          "pdf_page": 83,
+          "transcription_lf_line": 3790,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_007",
+          "pdf_page": 83,
+          "transcription_lf_line": 3791,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_008",
+          "pdf_page": 83,
+          "transcription_lf_line": 3792,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_009",
+          "pdf_page": 83,
+          "transcription_lf_line": 3793,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_010",
+          "pdf_page": 83,
+          "transcription_lf_line": 3794,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_011",
+          "pdf_page": 83,
+          "transcription_lf_line": 3795,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_018",
+          "pdf_page": 84,
+          "transcription_lf_line": 3852,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_019",
+          "pdf_page": 84,
+          "transcription_lf_line": 3853,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_020",
+          "pdf_page": 84,
+          "transcription_lf_line": 3854,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_021",
+          "pdf_page": 84,
+          "transcription_lf_line": 3855,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_complex_time_coordinates",
+      "source_ranges": [
+        [
+          83,
+          12,
+          19
+        ]
+      ],
+      "statement": "The displayed CP4 coordinates and phase operator produce Lorentzian reduction and transcausal dynamics.",
+      "premises": [
+        "Projective coordinates, T proportional to F and a phase ansatz"
+      ],
+      "verdict": "undefined_dynamical_maps",
+      "reason": "Homogeneous coordinates are only defined up to nonzero complex scale; fixing a final phase coordinate needs a chart. No Lorentzian metric reduction, curvature-to-torsion map or evolution law is supplied.",
+      "repair_cost": "Define charts, independent variables, metric signature, tensor maps and dynamics, then prove the stated causal and propagation properties.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_083_line_012",
+        "page_083_line_013",
+        "page_083_line_014",
+        "page_083_line_015",
+        "page_083_line_016",
+        "page_083_line_017",
+        "page_083_line_018",
+        "page_083_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_083_line_012",
+          "pdf_page": 83,
+          "transcription_lf_line": 3796,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_013",
+          "pdf_page": 83,
+          "transcription_lf_line": 3797,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_014",
+          "pdf_page": 83,
+          "transcription_lf_line": 3798,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_015",
+          "pdf_page": 83,
+          "transcription_lf_line": 3799,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_016",
+          "pdf_page": 83,
+          "transcription_lf_line": 3800,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_017",
+          "pdf_page": 83,
+          "transcription_lf_line": 3801,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_018",
+          "pdf_page": 83,
+          "transcription_lf_line": 3802,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_019",
+          "pdf_page": 83,
+          "transcription_lf_line": 3803,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_sphere_isometries",
+      "source_ranges": [
+        [
+          83,
+          20,
+          31
+        ]
+      ],
+      "statement": "The round sphere has isometry group O(n+1), oriented subgroup SO(n+1), and homogeneous stabilizer SO(n).",
+      "premises": [
+        "Round metric supplied"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "These are round-sphere results. Choosing the round metric is itself data; the result does not identify the full isometry group with the physical internal gauge group.",
+      "repair_cost": "Retain the geometry with its metric assumption and separately define the gauge reduction.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_083_line_020",
+        "page_083_line_021",
+        "page_083_line_022",
+        "page_083_line_023",
+        "page_083_line_024",
+        "page_083_line_025",
+        "page_083_line_026",
+        "page_083_line_027",
+        "page_083_line_028",
+        "page_083_line_029",
+        "page_083_line_030",
+        "page_083_line_031"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_083_line_020",
+          "pdf_page": 83,
+          "transcription_lf_line": 3804,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_021",
+          "pdf_page": 83,
+          "transcription_lf_line": 3805,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_022",
+          "pdf_page": 83,
+          "transcription_lf_line": 3806,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_023",
+          "pdf_page": 83,
+          "transcription_lf_line": 3807,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_024",
+          "pdf_page": 83,
+          "transcription_lf_line": 3808,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_025",
+          "pdf_page": 83,
+          "transcription_lf_line": 3809,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_026",
+          "pdf_page": 83,
+          "transcription_lf_line": 3810,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_027",
+          "pdf_page": 83,
+          "transcription_lf_line": 3811,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_028",
+          "pdf_page": 83,
+          "transcription_lf_line": 3812,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_029",
+          "pdf_page": 83,
+          "transcription_lf_line": 3813,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_030",
+          "pdf_page": 83,
+          "transcription_lf_line": 3814,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_031",
+          "pdf_page": 83,
+          "transcription_lf_line": 3815,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_spin_bundle",
+      "source_ranges": [
+        [
+          83,
+          32,
+          38
+        ]
+      ],
+      "statement": "The spinor bundle is induced from the isometry-group double cover, requiring no extra field data.",
+      "premises": [
+        "Homogeneous round sphere; spin cover"
+      ],
+      "verdict": "partly_conditional",
+      "reason": "The homogeneous spin bundle uses the stabilizer Spin(n), whose representation builds the spinor fiber, not simply an arbitrary Spin(n+1) representation. The double cover is universal for n+1>=3, not for SO(2). Its existence does not determine fermion dynamics.",
+      "repair_cost": "Specify the principal spin structure, isotropy representation and associated bundle, and separately the physical spinor action.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_083_line_032",
+        "page_083_line_033",
+        "page_083_line_034",
+        "page_083_line_035",
+        "page_083_line_036",
+        "page_083_line_037",
+        "page_083_line_038"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_083_line_032",
+          "pdf_page": 83,
+          "transcription_lf_line": 3816,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_033",
+          "pdf_page": 83,
+          "transcription_lf_line": 3817,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_034",
+          "pdf_page": 83,
+          "transcription_lf_line": 3818,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_035",
+          "pdf_page": 83,
+          "transcription_lf_line": 3819,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_036",
+          "pdf_page": 83,
+          "transcription_lf_line": 3820,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_037",
+          "pdf_page": 83,
+          "transcription_lf_line": 3821,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_038",
+          "pdf_page": 83,
+          "transcription_lf_line": 3822,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_spin10_generation",
+      "source_ranges": [
+        [
+          83,
+          41,
+          47
+        ]
+      ],
+      "statement": "A Spin(10) 16 represents one chiral generation and proves the shell is minimal.",
+      "premises": [
+        "Specified subgroup embedding and chiral spin representation"
+      ],
+      "verdict": "representation_input_not_shell_derivation",
+      "reason": "A 16-component chiral Spin(10) representation is standard unification data with suitable embedding. Identifying that internal representation with spinors of S9 and proving minimality/anomaly cancellation require separate statements; the text does not supply them.",
+      "repair_cost": "Give branching, global group quotients, physical chirality and anomaly calculations, and a precise minimality criterion.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_083_line_041",
+        "page_083_line_042",
+        "page_083_line_043",
+        "page_083_line_044",
+        "page_083_line_045",
+        "page_083_line_046",
+        "page_083_line_047"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_083_line_041",
+          "pdf_page": 83,
+          "transcription_lf_line": 3825,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_042",
+          "pdf_page": 83,
+          "transcription_lf_line": 3826,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_043",
+          "pdf_page": 83,
+          "transcription_lf_line": 3827,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_044",
+          "pdf_page": 83,
+          "transcription_lf_line": 3828,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_045",
+          "pdf_page": 83,
+          "transcription_lf_line": 3829,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_046",
+          "pdf_page": 83,
+          "transcription_lf_line": 3830,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_083_line_047",
+          "pdf_page": 83,
+          "transcription_lf_line": 3831,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_killing_algebra",
+      "source_ranges": [
+        [
+          84,
+          3,
+          9
+        ]
+      ],
+      "statement": "Gauge algebras are exactly shell Killing algebras and closure follows from Jacobi.",
+      "premises": [
+        "Chosen round metric and gauge identification"
+      ],
+      "verdict": "algebras_not_identical",
+      "reason": "The full Killing algebras of round S3 and S5 are so(4) of dimension 6 and so(6) of dimension 15, not su(2) of dimension 3 and su(3) of dimension 8. A subalgebra can act, but must be selected. Jacobi does not by itself ensure an arbitrary chosen span closes.",
+      "repair_cost": "Specify the selected Lie subalgebra and prove bracket closure and its physical role.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_084_line_003",
+        "page_084_line_004",
+        "page_084_line_005",
+        "page_084_line_006",
+        "page_084_line_007",
+        "page_084_line_008",
+        "page_084_line_009"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_084_line_003",
+          "pdf_page": 84,
+          "transcription_lf_line": 3837,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_004",
+          "pdf_page": 84,
+          "transcription_lf_line": 3838,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_005",
+          "pdf_page": 84,
+          "transcription_lf_line": 3839,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_006",
+          "pdf_page": 84,
+          "transcription_lf_line": 3840,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_007",
+          "pdf_page": 84,
+          "transcription_lf_line": 3841,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_008",
+          "pdf_page": 84,
+          "transcription_lf_line": 3842,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_009",
+          "pdf_page": 84,
+          "transcription_lf_line": 3843,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_gauge_self_interactions",
+      "source_ranges": [
+        [
+          84,
+          10,
+          17
+        ]
+      ],
+      "statement": "Shell curvature forces all non-Abelian self-interactions and absence of photon-photon vertices.",
+      "premises": [
+        "A Yang-Mills action and gauge brackets"
+      ],
+      "verdict": "conditional_classical_statement",
+      "reason": "Non-Abelian brackets yield classical cubic/quartic Yang-Mills terms once the action is chosen. An Abelian Maxwell action has no such bare vertices, but matter-mediated quantum photon scattering is not ruled out. Base curvature is not the gauge bracket.",
+      "repair_cost": "Distinguish base curvature, gauge curvature, action choice and classical versus effective quantum interactions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_084_line_010",
+        "page_084_line_011",
+        "page_084_line_012",
+        "page_084_line_013",
+        "page_084_line_014",
+        "page_084_line_015",
+        "page_084_line_016",
+        "page_084_line_017"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_084_line_010",
+          "pdf_page": 84,
+          "transcription_lf_line": 3844,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_011",
+          "pdf_page": 84,
+          "transcription_lf_line": 3845,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_012",
+          "pdf_page": 84,
+          "transcription_lf_line": 3846,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_013",
+          "pdf_page": 84,
+          "transcription_lf_line": 3847,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_014",
+          "pdf_page": 84,
+          "transcription_lf_line": 3848,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_015",
+          "pdf_page": 84,
+          "transcription_lf_line": 3849,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_016",
+          "pdf_page": 84,
+          "transcription_lf_line": 3850,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_084_line_017",
+          "pdf_page": 84,
+          "transcription_lf_line": 3851,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_expanded_gauge_kinetics",
+      "source_ranges": [
+        [
+          85,
+          3,
+          7
+        ]
+      ],
+      "statement": "The first lines of (45) are the ungauge-fixed vector kinetic and mass terms.",
+      "premises": [
+        "A fixed comparison with the ungauge-fixed curvature density -F squared / 4.",
+        "The stated Abelian pure-gradient realization and periodic boundary conditions for the written integral counterexample."
+      ],
+      "verdict": "missing_kinetic_cross_term",
+      "reason": "Expanding -1/4 F_mu_nu F^mu_nu gives -1/2 partial_mu A_nu partial^mu A^nu plus +1/2 partial_mu A_nu partial^nu A^mu. The latter is absent. A periodic pure gradient has F=0 but a nonzero integral of the printed term.",
+      "repair_cost": "Restore the full kinetic term or specify and derive the gauge-fixed formulation with its constraints and quantization.",
+      "formal_status": "The existing Lean theorem supplies a symmetric derivative table with zero Abelian curvature and nonzero derivative-square contraction. The global periodic pure-gradient realization and nonzero action integral are written evidence, not a formalized field-theory variation.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_003",
+        "page_085_line_004",
+        "page_085_line_005",
+        "page_085_line_006",
+        "page_085_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_003",
+          "pdf_page": 85,
+          "transcription_lf_line": 3861,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_004",
+          "pdf_page": 85,
+          "transcription_lf_line": 3862,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_005",
+          "pdf_page": 85,
+          "transcription_lf_line": 3863,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_006",
+          "pdf_page": 85,
+          "transcription_lf_line": 3864,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_007",
+          "pdf_page": 85,
+          "transcription_lf_line": 3865,
+          "transcription_column": 1
+        }
+      ],
+      "formal_declarations": [
+        "GaugeActionFoundationChecks.derivative_square_not_maxwell"
+      ],
+      "formal_evidence": [
+        {
+          "declaration": "GaugeActionFoundationChecks.derivative_square_not_maxwell",
+          "source": "lean4/GaugeActionFoundationChecks.lean",
+          "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+          "receipt": "action_foundation_lean_receipt.json",
+          "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+          "scope": "The existing Lean theorem supplies a symmetric derivative table with zero Abelian curvature and nonzero derivative-square contraction. The global periodic pure-gradient realization and nonzero action integral are written evidence, not a formalized field-theory variation."
+        }
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_expanded_cubic_vertices",
+      "source_ranges": [
+        [
+          85,
+          8,
+          15
+        ]
+      ],
+      "statement": "The displayed ZWW and AWW cubic vertices follow from the universal action.",
+      "premises": [
+        "A declared real classical SU(2) gauge field and invariant pairing with density -F squared / 4.",
+        "W+=(a-i b)/sqrt(2), W-=(a+i b)/sqrt(2), and N=sw*A+cw*Z, with fixed index and conjugation conventions.",
+        "A separate physical field map and reduction are needed to identify this conventional comparison with the proposed universal action."
+      ],
+      "verdict": "component_match_universal_derivation_open",
+      "reason": "Both p.85 cubic groups reproduce the p.60 ZWW/AWW expressions exactly after whitespace normalization. The existing component proof gives their -i*g*cw and -i*g*sw coefficients under the declared charged-field convention. This establishes the local comparison, not their derivation from the proposed shell action.",
+      "repair_cost": "Retain both displayed coefficients. Supply the physical reduction and normalized field map from the proposed action, calculate the couplings independently, and restore or justify the separately missing quadratic kinetic cross term.",
+      "formal_status": "Existing kernel-checked component algebra applies to the repeated display. The gauge-bundle reduction, physical field identification, numerical couplings and quantization remain unproved by these declarations.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_008",
+        "page_085_line_009",
+        "page_085_line_010",
+        "page_085_line_011",
+        "page_085_line_012",
+        "page_085_line_013",
+        "page_085_line_014",
+        "page_085_line_015"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_008",
+          "pdf_page": 85,
+          "transcription_lf_line": 3866,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_009",
+          "pdf_page": 85,
+          "transcription_lf_line": 3867,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_010",
+          "pdf_page": 85,
+          "transcription_lf_line": 3868,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_011",
+          "pdf_page": 85,
+          "transcription_lf_line": 3869,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_012",
+          "pdf_page": 85,
+          "transcription_lf_line": 3870,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_013",
+          "pdf_page": 85,
+          "transcription_lf_line": 3871,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_014",
+          "pdf_page": 85,
+          "transcription_lf_line": 3872,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_015",
+          "pdf_page": 85,
+          "transcription_lf_line": 3873,
+          "transcription_column": 1
+        }
+      ],
+      "supporting_review_file": "action_interaction_review.md",
+      "formal_declarations": [
+        "GaugeActionInteractionChecks.charged_pair_normalization",
+        "GaugeActionInteractionChecks.weak_cubic_pair",
+        "GaugeActionInteractionChecks.symmetrized_contraction",
+        "GaugeActionInteractionChecks.cubic_neutral_linear"
+      ],
+      "formal_evidence": [
+        {
+          "declaration": "GaugeActionInteractionChecks.charged_pair_normalization",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked component algebra applies to the repeated display. The gauge-bundle reduction, physical field identification, numerical couplings and quantization remain unproved by these declarations."
+        },
+        {
+          "declaration": "GaugeActionInteractionChecks.weak_cubic_pair",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked component algebra applies to the repeated display. The gauge-bundle reduction, physical field identification, numerical couplings and quantization remain unproved by these declarations."
+        },
+        {
+          "declaration": "GaugeActionInteractionChecks.symmetrized_contraction",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked component algebra applies to the repeated display. The gauge-bundle reduction, physical field identification, numerical couplings and quantization remain unproved by these declarations."
+        },
+        {
+          "declaration": "GaugeActionInteractionChecks.cubic_neutral_linear",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked component algebra applies to the repeated display. The gauge-bundle reduction, physical field identification, numerical couplings and quantization remain unproved by these declarations."
+        }
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_expanded_quartic_vertices",
+      "source_ranges": [
+        [
+          85,
+          16,
+          19
+        ]
+      ],
+      "statement": "The displayed W, Z and photon quartic vertices follow from the universal action.",
+      "premises": [
+        "A declared real classical SU(2) gauge field and invariant pairing with density -F squared / 4.",
+        "W+=(a-i b)/sqrt(2), W-=(a+i b)/sqrt(2), and N=sw*A+cw*Z, with fixed index and conjugation conventions.",
+        "A separate physical field map and reduction are needed to identify this conventional comparison with the proposed universal action."
+      ],
+      "verdict": "component_match_universal_derivation_open",
+      "reason": "The four p.85 quartic groups repeat the checked p.60 expressions; the only non-whitespace extraction difference is the earlier equation label (17). The four-W, ZZWW, AAWW and AZWW coefficients, including the mixed Hermitian-conjugate contribution, match the normalized curvature-square expansion. The proposed universal-action derivation remains open.",
+      "repair_cost": "Retain all four coefficients and the Hermitian-conjugate term with the stated reality conventions. Prove the actual reduction and field normalization from the proposed action; the matching conventional polynomial does not determine the numerical couplings.",
+      "formal_status": "Existing kernel-checked ordered-pair algebra and finite-index symmetrization apply to this repeated polynomial. Full geometric realization and derivation of the physical model remain separate.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_016",
+        "page_085_line_017",
+        "page_085_line_018",
+        "page_085_line_019"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_016",
+          "pdf_page": 85,
+          "transcription_lf_line": 3874,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_017",
+          "pdf_page": 85,
+          "transcription_lf_line": 3875,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_018",
+          "pdf_page": 85,
+          "transcription_lf_line": 3876,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_019",
+          "pdf_page": 85,
+          "transcription_lf_line": 3877,
+          "transcription_column": 1
+        }
+      ],
+      "supporting_review_file": "action_interaction_review.md",
+      "formal_declarations": [
+        "GaugeActionInteractionChecks.four_w_pair",
+        "GaugeActionInteractionChecks.neutral_four_pair",
+        "GaugeActionInteractionChecks.neutral_quartic_mixing",
+        "GaugeActionInteractionChecks.charged_pair_conjugation",
+        "GaugeActionInteractionChecks.symmetrized_contraction"
+      ],
+      "formal_evidence": [
+        {
+          "declaration": "GaugeActionInteractionChecks.four_w_pair",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked ordered-pair algebra and finite-index symmetrization apply to this repeated polynomial. Full geometric realization and derivation of the physical model remain separate."
+        },
+        {
+          "declaration": "GaugeActionInteractionChecks.neutral_four_pair",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked ordered-pair algebra and finite-index symmetrization apply to this repeated polynomial. Full geometric realization and derivation of the physical model remain separate."
+        },
+        {
+          "declaration": "GaugeActionInteractionChecks.neutral_quartic_mixing",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked ordered-pair algebra and finite-index symmetrization apply to this repeated polynomial. Full geometric realization and derivation of the physical model remain separate."
+        },
+        {
+          "declaration": "GaugeActionInteractionChecks.charged_pair_conjugation",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked ordered-pair algebra and finite-index symmetrization apply to this repeated polynomial. Full geometric realization and derivation of the physical model remain separate."
+        },
+        {
+          "declaration": "GaugeActionInteractionChecks.symmetrized_contraction",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt": "action_interaction_lean_receipt.json",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "scope": "Existing kernel-checked ordered-pair algebra and finite-index symmetrization apply to this repeated polynomial. Full geometric realization and derivation of the physical model remain separate."
+        }
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_expanded_beltrami_bilinears",
+      "source_ranges": [
+        [
+          85,
+          20,
+          38
+        ]
+      ],
+      "statement": "Shell-restricted Beltrami bilinears supply all fermion and scalar kinetic/mass terms.",
+      "premises": [
+        "Different-degree forms on different spheres"
+      ],
+      "verdict": "common_density_map_missing",
+      "reason": "Bilinears on several manifolds are added to a four-dimensional density without integration/reduction maps, units or a common spinor/scalar identification. Dimension-dependent star d conventions also matter.",
+      "repair_cost": "Define each reduction, measure and physical field map; prove the common four-dimensional action and avoid double counting.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_020",
+        "page_085_line_024",
+        "page_085_line_025",
+        "page_085_line_029",
+        "page_085_line_032",
+        "page_085_line_035",
+        "page_085_line_038"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_020",
+          "pdf_page": 85,
+          "transcription_lf_line": 3878,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_024",
+          "pdf_page": 85,
+          "transcription_lf_line": 3879,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_025",
+          "pdf_page": 85,
+          "transcription_lf_line": 3880,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_029",
+          "pdf_page": 85,
+          "transcription_lf_line": 3881,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_032",
+          "pdf_page": 85,
+          "transcription_lf_line": 3881,
+          "transcription_column": 23
+        },
+        {
+          "id": "page_085_line_035",
+          "pdf_page": 85,
+          "transcription_lf_line": 3881,
+          "transcription_column": 45
+        },
+        {
+          "id": "page_085_line_038",
+          "pdf_page": 85,
+          "transcription_lf_line": 3881,
+          "transcription_column": 67
+        }
+      ]
+    },
+    {
+      "id": "holonomy_expanded_color_em_currents",
+      "source_ranges": [
+        [
+          85,
+          39,
+          42
+        ]
+      ],
+      "statement": "The color and electromagnetic current terms are derived with the listed charges.",
+      "premises": [
+        "Quark/lepton representations and charge normalization"
+      ],
+      "verdict": "input_or_unproved_coefficient",
+      "reason": "The charges and representation matrices appear as conventional target data. The preceding construction has not independently selected these normalized values.",
+      "repair_cost": "Trace each representation and charge to a theorem or explicit input, then verify the coupling convention and normalization.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_039",
+        "page_085_line_040",
+        "page_085_line_041",
+        "page_085_line_042"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_039",
+          "pdf_page": 85,
+          "transcription_lf_line": 3882,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_040",
+          "pdf_page": 85,
+          "transcription_lf_line": 3883,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_041",
+          "pdf_page": 85,
+          "transcription_lf_line": 3884,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_042",
+          "pdf_page": 85,
+          "transcription_lf_line": 3885,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_expanded_neutral_quark_current",
+      "source_ranges": [
+        [
+          85,
+          43,
+          44
+        ]
+      ],
+      "statement": "The displayed neutral quark current is identical to the Standard Model one.",
+      "premises": [
+        "The displayed lepton and charged-current conventions, with common prefactor i*g/(4*cw).",
+        "Weak-doublet assignments (T3,Q)=(1/2,2/3),(-1/2,-1/3), and a common nonzero axial convention."
+      ],
+      "verdict": "relative_isospin_mismatch",
+      "reason": "The neutrino/electron terms fix the displayed normalized pattern 2T3(1+gamma5)-4Q sin^2(thetaW). It predicts u: 1+gamma5-(8/3)s^2 and d: -1-gamma5+(4/3)s^2. The printed u has -1+gamma5+(4/3)s^2 and d has +1+gamma5-(2/3)s^2; both axial signs are positive despite opposite doublet T3.",
+      "repair_cost": "Derive all neutral currents from the same T3 and Q matrices as the charged and electromagnetic currents; fix the relative coefficients, not only a global sign.",
+      "formal_status": "The existing Lean theorems check the vector/axial coefficient comparison and the impossibility of repairing opposite weak-isospin signs by one common nonzero axial convention. They do not formalize the complete Standard Model.",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_043",
+        "page_085_line_044"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_043",
+          "pdf_page": 85,
+          "transcription_lf_line": 3886,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_044",
+          "pdf_page": 85,
+          "transcription_lf_line": 3887,
+          "transcription_column": 1
+        }
+      ],
+      "formal_declarations": [
+        "GaugeActionFoundationChecks.neutral_lepton_convention",
+        "GaugeActionFoundationChecks.neutral_quark_coefficients",
+        "GaugeActionFoundationChecks.printed_down_current_ne",
+        "GaugeActionFoundationChecks.common_axial_convention_cannot_repair"
+      ],
+      "formal_evidence": [
+        {
+          "declaration": "GaugeActionFoundationChecks.neutral_lepton_convention",
+          "source": "lean4/GaugeActionFoundationChecks.lean",
+          "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+          "receipt": "action_foundation_lean_receipt.json",
+          "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+          "scope": "The existing Lean theorems check the vector/axial coefficient comparison and the impossibility of repairing opposite weak-isospin signs by one common nonzero axial convention. They do not formalize the complete Standard Model."
+        },
+        {
+          "declaration": "GaugeActionFoundationChecks.neutral_quark_coefficients",
+          "source": "lean4/GaugeActionFoundationChecks.lean",
+          "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+          "receipt": "action_foundation_lean_receipt.json",
+          "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+          "scope": "The existing Lean theorems check the vector/axial coefficient comparison and the impossibility of repairing opposite weak-isospin signs by one common nonzero axial convention. They do not formalize the complete Standard Model."
+        },
+        {
+          "declaration": "GaugeActionFoundationChecks.printed_down_current_ne",
+          "source": "lean4/GaugeActionFoundationChecks.lean",
+          "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+          "receipt": "action_foundation_lean_receipt.json",
+          "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+          "scope": "The existing Lean theorems check the vector/axial coefficient comparison and the impossibility of repairing opposite weak-isospin signs by one common nonzero axial convention. They do not formalize the complete Standard Model."
+        },
+        {
+          "declaration": "GaugeActionFoundationChecks.common_axial_convention_cannot_repair",
+          "source": "lean4/GaugeActionFoundationChecks.lean",
+          "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+          "receipt": "action_foundation_lean_receipt.json",
+          "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+          "scope": "The existing Lean theorems check the vector/axial coefficient comparison and the impossibility of repairing opposite weak-isospin signs by one common nonzero axial convention. They do not formalize the complete Standard Model."
+        }
+      ],
+      "review_file": "holonomy_quantization_review.md",
+      "assessment_revision": {
+        "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+        "prior_record": "holonomy_evidence_refresh_revision.json",
+        "source_coordinates_unchanged": true,
+        "new_lean_implementation": false
+      }
+    },
+    {
+      "id": "holonomy_expanded_charged_currents",
+      "source_ranges": [
+        [
+          85,
+          45,
+          46
+        ]
+      ],
+      "statement": "The W charged-current terms with mixing matrices have the required structure.",
+      "premises": [
+        "Common chirality and unitary flavor matrices"
+      ],
+      "verdict": "conditional_structure_unverified_mixing",
+      "reason": "The written pair resembles hermitian-conjugate charged currents in a chosen gamma5 convention. The flavor matrices and their derivation have not been checked, and must be consistent with the neutral-current repair.",
+      "repair_cost": "Verify conjugation, normalization, flavor unitarity and the exact derivation of the matrices.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_045",
+        "page_085_line_046"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_045",
+          "pdf_page": 85,
+          "transcription_lf_line": 3888,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_046",
+          "pdf_page": 85,
+          "transcription_lf_line": 3889,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_expanded_higgs_gauge",
+      "source_ranges": [
+        [
+          85,
+          47,
+          48
+        ]
+      ],
+      "statement": "The displayed HWW, HZZ and quartic Higgs-gauge coefficients come from Term III.",
+      "premises": [
+        "Conventional masses and couplings inserted"
+      ],
+      "verdict": "derivation_missing",
+      "reason": "These coefficients are not calculated by the previously displayed linear/quadratic contact expansion. A consistent field map and source action remain required.",
+      "repair_cost": "Derive both cubic and quartic coefficients and their mass/coupling relations from the actual scalar sector.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_047",
+        "page_085_line_048"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_047",
+          "pdf_page": 85,
+          "transcription_lf_line": 3890,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_048",
+          "pdf_page": 85,
+          "transcription_lf_line": 3891,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_expanded_higgs_self_yukawa",
+      "source_ranges": [
+        [
+          85,
+          49,
+          52
+        ]
+      ],
+      "statement": "Higgs cubic/quartic and fermion-Higgs terms replace the scalar potential and Yukawa couplings.",
+      "premises": [
+        "H, M_H, M_W and fermion masses"
+      ],
+      "verdict": "replacement_not_shown",
+      "reason": "The printed expression explicitly contains H cubed, H fourth power and mass-dependent fermion-Higgs couplings. Renaming their origin does not show the scalar potential/Yukawa structure is absent or derived.",
+      "repair_cost": "Supply their calculation and clarify which conventional structures are reproduced, which independent parameters are removed, and which physical inputs remain.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_049",
+        "page_085_line_050",
+        "page_085_line_051",
+        "page_085_line_052"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_049",
+          "pdf_page": 85,
+          "transcription_lf_line": 3892,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_050",
+          "pdf_page": 85,
+          "transcription_lf_line": 3893,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_051",
+          "pdf_page": 85,
+          "transcription_lf_line": 3894,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_052",
+          "pdf_page": 85,
+          "transcription_lf_line": 3895,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_expanded_gravity_higher_shells",
+      "source_ranges": [
+        [
+          85,
+          53,
+          54
+        ]
+      ],
+      "statement": "Einstein-Hilbert plus cosmological and SU(4)/SU(5) kinetic terms are derived additions.",
+      "premises": [
+        "Theorem 32 and shell reductions"
+      ],
+      "verdict": "unsupported_added_terms",
+      "reason": "The failed torsion variation has not produced the printed Einstein-Hilbert term. The higher-sector fields still need a shared spacetime interpretation and normalization.",
+      "repair_cost": "Derive these terms in a common effective action, preserving any genuinely imported gravity or gauge terms as assumptions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_053",
+        "page_085_line_054"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_053",
+          "pdf_page": 85,
+          "transcription_lf_line": 3896,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_085_line_054",
+          "pdf_page": 85,
+          "transcription_lf_line": 3897,
+          "transcription_column": 1
+        }
+      ]
+    },
+    {
+      "id": "holonomy_expanded_variation",
+      "source_ranges": [
+        [
+          85,
+          55,
+          55
+        ]
+      ],
+      "statement": "A single variation delta S/delta A=0 governs the entire displayed action.",
+      "premises": [
+        "A as the only independent variable"
+      ],
+      "verdict": "variational_variable_map_missing",
+      "reason": "The display contains spinors, H, metric and several gauge fields. Without explicit functions of A or constraints, varying only A does not yield their separate equations.",
+      "repair_cost": "State independent fields or their differentiable maps from A and derive the full constrained variation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional assessment with exact source fragments. Atomic completeness and full formalization remain open.",
+      "source_unit_ids": [
+        "page_085_line_055"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_085_line_055",
+          "pdf_page": 85,
+          "transcription_lf_line": 3898,
+          "transcription_column": 1
+        }
+      ]
+    }
+  ],
+  "evidence_refresh": {
+    "recorded_at": "2026-11-14T01:11:16.516701+00:00",
+    "revised_claim_ids": [
+      "holonomy_expanded_cubic_vertices",
+      "holonomy_expanded_quartic_vertices",
+      "holonomy_expanded_gauge_kinetics",
+      "holonomy_expanded_neutral_quark_current",
+      "holonomy_phase_projection_entropy",
+      "holonomy_topological_entropy_bound",
+      "holonomy_second_law",
+      "holonomy_fixed_holonomy"
+    ],
+    "reused_lean_modules": 4,
+    "new_lean_declarations": 0,
+    "source_assignments_unchanged": true,
+    "complete": false
+  }
+}

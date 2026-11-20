@@ -1,0 +1,79 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0006",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "GaussianMatrixRecoveryLift",
+        "dag_node": "TFQ-0006",
+        "source": "lean4/GaussianMatrixRecoveryLift.lean",
+        "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
+        "sha256_after_build": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "GaussianMatrixRecoveryLift.gauss_int_norm_multiplicative",
+          "GaussianMatrixRecoveryLift.qm122_pauli_gaussian_integer_commutators_and_squares",
+          "GaussianMatrixRecoveryLift.qm122_and_qm020_cochain_syndrome_and_shadow_replay",
+          "GaussianMatrixRecoveryLift.import_fence_sqrt_two_parity_obstruction",
+          "GaussianMatrixRecoveryLift.import_fence_gaussian_integers_not_a_field_hadamard_unnormalized",
+          "GaussianMatrixRecoveryLift.import_fence_gaussian_units_vs_u1_phases",
+          "GaussianMatrixRecoveryLift.import_fence_l1_norm_fails_parallelogram_law",
+          "GaussianMatrixRecoveryLift.import_fence_orthogonal_additivity_and_phase_averaging",
+          "GaussianMatrixRecoveryLift.import_fence_l1_stochastic_not_l2_isometry",
+          "GaussianMatrixRecoveryLift.seven_hilbert_lift_imports_audit_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GaussianMatrixRecoveryLift.gauss_int_norm_multiplicative": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.qm122_pauli_gaussian_integer_commutators_and_squares": [],
+          "GaussianMatrixRecoveryLift.qm122_and_qm020_cochain_syndrome_and_shadow_replay": [],
+          "GaussianMatrixRecoveryLift.import_fence_sqrt_two_parity_obstruction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_gaussian_integers_not_a_field_hadamard_unnormalized": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_gaussian_units_vs_u1_phases": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_l1_norm_fails_parallelogram_law": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_orthogonal_additivity_and_phase_averaging": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_l1_stochastic_not_l2_isometry": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.seven_hilbert_lift_imports_audit_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

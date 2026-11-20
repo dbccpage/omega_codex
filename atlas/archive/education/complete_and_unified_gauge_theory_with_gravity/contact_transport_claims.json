@@ -1,0 +1,3407 @@
+{
+  "schema": "atomic_review_claims.v2",
+  "complete": false,
+  "source_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "page_range": [
+    50,
+    55
+  ],
+  "scope": "Provisional source-linked claims. Every extracted fragment in this page range is to be mapped, but semantic exhaustiveness and formal verification are not implied by a mapping.",
+  "claims": [
+    {
+      "id": "contact_vertical_isomorphism",
+      "source_ranges": [
+        [
+          50,
+          3,
+          12
+        ]
+      ],
+      "statement": "The fundamental-vector map identifies the Lie algebra with each vertical tangent fiber.",
+      "premises": [
+        "Smooth principal G-bundle"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "Valid for a smooth principal bundle; freeness alone for a general action does not supply the principal-bundle hypotheses.",
+      "repair_cost": "Retain the principal-bundle smooth local triviality assumptions and formalize the orbit differential.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_050_line_003",
+        "page_050_line_004",
+        "page_050_line_005",
+        "page_050_line_009",
+        "page_050_line_010",
+        "page_050_line_011",
+        "page_050_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_050_line_003",
+          "pdf_page": 50,
+          "transcription_lf_line": 2151,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_004",
+          "pdf_page": 50,
+          "transcription_lf_line": 2152,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_005",
+          "pdf_page": 50,
+          "transcription_lf_line": 2153,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_009",
+          "pdf_page": 50,
+          "transcription_lf_line": 2153,
+          "transcription_column": 18
+        },
+        {
+          "id": "page_050_line_010",
+          "pdf_page": 50,
+          "transcription_lf_line": 2154,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_011",
+          "pdf_page": 50,
+          "transcription_lf_line": 2155,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_012",
+          "pdf_page": 50,
+          "transcription_lf_line": 2156,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A smooth principal G-bundle and its given right action.",
+        "required_or_unproved": "Use local triviality/properness in the orbit embedding and the actual orbit differential; bare freeness of an arbitrary action is weaker.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_right_action_equivariance",
+      "source_ranges": [
+        [
+          50,
+          10,
+          13
+        ]
+      ],
+      "statement": "For a right action, #_(pg)=(R_g)_* #_p Ad_(g^-1).",
+      "premises": [
+        "The paper defines #_p(xi) by p exp(t xi)."
+      ],
+      "verdict": "inverse_adjoint_error",
+      "reason": "The right-action identity instead gives #_(pg)=(R_g)_* #_p Ad_g. On G=GL(2,R), p=I, g=diag(2,1), xi=E12, the left side is 2 E12, while the printed right side is (1/2) E12.",
+      "repair_cost": "Replace Ad_(g^-1) by Ad_g in this formula, or state the equivalent formula (R_g)_* #_p=#_(pg) Ad_(g^-1). Audit downstream conventions.",
+      "formal_status": "Three exact real-matrix statements checked in Lean; the curve-derivative bridge remains written",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_050_line_010",
+        "page_050_line_011",
+        "page_050_line_012",
+        "page_050_line_013"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_050_line_010",
+          "pdf_page": 50,
+          "transcription_lf_line": 2154,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_011",
+          "pdf_page": 50,
+          "transcription_lf_line": 2155,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_012",
+          "pdf_page": 50,
+          "transcription_lf_line": 2156,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_013",
+          "pdf_page": 50,
+          "transcription_lf_line": 2157,
+          "transcription_column": 1
+        }
+      ],
+      "formal_evidence": {
+        "source": "lean4/GaugeRightActionEquivariance.lean",
+        "receipt": "right_action_lean_receipt.json"
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "Right action and generator p exp(t xi).",
+        "required_or_unproved": "Correct the adjoint placement; retain consistent conventions in every induced representation.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_connection_definition",
+      "source_ranges": [
+        [
+          50,
+          14,
+          17
+        ],
+        [
+          50,
+          23,
+          26
+        ]
+      ],
+      "statement": "An equivariant complement to the vertical tangent distribution is equivalent to a principal connection form.",
+      "premises": [
+        "Smoothness",
+        "Principal bundle"
+      ],
+      "verdict": "conditional_definition",
+      "reason": "The complement and equivariance describe a principal connection under the stated smooth principal-bundle setting.",
+      "repair_cost": "Keep this conditional dictionary distinct from a unique connection or an equation of motion.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_050_line_014",
+        "page_050_line_015",
+        "page_050_line_016",
+        "page_050_line_017",
+        "page_050_line_023",
+        "page_050_line_024",
+        "page_050_line_025",
+        "page_050_line_026"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_050_line_014",
+          "pdf_page": 50,
+          "transcription_lf_line": 2158,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_015",
+          "pdf_page": 50,
+          "transcription_lf_line": 2159,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_016",
+          "pdf_page": 50,
+          "transcription_lf_line": 2160,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_017",
+          "pdf_page": 50,
+          "transcription_lf_line": 2161,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_023",
+          "pdf_page": 50,
+          "transcription_lf_line": 2167,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_024",
+          "pdf_page": 50,
+          "transcription_lf_line": 2168,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_025",
+          "pdf_page": 50,
+          "transcription_lf_line": 2169,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_026",
+          "pdf_page": 50,
+          "transcription_lf_line": 2170,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A smooth principal bundle, complement and right equivariance.",
+        "required_or_unproved": "Prove the distribution/connection-form dictionary under these hypotheses; neither unique selection nor dynamics follows.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_metric_forces_all_connections",
+      "source_ranges": [
+        [
+          50,
+          18,
+          22
+        ]
+      ],
+      "statement": "An invariant metric forces the chosen connection complement to equal the orthogonal complement.",
+      "premises": [
+        "Smooth principal G-bundle",
+        "A supplied fixed G-invariant positive definite metric"
+      ],
+      "verdict": "false_as_universal_statement",
+      "reason": "Complementarity and right equivariance do not force metric orthogonality. On P=R x R with R translating y, omega_a=dy+a dx has H_a=span(1,-a). The fixed Euclidean metric is invariant but pairs (1,-a) with the vertical vector (0,1) to -a. If Definition 8 instead restricts attention to the orthogonal connection by definition, that is an additional compatibility choice, not a consequence for arbitrary connections.",
+      "repair_cost": "State explicitly that H is chosen to be the orthogonal connection of the supplied metric, or supply a metric adapted to the chosen H. The example g_a=dx^2+(dy+a dx)^2 makes H_a orthogonal and depends on a. This prices a metric/connection compatibility choice; it does not refute the standard compatible Hopf construction.",
+      "formal_status": "32 printed declarations checked in GaugeConnectionMetricChoices.lean establish the global real-coordinate action, derivatives, connection complements and adapted metrics. The general principal-bundle API and Hopf-specific geometry are not formalized by this module.",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_050_line_018",
+        "page_050_line_019",
+        "page_050_line_020",
+        "page_050_line_021",
+        "page_050_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_050_line_018",
+          "pdf_page": 50,
+          "transcription_lf_line": 2162,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_019",
+          "pdf_page": 50,
+          "transcription_lf_line": 2163,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_020",
+          "pdf_page": 50,
+          "transcription_lf_line": 2164,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_021",
+          "pdf_page": 50,
+          "transcription_lf_line": 2165,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_022",
+          "pdf_page": 50,
+          "transcription_lf_line": 2166,
+          "transcription_column": 1
+        }
+      ],
+      "formal_evidence": {
+        "source": "lean4/GaugeConnectionMetricChoices.lean",
+        "receipt": "connection_metric_lean_receipt.json",
+        "declarations": [
+          "GaugeConnectionMetricChoices.connection_complement",
+          "GaugeConnectionMetricChoices.fixed_metric_counterexample",
+          "GaugeConnectionMetricChoices.fixed_metric_orthogonal_iff",
+          "GaugeConnectionMetricChoices.adapted_metric_orthogonal",
+          "GaugeConnectionMetricChoices.metric_depends_on_connection"
+        ]
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "An invariant metric in addition to a principal connection.",
+        "required_or_unproved": "Compatibility must be imposed or the orthogonal connection chosen; the checked family separates these choices.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_faithful_admissible_frames",
+      "source_ranges": [
+        [
+          50,
+          27,
+          36
+        ]
+      ],
+      "statement": "A faithful representation identifies principal points with admissible frames of the associated bundle.",
+      "premises": [
+        "Faithful smooth representation",
+        "Associated-bundle equivalence"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "The fiberwise linear isomorphism and faithful injectivity follow from the associated-bundle construction. An embedded reduction requires the appropriate Lie-subgroup topology, not bare set-theoretic faithfulness.",
+      "repair_cost": "Specify a smooth representation and the intended topology of the admissible-frame reduction; compact G suffices for an embedded faithful image.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_050_line_027",
+        "page_050_line_028",
+        "page_050_line_029",
+        "page_050_line_030",
+        "page_050_line_031",
+        "page_050_line_032",
+        "page_050_line_033",
+        "page_050_line_034",
+        "page_050_line_035",
+        "page_050_line_036"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_050_line_027",
+          "pdf_page": 50,
+          "transcription_lf_line": 2171,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_028",
+          "pdf_page": 50,
+          "transcription_lf_line": 2172,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_029",
+          "pdf_page": 50,
+          "transcription_lf_line": 2173,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_030",
+          "pdf_page": 50,
+          "transcription_lf_line": 2174,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_031",
+          "pdf_page": 50,
+          "transcription_lf_line": 2175,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_032",
+          "pdf_page": 50,
+          "transcription_lf_line": 2176,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_033",
+          "pdf_page": 50,
+          "transcription_lf_line": 2177,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_034",
+          "pdf_page": 50,
+          "transcription_lf_line": 2178,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_035",
+          "pdf_page": 50,
+          "transcription_lf_line": 2179,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_036",
+          "pdf_page": 50,
+          "transcription_lf_line": 2180,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A faithful representation and the associated-bundle equivalence relation.",
+        "required_or_unproved": "For the claimed smooth embedded reduction, control the representation image topology; specify admissible rather than all linear frames.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_parallel_frame",
+      "source_ranges": [
+        [
+          50,
+          37,
+          44
+        ],
+        [
+          51,
+          15,
+          18
+        ],
+        [
+          54,
+          26,
+          27
+        ]
+      ],
+      "statement": "Associated frames are transported by horizontal lifts.",
+      "premises": [
+        "Smooth principal connection"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "This is the induced parallel transport for a supplied connection; it does not choose that connection.",
+      "repair_cost": "Retain the base curve, initial point, and connection as inputs; prove existence and uniqueness of the lift.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_050_line_037",
+        "page_050_line_038",
+        "page_050_line_039",
+        "page_050_line_040",
+        "page_050_line_041",
+        "page_050_line_042",
+        "page_050_line_043",
+        "page_050_line_044",
+        "page_051_line_015",
+        "page_051_line_016",
+        "page_051_line_017",
+        "page_051_line_018",
+        "page_054_line_026",
+        "page_054_line_027"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_050_line_037",
+          "pdf_page": 50,
+          "transcription_lf_line": 2181,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_038",
+          "pdf_page": 50,
+          "transcription_lf_line": 2182,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_039",
+          "pdf_page": 50,
+          "transcription_lf_line": 2183,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_040",
+          "pdf_page": 50,
+          "transcription_lf_line": 2184,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_041",
+          "pdf_page": 50,
+          "transcription_lf_line": 2185,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_042",
+          "pdf_page": 50,
+          "transcription_lf_line": 2186,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_043",
+          "pdf_page": 50,
+          "transcription_lf_line": 2187,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_050_line_044",
+          "pdf_page": 50,
+          "transcription_lf_line": 2188,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_015",
+          "pdf_page": 51,
+          "transcription_lf_line": 2202,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_016",
+          "pdf_page": 51,
+          "transcription_lf_line": 2203,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_017",
+          "pdf_page": 51,
+          "transcription_lf_line": 2204,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_018",
+          "pdf_page": 51,
+          "transcription_lf_line": 2205,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_026",
+          "pdf_page": 54,
+          "transcription_lf_line": 2366,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_027",
+          "pdf_page": 54,
+          "transcription_lf_line": 2367,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A connection, base curve, starting principal point and a horizontal lift.",
+        "required_or_unproved": "Establish lift existence and uniqueness on the interval and representative-independent induced transport.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_parallel_vector",
+      "source_ranges": [
+        [
+          51,
+          3,
+          3
+        ],
+        [
+          51,
+          19,
+          20
+        ]
+      ],
+      "statement": "The transported vector is [gamma_tilde(t),v] with v constant.",
+      "premises": [
+        "Supplied horizontal lift"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "This is the associated-bundle parallel transport definition.",
+      "repair_cost": "Formalize independence of representatives and composition along paths.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_003",
+        "page_051_line_019",
+        "page_051_line_020"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_003",
+          "pdf_page": 51,
+          "transcription_lf_line": 2194,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_019",
+          "pdf_page": 51,
+          "transcription_lf_line": 2206,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_020",
+          "pdf_page": 51,
+          "transcription_lf_line": 2207,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The preceding horizontal lift and a fixed vector in the representation.",
+        "required_or_unproved": "Prove independence of starting representative and transport composition; these use the supplied connection.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_covariant_derivative",
+      "source_ranges": [
+        [
+          51,
+          4,
+          14
+        ],
+        [
+          51,
+          21,
+          22
+        ]
+      ],
+      "statement": "Differentiating section components in the lifted frame gives the induced covariant derivative.",
+      "premises": [],
+      "verdict": "conditional_standard_result",
+      "reason": "The displayed formula is standard after fixing the bundle, connection and tangent curve. Extraction splits its evaluation notation.",
+      "repair_cost": "Use the visually verified formula and prove curve/representative independence.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_004",
+        "page_051_line_005",
+        "page_051_line_006",
+        "page_051_line_007",
+        "page_051_line_013",
+        "page_051_line_014",
+        "page_051_line_021",
+        "page_051_line_022"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_004",
+          "pdf_page": 51,
+          "transcription_lf_line": 2195,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_005",
+          "pdf_page": 51,
+          "transcription_lf_line": 2196,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_006",
+          "pdf_page": 51,
+          "transcription_lf_line": 2197,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_007",
+          "pdf_page": 51,
+          "transcription_lf_line": 2198,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_013",
+          "pdf_page": 51,
+          "transcription_lf_line": 2200,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_014",
+          "pdf_page": 51,
+          "transcription_lf_line": 2201,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_021",
+          "pdf_page": 51,
+          "transcription_lf_line": 2208,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_022",
+          "pdf_page": 51,
+          "transcription_lf_line": 2209,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "An associated section and frame transported along a curve through x.",
+        "required_or_unproved": "Smoothness, connection, derivative domain and independence from the curve with the same tangent and the chosen frame.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_frame_equals_horizontal",
+      "source_ranges": [
+        [
+          51,
+          23,
+          27
+        ],
+        [
+          52,
+          6,
+          12
+        ],
+        [
+          54,
+          32,
+          34
+        ]
+      ],
+      "statement": "The frame bundle is constituted by the horizontal distribution and its potential lines.",
+      "premises": [],
+      "verdict": "object_conflation",
+      "reason": "Frames are linear isomorphisms; horizontal tangent vectors are not frames. A unit frame of a Hermitian line is also more restrictive than an arbitrary complex frame. Connection-induced transport does not identify these objects.",
+      "repair_cost": "Name the unit-frame reduction and the connection on it. Replace identity of bundles by the precise transport correspondence.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_023",
+        "page_051_line_024",
+        "page_051_line_025",
+        "page_051_line_026",
+        "page_051_line_027",
+        "page_052_line_006",
+        "page_052_line_007",
+        "page_052_line_008",
+        "page_052_line_009",
+        "page_052_line_010",
+        "page_052_line_011",
+        "page_052_line_012",
+        "page_054_line_032",
+        "page_054_line_033",
+        "page_054_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_023",
+          "pdf_page": 51,
+          "transcription_lf_line": 2210,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_024",
+          "pdf_page": 51,
+          "transcription_lf_line": 2211,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_025",
+          "pdf_page": 51,
+          "transcription_lf_line": 2212,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_026",
+          "pdf_page": 51,
+          "transcription_lf_line": 2213,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_027",
+          "pdf_page": 51,
+          "transcription_lf_line": 2214,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_006",
+          "pdf_page": 52,
+          "transcription_lf_line": 2247,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_007",
+          "pdf_page": 52,
+          "transcription_lf_line": 2248,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_008",
+          "pdf_page": 52,
+          "transcription_lf_line": 2249,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_009",
+          "pdf_page": 52,
+          "transcription_lf_line": 2250,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_010",
+          "pdf_page": 52,
+          "transcription_lf_line": 2251,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_011",
+          "pdf_page": 52,
+          "transcription_lf_line": 2252,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_012",
+          "pdf_page": 52,
+          "transcription_lf_line": 2253,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_032",
+          "pdf_page": 54,
+          "transcription_lf_line": 2372,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_033",
+          "pdf_page": 54,
+          "transcription_lf_line": 2373,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_034",
+          "pdf_page": 54,
+          "transcription_lf_line": 2374,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The associated admissible-frame bundle and a horizontal distribution.",
+        "required_or_unproved": "Do not identify frames with horizontal vectors or arbitrary frames with unit frames; specify the Hermitian reduction and the transport correspondence.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_holonomy_transport",
+      "source_ranges": [
+        [
+          51,
+          28,
+          30
+        ],
+        [
+          54,
+          28,
+          31
+        ]
+      ],
+      "statement": "Holonomy and covariant differentiation are recovered from horizontal transport.",
+      "premises": [
+        "Supplied connection",
+        "Based loops"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "This requires a connection and initial principal frame; the group representative of holonomy changes by conjugation when that frame changes.",
+      "repair_cost": "Keep frame dependence and distinguish path holonomy from a representation of ordinary pi_1.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_028",
+        "page_051_line_029",
+        "page_051_line_030",
+        "page_054_line_028",
+        "page_054_line_029",
+        "page_054_line_030",
+        "page_054_line_031"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_028",
+          "pdf_page": 51,
+          "transcription_lf_line": 2215,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_029",
+          "pdf_page": 51,
+          "transcription_lf_line": 2216,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_030",
+          "pdf_page": 51,
+          "transcription_lf_line": 2217,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_028",
+          "pdf_page": 54,
+          "transcription_lf_line": 2368,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_029",
+          "pdf_page": 54,
+          "transcription_lf_line": 2369,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_030",
+          "pdf_page": 54,
+          "transcription_lf_line": 2370,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_031",
+          "pdf_page": 54,
+          "transcription_lf_line": 2371,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A supplied connection, closed based curves and a starting principal frame.",
+        "required_or_unproved": "State base-frame conjugacy dependence; ordinary homotopy invariance needs flatness, not merely horizontal lifting.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_noneliminability",
+      "source_ranges": [
+        [
+          51,
+          31,
+          41
+        ],
+        [
+          52,
+          19,
+          24
+        ],
+        [
+          53,
+          33,
+          37
+        ]
+      ],
+      "statement": "No horizontal distribution or frame bundle can be specified independently of the principal field bundle.",
+      "premises": [],
+      "verdict": "overextended_definition",
+      "reason": "The definition of a principal connection references a principal bundle. This does not prohibit independently specified distributions or frame bundles of separately given vector bundles.",
+      "repair_cost": "Restrict the conclusion to the chosen definition and specify any reconstruction claim separately.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_031",
+        "page_051_line_032",
+        "page_051_line_033",
+        "page_051_line_034",
+        "page_051_line_035",
+        "page_051_line_036",
+        "page_051_line_037",
+        "page_051_line_038",
+        "page_051_line_039",
+        "page_051_line_040",
+        "page_051_line_041",
+        "page_052_line_019",
+        "page_052_line_020",
+        "page_052_line_021",
+        "page_052_line_022",
+        "page_052_line_023",
+        "page_052_line_024",
+        "page_053_line_033",
+        "page_053_line_034",
+        "page_053_line_035",
+        "page_053_line_036",
+        "page_053_line_037"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_031",
+          "pdf_page": 51,
+          "transcription_lf_line": 2218,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_032",
+          "pdf_page": 51,
+          "transcription_lf_line": 2219,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_033",
+          "pdf_page": 51,
+          "transcription_lf_line": 2220,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_034",
+          "pdf_page": 51,
+          "transcription_lf_line": 2221,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_035",
+          "pdf_page": 51,
+          "transcription_lf_line": 2222,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_036",
+          "pdf_page": 51,
+          "transcription_lf_line": 2223,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_037",
+          "pdf_page": 51,
+          "transcription_lf_line": 2224,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_038",
+          "pdf_page": 51,
+          "transcription_lf_line": 2225,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_039",
+          "pdf_page": 51,
+          "transcription_lf_line": 2226,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_040",
+          "pdf_page": 51,
+          "transcription_lf_line": 2227,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_041",
+          "pdf_page": 51,
+          "transcription_lf_line": 2228,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_019",
+          "pdf_page": 52,
+          "transcription_lf_line": 2260,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_020",
+          "pdf_page": 52,
+          "transcription_lf_line": 2261,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_021",
+          "pdf_page": 52,
+          "transcription_lf_line": 2262,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_022",
+          "pdf_page": 52,
+          "transcription_lf_line": 2263,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_023",
+          "pdf_page": 52,
+          "transcription_lf_line": 2264,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_024",
+          "pdf_page": 52,
+          "transcription_lf_line": 2265,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_033",
+          "pdf_page": 53,
+          "transcription_lf_line": 2323,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_034",
+          "pdf_page": 53,
+          "transcription_lf_line": 2324,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_035",
+          "pdf_page": 53,
+          "transcription_lf_line": 2325,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_036",
+          "pdf_page": 53,
+          "transcription_lf_line": 2326,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_037",
+          "pdf_page": 53,
+          "transcription_lf_line": 2327,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A principal connection is defined relative to V=ker(dpi) and a G-action.",
+        "required_or_unproved": "Restrict the conclusion to this definition; it does not prohibit independently supplied frame bundles or distributions.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_connection_additional_datum",
+      "source_ranges": [
+        [
+          51,
+          42,
+          46
+        ],
+        [
+          53,
+          38,
+          40
+        ]
+      ],
+      "statement": "The vertical distribution follows from the projection; a connection is additional affine data.",
+      "premises": [
+        "A supplied smooth principal bundle and projection"
+      ],
+      "verdict": "conditional_standard_result",
+      "reason": "The distinction is retained. In the checked trivial additive-R model, every a gives a smooth equivariant complement ker(dy+a dx), and different a give different complements for the same projection and vertical distribution. This is an explicit nonuniqueness family, not a proof of the full affine-space classification of connections.",
+      "repair_cost": "Retain the connection as extra data or state an explicit selection rule. A supplied metric can select its orthogonal connection; choosing an adapted metric does not make the original choice disappear. Neither distribution alone is a dynamical law.",
+      "formal_status": "GaugeConnectionMetricChoices.connection_complement and different_connections check nonuniqueness for a global coordinate model. The general affine-space theorem and physical dynamics remain outside this proof.",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_042",
+        "page_051_line_043",
+        "page_051_line_044",
+        "page_051_line_045",
+        "page_051_line_046",
+        "page_053_line_038",
+        "page_053_line_039",
+        "page_053_line_040"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_042",
+          "pdf_page": 51,
+          "transcription_lf_line": 2229,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_043",
+          "pdf_page": 51,
+          "transcription_lf_line": 2230,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_044",
+          "pdf_page": 51,
+          "transcription_lf_line": 2231,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_045",
+          "pdf_page": 51,
+          "transcription_lf_line": 2232,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_046",
+          "pdf_page": 51,
+          "transcription_lf_line": 2233,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_038",
+          "pdf_page": 53,
+          "transcription_lf_line": 2328,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_039",
+          "pdf_page": 53,
+          "transcription_lf_line": 2329,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_040",
+          "pdf_page": 53,
+          "transcription_lf_line": 2330,
+          "transcription_column": 1
+        }
+      ],
+      "formal_evidence": {
+        "source": "lean4/GaugeConnectionMetricChoices.lean",
+        "receipt": "connection_metric_lean_receipt.json",
+        "declarations": [
+          "GaugeConnectionMetricChoices.projection_derivative",
+          "GaugeConnectionMetricChoices.connection_complement",
+          "GaugeConnectionMetricChoices.different_connections"
+        ]
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The projection and the definition of a principal connection.",
+        "required_or_unproved": "Price any selection by metric/symmetry separately; the checked family proves nonuniqueness, not the full affine classification.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_hopf_fibers",
+      "source_ranges": [
+        [
+          51,
+          47,
+          49
+        ]
+      ],
+      "statement": "The standard Hopf circle fibers have vertical tangent spanned by ip.",
+      "premises": [],
+      "verdict": "conditional_standard_result",
+      "reason": "Valid for the displayed standard circle action and unit round sphere.",
+      "repair_cost": "Keep the specified action and geometry; formalize the derivative.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_047",
+        "page_051_line_048",
+        "page_051_line_049"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_047",
+          "pdf_page": 51,
+          "transcription_lf_line": 2234,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_048",
+          "pdf_page": 51,
+          "transcription_lf_line": 2235,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_049",
+          "pdf_page": 51,
+          "transcription_lf_line": 2236,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The standard scalar circle action on the unit three-sphere.",
+        "required_or_unproved": "Differentiate the action to obtain ip; the chosen round geometry and action are inputs.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_minimal_quantum_phase",
+      "source_ranges": [
+        [
+          51,
+          50,
+          51
+        ]
+      ],
+      "statement": "This Hopf bundle is the minimal compact quantum phase description.",
+      "premises": [],
+      "verdict": "physical_import_unproved",
+      "reason": "The geometric construction does not establish a minimal physical model or its observables.",
+      "repair_cost": "State the physical identification and minimality criterion as assumptions unless derived.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_051_line_050",
+        "page_051_line_051"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_051_line_050",
+          "pdf_page": 51,
+          "transcription_lf_line": 2237,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_051_line_051",
+          "pdf_page": 51,
+          "transcription_lf_line": 2238,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The Hopf construction is assigned a physical interpretation.",
+        "required_or_unproved": "Define the class of competing models, observable map and minimality criterion; geometry alone supplies none.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_standard_hopf_connection",
+      "source_ranges": [
+        [
+          52,
+          3,
+          4
+        ],
+        [
+          53,
+          45,
+          47
+        ],
+        [
+          54,
+          3,
+          4
+        ],
+        [
+          55,
+          40,
+          41
+        ]
+      ],
+      "statement": "For the standard round Hopf geometry, the contact kernel is the orthogonal connection.",
+      "premises": [],
+      "verdict": "conditional_standard_result",
+      "reason": "This construction uses the specified metric and standard contact form. It does not prove uniqueness from topology alone.",
+      "repair_cost": "Retain those geometric data and separate the valid construction from its claimed inevitability.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_052_line_003",
+        "page_052_line_004",
+        "page_053_line_045",
+        "page_053_line_046",
+        "page_053_line_047",
+        "page_054_line_003",
+        "page_054_line_004",
+        "page_055_line_040",
+        "page_055_line_041"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_052_line_003",
+          "pdf_page": 52,
+          "transcription_lf_line": 2244,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_004",
+          "pdf_page": 52,
+          "transcription_lf_line": 2245,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_045",
+          "pdf_page": 53,
+          "transcription_lf_line": 2335,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_046",
+          "pdf_page": 53,
+          "transcription_lf_line": 2336,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_047",
+          "pdf_page": 53,
+          "transcription_lf_line": 2337,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_003",
+          "pdf_page": 54,
+          "transcription_lf_line": 2343,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_004",
+          "pdf_page": 54,
+          "transcription_lf_line": 2344,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_040",
+          "pdf_page": 55,
+          "transcription_lf_line": 2431,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_041",
+          "pdf_page": 55,
+          "transcription_lf_line": 2432,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The standard Hopf action, round metric and standard contact form.",
+        "required_or_unproved": "Prove normalization and orthogonality for those data; do not substitute topology alone for the choices.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_horizontal_beltrami",
+      "source_ranges": [
+        [
+          52,
+          4,
+          5
+        ],
+        [
+          54,
+          22,
+          25
+        ],
+        [
+          55,
+          43,
+          44
+        ]
+      ],
+      "statement": "Horizontal lifts are Beltrami flow lines.",
+      "premises": [],
+      "verdict": "unproved_beyond_terminology",
+      "reason": "Page 55 explicitly names horizontal motion 'Beltrami' while distinguishing it from the vertical Reeb field. That convention alone does not prove a curl eigenfield equation for arbitrary horizontal lifts or select a vector field.",
+      "repair_cost": "Specify the vector field, metric, operator and eigenvalue; otherwise label this only as terminology. Do not claim that the author's terminology identifies horizontal and vertical curves.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_052_line_004",
+        "page_052_line_005",
+        "page_054_line_022",
+        "page_054_line_023",
+        "page_054_line_024",
+        "page_054_line_025",
+        "page_055_line_043",
+        "page_055_line_044"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_052_line_004",
+          "pdf_page": 52,
+          "transcription_lf_line": 2245,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_005",
+          "pdf_page": 52,
+          "transcription_lf_line": 2246,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_022",
+          "pdf_page": 54,
+          "transcription_lf_line": 2362,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_023",
+          "pdf_page": 54,
+          "transcription_lf_line": 2363,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_024",
+          "pdf_page": 54,
+          "transcription_lf_line": 2364,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_025",
+          "pdf_page": 54,
+          "transcription_lf_line": 2365,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_043",
+          "pdf_page": 55,
+          "transcription_lf_line": 2434,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_044",
+          "pdf_page": 55,
+          "transcription_lf_line": 2435,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "Horizontal lifts in the standard Hopf contact distribution.",
+        "required_or_unproved": "Choose an actual vector field and curl/operator equation; a rank-two distribution or a name does not determine an eigenfield.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_canonical_chain",
+      "source_ranges": [
+        [
+          52,
+          13,
+          18
+        ]
+      ],
+      "statement": "The bundle forces the flow, unique action, and every subsequent resonance.",
+      "premises": [],
+      "verdict": "dependency_gap",
+      "reason": "The claim relies on the disputed connection selection and action uniqueness, and on later Theorems 28,29,31 and Corollary 9.",
+      "repair_cost": "Audit each implication separately and retain all added metric, action and spectral data.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_052_line_013",
+        "page_052_line_014",
+        "page_052_line_015",
+        "page_052_line_016",
+        "page_052_line_017",
+        "page_052_line_018"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_052_line_013",
+          "pdf_page": 52,
+          "transcription_lf_line": 2254,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_014",
+          "pdf_page": 52,
+          "transcription_lf_line": 2255,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_015",
+          "pdf_page": 52,
+          "transcription_lf_line": 2256,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_016",
+          "pdf_page": 52,
+          "transcription_lf_line": 2257,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_017",
+          "pdf_page": 52,
+          "transcription_lf_line": 2258,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_018",
+          "pdf_page": 52,
+          "transcription_lf_line": 2259,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "References to Theorems 28, 29, 31 and Corollary 9.",
+        "required_or_unproved": "Check each connection-selection, action-selection and spectral implication separately; retain the extra geometric and physical inputs.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_curvature_decomposition",
+      "source_ranges": [
+        [
+          52,
+          25,
+          30
+        ]
+      ],
+      "statement": "F_(A1+A2)=F_A1+F_A2+[A1 wedge A2].",
+      "premises": [],
+      "verdict": "conditional_algebraic_identity",
+      "reason": "Valid with a consistent Lie-algebra-valued wedge convention. It is an expansion of curvature, not a complete definition of interaction.",
+      "repair_cost": "Specify the common Lie algebra and wedge normalization.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_052_line_025",
+        "page_052_line_026",
+        "page_052_line_027",
+        "page_052_line_028",
+        "page_052_line_029",
+        "page_052_line_030"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_052_line_025",
+          "pdf_page": 52,
+          "transcription_lf_line": 2266,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_026",
+          "pdf_page": 52,
+          "transcription_lf_line": 2267,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_027",
+          "pdf_page": 52,
+          "transcription_lf_line": 2268,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_028",
+          "pdf_page": 52,
+          "transcription_lf_line": 2269,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_029",
+          "pdf_page": 52,
+          "transcription_lf_line": 2270,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_030",
+          "pdf_page": 52,
+          "transcription_lf_line": 2271,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A Lie-algebra vector-space splitting and A=A1+A2.",
+        "required_or_unproved": "Specify the bracketed-wedge normalization and common Lie algebra; algebraic mixed curvature is only one kind of interaction.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_commuting_global_product",
+      "source_ranges": [
+        [
+          52,
+          31,
+          34
+        ]
+      ],
+      "statement": "Commuting sector Lie algebras imply a global direct-product structure group and trivial field.",
+      "premises": [],
+      "verdict": "false_global_inference",
+      "reason": "Lie algebra splitting does not distinguish a direct-product group from a central quotient. Nor does a product group force a trivial principal bundle.",
+      "repair_cost": "Separate Lie algebra, global group, and bundle topology; add connectedness/simply-connectedness hypotheses where needed.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_052_line_031",
+        "page_052_line_032",
+        "page_052_line_033",
+        "page_052_line_034"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_052_line_031",
+          "pdf_page": 52,
+          "transcription_lf_line": 2272,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_032",
+          "pdf_page": 52,
+          "transcription_lf_line": 2273,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_033",
+          "pdf_page": 52,
+          "transcription_lf_line": 2274,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_034",
+          "pdf_page": 52,
+          "transcription_lf_line": 2275,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The cross-sector Lie bracket is zero.",
+        "required_or_unproved": "Separate Lie algebra splitting, the global Lie group (including central quotients) and the topology of its principal bundle.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_cross_curvature_universal",
+      "source_ranges": [
+        [
+          52,
+          35,
+          39
+        ]
+      ],
+      "statement": "Nonzero cross-sector curvature is precisely the obstruction encoded by Hopf cohomology.",
+      "premises": [],
+      "verdict": "unsupported_identification",
+      "reason": "A universal classifying ring does not determine a chosen Lie bracket or force physical coupling. Shared matter can couple commuting gauge sectors.",
+      "repair_cost": "Specify the group, representation, bundle map and action; remove the claimed equivalence until proved.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_052_line_035",
+        "page_052_line_036",
+        "page_052_line_037",
+        "page_052_line_038",
+        "page_052_line_039"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_052_line_035",
+          "pdf_page": 52,
+          "transcription_lf_line": 2276,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_036",
+          "pdf_page": 52,
+          "transcription_lf_line": 2277,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_037",
+          "pdf_page": 52,
+          "transcription_lf_line": 2278,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_038",
+          "pdf_page": 52,
+          "transcription_lf_line": 2279,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_039",
+          "pdf_page": 52,
+          "transcription_lf_line": 2280,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A proposed relation between mixed Lie brackets, Standard Model sectors and Hopf cohomology.",
+        "required_or_unproved": "Supply actual group/representation maps and a coupling action; a cohomology ring does not fix the sector bracket or exclude matter-mediated coupling.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_prequantization_convention",
+      "source_ranges": [
+        [
+          52,
+          40,
+          46
+        ]
+      ],
+      "statement": "The displayed Kostant-Souriau commutator is equivalent to curvature i omega/hbar.",
+      "premises": [
+        "Nonzero hbar",
+        "Hermitian connection",
+        "Hamiltonian-vector-field convention"
+      ],
+      "verdict": "conditional_convention_resolved",
+      "reason": "The printed i/hbar curvature is compatible with Q_f=-i hbar nabla_Xf+f and the positive commutator convention when i_Xf omega=df, {f,g}=omega(Xf,Xg), and curvature is [nabla_X,nabla_Y]-nabla_[X,Y]. The commutator defect is -hbar^2 times multiplication by F(Xf,Xg)-(i/hbar){f,g}. A full polynomial-domain realization checks this identity and its curvature-parameter equivalence. A flat connection in this fixed prequantum prescription fails the canonical pair relation; a topologically trivial bundle can nevertheless carry the required nonflat connection.",
+      "repair_cost": "State all three sign conventions, nonzero hbar and the common smooth domain. Keep the valid conditional prequantization identity; separately supply polarization, the physical Hilbert domain and observables. Do not turn nonzero connection curvature into a proof of nontrivial bundle topology.",
+      "formal_status": "20 declarations in GaugePrequantizationChecks.lean check genuine partial-derivative operators on all complex polynomials in q,p. The general smooth-manifold identity is derived in the written review; Hilbert-domain analysis and global bundle existence are not formalized here.",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_052_line_040",
+        "page_052_line_041",
+        "page_052_line_042",
+        "page_052_line_043",
+        "page_052_line_044",
+        "page_052_line_045",
+        "page_052_line_046"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_052_line_040",
+          "pdf_page": 52,
+          "transcription_lf_line": 2281,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_041",
+          "pdf_page": 52,
+          "transcription_lf_line": 2282,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_042",
+          "pdf_page": 52,
+          "transcription_lf_line": 2283,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_043",
+          "pdf_page": 52,
+          "transcription_lf_line": 2284,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_044",
+          "pdf_page": 52,
+          "transcription_lf_line": 2285,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_045",
+          "pdf_page": 52,
+          "transcription_lf_line": 2286,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_052_line_046",
+          "pdf_page": 52,
+          "transcription_lf_line": 2287,
+          "transcription_column": 1
+        }
+      ],
+      "formal_evidence": {
+        "source": "lean4/GaugePrequantizationChecks.lean",
+        "receipt": "prequantization_lean_receipt.json",
+        "declarations": [
+          "GaugePrequantizationChecks.prequantum_commutator",
+          "GaugePrequantizationChecks.prequantum_dirac",
+          "GaugePrequantizationChecks.dirac_condition_iff",
+          "GaugePrequantizationChecks.connection_curvature",
+          "GaugePrequantizationChecks.connection_to_prequantum"
+        ]
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A Hermitian line connection, symplectic form and the displayed Kostant-Souriau prescription.",
+        "required_or_unproved": "Specify nonzero hbar, Hamiltonian, Poisson and curvature conventions and the common domain. Full quantization additionally needs a suitable Hilbert representation and polarization.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_transport_uncertainty",
+      "source_ranges": [
+        [
+          53,
+          3,
+          7
+        ]
+      ],
+      "statement": "The four stated transport-momentum and curvature conditions are equivalent.",
+      "premises": [],
+      "verdict": "quantifier_and_domain_gap",
+      "reason": "With F=(i/hbar)B and commuting fields, [P_X,P_Y]=-i hbar B(X,Y), so the printed hbar/2 Robertson coefficient is correct on a suitable common symmetric-operator domain. Strict positivity additionally needs a nonzero expectation in the chosen normalized state. A checked Hermitian two-by-two pair has nonzero commutator but zero commutator expectation and variances 0 and 1 in a normalized state. This witnesses the state-quantifier gap, not a finite-dimensional canonical commutation representation. The written review also gives a nonzero smooth curvature supported away from the state, for which every curvature expectation in that state vanishes.",
+      "repair_cost": "Specify the measure, common domain, symmetry conditions on the transport operators and normalized state; say whether existence ranges over states. Separate nonzero curvature, state-dependent positive uncertainty, flatness, trivial holonomy and topological product structure.",
+      "formal_status": "Five exact complex-matrix declarations check Hermiticity, normalization, nonzero commutator, zero expectation and variances. The smooth transport example and Robertson domain requirements are written; no general uncertainty theorem is claimed.",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_003",
+        "page_053_line_004",
+        "page_053_line_005",
+        "page_053_line_006",
+        "page_053_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_003",
+          "pdf_page": 53,
+          "transcription_lf_line": 2293,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_004",
+          "pdf_page": 53,
+          "transcription_lf_line": 2294,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_005",
+          "pdf_page": 53,
+          "transcription_lf_line": 2295,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_006",
+          "pdf_page": 53,
+          "transcription_lf_line": 2296,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_007",
+          "pdf_page": 53,
+          "transcription_lf_line": 2297,
+          "transcription_column": 1
+        }
+      ],
+      "formal_evidence": {
+        "source": "lean4/GaugePrequantizationChecks.lean",
+        "receipt": "prequantization_lean_receipt.json",
+        "declarations": [
+          "GaugePrequantizationChecks.observables_hermitian",
+          "GaugePrequantizationChecks.state_normalized",
+          "GaugePrequantizationChecks.nonzero_commutator",
+          "GaugePrequantizationChecks.commutator_expectation_zero",
+          "GaugePrequantizationChecks.variance_values"
+        ]
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "P_X=-i hbar nabla_X, commuting fields, and a state symbol psi.",
+        "required_or_unproved": "Give a normalized state, measure and a common symmetric-operator domain; strict positivity needs nonzero curvature expectation in that state.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_flat_global_frame",
+      "source_ranges": [
+        [
+          53,
+          5,
+          7
+        ]
+      ],
+      "statement": "No covariantly constant global trivialization is equivalent to nonzero curvature.",
+      "premises": [
+        "A smooth line connection over the stated symplectic base"
+      ],
+      "verdict": "false_without_holonomy_hypothesis",
+      "reason": "On the symplectic cylinder S1 x R, the topologically trivial line bundle with connection d+i a dtheta is flat but has holonomy exp(-2 pi i a). For nonintegral a it has no nonzero global parallel frame. Conversely, the checked polynomial prequantum operators arise from a nonflat connection on a topologically trivial line bundle over R2. Flatness, trivial holonomy and product-bundle topology are different conditions. If the discussion is restricted to F=(i/hbar)omega throughout, that restriction must be stated rather than used to justify an equivalence for arbitrary connections.",
+      "repair_cost": "Distinguish local curvature, global holonomy and underlying topology. Trivial holonomy supplies a parallel frame on a connected base; flatness alone needs additional global hypotheses. Specify the class of connections in the four-way chain.",
+      "formal_status": "The cylinder holonomy calculation is written evidence, not formalized here. The polynomial operators of a nonflat connection on a trivial planar line bundle are checked in GaugePrequantizationChecks; the manifold/bundle interpretation is written.",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_005",
+        "page_053_line_006",
+        "page_053_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_005",
+          "pdf_page": 53,
+          "transcription_lf_line": 2295,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_006",
+          "pdf_page": 53,
+          "transcription_lf_line": 2296,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_007",
+          "pdf_page": 53,
+          "transcription_lf_line": 2297,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The passage equates a global parallel trivialization with vanishing curvature.",
+        "required_or_unproved": "Control global holonomy; flat connections with nontrivial monodromy lack a global parallel frame. A topological product is a different condition.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_compact_prequantum_chern",
+      "source_ranges": [
+        [
+          53,
+          8,
+          10
+        ]
+      ],
+      "statement": "A compact prequantized symplectic manifold has nonzero first Chern class; unit S2 gives Hopf.",
+      "premises": [],
+      "verdict": "conditional_with_missing_boundary_assumption",
+      "reason": "For a positive-dimensional closed symplectic manifold, exact omega would contradict its nonzero volume integral. Compactness with boundary alone does not suffice. The S2 bundle statement is conditional on integral area and normalization.",
+      "repair_cost": "Require closedness, positive dimension, integral symplectic class and fixed sign/area conventions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_008",
+        "page_053_line_009",
+        "page_053_line_010"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_008",
+          "pdf_page": 53,
+          "transcription_lf_line": 2298,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_009",
+          "pdf_page": 53,
+          "transcription_lf_line": 2299,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_010",
+          "pdf_page": 53,
+          "transcription_lf_line": 2300,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A compact symplectic manifold, a prequantum line bundle and unit-area S2 specialization.",
+        "required_or_unproved": "State closedness and positive dimension, integral symplectic class, and consistent area/Chern sign conventions.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_uncertainty_equals_cross_coupling",
+      "source_ranges": [
+        [
+          53,
+          10,
+          12
+        ]
+      ],
+      "statement": "Quantum noncommutativity and cross-gauge coupling are the same curvature obstruction.",
+      "premises": [],
+      "verdict": "unsupported_equivalence",
+      "reason": "Abelian line curvature may be nonzero with no cross-sector Lie brackets. Global product topology and connection curvature are distinct.",
+      "repair_cost": "Give explicit maps between the two problems and prove both directions, or remove the equivalence.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_010",
+        "page_053_line_011",
+        "page_053_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_010",
+          "pdf_page": 53,
+          "transcription_lf_line": 2300,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_011",
+          "pdf_page": 53,
+          "transcription_lf_line": 2301,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_012",
+          "pdf_page": 53,
+          "transcription_lf_line": 2302,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The preceding curvature and mixed-sector descriptions.",
+        "required_or_unproved": "Prove maps in both directions; Abelian curvature and mixed non-Abelian brackets are distinct, as are curvature and bundle topology.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_figure8_every_arrow",
+      "source_ranges": [
+        [
+          53,
+          13,
+          15
+        ]
+      ],
+      "statement": "Every arrow in the derivation chain is a theorem with no modeling choice.",
+      "premises": [],
+      "verdict": "overclaim",
+      "reason": "The caption is a substantive claim. The reviewed chain already contains physical identifications, metric data, and invalid uniqueness arguments. This rendered page contains the caption without the diagram itself.",
+      "repair_cost": "Locate and audit the actual diagram and every edge; mark supplied inputs and failed implications.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_013",
+        "page_053_line_014",
+        "page_053_line_015"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_013",
+          "pdf_page": 53,
+          "transcription_lf_line": 2303,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_014",
+          "pdf_page": 53,
+          "transcription_lf_line": 2304,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_015",
+          "pdf_page": 53,
+          "transcription_lf_line": 2305,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The caption declares every arrow a theorem with no modeling choice.",
+        "required_or_unproved": "Recover the diagram and audit each implication; the caption cannot certify the missing edges or erase imported data.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_field_bundle_dictionary",
+      "source_ranges": [
+        [
+          53,
+          17,
+          28
+        ],
+        [
+          55,
+          39,
+          40
+        ]
+      ],
+      "statement": "Every physical field is identically a fiber bundle with section, as a theorem.",
+      "premises": [],
+      "verdict": "conditional_modeling_framework",
+      "reason": "Once local smooth fields and compatible transition laws are assumed, a bundle formalism is available. Those assumptions and the chosen symmetry action are not derived from the statement that physics is consistent.",
+      "repair_cost": "State the field model, regularity, transition maps and representation as supplied data.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_017",
+        "page_053_line_018",
+        "page_053_line_019",
+        "page_053_line_020",
+        "page_053_line_021",
+        "page_053_line_022",
+        "page_053_line_023",
+        "page_053_line_024",
+        "page_053_line_025",
+        "page_053_line_026",
+        "page_053_line_027",
+        "page_053_line_028",
+        "page_055_line_039",
+        "page_055_line_040"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_017",
+          "pdf_page": 53,
+          "transcription_lf_line": 2307,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_018",
+          "pdf_page": 53,
+          "transcription_lf_line": 2308,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_019",
+          "pdf_page": 53,
+          "transcription_lf_line": 2309,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_020",
+          "pdf_page": 53,
+          "transcription_lf_line": 2310,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_021",
+          "pdf_page": 53,
+          "transcription_lf_line": 2311,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_022",
+          "pdf_page": 53,
+          "transcription_lf_line": 2312,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_023",
+          "pdf_page": 53,
+          "transcription_lf_line": 2313,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_024",
+          "pdf_page": 53,
+          "transcription_lf_line": 2314,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_025",
+          "pdf_page": 53,
+          "transcription_lf_line": 2315,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_026",
+          "pdf_page": 53,
+          "transcription_lf_line": 2316,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_027",
+          "pdf_page": 53,
+          "transcription_lf_line": 2317,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_028",
+          "pdf_page": 53,
+          "transcription_lf_line": 2318,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_039",
+          "pdf_page": 55,
+          "transcription_lf_line": 2430,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_040",
+          "pdf_page": 55,
+          "transcription_lf_line": 2431,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "Fiber values, a field configuration and a symmetry group are postulated.",
+        "required_or_unproved": "Supply local triviality, regularity, transition maps and cocycle laws; consistency as an informal physical word is not a gluing proof.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_connection_local_dictionary",
+      "source_ranges": [
+        [
+          53,
+          29,
+          32
+        ],
+        [
+          55,
+          14,
+          17
+        ]
+      ],
+      "statement": "A local gauge potential represents a connection used to differentiate associated fields.",
+      "premises": [],
+      "verdict": "conditional_standard_result",
+      "reason": "The local expression depends on a trivialization and a given connection. The dictionary does not select a connection.",
+      "repair_cost": "State transformation conventions and avoid inferring uniqueness from this representation.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_029",
+        "page_053_line_030",
+        "page_053_line_031",
+        "page_053_line_032",
+        "page_055_line_014",
+        "page_055_line_015",
+        "page_055_line_016",
+        "page_055_line_017"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_029",
+          "pdf_page": 53,
+          "transcription_lf_line": 2319,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_030",
+          "pdf_page": 53,
+          "transcription_lf_line": 2320,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_031",
+          "pdf_page": 53,
+          "transcription_lf_line": 2321,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_032",
+          "pdf_page": 53,
+          "transcription_lf_line": 2322,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_014",
+          "pdf_page": 55,
+          "transcription_lf_line": 2405,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_015",
+          "pdf_page": 55,
+          "transcription_lf_line": 2406,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_016",
+          "pdf_page": 55,
+          "transcription_lf_line": 2407,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_017",
+          "pdf_page": 55,
+          "transcription_lf_line": 2408,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A given connection, local trivialization and associated field representation.",
+        "required_or_unproved": "Specify transition/gauge conventions and regularity; the local potential represents supplied connection data.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_chern_forces_contact",
+      "source_ranges": [
+        [
+          53,
+          41,
+          44
+        ],
+        [
+          55,
+          13,
+          13
+        ],
+        [
+          55,
+          18,
+          24
+        ]
+      ],
+      "statement": "A nonzero first Chern class forces a contact connection and uniquely determines its kernel.",
+      "premises": [],
+      "verdict": "false_as_topological_uniqueness",
+      "reason": "The Chern class fixes a curvature cohomology class, not its pointwise rank or a unique connection. A connection can be modified by a basic one-form without changing that class.",
+      "repair_cost": "Supply the round metric and any invariance/normalization requirement, and prove uniqueness within that restricted class.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_053_line_041",
+        "page_053_line_042",
+        "page_053_line_043",
+        "page_053_line_044",
+        "page_055_line_013",
+        "page_055_line_018",
+        "page_055_line_019",
+        "page_055_line_020",
+        "page_055_line_021",
+        "page_055_line_022",
+        "page_055_line_023",
+        "page_055_line_024"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_053_line_041",
+          "pdf_page": 53,
+          "transcription_lf_line": 2331,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_042",
+          "pdf_page": 53,
+          "transcription_lf_line": 2332,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_043",
+          "pdf_page": 53,
+          "transcription_lf_line": 2333,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_053_line_044",
+          "pdf_page": 53,
+          "transcription_lf_line": 2334,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_013",
+          "pdf_page": 55,
+          "transcription_lf_line": 2404,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_018",
+          "pdf_page": 55,
+          "transcription_lf_line": 2409,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_019",
+          "pdf_page": 55,
+          "transcription_lf_line": 2410,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_020",
+          "pdf_page": 55,
+          "transcription_lf_line": 2411,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_021",
+          "pdf_page": 55,
+          "transcription_lf_line": 2412,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_022",
+          "pdf_page": 55,
+          "transcription_lf_line": 2413,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_023",
+          "pdf_page": 55,
+          "transcription_lf_line": 2414,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_024",
+          "pdf_page": 55,
+          "transcription_lf_line": 2415,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The Hopf bundle and a nonzero first Chern class.",
+        "required_or_unproved": "A cohomology class alone fixes neither nondegenerate pointwise curvature nor a unique connection; supply the geometric contact construction.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_hopf_normalization",
+      "source_ranges": [
+        [
+          54,
+          5,
+          9
+        ]
+      ],
+      "statement": "The displayed curvature and Chern formulas fix a flux of 2 pi.",
+      "premises": [],
+      "verdict": "normalization_audit_required",
+      "reason": "The pullback coefficient and the normalization of omega_FS must be made compatible. Curvature on the total bundle is basic; an integral over CP1 means its descended base form.",
+      "repair_cost": "Define omega_FS and the descended curvature explicitly; verify the factors rather than conflating pi the map with pi the number.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_005",
+        "page_054_line_006",
+        "page_054_line_007",
+        "page_054_line_008",
+        "page_054_line_009"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_005",
+          "pdf_page": 54,
+          "transcription_lf_line": 2345,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_006",
+          "pdf_page": 54,
+          "transcription_lf_line": 2346,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_007",
+          "pdf_page": 54,
+          "transcription_lf_line": 2347,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_008",
+          "pdf_page": 54,
+          "transcription_lf_line": 2348,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_009",
+          "pdf_page": 54,
+          "transcription_lf_line": 2349,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A standard contact form, Fubini-Study form and Chern/flux formulas.",
+        "required_or_unproved": "Fix the base-form normalization and the pullback coefficient together; integrate the descended curvature rather than a total-bundle form over the base without explanation.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_trivial_contact_counterexample",
+      "source_ranges": [
+        [
+          54,
+          9,
+          11
+        ]
+      ],
+      "statement": "A trivial circle bundle has no contact connection and no gauge potential.",
+      "premises": [],
+      "verdict": "written_counterexample",
+      "reason": "On R2 times S1, alpha=dtheta+x dy is an invariant principal connection with alpha wedge d alpha=dtheta wedge dx wedge dy nonzero. Here dtheta denotes the global angular Maurer-Cartan form.",
+      "repair_cost": "Distinguish trivial bundles from flat product connections. Formalize this differential-form counterexample.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_009",
+        "page_054_line_010",
+        "page_054_line_011"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_009",
+          "pdf_page": 54,
+          "transcription_lf_line": 2349,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_010",
+          "pdf_page": 54,
+          "transcription_lf_line": 2350,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_011",
+          "pdf_page": 54,
+          "transcription_lf_line": 2351,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "Topological triviality c1=0 is asserted to eliminate contact/gauge potential.",
+        "required_or_unproved": "Distinguish bundle triviality from the flat product connection; the explicit dtheta+x dy connection is contact on a trivial bundle.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_hodge_degree",
+      "source_ranges": [
+        [
+          54,
+          12,
+          15
+        ]
+      ],
+      "statement": "The Hodge dual of a torsion 2-form on S^(2n+1) is an n-form.",
+      "premises": [],
+      "verdict": "degree_error_for_n_greater_than_one",
+      "reason": "The degree is 2n-1; equality with n requires n=1.",
+      "repair_cost": "Restrict to S3 or define a different map. Rebuild higher-shell operator and spectral identifications.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_012",
+        "page_054_line_013",
+        "page_054_line_014",
+        "page_054_line_015"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_012",
+          "pdf_page": 54,
+          "transcription_lf_line": 2352,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_013",
+          "pdf_page": 54,
+          "transcription_lf_line": 2353,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_014",
+          "pdf_page": 54,
+          "transcription_lf_line": 2354,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_015",
+          "pdf_page": 54,
+          "transcription_lf_line": 2355,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A torsion two-form and Hodge star on a (2n+1)-dimensional sphere.",
+        "required_or_unproved": "Its Hodge dual has degree 2n-1, not n except at n=1; any new conversion requires a separately defined operator.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_coexact_horizontal",
+      "source_ranges": [
+        [
+          54,
+          15,
+          17
+        ],
+        [
+          55,
+          41,
+          43
+        ]
+      ],
+      "statement": "delta A=0 means coexact and forces the form to have no vertical component.",
+      "premises": [],
+      "verdict": "false_horizontal_inference",
+      "reason": "delta A=0 is coclosedness. In relevant sphere degrees, Hodge theory can bridge to coexactness, but not to horizontality. The standard Hopf contact form on S3 is a curl eigenform and coexact while alpha(R)=1.",
+      "repair_cost": "Supply the Hodge hypotheses and impose horizontality independently. Check whether the proposed operator preserves that restriction.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_015",
+        "page_054_line_016",
+        "page_054_line_017",
+        "page_055_line_041",
+        "page_055_line_042",
+        "page_055_line_043"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_015",
+          "pdf_page": 54,
+          "transcription_lf_line": 2355,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_016",
+          "pdf_page": 54,
+          "transcription_lf_line": 2356,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_017",
+          "pdf_page": 54,
+          "transcription_lf_line": 2357,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_041",
+          "pdf_page": 55,
+          "transcription_lf_line": 2432,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_042",
+          "pdf_page": 55,
+          "transcription_lf_line": 2433,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_043",
+          "pdf_page": 55,
+          "transcription_lf_line": 2434,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The condition delta A=0 and a contact distribution.",
+        "required_or_unproved": "Coclosed versus coexact uses Hodge hypotheses; horizontality is a separate condition and is not forced by either alone.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_potential_operator_type",
+      "source_ranges": [
+        [
+          54,
+          18,
+          21
+        ]
+      ],
+      "statement": "The middle-degree Beltrami eigenproblem is the spectral equation of a principal connection 1-form.",
+      "premises": [],
+      "verdict": "type_and_structure_gap",
+      "reason": "For n>1, an n-form is not a connection 1-form. Even in dimension three a horizontal scalar 1-form does not satisfy the normalization of a principal connection form on vertical generators.",
+      "repair_cost": "Provide an explicit field conversion with its equivariance and normalization, or separate the two variables.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_018",
+        "page_054_line_019",
+        "page_054_line_020",
+        "page_054_line_021"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_018",
+          "pdf_page": 54,
+          "transcription_lf_line": 2358,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_019",
+          "pdf_page": 54,
+          "transcription_lf_line": 2359,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_020",
+          "pdf_page": 54,
+          "transcription_lf_line": 2360,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_021",
+          "pdf_page": 54,
+          "transcription_lf_line": 2361,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A middle-degree Beltrami operator is identified with a principal connection form.",
+        "required_or_unproved": "Match form degree, equivariance and vertical normalization; even in dimension three, a horizontal scalar form is not a normalized principal connection form.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_reeb_definition",
+      "source_ranges": [
+        [
+          54,
+          35,
+          37
+        ]
+      ],
+      "statement": "The standard Hopf contact form has its normalized vertical Reeb field.",
+      "premises": [],
+      "verdict": "conditional_standard_result",
+      "reason": "The normalization alpha(R)=1 and contraction of d alpha determine the Reeb field. Tangency to the given Hopf fibers uses this particular standard contact form.",
+      "repair_cost": "Retain the specific contact form and show the claimed vertical identification.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_035",
+        "page_054_line_036",
+        "page_054_line_037"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_035",
+          "pdf_page": 54,
+          "transcription_lf_line": 2375,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_036",
+          "pdf_page": 54,
+          "transcription_lf_line": 2376,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_037",
+          "pdf_page": 54,
+          "transcription_lf_line": 2377,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A normalized standard Hopf contact form.",
+        "required_or_unproved": "Use its specific geometry to prove the Reeb direction is the Hopf vertical direction; arbitrary contact forms do not have that identification.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_higher_reeb_curl",
+      "source_ranges": [
+        [
+          54,
+          38,
+          39
+        ],
+        [
+          55,
+          45,
+          46
+        ]
+      ],
+      "statement": "star d R-flat = 2n R-flat on every odd round sphere.",
+      "premises": [],
+      "verdict": "degree_error_for_n_greater_than_one",
+      "reason": "The left side has degree 2n-1 and the right degree one. The familiar S3 identity does not extend in this displayed linear form.",
+      "repair_cost": "Restrict to S3 or define a higher-dimensional curl with correctly matched degrees; recompute its spectrum.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_038",
+        "page_054_line_039",
+        "page_055_line_045",
+        "page_055_line_046"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_038",
+          "pdf_page": 54,
+          "transcription_lf_line": 2378,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_039",
+          "pdf_page": 54,
+          "transcription_lf_line": 2379,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_045",
+          "pdf_page": 55,
+          "transcription_lf_line": 2436,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_046",
+          "pdf_page": 55,
+          "transcription_lf_line": 2437,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The round sphere and a Reeb one-form in every odd dimension.",
+        "required_or_unproved": "The displayed linear star-d formula is ill-typed beyond dimension three; define a degree-compatible higher-dimensional operator.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_reeb_beltrami_import",
+      "source_ranges": [
+        [
+          54,
+          40,
+          41
+        ],
+        [
+          55,
+          46,
+          46
+        ]
+      ],
+      "statement": "Etnyre-Ghrist identifies nonsingular rotational Beltrami fields and rescaled Reeb fields.",
+      "premises": [],
+      "verdict": "conditional_primary_source_checked",
+      "reason": "Theorem 2.1 is stated for three-manifolds; its converse chooses an adapted metric. The authors discuss higher-dimensional extensions, which do not license the ill-typed displayed star-d-on-one-forms formula.",
+      "repair_cost": "Retain the metric quantifier, nonsingularity and dimension-specific operator. Prove the particular fixed-round-metric claim separately.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_040",
+        "page_054_line_041",
+        "page_055_line_046"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_040",
+          "pdf_page": 54,
+          "transcription_lf_line": 2380,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_041",
+          "pdf_page": 54,
+          "transcription_lf_line": 2381,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_046",
+          "pdf_page": 55,
+          "transcription_lf_line": 2437,
+          "transcription_column": 1
+        }
+      ],
+      "primary_source": {
+        "title": "Etnyre and Ghrist, Contact Topology and Hydrodynamics I",
+        "url": "https://etnyre.math.gatech.edu/preprints/papers/hydro.pdf",
+        "location": "Theorem 2.1, PDF p. 7, and extension remark on p. 8",
+        "scope": "The converse selects an adapted metric. The stated theorem uses three-manifolds; its extension remark does not supply the manuscript's particular higher-dimensional linear operator."
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The cited Etnyre-Ghrist equivalence.",
+        "required_or_unproved": "Retain the three-dimensional hypothesis, nonsingularity and the converse choice of an adapted metric; it is not fixed-metric uniqueness.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_beltrami_lineage",
+      "source_ranges": [
+        [
+          54,
+          42,
+          48
+        ]
+      ],
+      "statement": "The cited force-free, helicity, knot and electromagnetic constructions establish the claimed identification.",
+      "premises": [],
+      "verdict": "citations_not_fully_audited",
+      "reason": "These are distinct external results with their own hypotheses; historical breadth does not establish the paper's specific horizontal-flow construction.",
+      "repair_cost": "Check the cited primary statements individually and map only their actual conclusions.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_054_line_042",
+        "page_054_line_043",
+        "page_054_line_044",
+        "page_054_line_045",
+        "page_054_line_046",
+        "page_054_line_047",
+        "page_054_line_048"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_054_line_042",
+          "pdf_page": 54,
+          "transcription_lf_line": 2382,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_043",
+          "pdf_page": 54,
+          "transcription_lf_line": 2383,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_044",
+          "pdf_page": 54,
+          "transcription_lf_line": 2384,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_045",
+          "pdf_page": 54,
+          "transcription_lf_line": 2385,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_046",
+          "pdf_page": 54,
+          "transcription_lf_line": 2386,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_047",
+          "pdf_page": 54,
+          "transcription_lf_line": 2387,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_054_line_048",
+          "pdf_page": 54,
+          "transcription_lf_line": 2388,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "Citations to force-free, helicity, knotted-wave and Beltrami results.",
+        "required_or_unproved": "Verify each cited theorem and its hypotheses; their different conclusions do not collectively prove this horizontal-flow identification.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_terminological_convention",
+      "source_ranges": [
+        [
+          55,
+          3,
+          7
+        ]
+      ],
+      "statement": "The paper names fibers field lines and horizontal motion potential or Beltrami flow.",
+      "premises": [],
+      "verdict": "supplied_terminology",
+      "reason": "This explicitly distinguishes the Reeb field from horizontal motion. The terminology supplies no eigenvector equation for the latter.",
+      "repair_cost": "Preserve the distinction and avoid using the name as a proof of a mathematical Beltrami property.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_055_line_003",
+        "page_055_line_004",
+        "page_055_line_005",
+        "page_055_line_006",
+        "page_055_line_007"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_055_line_003",
+          "pdf_page": 55,
+          "transcription_lf_line": 2394,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_004",
+          "pdf_page": 55,
+          "transcription_lf_line": 2395,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_005",
+          "pdf_page": 55,
+          "transcription_lf_line": 2396,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_006",
+          "pdf_page": 55,
+          "transcription_lf_line": 2397,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_007",
+          "pdf_page": 55,
+          "transcription_lf_line": 2398,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "An explicit choice of names for fibre lines and horizontal potential lines.",
+        "required_or_unproved": "Keep naming separate from a curl-eigenfield equation and preserve the distinction from the vertical Reeb field.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_operator_uniqueness",
+      "source_ranges": [
+        [
+          55,
+          8,
+          12
+        ],
+        [
+          55,
+          46,
+          47
+        ]
+      ],
+      "statement": "Schur's lemma makes star d the only first-order equivariant self-adjoint elliptic operator.",
+      "premises": [],
+      "verdict": "missing_operator_restrictions",
+      "reason": "Even on S3, adding a real scalar multiple of the identity preserves first-order principal symbol, equivariance and self-adjointness. Schur's lemma for fiber maps alone does not classify first-order differential operators.",
+      "repair_cost": "State whether zero-order terms, scalar rescalings, parity and other natural operators are excluded; classify symbols and lower-order terms.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_055_line_008",
+        "page_055_line_009",
+        "page_055_line_010",
+        "page_055_line_011",
+        "page_055_line_012",
+        "page_055_line_046",
+        "page_055_line_047"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_055_line_008",
+          "pdf_page": 55,
+          "transcription_lf_line": 2399,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_009",
+          "pdf_page": 55,
+          "transcription_lf_line": 2400,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_010",
+          "pdf_page": 55,
+          "transcription_lf_line": 2401,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_011",
+          "pdf_page": 55,
+          "transcription_lf_line": 2402,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_012",
+          "pdf_page": 55,
+          "transcription_lf_line": 2403,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_046",
+          "pdf_page": 55,
+          "transcription_lf_line": 2437,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_047",
+          "pdf_page": 55,
+          "transcription_lf_line": 2438,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "First order, ellipticity, equivariance and self-adjointness are claimed as criteria.",
+        "required_or_unproved": "Exclude or classify zero-order shifts and scalar rescalings, and classify differential symbols; Schur on a fibre representation is insufficient.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_curl_parity",
+      "source_ranges": [
+        [
+          55,
+          9,
+          12
+        ]
+      ],
+      "statement": "Real star d is self-adjoint on middle-degree forms in every odd dimension.",
+      "premises": [],
+      "verdict": "adjoint_sign_error",
+      "reason": "In dimension 4k+1, star d is formally skew-adjoint. The standard self-adjoint definition introduces i and complexifies the forms; S5 and S9 are affected.",
+      "repair_cost": "Specify the dimension-dependent factor and complex domain, then recompute spectra, determinants and real-field interpretations.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_055_line_009",
+        "page_055_line_010",
+        "page_055_line_011",
+        "page_055_line_012"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_055_line_009",
+          "pdf_page": 55,
+          "transcription_lf_line": 2400,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_010",
+          "pdf_page": 55,
+          "transcription_lf_line": 2401,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_011",
+          "pdf_page": 55,
+          "transcription_lf_line": 2402,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_012",
+          "pdf_page": 55,
+          "transcription_lf_line": 2403,
+          "transcription_column": 1
+        }
+      ],
+      "primary_source": {
+        "title": "Christian Baer, The curl operator on odd-dimensional manifolds",
+        "url": "https://arxiv.org/pdf/1702.02044",
+        "location": "Lemma 2.1 and Definition 2.2, PDF p. 4",
+        "scope": "Star d is formally skew-adjoint in dimension 4k+1; the self-adjoint definition uses i star d there."
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "Real star d on middle-degree forms in every odd dimension.",
+        "required_or_unproved": "Use the dimension-dependent adjoint sign and complex factor where needed; domains and spectra must follow that corrected operator.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_heap_origin",
+      "source_ranges": [
+        [
+          55,
+          25,
+          34
+        ],
+        [
+          55,
+          47,
+          48
+        ]
+      ],
+      "statement": "The heap/torsor isomorphism class intrinsically selects an identity point.",
+      "premises": [
+        "Nontrivial additive commutative torsor"
+      ],
+      "verdict": "lean_checked_algebraic_obstruction",
+      "reason": "Translations preserve the additive torsor heap operation and every nonzero translation moves every point. A nontrivial torsor therefore has no point invariant under all translations.",
+      "repair_cost": "Choose an origin or add a symmetry-breaking datum. A distinguished metric connection can be a separate geometric construction, not a consequence of the heap alone.",
+      "formal_status": "Four Lean declarations checked; no classification of the actual connection torsor is claimed",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_055_line_025",
+        "page_055_line_026",
+        "page_055_line_027",
+        "page_055_line_028",
+        "page_055_line_029",
+        "page_055_line_030",
+        "page_055_line_031",
+        "page_055_line_032",
+        "page_055_line_033",
+        "page_055_line_034",
+        "page_055_line_047",
+        "page_055_line_048"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_055_line_025",
+          "pdf_page": 55,
+          "transcription_lf_line": 2416,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_026",
+          "pdf_page": 55,
+          "transcription_lf_line": 2417,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_027",
+          "pdf_page": 55,
+          "transcription_lf_line": 2418,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_028",
+          "pdf_page": 55,
+          "transcription_lf_line": 2419,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_029",
+          "pdf_page": 55,
+          "transcription_lf_line": 2420,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_030",
+          "pdf_page": 55,
+          "transcription_lf_line": 2421,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_031",
+          "pdf_page": 55,
+          "transcription_lf_line": 2422,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_032",
+          "pdf_page": 55,
+          "transcription_lf_line": 2423,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_033",
+          "pdf_page": 55,
+          "transcription_lf_line": 2424,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_034",
+          "pdf_page": 55,
+          "transcription_lf_line": 2425,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_047",
+          "pdf_page": 55,
+          "transcription_lf_line": 2438,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_048",
+          "pdf_page": 55,
+          "transcription_lf_line": 2439,
+          "transcription_column": 1
+        }
+      ],
+      "formal_evidence": {
+        "source": "lean4/GaugeTorsorOriginObstruction.lean",
+        "receipt": "torsor_origin_lean_receipt.json"
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A free transitive action and the derived heap operation.",
+        "required_or_unproved": "A chosen origin is needed for a pointed group; an isomorphism class does not choose a point fixed by all heap automorphisms.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_chosen_identity",
+      "source_ranges": [
+        [
+          55,
+          28,
+          32
+        ]
+      ],
+      "statement": "After choosing e, the derived binary operation has identity e.",
+      "premises": [
+        "Chosen point e"
+      ],
+      "verdict": "conditional_algebraic_result",
+      "reason": "The identity laws are valid; their dependence on the chosen e is precisely what the subsequent inference loses.",
+      "repair_cost": "Keep the choice explicit. Full heap/group equivalence can be imported separately.",
+      "formal_status": "Two identity laws checked in the torsor Lean module; full group-structure construction not formalized here",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_055_line_028",
+        "page_055_line_029",
+        "page_055_line_030",
+        "page_055_line_031",
+        "page_055_line_032"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_055_line_028",
+          "pdf_page": 55,
+          "transcription_lf_line": 2419,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_029",
+          "pdf_page": 55,
+          "transcription_lf_line": 2420,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_030",
+          "pdf_page": 55,
+          "transcription_lf_line": 2421,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_031",
+          "pdf_page": 55,
+          "transcription_lf_line": 2422,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_032",
+          "pdf_page": 55,
+          "transcription_lf_line": 2423,
+          "transcription_column": 1
+        }
+      ],
+      "formal_evidence": {
+        "source": "lean4/GaugeTorsorOriginObstruction.lean",
+        "receipt": "torsor_origin_lean_receipt.json"
+      },
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "A point e is explicitly chosen to define the binary operation.",
+        "required_or_unproved": "Keep that choice; full heap/group equivalence is separate from the checked identity laws.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    },
+    {
+      "id": "contact_metric_can_distinguish",
+      "source_ranges": [
+        [
+          55,
+          35,
+          38
+        ],
+        [
+          55,
+          48,
+          48
+        ]
+      ],
+      "statement": "The round metric and standard Hopf geometry distinguish the orthogonal contact connection.",
+      "premises": [],
+      "verdict": "conditional_after_extra_data",
+      "reason": "This can supply a distinguished connection using additional geometry. It does not make the entire connection set a pointed torsor intrinsically, nor derive the metric from c1.",
+      "repair_cost": "Name the extra metric and normalization and prove the appropriate uniqueness statement.",
+      "formal_status": "pending",
+      "review_scope": "Provisional source-linked assessment; final atomic completeness and formal coverage remain open.",
+      "source_unit_ids": [
+        "page_055_line_035",
+        "page_055_line_036",
+        "page_055_line_037",
+        "page_055_line_038",
+        "page_055_line_048"
+      ],
+      "source_anchors": [
+        {
+          "id": "page_055_line_035",
+          "pdf_page": 55,
+          "transcription_lf_line": 2426,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_036",
+          "pdf_page": 55,
+          "transcription_lf_line": 2427,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_037",
+          "pdf_page": 55,
+          "transcription_lf_line": 2428,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_038",
+          "pdf_page": 55,
+          "transcription_lf_line": 2429,
+          "transcription_column": 1
+        },
+        {
+          "id": "page_055_line_048",
+          "pdf_page": 55,
+          "transcription_lf_line": 2439,
+          "transcription_column": 1
+        }
+      ],
+      "assumption_audit": {
+        "supplied_in_passage_or_immediate_setup": "The round metric and standard Hopf geometry in addition to bundle topology.",
+        "required_or_unproved": "Prove uniqueness within those geometric inputs; do not reinterpret it as a canonical origin of the bare connection torsor.",
+        "status": "source_linked_review_assessment_not_completeness_certificate"
+      }
+    }
+  ]
+}

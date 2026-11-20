@@ -1,0 +1,179 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T23:27:16.901133+00:00",
+  "command": "lake env lean GaugeSpectralFoundationChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeSpectralFoundationChecks.kernel_element_intertwiner_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.double_central_matrix_action' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.printed_negative_shift_fails' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.corrected_branch_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.no_common_signed_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.supplied_multiplicities_differ' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.squared_operator_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.negative_value_not_real_mass_square' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_density' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_variance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "tool_result": {
+    "command": "lake env lean GaugeSpectralFoundationChecks.lean",
+    "cwd": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics/lean4",
+    "chunk_id": "8d9200",
+    "exit_code": 0,
+    "stdout": "'GaugeSpectralFoundationChecks.kernel_element_intertwiner_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.double_central_matrix_action' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.printed_negative_shift_fails' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.corrected_branch_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.no_common_signed_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.supplied_multiplicities_differ' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.squared_operator_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeSpectralFoundationChecks.negative_value_not_real_mass_square' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_density' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_variance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "scope": "Actual Mathlib representations and intertwining maps with explicit kernel-action hypotheses; a central matrix identity; arithmetic consequences of supplied curl/Dirac formulas; linear-map eigenvalue squaring; negative real mass-square exclusion; and the density and variance of the actual Mathlib Gaussian measure. Analytic spectra, geometric spin modules, path integrals and physical mass maps are not formalized.",
+  "source": "lean4/GaugeSpectralFoundationChecks.lean",
+  "source_sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+  "declarations": [
+    "GaugeSpectralFoundationChecks.kernel_element_intertwiner_zero",
+    "GaugeSpectralFoundationChecks.double_central_matrix_action",
+    "GaugeSpectralFoundationChecks.printed_negative_shift_fails",
+    "GaugeSpectralFoundationChecks.corrected_branch_shifts",
+    "GaugeSpectralFoundationChecks.no_common_signed_shift",
+    "GaugeSpectralFoundationChecks.supplied_multiplicities_differ",
+    "GaugeSpectralFoundationChecks.squared_operator_eigenvalue",
+    "GaugeSpectralFoundationChecks.negative_value_not_real_mass_square",
+    "GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_density",
+    "GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_variance"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_declaration": {
+    "GaugeSpectralFoundationChecks.kernel_element_intertwiner_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.double_central_matrix_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.printed_negative_shift_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.corrected_branch_shifts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.no_common_signed_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.supplied_multiplicities_differ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.squared_operator_eigenvalue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.negative_value_not_real_mass_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "direct_mathlib_source_bindings": [
+    {
+      "module": "Mathlib.RepresentationTheory.Intertwining",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/RepresentationTheory/Intertwining.lean",
+      "source_sha256": "b80a2f52d4949f99854d7f3a2c6e8acc3cc66377b2d3f4128b7bdfc22363ee2d"
+    },
+    {
+      "module": "Mathlib.Probability.Distributions.Gaussian.Real",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Probability/Distributions/Gaussian/Real.lean",
+      "source_sha256": "48ebf7addf490b9a4303aa363058036c9ddc08d001ca0bfd1e332f49e54b7bda"
+    },
+    {
+      "module": "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean",
+      "source_sha256": "5409cb7909f8f8de8b49efc30e2d98a81759dc9b6070e9277beae6f337b85d95"
+    },
+    {
+      "module": "Mathlib.Tactic",
+      "path": "lean4/.lake/packages/mathlib/Mathlib/Tactic.lean",
+      "source_sha256": "19fffcd9377ba0d6f24a9e12a4da5a74836adfacd57918c1469e06b2394ca36d"
+    }
+  ],
+  "local_imports": [],
+  "reused_existing_evidence": [
+    {
+      "receipt": "phase_descent_lean_receipt.json",
+      "source": "lean4/GaugeChargePhaseDescent.lean",
+      "declarations": 4,
+      "source_sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+      "receipt_sha256": "3ff4e396d5e3863b70f30e333b2bd841e48414f0fb23b024a6b3b13cd384d685"
+    },
+    {
+      "receipt": "determinant_lean_receipt.json",
+      "source": "lean4/GaugeDeterminantInformationLoss.lean",
+      "declarations": 4,
+      "source_sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+      "receipt_sha256": "be0d0da7b61ddf5bffc8fcde8e5602ebfb88df2253a80ae6193aa16d8967cd66"
+    },
+    {
+      "receipt": "five_sphere_lean_receipt.json",
+      "source": "lean4/GaugeFiveSphereObstructions.lean",
+      "declarations": 20,
+      "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+      "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a"
+    },
+    {
+      "receipt": "spectral_determinant_lean_receipt.json",
+      "source": "lean4/GaugeSpectralDeterminantObstruction.lean",
+      "declarations": 5,
+      "source_sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+      "receipt_sha256": "7aebc8d47f51ce99305e3cc5057d5b52eed740c94cd349da0be32c8f5b3c5dad"
+    },
+    {
+      "receipt": "spectral_reduction_lean_receipt.json",
+      "source": "lean4/GaugeSpectralReductionObstructions.lean",
+      "declarations": 8,
+      "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+      "receipt_sha256": "d869017f7dcf02ac4921e6cb4194b2f7fe668a0cc16d791f50cee3b03f1db96a"
+    },
+    {
+      "receipt": "torus_spectral_lean_receipt.json",
+      "source": "lean4/GaugeTorusSpectralChecks.lean",
+      "declarations": 21,
+      "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+      "receipt_sha256": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0"
+    }
+  ],
+  "reuse_scope": "Six prior source/receipt bindings revalidated, not rebuilt. Existing matrix, charge, reduction and torus results reused without new Rust implementations.",
+  "prior_failed_attempts": [
+    {
+      "chunk_id": "5228db",
+      "accepted": false,
+      "reason": "Incorrect elaboration arguments, reserved lambda identifier and missing NNReal scope; temporary sorryAx output is not evidence."
+    },
+    {
+      "chunk_id": "279273",
+      "accepted": false,
+      "reason": "Remaining reserved identifier and incomplete square-root cancellation; temporary sorryAx output is not evidence."
+    }
+  ],
+  "repository_acceptance_score": "incomplete",
+  "limits": [
+    "The representation theorem assumes rather than constructs the two kernel actions.",
+    "The matrix identity alone is not a differential-form or spin-bundle theorem.",
+    "Spectral formulas are supplied analytic inputs; only their numerical incompatibility is checked.",
+    "The Gaussian result is one real normalized measure, not an infinite-dimensional gauge or fermion integral.",
+    "Linear-map statements do not establish domains or physical interpretations of unbounded operators.",
+    "No full rebuild of direct Mathlib dependencies is claimed."
+  ]
+}

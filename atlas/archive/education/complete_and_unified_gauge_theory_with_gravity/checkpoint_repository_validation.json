@@ -1,0 +1,62 @@
+{
+  "schema": "review_checkpoint_repository_validation.v2",
+  "base_sha": "cc3e68a9c51984a344c4007d7d2c1fe9980dc883",
+  "checks": [
+    {
+      "argv": [
+        "scripts/score_scope_contracts.py",
+        "check",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"audit\": null,\n  \"passed\": true,\n  \"summary\": {\n    \"sources\": 32,\n    \"valid_contracts_and_scores\": 32,\n    \"invalid_or_missing\": 0,\n    \"invalid_but_grandfathered\": 0,\n    \"blocking_errors\": 0,\n    \"by_language\": {\n      \"Lean 4\": 29,\n      \"Rust\": 3\n    },\n    \"by_preliminary_profile\": {\n      \"Exact\": 3,\n      \"Symbolic/Formal\": 29\n    },\n    \"completed_scores\": 32,\n    \"pinned_boilerplate\": 0,\n    \"incomplete_scores\": 0,\n    \"generated_governance_twins\": 0,\n    \"non_twin_sources\": 32\n  },\n  \"errors\": [],\n  \"scope\": \"in-scope sources changed since cc3e68a9c51984a344c4007d7d2c1fe9980dc883 (merge base cc3e68a9c519), including ordinary untracked files. The tracked audit file is not written. Grades are not read.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "scripts/contract_scores.py",
+        "check",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"originals\": null,\n  \"combined_files\": 32,\n  \"all_passed\": true,\n  \"errors\": [],\n  \"scope\": \"changed files only; the rest of the tree was not read\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "scripts/overclaim_scan.py",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883",
+        "--strict"
+      ],
+      "exit_code": 0,
+      "stdout": "overclaim_scan: scope=changes since cc3e68a9c51984a344c4007d7d2c1fe9980dc883 (merge base cc3e68a9c519); HIGH=0 MEDIUM=0 LOW=0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "governance-check",
+        "--root",
+        ".",
+        "check",
+        "--changed-since",
+        "cc3e68a9c51984a344c4007d7d2c1fe9980dc883"
+      ],
+      "binary_sha256": "b34938c161a9060d0364a510ba65a6e2cac81e7a6f5306fa245602cc33378513",
+      "exit_code": 0,
+      "stdout": "changed since cc3e68a9c51984a344c4007d7d2c1fe9980dc883 (cc3e68a9c51984a344c4007d7d2c1fe9980dc883): 14194 paths\nchecked 2193: 303 pass, 1873 grandfathered, 17 boilerplate, 0 failed\n",
+      "stderr": ""
+    }
+  ],
+  "assessment_state": "All 32 assessments completed; exact-source support exceptions explicitly approved by maintainer; source hashes and default floor preserved.",
+  "scope_exclusions": [
+    "No whole-checkout repair.",
+    "Earlier broader attempts were cancelled; current mandatory atlas/textbook checks are recorded separately in checkpoint_commit_gate_validation.json.",
+    "No paid/manual GitHub Actions were dispatched."
+  ],
+  "expected_governance_block": false,
+  "governance_pass": true,
+  "content_checks_pass": true
+}

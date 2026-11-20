@@ -1,0 +1,216 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-14T01:28:24.566467+00:00",
+  "command": "lake env lean GaugeConnectionMetricChoices.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "observed_tool_chunk": "485225",
+  "source": "lean4/GaugeConnectionMetricChoices.lean",
+  "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+  "declarations": [
+    "GaugeConnectionMetricChoices.action_identity",
+    "GaugeConnectionMetricChoices.action_composition",
+    "GaugeConnectionMetricChoices.action_free",
+    "GaugeConnectionMetricChoices.projection_invariant",
+    "GaugeConnectionMetricChoices.transitive_on_fibres",
+    "GaugeConnectionMetricChoices.action_smooth",
+    "GaugeConnectionMetricChoices.projection_smooth",
+    "GaugeConnectionMetricChoices.projection_derivative",
+    "GaugeConnectionMetricChoices.orbit_derivative",
+    "GaugeConnectionMetricChoices.connection_field_smooth",
+    "GaugeConnectionMetricChoices.action_derivative",
+    "GaugeConnectionMetricChoices.action_fderiv",
+    "GaugeConnectionMetricChoices.vertical_reproduction",
+    "GaugeConnectionMetricChoices.connection_equivariance",
+    "GaugeConnectionMetricChoices.tangent_decomposition",
+    "GaugeConnectionMetricChoices.connection_complement",
+    "GaugeConnectionMetricChoices.different_connections",
+    "GaugeConnectionMetricChoices.metric_symmetric",
+    "GaugeConnectionMetricChoices.metric_add_left",
+    "GaugeConnectionMetricChoices.metric_smul_left",
+    "GaugeConnectionMetricChoices.metric_add_right",
+    "GaugeConnectionMetricChoices.metric_smul_right",
+    "GaugeConnectionMetricChoices.metric_self_nonnegative",
+    "GaugeConnectionMetricChoices.metric_self_zero_iff",
+    "GaugeConnectionMetricChoices.metric_positive_definite",
+    "GaugeConnectionMetricChoices.metric_smooth",
+    "GaugeConnectionMetricChoices.metric_invariant",
+    "GaugeConnectionMetricChoices.fixed_euclidean_metric",
+    "GaugeConnectionMetricChoices.fixed_metric_counterexample",
+    "GaugeConnectionMetricChoices.fixed_metric_orthogonal_iff",
+    "GaugeConnectionMetricChoices.adapted_metric_orthogonal",
+    "GaugeConnectionMetricChoices.metric_depends_on_connection"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_by_declaration": {
+    "GaugeConnectionMetricChoices.action_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.action_composition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.action_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.projection_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.transitive_on_fibres": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.action_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.projection_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.projection_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.orbit_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.connection_field_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.action_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.action_fderiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.vertical_reproduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.connection_equivariance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.tangent_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.connection_complement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.different_connections": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_add_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_smul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_add_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_smul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_self_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_self_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_positive_definite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.fixed_euclidean_metric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.fixed_metric_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.fixed_metric_orthogonal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.adapted_metric_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GaugeConnectionMetricChoices.metric_depends_on_connection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "stdout": "'GaugeConnectionMetricChoices.action_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.action_composition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.action_free' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.projection_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.transitive_on_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.action_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.projection_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.projection_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.orbit_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.connection_field_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.action_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.action_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.vertical_reproduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.connection_equivariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.tangent_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.connection_complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.different_connections' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_self_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_self_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_positive_definite' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.fixed_euclidean_metric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.fixed_metric_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.fixed_metric_orthogonal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.adapted_metric_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeConnectionMetricChoices.metric_depends_on_connection' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "scope": "Global real-coordinate model of the trivial additive-R principal bundle: smooth free fibre-transitive action, projection and orbit derivatives, invariant connection complements, a fixed-metric counterexample, and smooth positive definite adapted bilinear metrics. The standard identification with a principal bundle is explained in prose; no general principal-bundle API, full affine-space classification, Hopf-specific connection theorem or physical selection is claimed.",
+  "full_goal_complete": false
+}

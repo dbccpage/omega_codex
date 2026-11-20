@@ -1,0 +1,129 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T19:08:24.128600+00:00",
+  "source_base": "c50dc1b472596d1b5934408b00b9fbb72db91345",
+  "result": "Narrowed; original node status retained. For arbitrary types, cloners on admitted blank slices compose to a cloner on their Cartesian product. Product-local reversible maps alone do not implement all permutations of two bits: controlled flip is an involution but cannot be written (f(a),g(b)). Product cloning therefore does not supply the full permutation-task clause of interoperability.",
+  "proof_boundary": "The declared functional task model does not prove the physical possibility of cloning or joint operations with side-effects. The imported interoperability principle and any Hilbert tensor-product/local-tomography conclusion remain separate obligations.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "mathlib_note": "Only Std is imported. Lake built an exact source copy in a minimal scratch package with no Mathlib dependency; the full repository Mathlib workspace was not built.",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five/ct-information-media-interoperability/lake",
+    "results": [
+      {
+        "module": "InformationProductBoundary",
+        "dag_node": "CT-INFORMATION-MEDIA-INTEROPERABILITY",
+        "source": "lean4/InformationProductBoundary.lean",
+        "sha256": "b9fb0fc2e132c89a49c4068013d2e5e36de23d25b366bf9c6ea9e8f400780687",
+        "sha256_after_build": "b9fb0fc2e132c89a49c4068013d2e5e36de23d25b366bf9c6ea9e8f400780687",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "InformationProductBoundary.clones_product",
+          "InformationProductBoundary.controlledFlip_not_product",
+          "InformationProductBoundary.Clones",
+          "InformationProductBoundary.productCloner",
+          "InformationProductBoundary.controlledFlip",
+          "InformationProductBoundary.controlledFlip_involution"
+        ],
+        "axioms": {
+          "InformationProductBoundary.clones_product": [
+            "propext"
+          ],
+          "InformationProductBoundary.controlledFlip_not_product": [
+            "propext"
+          ],
+          "InformationProductBoundary.Clones": [],
+          "InformationProductBoundary.productCloner": [],
+          "InformationProductBoundary.controlledFlip": [],
+          "InformationProductBoundary.controlledFlip_involution": []
+        },
+        "output": "'InformationProductBoundary.Clones' does not depend on any axioms\n'InformationProductBoundary.productCloner' does not depend on any axioms\n'InformationProductBoundary.clones_product' depends on axioms: [propext]\n'InformationProductBoundary.controlledFlip' does not depend on any axioms\n'InformationProductBoundary.controlledFlip_involution' does not depend on any axioms\n'InformationProductBoundary.controlledFlip_not_product' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "standalone_lean": {
+    "command": [
+      "lean",
+      "lean4/InformationProductBoundary.lean"
+    ],
+    "exit_code": 0,
+    "seconds": 0.345,
+    "output": "'InformationProductBoundary.clones_product' depends on axioms: [propext]\n'InformationProductBoundary.controlledFlip_involution' does not depend on any axioms\n'InformationProductBoundary.controlledFlip_not_product' depends on axioms: [propext]\n"
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "InformationProductBoundary"
+    ],
+    "exit_code": 0,
+    "seconds": 0.441,
+    "output": "ℹ [2/3] Built InformationProductBoundary (346ms)\ninfo: InformationProductBoundary.lean:31:0: 'InformationProductBoundary.clones_product' depends on axioms: [propext]\ninfo: InformationProductBoundary.lean:32:0: 'InformationProductBoundary.controlledFlip_involution' does not depend on any axioms\ninfo: InformationProductBoundary.lean:33:0: 'InformationProductBoundary.controlledFlip_not_product' depends on axioms: [propext]\nBuild completed successfully (3 jobs).\ninfo: campaign_replay: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/ct-information-media-interoperability.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.013,
+    "output": "12 product-cloning inputs; controlled flip is an involutive permutation outside the 4 local products among 24 composite permutations\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/next-five/ct-information-media-interoperability/lakefile-registered.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 3.998,
+    "output": ""
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five/ct-information-media-interoperability/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import InformationProductBoundary\n#print axioms InformationProductBoundary.Clones\n#print axioms InformationProductBoundary.productCloner\n#print axioms InformationProductBoundary.clones_product\n#print axioms InformationProductBoundary.controlledFlip\n#print axioms InformationProductBoundary.controlledFlip_involution\n#print axioms InformationProductBoundary.controlledFlip_not_product\n",
+    "input_sha256": "1d5ddaba43c472963871e29c23dc75ce51ced9689f15cd7a0342024f96cb3e18",
+    "module_source_sha256": "1c3190280e57ed7d47279e0f4d002fc780d999a332b7022254946260df32130d",
+    "exit_code": 0,
+    "output": "'InformationProductBoundary.Clones' does not depend on any axioms\n'InformationProductBoundary.productCloner' does not depend on any axioms\n'InformationProductBoundary.clones_product' depends on axioms: [propext]\n'InformationProductBoundary.controlledFlip' does not depend on any axioms\n'InformationProductBoundary.controlledFlip_involution' does not depend on any axioms\n'InformationProductBoundary.controlledFlip_not_product' depends on axioms: [propext]\n",
+    "scratch_package": {
+      "lakefile.toml": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"InformationProductBoundary\"\n",
+      "lean-toolchain": "leanprover/lean4:v4.35.0\n",
+      "module_copy": {
+        "from": "lean4/InformationProductBoundary.lean",
+        "to": "InformationProductBoundary.lean",
+        "sha256": "1c3190280e57ed7d47279e0f4d002fc780d999a332b7022254946260df32130d"
+      }
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

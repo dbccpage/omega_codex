@@ -1,0 +1,22 @@
+[
+  {
+    "id": "F-EL",
+    "statement": "The formal Euler-Lagrange expression is the functional derivative of the integral of (hbar^2/8m)(grad rho)^2/rho; integration by parts with boundary terms dropped is not formalized.",
+    "source": "Smolin 2015, arXiv:1506.02938 v1, eqs. 31 and 52; record TFQ-2643",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "None. VarietyFisher.fisherEL is defined as the formal expression dL/drho - D(dL/d(D rho)); the Lean theorems are about that expression only.",
+    "node": "VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL"
+  },
+  {
+    "id": "F-RING",
+    "statement": "sqrt(rho), 1/rho and exp(iS/hbar) enter only as ring elements with supplied laws a*a = rho, rho*rho_i = 1, D E = (i/hbar)(D S) E. The law a*ai = 1 means rho is nowhere zero (no nodes), so nodal states are not covered.",
+    "source": "lean4/ClassicalActionWave.lean setting; Smolin 2015, arXiv:1506.02938 v1, eqs. 50-54",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "None. The laws are hypotheses of each theorem; no model of them over real functions is constructed.",
+    "node": "VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL"
+  }
+]

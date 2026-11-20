@@ -1,0 +1,186 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "IMPLEMENTATION",
+  "result": "3 Lean module(s) cited by DAG nodes of stage IMPLEMENTATION; 3 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "Imported.PfpCarriers.CarrierOrigin",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PGW-PFP-CARRIER-ORIGIN-NILPOTENCY"
+        ],
+        "dag_node_statuses": {
+          "PGW-PFP-CARRIER-ORIGIN-NILPOTENCY": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/PfpCarriers/CarrierOrigin.lean",
+        "sha256": "a777a074f0104be599533d844ed727fdc962c8bc8d100eaf1c7ccb94990ab028",
+        "sha256_after_build": "a777a074f0104be599533d844ed727fdc962c8bc8d100eaf1c7ccb94990ab028",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "nilpotency_composition",
+          "no_difference_without_distinguishability"
+        ],
+        "cited_resolution": {
+          "nilpotency_composition": [
+            "SymbolCarrier.V02.nilpotency_composition"
+          ],
+          "no_difference_without_distinguishability": [
+            "SymbolCarrier.V02.no_difference_without_distinguishability"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "SymbolCarrier.V02.nilpotency_composition": [],
+          "SymbolCarrier.V02.no_difference_without_distinguishability": []
+        },
+        "output": "✔ [2/2] Built Imported.PfpCarriers.CarrierOrigin (4.2s)\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tSymbolCarrier.V02.nilpotency_composition\tSymbolCarrier.V02.nilpotency_composition\t[]\nAX\tSymbolCarrier.V02.no_difference_without_distinguishability\tSymbolCarrier.V02.no_difference_without_distinguishability\t[]\nAX\tnilpotency_composition\tSymbolCarrier.V02.nilpotency_composition\t[]\nAX\tno_difference_without_distinguishability\tSymbolCarrier.V02.no_difference_without_distinguishability\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.PfpCarriers.CarrierOrigin",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.PfpCarriers.ThymusScreening",
+        "standalone_file": false,
+        "dag_nodes": [
+          "IMPL-THYMUS-SCREENING-SOUNDNESS"
+        ],
+        "dag_node_statuses": {
+          "IMPL-THYMUS-SCREENING-SOUNDNESS": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/PfpCarriers/ThymusScreening.lean",
+        "sha256": "a4a7de6d546ef8588222f5614406bad8e3507081e5b855ba43cadc952d673630",
+        "sha256_after_build": "a4a7de6d546ef8588222f5614406bad8e3507081e5b855ba43cadc952d673630",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "EpistemicImmuneSystem.Thymus.self_panel_soundness",
+          "EpistemicImmuneSystem.Thymus.thymus_admit_iff"
+        ],
+        "cited_resolution": {
+          "EpistemicImmuneSystem.Thymus.self_panel_soundness": [
+            "EpistemicImmuneSystem.Thymus.self_panel_soundness"
+          ],
+          "EpistemicImmuneSystem.Thymus.thymus_admit_iff": [
+            "EpistemicImmuneSystem.Thymus.thymus_admit_iff"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "EpistemicImmuneSystem.Thymus.self_panel_soundness": [],
+          "EpistemicImmuneSystem.Thymus.thymus_admit_iff": []
+        },
+        "output": "ℹ [2/2] Built Imported.PfpCarriers.ThymusScreening (4.8s)\ninfo: Imported/PfpCarriers/ThymusScreening.lean:267:0: 'EpistemicImmuneSystem.Thymus.sound_all_iff' does not depend on any axioms\ninfo: Imported/PfpCarriers/ThymusScreening.lean:268:0: 'EpistemicImmuneSystem.Thymus.never_rejects_all_iff' does not depend on any axioms\ninfo: Imported/PfpCarriers/ThymusScreening.lean:269:0: 'EpistemicImmuneSystem.Thymus.both_all_iff' does not depend on any axioms\ninfo: Imported/PfpCarriers/ThymusScreening.lean:270:0: 'EpistemicImmuneSystem.Thymus.thymus_admit_iff' does not depend on any axioms\ninfo: Imported/PfpCarriers/ThymusScreening.lean:271:0: 'EpistemicImmuneSystem.Thymus.self_panel_soundness' does not depend on any axioms\ninfo: Imported/PfpCarriers/ThymusScreening.lean:272:0: 'EpistemicImmuneSystem.Thymus.self_panel_sound_for_every_panel' does not depend on any axioms\ninfo: Imported/PfpCarriers/ThymusScreening.lean:273:0: 'EpistemicImmuneSystem.Thymus.control_not_sound' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tEpistemicImmuneSystem.Thymus.self_panel_soundness\tEpistemicImmuneSystem.Thymus.self_panel_soundness\t[]\nAX\tEpistemicImmuneSystem.Thymus.thymus_admit_iff\tEpistemicImmuneSystem.Thymus.thymus_admit_iff\t[]\n",
+        "build_command": "cd lean4 && lake build Imported.PfpCarriers.ThymusScreening",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "PrimitiveLiftCertificate",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-IMPL-F64-GATING",
+          "TFQ-0187"
+        ],
+        "dag_node_statuses": {
+          "FQ-IMPL-F64-GATING": "DEFINITION",
+          "TFQ-0187": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/PrimitiveLiftCertificate.lean",
+        "sha256": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293",
+        "sha256_after_build": "73da713572ba165ec504c7abe70f3a19a15ede07357f7b85872d107dd8a31293",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {},
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.source_obstruction": [],
+          "ObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_new_carrier": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.inj": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.injEq": [
+            "propext"
+          ],
+          "ObstructionCore.PrimitiveLiftCertificate.licensed_boolean_candidate_is_not_certificate": [],
+          "ObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_residual_reduction": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.inj": [],
+          "ObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_replay": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.replay": [],
+          "ObstructionCore.PrimitiveLiftCertificate.liftCertificate_toCandidate_is_licensed": [],
+          "ObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_replay": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.sizeOf_spec": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.closure": [],
+          "ObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_source_obstruction": [],
+          "ObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_closure": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.reduction": [],
+          "ObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_closure_preservation": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.sizeOf_spec": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.injEq": [
+            "propext"
+          ],
+          "ObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_reduction": [],
+          "ObstructionCore.PrimitiveLiftCertificate.LiftCertificate.new_carrier": []
+        },
+        "output": "ℹ [2/11] Replayed PrimitiveDifference\ninfo: PrimitiveDifference.lean:950:0: 'PrimitiveDifference.diff_self' depends on axioms: [propext, Quot.sound]\ninfo: PrimitiveDifference.lean:951:0: 'PrimitiveDifference.same_iff_eq' depends on axioms: [propext, Quot.sound]\ninfo: PrimitiveDifference.lean:952:0: 'PrimitiveDifference.diff_antisymm' depends on axioms: [propext, Quot.sound]\ninfo: PrimitiveDifference.lean:953:0: 'PrimitiveDifference.diff_cocycle' depends on axioms: [propext, Quot.sound]\n⚠ [10/11] Replayed PrimitiveLiftCandidate\nwarning: PrimitiveLiftCandidate.lean:205:33: Variable name `p_before` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _p_before\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nwarning: PrimitiveLiftCandidate.lean:205:42: Variable name `g_before` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _g_before\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n✔ [11/11] Built PrimitiveLiftCertificate (1.0s)\nBuild completed successfully (11 jobs).\n",
+        "axiom_audit_output": "AX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.closure\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.closure\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.inj\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.inj\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.injEq\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.injEq\t[propext]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.sizeOf_spec\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.mk.sizeOf_spec\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.new_carrier\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.new_carrier\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.reduction\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.reduction\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.replay\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.replay\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.source_obstruction\tObstructionCore.PrimitiveLiftCertificate.LiftCertificate.source_obstruction\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.inj\tObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.inj\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.injEq\tObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.injEq\t[propext]\nAX\tObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.sizeOf_spec\tObstructionCore.PrimitiveLiftCertificate.LiftEvidence.mk.sizeOf_spec\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.licensed_boolean_candidate_is_not_certificate\tObstructionCore.PrimitiveLiftCertificate.licensed_boolean_candidate_is_not_certificate\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_closure_preservation\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_closure_preservation\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_new_carrier\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_new_carrier\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_replay\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_replay\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_residual_reduction\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_residual_reduction\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_source_obstruction\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_implies_source_obstruction\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_toCandidate_is_licensed\tObstructionCore.PrimitiveLiftCertificate.liftCertificate_toCandidate_is_licensed\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_closure\tObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_closure\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_reduction\tObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_reduction\t[]\nAX\tObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_replay\tObstructionCore.PrimitiveLiftCertificate.no_lift_certificate_without_replay\t[]\n",
+        "build_command": "cd lean4 && lake build PrimitiveLiftCertificate",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 3,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

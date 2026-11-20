@@ -1,0 +1,63 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to the pairs (2, 0) and (0, 2), both of coordinate sum 2, and to two length-4 holonomy checks: no natural number k satisfies 4 * k = 2, and 4 * 1 = 4. The 2026-10-25 lake build of L1ResidualSectorWeights exited 0. Printed axioms are empty or propext and Quot.sound, inside propext, Classical.choice, and Quot.sound. The node stays CONDITIONAL.",
+  "proof_boundary": "This receipt records that lean4/L1ResidualSectorWeights.lean type-checks against the sealed kernel. The recorded arithmetic is the two pairs, their coordinate sums, and the two length-4 products. No weighted L1 form, general n-cycle, or sum-of-squares reading of Gamma2 is in the module. The node stays CONDITIONAL.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "cc2e268114b12290855e7bcf7b6525ed7b554cd31560290c85b91b4c874b8680",
+    "library": "L1ResidualSectorWeights (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build L1ResidualSectorWeights",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 15568,
+    "module_job_ms": 768,
+    "results": [
+      {
+        "module": "L1ResidualSectorWeights",
+        "dag_node": "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
+        "source": "lean4/L1ResidualSectorWeights.lean",
+        "sha256": "0ff32175a547b3980ee5e681ad23ee54264be5fcab12be66cab8e95d8b757e40",
+        "sha256_after_build": "0ff32175a547b3980ee5e681ad23ee54264be5fcab12be66cab8e95d8b757e40",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "same_phi1",
+          "weights_differ",
+          "holonomy_two_not_divisible",
+          "holonomy_four_divisible"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "same_phi1": [],
+          "weights_differ": [],
+          "holonomy_two_not_divisible": [
+            "propext",
+            "Quot.sound"
+          ],
+          "holonomy_four_divisible": []
+        },
+        "output": "info: L1ResidualSectorWeights.lean:23:0: 'same_phi1' does not depend on any axioms\ninfo: L1ResidualSectorWeights.lean:24:0: 'weights_differ' does not depend on any axioms\ninfo: L1ResidualSectorWeights.lean:25:0: 'holonomy_two_not_divisible' depends on axioms: [propext, Quot.sound]\ninfo: L1ResidualSectorWeights.lean:26:0: 'holonomy_four_divisible' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

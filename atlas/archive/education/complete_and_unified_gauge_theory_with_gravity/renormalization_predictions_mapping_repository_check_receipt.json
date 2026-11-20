@@ -1,0 +1,141 @@
+{
+  "schema": "renormalization_predictions_mapping_repository_check_receipt.v1",
+  "complete": false,
+  "scope": "Pages 206-215 provisional claim mapping and graph custody. Structural and source checks do not establish full semantic coverage, formalization or physical acceptance.",
+  "mapping": {
+    "new_claims": 212,
+    "new_substantive_fragments": 421,
+    "new_layout_fragments": 26,
+    "new_heading_candidates": 0,
+    "new_decomposition_links": 0,
+    "new_inferred_support_links": 279,
+    "new_named_or_equation_reference_links": 28,
+    "source_fragments_roundtripped": 11394,
+    "total_provisional_claims": 2012,
+    "bidirectionally_mapped_claims": 1965,
+    "partial_claims_without_unit_mapping": 47,
+    "source_unit_statuses": {
+      "unreviewed": 4563,
+      "nonclaim_layout_verified": 328,
+      "mapped_provisional": 6503
+    },
+    "new_claim_ranges_equal_source_unit_assignments": true,
+    "all_new_formal_declarations_bound": true,
+    "earlier_continuation_assessments_updated": 3,
+    "partial_section_continuation": "Section 16.2 starts at 215:57-59 and continues on p.216.",
+    "bibliographic_reference_resolution_complete": false
+  },
+  "graph": {
+    "raw_nodes": 2210,
+    "raw_edges": 2601,
+    "condensed_nodes": 2212,
+    "condensed_edges": 2595,
+    "raw_source_edges": 1669,
+    "external_source_edges": 1654,
+    "decomposition_records": 932,
+    "new_decomposition_records": 0,
+    "internal_source_edges": 15,
+    "membership_edges": 9,
+    "qualified_reference_components": 2,
+    "witness_cycles": 7,
+    "all_internal_edges_covered_by_witnesses": true,
+    "all_raw_node_records_equal_condensed": true,
+    "all_decomposition_records_equal": true,
+    "external_edge_records_equal_except_component_endpoint_redirection": true,
+    "actual_raw_replay_refused_cycle": true,
+    "actual_condensed_replay_passed": true,
+    "three_mutation_refusal_controls_passed": true,
+    "input_sha256": "2c24cdac714f30835832069c468e60c33afc51a82c03c16a1025edb8ce762081",
+    "mathematical_truth_certified": false,
+    "semantic_atomic_completeness_certified": false
+  },
+  "formal": {
+    "source_bindings_revalidated": 18,
+    "declarations_in_bound_receipts": 310,
+    "new_module_declarations_linked": 23,
+    "reused_existing_declarations_linked": 8,
+    "local_import_source_bindings_revalidated": 1,
+    "lean_rebuilt_this_mapping_pass": false,
+    "scope": "No Lean or Rust implementation changed. Existing source-bound build receipts remain historical evidence; all eighteen current Lean sources and the reused circle module were revalidated. Each declaration retains the geometric, numerical-input and physical limits stated in its receipt and claim."
+  },
+  "checks": [
+    {
+      "name": "scope",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['code/rust/src/wdp/wdp_rust_routes.rs','code/rust/src/wdp/examples/validate_claim_dag.rs']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit source scope; no repository-wide acceptance claim'))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 2,\r\n    \"valid_contracts_and_scores\": 2,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Rust\": 2\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Non-Numeric\": 2\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 2,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 2\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    {
+      "name": "history",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['code/rust/src/wdp/wdp_rust_routes.rs','code/rust/src/wdp/examples/validate_claim_dag.rs']\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check'](set(sources+[x[:-3]+'.contract.score.yaml'for x in sources])))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 2,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    },
+    {
+      "name": "atlas",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    {
+      "name": "atlas_tests",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.35s\r\n"
+    }
+  ],
+  "cleanup": {
+    "temporary_files_created": 0,
+    "new_worktrees": 0,
+    "new_branches": 0,
+    "scope": "No temporary file or build object was created in this mapping pass. All eleven files in the preceding renormalization cleanup receipt remain absent."
+  },
+  "limitations": [
+    "Earlier pp.56-65 and pp.86-95 fragment mappings and other semantic-coverage gaps remain incomplete.",
+    "All earlier clipped-page/table limitations remain recorded in inventory_receipt.json.",
+    "Substantive reading resumes at p.216. Section 16.2 is not fully read. Exact numerical replays, complete external attribution, full formalization and the final source-faithful edition remain open.",
+    "Graph links record source relationships or explicitly marked review reconstructions; they do not certify the mathematical implications."
+  ],
+  "recorded_at": "2026-11-13T18:42:49.093649+00:00",
+  "previous_inventory_audit": {
+    "prior_bindings": 116,
+    "changed_artifacts": [
+      "claim_dag.json",
+      "claim_dag_rust_receipt.json",
+      "flavor_constants_claims.json",
+      "flavor_constants_claims.md",
+      "flavor_constants_pending_review.md",
+      "README.md",
+      "renormalization_predictions_pending_review.md",
+      "source_dependency_cycles.json",
+      "source_dependency_graph.json",
+      "source_mapping_receipt.json",
+      "source_units.jsonl"
+    ],
+    "other_prior_bindings_revalidated": 105
+  },
+  "bindings": {
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl": "e63f246063ae3aa70a49a26b7ada94c8dad930c4677d25f09cccc9bb8707779d",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_inventory.json": "ebc65b3018e9bd29e7d829ae2440417485688a34ad914c810df41c64f6e94010",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/named_statement_index.md": "18e9e30702834e604727a5201cce0dbbf4a6c77601e6447ed708b2ac3e6b6d9c",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "236a4e30226255b2af4a222d26eae2925a3652de432752d455920bc958020e2f",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "88c131c2b27f0c82295b7ebfdd17b1d2a5d4bd41cfdc614d1f3f4836aa5e2cbf",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "56dfe586f270d0ca68a00a1ccae7e5f27fce48a6f2e2be03338d4a402b768dbd",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json": "2c24cdac714f30835832069c468e60c33afc51a82c03c16a1025edb8ce762081",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "365cd1025206a61733a346ffc0563d52c4006d9e510cb3074a205c618a71ff81",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_claims.json": "8792eccf184f89c8c3b52d546e657c0e8ee37d388ca88588f31ece0918b74203",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_claims.md": "85b5bebc74673a2bb45fd915c1df7a17e1f8d344f0ea10b859085696fa940990",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_pending_review.md": "8b56fe9731da152a3b3f55c84e777a56e189981c6082af98a043dbffca61ee22",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_lean_receipt.json": "9204f85cc781cec1399b6de21158794ae2769b47f2372ed753912a07d7f9bb21",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_repository_check_receipt.json": "d14722700ceb064241077d336c5b5592f507aba82870260a92867613dcf8b4d0",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_cleanup_receipt.json": "631787816cec748870765b6c4a8f9b69fc5e18c4443acc9cf5fdac90b2a199ed",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/flavor_constants_claims.json": "e3812a75ff3f02c55fc55645db5c264c4f82cd7eadb074373a73bf6885ae1c88",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/flavor_constants_claims.md": "e5f14a92ec233af6f7843f86e635b41bb578afcc10710771d02d21a01f90a8e1",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/flavor_constants_pending_review.md": "d3c03ae34bac1803aaaeee1ebfa09670c627e4a6ccaf2ecc835ef9bf969bfc00",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md": "a79222cd8a4867382031c9637f84720871907befd6e131bbdb6ac7c7c21550bd",
+    "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml": "2f5fa2357e0691305255c0a15f292967af78c8eb13031a092f3572fbc6ee5881",
+    "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml": "1336b9931fa715acca749ef00e6c9e3480f90552635d9f915f36b1a603b0ebb2"
+  }
+}

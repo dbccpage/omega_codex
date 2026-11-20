@@ -1,0 +1,722 @@
+{
+  "AuthorityEffect": "None",
+  "publication_base": "192ed9ea62f5f6549ef1065ed42857f923de4f47",
+  "excluded_unrelated_file": {
+    "path": "dag/derivations/independent/fq-gleason-qi3-frame-functions.md",
+    "sha256": "0be4a26228d9d9291768f79efd128dbe918e7254a3919963d48a52696af4a9d0"
+  },
+  "writes": [
+    {
+      "path": ".github/workflows/reviewed-checkers.yml",
+      "sha256": "4578798b185085b745d130cc4a532511546b0d3204eefd423b94a1dd94646e48"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.contract.score.yaml",
+      "sha256": "4dbda97bd7caf3a988ad0a6c42f0acb67e2c4af9d6cad2b36301da9124b746fe"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.py",
+      "sha256": "4887f130b326d74c00edcf81508feaab3d4c7faf92256d779ac6a60170dd5ef6"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/fq-gap-tensor-uniqueness.contract.score.yaml",
+      "sha256": "f55ffc3f8f18330046140685370d31ddddf3493b65f5404228ec97f562ba4c22"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/fq-gap-tensor-uniqueness.py",
+      "sha256": "fded76824431e769c3f0cca69fadee778b946347ff5dfa0e1155f446c70a8fb5"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.contract.score.yaml",
+      "sha256": "ca1b6424ec21267f71b929b35de4a8cea87deed4871b2e9083c5560fffb8d117"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.py",
+      "sha256": "b0f8c454ba96ddbd7ef6fc65a758c125c397b5ab86cd50ce7d34b7f87a2bdfd1"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-cobordism-intrinsic-sign.contract.score.yaml",
+      "sha256": "2f9319e942a53beea656acb4ca0043746f6350bd0baaa6a40ddd04215b483720"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-cobordism-intrinsic-sign.py",
+      "sha256": "99dc50c9c7ad9175f125adafaba37b865226062cafeecb156ecd5b16d1b0b427"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-discrete-wdw-constraint.contract.score.yaml",
+      "sha256": "a6cb531171e864e768237cbef77aefebaa17925f3866bef974596fed6da19375"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-discrete-wdw-constraint.py",
+      "sha256": "ea96a01d3133a6d3f7614e702ee3f9d92201453c99ced04ad2519a855ac22011"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-hubbard-protected-representations.py",
+      "sha256": "12f1a513992fdaf18eecd9bd54e7750853d6cd460a29b6a6e2725916f2afce75"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.contract.score.yaml",
+      "sha256": "efb45c713ec0046dedb7da86d2aa4edefe631268824d12c5b0d54e27a6d2c57e"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py",
+      "sha256": "ab094f550383685c6198ab4a2ffc96e707c9ef75d18d704dada8872b4ead374a"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_positive_form_controls.contract.score.yaml",
+      "sha256": "4c89e3dee3b5b005b6e6af7dcfd3ec56bb043feb7702c58783c9486a18774147"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_positive_form_controls.py",
+      "sha256": "57f42e2e0f226319c34828b16b84eebeee3842190a3ee4c5e3e4606e02eba73b"
+    },
+    {
+      "path": "reviews/repository_file_review/README.md",
+      "sha256": "110abde5bee50908ea7635eeb5248b539eb84032b53ab27c458f976660b7c71f"
+    },
+    {
+      "path": "reviews/repository_file_review/current_file_scores.json",
+      "sha256": "5d5cb93eb0177c5aaa8264308ac13b146a39d24f39230eeaa894b7e223d270be"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/binary_sign_cochain.contract.score.yaml",
+      "sha256": "67ddbca112d1609e0f410207873cba8c4dba84b3d653005a39eaac8845646c25"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/binary_sign_cochain.py",
+      "sha256": "b1540901c370f9464ba425922b3093507bb335c1e2ba3f08029a7b3065fa3e77"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/bond_graph.contract.score.yaml",
+      "sha256": "90dc2053947e3fb1a917f947c3cf721e33c167d019e135f38d410497b439b752"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/bond_graph.py",
+      "sha256": "156c9d929b5cfcfaeb846067c06ed87fd4adcf9df5575f83fbab79d147c86fa4"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/center_orbit.contract.score.yaml",
+      "sha256": "96e8b1cac0f51687b4f5f2a054c765ad91c72de57d8d88b7dece59a7def9b619"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/center_orbit.py",
+      "sha256": "636ef93743bf7456fce796d6ad350a4a5da2a5b475640f286d754db98842c678"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/diagonal_constraint.contract.score.yaml",
+      "sha256": "39fd8b1829bcbb18d52a61c877583a559cf6b4e4a9f82a2852045096692ffccd"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/diagonal_constraint.py",
+      "sha256": "0a6fe16223f178f266b9331f05dce342cd72a591a00181b5adb8e600ef6fedeb"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_expression.contract.score.yaml",
+      "sha256": "edf45e9f21edc65f1da95d7db6250ad3bb8af591bc0aab94b436151ed50239ca"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_expression.py",
+      "sha256": "90aae7959a8ef6c30cc177a0322597334a8cae7d6abe0f9e771ce5ef5b19236d"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_matrix.contract.score.yaml",
+      "sha256": "ff3b86fd6d5d1e80574274f790b94711c7aaff03e8848b2a417ad5ef171b6374"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_matrix.py",
+      "sha256": "90585266c6392dc3b616dacc23e7a64ad92ab21c8e11e3ffe57ce02c034a3b40"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/hubbard_determinants.contract.score.yaml",
+      "sha256": "9260241d18018c284ec5e8176e626d3139c9928e56a0948a9eff68ca45ed724b"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/hubbard_determinants.py",
+      "sha256": "9acddc054fa0de08d42e5651a6d444fa0b92a5ff0cbc04d748c70661fa51b5c2"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/hubbard_transfer.contract.score.yaml",
+      "sha256": "f71b0cb485db96076898b510c64881e9bd2e861c0a295fa2a4f9d18b24ea19f4"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/hubbard_transfer.py",
+      "sha256": "71d83a109b587932f961b5e3f82650056ffbe0a2ed30b19e37b5a7cdaa963b39"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/rational_determinant.contract.score.yaml",
+      "sha256": "48f7f73f2d13b5297c7367fec1534872844420ad5f92f8331e12cb45c3f65982"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/rational_determinant.py",
+      "sha256": "ae67cb13fcbb9afc6a7e0ec1ffaa3109ea8fde1d8911cd64b0fa108294257d97"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/signed_triangle.contract.score.yaml",
+      "sha256": "9339093791116d0ecfe8dcfc1b46d3ad5f220b96824d12a50dbe14c1f09ba01d"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/signed_triangle.py",
+      "sha256": "f5432fcdc944d75bf124bcc8362466a31ac6d647786073d3c03549454304d49f"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/temporal_cycle.contract.score.yaml",
+      "sha256": "38e24dc01317d3fc2d4b616cf606ff33817d3c05c9cc3bbc5202543c3d5e07ac"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/temporal_cycle.py",
+      "sha256": "8e4007db92d89c00622229b65a464e61949a55f04ce24702e56dcecb58ef2818"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-hubbard-protected-representations.contract.score.yaml",
+      "sha256": "d37b65e21867465ae65612c3aae957da37780fc6a7908f904fd73ff5c076ac6d"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/binary_cocycle_mutations.json",
+      "sha256": "744311d34cc09a9389c417b00ae9a2b23ff3a8e6a52d7fd56309133e7f0b6b6d"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/diagonal_constraint_mutations.json",
+      "sha256": "c360197ba0aa7b81818c4d344b483fe119b67a87085dd1c9e7a14baa6cb11b4e"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/hubbard_transfer_mutations.json",
+      "sha256": "7faaecf9c8a73d26791c6deaa7306575ce064995ee1bdc8203cc1de3623c63e7"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/selection_controls_mutations.json",
+      "sha256": "8a0686a30a6159cd99613213fd2e18e9e69146e4c9907d5a7c2090e4fffeb157"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/signed_triangle_mutations.json",
+      "sha256": "13d0563a3bbdb31b6c024743df62b5c5c223931f228c66b6c6bc4145ef0999d9"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/temporal_cycle_mutations.json",
+      "sha256": "2b491b2b30576146868e81b11abc9920b252a7cec13eeafa5f52309f0f7d0571"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/tensor_outer_mutations.json",
+      "sha256": "8ebd1bd9c3248175554d4cc4317bcfee812efe9e2b2e8c7656d6e50ca06fe4dd"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.contract.score.yaml",
+      "sha256": "4aac9cc0c05f0e02337fcdc11d8413e0352ce8530de50a8bf73cbc5648b2e9b7"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_binary_sign_cochains.py",
+      "sha256": "0d33c0ccabe6971e7bceff58394c018927a78b6a72bc94c4e04e955cf860726e"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_diagonal_constraints.contract.score.yaml",
+      "sha256": "27e6387c1e3d6702a967d806158dd32bb86b942671879a643ff3b9d8a2ece517"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_diagonal_constraints.py",
+      "sha256": "5aa476b6cca0113338d1167d600f791f7b8dd1447d5349a51c2c7adf288c3368"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_hubbard_transfer.contract.score.yaml",
+      "sha256": "228399d3a076207db1354913d8b654797b10d1f6688d72abbc238f7183932d9b"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_hubbard_transfer.py",
+      "sha256": "a45ce48a3ce53665b54026e29f2cb0faf7f51933c010d013057bdce3026e9d4c"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.contract.score.yaml",
+      "sha256": "f20d486a46dab54f55e61625feb4e8bf738dbf5dc878a84104a5c145c0d4cf88"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.py",
+      "sha256": "1553263853cecf711d15c99ddc74ed67e0b7f3ab4440ca0e692cbbb122e64c90"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_temporal_cycles.contract.score.yaml",
+      "sha256": "ebd97e63538739b4413ebe61c651806777c19a1a5d36582620fade097c0cc4cc"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_temporal_cycles.py",
+      "sha256": "e9ff41886d14cd38e4a10ef1d14c5332c7c8529b50497de6cf4b4d329a295b11"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_tensor_outer_controls.contract.score.yaml",
+      "sha256": "34e71602dd81f793e98ec9fd14f0ab446fbc3b955b8546d3d5c63d6ed738dcfe"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_tensor_outer_controls.py",
+      "sha256": "62e5d9d53414354aab5f1d7621f87f3fce489d80cae0de22c7f6a6509ea74119"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-atlas-namespace-repair.json",
+      "sha256": "bc4524d3a87b41246dc829e2474fe51753dc0f02a19334b0613352375c56f022"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-atlas-provenance-audit.json",
+      "sha256": "0d86c17ac6c00c779b791887e0bfb19be97ecb444c5f26f54b9c5efc15557e6b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-atlas-reference-cleanup.json",
+      "sha256": "0fafa087647bfa3e4683cfd1de1f73977c79002d06415cc30a5db18829959716"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-cohort-reconciliation.json",
+      "sha256": "7ab24b3eeb95603b514dc0c82433ebba21c0bb1f77c7ed128a654361c36ec70c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-initial-review.json",
+      "sha256": "5290440e1e4ea952447dd21e25ce0e4b63f4a546e102e6fe8cfd7d9bc30080ae"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-initial-test-refusals.json",
+      "sha256": "172c855a9b98427ec4db1c9f1e25a13379d22592cceb56740673ea2f6a97d226"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-initial-tests.py.txt",
+      "sha256": "1b1ba01e8e2ccb49c6eb656819d1093fab3f9f70984de74561a53cfd1d797749"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-mutations.json",
+      "sha256": "0fdb45462ab6611cc766f6b1cad838aa47ef1938ffe3289077c2a0523be2b1a2"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-original-fsp-bf-2group-sign-claim.contract.score.yaml.txt",
+      "sha256": "0a6aba2c60c737804b055497ce525d3dec9d178b3ef8edb3dfebb43637154579"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-original-fsp-bf-2group-sign-claim.py.txt",
+      "sha256": "9b1b7c5b3a3ba2735ff1e5bfa6bcd9e918f84c2281b0fa8d1c214e1fc1cf84dc"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-quality.json",
+      "sha256": "e53e3aa23a1542703fee6534d78087242b0d7aa30d972660bce642806684e4f8"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-requirements.json",
+      "sha256": "96a7298c1739c169b0682bfd6dd22da8cabf407a2447082f20438dd6e1a1d60c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-binary-cocycle-review.md",
+      "sha256": "ae63e05c332ca543be494b574d190639d70976c3ffb248856fc87ba20549f936"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-cleanup-checkpoint.json",
+      "sha256": "a91ac97ba32df2c2f80626a9b827bc75d0df8d4969721c1443f2af9bae3946f6"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-current-cohort-reconciliation.json",
+      "sha256": "9c5e8365eefb3106833a7083d7cc7bf812540b4056ad8b20df2526ade389b707"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-cohort-reconciliation.json",
+      "sha256": "bad60e66691a0f7f242896a9c6a6a50eae17222d9ed6e70d5dfb0bdf70af3c95"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-initial-review.json",
+      "sha256": "e2f3aa0ffa6e0e008d51d38c9a96cc53a94eaa70682736f6b7ac872b42c9f1a9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-initial-tests.py.txt",
+      "sha256": "d4b0b90ec32622c25a3750e9de8c5c16c0f97987deb9d34fa12c45484c376c01"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-initial-typing-failure.json",
+      "sha256": "b140a3ae80a645c4982d40fdf8805b14d6959ca2b1987f47d6cb4be5753b4309"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-mutations.json",
+      "sha256": "8cf01cf6b37f84004787f7b85751fce4700ddf98e064e00deee044ebb8403cfb"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-original-fsp-discrete-wdw-constraint.contract.score.yaml.txt",
+      "sha256": "0e68f2165c107ffb491f53b8b1f2232b19ef7aefe3f956335b9dcb498c7d650c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-original-fsp-discrete-wdw-constraint.py.txt",
+      "sha256": "02ffa1ea9c9499c659e38294266fd328ef7227cce9975b28b837ceac8ecf2790"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-quality.json",
+      "sha256": "bd424dc9e7ed10e191f51184a2457d18b3a7671b9519e6c4c722047b658406ce"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-requirements.json",
+      "sha256": "6218d13b7d8c8bf637b9cab93744bb964c969712fee1d4529639bbdaf15db3b0"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-review.md",
+      "sha256": "1a0b2a960911bd133067f92e014249522a1b49a2bce8418dcfde4d9957e9c79a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-run_u-reuse-assessment.json",
+      "sha256": "a2d7ca34f010d01c847b9f602d46348f611e7d5fef13199ea4b7456d78fdeee4"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-cohort-reconciliation.json",
+      "sha256": "c3b09214566b263c2ace69f9c624da2f811c579b0438b9d41b6b4c1c149de16a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-counter-strengthened-tests.py.txt",
+      "sha256": "3440ecd84cea5b50f312d5b99dcf08134d0d100a15e2e6df282a6080e169860e"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-derivation-update.json",
+      "sha256": "840d26cc01f6b88f86137d6a14a11e9494cac4c2b0fd2282455a65ad1183524f"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-evidence-write-failure.json",
+      "sha256": "1d323ccf5b89d93f83c0881b232ec92e44c6f53cb6ec7c5cfa94e15874b2661c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-initial-bool-adapter-failure.json",
+      "sha256": "837fadc6358be97fc4bb794a46f7a3945bf5292d5ae655ae76dbc9bab932fe47"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-initial-bool-adapter.py.txt",
+      "sha256": "5a83b9ec503f364cbdc0e2c2e60de8dbd16e016431a24555ca1a25276a4b3b0f"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-initial-mutation-manifest.json",
+      "sha256": "addcc1b700e5bdeaadb77cef72723dcd92ce3498dd0baa995a1ee5317c57b0da"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-initial-mutations.json",
+      "sha256": "1b56e13578b3ccda02bd65568422bfe69610c7a9f6ae9c32008b393756b2509a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-initial-review.json",
+      "sha256": "15d392352c64e464efdbdaf0a2563f21ed45ada8dd98cdb0123b3ac109051035"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-initial-tests.py.txt",
+      "sha256": "d57a9c3d69868858f83bf233145b4b966ef841c6c8c26e90887ab8fab670b147"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-initial-typing-failure.json",
+      "sha256": "a0e200e61db7bd0d17850fea2bfb0bef0dae86f12e63782267b98cec63c408e6"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-mutation-runner.py.txt",
+      "sha256": "f2f135720eb4c2468317e8ec9657485ddb54325ac16cfcc8f8187f9f3d68805f"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-mutations.json",
+      "sha256": "a91c6d08f2fe9c001fbd4871beb30eb08599ae17c27e9037fcfe42dde8f8b869"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-original-derivation-source.md.txt",
+      "sha256": "bbf166f0f867c092d8c5553ca14dcbc063a7567f05f5efbfcabf2029d396ce21"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-original-derivation-worktree.md.txt",
+      "sha256": "063cc88f2b49307f6e58edd7951eaffb0018b811f334c3b4ee113d6ccf5ae969"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-original-fsp-hubbard-protected-representations.py.txt",
+      "sha256": "3f54d7bb5f8495a9732a4faa6ec799f9cfc73be699af0da3aa3be2b83ee55916"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-pre-admission-adapter.py.txt",
+      "sha256": "2880ade03fce273dd0b7dea2be1b2deb144cb1ed473d92877fd3cfc56dcbe60c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-pre-admission-quality.json",
+      "sha256": "1feb918c21eb53af9b0ba3d65b8ae839803d751265ae7ddb221e3be289ccb48f"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-pre-difference-quality.json",
+      "sha256": "92e4dfc66b6bf846d7dccb1ffd634318d50f5213760f55c27a78ac2ea3b9e3d8"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-pre-difference-tests.py.txt",
+      "sha256": "3e05fb625c36ea177452d5b114b0dace20d1ffa34a3147bd04a5e68df2824d6c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-quality.json",
+      "sha256": "78b11c0351eb45326a1e8ce5c8664ad54c00462123822f6b91ccd3da26b22fe3"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-requirements.json",
+      "sha256": "2a79cfc7ebfe03d3884cf478bd1bdcfc08b5beb07fec95eba289b4641856af33"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-hubbard-review.md",
+      "sha256": "5c2fdb8d23e878f95606b00cef230b8836e16f670f5df77054dc56a906753c74"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-initial-review.json",
+      "sha256": "359de97c45371463ebf681137ba116d2bf90fe25c33299bad8944dbc7635238b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-mutations-adjudicated.json",
+      "sha256": "638e57cb40a08c568dc43cdca74a8e01bcb933e8a3fbf77033c2dfc2e852184b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-mutations.json",
+      "sha256": "20382f0cfcfce595e00a6ec18ee994e61d471beb99fb3f25f8d19da03e842e5e"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-ds-positive-form-controls.contract.score.yaml.txt",
+      "sha256": "25586732d9767048b9671edc0eedd36892b401b777781fce4880d23a445f890e"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-ds-positive-form-controls.py.txt",
+      "sha256": "4dcfb6f1fa67d11c33284657e4cdc333848ff80df7b557390a93f5c19099830a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.contract.score.yaml.txt",
+      "sha256": "ad914f183f6a3249ff07ff8494606527d211b73508424088936811bebe7b17a1"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.py.txt",
+      "sha256": "c34d80dd31d3b6b62f4773165707bfd5c67a3de6834a1941bfc5e7dadbf45760"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-obligations.json",
+      "sha256": "249a23a9fd2b3bcb12e95e431035ece145052d40e7fb74baf21acfd0144a6cb9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-test_positive_form_controls.contract.score.yaml.txt",
+      "sha256": "4fcf3c824c1dc3b87d2731fce2d66892fd977eec9defc8aa68b575af7af218ec"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-test_positive_form_controls.py.txt",
+      "sha256": "e953590dcfabaa561bddd6caa3294afe70198765f4609da74fd544d3e37692cd"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-preservation.json",
+      "sha256": "60c2887ff73fceb629dde25c6f03c34ca10358860e57f4e8e636d793f73876f0"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-quality.json",
+      "sha256": "fdcc55db58619d1a8a513078aa4603f4948fd3a3918d0c4d8a975010f9cad716"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-cohort-reconciliation.json",
+      "sha256": "81ca9fe1e4b974b579954182a292331d2ba0d3666c2ac64a8d06873a89d9c70f"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-initial-review.json",
+      "sha256": "3e870bd9faa97e8af34e964e83217040177cfe297ff93d80643ee59403f10b2a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-mutations.json",
+      "sha256": "ce32456b72a1ef60de6205aeba57659e2c4f9b7d18bc3846f20601a0d787212d"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-original-fsp-cobordism-intrinsic-sign.contract.score.yaml.txt",
+      "sha256": "e1eba6a8933132caad2cc5539c5d13cc26a896109d9d465656ba1d74ffc39d25"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-original-fsp-cobordism-intrinsic-sign.py.txt",
+      "sha256": "f3b7bf730dfeca78e102054fbae9b6df8493110d91ebce7567f75db85535f078"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-quality.json",
+      "sha256": "9a80fca6acb7aefdda7784948f0703a9e51c32d2b524f9c8c1d09c2feb7d7ced"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-requirements.json",
+      "sha256": "a223bd0e7a1aa94235a1d5a2510481d91fe6da97684d0082a27601886c718780"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-review.md",
+      "sha256": "fd0a92368c04b8a7453a624372d15353caea1bcaf878bd6abd6e0c94aa444c8b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-stage-one-quality.json",
+      "sha256": "595ddf97475b1b6a5af4e49e1297aa1e0fbc8c21c86200118e3593e2325d1457"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-stage-one-tests.py.txt",
+      "sha256": "551e872f87a54109158c6ce57db2552b550efe5ce7d01b4bfd08eb4ca52b03f4"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-binary-cocycle-retest.json",
+      "sha256": "81b63fac2f7489c54f926dec748e7e0d8c90f33cae3606e3cfa6b9ddc347f2b1"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-diagonal-constraint-retest.json",
+      "sha256": "fb2c5e8938b1dfce3073e7402bf02da645675acd35cc567ded4059f0cc8a2302"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-hubbard-retest.json",
+      "sha256": "944bab02f9c362d44a0442213ad2a32edb0728d7371fa6e9d36366a132b8d343"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-integer-reconciliation.json",
+      "sha256": "2fae6fe61309a13d1c2cc6bd760ca723e6ae78285065438c4634b8d436defd8d"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-selection-retest.json",
+      "sha256": "a916e1a083108d1b44dfbd33deabf02c838ab4e6c3e7386ddc2a8d841d6f7529"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-signed-triangle-retest.json",
+      "sha256": "21d1d40375567502d03ba5b0499dc658b95957bf788a0fc973c79a21ae8368b9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-temporal-cycle-retest.json",
+      "sha256": "07163e1722bc5eb91ae98a4e4242ff83347c4a1c3cc1ab0957aeb75903ae6ee0"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-source-tensor-retest.json",
+      "sha256": "9364ea2060882054a781af51df08068c40245b9c0e3622ee9ed5e7123c7bdfe2"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-direct-embedding-quality.json",
+      "sha256": "fbb9426eca9d00871f56846d29e18b2dac73dab4b4629d6712edd10f36576265"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-direct-embedding.py.txt",
+      "sha256": "21133c34552e456d5109d4cf267da2f2e986b3deaed8d089df8fddac58e6acd8"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-fixed-fault-witnesses-quality.json",
+      "sha256": "19e3738112b84a8138bb593e79236be4ba3e94fc8f512290a4a88ad4383bce80"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-fixed-fault-witnesses.py.txt",
+      "sha256": "f817bb82681f6966ec0efe062e39d543a53ae0dbaf61fdb0d0db8bd182b8c67c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-fixed-hopping-test.py.txt",
+      "sha256": "f60a44d3753c2de3981303cbe9550daa1f047173efe080f0c946ef9e42bf332b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-center-before-phase-cache.py.txt",
+      "sha256": "f0ad3df7d8194ea7ba602f2e532812988b487abffee8dd7c0e9b0386e4c0ca48"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-center-normalization-failure.py.txt",
+      "sha256": "732c62dd725386c18a1ae1240e6eb95265d3f6c5d415a9ab3c1e24ba05db3c77"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-direct-embedding-mutation-manifest.json",
+      "sha256": "514ca0ffe53070e1d5a5af7c119580ee7ab174e3beb5c06ec31e7fdfc8f09c37"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-direct-embedding-mutations.json",
+      "sha256": "9ff1208647b69d7f4bef29feb7b4b9738e4b43bda686520d3aa17233f7f6ad3b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-field-embedding-benchmark.json",
+      "sha256": "4dc9c4c908fad6376b03e77017d274a45aa4a5fd44673d89f8baad1f71b1160f"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-full-tests-initial-typing.py.txt",
+      "sha256": "d52d608a958cdc25f89e42208561437644fcdb85c06fe2b0b302e700bb1ad3c6"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-gaussian-matrix-structural-oracle-tests.py.txt",
+      "sha256": "ea18bab59f18aafd7f70c638750aaafe8134ccb893ec2b5149d867836e678424"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-mutation-manifest.json",
+      "sha256": "b55b94bd0d868b314f23373782aec46f328cc28105afa3aa85e034a08ec16b0b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-mutations.json",
+      "sha256": "03450894c51486284324c57c8cdb5fd78b947c15dcb84591bd374b4e85a582e4"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-probe-harness.py.txt",
+      "sha256": "cf6c57c0770671735550cb8ef845830025306429c727d28348ce30b755021621"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-review.json",
+      "sha256": "3700627b2b8a0285ce2e766d48167742e250c7b21755039f19efa2275b71e70c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-mutation-runner.py.txt",
+      "sha256": "4a0f842d7b37082e6ae2a209b6664e4a75c2da0f6582310f826a9089ea927769"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-mutations.json",
+      "sha256": "8868ca04910a71f3637428ea7dfa0a367e92301ce9a70c666ac6d54414567189"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-original-fsp-imaginary-mu-real-det.contract.score.yaml.txt",
+      "sha256": "865ab63f7dabff1c9c02efe3c1d45aa84111514ca15c9b3487336a2357cb2670"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-original-fsp-imaginary-mu-real-det.py.txt",
+      "sha256": "ac19770608212101081358398a29af59f440a541d91f29fe233e5eaf62c2d81d"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-pre-controls.py.txt",
+      "sha256": "bc5e92628d64f03430bd74a0f2c03b32e1ea76928e4545ec55b0655c2a6d90d3"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-pre-unitarity-quality.json",
+      "sha256": "ff98abe6fbf5ca9e7f244e4c6baaae2d47f0c1c21e90cee7c4e9ab40c75828d3"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-quality.json",
+      "sha256": "46d3e31cf7c0dce0a8925482c76fef0df51d698eae481d5b17ee285b07e91588"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-requirements.json",
+      "sha256": "57e89b87d8f64ce9ea74fd1fe4b4d1960175ba71ee8821cc4df76813d2ed6100"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-review.md",
+      "sha256": "6f2f1df9ed250b15b29027f0780b357d31421141079e9a73c3b7823ca66f50c7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-scalar-stage-tests.py.txt",
+      "sha256": "082ed7c36750105350dbe94f98c17dd8548bd6e1721c58560bac75171b5f0fe7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-scalar-stage.json",
+      "sha256": "23ad86dff3758eb4d1b2422c56722ca267e5a5b3204e71c510137ced455fc8fe"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-structural-oracle-failure.json",
+      "sha256": "587449992fe5867f1c63715c08630f26b2eab4e3e8d3995732ca9db04ee11717"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-tests-before-oracle-cache.py.txt",
+      "sha256": "c809ab5994aa1b645813c6fe6285dd4580e332b2be19508791f3576cb18f15e6"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-tests-before-unitarity-challenge.py.txt",
+      "sha256": "6e2424a69ed2ad94440c87909b7c268204c104f7ceb884b864440bfa96956089"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-domain-closure-quality.json",
+      "sha256": "41b7e28e9df921a7b7049a369a181f1d0bcb5db8457f32e7ac1ee6dbfc15c556"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-initial-quality.json",
+      "sha256": "17ff2633179d8be80860c8cb80a0e38dc8b5effbdf848374611de783323d889b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-initial-tests.py.txt",
+      "sha256": "4fbce0b65db8dcc8f448c0f9091cfb77850537440bd357345c003453f43dce18"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-original-fq-gap-tensor-uniqueness.contract.score.yaml.txt",
+      "sha256": "98a3b75c1ddbfd88a4aefe2d21a126ac4aafc2a1002cacd32070945e6211a763"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-original-fq-gap-tensor-uniqueness.py.txt",
+      "sha256": "594234df43a5586a86eb7032972338e3111d6f7bb0d628668a905bf0aa6786b4"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-quality.json",
+      "sha256": "8e6a35fc5e6d344a963ea82af5c7a0d26e5808456d0e31aa6627dcb1e745f8a9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-requirements.json",
+      "sha256": "e23ee00ba2a79d00d835cacf7fe13c573bfe5a9fbf2b9e30330bcd9c266e8ea7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-run_u-reuse-review.md",
+      "sha256": "9086e4efdf43680b921c39d142d3801fd6a274ffe1c3186a33d3ffafcc31d8a8"
+    }
+  ],
+  "deletions": [
+    "checks/independent/fq-prim-to-qm-selection-open.contract.score.yaml",
+    "checks/independent/fq-prim-to-qm-selection-open.py"
+  ]
+}

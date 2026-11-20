@@ -1,0 +1,385 @@
+{
+  "schema_version": "gleason-local-replay.v1",
+  "authority_effect": "None",
+  "started_at": "2026-11-17T22:00:46.271770+00:00",
+  "root": "/home/claude/theory_of_finite_quantum_mechanics",
+  "all_passed": true,
+  "steps": [
+    {
+      "name": "git_head",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics",
+      "started_at": "2026-11-17T22:00:46.467344+00:00",
+      "returncode": 0,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:00:46.471334+00:00",
+      "stdout": {
+        "path": "git_head.stdout.txt",
+        "sha256": "d60856288e5df772cd3ed595ec3e75fe4d8a36e6b11ff1eef74c43d8e27aac2c"
+      },
+      "stderr": {
+        "path": "git_head.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "git_status",
+      "argv": [
+        "git",
+        "status",
+        "--porcelain",
+        "--untracked-files=all"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics",
+      "started_at": "2026-11-17T22:00:46.471904+00:00",
+      "returncode": 0,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:00:46.536345+00:00",
+      "stdout": {
+        "path": "git_status.stdout.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "git_status.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "emit",
+      "argv": [
+        "cargo",
+        "run",
+        "--quiet",
+        "--release",
+        "--locked",
+        "--manifest-path",
+        "/home/claude/theory_of_finite_quantum_mechanics/code/rust/Cargo.toml",
+        "-p",
+        "tfqm_gleason_checks",
+        "--",
+        "lean-audit",
+        "emit",
+        "/tmp/claude-0/lean/capture_b/GleasonAudit.lean"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics",
+      "started_at": "2026-11-17T22:00:46.537032+00:00",
+      "returncode": 0,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:00:47.805630+00:00",
+      "stdout": {
+        "path": "emit.stdout.txt",
+        "sha256": "aff6e3ac2bbc868db86a354cf6d97fa358916e4cdae43165c60cefd9de239eae"
+      },
+      "stderr": {
+        "path": "emit.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "lake_build",
+      "argv": [
+        "lake",
+        "build",
+        "BornGaussianParallelogramRigidity",
+        "GleasonRealSphere",
+        "GleasonComplexSphere",
+        "GleasonGaussianBridge",
+        "GleasonBornCompletion",
+        "BornGaussianFiniteModel",
+        "GleasonContinuumShadow",
+        "GleasonContinuumDevelopment",
+        "ContinuumDerivationSpine"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics/lean4",
+      "started_at": "2026-11-17T22:00:47.806549+00:00",
+      "returncode": 0,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:02:30.300920+00:00",
+      "stdout": {
+        "path": "lake_build.stdout.txt",
+        "sha256": "b43220d8070842e1cbb27f07901057c5532074efd11d39dd0e9956baf48a87ee"
+      },
+      "stderr": {
+        "path": "lake_build.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "lean_output",
+      "argv": [
+        "lake",
+        "env",
+        "lean",
+        "/tmp/claude-0/lean/capture_b/GleasonAudit.lean"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics/lean4",
+      "started_at": "2026-11-17T22:02:30.302095+00:00",
+      "returncode": 0,
+      "stderr_merged_into_stdout": true,
+      "finished_at": "2026-11-17T22:04:23.096306+00:00",
+      "stdout": {
+        "path": "lean_output.stdout.txt",
+        "sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50"
+      },
+      "stderr": {
+        "path": "lean_output.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "verify",
+      "argv": [
+        "cargo",
+        "run",
+        "--quiet",
+        "--release",
+        "--locked",
+        "--manifest-path",
+        "/home/claude/theory_of_finite_quantum_mechanics/code/rust/Cargo.toml",
+        "-p",
+        "tfqm_gleason_checks",
+        "--",
+        "lean-audit",
+        "verify",
+        "--lean-output",
+        "/tmp/claude-0/lean/capture_b/lean_output.stdout.txt"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics",
+      "started_at": "2026-11-17T22:04:23.097534+00:00",
+      "returncode": 0,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:04:23.312996+00:00",
+      "stdout": {
+        "path": "verify.stdout.txt",
+        "sha256": "1bcbb665cadbdaf4df4f1de0f4c76f892211de22557d93ec265c21db62dd0a1e"
+      },
+      "stderr": {
+        "path": "verify.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "sorry_ax",
+      "argv": [
+        "cargo",
+        "run",
+        "--quiet",
+        "--release",
+        "--locked",
+        "--manifest-path",
+        "/home/claude/theory_of_finite_quantum_mechanics/code/rust/Cargo.toml",
+        "-p",
+        "tfqm_gleason_checks",
+        "--",
+        "lean-audit",
+        "verify",
+        "--lean-output",
+        "/tmp/claude-0/lean/capture_b/sorry_ax.input.txt"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics",
+      "started_at": "2026-11-17T22:04:23.314914+00:00",
+      "returncode": 1,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:04:23.530347+00:00",
+      "stdout": {
+        "path": "sorry_ax.stdout.txt",
+        "sha256": "7e36ba1e3cc26940da72c76ca331dc1e7533a08174eac1f21b7046d87687c72d"
+      },
+      "stderr": {
+        "path": "sorry_ax.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "input": {
+        "path": "sorry_ax.input.txt",
+        "sha256": "732dd3c99f306f3194b6716905d769097d80dd40660afb92763f8f723c78f69a"
+      }
+    },
+    {
+      "name": "missing_report",
+      "argv": [
+        "cargo",
+        "run",
+        "--quiet",
+        "--release",
+        "--locked",
+        "--manifest-path",
+        "/home/claude/theory_of_finite_quantum_mechanics/code/rust/Cargo.toml",
+        "-p",
+        "tfqm_gleason_checks",
+        "--",
+        "lean-audit",
+        "verify",
+        "--lean-output",
+        "/tmp/claude-0/lean/capture_b/missing_report.input.txt"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics",
+      "started_at": "2026-11-17T22:04:23.532827+00:00",
+      "returncode": 1,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:04:23.697891+00:00",
+      "stdout": {
+        "path": "missing_report.stdout.txt",
+        "sha256": "f477d6847f2ac88c923b3bd9779596dd3a3ef807b41277d2da27139d18d7be23"
+      },
+      "stderr": {
+        "path": "missing_report.stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "input": {
+        "path": "missing_report.input.txt",
+        "sha256": "8adf2151fd644901fc96150c652be4c68fd37f34b7cd505b48615da09d17c4fc"
+      }
+    },
+    {
+      "name": "expectation_test",
+      "argv": [
+        "cargo",
+        "test",
+        "--locked",
+        "--manifest-path",
+        "/home/claude/theory_of_finite_quantum_mechanics/code/rust/Cargo.toml",
+        "-p",
+        "tfqm_gleason_checks",
+        "--test",
+        "lean_audit",
+        "--",
+        "--ignored"
+      ],
+      "cwd": "/home/claude/theory_of_finite_quantum_mechanics",
+      "started_at": "2026-11-17T22:04:23.699677+00:00",
+      "returncode": 0,
+      "stderr_merged_into_stdout": false,
+      "finished_at": "2026-11-17T22:04:24.768617+00:00",
+      "stdout": {
+        "path": "expectation_test.stdout.txt",
+        "sha256": "c0520515a7ec13bb13c1632b3fd845da592c7d8c1c6151154de492cdff045965"
+      },
+      "stderr": {
+        "path": "expectation_test.stderr.txt",
+        "sha256": "b758065de151c896dec004bcf4351cd89571a86a7db3312140ea30834ac9d93d"
+      }
+    }
+  ],
+  "errors": [],
+  "narrowest_claim": "Local command execution and Rust audit of captured Lean output; not independent mathematical or physical validation.",
+  "inputs_before": {
+    "code/rust/Cargo.lock": "c3d073b3e4b912ab5da03ab8d2712f9bb5df8a46c51fd0ceff1a9a249a2a9e68",
+    "code/rust/Cargo.toml": "43dc142d261fd35850277cb37cd7e8245577d88d719aafbe079368613ff100d0",
+    "code/rust/src/gleason_checks/Cargo.toml": "efcb0e1a9d8f5329be8f2847d0aec756aa2ee707192289b68180e4a707388639",
+    "code/rust/src/gleason_checks/build.rs": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13",
+    "code/rust/src/gleason_checks/src/development.rs": "3329e4ef9c6725ce52d47804f93956def3563e3e20adb914dffd8c950d68ef49",
+    "code/rust/src/gleason_checks/src/exact.rs": "6ed48fd2fc43ad76b96b902fba028dcfacf1905c4e165661814e62ce195df861",
+    "code/rust/src/gleason_checks/src/finite.rs": "23333bdb1923627e62f5255bde33d9a3bde8f36436a7e79101d413cf6f46f30f",
+    "code/rust/src/gleason_checks/src/gauss.rs": "e025457881d7f5c69a7cac411b3f2055fac8f2873d20dcf901956a2ed32ed4d7",
+    "code/rust/src/gleason_checks/src/herm_form.rs": "bdda000daa6242904c04ab6c14514fd49ebfc0671a17c812a3b18f9af5fb6a49",
+    "code/rust/src/gleason_checks/src/json.rs": "68a80cc4aa890d5e1b52d8073294f0ffc3e29bdac8788d527568bcfd2a24d4dc",
+    "code/rust/src/gleason_checks/src/ks_no_colouring.rs": "698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b",
+    "code/rust/src/gleason_checks/src/lean_audit.rs": "a2c6129d9f9c7a5fb09d1e8a143897039bdc967e999648054d832c157c43fc2f",
+    "code/rust/src/gleason_checks/src/lean_source.rs": "c55870e34760544562536695e63f36f093589e9983da6df60115855156d6334b",
+    "code/rust/src/gleason_checks/src/lib.rs": "7c4556d10ceee64ab511b742871b2c7d9ec8a7a53353b0561dc6e8d6a3151c2f",
+    "code/rust/src/gleason_checks/src/main.rs": "d6b49af1d52412ae5a4d48afb156b6333712b678af23c4314f530e5ac37b90d3",
+    "code/rust/src/gleason_checks/src/padic.rs": "dc9161db7d61a769462735aa8bfb6628a8c6fc1216eecf67d9833e73ba6bcff7",
+    "code/rust/src/gleason_checks/src/rays.rs": "ea5e12d4c522dfab96a71c430124d259afb2a806717e8323b52d479340fd12b9",
+    "code/rust/src/gleason_checks/src/receipt.rs": "eccd2d341a0a334a6a789d1f294144fc081d2f8a9f8bd06b6492826ba0658a27",
+    "code/rust/src/gleason_checks/src/scenario.rs": "ae7ecd082cfe962f87b505bbfd58febbc84bb61c98a696d71cd4a1d3cd1622f9",
+    "code/rust/src/gleason_checks/src/shadow.rs": "40608df3b64e12a9d235537bf60287f0aadf4338d8e8ff5813a4b52e59e7ffbd",
+    "code/rust/src/gleason_checks/src/spine.rs": "0404eeb3a4b3224b8fb11883d4a4e9d4753c757452f1d0272de08a46735cf98f",
+    "code/rust/src/gleason_checks/src/tfq_0307.rs": "6d1ad4fd591804ab19d6534035dd30d305a02f64325c35f0cac55e38dfd96985",
+    "code/rust/src/gleason_checks/src/tfq_1057_s10.rs": "49d0096ed2ba202cfe207433bc8db6cc37b187d8abf9984038cb70c40807a5eb",
+    "code/rust/src/gleason_checks/src/tfq_1057_s11.rs": "84b2cac2eef88ca31fdf626720078cec22d3171c8c345a47661405a8cb2ea1e8",
+    "code/rust/src/gleason_checks/src/tfq_1057_s12.rs": "b833f3bd323b8671d3c6afbabe3bfcd74ced50f91dab9d2982ca583c81635648",
+    "code/rust/src/gleason_checks/src/tfq_1057_s9.rs": "eb06ba2fd0e78ee041f73653bffe5655b290b67505a89fa08b6f5c9a76d5925a",
+    "code/rust/src/gleason_checks/tests/lean_audit.rs": "8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1",
+    "code/rust/src/gleason_checks/tests/negative_controls.rs": "4d1ef4ac3d1851f5591341786a11fc4de9e9ad572a542224e1896ab524262838",
+    "code/rust/src/gleason_checks/tests/receipt_parity.rs": "51d78aa9f9d0ac97e470582c5551b4f6ca295e3c93d538036fa9da7ea7428075",
+    "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json": "e5e26e5ba392b5099d1eb7ff9350470c85e188fea26863d39f6c742a206fde79",
+    "lean4/BornEffectValuation.lean": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
+    "lean4/BornGaussRat.lean": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
+    "lean4/BornGaussianFiniteModel.lean": "da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055",
+    "lean4/BornGaussianFrameRays.lean": "978b7e33c3accef4513c5d5151ee92bcd2612caf16b5bc084e095b764fadc7e6",
+    "lean4/BornGaussianParallelogramRigidity.lean": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2",
+    "lean4/BornGaussianRationalFrameObstruction.lean": "5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2",
+    "lean4/BornGaussianRationalNoColouring.lean": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
+    "lean4/BornGaussianTomographyReduction.lean": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
+    "lean4/BornHermitianCarrier.lean": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
+    "lean4/BornHermitianPsdDecomposition.lean": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
+    "lean4/BornHermitianTraceRepresentation.lean": "06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d",
+    "lean4/BornLinearExtension.lean": "9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17",
+    "lean4/ContinuumDerivationSpine.lean": "f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068",
+    "lean4/GleasonBornCompletion.lean": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646",
+    "lean4/GleasonComplexSphere.lean": "72f3eaf6b95f5efaaca94bf90fb639b6849659b869c74ae6df03b3c912743ccc",
+    "lean4/GleasonContinuumDevelopment.lean": "955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225",
+    "lean4/GleasonContinuumShadow.lean": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24",
+    "lean4/GleasonGaussianBridge.lean": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
+    "lean4/GleasonRealSphere.lean": "ecd7c942cfa705269182348b834edc16e89165c4c4a05aaba7368ae401f85efb",
+    "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+    "lean4/lakefile.lean": "8b43d7f73fb37302fd9d207202f49dd116c7b19e8027b78e2bf04336e23fcbc1",
+    "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "declarations_expected": 1078,
+  "source_commit": "f80a762dcb07ee84fc701b97e220a549228895ce",
+  "worktree_status": "",
+  "audit_source": {
+    "path": "GleasonAudit.lean",
+    "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd"
+  },
+  "inputs_after": {
+    "code/rust/Cargo.lock": "c3d073b3e4b912ab5da03ab8d2712f9bb5df8a46c51fd0ceff1a9a249a2a9e68",
+    "code/rust/Cargo.toml": "43dc142d261fd35850277cb37cd7e8245577d88d719aafbe079368613ff100d0",
+    "code/rust/src/gleason_checks/Cargo.toml": "efcb0e1a9d8f5329be8f2847d0aec756aa2ee707192289b68180e4a707388639",
+    "code/rust/src/gleason_checks/build.rs": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13",
+    "code/rust/src/gleason_checks/src/development.rs": "3329e4ef9c6725ce52d47804f93956def3563e3e20adb914dffd8c950d68ef49",
+    "code/rust/src/gleason_checks/src/exact.rs": "6ed48fd2fc43ad76b96b902fba028dcfacf1905c4e165661814e62ce195df861",
+    "code/rust/src/gleason_checks/src/finite.rs": "23333bdb1923627e62f5255bde33d9a3bde8f36436a7e79101d413cf6f46f30f",
+    "code/rust/src/gleason_checks/src/gauss.rs": "e025457881d7f5c69a7cac411b3f2055fac8f2873d20dcf901956a2ed32ed4d7",
+    "code/rust/src/gleason_checks/src/herm_form.rs": "bdda000daa6242904c04ab6c14514fd49ebfc0671a17c812a3b18f9af5fb6a49",
+    "code/rust/src/gleason_checks/src/json.rs": "68a80cc4aa890d5e1b52d8073294f0ffc3e29bdac8788d527568bcfd2a24d4dc",
+    "code/rust/src/gleason_checks/src/ks_no_colouring.rs": "698b07c51b17d95d2efa8733b553ce23057d9dc3407f97c61be22ff5c0c03e1b",
+    "code/rust/src/gleason_checks/src/lean_audit.rs": "a2c6129d9f9c7a5fb09d1e8a143897039bdc967e999648054d832c157c43fc2f",
+    "code/rust/src/gleason_checks/src/lean_source.rs": "c55870e34760544562536695e63f36f093589e9983da6df60115855156d6334b",
+    "code/rust/src/gleason_checks/src/lib.rs": "7c4556d10ceee64ab511b742871b2c7d9ec8a7a53353b0561dc6e8d6a3151c2f",
+    "code/rust/src/gleason_checks/src/main.rs": "d6b49af1d52412ae5a4d48afb156b6333712b678af23c4314f530e5ac37b90d3",
+    "code/rust/src/gleason_checks/src/padic.rs": "dc9161db7d61a769462735aa8bfb6628a8c6fc1216eecf67d9833e73ba6bcff7",
+    "code/rust/src/gleason_checks/src/rays.rs": "ea5e12d4c522dfab96a71c430124d259afb2a806717e8323b52d479340fd12b9",
+    "code/rust/src/gleason_checks/src/receipt.rs": "eccd2d341a0a334a6a789d1f294144fc081d2f8a9f8bd06b6492826ba0658a27",
+    "code/rust/src/gleason_checks/src/scenario.rs": "ae7ecd082cfe962f87b505bbfd58febbc84bb61c98a696d71cd4a1d3cd1622f9",
+    "code/rust/src/gleason_checks/src/shadow.rs": "40608df3b64e12a9d235537bf60287f0aadf4338d8e8ff5813a4b52e59e7ffbd",
+    "code/rust/src/gleason_checks/src/spine.rs": "0404eeb3a4b3224b8fb11883d4a4e9d4753c757452f1d0272de08a46735cf98f",
+    "code/rust/src/gleason_checks/src/tfq_0307.rs": "6d1ad4fd591804ab19d6534035dd30d305a02f64325c35f0cac55e38dfd96985",
+    "code/rust/src/gleason_checks/src/tfq_1057_s10.rs": "49d0096ed2ba202cfe207433bc8db6cc37b187d8abf9984038cb70c40807a5eb",
+    "code/rust/src/gleason_checks/src/tfq_1057_s11.rs": "84b2cac2eef88ca31fdf626720078cec22d3171c8c345a47661405a8cb2ea1e8",
+    "code/rust/src/gleason_checks/src/tfq_1057_s12.rs": "b833f3bd323b8671d3c6afbabe3bfcd74ced50f91dab9d2982ca583c81635648",
+    "code/rust/src/gleason_checks/src/tfq_1057_s9.rs": "eb06ba2fd0e78ee041f73653bffe5655b290b67505a89fa08b6f5c9a76d5925a",
+    "code/rust/src/gleason_checks/tests/lean_audit.rs": "8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1",
+    "code/rust/src/gleason_checks/tests/negative_controls.rs": "4d1ef4ac3d1851f5591341786a11fc4de9e9ad572a542224e1896ab524262838",
+    "code/rust/src/gleason_checks/tests/receipt_parity.rs": "51d78aa9f9d0ac97e470582c5551b4f6ca295e3c93d538036fa9da7ea7428075",
+    "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json": "e5e26e5ba392b5099d1eb7ff9350470c85e188fea26863d39f6c742a206fde79",
+    "lean4/BornEffectValuation.lean": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
+    "lean4/BornGaussRat.lean": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
+    "lean4/BornGaussianFiniteModel.lean": "da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055",
+    "lean4/BornGaussianFrameRays.lean": "978b7e33c3accef4513c5d5151ee92bcd2612caf16b5bc084e095b764fadc7e6",
+    "lean4/BornGaussianParallelogramRigidity.lean": "58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2",
+    "lean4/BornGaussianRationalFrameObstruction.lean": "5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2",
+    "lean4/BornGaussianRationalNoColouring.lean": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
+    "lean4/BornGaussianTomographyReduction.lean": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
+    "lean4/BornHermitianCarrier.lean": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
+    "lean4/BornHermitianPsdDecomposition.lean": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
+    "lean4/BornHermitianTraceRepresentation.lean": "06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d",
+    "lean4/BornLinearExtension.lean": "9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17",
+    "lean4/ContinuumDerivationSpine.lean": "f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068",
+    "lean4/GleasonBornCompletion.lean": "e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646",
+    "lean4/GleasonComplexSphere.lean": "72f3eaf6b95f5efaaca94bf90fb639b6849659b869c74ae6df03b3c912743ccc",
+    "lean4/GleasonContinuumDevelopment.lean": "955e014660586c7f2e4e176bf4360ebfc3b7f0f0ce85589a3a46b30f47888225",
+    "lean4/GleasonContinuumShadow.lean": "2d075ba8c361092e7ca3656198a909d5df47a79f883f084eeec34faca0b0ce24",
+    "lean4/GleasonGaussianBridge.lean": "14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f",
+    "lean4/GleasonRealSphere.lean": "ecd7c942cfa705269182348b834edc16e89165c4c4a05aaba7368ae401f85efb",
+    "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+    "lean4/lakefile.lean": "8b43d7f73fb37302fd9d207202f49dd116c7b19e8027b78e2bf04336e23fcbc1",
+    "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "finished_at": "2026-11-17T22:04:24.773271+00:00"
+}

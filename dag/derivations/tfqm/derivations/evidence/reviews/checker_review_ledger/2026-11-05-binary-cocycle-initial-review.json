@@ -1,0 +1,40 @@
+{
+  "AuthorityEffect": "None",
+  "originals": [
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.py",
+      "sha256": "9b1b7c5b3a3ba2735ff1e5bfa6bcd9e918f84c2281b0fa8d1c214e1fc1cf84dc",
+      "archive": "reviews/repository_file_review/2026-11-05-binary-cocycle-original-fsp-bf-2group-sign-claim.py.txt"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-bf-2group-sign-claim.contract.score.yaml",
+      "sha256": "0a6aba2c60c737804b055497ce525d3dec9d178b3ef8edb3dfebb43637154579",
+      "archive": "reviews/repository_file_review/2026-11-05-binary-cocycle-original-fsp-bf-2group-sign-claim.contract.score.yaml.txt"
+    }
+  ],
+  "runs": [
+    {
+      "optimized": false,
+      "returncode": 0,
+      "stdout": "pentagon_cases=16 cochains=16 normalized_cochains=2 generator_phase=-1 failures=0\n",
+      "stderr": ""
+    },
+    {
+      "optimized": true,
+      "returncode": 0,
+      "stdout": "pentagon_cases=16 cochains=16 normalized_cochains=2 generator_phase=-1 failures=0\n",
+      "stderr": ""
+    }
+  ],
+  "origins": [
+    {
+      "path": "lean4/BfCocycleObstruction.lean",
+      "sha256": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0"
+    }
+  ],
+  "findings": [
+    "The supplied fixed cocycle and normalized-cochain arithmetic agree with the declared Boolean Lean model.",
+    "The executable has no admitted reusable cochain boundary, typed failures or independent test suite. Its hard-coded literals alone do not supply L4B verification craft."
+  ],
+  "initial_retention": 4
+}

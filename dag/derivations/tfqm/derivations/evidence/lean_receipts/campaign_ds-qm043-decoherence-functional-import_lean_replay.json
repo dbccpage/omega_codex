@@ -1,0 +1,106 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T07:04:20Z",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "proof_boundary": "Integer Gram square, determinant 0, and the cleared witnesses (1, 1) over 2 and (3, 4) over 5. The trace formula stays imported.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "5.0.0-src+eb6cafb",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": "cd lean4 && lake build DecoherenceFunctionalGram",
+    "results": [
+      {
+        "module": "DecoherenceFunctionalGram",
+        "dag_node": "DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT",
+        "source": "lean4/DecoherenceFunctionalGram.lean",
+        "sha256": "456535c1ea379be8081e785984de7183d3890d78c3e000ce5843f9144c6e2a86",
+        "sha256_after_build": "456535c1ea379be8081e785984de7183d3890d78c3e000ce5843f9144c6e2a86",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "DecoherenceFunctionalGram.negMulNeg",
+          "DecoherenceFunctionalGram.squareNonneg",
+          "DecoherenceFunctionalGram.gramValueNonneg",
+          "DecoherenceFunctionalGram.diagNonneg",
+          "DecoherenceFunctionalGram.gramProd",
+          "DecoherenceFunctionalGram.gramDet",
+          "DecoherenceFunctionalGram.traceSquaresNonneg",
+          "DecoherenceFunctionalGram.halfClass",
+          "DecoherenceFunctionalGram.halfSquares",
+          "DecoherenceFunctionalGram.halfDenom",
+          "DecoherenceFunctionalGram.halfSeparates",
+          "DecoherenceFunctionalGram.halfGlobal",
+          "DecoherenceFunctionalGram.halfGlobalOne",
+          "DecoherenceFunctionalGram.krausSquares",
+          "DecoherenceFunctionalGram.fiveSquare",
+          "DecoherenceFunctionalGram.krausHolds",
+          "DecoherenceFunctionalGram.classSum",
+          "DecoherenceFunctionalGram.sevenSquare",
+          "DecoherenceFunctionalGram.classSeparates",
+          "DecoherenceFunctionalGram.gramAtOnes"
+        ],
+        "axioms": {
+          "DecoherenceFunctionalGram.negMulNeg": [
+            "propext"
+          ],
+          "DecoherenceFunctionalGram.squareNonneg": [
+            "propext"
+          ],
+          "DecoherenceFunctionalGram.gramValueNonneg": [
+            "propext"
+          ],
+          "DecoherenceFunctionalGram.diagNonneg": [
+            "propext"
+          ],
+          "DecoherenceFunctionalGram.gramProd": [
+            "propext"
+          ],
+          "DecoherenceFunctionalGram.gramDet": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DecoherenceFunctionalGram.traceSquaresNonneg": [
+            "propext",
+            "Quot.sound"
+          ],
+          "DecoherenceFunctionalGram.halfClass": [],
+          "DecoherenceFunctionalGram.halfSquares": [],
+          "DecoherenceFunctionalGram.halfDenom": [],
+          "DecoherenceFunctionalGram.halfSeparates": [],
+          "DecoherenceFunctionalGram.halfGlobal": [],
+          "DecoherenceFunctionalGram.halfGlobalOne": [],
+          "DecoherenceFunctionalGram.krausSquares": [],
+          "DecoherenceFunctionalGram.fiveSquare": [],
+          "DecoherenceFunctionalGram.krausHolds": [],
+          "DecoherenceFunctionalGram.classSum": [],
+          "DecoherenceFunctionalGram.sevenSquare": [],
+          "DecoherenceFunctionalGram.classSeparates": [],
+          "DecoherenceFunctionalGram.gramAtOnes": []
+        },
+        "output": "info: DecoherenceFunctionalGram.lean:78:0: 'DecoherenceFunctionalGram.negMulNeg' depends on axioms: [propext]\ninfo: DecoherenceFunctionalGram.lean:79:0: 'DecoherenceFunctionalGram.squareNonneg' depends on axioms: [propext]\ninfo: DecoherenceFunctionalGram.lean:80:0: 'DecoherenceFunctionalGram.gramValueNonneg' depends on axioms: [propext]\ninfo: DecoherenceFunctionalGram.lean:81:0: 'DecoherenceFunctionalGram.diagNonneg' depends on axioms: [propext]\ninfo: DecoherenceFunctionalGram.lean:82:0: 'DecoherenceFunctionalGram.gramProd' depends on axioms: [propext]\ninfo: DecoherenceFunctionalGram.lean:83:0: 'DecoherenceFunctionalGram.gramDet' depends on axioms: [propext, Quot.sound]\ninfo: DecoherenceFunctionalGram.lean:84:0: 'DecoherenceFunctionalGram.traceSquaresNonneg' depends on axioms: [propext, Quot.sound]\ninfo: DecoherenceFunctionalGram.lean:85:0: 'DecoherenceFunctionalGram.halfClass' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:86:0: 'DecoherenceFunctionalGram.halfSquares' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:87:0: 'DecoherenceFunctionalGram.halfDenom' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:88:0: 'DecoherenceFunctionalGram.halfSeparates' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:89:0: 'DecoherenceFunctionalGram.halfGlobal' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:90:0: 'DecoherenceFunctionalGram.halfGlobalOne' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:91:0: 'DecoherenceFunctionalGram.krausSquares' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:92:0: 'DecoherenceFunctionalGram.fiveSquare' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:93:0: 'DecoherenceFunctionalGram.krausHolds' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:94:0: 'DecoherenceFunctionalGram.classSum' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:95:0: 'DecoherenceFunctionalGram.sevenSquare' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:96:0: 'DecoherenceFunctionalGram.classSeparates' does not depend on any axioms\ninfo: DecoherenceFunctionalGram.lean:97:0: 'DecoherenceFunctionalGram.gramAtOnes' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "DecoherenceFunctionalGram"
+    ],
+    "cwd": "lean4",
+    "exit_code": 0,
+    "seconds": 0.76
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

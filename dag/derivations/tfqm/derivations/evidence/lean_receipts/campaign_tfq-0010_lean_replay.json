@@ -1,0 +1,80 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0010",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/FiniteQedElectroweakShadow.lean",
+        "module": "FiniteQedElectroweakShadow",
+        "sha256": "5b2ed0ef7e79aaa57f635f1b91858a750e5db934d229638f22904e3f957d5974",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FiniteQedElectroweakShadow.discrete_ward_identity_and_coboundary_gauge_coupling_invariance",
+          "FiniteQedElectroweakShadow.charged_gaussian_rational_link_transport_and_vertex_covariant_difference",
+          "FiniteQedElectroweakShadow.finite_clifford_car_nilpotency_and_occupation_number_projector",
+          "FiniteQedElectroweakShadow.dirac_coulomb_n2_fine_structure_darwin_and_spin_orbit_degeneracy",
+          "FiniteQedElectroweakShadow.qed_one_loop_vacuum_polarization_and_lamb_shift_contact_datum",
+          "FiniteQedElectroweakShadow.weinberg_electroweak_projectors_and_custodial_rho_identity",
+          "FiniteQedElectroweakShadow.gell_mann_nishijima_and_anomaly_cancellation_at_nc3_vs_nc1",
+          "FiniteQedElectroweakShadow.f002_interface_inventory_does_not_derive_continuum_qed_fence",
+          "FiniteQedElectroweakShadow.finite_qed_computational_controls_scope_separation_fence",
+          "FiniteQedElectroweakShadow.tfq0010_finite_qed_and_electroweak_shadow_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FiniteQedElectroweakShadow.discrete_ward_identity_and_coboundary_gauge_coupling_invariance": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQedElectroweakShadow.charged_gaussian_rational_link_transport_and_vertex_covariant_difference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQedElectroweakShadow.finite_clifford_car_nilpotency_and_occupation_number_projector": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQedElectroweakShadow.dirac_coulomb_n2_fine_structure_darwin_and_spin_orbit_degeneracy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQedElectroweakShadow.qed_one_loop_vacuum_polarization_and_lamb_shift_contact_datum": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQedElectroweakShadow.weinberg_electroweak_projectors_and_custodial_rho_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQedElectroweakShadow.gell_mann_nishijima_and_anomaly_cancellation_at_nc3_vs_nc1": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQedElectroweakShadow.f002_interface_inventory_does_not_derive_continuum_qed_fence": [],
+          "FiniteQedElectroweakShadow.finite_qed_computational_controls_scope_separation_fence": [],
+          "FiniteQedElectroweakShadow.tfq0010_finite_qed_and_electroweak_shadow_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

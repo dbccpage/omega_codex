@@ -1,0 +1,82 @@
+{
+  "pillar1_abelian_tree_dfm": {
+    "spanning_tree_count": 8,
+    "first_betti_number": 2,
+    "u_diamond_unit": "8",
+    "u_diamond_prime_weights": "247",
+    "all_tree_edges_neutralized": true,
+    "dressed_connection_gauge_invariant": true,
+    "all_tree_changes_unimodular_gl2z": true
+  },
+  "pillar2_nonabelian_borel_two_stage_dfm": {
+    "artificial_all_edges_neutralized": true,
+    "substantial_tree_edges_neutralized": true,
+    "substantial_cotree_holonomy_nontrivial": true,
+    "stage1_all_in_unipotent_normal_subgroup": true,
+    "stage1_tree_reduced_to_diagonal_torus": true,
+    "two_stage_factorization_matches_full_tree_dressing": true
+  },
+  "pillar3_symanzik_two_forest_and_bphz": {
+    "diamond_two_forest_count": 10,
+    "diamond_u": "247",
+    "diamond_f0": "31153",
+    "dfm_all_eight_trees_match_f0_and_u": true,
+    "bphz_uv_boundary_poles_cancel_identically": true,
+    "bphz_uv_boundary_regular_value_at_zero": "9/25"
+  },
+  "pillar4_dressed_dirac_and_ward_takahashi": {
+    "bare_correlator_gauge_dependent": true,
+    "dfm_dressed_correlator_gauge_invariant_all_trees": true,
+    "ward_takahashi_inverse_propagator_diff_exact": true,
+    "ward_takahashi_sandwiched_propagator_identity_exact": true,
+    "z1_over_z2_ratio": "1"
+  },
+  "pillar5_page_wootters_clock_dressing": {
+    "clock_dimension": 4,
+    "system_step_has_exact_order_4": true,
+    "dressed_history_recovers_static_system_state": true,
+    "clock_dressing_intertwines_wheeler_dewitt_operator": true
+  },
+  "pillar6_electroweak_doublet_dfm": {
+    "dressed_higgs_unitary_gauge_exact": true,
+    "sin2_theta_w": "16/25",
+    "cos2_theta_w": "9/25",
+    "custodial_rho_ew": "1",
+    "su2_sq_u1_anomaly_nc3": "0",
+    "cubic_hypercharge_anomaly_nc3": "0",
+    "cubic_hypercharge_anomaly_nc2": "1/4"
+  },
+  "pillar7_ckm_jarlskog_bipartite_dfm": {
+    "ng2_removed_tree_phases": 3,
+    "ng2_physical_cp_phases": 0,
+    "ng3_removed_tree_phases": 5,
+    "ng3_physical_cp_phases": 1,
+    "two_gen_jarlskog_invariant": "0",
+    "three_gen_jarlskog_invariant": "5184/78125",
+    "all_nine_jarlskog_quartets_rephasing_invariant": true
+  },
+  "pillar8_su3_spanning_tree_vs_landau_gribov": {
+    "su3_edge_links_unitary_det_one": true,
+    "su3_connection_non_abelian": true,
+    "dfm_all_eight_trees_neutralize_tree_edges": true,
+    "dfm_dressed_cotree_holonomies_gauge_invariant": true,
+    "anchored_landau_gribov_copy_count": 64,
+    "nontrivial_landau_gribov_copy_count": 63,
+    "all_gribov_copies_satisfy_discrete_landau_divergence_zero": true,
+    "gribov_horizon_hessian_flips_sign_to_negative": true,
+    "dfm_collapses_all_64_gribov_copies_to_single_dressed_state": true
+  },
+  "pillar9_cartan_regge_lorentz_tetrad_dfm": {
+    "boost_preserves_minkowski_metric": true,
+    "boost_velocity_addition_group_law_holds": true,
+    "induced_spacetime_metric_lorentz_invariant": true,
+    "dressed_levi_civita_connection_lorentz_invariant": true,
+    "dressed_connection_metric_compatible": true,
+    "artificial_hinge_holonomy_is_identity": true,
+    "substantial_hinge_boost_plane_trace": "10/3",
+    "substantial_hinge_holonomy_trace": "16/3",
+    "substantial_hinge_dressed_trace_matches_spin_trace": true,
+    "discrete_bianchi_identity_holds_around_3cell": true
+  },
+  "all_nine_pillars_pass": true
+}

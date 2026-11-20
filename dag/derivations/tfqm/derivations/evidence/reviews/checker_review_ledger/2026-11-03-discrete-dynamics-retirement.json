@@ -1,0 +1,43 @@
+{
+  "AuthorityEffect": "None",
+  "files": [
+    {
+      "path": "checks/independent/ds-qm062-u1-residues-import.py",
+      "sha256": "d669032e35b188a5b468b87a72fd6b9ce367b836a0e022e2e759b32beadaeb42",
+      "archive": "reviews/repository_file_review/retired_discrete_dynamics_sources/ds-qm062-u1-residues-import.py.txt",
+      "replacement": "dag/derivations/independent/checks/ds-continuous-time-exp-generator.py"
+    }
+  ],
+  "original_checks": 257,
+  "import_stdout": "checks=257 failures=0 order=4 square=(-1, 0, 0, -1) cube=(0, 1, -1, 0) fourth=(1, 0, 0, 1)\n",
+  "negative_exponent_alias": [
+    1,
+    0,
+    0,
+    1
+  ],
+  "boolean_exponent_alias": [
+    0,
+    -1,
+    1,
+    0
+  ],
+  "consumer_search": [
+    ".\\docs\\overclaim\\reviews\\2026-10-26_campaign-ds-qm062-u1-residues-import-precommit.md"
+  ],
+  "prior_assessed_sources": [
+    {
+      "path": "dag/derivations/independent/checks/ds-continuous-time-exp-generator.py",
+      "sha256": "dadff15a6f3de2ae8edd82d0c1eff4fd0817f43a1509a7e6fae0fcd2c50fc7de",
+      "archive": "reviews/repository_file_review/2026-11-03-discrete-dynamics-prior-ds-continuous-time-exp-generator.py.txt",
+      "contract_sha256": "96ea41c2cc2c7cb23f71684bd786c6f2b80fef5009a5a7ba9a380e8016c5158b"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_continuous_time_checker.py",
+      "sha256": "4eb6d70c09fff644cd45475f1cc30107d745522a15d69bc34279d21ca26dc332",
+      "archive": "reviews/repository_file_review/2026-11-03-discrete-dynamics-prior-test_continuous_time_checker.py.txt",
+      "contract_sha256": "4ab76cbd9e5ee997fa15013bf681f770de9d70f9aebd144ae486e9da1b8703aa"
+    }
+  ],
+  "reason": "Compose the order-four integer-matrix and residue controls into the existing bounded finite-dynamics application; keep separate Lean/import scope and all257 original obligations. Natural exponent0..4096 is explicit; negatives/bools refuse. Source removal follows replacement verification/scoring."
+}

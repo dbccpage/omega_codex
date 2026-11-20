@@ -1,0 +1,90 @@
+{
+  "schema": "introduction_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T20:35:11.3313539Z",
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-001.png",
+      "bytes": 264857,
+      "sha256": "aa0d263c8e2996ae9361ebe3f4e6c42105b818ad2b51f9453b5e9d6a677cf72b",
+      "pdf_page": 1
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-002.png",
+      "bytes": 232891,
+      "sha256": "66790afd1e1249a69993ec6ab37d8b5ec9ecb73b4e2f1d3318f265629dca8a11",
+      "pdf_page": 2
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-003.png",
+      "bytes": 276116,
+      "sha256": "dda7b3f84a9ace5992f844c87a05edc9fee622d3bb48cf6efc3a5be05a787f83",
+      "pdf_page": 3
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-004.png",
+      "bytes": 270962,
+      "sha256": "dcd2c0d083f011c87e7cf585fa994b841402808a01578cb080cb252376e413aa",
+      "pdf_page": 4
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-005.png",
+      "bytes": 203216,
+      "sha256": "dd0de5ade410c06279523f7c15452068edae82aca921e747a3494acf69e5fb14",
+      "pdf_page": 5
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-006.png",
+      "bytes": 447845,
+      "sha256": "93b4da9bbef41911ca402689c507838cc1f7b505bec17165585a19177ad5664c",
+      "pdf_page": 6
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-007.png",
+      "bytes": 309064,
+      "sha256": "365b7467ddf91ddf42ff8f01cf947e43af9b818e31c8b715cefe8183d3bbd3da",
+      "pdf_page": 7
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-008.png",
+      "bytes": 280966,
+      "sha256": "4024a2eee1cbc1a00f766759f011029f68d7c5ca6084ba44a35fa4612b7ab81d",
+      "pdf_page": 8
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-009.png",
+      "bytes": 197677,
+      "sha256": "f081c7e2fb8a76f43b8ba8a124f8dd11226e9b08bbe0ea9ed322321fb3858a39",
+      "pdf_page": 9
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-010.png",
+      "bytes": 244816,
+      "sha256": "6637b5dddb347de9b0b77b51fa455ae5ac7af31530b154a4926d61582b37500c",
+      "pdf_page": 10
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-011.png",
+      "bytes": 202285,
+      "sha256": "fee29ead9344772fc64a044558b64fa0f655a717246fc899069f5476012862b2",
+      "pdf_page": 11
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\intro_review-012.png",
+      "bytes": 255540,
+      "sha256": "c323d5fc75c2820ae0e72981fbfebf0c8f34df229d871d6f3c29e30a79e67a55",
+      "pdf_page": 12
+    }
+  ],
+  "total_files": 12,
+  "total_bytes": 3186235,
+  "new_worktrees": 0,
+  "new_branches": 0,
+  "former_review_branches_verified_absent": [
+    "review/pr621",
+    "review/classical_action_external_review"
+  ],
+  "attached_worktrees": 0,
+  "existing_directories_preserved": true,
+  "source_and_durable_audit_preserved": true,
+  "scope": "Only the twelve temporary introduction page renders created in this continuation were deleted. Existing worktrees and caches are unrelated and preserved."
+}

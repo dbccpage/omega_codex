@@ -1,0 +1,63 @@
+{
+  "schema": "owned_temporary_cleanup.v1",
+  "recorded_at": "2026-11-13T13:16:17.1629816+00:00",
+  "scope": "Ten temporary page renders from the current paper audit. Source PDF, written findings, formal sources, receipts and unrelated worktrees are preserved.",
+  "deleted_files": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-136.png",
+      "bytes": 288955,
+      "sha256": "d511b100a5ded220b9800a17039f19844437ef3779aa8b77f40ae99d79870d93"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-137.png",
+      "bytes": 297333,
+      "sha256": "b3f6679285239b0d494f6bce2af4ac8d3e81fea75b425e122610faa9e3449b8c"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-138.png",
+      "bytes": 227123,
+      "sha256": "475efc6ef8ff9e32acb946e7a902fcb539ad31b53e087f5a1036ab924184300f"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-139.png",
+      "bytes": 327682,
+      "sha256": "10be1be6641c6d35ffddf6ec5d8b353dc9168c55cb7a279dc6a4d5f694bb6a43"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-140.png",
+      "bytes": 197963,
+      "sha256": "a25d15ee8a4cbcfbd8b98e6e644a7a3462a559b6b6e6a18186d37de5841f5e62"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-141.png",
+      "bytes": 268291,
+      "sha256": "1557981fac2624de02e0a21940ce8f4f68b30940b39da0da18db68aa39de32d6"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-142.png",
+      "bytes": 400622,
+      "sha256": "e9dd4d99e3dc94582d47e6b8cebc97f253538b27fcf9e3ebbf8c13c61a9246ec"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-143.png",
+      "bytes": 303225,
+      "sha256": "3e265b531eca7f21bc13831ed7a7b0eaf3cb896748e05ca55054de6e217e5692"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-144.png",
+      "bytes": 337487,
+      "sha256": "57c5582cfe23eb90b6697f0e87b5154c780b572353c6ee69425b44a3d934aff9"
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\nielsen_neutrino_audit\\page-145.png",
+      "bytes": 290219,
+      "sha256": "1efac24e9461c62978204092a17e4d42d3e038b99aeffb1a234e7e51185aede0"
+    }
+  ],
+  "bytes_freed_observed": 2938900.0,
+  "all_targets_absent": true,
+  "empty_render_directory_removed": true,
+  "attached_worktrees": [],
+  "owned_review_branches_remaining": [],
+  "goal_complete": false
+}

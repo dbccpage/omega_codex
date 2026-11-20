@@ -1,0 +1,34 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T18:59:17.450175+00:00",
+  "command": "lake env lean GaugeCalibrationAppendixChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeCalibrationAppendixChecks.printedAlpha_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.fourth_root_fourth_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.printed_inverse_fourth_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.printed_inverse_decimal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.printed_reference_alpha_pull' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.codata_2022_alpha_pull' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.one_tenth_percent_electron_error_exceeds_three_million_sigmas' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.electromagnetic_scale_calibration_changes_masses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.anchor_removes_one_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeCalibrationAppendixChecks.gravitational_scale_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "output_capture": "Successful session 29457, ten declaration/axiom lines; only line wrapping normalized.",
+  "scope": "Actual positive-root printed alpha formula, its inverse fourth power and a strict decimal enclosure using Mathlib pi bounds; two supplied reference pulls exceed 3965; exact percentage/uncertainty and scale/anchor identities. Experimental inputs and physical identifications are not proved.",
+  "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+  "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+  "declarations": [
+    "GaugeCalibrationAppendixChecks.printedAlpha_pos",
+    "GaugeCalibrationAppendixChecks.fourth_root_fourth_power",
+    "GaugeCalibrationAppendixChecks.printed_inverse_fourth_power",
+    "GaugeCalibrationAppendixChecks.printed_inverse_decimal_bounds",
+    "GaugeCalibrationAppendixChecks.printed_reference_alpha_pull",
+    "GaugeCalibrationAppendixChecks.codata_2022_alpha_pull",
+    "GaugeCalibrationAppendixChecks.one_tenth_percent_electron_error_exceeds_three_million_sigmas",
+    "GaugeCalibrationAppendixChecks.electromagnetic_scale_calibration_changes_masses",
+    "GaugeCalibrationAppendixChecks.anchor_removes_one_scale",
+    "GaugeCalibrationAppendixChecks.gravitational_scale_calibration"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "repository_acceptance_score": null,
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": []
+}

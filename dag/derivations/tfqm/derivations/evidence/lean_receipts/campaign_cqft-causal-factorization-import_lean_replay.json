@@ -1,0 +1,84 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "6d77f1cd6",
+  "result": "Lean module CausalFactorizationImport compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the CausalFactorizationImport library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/CausalFactorizationImport.lean type-checks and which axioms its #print axioms lines report. It establishes the Bogoliubov relative S-matrix cocycle and shift-invariance equivalence, complete adjacent-spacelike-swap connectivity and ordered-product equality across all 5 linear extensions of posetN, and the coincident-diagonal counterterm ambiguity fence.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "e115798484227258e401539317d229dac4694a40e88c423a30d52ff1315aec2b",
+    "library": "CausalFactorizationImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build CausalFactorizationImport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "CausalFactorizationImport",
+        "dag_node": "CQFT-CAUSAL-FACTORIZATION-IMPORT",
+        "source": "lean4/CausalFactorizationImport.lean",
+        "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
+        "sha256_after_build": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "CausalFactorizationImport.bogoliubovV_zero",
+          "CausalFactorizationImport.bogoliubovV_cocycle_telescoping",
+          "CausalFactorizationImport.bogoliubovV_factorization_iff_background_shift_invariance",
+          "CausalFactorizationImport.bogoliubovV_causal_factorization_at_zero_iff",
+          "CausalFactorizationImport.c2_epstein_glaser_separation_asymmetry",
+          "CausalFactorizationImport.posetN_all_spacelike_pairs",
+          "CausalFactorizationImport.posetN_exact_five_linear_extensions",
+          "CausalFactorizationImport.posetN_all_five_extensions_swap_connected",
+          "CausalFactorizationImport.posetN_all_five_ordered_products_eq",
+          "CausalFactorizationImport.posetN_pauli_commuting_vs_anticommuting_witness",
+          "CausalFactorizationImport.coincident_diagonal_not_spacelike_and_counterterm_dim",
+          "CausalFactorizationImport.diagonal_counterterm_preserves_off_diagonal_factorization"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "CausalFactorizationImport.bogoliubovV_zero": [],
+          "CausalFactorizationImport.bogoliubovV_cocycle_telescoping": [],
+          "CausalFactorizationImport.bogoliubovV_factorization_iff_background_shift_invariance": [],
+          "CausalFactorizationImport.bogoliubovV_causal_factorization_at_zero_iff": [],
+          "CausalFactorizationImport.c2_epstein_glaser_separation_asymmetry": [],
+          "CausalFactorizationImport.posetN_all_spacelike_pairs": [],
+          "CausalFactorizationImport.posetN_exact_five_linear_extensions": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "CausalFactorizationImport.posetN_all_five_extensions_swap_connected": [],
+          "CausalFactorizationImport.posetN_all_five_ordered_products_eq": [
+            "propext"
+          ],
+          "CausalFactorizationImport.posetN_pauli_commuting_vs_anticommuting_witness": [
+            "propext"
+          ],
+          "CausalFactorizationImport.coincident_diagonal_not_spacelike_and_counterterm_dim": [],
+          "CausalFactorizationImport.diagonal_counterterm_preserves_off_diagonal_factorization": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

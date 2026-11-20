@@ -1,0 +1,241 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "LOOP_QUANTUM_GRAVITY",
+  "result": "2 Lean module(s) cited by DAG nodes of stage LOOP_QUANTUM_GRAVITY; 2 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DiscreteSpinfoamAmplitudes",
+        "standalone_file": false,
+        "dag_nodes": [
+          "LQG-6J-EXACT-AND-PENTAGON-TARGET",
+          "LQG-TV-LEVEL2-PENTAGON-TARGET",
+          "TFQ-0198"
+        ],
+        "dag_node_statuses": {
+          "LQG-6J-EXACT-AND-PENTAGON-TARGET": "PROVED_LEAN",
+          "LQG-TV-LEVEL2-PENTAGON-TARGET": "PROVED_LEAN",
+          "TFQ-0198": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/DiscreteSpinfoamAmplitudes.lean",
+        "sha256": "b91f33b05cf90bd65fc8e51d6929ad5e1a5da57a6a6c908ad83bdf81e45db866",
+        "sha256_after_build": "b91f33b05cf90bd65fc8e51d6929ad5e1a5da57a6a6c908ad83bdf81e45db866",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "falsification_degenerate_carrier": [
+            "falsification_degenerate_carrier"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.tetrahedral_face_rotation_invariant": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.tetrahedral_face_rotation_invariant"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2_squared_is_3": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2_squared_is_3"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_invertible": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_invertible"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_6_truncation": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_6_truncation"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.even_loop_half_turn_amplitude": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.even_loop_half_turn_amplitude"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.injEq": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.injEq"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.vacuum_orientation_conjugation": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.vacuum_orientation_conjugation"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.sizeOf_spec": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.spinfoam_pentagon_coherence": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.spinfoam_pentagon_coherence"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_is_i": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_is_i"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_3": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_3"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.face_rotate_vacuum": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.face_rotate_vacuum"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.inj": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.inj"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_0": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_0"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.vacuum_is_admissible": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.vacuum_is_admissible"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_with_inadmissible_zero": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_with_inadmissible_zero"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_all_one_inadmissible": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_all_one_inadmissible"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.injEq": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.injEq"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_1": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_1"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_vacuum_amplitude": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_vacuum_amplitude"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_vacuum_is_one": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_vacuum_is_one"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.inj": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.inj"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.orient_reverse_vacuum": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.orient_reverse_vacuum"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_4": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_4"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.sizeOf_spec": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_inadmissible_vanishes": [
+            "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_inadmissible_vanishes"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "falsification_degenerate_carrier": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.tetrahedral_face_rotation_invariant": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2_squared_is_3": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_invertible": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_6_truncation": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.even_loop_half_turn_amplitude": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.vacuum_orientation_conjugation": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.sizeOf_spec": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.spinfoam_pentagon_coherence": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_is_i": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_3": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.face_rotate_vacuum": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.inj": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_0": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.vacuum_is_admissible": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_with_inadmissible_zero": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_all_one_inadmissible": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_1": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_vacuum_amplitude": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_vacuum_is_one": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.inj": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.orient_reverse_vacuum": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_4": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.sizeOf_spec": [],
+          "HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_inadmissible_vanishes": []
+        },
+        "output": "ℹ [2/3] Replayed TriangleNetworkComplexCarrier\ninfo: TriangleNetworkComplexCarrier.lean:401:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.i_unit_squared' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:402:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.zeta3_cubed' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:403:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.zeta12_minimal_poly' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:404:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.composite_generator_zeta12' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:405:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.declared_holonomy_generator_identities' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:406:0: 'HilbertWalk.TriangleNetworkComplexCarrier.SimplicialDiamondComplex.stokes_diamond_boundary_cancellation' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:407:0: 'HilbertWalk.TriangleNetworkComplexCarrier.SimplicialDiamondComplex.J_squared_is_neg_I' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:408:0: 'HilbertWalk.TriangleNetworkComplexCarrier.SimplicialDiamondComplex.tau_cubed_is_I' depends on axioms: [propext, Quot.sound]\ninfo: TriangleNetworkComplexCarrier.lean:409:0: 'HilbertWalk.TriangleNetworkComplexCarrier.EvaluationAndSorkin.sorkin_third_order_identically_zero' depends on axioms: [propext,\n Quot.sound]\n\n...[truncated 1671 chars]...\n819.H023.QuantumIntegers.q_int_2_squared_is_3' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:180:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_3' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:181:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_4' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:182:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_6_truncation' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:183:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_vacuum_amplitude' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:184:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_inadmissible_vanishes' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:185:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.vacuum_orientation_conjugation' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:186:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.tetrahedral_face_rotation_invariant' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:187:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_vacuum_is_one' does not depend on any axioms\ninfo: DiscreteSpinfoamAmplitudes.lean:188:0: 'HilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.spinfoam_pentagon_coherence' does not depend on any axioms\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "bertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.vacuum_orientation_conjugation\tHilbertWalk.DiscreteSpinfoamAmplitudes.OrientationAndSymmetry.vacuum_orientation_conjugation\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.inj\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.inj\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.injEq\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.injEq\t[propext]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.sizeOf_spec\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.PentagonAmplitudes.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.spinfoam_pentagon_coherence\tHilbertWalk.DiscreteSpinfoamAmplitudes.PentagonRecoupling.spinfoam_pentagon_coherence\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_invertible\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_invertible\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_is_i\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_diff_is_i\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_0\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_0\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_1\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_1\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2_squared_is_3\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_2_squared_is_3\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_3\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_3\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_4\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_4\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_6_truncation\tHilbertWalk.DiscreteSpinfoamAmplitudes.QuantumIntegers.q_int_6_truncation\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.inj\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.inj\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.injEq\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.injEq\t[propext]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.sizeOf_spec\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.TetSpins.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.even_loop_half_turn_amplitude\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.even_loop_half_turn_amplitude\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_all_one_inadmissible\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_all_one_inadmissible\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_inadmissible_vanishes\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_inadmissible_vanishes\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_vacuum_amplitude\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.tetrahedral_vacuum_amplitude\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.vacuum_is_admissible\tHilbertWalk.DiscreteSpinfoamAmplitudes.TetrahedralSpinFoam.vacuum_is_admissible\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_vacuum_is_one\tHilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_vacuum_is_one\t[]\nAX\tHilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_with_inadmissible_zero\tHilbertWalk.DiscreteSpinfoamAmplitudes.TopologicalGluing.gluing_with_inadmissible_zero\t[]\nAX\tfalsification_degenerate_carrier\tfalsification_degenerate_carrier\t[]\n",
+        "build_command": "cd lean4 && lake build DiscreteSpinfoamAmplitudes",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "ReggePachnerWdw",
+        "standalone_file": false,
+        "dag_nodes": [
+          "LQG-PR-ALLOWED-REGION-TARGET"
+        ],
+        "dag_node_statuses": {
+          "LQG-PR-ALLOWED-REGION-TARGET": "PROVED_LEAN"
+        },
+        "source": "lean4/ReggePachnerWdw.lean",
+        "sha256": "b641629a6da8c48d0a0f0018b087cd5fef52f9f8e5ad8f7a24e734134a5fb798",
+        "sha256_after_build": "b641629a6da8c48d0a0f0018b087cd5fef52f9f8e5ad8f7a24e734134a5fb798",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 6.76,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {},
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "ReggePachnerWdw.SimplicialVertex.mk.inj": [],
+          "ReggePachnerWdw.flat_vertex_wdw_closure": [],
+          "ReggePachnerWdw.SimplicialVertex.mk.injEq": [
+            "propext"
+          ],
+          "ReggePachnerWdw.SimplicialVertex.mk.sizeOf_spec": [],
+          "ReggePachnerWdw.curved_pachner_induces_positive_defect": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ReggePachnerWdw.wdw_defect_unscreenable": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [2/2] Built ReggePachnerWdw (842ms)\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\t*\tReggePachnerWdw.SimplicialVertex.mk.inj\t[]\nAX\t*\tReggePachnerWdw.flat_vertex_wdw_closure\t[]\nAX\t*\tReggePachnerWdw.SimplicialVertex.mk.injEq\t[propext]\nAX\t*\tReggePachnerWdw.SimplicialVertex.mk.sizeOf_spec\t[]\nAX\t*\tReggePachnerWdw.curved_pachner_induces_positive_defect\t[propext, Quot.sound]\nAX\t*\tReggePachnerWdw.wdw_defect_unscreenable\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build ReggePachnerWdw",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-23T01:19:22Z"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

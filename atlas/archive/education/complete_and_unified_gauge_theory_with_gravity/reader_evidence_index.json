@@ -1,0 +1,3050 @@
+{
+  "schema": "reader_evidence_index.v1",
+  "recorded_at": "2026-11-14T01:47:37.028734+00:00",
+  "status": "working_draft",
+  "complete": false,
+  "source_pdf_sha256": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+  "reader_path": "dissection.md",
+  "reader_sha256": "abec3c1d0d9bbbab54f79c12548c792fb5c9ae70339c1ffc4046c9904595b2eb",
+  "prior_inventory_sha256": "a133703d7f42dd152837333ad693315468b5609e4628f0cf301a10e4e198c589",
+  "findings": [
+    {
+      "id": "r01",
+      "title": "Characters, charge and bundle topology",
+      "claims": [
+        "fd_representative_charge",
+        "fd_trivial_any_charge",
+        "fd_nontrivial_group_nonproduct",
+        "sf_th36_twist"
+      ],
+      "declarations": [
+        "GaugeChargePhaseDescent.charge_descends_iff_integer",
+        "GaugeChargePhaseDescent.half_charge_changes_identity_test",
+        "GaugeFoundationChecks.circle_bundle_has_global_chart",
+        "GaugeFoundationChecks.circle_section_continuous"
+      ],
+      "reviews": [
+        "foundation_review.md",
+        "mass_spectrum_pending_review.md"
+      ],
+      "limit": "Circle descent and a concrete trivial topological bundle are checked. A physical charge model, principal connection and field-theory interpretation are separate.",
+      "claim_bindings": [
+        {
+          "id": "fd_representative_charge",
+          "ledger": "foundation_claims.json",
+          "ledger_sha256": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+          "source_ranges": [
+            [
+              22,
+              26,
+              29
+            ]
+          ],
+          "statement": "The admissible-charge predicate uses arbitrary real q and holonomy phases specified only modulo 2π.",
+          "verdict": "not_well_defined_as_printed"
+        },
+        {
+          "id": "fd_trivial_any_charge",
+          "ledger": "foundation_claims.json",
+          "ledger_sha256": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+          "source_ranges": [
+            [
+              22,
+              35,
+              37
+            ]
+          ],
+          "statement": "On any trivial bundle, no global constraint is said to restrict q to integers.",
+          "verdict": "physical_inference_not_established"
+        },
+        {
+          "id": "fd_nontrivial_group_nonproduct",
+          "ledger": "foundation_claims.json",
+          "ledger_sha256": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+          "source_ranges": [
+            [
+              15,
+              26,
+              28
+            ]
+          ],
+          "statement": "A nontrivial structure group is claimed to imply a nonproduct bundle.",
+          "verdict": "refuted_implication"
+        },
+        {
+          "id": "sf_th36_twist",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              90,
+              23,
+              25
+            ]
+          ],
+          "statement": "Chern class one forces the integer labels through single-valuedness.",
+          "verdict": "necessity_of_twist_is_false"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "phase_descent_lean_receipt.json",
+          "source": "lean4/GaugeChargePhaseDescent.lean",
+          "declarations": 4,
+          "source_sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+          "receipt_sha256": "3ff4e396d5e3863b70f30e333b2bd841e48414f0fb23b024a6b3b13cd384d685",
+          "declaration": "GaugeChargePhaseDescent.charge_descends_iff_integer"
+        },
+        {
+          "receipt": "phase_descent_lean_receipt.json",
+          "source": "lean4/GaugeChargePhaseDescent.lean",
+          "declarations": 4,
+          "source_sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+          "receipt_sha256": "3ff4e396d5e3863b70f30e333b2bd841e48414f0fb23b024a6b3b13cd384d685",
+          "declaration": "GaugeChargePhaseDescent.half_charge_changes_identity_test"
+        },
+        {
+          "source": "lean4/GaugeFoundationChecks.lean",
+          "source_sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+          "receipt": "foundation_lean_receipt.json",
+          "receipt_sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe",
+          "declarations": 20,
+          "declaration": "GaugeFoundationChecks.circle_bundle_has_global_chart"
+        },
+        {
+          "source": "lean4/GaugeFoundationChecks.lean",
+          "source_sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+          "receipt": "foundation_lean_receipt.json",
+          "receipt_sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe",
+          "declarations": 20,
+          "declaration": "GaugeFoundationChecks.circle_section_continuous"
+        }
+      ],
+      "review_bindings": {
+        "foundation_review.md": "04464744d7f9d3590e2bc2bd4ea3fe3f3a7d7edc5aa4d5753fc11adaee3cf359",
+        "mass_spectrum_pending_review.md": "b1d89eaf0efb5f4e4d471cafab2390f143c66116e8333a4b70b1aab7c5caf400"
+      }
+    },
+    {
+      "id": "r02",
+      "title": "Classification and physical completeness",
+      "claims": [
+        "fd_admissible_classification",
+        "fd_classification_is_geometry",
+        "fb_map_classifying",
+        "fb_kernel4_summary"
+      ],
+      "declarations": [
+        "TUFT.classifying_unique",
+        "TUFT.U1_forcing",
+        "GaugeFormalBayesChecks.formal_completeness_has_trivial_model",
+        "GaugeFormalBayesChecks.forgetting_a_field_label_is_not_injective"
+      ],
+      "reviews": [
+        "foundation_review.md",
+        "formal_bayes_pending_review.md"
+      ],
+      "limit": "The author's conditional classifier is retained. These structures do not implement physical fields or prove the classification hypotheses for the proposed theory.",
+      "claim_bindings": [
+        {
+          "id": "fd_admissible_classification",
+          "ledger": "foundation_claims.json",
+          "ledger_sha256": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+          "source_ranges": [
+            [
+              23,
+              21,
+              22
+            ]
+          ],
+          "statement": "Principal U(1) bundles on admissible X are classified by [X,BU(1)].",
+          "verdict": "valid_conditional_classification"
+        },
+        {
+          "id": "fd_classification_is_geometry",
+          "ledger": "foundation_claims.json",
+          "ledger_sha256": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37",
+          "source_ranges": [
+            [
+              24,
+              14,
+              17
+            ]
+          ],
+          "statement": "The classification result is identified with a forced concrete Hopf geometry.",
+          "verdict": "geometry_or_physics_extra_data"
+        },
+        {
+          "id": "fb_map_classifying",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              226,
+              37,
+              37
+            ]
+          ],
+          "statement": "classifying_unique formalizes Theorem 7, Steps 1–3.",
+          "verdict": "conditional_representability_kernel_checked"
+        },
+        {
+          "id": "fb_kernel4_summary",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              227,
+              14,
+              16
+            ]
+          ],
+          "statement": "Completeness itself is a theorem realizing every physical field in the bundle.",
+          "verdict": "physical_interpretation_overstated"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.classifying_unique"
+        },
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.U1_forcing"
+        },
+        {
+          "source": "lean4/GaugeFormalBayesChecks.lean",
+          "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+          "receipt": "formal_bayes_lean_receipt.json",
+          "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+          "declarations": 22,
+          "declaration": "GaugeFormalBayesChecks.formal_completeness_has_trivial_model"
+        },
+        {
+          "source": "lean4/GaugeFormalBayesChecks.lean",
+          "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+          "receipt": "formal_bayes_lean_receipt.json",
+          "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+          "declarations": 22,
+          "declaration": "GaugeFormalBayesChecks.forgetting_a_field_label_is_not_injective"
+        }
+      ],
+      "review_bindings": {
+        "foundation_review.md": "04464744d7f9d3590e2bc2bd4ea3fe3f3a7d7edc5aa4d5753fc11adaee3cf359",
+        "formal_bayes_pending_review.md": "7a96725f3b60d2d073b3e9df3f4e03cd4e165fce1a3713a10ba72b6ae04f6e0a"
+      }
+    },
+    {
+      "id": "r03",
+      "title": "Concrete group actions and retained connection data",
+      "claims": [
+        "weak_action_unique",
+        "determinant_phase_exclusion",
+        "unitary_universal_connection",
+        "gg_th21_reduction_claim"
+      ],
+      "declarations": [
+        "GaugeGroupGravityChecks.scalar_phase_determinant",
+        "GaugeGroupGravityChecks.scalar_i_not_in_standard_su2"
+      ],
+      "reviews": [
+        "group_gravity_spectral_review.md"
+      ],
+      "limit": "The matrix check concerns the specified scalar action and standard SU(2) embedding. It does not exclude a differently specified action. The stronger Grassmannian/universal-connection interpretation is preserved in the written review.",
+      "claim_bindings": [
+        {
+          "id": "weak_action_unique",
+          "ledger": "group_gravity_spectral_claims.json",
+          "ledger_sha256": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617",
+          "source_ranges": [
+            [
+              31,
+              9,
+              11
+            ]
+          ],
+          "statement": "SU(2) is the unique compact transitive group on S3 containing the Hopf circle and introducing no independent bundle factor.",
+          "verdict": "proof_gap"
+        },
+        {
+          "id": "determinant_phase_exclusion",
+          "ledger": "group_gravity_spectral_claims.json",
+          "ledger_sha256": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617",
+          "source_ranges": [
+            [
+              32,
+              6,
+              7
+            ]
+          ],
+          "statement": "The determinant U(1) is the Hopf fiber, and indecomposability excludes it as an independent factor, forcing G⊆SU(3).",
+          "verdict": "unjustified_factor_exclusion"
+        },
+        {
+          "id": "unitary_universal_connection",
+          "ledger": "group_gravity_spectral_claims.json",
+          "ledger_sha256": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617",
+          "source_ranges": [
+            [
+              42,
+              7,
+              10
+            ]
+          ],
+          "statement": "The induced unitary bundle and connection are pullbacks of a sufficiently large Stiefel universal connection.",
+          "verdict": "primary_import_verified_in_scope"
+        },
+        {
+          "id": "gg_th21_reduction_claim",
+          "ledger": "group_gravity_spectral_claims.json",
+          "ledger_sha256": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617",
+          "source_ranges": [
+            [
+              41,
+              26,
+              26
+            ]
+          ],
+          "statement": "The non-Abelian connection is retained as a G-reduction in that Hopf realization.",
+          "verdict": "strong_and_weak_realizations_distinguished"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "source": "lean4/GaugeGroupGravityChecks.lean",
+          "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+          "receipt": "group_gravity_lean_receipt.json",
+          "receipt_sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145",
+          "declarations": 8,
+          "declaration": "GaugeGroupGravityChecks.scalar_phase_determinant"
+        },
+        {
+          "source": "lean4/GaugeGroupGravityChecks.lean",
+          "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+          "receipt": "group_gravity_lean_receipt.json",
+          "receipt_sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145",
+          "declarations": 8,
+          "declaration": "GaugeGroupGravityChecks.scalar_i_not_in_standard_su2"
+        }
+      ],
+      "review_bindings": {
+        "group_gravity_spectral_review.md": "88ab3ea78c2cf9f6ed2f3381b6adbd5e5bcb957b80c3062f6e12e1c06e6407a7"
+      }
+    },
+    {
+      "id": "r04",
+      "title": "Action typing and uniqueness",
+      "claims": [
+        "action_torsion_unique",
+        "af_action22_degree",
+        "af_action22_pairing",
+        "action_kinetic_normalizations"
+      ],
+      "declarations": [
+        "GaugeTorsionQuadraticObstruction.alternative_positive",
+        "GaugeTorsionQuadraticObstruction.alternative_frame_invariant",
+        "GaugeTorsionQuadraticObstruction.alternative_not_proportional",
+        "GaugeActionFoundationChecks.abelian_killing_zero",
+        "GaugeActionFoundationChecks.central_pairing_not_killing_multiple"
+      ],
+      "reviews": [
+        "action_section_pending_review.md",
+        "action_operator_review.md"
+      ],
+      "limit": "Actual matrix/Lie-algebra checks establish bounded obstructions. Smooth torsion realization, admissibility under all intended hypotheses and the integrated action remain written or open.",
+      "claim_bindings": [
+        {
+          "id": "action_torsion_unique",
+          "ledger": "action_operator_claims.json",
+          "ledger_sha256": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+          "source_ranges": [
+            [
+              67,
+              5,
+              13
+            ],
+            [
+              67,
+              41,
+              48
+            ]
+          ],
+          "statement": "The torsion norm is the unique positive SO(4)-invariant quadratic action of the permitted order.",
+          "verdict": "counterexample_under_standard_tensor_domain"
+        },
+        {
+          "id": "af_action22_degree",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              62,
+              45,
+              45
+            ]
+          ],
+          "statement": "The torsion norm has an additional contact one-form prefactor.",
+          "verdict": "wrong_form_degree"
+        },
+        {
+          "id": "af_action22_pairing",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              62,
+              45,
+              45
+            ]
+          ],
+          "statement": "The curvature Hodge norm is the quadratic gauge term.",
+          "verdict": "central_and_relative_scales_missing"
+        },
+        {
+          "id": "action_kinetic_normalizations",
+          "ledger": "action_operator_claims.json",
+          "ledger_sha256": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+          "source_ranges": [
+            [
+              71,
+              5,
+              10
+            ]
+          ],
+          "statement": "Killing forms fix all relative kinetic normalizations and couplings.",
+          "verdict": "normalization_not_forced"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "torsion_quadratic_lean_receipt.json",
+          "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+          "declarations": 8,
+          "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+          "receipt_sha256": "46dfed2d2fecb3cf0a51c6fe76886841ebc9a1ddc2d999bba473b897ed3a78d7",
+          "declaration": "GaugeTorsionQuadraticObstruction.alternative_positive"
+        },
+        {
+          "receipt": "torsion_quadratic_lean_receipt.json",
+          "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+          "declarations": 8,
+          "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+          "receipt_sha256": "46dfed2d2fecb3cf0a51c6fe76886841ebc9a1ddc2d999bba473b897ed3a78d7",
+          "declaration": "GaugeTorsionQuadraticObstruction.alternative_frame_invariant"
+        },
+        {
+          "receipt": "torsion_quadratic_lean_receipt.json",
+          "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+          "declarations": 8,
+          "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+          "receipt_sha256": "46dfed2d2fecb3cf0a51c6fe76886841ebc9a1ddc2d999bba473b897ed3a78d7",
+          "declaration": "GaugeTorsionQuadraticObstruction.alternative_not_proportional"
+        },
+        {
+          "source": "lean4/GaugeActionFoundationChecks.lean",
+          "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+          "receipt": "action_foundation_lean_receipt.json",
+          "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+          "declarations": 12,
+          "declaration": "GaugeActionFoundationChecks.abelian_killing_zero"
+        },
+        {
+          "source": "lean4/GaugeActionFoundationChecks.lean",
+          "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+          "receipt": "action_foundation_lean_receipt.json",
+          "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+          "declarations": 12,
+          "declaration": "GaugeActionFoundationChecks.central_pairing_not_killing_multiple"
+        }
+      ],
+      "review_bindings": {
+        "action_section_pending_review.md": "2cb11e42308580238cd12496e2879ed8dc15d4b1b162284eda48430b90743d85",
+        "action_operator_review.md": "dd50ef900aa5529ed50a3c7e0c2528bf20c73b7a64993ca84f7078410319cbb2"
+      }
+    },
+    {
+      "id": "r05",
+      "title": "The Hessian and the variational equation",
+      "claims": [
+        "action_norm_hessian",
+        "neutrino_norm_hessian",
+        "sf_th40_el"
+      ],
+      "declarations": [
+        "GaugeNeutrinoModeObstructions.norm_squared_hessian",
+        "GaugeNeutrinoModeObstructions.norm_squared_hessian_apply"
+      ],
+      "reviews": [
+        "action_operator_review.md",
+        "neutrino_massless_pending_review.md",
+        "mass_spectrum_pending_review.md"
+      ],
+      "limit": "The norm result uses actual Frechet derivatives. The field-space Hessian, boundary terms and norm-constrained spectral equation need the specified geometric specialization.",
+      "claim_bindings": [
+        {
+          "id": "action_norm_hessian",
+          "ledger": "action_operator_claims.json",
+          "ledger_sha256": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f",
+          "source_ranges": [
+            [
+              68,
+              41,
+              45
+            ],
+            [
+              69,
+              18,
+              19
+            ]
+          ],
+          "statement": "Under A=star T the Hessian of the torsion norm is star d.",
+          "verdict": "wrong_hessian"
+        },
+        {
+          "id": "neutrino_norm_hessian",
+          "ledger": "neutrino_massless_claims.json",
+          "ledger_sha256": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618",
+          "source_ranges": [
+            [
+              136,
+              16,
+              20
+            ]
+          ],
+          "statement": "The Hessian of gamma9 times the squared L2 norm of T is Delta2.",
+          "verdict": "false_for_stated_variable"
+        },
+        {
+          "id": "sf_th40_el",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              94,
+              15,
+              16
+            ]
+          ],
+          "statement": "The unconstrained quadratic Euler–Lagrange equation is BA=lambda A.",
+          "verdict": "unconstrained_euler_lagrange_equation_wrong"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "neutrino_mode_lean_receipt.json",
+          "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+          "declarations": 16,
+          "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+          "receipt_sha256": "d5feaf5ff1540e8263ea40618f1d195e73f4f475189a5e57d071676cf338be94",
+          "declaration": "GaugeNeutrinoModeObstructions.norm_squared_hessian"
+        },
+        {
+          "receipt": "neutrino_mode_lean_receipt.json",
+          "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+          "declarations": 16,
+          "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+          "receipt_sha256": "d5feaf5ff1540e8263ea40618f1d195e73f4f475189a5e57d071676cf338be94",
+          "declaration": "GaugeNeutrinoModeObstructions.norm_squared_hessian_apply"
+        }
+      ],
+      "review_bindings": {
+        "action_operator_review.md": "dd50ef900aa5529ed50a3c7e0c2528bf20c73b7a64993ca84f7078410319cbb2",
+        "neutrino_massless_pending_review.md": "875e11f3ed5dadb8519f33e5513061ff85832511c6441b6e0018cc603fc4bc1a",
+        "mass_spectrum_pending_review.md": "b1d89eaf0efb5f4e4d471cafab2390f143c66116e8333a4b70b1aab7c5caf400"
+      }
+    },
+    {
+      "id": "r06",
+      "title": "Riemannian reduction and physical spacetime",
+      "claims": [
+        "gg_lorentz_projection",
+        "reduction_laplace_split",
+        "reduction_mass_definition",
+        "sf_r28_submersion"
+      ],
+      "declarations": [
+        "GaugeSpectralReductionObstructions.no_surjective_nonnegative_pullback",
+        "GaugeSpectralReductionObstructions.lorentz_negative_direction"
+      ],
+      "reviews": [
+        "reduction_knot_pending_review.md",
+        "gravity_measurement_pending_review.md",
+        "mass_spectrum_pending_review.md"
+      ],
+      "limit": "Pointwise signature obstructions do not formalize a manifold reduction or rule out a separately defined analytic continuation.",
+      "claim_bindings": [
+        {
+          "id": "gg_lorentz_projection",
+          "ledger": "group_gravity_spectral_claims.json",
+          "ledger_sha256": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617",
+          "source_ranges": [
+            [
+              34,
+              38,
+              39
+            ]
+          ],
+          "statement": "Classical spacetime is thereby derived as a Lorentzian projection of the Hopf total geometry.",
+          "verdict": "analytic_continuation_bridge_open"
+        },
+        {
+          "id": "reduction_laplace_split",
+          "ledger": "reduction_knot_claims.json",
+          "ledger_sha256": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+          "source_ranges": [
+            [
+              96,
+              31,
+              35
+            ]
+          ],
+          "statement": "Fiber Fourier decomposition gives a plain base Laplacian plus k squared.",
+          "verdict": "missing_connection_terms"
+        },
+        {
+          "id": "reduction_mass_definition",
+          "ledger": "reduction_knot_claims.json",
+          "ledger_sha256": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+          "source_ranges": [
+            [
+              96,
+              36,
+              40
+            ]
+          ],
+          "statement": "Calling a Klein-Gordon coefficient mass removes every physical import.",
+          "verdict": "definition_not_derivation"
+        },
+        {
+          "id": "sf_r28_submersion",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              90,
+              41,
+              43
+            ]
+          ],
+          "statement": "The mass identification requires only a Riemannian submersion, irrespective of whether the fiber is spatial or gauge-internal.",
+          "verdict": "lorentzian_reduction_not_supplied"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "spectral_reduction_lean_receipt.json",
+          "source": "lean4/GaugeSpectralReductionObstructions.lean",
+          "declarations": 8,
+          "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+          "receipt_sha256": "d869017f7dcf02ac4921e6cb4194b2f7fe668a0cc16d791f50cee3b03f1db96a",
+          "declaration": "GaugeSpectralReductionObstructions.no_surjective_nonnegative_pullback"
+        },
+        {
+          "receipt": "spectral_reduction_lean_receipt.json",
+          "source": "lean4/GaugeSpectralReductionObstructions.lean",
+          "declarations": 8,
+          "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+          "receipt_sha256": "d869017f7dcf02ac4921e6cb4194b2f7fe668a0cc16d791f50cee3b03f1db96a",
+          "declaration": "GaugeSpectralReductionObstructions.lorentz_negative_direction"
+        }
+      ],
+      "review_bindings": {
+        "reduction_knot_pending_review.md": "272ba708d672ed32978b3ac2c6bdd0b0b51be526a5443c9a288374a734921c39",
+        "gravity_measurement_pending_review.md": "86fa0f6e167c0e1be1f81144625cadd8507042db18702ff81a67658428cf9913",
+        "mass_spectrum_pending_review.md": "b1d89eaf0efb5f4e4d471cafab2390f143c66116e8333a4b70b1aab7c5caf400"
+      }
+    },
+    {
+      "id": "r07",
+      "title": "Curl, Dirac and spin representations",
+      "claims": [
+        "sf_th38_curl",
+        "sf_th38_same",
+        "sf_th38_shift",
+        "sf_th39_claim"
+      ],
+      "declarations": [
+        "GaugeSpectralFoundationChecks.supplied_multiplicities_differ",
+        "GaugeSpectralFoundationChecks.no_common_signed_shift",
+        "GaugeSpectralFoundationChecks.kernel_element_intertwiner_zero",
+        "GaugeSpectralFoundationChecks.double_central_matrix_action"
+      ],
+      "reviews": [
+        "mass_spectrum_pending_review.md"
+      ],
+      "limit": "Sphere spectra and geometric kernel actions are imported/written. Lean checks arithmetic and an actual-representation theorem with explicit action hypotheses; it does not build the spinor bundle.",
+      "claim_bindings": [
+        {
+          "id": "sf_th38_curl",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              91,
+              32,
+              32
+            ]
+          ],
+          "statement": "The curl eigenvalues are plus or minus (k+1) for nonnegative integer k.",
+          "verdict": "printed_spectrum_incorrect"
+        },
+        {
+          "id": "sf_th38_same",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              91,
+              34,
+              34
+            ]
+          ],
+          "statement": "The two operators act on the same SU(2)-left-times-right eigenspaces.",
+          "verdict": "eigenspace_identification_false_as_stated"
+        },
+        {
+          "id": "sf_th38_shift",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              91,
+              35,
+              36
+            ]
+          ],
+          "statement": "Every Dirac eigenvalue equals the corresponding curl eigenvalue plus one-half.",
+          "verdict": "common_signed_shift_false"
+        },
+        {
+          "id": "sf_th39_claim",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              93,
+              6,
+              8
+            ]
+          ],
+          "statement": "The Beltrami spectrum intrinsically contains half-integer spin without an external spinor bundle.",
+          "verdict": "spinor_and_statistics_bridge_missing"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "source": "lean4/GaugeSpectralFoundationChecks.lean",
+          "source_sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+          "receipt": "spectral_foundation_lean_receipt.json",
+          "receipt_sha256": "0a0db9c56a65ea83c1f26c922f2f3f0295b1717d102a79b2f1fb657ed2751450",
+          "declarations": 10,
+          "declaration": "GaugeSpectralFoundationChecks.supplied_multiplicities_differ"
+        },
+        {
+          "source": "lean4/GaugeSpectralFoundationChecks.lean",
+          "source_sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+          "receipt": "spectral_foundation_lean_receipt.json",
+          "receipt_sha256": "0a0db9c56a65ea83c1f26c922f2f3f0295b1717d102a79b2f1fb657ed2751450",
+          "declarations": 10,
+          "declaration": "GaugeSpectralFoundationChecks.no_common_signed_shift"
+        },
+        {
+          "source": "lean4/GaugeSpectralFoundationChecks.lean",
+          "source_sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+          "receipt": "spectral_foundation_lean_receipt.json",
+          "receipt_sha256": "0a0db9c56a65ea83c1f26c922f2f3f0295b1717d102a79b2f1fb657ed2751450",
+          "declarations": 10,
+          "declaration": "GaugeSpectralFoundationChecks.kernel_element_intertwiner_zero"
+        },
+        {
+          "source": "lean4/GaugeSpectralFoundationChecks.lean",
+          "source_sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+          "receipt": "spectral_foundation_lean_receipt.json",
+          "receipt_sha256": "0a0db9c56a65ea83c1f26c922f2f3f0295b1717d102a79b2f1fb657ed2751450",
+          "declarations": 10,
+          "declaration": "GaugeSpectralFoundationChecks.double_central_matrix_action"
+        }
+      ],
+      "review_bindings": {
+        "mass_spectrum_pending_review.md": "b1d89eaf0efb5f4e4d471cafab2390f143c66116e8333a4b70b1aab7c5caf400"
+      }
+    },
+    {
+      "id": "r08",
+      "title": "Winding, quotient and cutoff projectors",
+      "claims": [
+        "sf_fig_lens",
+        "sf_th36_fourier",
+        "sf_coeff_multiplicity",
+        "reduction_lens_sector"
+      ],
+      "declarations": [
+        "GaugeTorusSpectralChecks.cyclic_invariance_does_not_select_weight"
+      ],
+      "reviews": [
+        "mass_spectrum_pending_review.md",
+        "reduction_knot_pending_review.md",
+        "torus_determinant_pending_review.md"
+      ],
+      "limit": "The character witness separates cyclic invariance from fixed weight. The full restricted differential-operator spectrum remains unconstructed.",
+      "claim_bindings": [
+        {
+          "id": "sf_fig_lens",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              94,
+              27,
+              28
+            ]
+          ],
+          "statement": "Fixed chi_n equivariance is identified with weights zero modulo n and the lens-space spectrum.",
+          "verdict": "fixed_weight_not_cyclic_invariants"
+        },
+        {
+          "id": "sf_th36_fourier",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              90,
+              21,
+              25
+            ]
+          ],
+          "statement": "Every L2 field has a unique decomposition into integer circle-weight components.",
+          "verdict": "valid_conditional_circle_decomposition"
+        },
+        {
+          "id": "sf_coeff_multiplicity",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              95,
+              27,
+              27
+            ]
+          ],
+          "statement": "The coefficient n+1 is the SU(2) representation dimension at a winding.",
+          "verdict": "weight_does_not_fix_irreducible_dimension"
+        },
+        {
+          "id": "reduction_lens_sector",
+          "ledger": "reduction_knot_claims.json",
+          "ledger_sha256": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+          "source_ranges": [
+            [
+              97,
+              18,
+              20
+            ]
+          ],
+          "statement": "The lens quotient by Z_n is the same as a single fiber-winding sector.",
+          "verdict": "different_restrictions"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "torus_spectral_lean_receipt.json",
+          "source": "lean4/GaugeTorusSpectralChecks.lean",
+          "declarations": 21,
+          "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+          "receipt_sha256": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0",
+          "declaration": "GaugeTorusSpectralChecks.cyclic_invariance_does_not_select_weight"
+        }
+      ],
+      "review_bindings": {
+        "mass_spectrum_pending_review.md": "b1d89eaf0efb5f4e4d471cafab2390f143c66116e8333a4b70b1aab7c5caf400",
+        "reduction_knot_pending_review.md": "272ba708d672ed32978b3ac2c6bdd0b0b51be526a5443c9a288374a734921c39",
+        "torus_determinant_pending_review.md": "722bce64055c02c9b7774f0ab7fab33f420e447180b6f0b5b74e52665ccab317"
+      }
+    },
+    {
+      "id": "r09",
+      "title": "Determinants, Gaussian normalization and masses",
+      "claims": [
+        "sf_th41_allmass",
+        "sf_th41_covariance",
+        "reduction_exponent_sign",
+        "sf_fig_suppression"
+      ],
+      "declarations": [
+        "GaugeSpectralDeterminantObstruction.equal_determinants",
+        "GaugeSpectralDeterminantObstruction.unequal_traces",
+        "GaugeSpectralDeterminantObstruction.shifted_determinants",
+        "GaugeSpectralReductionObstructions.inverse_sqrt_determinant_exponent",
+        "GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_variance",
+        "GaugeTorusSpectralChecks.cutoffCurlZeta_series",
+        "GaugeTorusSpectralChecks.cutoff_determinant_ratio_two",
+        "GaugeTorusSpectralChecks.cutoff_determinant_ratio_three"
+      ],
+      "reviews": [
+        "mass_spectrum_pending_review.md",
+        "torus_determinant_pending_review.md",
+        "mass_formula_pending_review.md"
+      ],
+      "limit": "The finite matrices and actual one-dimensional Gaussian are not a field-theory integral. The cutoff calculation has separate actual-zeta evidence in torus_spectral_lean_receipt.json; the source's physical projector and determinant-to-mass map remain open.",
+      "claim_bindings": [
+        {
+          "id": "sf_th41_allmass",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              95,
+              12,
+              13
+            ]
+          ],
+          "statement": "That single determinant encodes the complete sector mass spectrum.",
+          "verdict": "single_determinant_does_not_reconstruct_spectrum"
+        },
+        {
+          "id": "sf_th41_covariance",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              94,
+              62,
+              63
+            ]
+          ],
+          "statement": "The sector two-point function equals the unparameterized inverse kernel B_n^-1.",
+          "verdict": "measure_and_normalization_missing"
+        },
+        {
+          "id": "reduction_exponent_sign",
+          "ledger": "reduction_knot_claims.json",
+          "ledger_sha256": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254",
+          "source_ranges": [
+            [
+              97,
+              21,
+              26
+            ]
+          ],
+          "statement": "The inverse-square-root partition determinant gives the printed negative quadratic mass suppression.",
+          "verdict": "algebraic_sign_and_factor_error"
+        },
+        {
+          "id": "sf_fig_suppression",
+          "ledger": "spectral_foundation_claims.json",
+          "ledger_sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1",
+          "source_ranges": [
+            [
+              94,
+              39,
+              39
+            ]
+          ],
+          "statement": "The negative zeta(3)n-squared exponential is a lens-determinant Casimir suppression.",
+          "verdict": "determinant_exponent_inconsistent"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "spectral_determinant_lean_receipt.json",
+          "source": "lean4/GaugeSpectralDeterminantObstruction.lean",
+          "declarations": 5,
+          "source_sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+          "receipt_sha256": "7aebc8d47f51ce99305e3cc5057d5b52eed740c94cd349da0be32c8f5b3c5dad",
+          "declaration": "GaugeSpectralDeterminantObstruction.equal_determinants"
+        },
+        {
+          "receipt": "spectral_determinant_lean_receipt.json",
+          "source": "lean4/GaugeSpectralDeterminantObstruction.lean",
+          "declarations": 5,
+          "source_sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+          "receipt_sha256": "7aebc8d47f51ce99305e3cc5057d5b52eed740c94cd349da0be32c8f5b3c5dad",
+          "declaration": "GaugeSpectralDeterminantObstruction.unequal_traces"
+        },
+        {
+          "receipt": "spectral_determinant_lean_receipt.json",
+          "source": "lean4/GaugeSpectralDeterminantObstruction.lean",
+          "declarations": 5,
+          "source_sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+          "receipt_sha256": "7aebc8d47f51ce99305e3cc5057d5b52eed740c94cd349da0be32c8f5b3c5dad",
+          "declaration": "GaugeSpectralDeterminantObstruction.shifted_determinants"
+        },
+        {
+          "receipt": "spectral_reduction_lean_receipt.json",
+          "source": "lean4/GaugeSpectralReductionObstructions.lean",
+          "declarations": 8,
+          "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+          "receipt_sha256": "d869017f7dcf02ac4921e6cb4194b2f7fe668a0cc16d791f50cee3b03f1db96a",
+          "declaration": "GaugeSpectralReductionObstructions.inverse_sqrt_determinant_exponent"
+        },
+        {
+          "source": "lean4/GaugeSpectralFoundationChecks.lean",
+          "source_sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+          "receipt": "spectral_foundation_lean_receipt.json",
+          "receipt_sha256": "0a0db9c56a65ea83c1f26c922f2f3f0295b1717d102a79b2f1fb657ed2751450",
+          "declarations": 10,
+          "declaration": "GaugeSpectralFoundationChecks.unhalved_quadratic_gaussian_variance"
+        },
+        {
+          "receipt": "torus_spectral_lean_receipt.json",
+          "source": "lean4/GaugeTorusSpectralChecks.lean",
+          "declarations": 21,
+          "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+          "receipt_sha256": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0",
+          "declaration": "GaugeTorusSpectralChecks.cutoffCurlZeta_series"
+        },
+        {
+          "receipt": "torus_spectral_lean_receipt.json",
+          "source": "lean4/GaugeTorusSpectralChecks.lean",
+          "declarations": 21,
+          "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+          "receipt_sha256": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0",
+          "declaration": "GaugeTorusSpectralChecks.cutoff_determinant_ratio_two"
+        },
+        {
+          "receipt": "torus_spectral_lean_receipt.json",
+          "source": "lean4/GaugeTorusSpectralChecks.lean",
+          "declarations": 21,
+          "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+          "receipt_sha256": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0",
+          "declaration": "GaugeTorusSpectralChecks.cutoff_determinant_ratio_three"
+        }
+      ],
+      "review_bindings": {
+        "mass_spectrum_pending_review.md": "b1d89eaf0efb5f4e4d471cafab2390f143c66116e8333a4b70b1aab7c5caf400",
+        "torus_determinant_pending_review.md": "722bce64055c02c9b7774f0ab7fab33f420e447180b6f0b5b74e52665ccab317",
+        "mass_formula_pending_review.md": "31eb1f68ae5f3b57609d86120309999b2753485bb3260d85807cc827661a0f76"
+      }
+    },
+    {
+      "id": "r10",
+      "title": "Five-sphere action and coefficient",
+      "claims": [
+        "quark_even_action",
+        "quark_action_repeated",
+        "quark_coefficient_product",
+        "quark_coefficient_cancellation"
+      ],
+      "declarations": [
+        "GaugeFiveSphereObstructions.two_three_wedge_commute",
+        "GaugeFiveSphereObstructions.even_square_leibniz",
+        "GaugeFiveSphereObstructions.even_action_zero_of_leibniz_stokes",
+        "GaugeFiveSphereObstructions.five_helicity_assembly_ne"
+      ],
+      "reviews": [
+        "quark_mass_pending_review.md"
+      ],
+      "limit": "Exterior algebra and a conditional Leibniz/Stokes consequence are checked; the manifold integration theorem is a written import. The coefficient conflict is checked using the supplied analytic expression.",
+      "claim_bindings": [
+        {
+          "id": "quark_even_action",
+          "ledger": "quark_mass_claims.json",
+          "ledger_sha256": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+          "source_ranges": [
+            [
+              126,
+              36,
+              41
+            ]
+          ],
+          "statement": "The natural S5 quadratic action is (1/(2g5)) integral C wedge dC for global real two-forms.",
+          "verdict": "zero_action"
+        },
+        {
+          "id": "quark_action_repeated",
+          "ledger": "quark_mass_claims.json",
+          "ledger_sha256": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+          "source_ranges": [
+            [
+              132,
+              43,
+              48
+            ]
+          ],
+          "statement": "The S5 fluctuations are governed by the repeated C wedge dC action with Hessian star d.",
+          "verdict": "zero_action_repeated"
+        },
+        {
+          "id": "quark_coefficient_product",
+          "ledger": "quark_mass_claims.json",
+          "ledger_sha256": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+          "source_ranges": [
+            [
+              133,
+              20,
+              30
+            ]
+          ],
+          "statement": "a5 is kappa5 times gamma5 times six.",
+          "verdict": "conditional_product"
+        },
+        {
+          "id": "quark_coefficient_cancellation",
+          "ledger": "quark_mass_claims.json",
+          "ledger_sha256": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053",
+          "source_ranges": [
+            [
+              133,
+              31,
+              40
+            ]
+          ],
+          "statement": "Cancelling 8 pi cubed changes the product to the printed coefficient near 3.564112.",
+          "verdict": "false_cancellation"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "five_sphere_lean_receipt.json",
+          "source": "lean4/GaugeFiveSphereObstructions.lean",
+          "declarations": 20,
+          "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+          "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a",
+          "declaration": "GaugeFiveSphereObstructions.two_three_wedge_commute"
+        },
+        {
+          "receipt": "five_sphere_lean_receipt.json",
+          "source": "lean4/GaugeFiveSphereObstructions.lean",
+          "declarations": 20,
+          "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+          "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a",
+          "declaration": "GaugeFiveSphereObstructions.even_square_leibniz"
+        },
+        {
+          "receipt": "five_sphere_lean_receipt.json",
+          "source": "lean4/GaugeFiveSphereObstructions.lean",
+          "declarations": 20,
+          "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+          "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a",
+          "declaration": "GaugeFiveSphereObstructions.even_action_zero_of_leibniz_stokes"
+        },
+        {
+          "receipt": "five_sphere_lean_receipt.json",
+          "source": "lean4/GaugeFiveSphereObstructions.lean",
+          "declarations": 20,
+          "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+          "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a",
+          "declaration": "GaugeFiveSphereObstructions.five_helicity_assembly_ne"
+        }
+      ],
+      "review_bindings": {
+        "quark_mass_pending_review.md": "b95209a0ce0c6c6d5d0cf9d8339508596f0e76d79efe09b09b06ae700d9a5e61"
+      }
+    },
+    {
+      "id": "r11",
+      "title": "The common-phase CP obstruction",
+      "claims": [
+        "flavor_shared_leading_phases",
+        "flavor_torsion_relative_phase",
+        "flavor_summary_cp"
+      ],
+      "declarations": [
+        "GaugeFlavorPhaseObstructions.shared_phase_removal",
+        "GaugeFlavorPhaseObstructions.shared_phase_mixing_quartet_zero",
+        "GaugeFlavorPhaseObstructions.shared_phase_pair_has_real_mixing"
+      ],
+      "reviews": [
+        "flavor_constants_pending_review.md"
+      ],
+      "limit": "The actual displayed shared-phase Hermitian matrix family is covered. A different matrix family with additional nonremovable phases would require a new audit.",
+      "claim_bindings": [
+        {
+          "id": "flavor_shared_leading_phases",
+          "ledger": "flavor_constants_claims.json",
+          "ledger_sha256": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+          "source_ranges": [
+            [
+              149,
+              59,
+              60
+            ]
+          ],
+          "statement": "The two sectors share the same holonomy phases.",
+          "verdict": "shared_phase_premise"
+        },
+        {
+          "id": "flavor_torsion_relative_phase",
+          "ledger": "flavor_constants_claims.json",
+          "ledger_sha256": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+          "source_ranges": [
+            [
+              150,
+              3,
+              4
+            ]
+          ],
+          "statement": "Different real diagonal torsion terms induce a subleading relative CP phase.",
+          "verdict": "false_phase_inference"
+        },
+        {
+          "id": "flavor_summary_cp",
+          "ledger": "flavor_constants_claims.json",
+          "ledger_sha256": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb",
+          "source_ranges": [
+            [
+              153,
+              9,
+              9
+            ]
+          ],
+          "statement": "The table's nonzero CP invariant follows from lambda_T.",
+          "verdict": "contradicted_by_checked_family"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "flavor_phase_lean_receipt.json",
+          "source": "lean4/GaugeFlavorPhaseObstructions.lean",
+          "declarations": 30,
+          "source_sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+          "receipt_sha256": "2df61b233ba25f9faac45cdf995cba26a8819e5302099256482fcd92b595cd7a",
+          "declaration": "GaugeFlavorPhaseObstructions.shared_phase_removal"
+        },
+        {
+          "receipt": "flavor_phase_lean_receipt.json",
+          "source": "lean4/GaugeFlavorPhaseObstructions.lean",
+          "declarations": 30,
+          "source_sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+          "receipt_sha256": "2df61b233ba25f9faac45cdf995cba26a8819e5302099256482fcd92b595cd7a",
+          "declaration": "GaugeFlavorPhaseObstructions.shared_phase_mixing_quartet_zero"
+        },
+        {
+          "receipt": "flavor_phase_lean_receipt.json",
+          "source": "lean4/GaugeFlavorPhaseObstructions.lean",
+          "declarations": 30,
+          "source_sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+          "receipt_sha256": "2df61b233ba25f9faac45cdf995cba26a8819e5302099256482fcd92b595cd7a",
+          "declaration": "GaugeFlavorPhaseObstructions.shared_phase_pair_has_real_mixing"
+        }
+      ],
+      "review_bindings": {
+        "flavor_constants_pending_review.md": "d3c03ae34bac1803aaaeee1ebfa09670c627e4a6ccaf2ecc835ef9bf969bfc00"
+      }
+    },
+    {
+      "id": "r12",
+      "title": "Global phase and projective measurement",
+      "claims": [
+        "holonomy_phase_projection_entropy",
+        "gm_real_slice_map",
+        "gm_collapse_as_projection"
+      ],
+      "declarations": [
+        "GaugePhaseInformationLoss.circle_outer_invariant",
+        "GaugePhaseInformationLoss.finite_phase_average",
+        "GaugeGravityMeasurementObstructions.same_complex_ray",
+        "GaugeGravityMeasurementObstructions.different_real_rays",
+        "GaugeGravityMeasurementObstructions.real_part_does_not_descend"
+      ],
+      "reviews": [
+        "holonomy_quantization_review.md",
+        "gravity_measurement_pending_review.md"
+      ],
+      "limit": "Actual complex phases, rank-one matrices and projective quotients are checked. These are obstructions to the stated operations, not a replacement measurement theory.",
+      "claim_bindings": [
+        {
+          "id": "holonomy_phase_projection_entropy",
+          "ledger": "holonomy_quantization_claims.json",
+          "ledger_sha256": "b83b0b86af3e4a4461f8fceffc4591ee9d15182a204413e2847340e6cfe145cf",
+          "source_ranges": [
+            [
+              78,
+              24,
+              27
+            ]
+          ],
+          "statement": "Discarding the Hopf fiber phase produces a mixed reduced state via a partial trace.",
+          "verdict": "quotient_not_tensor_trace"
+        },
+        {
+          "id": "gm_real_slice_map",
+          "ledger": "gravity_measurement_claims.json",
+          "ledger_sha256": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+          "source_ranges": [
+            [
+              159,
+              7,
+              9
+            ],
+            [
+              159,
+              15,
+              19
+            ],
+            [
+              159,
+              41,
+              43
+            ]
+          ],
+          "statement": "Restriction to tau=0 defines a global map from CPn to a real locus.",
+          "verdict": "checked_real_part_descent_obstruction"
+        },
+        {
+          "id": "gm_collapse_as_projection",
+          "ledger": "gravity_measurement_claims.json",
+          "ledger_sha256": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106",
+          "source_ranges": [
+            [
+              159,
+              23,
+              25
+            ]
+          ],
+          "statement": "A real-slice projection produces one eigenvalue without a collapse mechanism.",
+          "verdict": "unproved_measurement_claim"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "phase_information_lean_receipt.json",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "declarations": 5,
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "declaration": "GaugePhaseInformationLoss.circle_outer_invariant"
+        },
+        {
+          "receipt": "phase_information_lean_receipt.json",
+          "source": "lean4/GaugePhaseInformationLoss.lean",
+          "declarations": 5,
+          "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+          "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483",
+          "declaration": "GaugePhaseInformationLoss.finite_phase_average"
+        },
+        {
+          "receipt": "gravity_measurement_lean_receipt.json",
+          "source": "lean4/GaugeGravityMeasurementObstructions.lean",
+          "declarations": 28,
+          "source_sha256": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+          "receipt_sha256": "7d44005f68075f5ece30a738d5715540e06a1d3a9199a771ac6d2cd0d1d8abae",
+          "declaration": "GaugeGravityMeasurementObstructions.same_complex_ray"
+        },
+        {
+          "receipt": "gravity_measurement_lean_receipt.json",
+          "source": "lean4/GaugeGravityMeasurementObstructions.lean",
+          "declarations": 28,
+          "source_sha256": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+          "receipt_sha256": "7d44005f68075f5ece30a738d5715540e06a1d3a9199a771ac6d2cd0d1d8abae",
+          "declaration": "GaugeGravityMeasurementObstructions.different_real_rays"
+        },
+        {
+          "receipt": "gravity_measurement_lean_receipt.json",
+          "source": "lean4/GaugeGravityMeasurementObstructions.lean",
+          "declarations": 28,
+          "source_sha256": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+          "receipt_sha256": "7d44005f68075f5ece30a738d5715540e06a1d3a9199a771ac6d2cd0d1d8abae",
+          "declaration": "GaugeGravityMeasurementObstructions.real_part_does_not_descend"
+        }
+      ],
+      "review_bindings": {
+        "holonomy_quantization_review.md": "cdf53639465fba5e396b1bfec25358df6a440cf49767adb631a8bf8cc4936ef7",
+        "gravity_measurement_pending_review.md": "86fa0f6e167c0e1be1f81144625cadd8507042db18702ff81a67658428cf9913"
+      }
+    },
+    {
+      "id": "r13",
+      "title": "Compactness, gaps and the ultraviolet claim",
+      "claims": [
+        "rp_strict_gap",
+        "rp_gap_high_cutoff",
+        "ca_conclusion_uv",
+        "ca_conclusion_unique_vacuum"
+      ],
+      "declarations": [
+        "GaugeRenormalizationPredictionObstructions.positive_circle_modes_have_gap",
+        "GaugeRenormalizationPredictionObstructions.positive_circle_spectrum_unbounded"
+      ],
+      "reviews": [
+        "renormalization_predictions_pending_review.md",
+        "regularization_anomaly_pending_review.md",
+        "black_hole_regularity_pending_review.md"
+      ],
+      "limit": "Actual circle modes have a positive gap and unbounded eigenvalues. This refutes the asserted high-energy cutoff inference, not every possible finite quantum theory on a compact space.",
+      "claim_bindings": [
+        {
+          "id": "rp_strict_gap",
+          "ledger": "renormalization_predictions_claims.json",
+          "ledger_sha256": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+          "source_ranges": [
+            [
+              207,
+              43,
+              44
+            ]
+          ],
+          "statement": "Compactness ensures a strictly positive fluctuation-Laplacian gap.",
+          "verdict": "kernel_restriction_missing"
+        },
+        {
+          "id": "rp_gap_high_cutoff",
+          "ledger": "renormalization_predictions_claims.json",
+          "ledger_sha256": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10",
+          "source_ranges": [
+            [
+              208,
+              18,
+              21
+            ]
+          ],
+          "statement": "The spectral gap cuts off high-energy modes and forbids arbitrarily high frequencies.",
+          "verdict": "false_spectral_inference"
+        },
+        {
+          "id": "ca_conclusion_uv",
+          "ledger": "calibration_appendix_claims.json",
+          "ledger_sha256": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+          "source_ranges": [
+            [
+              218,
+              18,
+              19
+            ]
+          ],
+          "statement": "Compactness guarantees ultraviolet finiteness.",
+          "verdict": "invalid_compactness_inference"
+        },
+        {
+          "id": "ca_conclusion_unique_vacuum",
+          "ledger": "calibration_appendix_claims.json",
+          "ledger_sha256": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+          "source_ranges": [
+            [
+              218,
+              19,
+              20
+            ]
+          ],
+          "statement": "Theorem 10 enforces a unique physical vacuum.",
+          "verdict": "reference_scope_mismatch"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "renormalization_predictions_lean_receipt.json",
+          "source": "lean4/GaugeRenormalizationPredictionObstructions.lean",
+          "declarations": 23,
+          "source_sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+          "receipt_sha256": "9204f85cc781cec1399b6de21158794ae2769b47f2372ed753912a07d7f9bb21",
+          "declaration": "GaugeRenormalizationPredictionObstructions.positive_circle_modes_have_gap"
+        },
+        {
+          "receipt": "renormalization_predictions_lean_receipt.json",
+          "source": "lean4/GaugeRenormalizationPredictionObstructions.lean",
+          "declarations": 23,
+          "source_sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+          "receipt_sha256": "9204f85cc781cec1399b6de21158794ae2769b47f2372ed753912a07d7f9bb21",
+          "declaration": "GaugeRenormalizationPredictionObstructions.positive_circle_spectrum_unbounded"
+        }
+      ],
+      "review_bindings": {
+        "renormalization_predictions_pending_review.md": "8b56fe9731da152a3b3f55c84e777a56e189981c6082af98a043dbffca61ee22",
+        "regularization_anomaly_pending_review.md": "b56f9b0b8fe9568147063ac2412308f9652c92a20bd84b90a25be78bc9d7c260",
+        "black_hole_regularity_pending_review.md": "74b5612fe5e246de898947d640c7a2bda407458aa4c6d87fedf30b555329a844"
+      }
+    },
+    {
+      "id": "r14",
+      "title": "Numerical reproduction and calibration",
+      "claims": [
+        "ca_index_alpha",
+        "ca_index_quarks",
+        "ca_index_neutrinos",
+        "ca_conclusion_masses_noinput"
+      ],
+      "declarations": [
+        "GaugeCalibrationAppendixChecks.printed_inverse_decimal_bounds",
+        "GaugeCalibrationAppendixChecks.printed_reference_alpha_pull",
+        "GaugeCalibrationAppendixChecks.codata_2022_alpha_pull",
+        "GaugeCalibrationAppendixChecks.anchor_removes_one_scale"
+      ],
+      "reviews": [
+        "calibration_appendix_pending_review.md"
+      ],
+      "limit": "The alpha expression is independently bounded in Lean. The existing Rust replay has now been freshly compiled with its dependency crates and reproduces all 39 rows byte for byte. Compiler/toolchain trust, physical matching, theory uncertainty and full numerical-owner proofs remain explicit limits.",
+      "claim_bindings": [
+        {
+          "id": "ca_index_alpha",
+          "ledger": "calibration_appendix_claims.json",
+          "ledger_sha256": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+          "source_ranges": [
+            [
+              217,
+              43,
+              43
+            ]
+          ],
+          "statement": "Alpha is derived spectrally as approximately 1/137.036.",
+          "verdict": "rounded_similarity_not_precision_agreement"
+        },
+        {
+          "id": "ca_index_quarks",
+          "ledger": "calibration_appendix_claims.json",
+          "ledger_sha256": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+          "source_ranges": [
+            [
+              217,
+              41,
+              41
+            ]
+          ],
+          "statement": "All six quark masses agree within PDG uncertainties.",
+          "verdict": "conditional_arithmetic_supported"
+        },
+        {
+          "id": "ca_index_neutrinos",
+          "ledger": "calibration_appendix_claims.json",
+          "ledger_sha256": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+          "source_ranges": [
+            [
+              217,
+              42,
+              42
+            ]
+          ],
+          "statement": "Neutrino mass splittings agree with PDG and the ordering is normal.",
+          "verdict": "conditional_splittings_supported_ordering_assigned"
+        },
+        {
+          "id": "ca_conclusion_masses_noinput",
+          "ledger": "calibration_appendix_claims.json",
+          "ledger_sha256": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6",
+          "source_ranges": [
+            [
+              218,
+              31,
+              32
+            ]
+          ],
+          "statement": "Theorem 41 yields exact masses with no phenomenological input.",
+          "verdict": "contradicted_by_explicit_scale_input"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "calibration_appendix_lean_receipt.json",
+          "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+          "declarations": 10,
+          "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+          "receipt_sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71",
+          "declaration": "GaugeCalibrationAppendixChecks.printed_inverse_decimal_bounds"
+        },
+        {
+          "receipt": "calibration_appendix_lean_receipt.json",
+          "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+          "declarations": 10,
+          "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+          "receipt_sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71",
+          "declaration": "GaugeCalibrationAppendixChecks.printed_reference_alpha_pull"
+        },
+        {
+          "receipt": "calibration_appendix_lean_receipt.json",
+          "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+          "declarations": 10,
+          "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+          "receipt_sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71",
+          "declaration": "GaugeCalibrationAppendixChecks.codata_2022_alpha_pull"
+        },
+        {
+          "receipt": "calibration_appendix_lean_receipt.json",
+          "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+          "declarations": 10,
+          "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+          "receipt_sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71",
+          "declaration": "GaugeCalibrationAppendixChecks.anchor_removes_one_scale"
+        }
+      ],
+      "review_bindings": {
+        "calibration_appendix_pending_review.md": "9cc2be0ad18bd91b40c4b8d7927b4dec9e01d3510e2e2d3f4afdd58f98062082"
+      },
+      "supplemental_build_evidence": {
+        "guide": "calibration_source_build.md",
+        "receipt": "calibration_source_build_receipt.json",
+        "receipt_sha256": "ea58460fbc48883f1d473f8ed6cc45fa41c69061b97652abf7bdf0688d2ad23e"
+      }
+    },
+    {
+      "id": "r15",
+      "title": "What the author's Lean appendix proves",
+      "claims": [
+        "fb_map_holonomy",
+        "fb_map_ring",
+        "fb_map_classifying",
+        "fb_map_completeness"
+      ],
+      "declarations": [
+        "TUFT.trivial_holonomy_admits_all",
+        "TUFT.charge_quantization_forces_holonomy",
+        "TUFT.domain_idempotents_trivial",
+        "TUFT.product_has_zero_divisors",
+        "TUFT.classifying_unique",
+        "TUFT.every_field_configuration_is_in_the_bundle"
+      ],
+      "reviews": [
+        "formal_bayes_pending_review.md"
+      ],
+      "limit": "The reviewed reconstruction compiles on installed Lean 4.35.0. It is not the unavailable original source or a Lean 4.32.2 replay. Parameters and supplied classification premises are not proved physical facts.",
+      "claim_bindings": [
+        {
+          "id": "fb_map_holonomy",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              226,
+              34,
+              35
+            ]
+          ],
+          "statement": "The charge-holonomy kernel formalizes Theorem 6.",
+          "verdict": "conditional_kernel_not_full_specialization"
+        },
+        {
+          "id": "fb_map_ring",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              226,
+              35,
+              37
+            ]
+          ],
+          "statement": "The domain/idempotent and product results are the algebraic heart of Corollary 4, using H*(CP∞;Z) ≅ Z[c1].",
+          "verdict": "valid_ring_kernel_missing_topological_bridge"
+        },
+        {
+          "id": "fb_map_classifying",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              226,
+              37,
+              37
+            ]
+          ],
+          "statement": "classifying_unique formalizes Theorem 7, Steps 1–3.",
+          "verdict": "conditional_representability_kernel_checked"
+        },
+        {
+          "id": "fb_map_completeness",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              226,
+              40,
+              43
+            ]
+          ],
+          "statement": "Every field configuration over any admissible base is a pullback of the universal bundle.",
+          "verdict": "physical_completeness_not_established"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.trivial_holonomy_admits_all"
+        },
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.charge_quantization_forces_holonomy"
+        },
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.domain_idempotents_trivial"
+        },
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.product_has_zero_divisors"
+        },
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.classifying_unique"
+        },
+        {
+          "source": "lean4/GaugeAuthorForcingCore.lean",
+          "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+          "receipt": "author_forcing_core_lean_receipt.json",
+          "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+          "declarations": 10,
+          "declaration": "TUFT.every_field_configuration_is_in_the_bundle"
+        }
+      ],
+      "review_bindings": {
+        "formal_bayes_pending_review.md": "7a96725f3b60d2d073b3e9df3f4e03cd4e165fce1a3713a10ba72b6ae04f6e0a"
+      }
+    },
+    {
+      "id": "r16",
+      "title": "Counts, likelihood and posterior algebra",
+      "claims": [
+        "fb_likelihood_formula",
+        "fb_mean_square_substitution",
+        "fb_posterior_inputs",
+        "fb_posterior_gap",
+        "fb_posterior_lower_bound"
+      ],
+      "declarations": [
+        "GaugeFormalBayesChecks.listed_constraint_count_not_thirty",
+        "GaugeFormalBayesChecks.sum_squared_deviations",
+        "GaugeFormalBayesChecks.printed_exponent_differs_at_nonzero_residual",
+        "GaugeFormalBayesChecks.printed_posterior_gap_incorrect",
+        "GaugeFormalBayesChecks.printed_posterior_lower_bound_still_holds_conditionally"
+      ],
+      "reviews": [
+        "formal_bayes_pending_review.md"
+      ],
+      "limit": "These are checked algebra and supplied-input probability calculations. They do not establish the empirical likelihood, independence, covariance, alternative theory or probability of physical truth.",
+      "claim_bindings": [
+        {
+          "id": "fb_likelihood_formula",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              232,
+              38,
+              48
+            ]
+          ],
+          "statement": "The Bayes factor is (sigma_alt/sigma_TUFT)^N times exp(-sum r_i^2/2).",
+          "verdict": "not_general_two_gaussian_likelihood_ratio"
+        },
+        {
+          "id": "fb_mean_square_substitution",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              232,
+              49,
+              55
+            ]
+          ],
+          "statement": "The sum of squared residuals can be approximated by N times the square of the mean residual.",
+          "verdict": "dispersion_dropped_without_bound"
+        },
+        {
+          "id": "fb_posterior_inputs",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              233,
+              3,
+              5
+            ]
+          ],
+          "statement": "The posterior uses B=8.6*10^29 and prior 10^-6.",
+          "verdict": "supplied_arithmetic_inputs"
+        },
+        {
+          "id": "fb_posterior_gap",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              233,
+              5,
+              5
+            ]
+          ],
+          "statement": "The resulting posterior is approximately 1 - 1.2*10^-17.",
+          "verdict": "arithmetic_refuted"
+        },
+        {
+          "id": "fb_posterior_lower_bound",
+          "ledger": "formal_bayes_claims.json",
+          "ledger_sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428",
+          "source_ranges": [
+            [
+              233,
+              6,
+              6
+            ]
+          ],
+          "statement": "The posterior exceeds 0.99999999999999998 despite the small prior.",
+          "verdict": "conditional_arithmetic_true"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "source": "lean4/GaugeFormalBayesChecks.lean",
+          "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+          "receipt": "formal_bayes_lean_receipt.json",
+          "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+          "declarations": 22,
+          "declaration": "GaugeFormalBayesChecks.listed_constraint_count_not_thirty"
+        },
+        {
+          "source": "lean4/GaugeFormalBayesChecks.lean",
+          "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+          "receipt": "formal_bayes_lean_receipt.json",
+          "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+          "declarations": 22,
+          "declaration": "GaugeFormalBayesChecks.sum_squared_deviations"
+        },
+        {
+          "source": "lean4/GaugeFormalBayesChecks.lean",
+          "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+          "receipt": "formal_bayes_lean_receipt.json",
+          "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+          "declarations": 22,
+          "declaration": "GaugeFormalBayesChecks.printed_exponent_differs_at_nonzero_residual"
+        },
+        {
+          "source": "lean4/GaugeFormalBayesChecks.lean",
+          "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+          "receipt": "formal_bayes_lean_receipt.json",
+          "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+          "declarations": 22,
+          "declaration": "GaugeFormalBayesChecks.printed_posterior_gap_incorrect"
+        },
+        {
+          "source": "lean4/GaugeFormalBayesChecks.lean",
+          "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+          "receipt": "formal_bayes_lean_receipt.json",
+          "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+          "declarations": 22,
+          "declaration": "GaugeFormalBayesChecks.printed_posterior_lower_bound_still_holds_conditionally"
+        }
+      ],
+      "review_bindings": {
+        "formal_bayes_pending_review.md": "7a96725f3b60d2d073b3e9df3f4e03cd4e165fce1a3713a10ba72b6ae04f6e0a"
+      }
+    },
+    {
+      "id": "r17",
+      "title": "Retained gauge interactions and energy nonuniqueness",
+      "claims": [
+        "af_qcd_cubic",
+        "af_qcd_quartic",
+        "af_zww_cubic",
+        "af_aww_cubic",
+        "af_wwww_quartic",
+        "af_zzww_quartic",
+        "af_aaww_quartic",
+        "af_azww_quartic",
+        "af_proof_energy_continuation",
+        "holonomy_expanded_cubic_vertices",
+        "holonomy_expanded_quartic_vertices"
+      ],
+      "declarations": [
+        "GaugeActionInteractionChecks.curvature_pair_expansion",
+        "GaugeActionInteractionChecks.antisymmetric_cross_sum",
+        "GaugeActionInteractionChecks.charged_pair_normalization",
+        "GaugeActionInteractionChecks.charged_pair_components",
+        "GaugeActionInteractionChecks.charged_pair_conjugation",
+        "GaugeActionInteractionChecks.symmetrized_contraction",
+        "GaugeActionInteractionChecks.weak_cubic_pair",
+        "GaugeActionInteractionChecks.four_w_pair",
+        "GaugeActionInteractionChecks.neutral_four_pair",
+        "GaugeActionInteractionChecks.cubic_neutral_linear",
+        "GaugeActionInteractionChecks.neutral_quartic_mixing",
+        "GaugeActionInteractionChecks.nonlinear_density_nonnegative",
+        "GaugeActionInteractionChecks.nonlinear_density_not_quadratic",
+        "GaugeActionInteractionChecks.nonlinear_density_derivative",
+        "GaugeActionInteractionChecks.nonlinear_flux_derivative",
+        "GaugeActionInteractionChecks.nonlinear_principal_coefficient_positive"
+      ],
+      "reviews": [
+        "action_interaction_review.md",
+        "action_section_pending_review.md",
+        "holonomy_quantization_review.md"
+      ],
+      "limit": "The eight pure-gauge interaction groups match under the declared classical conventions. Lean checks component algebra and real calculus; the nonlinear energy's smooth bundle variation and integration are written. This does not derive physical fields, numerical couplings or quantization, and does not refute a theorem explicitly restricted to quadratic curvature.",
+      "claim_bindings": [
+        {
+          "id": "af_qcd_cubic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              59,
+              49,
+              49
+            ]
+          ],
+          "statement": "The printed cubic gluon term has the claimed Yang–Mills coefficient and index contraction.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_qcd_quartic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              59,
+              49,
+              49
+            ]
+          ],
+          "statement": "The printed quartic gluon term has the claimed Yang–Mills coefficient and index contraction.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_zww_cubic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              60,
+              7,
+              10
+            ]
+          ],
+          "statement": "The displayed ZWW derivative interactions have the conventional coefficients and contractions.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_aww_cubic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              60,
+              11,
+              14
+            ]
+          ],
+          "statement": "The displayed photon-WW derivative interactions have the conventional coefficients and contractions.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_wwww_quartic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              60,
+              15,
+              15
+            ]
+          ],
+          "statement": "The two four-W contractions have the conventional relative coefficients.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_zzww_quartic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              60,
+              16,
+              16
+            ]
+          ],
+          "statement": "The two ZZWW contractions have the conventional relative coefficients.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_aaww_quartic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              60,
+              17,
+              17
+            ]
+          ],
+          "statement": "The two photon-photon-WW contractions have the conventional relative coefficients.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_azww_quartic",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              60,
+              18,
+              18
+            ]
+          ],
+          "statement": "The mixed photon-Z-WW contractions and Hermitian conjugate have the conventional coefficients.",
+          "verdict": "component_coefficient_matches_under_stated_conventions"
+        },
+        {
+          "id": "af_proof_energy_continuation",
+          "ledger": "action_foundation_claims.json",
+          "ledger_sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200",
+          "source_ranges": [
+            [
+              65,
+              48,
+              49
+            ]
+          ],
+          "statement": "The source claims that Yang–Mills is the unique gauge-invariant energy with second-order Euler–Lagrange equations; the sentence continues on p.66.",
+          "verdict": "false_without_quadratic_restriction"
+        },
+        {
+          "id": "holonomy_expanded_cubic_vertices",
+          "ledger": "holonomy_quantization_claims.json",
+          "ledger_sha256": "b83b0b86af3e4a4461f8fceffc4591ee9d15182a204413e2847340e6cfe145cf",
+          "source_ranges": [
+            [
+              85,
+              8,
+              15
+            ]
+          ],
+          "statement": "The displayed ZWW and AWW cubic vertices follow from the universal action.",
+          "verdict": "component_match_universal_derivation_open"
+        },
+        {
+          "id": "holonomy_expanded_quartic_vertices",
+          "ledger": "holonomy_quantization_claims.json",
+          "ledger_sha256": "b83b0b86af3e4a4461f8fceffc4591ee9d15182a204413e2847340e6cfe145cf",
+          "source_ranges": [
+            [
+              85,
+              16,
+              19
+            ]
+          ],
+          "statement": "The displayed W, Z and photon quartic vertices follow from the universal action.",
+          "verdict": "component_match_universal_derivation_open"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.curvature_pair_expansion"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.antisymmetric_cross_sum"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.charged_pair_normalization"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.charged_pair_components"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.charged_pair_conjugation"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.symmetrized_contraction"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.weak_cubic_pair"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.four_w_pair"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.neutral_four_pair"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.cubic_neutral_linear"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.neutral_quartic_mixing"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.nonlinear_density_nonnegative"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.nonlinear_density_not_quadratic"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.nonlinear_density_derivative"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.nonlinear_flux_derivative"
+        },
+        {
+          "receipt": "action_interaction_lean_receipt.json",
+          "source": "lean4/GaugeActionInteractionChecks.lean",
+          "declarations": 16,
+          "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+          "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342",
+          "declaration": "GaugeActionInteractionChecks.nonlinear_principal_coefficient_positive"
+        }
+      ],
+      "review_bindings": {
+        "action_interaction_review.md": "dfef5383284b6481e15fa93c0b21c35c72552939f50d038945370e23e3faa382",
+        "action_section_pending_review.md": "2cb11e42308580238cd12496e2879ed8dc15d4b1b162284eda48430b90743d85",
+        "holonomy_quantization_review.md": "cdf53639465fba5e396b1bfec25358df6a440cf49767adb631a8bf8cc4936ef7"
+      }
+    },
+    {
+      "id": "r18",
+      "title": "Connections and compatible metrics",
+      "claims": [
+        "contact_metric_forces_all_connections",
+        "contact_connection_additional_datum"
+      ],
+      "declarations": [
+        "GaugeConnectionMetricChoices.connection_complement",
+        "GaugeConnectionMetricChoices.different_connections",
+        "GaugeConnectionMetricChoices.fixed_metric_counterexample",
+        "GaugeConnectionMetricChoices.metric_positive_definite",
+        "GaugeConnectionMetricChoices.adapted_metric_orthogonal",
+        "GaugeConnectionMetricChoices.metric_depends_on_connection"
+      ],
+      "reviews": [
+        "contact_transport_review.md"
+      ],
+      "limit": "A global real-coordinate model checks the action and derivatives, nonunique equivariant complements, and fixed versus adapted metrics. The general principal-bundle API, full affine classification and Hopf-specific geometry are not claimed.",
+      "claim_bindings": [
+        {
+          "id": "contact_metric_forces_all_connections",
+          "ledger": "contact_transport_claims.json",
+          "ledger_sha256": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676",
+          "source_ranges": [
+            [
+              50,
+              18,
+              22
+            ]
+          ],
+          "statement": "An invariant metric forces the chosen connection complement to equal the orthogonal complement.",
+          "verdict": "false_as_universal_statement"
+        },
+        {
+          "id": "contact_connection_additional_datum",
+          "ledger": "contact_transport_claims.json",
+          "ledger_sha256": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676",
+          "source_ranges": [
+            [
+              51,
+              42,
+              46
+            ],
+            [
+              53,
+              38,
+              40
+            ]
+          ],
+          "statement": "The vertical distribution follows from the projection; a connection is additional affine data.",
+          "verdict": "conditional_standard_result"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "connection_metric_lean_receipt.json",
+          "source": "lean4/GaugeConnectionMetricChoices.lean",
+          "declarations": 32,
+          "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "receipt_sha256": "97fd92534d8fa0d990bfbf65fb93a36f4d17b72ef636f745d5e6b453239ec31e",
+          "declaration": "GaugeConnectionMetricChoices.connection_complement"
+        },
+        {
+          "receipt": "connection_metric_lean_receipt.json",
+          "source": "lean4/GaugeConnectionMetricChoices.lean",
+          "declarations": 32,
+          "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "receipt_sha256": "97fd92534d8fa0d990bfbf65fb93a36f4d17b72ef636f745d5e6b453239ec31e",
+          "declaration": "GaugeConnectionMetricChoices.different_connections"
+        },
+        {
+          "receipt": "connection_metric_lean_receipt.json",
+          "source": "lean4/GaugeConnectionMetricChoices.lean",
+          "declarations": 32,
+          "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "receipt_sha256": "97fd92534d8fa0d990bfbf65fb93a36f4d17b72ef636f745d5e6b453239ec31e",
+          "declaration": "GaugeConnectionMetricChoices.fixed_metric_counterexample"
+        },
+        {
+          "receipt": "connection_metric_lean_receipt.json",
+          "source": "lean4/GaugeConnectionMetricChoices.lean",
+          "declarations": 32,
+          "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "receipt_sha256": "97fd92534d8fa0d990bfbf65fb93a36f4d17b72ef636f745d5e6b453239ec31e",
+          "declaration": "GaugeConnectionMetricChoices.metric_positive_definite"
+        },
+        {
+          "receipt": "connection_metric_lean_receipt.json",
+          "source": "lean4/GaugeConnectionMetricChoices.lean",
+          "declarations": 32,
+          "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "receipt_sha256": "97fd92534d8fa0d990bfbf65fb93a36f4d17b72ef636f745d5e6b453239ec31e",
+          "declaration": "GaugeConnectionMetricChoices.adapted_metric_orthogonal"
+        },
+        {
+          "receipt": "connection_metric_lean_receipt.json",
+          "source": "lean4/GaugeConnectionMetricChoices.lean",
+          "declarations": 32,
+          "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+          "receipt_sha256": "97fd92534d8fa0d990bfbf65fb93a36f4d17b72ef636f745d5e6b453239ec31e",
+          "declaration": "GaugeConnectionMetricChoices.metric_depends_on_connection"
+        }
+      ],
+      "review_bindings": {
+        "contact_transport_review.md": "93e0e70263078a4aad26ff4d9152b3617047c1f263ef37b5ea1435b5ab6346b3"
+      }
+    },
+    {
+      "id": "r19",
+      "title": "Prequantization, state dependence and topology",
+      "claims": [
+        "contact_prequantization_convention",
+        "contact_transport_uncertainty",
+        "contact_flat_global_frame"
+      ],
+      "declarations": [
+        "GaugePrequantizationChecks.prequantum_commutator",
+        "GaugePrequantizationChecks.dirac_condition_iff",
+        "GaugePrequantizationChecks.connection_curvature",
+        "GaugePrequantizationChecks.connection_to_prequantum",
+        "GaugePrequantizationChecks.commutator_expectation_zero",
+        "GaugePrequantizationChecks.variance_values"
+      ],
+      "reviews": [
+        "prequantization_review.md",
+        "contact_transport_review.md"
+      ],
+      "limit": "All polynomial observables and sections in two variables are checked, with no degree cutoff. A separate exact Hermitian matrix witness addresses state-dependent expectations. Smooth bundle interpretation, Hilbert-domain analysis, the general uncertainty theorem and global holonomy example remain written or open.",
+      "claim_bindings": [
+        {
+          "id": "contact_prequantization_convention",
+          "ledger": "contact_transport_claims.json",
+          "ledger_sha256": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676",
+          "source_ranges": [
+            [
+              52,
+              40,
+              46
+            ]
+          ],
+          "statement": "The displayed Kostant-Souriau commutator is equivalent to curvature i omega/hbar.",
+          "verdict": "conditional_convention_resolved"
+        },
+        {
+          "id": "contact_transport_uncertainty",
+          "ledger": "contact_transport_claims.json",
+          "ledger_sha256": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676",
+          "source_ranges": [
+            [
+              53,
+              3,
+              7
+            ]
+          ],
+          "statement": "The four stated transport-momentum and curvature conditions are equivalent.",
+          "verdict": "quantifier_and_domain_gap"
+        },
+        {
+          "id": "contact_flat_global_frame",
+          "ledger": "contact_transport_claims.json",
+          "ledger_sha256": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676",
+          "source_ranges": [
+            [
+              53,
+              5,
+              7
+            ]
+          ],
+          "statement": "No covariantly constant global trivialization is equivalent to nonzero curvature.",
+          "verdict": "false_without_holonomy_hypothesis"
+        }
+      ],
+      "formal_bindings": [
+        {
+          "receipt": "prequantization_lean_receipt.json",
+          "source": "lean4/GaugePrequantizationChecks.lean",
+          "declarations": 25,
+          "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "receipt_sha256": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746",
+          "declaration": "GaugePrequantizationChecks.prequantum_commutator"
+        },
+        {
+          "receipt": "prequantization_lean_receipt.json",
+          "source": "lean4/GaugePrequantizationChecks.lean",
+          "declarations": 25,
+          "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "receipt_sha256": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746",
+          "declaration": "GaugePrequantizationChecks.dirac_condition_iff"
+        },
+        {
+          "receipt": "prequantization_lean_receipt.json",
+          "source": "lean4/GaugePrequantizationChecks.lean",
+          "declarations": 25,
+          "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "receipt_sha256": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746",
+          "declaration": "GaugePrequantizationChecks.connection_curvature"
+        },
+        {
+          "receipt": "prequantization_lean_receipt.json",
+          "source": "lean4/GaugePrequantizationChecks.lean",
+          "declarations": 25,
+          "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "receipt_sha256": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746",
+          "declaration": "GaugePrequantizationChecks.connection_to_prequantum"
+        },
+        {
+          "receipt": "prequantization_lean_receipt.json",
+          "source": "lean4/GaugePrequantizationChecks.lean",
+          "declarations": 25,
+          "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "receipt_sha256": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746",
+          "declaration": "GaugePrequantizationChecks.commutator_expectation_zero"
+        },
+        {
+          "receipt": "prequantization_lean_receipt.json",
+          "source": "lean4/GaugePrequantizationChecks.lean",
+          "declarations": 25,
+          "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+          "receipt_sha256": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746",
+          "declaration": "GaugePrequantizationChecks.variance_values"
+        }
+      ],
+      "review_bindings": {
+        "prequantization_review.md": "95db5c6a71e5e2672520ea6b6254063f014d32a3c2e1eb32e02a6a9ab57f3341",
+        "contact_transport_review.md": "93e0e70263078a4aad26ff4d9152b3617047c1f263ef37b5ea1435b5ab6346b3"
+      }
+    }
+  ],
+  "coverage_ledger_index": [
+    {
+      "ledger": "action_foundation_claims.json",
+      "pages": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "claims": 283,
+      "sha256": "7bb1b5e02fbb969b44af22da3011995af6603902fa8be4685e6df6736ef87200"
+    },
+    {
+      "ledger": "action_operator_claims.json",
+      "pages": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "claims": 62,
+      "sha256": "58cf740871fd66596173c03dd6c1719083e91596b5b3bfbc25403bc7e7363d9f"
+    },
+    {
+      "ledger": "bibliography_claims.json",
+      "pages": [
+        235,
+        243,
+        246,
+        247
+      ],
+      "claims": 9,
+      "sha256": "85116f94be7d8fa0d56cbd4fb7be5eed144f7297582267ae13e4b5d30d44ca5b"
+    },
+    {
+      "ledger": "black_hole_regularity_claims.json",
+      "pages": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "claims": 146,
+      "sha256": "0550b671fb6f51da8174cc55e6e637e4ce18e5a1b65d7d5ee4cea9925f7e4f82"
+    },
+    {
+      "ledger": "calibration_appendix_claims.json",
+      "pages": [
+        216,
+        217,
+        218,
+        219,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226
+      ],
+      "claims": 240,
+      "sha256": "2b2aa2fff8d83f0325bd6017e647d2206926b59e1ee6d74a3b627d8b47dd57e6"
+    },
+    {
+      "ledger": "contact_transport_claims.json",
+      "pages": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "claims": 44,
+      "sha256": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676"
+    },
+    {
+      "ledger": "cosmology_worldline_claims.json",
+      "pages": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "claims": 159,
+      "sha256": "c491d283db03f1449960e3008fe484aaea5d4757d421a2d8dce6ebac515fb9d0"
+    },
+    {
+      "ledger": "dark_sector_claims.json",
+      "pages": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "claims": 149,
+      "sha256": "ec1723f6e76d0266f2bbbf509629c0294493469aca049777335a396f064f513d"
+    },
+    {
+      "ledger": "flavor_constants_claims.json",
+      "pages": [
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "claims": 174,
+      "sha256": "9edb8d58c1f44bf4da03926991c0340773a278a988c9bd2e1e18514c0d4d0beb"
+    },
+    {
+      "ledger": "formal_bayes_claims.json",
+      "pages": [
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233
+      ],
+      "claims": 131,
+      "sha256": "977e3e01452123c67685f678705ce374cc04bf18742595df7c6ec01b30610428"
+    },
+    {
+      "ledger": "foundation_claims.json",
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "claims": 335,
+      "sha256": "8bcecf500a2846adeb7f7aff521c9dfb7ad33594dfa2694068fdf38df200ea37"
+    },
+    {
+      "ledger": "gravity_measurement_claims.json",
+      "pages": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "claims": 175,
+      "sha256": "a23bc4a30a4f2c1717fb93753c244033ed42d2ccf4ab1668f55b406d085eb106"
+    },
+    {
+      "ledger": "group_gravity_spectral_claims.json",
+      "pages": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "claims": 329,
+      "sha256": "3babc152c24c2f9e2879fa3d9138116872b6d0ca0c5330ef9f488e7d274f8617"
+    },
+    {
+      "ledger": "holonomy_quantization_claims.json",
+      "pages": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "claims": 69,
+      "sha256": "b83b0b86af3e4a4461f8fceffc4591ee9d15182a204413e2847340e6cfe145cf"
+    },
+    {
+      "ledger": "introduction_claims.json",
+      "pages": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "claims": 239,
+      "sha256": "9bdbe1f3db3ebe97629ad7332e960862ea59bb2200333bb01181ea184c3d7764"
+    },
+    {
+      "ledger": "mass_formula_claims.json",
+      "pages": [
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "claims": 107,
+      "sha256": "9741e4ab6cf1bf9b9ae8423c3c7aca61a63d298212da799d18934010043f7138"
+    },
+    {
+      "ledger": "neutrino_massless_claims.json",
+      "pages": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "claims": 177,
+      "sha256": "e20e9850584f61aeba39feaa650c1c1ec481585c0a249a0e2235d8a4a6847618"
+    },
+    {
+      "ledger": "quark_mass_claims.json",
+      "pages": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "claims": 118,
+      "sha256": "015d4d230d76605d8296dddf94b6e5136b87afe18f84bdd56c9d89667bccc053"
+    },
+    {
+      "ledger": "reduction_knot_claims.json",
+      "pages": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "claims": 98,
+      "sha256": "b4c4a51aca636ea0a053a8df7eb0f0b04411cb16e3f58f571f38027c676c9254"
+    },
+    {
+      "ledger": "regularization_anomaly_claims.json",
+      "pages": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "claims": 164,
+      "sha256": "041c375f2057e84c3cbb1b2f5bd232df952bbb9ba4586218592bd22fedcc735e"
+    },
+    {
+      "ledger": "renormalization_predictions_claims.json",
+      "pages": [
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ],
+      "claims": 212,
+      "sha256": "90d98f254c2d910c84f96449ba8b05c77abfc730d511253b49cff66fcebf5c10"
+    },
+    {
+      "ledger": "spectral_foundation_claims.json",
+      "pages": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "claims": 321,
+      "sha256": "da5089941bd098df69f20867cd210fb1729df3700660ee109cb27d4e915601a1"
+    },
+    {
+      "ledger": "torus_determinant_claims.json",
+      "pages": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "claims": 111,
+      "sha256": "d5c8746d029e7a34a3103bc0e8e737947be44d9c5230a960167e30a6d1e6b069"
+    }
+  ],
+  "formal_sources": [
+    {
+      "receipt": "black_hole_regularity_lean_receipt.json",
+      "source": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+      "declarations": 33,
+      "source_sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+      "receipt_sha256": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8"
+    },
+    {
+      "receipt": "calibration_appendix_lean_receipt.json",
+      "source": "lean4/GaugeCalibrationAppendixChecks.lean",
+      "declarations": 10,
+      "source_sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03",
+      "receipt_sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71"
+    },
+    {
+      "receipt": "phase_descent_lean_receipt.json",
+      "source": "lean4/GaugeChargePhaseDescent.lean",
+      "declarations": 4,
+      "source_sha256": "0fcb36af3034287075ea953adc19ced5b2d67b1b10eff5e941f770185492033b",
+      "receipt_sha256": "3ff4e396d5e3863b70f30e333b2bd841e48414f0fb23b024a6b3b13cd384d685"
+    },
+    {
+      "receipt": "cosmology_worldline_lean_receipt.json",
+      "source": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+      "declarations": 27,
+      "source_sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3",
+      "receipt_sha256": "01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4"
+    },
+    {
+      "receipt": "dark_sector_lean_receipt.json",
+      "source": "lean4/GaugeDarkSectorObstructions.lean",
+      "declarations": 30,
+      "source_sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+      "receipt_sha256": "87feb3f892bd9ae69f4564d89be34332724dde0fe68a0d96ae421be1f2e606dd"
+    },
+    {
+      "receipt": "determinant_lean_receipt.json",
+      "source": "lean4/GaugeDeterminantInformationLoss.lean",
+      "declarations": 4,
+      "source_sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+      "receipt_sha256": "be0d0da7b61ddf5bffc8fcde8e5602ebfb88df2253a80ae6193aa16d8967cd66"
+    },
+    {
+      "receipt": "five_sphere_lean_receipt.json",
+      "source": "lean4/GaugeFiveSphereObstructions.lean",
+      "declarations": 20,
+      "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+      "receipt_sha256": "cf4d08ae8479d22c0d673520e5f4116a25ac058042d5b1e3e949799049fda82a"
+    },
+    {
+      "receipt": "flavor_phase_lean_receipt.json",
+      "source": "lean4/GaugeFlavorPhaseObstructions.lean",
+      "declarations": 30,
+      "source_sha256": "e37b482acced56ea028c881ae63464ddc2c695965f9625a07584ac4601ced4dc",
+      "receipt_sha256": "2df61b233ba25f9faac45cdf995cba26a8819e5302099256482fcd92b595cd7a"
+    },
+    {
+      "receipt": "gravity_measurement_lean_receipt.json",
+      "source": "lean4/GaugeGravityMeasurementObstructions.lean",
+      "declarations": 28,
+      "source_sha256": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+      "receipt_sha256": "7d44005f68075f5ece30a738d5715540e06a1d3a9199a771ac6d2cd0d1d8abae"
+    },
+    {
+      "receipt": "neutrino_mode_lean_receipt.json",
+      "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+      "declarations": 16,
+      "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+      "receipt_sha256": "d5feaf5ff1540e8263ea40618f1d195e73f4f475189a5e57d071676cf338be94"
+    },
+    {
+      "receipt": "phase_information_lean_receipt.json",
+      "source": "lean4/GaugePhaseInformationLoss.lean",
+      "declarations": 5,
+      "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+      "receipt_sha256": "393270274c65904e8eed436fa45b7d94196a34f43d71d49a692c2eaac4873483"
+    },
+    {
+      "receipt": "regularization_anomaly_lean_receipt.json",
+      "source": "lean4/GaugeRegularizationAnomalyObstructions.lean",
+      "declarations": 41,
+      "source_sha256": "891b3646072cb0ff94717c7415e24a50c423f4bc0daf6261293957411a94c7a1",
+      "receipt_sha256": "678a8d82dadaf8404921ae0081e7cd4293156c9d22a787ff8ac836315ddf4a5e"
+    },
+    {
+      "receipt": "renormalization_predictions_lean_receipt.json",
+      "source": "lean4/GaugeRenormalizationPredictionObstructions.lean",
+      "declarations": 23,
+      "source_sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+      "receipt_sha256": "9204f85cc781cec1399b6de21158794ae2769b47f2372ed753912a07d7f9bb21"
+    },
+    {
+      "receipt": "right_action_lean_receipt.json",
+      "source": "lean4/GaugeRightActionEquivariance.lean",
+      "declarations": 3,
+      "source_sha256": "ca9aab5a30560f593411250c1fe0a3f0ce9635b9e3f2d8a1411080512db91396",
+      "receipt_sha256": "2b2439c5ed20aec955129a86cff2f592deae9b7a5ba67e2eda894938c5a45d3c"
+    },
+    {
+      "receipt": "spectral_determinant_lean_receipt.json",
+      "source": "lean4/GaugeSpectralDeterminantObstruction.lean",
+      "declarations": 5,
+      "source_sha256": "315f24c23a1d6fd9bcaa583ba3a26ce3ce268531ea6604654dc8f8362c1c2c5b",
+      "receipt_sha256": "7aebc8d47f51ce99305e3cc5057d5b52eed740c94cd349da0be32c8f5b3c5dad"
+    },
+    {
+      "receipt": "spectral_reduction_lean_receipt.json",
+      "source": "lean4/GaugeSpectralReductionObstructions.lean",
+      "declarations": 8,
+      "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+      "receipt_sha256": "d869017f7dcf02ac4921e6cb4194b2f7fe668a0cc16d791f50cee3b03f1db96a"
+    },
+    {
+      "receipt": "torsion_quadratic_lean_receipt.json",
+      "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+      "declarations": 8,
+      "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+      "receipt_sha256": "46dfed2d2fecb3cf0a51c6fe76886841ebc9a1ddc2d999bba473b897ed3a78d7"
+    },
+    {
+      "receipt": "torsor_origin_lean_receipt.json",
+      "source": "lean4/GaugeTorsorOriginObstruction.lean",
+      "declarations": 4,
+      "source_sha256": "0c873823924e5ac8ecf3f2a7d5fca752c3c82a491bf733ef67c608a7ecf641d8",
+      "receipt_sha256": "88b61088f4e0557d6344b1281b806726f0fc5ef045826c4df1297fd77e4f12f7"
+    },
+    {
+      "receipt": "torus_spectral_lean_receipt.json",
+      "source": "lean4/GaugeTorusSpectralChecks.lean",
+      "declarations": 21,
+      "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+      "receipt_sha256": "8b99751d08b8cb3c8f478c85414c5015a310bd136debe9f1a7ba44659de5dee0"
+    },
+    {
+      "source": "lean4/GaugeAuthorForcingCore.lean",
+      "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+      "receipt": "author_forcing_core_lean_receipt.json",
+      "receipt_sha256": "77d901c9a3e1cb486f4b22c14755f0c42c69fcc4a8e64ec4e1dec8186cb9a442",
+      "declarations": 10
+    },
+    {
+      "source": "lean4/GaugeFormalBayesChecks.lean",
+      "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+      "receipt": "formal_bayes_lean_receipt.json",
+      "receipt_sha256": "b0926fb130105ed2ed39c5d295cdd511bfaf3e1532906c24734f03a97e180434",
+      "declarations": 22
+    },
+    {
+      "source": "lean4/GaugeIntroductionChecks.lean",
+      "source_sha256": "ecf9433383ccd304865fe68f21531caecb67c063a8aa9ffaf9c6f1c93c8c1fc0",
+      "receipt": "introduction_lean_receipt.json",
+      "receipt_sha256": "5dacec29c94b1cef7b42886b88c3175ed1dd02daa1ce8044ba5077d11113bc07",
+      "declarations": 4
+    },
+    {
+      "source": "lean4/GaugeFoundationChecks.lean",
+      "source_sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+      "receipt": "foundation_lean_receipt.json",
+      "receipt_sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe",
+      "declarations": 20
+    },
+    {
+      "source": "lean4/GaugeGroupGravityChecks.lean",
+      "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+      "receipt": "group_gravity_lean_receipt.json",
+      "receipt_sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145",
+      "declarations": 8
+    },
+    {
+      "source": "lean4/GaugeActionFoundationChecks.lean",
+      "source_sha256": "609ef95bfc58bae2a1db402dc79e8767db45fbc52f1e51b9c53d7edd618f11e5",
+      "receipt": "action_foundation_lean_receipt.json",
+      "receipt_sha256": "704c3c9ac19740bbd875d180bf9365bd578d00f1f36a22c907ee55491b02d9eb",
+      "declarations": 12
+    },
+    {
+      "source": "lean4/GaugeSpectralFoundationChecks.lean",
+      "source_sha256": "f3d63991ee4299d2c035f417c4909e0d2a154c16f293398335142bd735ef476c",
+      "receipt": "spectral_foundation_lean_receipt.json",
+      "receipt_sha256": "0a0db9c56a65ea83c1f26c922f2f3f0295b1717d102a79b2f1fb657ed2751450",
+      "declarations": 10
+    },
+    {
+      "receipt": "action_interaction_lean_receipt.json",
+      "source": "lean4/GaugeActionInteractionChecks.lean",
+      "declarations": 16,
+      "source_sha256": "ccb856f89b4120d99c1536567c5d0120f71c63d3144b2fe270df48e83267fc0b",
+      "receipt_sha256": "08cca6f3f69ac70c794ca95d120632b30ce69cd551f20464ff743b160b04b342"
+    },
+    {
+      "receipt": "connection_metric_lean_receipt.json",
+      "source": "lean4/GaugeConnectionMetricChoices.lean",
+      "declarations": 32,
+      "source_sha256": "ce02d44908a3960dbf4c8943faff67de192af7a07f77abce6f4508c3ce3a2ec4",
+      "receipt_sha256": "97fd92534d8fa0d990bfbf65fb93a36f4d17b72ef636f745d5e6b453239ec31e"
+    },
+    {
+      "receipt": "prequantization_lean_receipt.json",
+      "source": "lean4/GaugePrequantizationChecks.lean",
+      "declarations": 25,
+      "source_sha256": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+      "receipt_sha256": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746"
+    }
+  ],
+  "numerical_replay_bindings": {
+    "calibration_appendix_numeric_replay.json": "f7286758f3a03b327e423d53e67a3379cf0caba6b21375cf75ad8ec06ccd9d15",
+    "calibration_appendix_rust_receipt.json": "989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7",
+    "calibration_source_build_inputs.json": "9d68427478dd44e22dd5bb7ead3cdfc379f0b6d645ecb3eb65b1f27fdbe88650",
+    "calibration_source_build_receipt.json": "ea58460fbc48883f1d473f8ed6cc45fa41c69061b97652abf7bdf0688d2ad23e",
+    "calibration_appendix_source_replay.json": "f7286758f3a03b327e423d53e67a3379cf0caba6b21375cf75ad8ec06ccd9d15"
+  },
+  "scope": "Evidence navigation for an assembled reader draft. Selected examples do not replace the complete provisional ledger or establish final semantic completeness.",
+  "selected_reference_counts": {
+    "claim_references": 78,
+    "distinct_claims": 77,
+    "formal_references": 89,
+    "distinct_formal_declarations": 88
+  },
+  "holonomy_evidence_refresh": {
+    "revised_claims": 8,
+    "reused_existing_declarations": 19,
+    "new_lean_declarations": 0,
+    "readable_ledger": "holonomy_quantization_claims.md",
+    "full_goal_complete": false
+  },
+  "connection_metric_evidence": {
+    "receipt": "connection_metric_lean_receipt.json",
+    "claims_revised": [
+      "contact_metric_forces_all_connections",
+      "contact_connection_additional_datum"
+    ],
+    "scope": "A global real-coordinate model checks the action and derivatives, nonunique equivariant complements, and fixed versus adapted metrics. The general principal-bundle API, full affine classification and Hopf-specific geometry are not claimed."
+  },
+  "contact_semantic_audit": {
+    "assumption_records": 44,
+    "readable_ledger": "contact_assumption_ledger.md",
+    "revised_assessments": [
+      "contact_prequantization_convention",
+      "contact_transport_uncertainty",
+      "contact_flat_global_frame"
+    ],
+    "new_formal_declarations": 25,
+    "semantic_completeness_certified": false
+  }
+}

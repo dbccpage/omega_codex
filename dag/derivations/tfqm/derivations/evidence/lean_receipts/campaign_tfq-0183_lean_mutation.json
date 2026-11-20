@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0183",
+  "lean_file": "lean4/TetronGf2Homology.lean",
+  "sha256": "5863604b1487ea865ef8a8a4c70645b0f3d2a6a36cdc15be9125be4d72c08262",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_tetron_boundary_plaquette_parity_error",
+        "description": "Mutate (1 + 1) % 2 = 0 to (1 + 1) % 2 = 1 in tetron_boundary_squares_to_zero_over_gf2.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpxwofiid3.lean:71:2: error: Tactic `decide` proved that the proposition\n  (1 + 1) % 2 = 1 \u2227 (true ^^ true) = false \u2227 (false ^^ false) = false\nis false\n'TetronGf2Homology.tetron_disk_cylinder_torus_euler_and_betti_formulas' depends on axioms: [propext]\n'TetronGf2Homology.tetron_boundary_squares_to_zero_over_gf2' depends on axioms: [sorryAx]\n'CampaignTfq0183Im"
+      },
+      {
+        "id": "M2_tetron_wording_promote_past_fence",
+        "description": "Mutate evaluateTetronWordingUnderFence to return PhysicalMajoranaHardwareClaim when fenced, falsifying tetron_hardware_reading_withheld_by_gf2_diagnostic_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpmldojca3.lean:126:2: error: Tactic `decide` proved that the proposition\n  evaluateTetronWordingUnderFence true true = TetronClaimScope.Gf2ChainComplexDiagnosticOnly \u2227\n    evaluateTetronWordingUnderFence true true \u2260 TetronClaimScope.PhysicalMajoranaHardwareClaim\nis false\n'TetronGf2Homology.tetron_disk_cylinder_torus_euler_and_betti_formulas' depends on axioms: [propext]\n'Campa"
+      },
+      {
+        "id": "M3_noise_sweep_claim_authority_terminal",
+        "description": "Mutate classifyNoiseSweepModule to return SovereignAuthorityTerminal when authorityEffectNone is true, falsifying noise_sweeps_are_not_authority_terminals_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp5qk6k2ot.lean:148:2: error: Tactic `decide` proved that the proposition\n  classifyNoiseSweepModule true = SweepTerminalStatus.DiagnosticSweepNotAuthorityTerminal \u2227\n    classifyNoiseSweepModule true \u2260 SweepTerminalStatus.SovereignAuthorityTerminal\nis false\n'TetronGf2Homology.tetron_disk_cylinder_torus_euler_and_betti_formulas' depends on axioms: [propext]\n'CampaignTfq0183Imple"
+      },
+      {
+        "id": "M4_python_status_claim_legacy_tetron_carrier_present",
+        "description": "Mutate repoTfq0183PythonStatus from <false, true, true> to <true, true, true>, falsifying missing_tetron_carrier_py_recorded_and_repaired_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp45uedwv4.lean:166:2: error: Tactic `decide` proved that the proposition\n  repoTfq0183PythonStatus.legacyTetronCarrierPyPresent = false \u2227\n    repoTfq0183PythonStatus.majoranaNoiseSweepPyPresent = true \u2227\n      repoTfq0183PythonStatus.independentCheckerPresent = true\nis false\n'TetronGf2Homology.tetron_disk_cylinder_torus_euler_and_betti_formulas' depends on axioms: [propext]\n'Ca"
+      },
+      {
+        "id": "M5_tetron_crate_model_claim_physical_mzm",
+        "description": "Mutate tetronCrateModel provesPhysicalMajoranaZeroModes from false to true, falsifying gf2_cell_incidence_is_not_superconducting_device_proof_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpdscd3s7p.lean:186:2: error: Tactic `decide` proved that the proposition\n  tetronCrateModel.checksGf2BoundaryZero = true \u2227\n    tetronCrateModel.computesGf2BettiDimH1 = true \u2227\n      tetronCrateModel.modelsSuperconductingGap = false \u2227 tetronCrateModel.provesPhysicalMajoranaZeroModes = false\nis false\n'TetronGf2Homology.tetron_disk_cylinder_torus_euler_and_betti_formulas' depends "
+      },
+      {
+        "id": "M6_repo_ledger_claim_promotion_allowed",
+        "description": "Mutate tfq0183RepoLedger promotesTetronWordingPastFence from false to true, falsifying tfq0183_tetron_gf2_diagnostic_and_noise_scope_ledger_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpyl_8bxkn.lean:211:2: error: Tactic `decide` proved that the proposition\n  tfq0183RepoLedger.certifiesGf2TetronHomology = true \u2227\n    tfq0183RepoLedger.certifiesSkewSymmetricNoiseInvariants = true \u2227\n      tfq0183RepoLedger.keepsTetronInsideGf2DiagnosticFence = true \u2227\n        tfq0183RepoLedger.withholdsHardwareReading = true \u2227\n          tfq0183RepoLedger.treatsNoiseSweepsAsAuthorityTerminal = fals"
+      }
+    ]
+  }
+}

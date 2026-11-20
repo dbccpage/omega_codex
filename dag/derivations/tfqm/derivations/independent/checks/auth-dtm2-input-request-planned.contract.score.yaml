@@ -1,0 +1,694 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "checks/independent/auth-dtm2-input-request-planned.py",
+  "assurance": "Completed L4B assessment of the exact source and stated finite boundary; previous records remain intact.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "checks/independent/auth-dtm2-input-request-planned.py",
+      "sha256": "e648759c992cca6af3dee4c84e7df0d07199348ed0a5784212beae659846b171"
+    },
+    "audited_consumers": [
+      {
+        "path": "dag/research/campaign_auth-dtm2-input-request-planned_lean_replay.json",
+        "sha256": "cee67ff0da86593cb9d1bf0dde9a4bfbeec038466d2c64e0f5cb886db23187e4"
+      },
+      {
+        "path": "docs/overclaim/reviews/2026-10-25_pr-371-repair.md",
+        "sha256": "e4966a1d4cf512481c996d73ccf1d95c557ee1a3414c7e11385392a46f9ad8ec"
+      },
+      {
+        "path": "dag/research/pr_batch_source_validation.json",
+        "sha256": "e45bfda9bf85ccd098c2a2686f3e33663c8c7a9d15d8940c58f882e71df764dd"
+      },
+      {
+        "path": "docs/overclaim/reviews/2026-10-25_campaign-auth-dtm2-input-request-planned-precommit.md",
+        "sha256": "7fadba28037d9e33c167a45948d64032b1971f7d44a3adef8456e1f85edf78f6"
+      },
+      {
+        "path": "dag/research/pr_371_review_replay.json",
+        "sha256": "1bf047c71d654e63a7e5893fa3b440c8416a892bf72c75e03702e94386532d06"
+      },
+      {
+        "path": "checks/tests/test_authority_checkers.py",
+        "sha256": "8ef1bc0990d3f56dbed9c370a525e3488cab336a5d2018b49daacf474543d330",
+        "state": "new contract suite"
+      },
+      {
+        "path": ".github/workflows/reviewed-checkers.yml",
+        "sha256": "7f21eb161a8286b69694898364335e0a2630aa42322894c4ffe0088e7beb6244",
+        "state": "proposed workflow"
+      }
+    ],
+    "boundaries": [
+      "No continuum theorem, physical identification or hosted CI result is inferred.",
+      "The original closed Lean results are preserved; new Python framing and finite quotient algorithms are tested implementations, not new formal theorems. The direct-candidate verifier checks only its declared record slice.",
+      "Shared mathematical helpers are common dependencies, not independent confirmations; the test oracles use separate formulations.",
+      "Historical receipts retain their original case counts and source scope; current labels are retention decisions, not perfection claims."
+    ],
+    "bounded_context": "Independent request framing, finite behavior quotient and direct-candidate ceiling verification. No evaluator agreement, infinite-language theorem or authorization is inferred.",
+    "consumer_boundary": "Existing standalone script paths and the reviewed dynamic loader are preserved. Added codec/quotient checks are Python-only bounded artifacts; historical closed Lean theorems and imported/open scientific statuses are not promoted. The carrier script now checks the actual direct-candidate slice, not the full structural validator.",
+    "contract_urn": "urn:tfqm:checker-review:2026-11-03:auth-dtm2-input-request-planned",
+    "evidence": [
+      {
+        "path": "reviews/repository_file_review/2026-11-03-authority-checkers.md",
+        "sha256": "186b5d1403777bcdbc7406a28bcec4618bb0f3cf5b1c47d2ff0d8d54446e40a0"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-authority-requirements.json",
+        "sha256": "afb27eb76b0f60340ce18da1d483245c2e935eac98f2d3a0a1dcacca6cc1f995"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-authority-quality-atlas.json",
+        "sha256": "4f652dbd92893c06fb931530e1ed2313d5be432233a55bb6d2b5cd6d1e90f406"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-authority-mutations-final.json",
+        "sha256": "ffe138ae67a24bb581cbaa18e1b569be7875f1c18daf2cf009e61de534ed02aa"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-authority-mutations-adjudicated.json",
+        "sha256": "fb8a370b6b987693b0ac26c85fd0f47e23bfc57f2a01c2e89c05095b81fa699f"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      },
+      {
+        "path": "checks/tests/authority_mutations.json",
+        "sha256": "2c2ce2b3c9de1272aafb314288ce22e3a1fd992232a3bf5d299d8918e9291be6"
+      }
+    ],
+    "failure_policy": "Token/table/record boundaries validate before dependent operations; typed input/resource/check/duplicate failures pass through Outcome/evaluate and CLI. File reads and JSON nesting are bounded and handles close before validation. Unexpected programming errors and cancellation propagate; invocation and test resources have explicit ownership.",
+    "operational_cost": "At most 4096 encoded tokens, each at most 4096 bits. Snapshot admission, encoding and decoding take O(n) token operations/storage, with no iteration proportional to fuel and no evaluator. Header/fuel/machine length occupy three tokens; combined payload is at most 4093.",
+    "origin": {
+      "path": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+      "sha256": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651"
+    },
+    "owned_invariants": [
+      "Natural tokens and table outputs exclude bool/float; predicate and selection flags require exact bool; status values use a validated closed vocabulary.",
+      "Every success count is the number of executed require calls, with conjunctions counted as one obligation.",
+      "No production assert; strict pinned mypy passes; one class per file at most.",
+      "All current source, evidence, formal origins and historical companion entries are digest-bound."
+    ],
+    "requirements": [
+      {
+        "requirement": "Admit exact natural tokens, snapshot both payload segments and enforce the combined framing budget; keep one immutable request value object with explicit fuel/machine/input meanings.",
+        "requirement_id": "TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-1",
+        "symbols": [
+          "_tokens",
+          "RequestEnvelope",
+          "RequestEnvelope.__post_init__"
+        ],
+        "tests": [
+          "AuthorityCheckerTests.test_request_every_token_boundary",
+          "AuthorityCheckerTests.test_request_snapshot_immutability_and_resource_endpoints"
+        ]
+      },
+      {
+        "requirement": "Encode header 1, fuel, machine length and payload; decode all syntactically valid bounded envelopes, reject wrong/truncated/oversized/malformed framing and return typed outcomes. Empty payload segments are permitted and carry no machine-validity claim.",
+        "requirement_id": "TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-2",
+        "symbols": [
+          "RequestEnvelope.encode",
+          "RequestEnvelope.decode",
+          "_decode"
+        ],
+        "tests": [
+          "AuthorityCheckerTests.test_request_round_trip_and_independent_layout",
+          "AuthorityCheckerTests.test_request_every_token_boundary",
+          "AuthorityCheckerTests.test_request_snapshot_immutability_and_resource_endpoints"
+        ]
+      },
+      {
+        "requirement": "Replay the original closed word and malformed controls with invocation-local accounting, no import-time execution and no evaluator/authorization claim.",
+        "requirement_id": "TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-3",
+        "symbols": [
+          "main"
+        ],
+        "tests": [
+          "AuthorityCheckerTests.test_current_source_cli_and_repeatability"
+        ]
+      }
+    ],
+    "role": "Bounded request-envelope codec with immutable framing value object, explicit token/length budgets and Railway decoding",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "RequestEnvelope",
+      "RequestEnvelope.__post_init__",
+      "RequestEnvelope.decode",
+      "RequestEnvelope.encode",
+      "_decode",
+      "_tokens",
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1095,
+      "original_paths": [
+        "checks/independent/auth-dtm2-input-request-planned.py#pr-371-review-auth-dtm2-input-request-planned"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df\"\n  },\n  \"boundaries\": [\n    \"Finite recomputation does not replace a universally quantified Lean theorem.\",\n    \"No production API or broad target closure is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:pr-review:371:auth-dtm2-input-request-planned\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_371_review_replay.json\",\n      \"sha256\": \"ea5843a99b9d203ac1185631f6e81f45721cc51d9346eee9ecb414da3c098960\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-25_pr-371-repair.md\",\n      \"sha256\": \"e4966a1d4cf512481c996d73ccf1d95c557ee1a3414c7e11385392a46f9ad8ec\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Independent bounded arithmetic recomputation for AUTH-DTM2-INPUT-REQUEST-PLANNED\"\n  ],\n  \"purpose\": \"Independent bounded arithmetic recomputation for AUTH-DTM2-INPUT-REQUEST-PLANNED\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"check\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df"
+        },
+        "boundaries": [
+          "Finite recomputation does not replace a universally quantified Lean theorem.",
+          "No production API or broad target closure is claimed."
+        ],
+        "contract_urn": "urn:tfqm:pr-review:371:auth-dtm2-input-request-planned",
+        "evidence": [
+          {
+            "path": "dag/research/pr_371_review_replay.json",
+            "sha256": "ea5843a99b9d203ac1185631f6e81f45721cc51d9346eee9ecb414da3c098960"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-25_pr-371-repair.md",
+            "sha256": "e4966a1d4cf512481c996d73ccf1d95c557ee1a3414c7e11385392a46f9ad8ec"
+          }
+        ],
+        "owned_invariants": [
+          "Independent bounded arithmetic recomputation for AUTH-DTM2-INPUT-REQUEST-PLANNED"
+        ],
+        "purpose": "Independent bounded arithmetic recomputation for AUTH-DTM2-INPUT-REQUEST-PLANNED",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "check"
+        ]
+      },
+      "sha256": "9732e05dc04e0009f341da469996a6ec1d8f365a898b0c87d6e3f1d5b4952370"
+    },
+    {
+      "bytes": 1351,
+      "original_paths": [
+        "checks/independent/auth-dtm2-input-request-planned.contract.score.yaml#systematic-file-review-auth-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df\"\n  },\n  \"boundaries\": [\n    \"The fixture does not establish a general authorization carrier, evaluator, or Rice theorem.\",\n    \"No repository implementation is imported by this standalone checker.\",\n    \"The review identifies existing deviations; this contract is not a certification.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:file-review:2026-11-02:auth-dtm2-input-request-planned\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-auth.md\",\n      \"sha256\": \"53967d07de450c276e168e317304235d01912fb439f2f272995ac9e3eef9504b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The observed check is limited to the exact closed fixture stated in the review.\",\n    \"A detected mismatch must produce a nonzero command result.\",\n    \"Expected invalid inputs should be represented by explicit typed failures when an input boundary is supplied.\"\n  ],\n  \"purpose\": \"One fixed request list and missing-header fixture.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"check\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df"
+        },
+        "boundaries": [
+          "The fixture does not establish a general authorization carrier, evaluator, or Rice theorem.",
+          "No repository implementation is imported by this standalone checker.",
+          "The review identifies existing deviations; this contract is not a certification."
+        ],
+        "contract_urn": "urn:tfqm:file-review:2026-11-02:auth-dtm2-input-request-planned",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-auth.md",
+            "sha256": "53967d07de450c276e168e317304235d01912fb439f2f272995ac9e3eef9504b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "The observed check is limited to the exact closed fixture stated in the review.",
+          "A detected mismatch must produce a nonzero command result.",
+          "Expected invalid inputs should be represented by explicit typed failures when an input boundary is supplied."
+        ],
+        "purpose": "One fixed request list and missing-header fixture.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "check"
+        ]
+      },
+      "sha256": "d2752324cbda237b269ecda16abd4c36fd5cfcbcc46113e9bf47ff23d4bb1d31"
+    },
+    {
+      "bytes": 2361,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"6f0caa2b67e7061d30e1589f907b09230a86ace97e717706465866a4d627266e\"\n  },\n  \"boundaries\": [\n    \"Finite supplied models do not discharge unimplemented general, continuum or physical statements.\",\n    \"Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.\",\n    \"This contract does not establish the requested L4B acceptance floor or hosted-CI success.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:review-repair:2026-11-02:auth-dtm2-input-request-planned\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"imports\": [\n    \"__future__\",\n    \"checker_support.boundary\",\n    \"pathlib\",\n    \"sys\"\n  ],\n  \"owned_invariants\": [\n    \"Current source identity and callable scope are bound by this contract and the exact retest receipt.\",\n    \"Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.\",\n    \"No executable assertions are relied on; regression verifies normal and optimized Python.\",\n    \"Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries.\"\n  ],\n  \"purpose\": \"Independent check for one closed AUTH-DTM2 request list.\\n\\nRecomputes the concatenation and one missing header.\\nImports checker infrastructure only; no production implementation. No evaluator.\",\n  \"role\": \"independent finite checker\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"check\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "6f0caa2b67e7061d30e1589f907b09230a86ace97e717706465866a4d627266e"
+        },
+        "boundaries": [
+          "Finite supplied models do not discharge unimplemented general, continuum or physical statements.",
+          "Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.",
+          "This contract does not establish the requested L4B acceptance floor or hosted-CI success."
+        ],
+        "contract_urn": "urn:tfqm:review-repair:2026-11-02:auth-dtm2-input-request-planned",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "imports": [
+          "__future__",
+          "checker_support.boundary",
+          "pathlib",
+          "sys"
+        ],
+        "owned_invariants": [
+          "Current source identity and callable scope are bound by this contract and the exact retest receipt.",
+          "Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.",
+          "No executable assertions are relied on; regression verifies normal and optimized Python.",
+          "Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries."
+        ],
+        "purpose": "Independent check for one closed AUTH-DTM2 request list.\n\nRecomputes the concatenation and one missing header.\nImports checker infrastructure only; no production implementation. No evaluator.",
+        "role": "independent finite checker",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "check",
+          "main"
+        ]
+      },
+      "sha256": "ab335bdc0b52a6dbeade41ef95163fe948a673a1e10d7f2978573db325889cb2"
+    },
+    {
+      "bytes": 7408,
+      "original_paths": [
+        "authority-checker-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"e648759c992cca6af3dee4c84e7df0d07199348ed0a5784212beae659846b171\"\n  },\n  \"audited_consumers\": [\n    {\n      \"path\": \"dag/research/campaign_auth-dtm2-input-request-planned_lean_replay.json\",\n      \"sha256\": \"cee67ff0da86593cb9d1bf0dde9a4bfbeec038466d2c64e0f5cb886db23187e4\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-25_pr-371-repair.md\",\n      \"sha256\": \"e4966a1d4cf512481c996d73ccf1d95c557ee1a3414c7e11385392a46f9ad8ec\"\n    },\n    {\n      \"path\": \"dag/research/pr_batch_source_validation.json\",\n      \"sha256\": \"e45bfda9bf85ccd098c2a2686f3e33663c8c7a9d15d8940c58f882e71df764dd\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-25_campaign-auth-dtm2-input-request-planned-precommit.md\",\n      \"sha256\": \"7fadba28037d9e33c167a45948d64032b1971f7d44a3adef8456e1f85edf78f6\"\n    },\n    {\n      \"path\": \"dag/research/pr_371_review_replay.json\",\n      \"sha256\": \"1bf047c71d654e63a7e5893fa3b440c8416a892bf72c75e03702e94386532d06\"\n    },\n    {\n      \"path\": \"checks/tests/test_authority_checkers.py\",\n      \"sha256\": \"8ef1bc0990d3f56dbed9c370a525e3488cab336a5d2018b49daacf474543d330\",\n      \"state\": \"new contract suite\"\n    },\n    {\n      \"path\": \".github/workflows/reviewed-checkers.yml\",\n      \"sha256\": \"7f21eb161a8286b69694898364335e0a2630aa42322894c4ffe0088e7beb6244\",\n      \"state\": \"proposed workflow\"\n    }\n  ],\n  \"boundaries\": [\n    \"No continuum theorem, physical identification or hosted CI result is inferred.\",\n    \"The original closed Lean results are preserved; new Python framing and finite quotient algorithms are tested implementations, not new formal theorems. The direct-candidate verifier checks only its declared record slice.\",\n    \"Shared mathematical helpers are common dependencies, not independent confirmations; the test oracles use separate formulations.\",\n    \"Historical receipts retain their original case counts and source scope; current labels are retention decisions, not perfection claims.\"\n  ],\n  \"bounded_context\": \"Independent request framing, finite behavior quotient and direct-candidate ceiling verification. No evaluator agreement, infinite-language theorem or authorization is inferred.\",\n  \"consumer_boundary\": \"Existing standalone script paths and the reviewed dynamic loader are preserved. Added codec/quotient checks are Python-only bounded artifacts; historical closed Lean theorems and imported/open scientific statuses are not promoted. The carrier script now checks the actual direct-candidate slice, not the full structural validator.\",\n  \"contract_urn\": \"urn:tfqm:checker-review:2026-11-03:auth-dtm2-input-request-planned\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-checkers.md\",\n      \"sha256\": \"186b5d1403777bcdbc7406a28bcec4618bb0f3cf5b1c47d2ff0d8d54446e40a0\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-requirements.json\",\n      \"sha256\": \"afb27eb76b0f60340ce18da1d483245c2e935eac98f2d3a0a1dcacca6cc1f995\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-quality-atlas.json\",\n      \"sha256\": \"4f652dbd92893c06fb931530e1ed2313d5be432233a55bb6d2b5cd6d1e90f406\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-mutations-final.json\",\n      \"sha256\": \"ffe138ae67a24bb581cbaa18e1b569be7875f1c18daf2cf009e61de534ed02aa\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-mutations-adjudicated.json\",\n      \"sha256\": \"fb8a370b6b987693b0ac26c85fd0f47e23bfc57f2a01c2e89c05095b81fa699f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/authority_mutations.json\",\n      \"sha256\": \"2c2ce2b3c9de1272aafb314288ce22e3a1fd992232a3bf5d299d8918e9291be6\"\n    }\n  ],\n  \"failure_policy\": \"Token/table/record boundaries validate before dependent operations; typed input/resource/check/duplicate failures pass through Outcome/evaluate and CLI. File reads and JSON nesting are bounded and handles close before validation. Unexpected programming errors and cancellation propagate; invocation and test resources have explicit ownership.\",\n  \"operational_cost\": \"At most 4096 encoded tokens, each at most 4096 bits. Snapshot admission, encoding and decoding take O(n) token operations/storage, with no iteration proportional to fuel and no evaluator. Header/fuel/machine length occupy three tokens; combined payload is at most 4093.\",\n  \"origin\": {\n    \"path\": \"lean4/ComputabilityDtm2InputRequestPlanned.lean\",\n    \"sha256\": \"ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651\"\n  },\n  \"owned_invariants\": [\n    \"Natural tokens and table outputs exclude bool/float; predicate and selection flags require exact bool; status values use a validated closed vocabulary.\",\n    \"Every success count is the number of executed require calls, with conjunctions counted as one obligation.\",\n    \"No production assert; strict pinned mypy passes; one class per file at most.\",\n    \"All current source, evidence, formal origins and historical companion entries are digest-bound.\"\n  ],\n  \"requirements\": [\n    {\n      \"requirement\": \"Admit exact natural tokens, snapshot both payload segments and enforce the combined framing budget; keep one immutable request value object with explicit fuel/machine/input meanings.\",\n      \"requirement_id\": \"TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-1\",\n      \"symbols\": [\n        \"_tokens\",\n        \"RequestEnvelope\",\n        \"RequestEnvelope.__post_init__\"\n      ],\n      \"tests\": [\n        \"AuthorityCheckerTests.test_request_every_token_boundary\",\n        \"AuthorityCheckerTests.test_request_snapshot_immutability_and_resource_endpoints\"\n      ]\n    },\n    {\n      \"requirement\": \"Encode header 1, fuel, machine length and payload; decode all syntactically valid bounded envelopes, reject wrong/truncated/oversized/malformed framing and return typed outcomes. Empty payload segments are permitted and carry no machine-validity claim.\",\n      \"requirement_id\": \"TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-2\",\n      \"symbols\": [\n        \"RequestEnvelope.encode\",\n        \"RequestEnvelope.decode\",\n        \"_decode\"\n      ],\n      \"tests\": [\n        \"AuthorityCheckerTests.test_request_round_trip_and_independent_layout\",\n        \"AuthorityCheckerTests.test_request_every_token_boundary\",\n        \"AuthorityCheckerTests.test_request_snapshot_immutability_and_resource_endpoints\"\n      ]\n    },\n    {\n      \"requirement\": \"Replay the original closed word and malformed controls with invocation-local accounting, no import-time execution and no evaluator/authorization claim.\",\n      \"requirement_id\": \"TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-3\",\n      \"symbols\": [\n        \"main\"\n      ],\n      \"tests\": [\n        \"AuthorityCheckerTests.test_current_source_cli_and_repeatability\"\n      ]\n    }\n  ],\n  \"role\": \"Bounded request-envelope codec with immutable framing value object, explicit token/length budgets and Railway decoding\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RequestEnvelope\",\n    \"RequestEnvelope.__post_init__\",\n    \"RequestEnvelope.decode\",\n    \"RequestEnvelope.encode\",\n    \"_decode\",\n    \"_tokens\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "e648759c992cca6af3dee4c84e7df0d07199348ed0a5784212beae659846b171"
+        },
+        "audited_consumers": [
+          {
+            "path": "dag/research/campaign_auth-dtm2-input-request-planned_lean_replay.json",
+            "sha256": "cee67ff0da86593cb9d1bf0dde9a4bfbeec038466d2c64e0f5cb886db23187e4"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-25_pr-371-repair.md",
+            "sha256": "e4966a1d4cf512481c996d73ccf1d95c557ee1a3414c7e11385392a46f9ad8ec"
+          },
+          {
+            "path": "dag/research/pr_batch_source_validation.json",
+            "sha256": "e45bfda9bf85ccd098c2a2686f3e33663c8c7a9d15d8940c58f882e71df764dd"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-25_campaign-auth-dtm2-input-request-planned-precommit.md",
+            "sha256": "7fadba28037d9e33c167a45948d64032b1971f7d44a3adef8456e1f85edf78f6"
+          },
+          {
+            "path": "dag/research/pr_371_review_replay.json",
+            "sha256": "1bf047c71d654e63a7e5893fa3b440c8416a892bf72c75e03702e94386532d06"
+          },
+          {
+            "path": "checks/tests/test_authority_checkers.py",
+            "sha256": "8ef1bc0990d3f56dbed9c370a525e3488cab336a5d2018b49daacf474543d330",
+            "state": "new contract suite"
+          },
+          {
+            "path": ".github/workflows/reviewed-checkers.yml",
+            "sha256": "7f21eb161a8286b69694898364335e0a2630aa42322894c4ffe0088e7beb6244",
+            "state": "proposed workflow"
+          }
+        ],
+        "boundaries": [
+          "No continuum theorem, physical identification or hosted CI result is inferred.",
+          "The original closed Lean results are preserved; new Python framing and finite quotient algorithms are tested implementations, not new formal theorems. The direct-candidate verifier checks only its declared record slice.",
+          "Shared mathematical helpers are common dependencies, not independent confirmations; the test oracles use separate formulations.",
+          "Historical receipts retain their original case counts and source scope; current labels are retention decisions, not perfection claims."
+        ],
+        "bounded_context": "Independent request framing, finite behavior quotient and direct-candidate ceiling verification. No evaluator agreement, infinite-language theorem or authorization is inferred.",
+        "consumer_boundary": "Existing standalone script paths and the reviewed dynamic loader are preserved. Added codec/quotient checks are Python-only bounded artifacts; historical closed Lean theorems and imported/open scientific statuses are not promoted. The carrier script now checks the actual direct-candidate slice, not the full structural validator.",
+        "contract_urn": "urn:tfqm:checker-review:2026-11-03:auth-dtm2-input-request-planned",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-checkers.md",
+            "sha256": "186b5d1403777bcdbc7406a28bcec4618bb0f3cf5b1c47d2ff0d8d54446e40a0"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-requirements.json",
+            "sha256": "afb27eb76b0f60340ce18da1d483245c2e935eac98f2d3a0a1dcacca6cc1f995"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-quality-atlas.json",
+            "sha256": "4f652dbd92893c06fb931530e1ed2313d5be432233a55bb6d2b5cd6d1e90f406"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-mutations-final.json",
+            "sha256": "ffe138ae67a24bb581cbaa18e1b569be7875f1c18daf2cf009e61de534ed02aa"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-mutations-adjudicated.json",
+            "sha256": "fb8a370b6b987693b0ac26c85fd0f47e23bfc57f2a01c2e89c05095b81fa699f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/authority_mutations.json",
+            "sha256": "2c2ce2b3c9de1272aafb314288ce22e3a1fd992232a3bf5d299d8918e9291be6"
+          }
+        ],
+        "failure_policy": "Token/table/record boundaries validate before dependent operations; typed input/resource/check/duplicate failures pass through Outcome/evaluate and CLI. File reads and JSON nesting are bounded and handles close before validation. Unexpected programming errors and cancellation propagate; invocation and test resources have explicit ownership.",
+        "operational_cost": "At most 4096 encoded tokens, each at most 4096 bits. Snapshot admission, encoding and decoding take O(n) token operations/storage, with no iteration proportional to fuel and no evaluator. Header/fuel/machine length occupy three tokens; combined payload is at most 4093.",
+        "origin": {
+          "path": "lean4/ComputabilityDtm2InputRequestPlanned.lean",
+          "sha256": "ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651"
+        },
+        "owned_invariants": [
+          "Natural tokens and table outputs exclude bool/float; predicate and selection flags require exact bool; status values use a validated closed vocabulary.",
+          "Every success count is the number of executed require calls, with conjunctions counted as one obligation.",
+          "No production assert; strict pinned mypy passes; one class per file at most.",
+          "All current source, evidence, formal origins and historical companion entries are digest-bound."
+        ],
+        "requirements": [
+          {
+            "requirement": "Admit exact natural tokens, snapshot both payload segments and enforce the combined framing budget; keep one immutable request value object with explicit fuel/machine/input meanings.",
+            "requirement_id": "TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-1",
+            "symbols": [
+              "_tokens",
+              "RequestEnvelope",
+              "RequestEnvelope.__post_init__"
+            ],
+            "tests": [
+              "AuthorityCheckerTests.test_request_every_token_boundary",
+              "AuthorityCheckerTests.test_request_snapshot_immutability_and_resource_endpoints"
+            ]
+          },
+          {
+            "requirement": "Encode header 1, fuel, machine length and payload; decode all syntactically valid bounded envelopes, reject wrong/truncated/oversized/malformed framing and return typed outcomes. Empty payload segments are permitted and carry no machine-validity claim.",
+            "requirement_id": "TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-2",
+            "symbols": [
+              "RequestEnvelope.encode",
+              "RequestEnvelope.decode",
+              "_decode"
+            ],
+            "tests": [
+              "AuthorityCheckerTests.test_request_round_trip_and_independent_layout",
+              "AuthorityCheckerTests.test_request_every_token_boundary",
+              "AuthorityCheckerTests.test_request_snapshot_immutability_and_resource_endpoints"
+            ]
+          },
+          {
+            "requirement": "Replay the original closed word and malformed controls with invocation-local accounting, no import-time execution and no evaluator/authorization claim.",
+            "requirement_id": "TFQM-AUTH-REVIEW-AUTH-DTM2-INPUT-REQUEST-PLANNED-3",
+            "symbols": [
+              "main"
+            ],
+            "tests": [
+              "AuthorityCheckerTests.test_current_source_cli_and_repeatability"
+            ]
+          }
+        ],
+        "role": "Bounded request-envelope codec with immutable framing value object, explicit token/length budgets and Railway decoding",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RequestEnvelope",
+          "RequestEnvelope.__post_init__",
+          "RequestEnvelope.decode",
+          "RequestEnvelope.encode",
+          "_decode",
+          "_tokens",
+          "main"
+        ]
+      },
+      "sha256": "1688daebf9bbedc44bc475df1f4caba9459dd17fabcd84b902cd989bfa8aaff9"
+    }
+  ],
+  "current_contract": "1688daebf9bbedc44bc475df1f4caba9459dd17fabcd84b902cd989bfa8aaff9",
+  "current_scoring": "ac15d8f47d94b32aefa1a103c804e81a212544b22940d9a979da1a66b7366b36",
+  "history_order": "append order; exact UTF-8 records retained",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2120,
+      "original_paths": [
+        "checks/independent/auth-dtm2-input-request-planned.py#pr-371-review-auth-dtm2-input-request-planned"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df\"\n  },\n  \"assessment_id\": \"pr-371-review-auth-dtm2-input-request-planned\",\n  \"basis\": {\n    \"G1\": \"Inspected source and exported statements against the narrowed node, with content hashes and scope recorded in the review evidence.\",\n    \"G2\": \"Exact integer/finite arithmetic for the declared examples; the independent check and Lean kernel replay passed. No continuum or original broad target is inferred.\",\n    \"G3\": \"Declared local verification path; Lean axiom output is checked against propext, Classical.choice and Quot.sound. No external model or production authority is exercised.\",\n    \"G4\": \"Kernel replay and independent recomputation are recorded. Production-scale verification, exhaustive mutation accounting, and broader target coverage are not established.\",\n    \"G5\": \"Small local definitions and bounded validation; no production lifecycle or whole-workspace performance claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-25T17:40:26.705101+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_371_review_replay.json\",\n      \"sha256\": \"ea5843a99b9d203ac1185631f6e81f45721cc51d9346eee9ecb414da3c098960\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-25_pr-371-repair.md\",\n      \"sha256\": \"e4966a1d4cf512481c996d73ccf1d95c557ee1a3414c7e11385392a46f9ad8ec\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Independent bounded arithmetic recomputation for AUTH-DTM2-INPUT-REQUEST-PLANNED This assessment does not claim L4 production architecture.\",\n  \"open_higher_grade_findings\": [\n    \"Finite recomputation does not replace a universally quantified Lean theorem.\",\n    \"No production API or broad target closure is claimed.\"\n  ],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df"
+        },
+        "assessment_id": "pr-371-review-auth-dtm2-input-request-planned",
+        "basis": {
+          "G1": "Inspected source and exported statements against the narrowed node, with content hashes and scope recorded in the review evidence.",
+          "G2": "Exact integer/finite arithmetic for the declared examples; the independent check and Lean kernel replay passed. No continuum or original broad target is inferred.",
+          "G3": "Declared local verification path; Lean axiom output is checked against propext, Classical.choice and Quot.sound. No external model or production authority is exercised.",
+          "G4": "Kernel replay and independent recomputation are recorded. Production-scale verification, exhaustive mutation accounting, and broader target coverage are not established.",
+          "G5": "Small local definitions and bounded validation; no production lifecycle or whole-workspace performance claim."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-25T17:40:26.705101+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_371_review_replay.json",
+            "sha256": "ea5843a99b9d203ac1185631f6e81f45721cc51d9346eee9ecb414da3c098960"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-25_pr-371-repair.md",
+            "sha256": "e4966a1d4cf512481c996d73ccf1d95c557ee1a3414c7e11385392a46f9ad8ec"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Independent bounded arithmetic recomputation for AUTH-DTM2-INPUT-REQUEST-PLANNED This assessment does not claim L4 production architecture.",
+        "open_higher_grade_findings": [
+          "Finite recomputation does not replace a universally quantified Lean theorem.",
+          "No production API or broad target closure is claimed."
+        ],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "4076d7befc8463ccf1860e0d70ed35664ed770987df3247d846b928a4b6eb549"
+    },
+    {
+      "bytes": 1689,
+      "original_paths": [
+        "checks/independent/auth-dtm2-input-request-planned.contract.score.yaml#systematic-file-review-auth-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df\"\n  },\n  \"assessment_id\": \"systematic-file-review-auth-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Historical evidence and claim scope are discussed in the review.\",\n    \"G2\": \"Finite fixture only; full gate assessment not performed.\",\n    \"G3\": \"Failure and invalid-input boundaries are discussed in the review.\",\n    \"G4\": \"Full verification and mutation evidence was not assessed.\",\n    \"G5\": \"Full structural and resource metrics were not assessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T03:44:55.346194+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-auth.md\",\n      \"sha256\": \"53967d07de450c276e168e317304235d01912fb439f2f272995ac9e3eef9504b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_basis\": \"Small script processing one literal fixture and straightforward comparisons; no general production architecture is implemented.\",\n  \"open_findings\": [\n    \"Historical replay evidence has a changed digest; full gate evidence remains unassessed.\"\n  ],\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"At least one gate is unassessed. The requested L4B floor is not established; no completed score token is asserted.\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "b135684142c5641965411c599eed85bf7de4cd07fbaaf6ef1d50779aa5acb7df"
+        },
+        "assessment_id": "systematic-file-review-auth-2026-11-02",
+        "basis": {
+          "G1": "Historical evidence and claim scope are discussed in the review.",
+          "G2": "Finite fixture only; full gate assessment not performed.",
+          "G3": "Failure and invalid-input boundaries are discussed in the review.",
+          "G4": "Full verification and mutation evidence was not assessed.",
+          "G5": "Full structural and resource metrics were not assessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T03:44:55.346194+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-auth.md",
+            "sha256": "53967d07de450c276e168e317304235d01912fb439f2f272995ac9e3eef9504b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L1",
+        "level_basis": "Small script processing one literal fixture and straightforward comparisons; no general production architecture is implemented.",
+        "open_findings": [
+          "Historical replay evidence has a changed digest; full gate evidence remains unassessed."
+        ],
+        "profile": "Exact",
+        "refusal_reason": "At least one gate is unassessed. The requested L4B floor is not established; no completed score token is asserted.",
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "08949ddeaedcb7f5e2b71de58bb8ae561c3518c38082412eaeeb7ba447d44616"
+    },
+    {
+      "bytes": 2908,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"6f0caa2b67e7061d30e1589f907b09230a86ace97e717706465866a4d627266e\"\n  },\n  \"assessment_id\": \"review-repair-retest-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.\",\n    \"G2\": \"Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.\",\n    \"G3\": \"Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.\",\n    \"G4\": \"24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.\",\n    \"G5\": \"Maximum Radon cyclomatic complexity 1; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T04:29:31.818348+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_basis\": \"Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.\",\n  \"open_findings\": [\n    \"Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted.\"\n  ],\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.\",\n  \"resolved_findings\": [\n    \"Import-safe, per-run closed fixture; active failures propagate through the Railway/CLI boundary. Does not claim an encoder/decoder or an infinite-machine theorem.\"\n  ],\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "6f0caa2b67e7061d30e1589f907b09230a86ace97e717706465866a4d627266e"
+        },
+        "assessment_id": "review-repair-retest-2026-11-02",
+        "basis": {
+          "G1": "Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.",
+          "G2": "Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.",
+          "G3": "Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.",
+          "G4": "24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.",
+          "G5": "Maximum Radon cyclomatic complexity 1; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T04:29:31.818348+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L1",
+        "level_basis": "Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.",
+        "open_findings": [
+          "Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted."
+        ],
+        "profile": "Exact",
+        "refusal_reason": "The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.",
+        "resolved_findings": [
+          "Import-safe, per-run closed fixture; active failures propagate through the Railway/CLI boundary. Does not claim an encoder/decoder or an infinite-machine theorem."
+        ],
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "4e4a37b3f9497e20b006a52248fe0ba1b4746f9cca70ca429aec632ee726fef4"
+    },
+    {
+      "bytes": 3608,
+      "original_paths": [
+        "authority-checker-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/auth-dtm2-input-request-planned.py\",\n    \"sha256\": \"e648759c992cca6af3dee4c84e7df0d07199348ed0a5784212beae659846b171\"\n  },\n  \"assessment_id\": \"authority-checker-production-review-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Every declaration is mapped to requirements/tests; exact origins and consumer references are audited, with finite/supplied-model boundaries and AuthorityEffect None.\",\n    \"G2\": \"Runtime schemas and immutable value objects enforce exact natural tokens, finite total tables, exact bool flags, typed status fields and source byte/container budgets. Independent layout and pairwise equivalence oracles support generated properties.\",\n    \"G3\": \"Expected failures are typed and nonzero at CLI; negative and injected-fault tests cover admitted boundaries. Finite bounded loops and valid matrix/tuple indices are reviewed. Imports/capture/process lifecycles preserve cancellation and restore state.\",\n    \"G4\": \"16 contract groups and 24 first-25 integration groups pass normal and optimized Python; pinned strict mypy passes. Of 43 retained critical-path mutants, 42 are killed and one is proven equivalent under the typed-result contract; the raw survivor stays visible. The atlas-path and additive-test amendments reconstruct prior hashes and final integration is retested.\",\n    \"G5\": \"CCN 4, cognitive 3, nesting 1; one class or fewer. At most 4096 encoded tokens, each at most 4096 bits. Snapshot admission, encoding and decoding take O(n) token operations/storage, with no iteration proportional to fuel and no evaluator. Header/fuel/machine length occupy three tokens; combined payload is at most 4093.\"\n  },\n  \"composite_grade\": \"B\",\n  \"evaluation_timestamp\": \"2026-11-03T06:38:19.041532+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-checkers.md\",\n      \"sha256\": \"186b5d1403777bcdbc7406a28bcec4618bb0f3cf5b1c47d2ff0d8d54446e40a0\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-requirements.json\",\n      \"sha256\": \"afb27eb76b0f60340ce18da1d483245c2e935eac98f2d3a0a1dcacca6cc1f995\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-quality-atlas.json\",\n      \"sha256\": \"4f652dbd92893c06fb931530e1ed2313d5be432233a55bb6d2b5cd6d1e90f406\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-mutations-final.json\",\n      \"sha256\": \"ffe138ae67a24bb581cbaa18e1b569be7875f1c18daf2cf009e61de534ed02aa\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-authority-mutations-adjudicated.json\",\n      \"sha256\": \"fb8a370b6b987693b0ac26c85fd0f47e23bfc57f2a01c2e89c05095b81fa699f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/authority_mutations.json\",\n      \"sha256\": \"2c2ce2b3c9de1272aafb314288ce22e3a1fd992232a3bf5d299d8918e9291be6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"B\",\n    \"G2\": \"B\",\n    \"G3\": \"B\",\n    \"G4\": \"B\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"B\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Bounded request-envelope codec with immutable framing value object, explicit token/length budgets and Railway decoding. Validated API grain, typed refusal, state/resource ownership and integration evidence support this capability; no credit is taken for the mathematical topic or raw test count.\",\n  \"open_findings\": [],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4B\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/auth-dtm2-input-request-planned.py",
+          "sha256": "e648759c992cca6af3dee4c84e7df0d07199348ed0a5784212beae659846b171"
+        },
+        "assessment_id": "authority-checker-production-review-2026-11-03",
+        "basis": {
+          "G1": "Every declaration is mapped to requirements/tests; exact origins and consumer references are audited, with finite/supplied-model boundaries and AuthorityEffect None.",
+          "G2": "Runtime schemas and immutable value objects enforce exact natural tokens, finite total tables, exact bool flags, typed status fields and source byte/container budgets. Independent layout and pairwise equivalence oracles support generated properties.",
+          "G3": "Expected failures are typed and nonzero at CLI; negative and injected-fault tests cover admitted boundaries. Finite bounded loops and valid matrix/tuple indices are reviewed. Imports/capture/process lifecycles preserve cancellation and restore state.",
+          "G4": "16 contract groups and 24 first-25 integration groups pass normal and optimized Python; pinned strict mypy passes. Of 43 retained critical-path mutants, 42 are killed and one is proven equivalent under the typed-result contract; the raw survivor stays visible. The atlas-path and additive-test amendments reconstruct prior hashes and final integration is retested.",
+          "G5": "CCN 4, cognitive 3, nesting 1; one class or fewer. At most 4096 encoded tokens, each at most 4096 bits. Snapshot admission, encoding and decoding take O(n) token operations/storage, with no iteration proportional to fuel and no evaluator. Header/fuel/machine length occupy three tokens; combined payload is at most 4093."
+        },
+        "composite_grade": "B",
+        "evaluation_timestamp": "2026-11-03T06:38:19.041532+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-checkers.md",
+            "sha256": "186b5d1403777bcdbc7406a28bcec4618bb0f3cf5b1c47d2ff0d8d54446e40a0"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-requirements.json",
+            "sha256": "afb27eb76b0f60340ce18da1d483245c2e935eac98f2d3a0a1dcacca6cc1f995"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-quality-atlas.json",
+            "sha256": "4f652dbd92893c06fb931530e1ed2313d5be432233a55bb6d2b5cd6d1e90f406"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-mutations-final.json",
+            "sha256": "ffe138ae67a24bb581cbaa18e1b569be7875f1c18daf2cf009e61de534ed02aa"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-authority-mutations-adjudicated.json",
+            "sha256": "fb8a370b6b987693b0ac26c85fd0f47e23bfc57f2a01c2e89c05095b81fa699f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/authority_mutations.json",
+            "sha256": "2c2ce2b3c9de1272aafb314288ce22e3a1fd992232a3bf5d299d8918e9291be6"
+          }
+        ],
+        "gates": {
+          "G1": "B",
+          "G2": "B",
+          "G3": "B",
+          "G4": "B",
+          "G5": "B"
+        },
+        "grade_ceiling": "B",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Bounded request-envelope codec with immutable framing value object, explicit token/length budgets and Railway decoding. Validated API grain, typed refusal, state/resource ownership and integration evidence support this capability; no credit is taken for the mathematical topic or raw test count.",
+        "open_findings": [],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L4B"
+      },
+      "sha256": "ac15d8f47d94b32aefa1a103c804e81a212544b22940d9a979da1a66b7366b36"
+    }
+  ]
+}

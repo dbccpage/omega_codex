@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0010",
+  "lean_file": "lean4/FiniteQedElectroweakShadow.lean",
+  "sha256": "7c95054c8ed2af2299d98d4404899f01e083069ed60a2d2ee2e2b5a5175fd7a2",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_ward_div0_plus_instead_of_minus",
+        "description": "Mutate triangleDiv0 from j20 - j01 to j20 + j01, falsifying discrete_ward_identity_and_coboundary_gauge_coupling_invariance.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmpixrjygb2.lean:78:10: error: unsolved goals\nj a01 a12 a20 alpha0 alpha1 alpha2 : \u211a\n\u22a2 j * 2 = 0\n'Cam"
+      },
+      {
+        "id": "M2_pyth_phase_break_unit_norm",
+        "description": "Mutate pythPhase345 from <3/5, 4/5> to <3/5, 3/5>, falsifying charged_gaussian_rational_link_transport_and_vertex_covariant_difference.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp0rab09q2.lean:114:10: error: unsolved goals\nd : GaussRat\n\u22a2 False\ntmp0rab09q2.lean:115:2: error: unsolved goals\ncase refine_1.re\nd : GaussRat\n\u22a2 False\nTry this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider"
+      },
+      {
+        "id": "M3_car_ann_diagonal_non_nilpotent",
+        "description": "Mutate carAnn from <0, 1, 0, 0> to <1, 1, 0, 0>, falsifying finite_clifford_car_nilpotency_and_occupation_number_projector.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmph0oejzgs.lean:154:2: error: unsolved goals\ncase refine_1.a00\n\u22a2 False\n\ncase refine_1.a01\n\u22a2 False\ntmph0oejzgs.lean:156:2: error: unsolved goals\ncase refine_3.a10\n\u22a2 False\n'FiniteQedElectroweakShadow.discrete_ward_identity_and_coboundary_gauge_coupling_invariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'FiniteQedElectroweakShadow.charged_gaussian_rational_link_transport_and_vertex"
+      },
+      {
+        "id": "M4_lamb_contact_drop_uehling_vp",
+        "description": "Mutate qedLambContactCoeff to drop Uehling vacuum polarization (-1/5), falsifying qed_one_loop_vacuum_polarization_and_lamb_shift_contact_datum.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp3w5kr79b.lean:201:22: error: unsolved goals\n\u22a2 False\n'FiniteQedElectroweakShadow.discrete_ward_identity_and_coboundary_gauge_coupling_invariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'FiniteQedElectroweakShadow.charged_gaussian_rational_link_transport_and_vertex_covariant_difference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'FiniteQedElectroweakShadow.finite"
+      },
+      {
+        "id": "M5_f002_qed_floor_claim_constructive_limit",
+        "description": "Mutate f002RepoQedFloor to <true, true, true>, falsifying f002_interface_inventory_does_not_derive_continuum_qed_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp4q41fjpi.lean:285:2: error: Tactic `decide` proved that the proposition\n  evaluateF002QedAuthorization f002RepoQedFloor = ContinuumQedAuthorization.OpenInterfaceOnF002 \u2227\n    evaluateF002QedAuthorization f002RepoQedFloor \u2260 ContinuumQedAuthorization.DerivedContinuumQed\nis false\n'FiniteQedElectroweakShadow.discrete_ward_identity_and_coboundary_gauge_coupling_invariance' depends on axioms: [propext,\n"
+      },
+      {
+        "id": "M6_repo_ledger_claim_continuum_qed_derived",
+        "description": "Mutate tfq0010RepoLedger claimsContinuumQedDerived from false to true, falsifying tfq0010_finite_qed_and_electroweak_shadow_ledger_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp22q_3pwl.lean:344:2: error: Tactic `decide` proved that the proposition\n  tfq0010RepoLedger.hasChargedFiniteTransport = true \u2227\n    tfq0010RepoLedger.hasCliffordDiracShadow = true \u2227\n      tfq0010RepoLedger.hasWardVertexConservation = true \u2227\n        tfq0010RepoLedger.hasVacuumPolarizationLambDatum = true \u2227\n          tfq0010RepoLedger.hasElectroweakMixingControl = true \u2227\n            tfq0010RepoLed"
+      }
+    ]
+  }
+}

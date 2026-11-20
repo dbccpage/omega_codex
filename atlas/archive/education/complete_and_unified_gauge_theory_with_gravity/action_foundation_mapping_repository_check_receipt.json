@@ -1,0 +1,133 @@
+{
+  "schema": "action_foundation_mapping_repository_check.v1",
+  "custody": {
+    "source_coordinates": 11394,
+    "claims": 3531,
+    "raw_fragment_mapped_claims": 3501,
+    "visual_only_mapped_claims": 30,
+    "mapped_claims_any_source": 3531,
+    "source_statuses": {
+      "nonclaim_layout_verified": 677,
+      "mapped_provisional": 9281,
+      "nonclaim_editorial_verified": 247,
+      "unreviewed": 641,
+      "bibliographic_metadata_recorded": 548
+    },
+    "action_foundation_assessments": 283,
+    "new_region_classified": 450,
+    "bibliography_records": 265,
+    "citation_occurrences": 439,
+    "entry_fragment_backreferences": 560,
+    "raw_nodes": 4500,
+    "raw_edges": 5237,
+    "condensed_nodes": 4502,
+    "condensed_edges": 5231,
+    "external_relationships_checked": 3858,
+    "decomposition_records_checked": 1364,
+    "internal_edges_preserved": 15,
+    "membership_links": 9,
+    "negative_controls_passed": 3,
+    "lean_sources_revalidated": 25,
+    "bound_declarations": 396,
+    "previous_raw_graph_bytes_reconstructed": true,
+    "previous_source_unit_bytes_reconstructed": true,
+    "previous_heading_inventory_bytes_reconstructed": true,
+    "earlier_claim_ledgers_unchanged": 21,
+    "initial_mapped_pages": 237,
+    "remaining_initial_mapping_pages": [
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "semantic_citation_support_complete": false,
+    "full_goal_complete": false
+  },
+  "custody_run": {
+    "chunk_id": "d0259d",
+    "wall_time_seconds": 2.2203749999999998,
+    "exit_code": 0,
+    "original_token_count": 294,
+    "output": "{\"source_coordinates\": 11394, \"claims\": 3531, \"raw_fragment_mapped_claims\": 3501, \"visual_only_mapped_claims\": 30, \"mapped_claims_any_source\": 3531, \"source_statuses\": {\"nonclaim_layout_verified\": 677, \"mapped_provisional\": 9281, \"nonclaim_editorial_verified\": 247, \"unreviewed\": 641, \"bibliographic_metadata_recorded\": 548}, \"action_foundation_assessments\": 283, \"new_region_classified\": 450, \"bibliography_records\": 265, \"citation_occurrences\": 439, \"entry_fragment_backreferences\": 560, \"raw_nodes\": 4500, \"raw_edges\": 5237, \"condensed_nodes\": 4502, \"condensed_edges\": 5231, \"external_relationships_checked\": 3858, \"decomposition_records_checked\": 1364, \"internal_edges_preserved\": 15, \"membership_links\": 9, \"negative_controls_passed\": 3, \"lean_sources_revalidated\": 25, \"bound_declarations\": 396, \"previous_raw_graph_bytes_reconstructed\": true, \"previous_source_unit_bytes_reconstructed\": true, \"previous_heading_inventory_bytes_reconstructed\": true, \"earlier_claim_ledgers_unchanged\": 21, \"initial_mapped_pages\": 237, \"remaining_initial_mapping_pages\": [86, 87, 88, 89, 90, 91, 92, 93, 94, 95], \"semantic_citation_support_complete\": false, \"full_goal_complete\": false}\r\n"
+  },
+  "checks": [
+    {
+      "name": "scope",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['code/rust/src/wdp/wdp_rust_routes.rs','code/rust/src/wdp/examples/validate_claim_dag.rs']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit DAG owner/adapter scope; no repository-wide acceptance claim'))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "8e1dd5",
+      "wall_time_seconds": 1.4813779999999999,
+      "exit_code": 0,
+      "original_token_count": 146,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 2,\r\n    \"valid_contracts_and_scores\": 2,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Rust\": 2\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Non-Numeric\": 2\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 2,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 2\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit DAG owner/adapter scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    {
+      "name": "history",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check']({'code/rust/src/wdp/wdp_rust_routes.rs','code/rust/src/wdp/wdp_rust_routes.contract.score.yaml','code/rust/src/wdp/examples/validate_claim_dag.rs','code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml'}))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "5ef55d",
+      "wall_time_seconds": 7.505307,
+      "exit_code": 0,
+      "original_token_count": 40,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 2,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    },
+    {
+      "name": "atlas",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "8149aa",
+      "wall_time_seconds": 4.4642403999999996,
+      "exit_code": 0,
+      "original_token_count": 31,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    {
+      "name": "atlas_tests",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "c932c4",
+      "wall_time_seconds": 6.5759472,
+      "exit_code": 0,
+      "original_token_count": 207,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.81s\r\n"
+    }
+  ],
+  "recorded_at": "2026-11-13T23:05:08.389529+00:00",
+  "scope": "Initial pp.56-65 claim mapping, source custody, fresh existing Rust validator replay and scoped repository checks. No full scientific completeness, fresh Lean build or fresh Rust dependency build is certified.",
+  "artifact_bindings": {
+    "303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "source_units.jsonl": "185aa5e83df0006e2f126a5e695d212a8979c735f008847a606dacc4020d8d99",
+    "claim_inventory.json": "9ad78ac533530be443d0922346e747aded98809a75f3b550b02ac7f25c0facae",
+    "action_foundation_claims.json": "586fe4652f3b633326a8cd5f1c5b4ef36b1f9556300b5e423f64ffc4cdf3f490",
+    "action_foundation_claims.md": "9b73260ca12b896a79b6a11f5785a6f35082abb50666f24b1cd93c86f30a143a",
+    "action_section_pending_review.md": "0a6fe682d95d53867664fa011a2f42dee1314f64f2b6fa1077a03825ad26e053",
+    "action_foundation_mapping_revision_receipt.json": "da62e48239e8c11db54ede6dff80d3731fd4f3dc23d2c30105d939b6f373258b",
+    "source_mapping_receipt.json": "dd3108fae98dce8aade3b40b6b5372902e5009387479e887eaa807a1aad98457",
+    "source_dependency_graph.json": "bd472281039b2facd37650cb7df5844f7c3cf6913c2b505e20f80480c4d3a2a6",
+    "source_dependency_cycles.json": "21709b9b669ecee4dfe6934c80c6042e84a37ad6d5a1b7ec4b5ea58c61786073",
+    "claim_dag.json": "662ab06d6d532b80dac707ed6697017455d969ab96a42517d0ad5ac3a35d470d",
+    "claim_dag_rust_receipt.json": "db59ffba59d247cadf29e28e8203d4e9a3a1584437e9ec14f9e73243f5ef0848",
+    "bibliography_inventory.json": "3309b154c5cbf4b7995be1570452234b34a7d130c3d6de3a20e38cf594ff8e38",
+    "bibliography_citations.json": "095d280a94b85a30cf1c1ba41c20279a0d3a6fe3fd6fbd11424d37815c55bebb",
+    "README.md": "10563f2e587ad92c9df0bc24b763ae68e78b282826bdcabe2f4021466f138de1"
+  },
+  "rust_binding": {
+    "source": "code/rust/src/wdp/examples/validate_claim_dag.rs",
+    "source_sha256": "af81aa50b4ada54faa5ff1913dc181706e91e3890837cb139704d291aa11b63c",
+    "owner": "code/rust/src/wdp/wdp_rust_routes.rs",
+    "owner_sha256": "35c702b6f6c7b60151c6f8529c13af882de46369c5d96c4f8b7476e8aef7f4b2",
+    "binary_sha256": "12e859fc2be50349ad8e344e297270e33bf1f45181c7f28ea4c65695e43243d2",
+    "cargo_lock_sha256": "5c7b45d65e491edab96647177d215443fb3cb49c373283967a3fc39963a2725f"
+  },
+  "contract_bindings": {
+    "code/rust/src/wdp/wdp_rust_routes.contract.score.yaml": "8df93d07f591cac62d956ab6def1adfedb5d7c9534eea690473c4c078de17981",
+    "code/rust/src/wdp/examples/validate_claim_dag.contract.score.yaml": "59dcda473d883da1056768090675014ecfae26472172a7b723fba6d636f7f042"
+  },
+  "prior_goal_turn_classification": "Progress: persisted the user-confirmed reader format and checked the exact remaining page ranges. This turn completes the next initial mapping range.",
+  "complete": false,
+  "new_lean_compilation": false,
+  "new_rust_compilation": false
+}

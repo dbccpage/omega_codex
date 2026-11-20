@@ -1,0 +1,90 @@
+{
+  "schema": "spectral_foundation_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T23:28:43.8088496Z",
+  "removed_files": 11,
+  "removed_bytes": 3575815,
+  "removed": [
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-086.png",
+      "pdf_page": 86,
+      "bytes": 332640,
+      "sha256": "2206e9844a2fce22181f1426234ff48d9ac8d47c61f0c79616164de37e03b767",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-087.png",
+      "pdf_page": 87,
+      "bytes": 245551,
+      "sha256": "2fa7cdfa6fe08db2193c362c7b099e2cb4e995acbc41f3cb99f7454c9dddff6b",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-088.png",
+      "pdf_page": 88,
+      "bytes": 258610,
+      "sha256": "711d1a71ffd61c705c0ea7ff78b3e4df7520e267877a10fa08f37093b95e2080",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-089.png",
+      "pdf_page": 89,
+      "bytes": 297472,
+      "sha256": "bb7f60f3507504ba00d653eeacacdff905b268954961f22a7b939a4eb55ea849",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-090.png",
+      "pdf_page": 90,
+      "bytes": 381802,
+      "sha256": "aa7e73452b044cdd9b754d19fd55eb36e30a26d5b32b7fbd2049d5c1767138b3",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-091.png",
+      "pdf_page": 91,
+      "bytes": 349761,
+      "sha256": "24992747cba4661ad530cd82eed4aaf1b39f8ac11461f44625425fa667f0a979",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-092.png",
+      "pdf_page": 92,
+      "bytes": 364501,
+      "sha256": "3b264224eaabac649d5f3bac73b913ed48de662a4d385276a664ab02df1946bc",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-093.png",
+      "pdf_page": 93,
+      "bytes": 353418,
+      "sha256": "cef46adf3e3c06381580b6e57308801c2fd044008c40b3877f9ee91f452982ce",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-094.png",
+      "pdf_page": 94,
+      "bytes": 344334,
+      "sha256": "23ee2c53d1ada72e4492b7d2f6fb1274cbe06e5d00f74643ee5ad435cb7ae11d",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_foundation_review-095.png",
+      "pdf_page": 95,
+      "bytes": 364565,
+      "sha256": "e66fafbdafe63d30d83a6ac09337f23d0bf070a961b94d21563670e4d35a2228",
+      "expanded_mediabox": false
+    },
+    {
+      "path": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\pdfs\\spectral_table5_expanded.png",
+      "pdf_page": 88,
+      "bytes": 283161,
+      "sha256": "2cd622fec7b28b649efa3c7b3e637bba9e7cff1db0da02c1cffd32548218235a",
+      "expanded_mediabox": true
+    }
+  ],
+  "all_removed": true,
+  "original_pdf_unchanged": true,
+  "new_branches": 0,
+  "new_worktrees": 0,
+  "scope": "Only eleven owned and hash-verified spectral review images; durable review and source evidence retained."
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T19:37:04.846334+00:00",
+  "command": "lake env lean GaugeFormalBayesChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeFormalBayesChecks.half_line_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.half_line_has_rejected_charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.half_line_allows_every_positive_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.half_line_holonomy_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.formal_completeness_has_trivial_model' does not depend on any axioms\n'GaugeFormalBayesChecks.forgetting_a_field_label_is_not_injective' does not depend on any axioms\n'GaugeFormalBayesChecks.surjectivity_does_not_supply_uniqueness' does not depend on any axioms\n'GaugeFormalBayesChecks.real_affine_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.listed_constraint_count' depends on axioms: [propext]\n'GaugeFormalBayesChecks.listed_constraint_count_not_thirty' depends on axioms: [propext]\n'GaugeFormalBayesChecks.mean_does_not_determine_sum_squares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.sum_squared_deviations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.gaussian_density_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.gaussian_exponent_for_printed_scales' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.printed_exponent_differs_at_nonzero_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.printed_bayes_factor_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.category_exponents_exceed_printed_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.category_exponents_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.posterior_gap_from_printed_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.posterior_gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.printed_posterior_gap_incorrect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.printed_posterior_lower_bound_still_holds_conditionally' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "output_capture": "Actual successful compiler output; only wrapped axiom lists normalized. Core: successful command chunks c94262/5d2e30. Independent checks: final session 44720, chunk 54f4d0.",
+  "scope": "Exact abstraction countermodels, real affine-difference identity, constraint counts, sum-of-squares identity, actual Mathlib Gaussian density ratio, conditional Bayes-factor bounds and posterior arithmetic. The numerical inputs are supplied; no physical likelihood, covariance, completeness or theory probability is established.",
+  "source": "lean4/GaugeFormalBayesChecks.lean",
+  "source_sha256": "39a10975af01b0cbca4ec84a6435958a60aecae1d571c4b10c3ae96efd542565",
+  "declarations": [
+    "GaugeFormalBayesChecks.half_line_admissible",
+    "GaugeFormalBayesChecks.half_line_has_rejected_charge",
+    "GaugeFormalBayesChecks.half_line_allows_every_positive_real",
+    "GaugeFormalBayesChecks.half_line_holonomy_nontrivial",
+    "GaugeFormalBayesChecks.formal_completeness_has_trivial_model",
+    "GaugeFormalBayesChecks.forgetting_a_field_label_is_not_injective",
+    "GaugeFormalBayesChecks.surjectivity_does_not_supply_uniqueness",
+    "GaugeFormalBayesChecks.real_affine_second_difference",
+    "GaugeFormalBayesChecks.listed_constraint_count",
+    "GaugeFormalBayesChecks.listed_constraint_count_not_thirty",
+    "GaugeFormalBayesChecks.mean_does_not_determine_sum_squares",
+    "GaugeFormalBayesChecks.sum_squared_deviations",
+    "GaugeFormalBayesChecks.gaussian_density_ratio",
+    "GaugeFormalBayesChecks.gaussian_exponent_for_printed_scales",
+    "GaugeFormalBayesChecks.printed_exponent_differs_at_nonzero_residual",
+    "GaugeFormalBayesChecks.printed_bayes_factor_upper_bound",
+    "GaugeFormalBayesChecks.category_exponents_exceed_printed_counts",
+    "GaugeFormalBayesChecks.category_exponents_sum",
+    "GaugeFormalBayesChecks.posterior_gap_from_printed_inputs",
+    "GaugeFormalBayesChecks.posterior_gap_bounds",
+    "GaugeFormalBayesChecks.printed_posterior_gap_incorrect",
+    "GaugeFormalBayesChecks.printed_posterior_lower_bound_still_holds_conditionally"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "repository_acceptance_score": null,
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": [
+    {
+      "source": "lean4/GaugeAuthorForcingCore.lean",
+      "source_sha256": "7b62cd70fe9fdde9e3a1bbebb64ca42d7f776112aa2faa079555c55e69033947",
+      "object": "lean4/b/lib/lean/GaugeAuthorForcingCore.olean",
+      "object_sha256": "cac19d3dd422203df3f5c3d12fe68bf1fb6e4730d893e6d1494de208066ff8a0",
+      "rebuild_command": "lake env lean -o b/lib/lean/GaugeAuthorForcingCore.olean GaugeAuthorForcingCore.lean"
+    }
+  ],
+  "inspected_library_source": {
+    "path": "lean4/.lake/packages/mathlib/Mathlib/Probability/Distributions/Gaussian/Real.lean",
+    "sha256": "48ebf7addf490b9a4303aa363058036c9ddc08d001ca0bfd1e332f49e54b7bda",
+    "declaration": "ProbabilityTheory.gaussianPDFReal",
+    "scope": "Existing normalized Gaussian definition reused, not reimplemented."
+  },
+  "prior_failed_attempts": [
+    {
+      "kind": "Local elaboration errors in new audit code, repaired before acceptance",
+      "result": {
+        "chunk_id": "2be3f1",
+        "wall_time_seconds": 2.3679781,
+        "exit_code": 1,
+        "original_token_count": 1500,
+        "output": "GaugeFormalBayesChecks.lean:30:53: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Neg halfLineSetup.Charge\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:30:54: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  OfNat halfLineSetup.Charge 1\nnumerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is\n  halfLineSetup.Charge\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:41:35: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Neg halfLineSetup.Charge\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:41:36: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  OfNat halfLineSetup.Charge 1\nnumerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is\n  halfLineSetup.Charge\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:58:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Subsingleton (pointBundles.Bun X✝)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:59:28: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Subsingleton (pointCategory.Hom X✝ ())\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:107:40: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  LE Type\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:107:40: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  LE Type\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:107:42: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  OfNat Type 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  Type\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:107:42: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  OfNat Type 0\nnumerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is\n  Type\ndue to the absence of the instance above\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nGaugeFormalBayesChecks.lean:114:4: error: failed to prove nonzeroness, but it would be possible to prove nonnegativity if desired\nGaugeFormalBayesChecks.lean:118:41: error: Failed to rewrite using equation theorems for `ProbabilityTheory.gaussianPDFReal`\n'GaugeFormalBayesChecks.half_line_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.half_line_has_rejected_charge' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'GaugeFormalBayesChecks.half_line_allows_every_positive_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.half_line_holonomy_nontrivial' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'GaugeFormalBayesChecks.formal_completeness_has_trivial_model' depends on axioms: [sorryAx]\n'GaugeFormalBayesChecks.forgetting_a_field_label_is_not_injective' does not depend on any axioms\n'GaugeFormalBayesChecks.surjectivity_does_not_supply_uniqueness' does not depend on any axioms\n'GaugeFormalBayesChecks.real_affine_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.listed_constraint_count' depends on axioms: [propext]\n'GaugeFormalBayesChecks.listed_constraint_count_not_thirty' depends on axioms: [propext]\n'GaugeFormalBayesChecks.mean_does_not_determine_sum_squares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.sum_squared_deviations' depends on axioms: [propext, Classical.choice, Quot.sound]\nGaugeFormalBayesChecks.lean:173:14: error(lean.unknownIdentifier): Unknown constant `gaussian_density_ratio`\n'GaugeFormalBayesChecks.gaussian_exponent_for_printed_scales' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.printed_exponent_differs_at_nonzero_residual' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFormalBayesChecks.printed_bayes_factor_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.category_exponents_exceed_printed_counts' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFormalBayesChecks.category_exponents_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.posterior_gap_from_printed_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.posterior_gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.printed_posterior_gap_incorrect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFormalBayesChecks.printed_posterior_lower_bound_still_holds_conditionally' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+      }
+    }
+  ]
+}

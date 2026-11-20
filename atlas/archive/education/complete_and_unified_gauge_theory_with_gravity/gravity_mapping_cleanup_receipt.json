@@ -1,0 +1,21 @@
+{
+  "schema": "review_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T15:18:39.586Z",
+  "scope": "Only this audit's temporary mapping file was removed after equality with the durable ledger was checked.",
+  "removed": [
+    {
+      "path": "education/complete_and_unified_gauge_theory_with_gravity/gravity_mapping_links.tmp",
+      "bytes": 65075,
+      "sha256": "ff63e32d4ccb2b6f253fa43adcdf9a2d5ec1d57be90c1549649c66ad04753fb0",
+      "retained_in": "gravity_measurement_claims.json#source_links",
+      "retained_links": 183
+    }
+  ],
+  "managed_worktrees_attached": 0,
+  "owned_review_branches_absent": [
+    "review/pr621",
+    "review/classical_action_external_review"
+  ],
+  "unrelated_worktrees_preserved": true,
+  "audit_deliverables_preserved": true
+}

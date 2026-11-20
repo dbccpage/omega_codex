@@ -1,0 +1,252 @@
+{
+  "schema_version": "pfp_batch01_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "source_base": "5bb96354aaf0c97e9eb866682630c0e9f80cfe68",
+  "result": "GenesisHottShadow compiles under Lean 4.35.0 with the pinned Mathlib. The regime determines its tuple shadow. It does not determine a unique degree-at-most-1 semi-simplicial set, globular set, or simplicial extension. Every printed axiom of this module is in {propext, Classical.choice, Quot.sound}.",
+  "proof_boundary": "This receipt records one lake build of lean_lib GenesisHottShadow. It does not change any DAG node, README, or ledger. The determination claim for a finite semi-simplicial set, simplicial set, or globular set is not proved; the proved statements are the tuple shadow and the non-uniqueness lemmas named in axioms. No horn filler and no Mathlib SSet equivalence is claimed. authority_effect is None.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "eb0bd3d27bcfddb1ca6c5d1945a19bb0944c8b162a3cf815e8ba44d9cf28ba22",
+    "library": "GenesisHottShadow (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build GenesisHottShadow",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "GenesisHottShadow",
+        "dag_node": null,
+        "source": "lean4/GenesisHottShadow.lean",
+        "sha256": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d",
+        "sha256_after_build": "0e3954a55806f1f197e14f177ed9d6951d04d1b3e8a1b999af7798c6d19c0a9d",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "GenesisHottShadow.supply_preserves_shadow",
+          "GenesisHottShadow.replay_cons_supply",
+          "GenesisHottShadow.shadow_eq_iff",
+          "GenesisHottShadow.supply_history_stays_empty",
+          "GenesisHottShadow.first_separation_shadow",
+          "GenesisHottShadow.first_separation_shadow_of_replay",
+          "GenesisHottShadow.first_separation_tuples_are_unary",
+          "GenesisHottShadow.first_separation_no_binary_tuple",
+          "GenesisHottShadow.edge_replay",
+          "GenesisHottShadow.reverse_edge_replay",
+          "GenesisHottShadow.edge_shadow",
+          "GenesisHottShadow.reverse_shadow",
+          "GenesisHottShadow.edge_and_reverse_differ",
+          "GenesisHottShadow.empty_wf",
+          "GenesisHottShadow.edge_wf",
+          "GenesisHottShadow.reverse_edge_wf",
+          "GenesisHottShadow.first_separation_wf",
+          "GenesisHottShadow.fragment_replay",
+          "GenesisHottShadow.fragment_does_not_store_argument_order",
+          "GenesisHottShadow.forward_recovers",
+          "GenesisHottShadow.backward_recovers",
+          "GenesisHottShadow.edgeFace0_forward",
+          "GenesisHottShadow.edgeFace0_backward",
+          "GenesisHottShadow.forward_ne_backward",
+          "GenesisHottShadow.edge_regime_does_not_determine_semisimplicial1",
+          "GenesisHottShadow.face_map_card",
+          "GenesisHottShadow.recovers_fun_card",
+          "GenesisHottShadow.forward_fun_recovers",
+          "GenesisHottShadow.backward_fun_recovers",
+          "GenesisHottShadow.globe_forward_recovers",
+          "GenesisHottShadow.globe_backward_recovers",
+          "GenesisHottShadow.globeSrc0_forward",
+          "GenesisHottShadow.globeSrc0_backward",
+          "GenesisHottShadow.globe_forward_ne_backward",
+          "GenesisHottShadow.edge_regime_does_not_determine_globular1",
+          "GenesisHottShadow.globular_pair_card",
+          "GenesisHottShadow.globular_orientation_count",
+          "GenesisHottShadow.faceA_s0",
+          "GenesisHottShadow.faceB_s0",
+          "GenesisHottShadow.simpA_contains_forward_edge",
+          "GenesisHottShadow.simpB_contains_forward_edge",
+          "GenesisHottShadow.simplicial_extensions_not_unique",
+          "GenesisHottShadow.globe2_not_unique",
+          "GenesisHottShadow.no_simplex2_on_forward_edge",
+          "GenesisHottShadow.forward_face_values",
+          "GenesisHottShadow.cuts_exhibit_requirement",
+          "GenesisHottShadow.cuts_differ",
+          "GenesisHottShadow.requirement_does_not_determine_cut",
+          "GenesisHottShadow.chain_boundaries_differ",
+          "GenesisHottShadow.triangle_nilpotence_not_edge_tuple"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GenesisHottShadow.supply_preserves_shadow": [
+            "propext"
+          ],
+          "GenesisHottShadow.replay_cons_supply": [
+            "propext"
+          ],
+          "GenesisHottShadow.shadow_eq_iff": [
+            "propext"
+          ],
+          "GenesisHottShadow.supply_history_stays_empty": [
+            "propext"
+          ],
+          "GenesisHottShadow.first_separation_shadow": [],
+          "GenesisHottShadow.first_separation_shadow_of_replay": [
+            "propext"
+          ],
+          "GenesisHottShadow.first_separation_tuples_are_unary": [
+            "propext"
+          ],
+          "GenesisHottShadow.first_separation_no_binary_tuple": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GenesisHottShadow.edge_replay": [
+            "propext"
+          ],
+          "GenesisHottShadow.reverse_edge_replay": [
+            "propext"
+          ],
+          "GenesisHottShadow.edge_shadow": [],
+          "GenesisHottShadow.reverse_shadow": [],
+          "GenesisHottShadow.edge_and_reverse_differ": [],
+          "GenesisHottShadow.empty_wf": [
+            "propext"
+          ],
+          "GenesisHottShadow.edge_wf": [
+            "propext"
+          ],
+          "GenesisHottShadow.reverse_edge_wf": [
+            "propext"
+          ],
+          "GenesisHottShadow.first_separation_wf": [
+            "propext"
+          ],
+          "GenesisHottShadow.fragment_replay": [
+            "propext"
+          ],
+          "GenesisHottShadow.fragment_does_not_store_argument_order": [
+            "propext"
+          ],
+          "GenesisHottShadow.forward_recovers": [
+            "propext"
+          ],
+          "GenesisHottShadow.backward_recovers": [
+            "propext"
+          ],
+          "GenesisHottShadow.edgeFace0_forward": [
+            "propext"
+          ],
+          "GenesisHottShadow.edgeFace0_backward": [
+            "propext"
+          ],
+          "GenesisHottShadow.forward_ne_backward": [
+            "propext"
+          ],
+          "GenesisHottShadow.edge_regime_does_not_determine_semisimplicial1": [
+            "propext"
+          ],
+          "GenesisHottShadow.face_map_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GenesisHottShadow.recovers_fun_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GenesisHottShadow.forward_fun_recovers": [
+            "propext"
+          ],
+          "GenesisHottShadow.backward_fun_recovers": [
+            "propext"
+          ],
+          "GenesisHottShadow.globe_forward_recovers": [
+            "propext"
+          ],
+          "GenesisHottShadow.globe_backward_recovers": [
+            "propext"
+          ],
+          "GenesisHottShadow.globeSrc0_forward": [
+            "propext"
+          ],
+          "GenesisHottShadow.globeSrc0_backward": [
+            "propext"
+          ],
+          "GenesisHottShadow.globe_forward_ne_backward": [
+            "propext"
+          ],
+          "GenesisHottShadow.edge_regime_does_not_determine_globular1": [
+            "propext"
+          ],
+          "GenesisHottShadow.globular_pair_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GenesisHottShadow.globular_orientation_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GenesisHottShadow.faceA_s0": [
+            "propext"
+          ],
+          "GenesisHottShadow.faceB_s0": [
+            "propext"
+          ],
+          "GenesisHottShadow.simpA_contains_forward_edge": [
+            "propext"
+          ],
+          "GenesisHottShadow.simpB_contains_forward_edge": [
+            "propext"
+          ],
+          "GenesisHottShadow.simplicial_extensions_not_unique": [
+            "propext"
+          ],
+          "GenesisHottShadow.globe2_not_unique": [
+            "propext"
+          ],
+          "GenesisHottShadow.no_simplex2_on_forward_edge": [
+            "propext"
+          ],
+          "GenesisHottShadow.forward_face_values": [
+            "propext"
+          ],
+          "GenesisHottShadow.cuts_exhibit_requirement": [
+            "propext"
+          ],
+          "GenesisHottShadow.cuts_differ": [
+            "propext"
+          ],
+          "GenesisHottShadow.requirement_does_not_determine_cut": [
+            "propext"
+          ],
+          "GenesisHottShadow.chain_boundaries_differ": [
+            "propext"
+          ],
+          "GenesisHottShadow.triangle_nilpotence_not_edge_tuple": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "info: GenesisHottShadow.lean:555:0: 'GenesisHottShadow.supply_preserves_shadow' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:556:0: 'GenesisHottShadow.replay_cons_supply' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:557:0: 'GenesisHottShadow.shadow_eq_iff' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:558:0: 'GenesisHottShadow.supply_history_stays_empty' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:559:0: 'GenesisHottShadow.first_separation_shadow' does not depend on any axioms\ninfo: GenesisHottShadow.lean:560:0: 'GenesisHottShadow.first_separation_shadow_of_replay' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:561:0: 'GenesisHottShadow.first_separation_tuples_are_unary' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:562:0: 'GenesisHottShadow.first_separation_no_binary_tuple' depends on axioms: [propext, Quot.sound]\ninfo: GenesisHottShadow.lean:563:0: 'GenesisHottShadow.edge_replay' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:564:0: 'GenesisHottShadow.reverse_edge_replay' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:565:0: 'GenesisHottShadow.edge_shadow' does not depend on any axioms\ninfo: GenesisHottShadow.lean:566:0: 'GenesisHottShadow.reverse_shadow' does not depend on any axioms\ninfo: GenesisHottShadow.lean:567:0: 'GenesisHottShadow.edge_and_reverse_differ' does not depend on any axioms\ninfo: GenesisHottShadow.lean:568:0: 'GenesisHottShadow.empty_wf' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:569:0: 'GenesisHottShadow.edge_wf' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:570:0: 'GenesisHottShadow.reverse_edge_wf' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:571:0: 'GenesisHottShadow.first_separation_wf' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:572:0: 'GenesisHottShadow.fragment_replay' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:573:0: 'GenesisHottShadow.fragment_does_not_store_argument_order' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:574:0: 'GenesisHottShadow.forward_recovers' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:575:0: 'GenesisHottShadow.backward_recovers' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:576:0: 'GenesisHottShadow.edgeFace0_forward' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:577:0: 'GenesisHottShadow.edgeFace0_backward' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:578:0: 'GenesisHottShadow.forward_ne_backward' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:579:0: 'GenesisHottShadow.edge_regime_does_not_determine_semisimplicial1' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:580:0: 'GenesisHottShadow.face_map_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisHottShadow.lean:581:0: 'GenesisHottShadow.recovers_fun_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisHottShadow.lean:582:0: 'GenesisHottShadow.forward_fun_recovers' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:583:0: 'GenesisHottShadow.backward_fun_recovers' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:584:0: 'GenesisHottShadow.globe_forward_recovers' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:585:0: 'GenesisHottShadow.globe_backward_recovers' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:586:0: 'GenesisHottShadow.globeSrc0_forward' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:587:0: 'GenesisHottShadow.globeSrc0_backward' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:588:0: 'GenesisHottShadow.globe_forward_ne_backward' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:589:0: 'GenesisHottShadow.edge_regime_does_not_determine_globular1' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:590:0: 'GenesisHottShadow.globular_pair_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisHottShadow.lean:591:0: 'GenesisHottShadow.globular_orientation_count' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisHottShadow.lean:592:0: 'GenesisHottShadow.faceA_s0' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:593:0: 'GenesisHottShadow.faceB_s0' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:594:0: 'GenesisHottShadow.simpA_contains_forward_edge' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:595:0: 'GenesisHottShadow.simpB_contains_forward_edge' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:596:0: 'GenesisHottShadow.simplicial_extensions_not_unique' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:597:0: 'GenesisHottShadow.globe2_not_unique' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:598:0: 'GenesisHottShadow.no_simplex2_on_forward_edge' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:599:0: 'GenesisHottShadow.forward_face_values' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:600:0: 'GenesisHottShadow.cuts_exhibit_requirement' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:601:0: 'GenesisHottShadow.cuts_differ' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:602:0: 'GenesisHottShadow.requirement_does_not_determine_cut' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:603:0: 'GenesisHottShadow.chain_boundaries_differ' depends on axioms: [propext]\ninfo: GenesisHottShadow.lean:604:0: 'GenesisHottShadow.triangle_nilpotence_not_edge_tuple' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (1040 jobs).\n"
+      }
+    ]
+  },
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

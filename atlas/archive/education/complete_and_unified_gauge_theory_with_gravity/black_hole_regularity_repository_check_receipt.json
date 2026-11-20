@@ -1,0 +1,125 @@
+{
+  "schema": "black_hole_regularity_repository_check_receipt.v1",
+  "recorded_at": "2026-11-13T16:59:48.096Z",
+  "complete": false,
+  "scope": "Provisional review and bounded Lean checks for PDF pp.186-195; no complete-paper, whole-repository, physical or empirical acceptance claim.",
+  "checks": [
+    {
+      "name": "atlas",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    {
+      "name": "atlas_tests",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.99s\r\n"
+    },
+    {
+      "name": "contract_scope",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeBlackHoleRegularityObstructions.lean']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit source scope; no repository-wide acceptance claim'))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 1,\r\n    \"valid_contracts_and_scores\": 1,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Symbolic/Formal\": 1\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 1,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 1\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    {
+      "name": "contract_history",
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeBlackHoleRegularityObstructions.lean','lean4/GaugeBlackHoleRegularityObstructions.contract.score.yaml']\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check'](set(sources)))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "exit_code": 0,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 1,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  ],
+  "source_custody": {
+    "source_fragments_roundtripped": 11394,
+    "prior_artifact_bindings_revalidated": 96,
+    "prior_lean_source_bindings_revalidated": 15,
+    "new_lean_declarations": 33,
+    "reused_local_sources_revalidated": 2,
+    "graph_unchanged": true,
+    "rendered_pages": [
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195
+    ],
+    "complete_visible_layout_pages": [
+      186,
+      187,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195
+    ],
+    "page_188_layout_limit": true
+  },
+  "formal": {
+    "new_declarations": 33,
+    "audit_modules_total": 16,
+    "audit_declarations_total": 246,
+    "local_implementations_reused": [
+      "lean4/EntropyDichotomy.lean",
+      "lean4/NoSignalling.lean"
+    ],
+    "new_Rust_implementation": false,
+    "full_formalization": false
+  },
+  "reproduction": {
+    "cwd": "lean4",
+    "commands": [
+      "New-Item -ItemType Directory -Path '.lake/build/lib/lean' -Force | Out-Null",
+      "lake env lean -o .lake/build/lib/lean/NoSignalling.olean NoSignalling.lean",
+      "lake env lean -o .lake/build/lib/lean/EntropyDichotomy.olean EntropyDichotomy.lean",
+      "lake env lean GaugeBlackHoleRegularityObstructions.lean"
+    ],
+    "scope": "The two temporary object files were removed after checking. Recreate their directory and compile the unchanged existing source modules before replaying the new importing module."
+  },
+  "graph": {
+    "changed": false,
+    "replayed_this_pass": false,
+    "scope": "The source and condensed graphs retain their previous verified hashes. New claim assignments and graph links for pp.186-195 remain pending; the prior structural replay is not a verification of these unmapped claims."
+  },
+  "cleanup": {
+    "receipt": "black_hole_regularity_cleanup_receipt.json",
+    "temporary_files_removed": 13,
+    "bytes_removed": 2878137,
+    "empty_build_directories_removed": 3,
+    "created_worktrees": 0,
+    "created_branches": 0
+  },
+  "limitations": [
+    "The landscape table on p.188 has overlapping equations and a clipped caption; complete visible layout is not verified.",
+    "Atomic source mappings and graph links for pp.186-195 are pending.",
+    "The companion paper, private communication, full historical attribution and astrophysical datasets are not independently audited.",
+    "Earlier coverage gaps, pp.196-247, exact numerical replays, full formalization and the final source-faithful edition remain open."
+  ],
+  "bindings": {
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl": "ec37e1d087e26dbf59928280d33486ac268d793337ec5269424dada4b8b8600b",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_manifest.json": "437d216408e81229bf897091d612cfb6015a1db56bcb3015e71d484e9ce93ec0",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/transcription_corrections.json": "fc562fb332fa42796628014d2e06375d2b4d706f3d5b6fbbb2b54b7baa3cd224",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_inventory.json": "ee5582d8ba0ea44c00e1c91c528699cdca8ed3279ce2b714bed3c97213ed8450",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "b88e385d8834ea724f89c507176b7dd393e919a5c7fe2f66aa40a8b7e48ffa1c",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "5a15cfab019251ca75edc778c74a075a9fd1ac8c8970a789d20afdcbbca2f932",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "22e7bc7fb9d721a98bfab5e389f8c4bd98fc21cfb3ef8b0805c9f14131eadaf6",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json": "15dd73db5fb5ca4341fb1b07c0f32046603776dc051751122fb3fcde2279a03e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "9f0aa5adce05c8dd70c8c7c2c2a508286c190662027c60129e156adede5edc83",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_pending_review.md": "849b679f962a6824ed1c4f565f1f0101af2f11ad3db7f8c95c90ee08513d3230",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_cleanup_receipt.json": "09b6ad969a9749896ec921ed27d9555ee6bd0cddbfefe61335afd66ac6e4b27b",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md": "adf5d9cb08764fa2adda0792a1f83f1ffd9565ec6d94e0ecbd98a274e38d5ee9",
+    "lean4/GaugeBlackHoleRegularityObstructions.lean": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+    "lean4/GaugeBlackHoleRegularityObstructions.contract.score.yaml": "32db8970a3e0950a7468bf2c55e2216c85bc624b8ba9371034fa864f7c6ce8e2",
+    "lean4/EntropyDichotomy.lean": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c",
+    "lean4/NoSignalling.lean": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2"
+  }
+}

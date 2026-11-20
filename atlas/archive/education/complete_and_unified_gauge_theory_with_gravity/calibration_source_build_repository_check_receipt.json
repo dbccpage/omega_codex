@@ -1,0 +1,51 @@
+{
+  "schema": "calibration_source_build_repository_check.v1",
+  "recorded_at": "2026-11-14T00:34:44.395119+00:00",
+  "complete": false,
+  "scope": "Fresh dependency compilation and identical numerical replay; existing mathematical assessments, source graph, Lean corpus and source text remain unchanged. No new source code was added or modified.",
+  "prior_inventory_sha256": "e87cb43802e7ee97593582828f204324b4abee8e7c6cb2247290a86e817eb695",
+  "previous_artifacts_checked": 204,
+  "unchanged_prior_artifacts": 199,
+  "changed_prior_artifacts": [
+    "README.md",
+    "calibration_appendix_pending_review.md",
+    "dissection.md",
+    "reader_evidence_guide.md",
+    "reader_evidence_index.json"
+  ],
+  "permanent_source_manifest_bindings_checked": 4610,
+  "deleted_temporary_manifest_reconstructed_and_verified": 1,
+  "fresh_compiler_artifact_events": 161,
+  "compiled_packages": 105,
+  "reused_compiler_artifacts": 0,
+  "three_tests_passed": true,
+  "numeric_rows_identical": 39,
+  "numeric_report_bytes_identical": true,
+  "original_rust_receipt_unchanged": true,
+  "all_23_claim_ledgers_unchanged": true,
+  "all_graph_artifacts_unchanged": true,
+  "all_27_formal_source_receipt_bindings_revalidated": true,
+  "local_links_checked": 375,
+  "rust_or_lean_source_changed": false,
+  "full_repository_acceptance": false,
+  "full_goal_complete": false,
+  "cleanup": {
+    "receipt": "calibration_source_build_cleanup_receipt.json",
+    "sha256": "7c6e15f17ff0b188baaab3d7d7e139c31d81925a12ef5d222c709479cda9421e",
+    "all_removed": true,
+    "bytes_removed": 1079979716.0
+  },
+  "bindings": {
+    "README.md": "8a117b1ec3f02e7435c5ab92356b149a01451c3c18d32d8b0f9c5218a4cee72d",
+    "calibration_appendix_pending_review.md": "9cc2be0ad18bd91b40c4b8d7927b4dec9e01d3510e2e2d3f4afdd58f98062082",
+    "dissection.md": "96b54c08f532e060260f0e364ed9995e0e01e44472ad86ce4962d41c205c73da",
+    "reader_evidence_guide.md": "c9a4d37df6c4b7b16a69eddf00b6cd5c0ba0671fd0f2cf3bbf20da0885e99e83",
+    "reader_evidence_index.json": "6c41b1f6553a8322f654d65ddcb9c6329bb0ff2eaa7d24265c104e8580ce696f",
+    "calibration_source_build_inputs.json": "9d68427478dd44e22dd5bb7ead3cdfc379f0b6d645ecb3eb65b1f27fdbe88650",
+    "calibration_appendix_source_replay.json": "f7286758f3a03b327e423d53e67a3379cf0caba6b21375cf75ad8ec06ccd9d15",
+    "calibration_source_build_receipt.json": "ea58460fbc48883f1d473f8ed6cc45fa41c69061b97652abf7bdf0688d2ad23e",
+    "calibration_source_build.md": "d02df104622d1a45a213686ee673f392c6b0c05a2123bfcf6d67f8ace296b465",
+    "calibration_source_build_revision_receipt.json": "ecc71ac0d639ddddb28d2b1453b0a9dfa588f395c57e47e780397035d855b43a",
+    "calibration_source_build_cleanup_receipt.json": "7c6e15f17ff0b188baaab3d7d7e139c31d81925a12ef5d222c709479cda9421e"
+  }
+}

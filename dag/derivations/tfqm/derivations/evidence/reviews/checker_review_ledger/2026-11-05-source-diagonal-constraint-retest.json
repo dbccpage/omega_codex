@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "writes": [
+    {
+      "path": "dag/derivations/implementation/checker_support/diagonal_constraint.py",
+      "before_sha256": null,
+      "after_sha256": "0a6fe16223f178f266b9331f05dce342cd72a591a00181b5adb8e600ef6fedeb"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/diagonal_constraint.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "01b8967bcebbab6148b3121572f74273c356d4b52217cef3bdcd25a5325e631d"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-discrete-wdw-constraint.py",
+      "before_sha256": "02ffa1ea9c9499c659e38294266fd328ef7227cce9975b28b837ceac8ecf2790",
+      "after_sha256": "ea96a01d3133a6d3f7614e702ee3f9d92201453c99ced04ad2519a855ac22011"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-discrete-wdw-constraint.contract.score.yaml",
+      "before_sha256": "0e68f2165c107ffb491f53b8b1f2232b19ef7aefe3f956335b9dcb498c7d650c",
+      "after_sha256": "a6cb531171e864e768237cbef77aefebaa17925f3866bef974596fed6da19375"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_diagonal_constraints.py",
+      "before_sha256": null,
+      "after_sha256": "5aa476b6cca0113338d1167d600f791f7b8dd1447d5349a51c2c7adf288c3368"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_diagonal_constraints.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "ee82f7034e8741260b2c36bac18ed3df4a13a184b74a23fef425b473435531f9"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/diagonal_constraint_mutations.json",
+      "before_sha256": null,
+      "after_sha256": "c360197ba0aa7b81818c4d344b483fe119b67a87085dd1c9e7a14baa6cb11b4e"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-initial-review.json",
+      "before_sha256": null,
+      "after_sha256": "e2f3aa0ffa6e0e008d51d38c9a96cc53a94eaa70682736f6b7ac872b42c9f1a9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-initial-tests.py.txt",
+      "before_sha256": null,
+      "after_sha256": "d4b0b90ec32622c25a3750e9de8c5c16c0f97987deb9d34fa12c45484c376c01"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-initial-typing-failure.json",
+      "before_sha256": null,
+      "after_sha256": "b140a3ae80a645c4982d40fdf8805b14d6959ca2b1987f47d6cb4be5753b4309"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "8cf01cf6b37f84004787f7b85751fce4700ddf98e064e00deee044ebb8403cfb"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-original-fsp-discrete-wdw-constraint.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "0e68f2165c107ffb491f53b8b1f2232b19ef7aefe3f956335b9dcb498c7d650c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-original-fsp-discrete-wdw-constraint.py.txt",
+      "before_sha256": null,
+      "after_sha256": "02ffa1ea9c9499c659e38294266fd328ef7227cce9975b28b837ceac8ecf2790"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-quality.json",
+      "before_sha256": null,
+      "after_sha256": "bd424dc9e7ed10e191f51184a2457d18b3a7671b9519e6c4c722047b658406ce"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-requirements.json",
+      "before_sha256": null,
+      "after_sha256": "6218d13b7d8c8bf637b9cab93744bb964c969712fee1d4529639bbdaf15db3b0"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-diagonal-constraint-review.md",
+      "before_sha256": null,
+      "after_sha256": "1a0b2a960911bd133067f92e014249522a1b49a2bce8418dcfde4d9957e9c79a"
+    }
+  ],
+  "validated": [
+    {
+      "path": "dag/derivations/implementation/checker_support/diagonal_constraint.py",
+      "sha256": "0a6fe16223f178f266b9331f05dce342cd72a591a00181b5adb8e600ef6fedeb"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-discrete-wdw-constraint.py",
+      "sha256": "ea96a01d3133a6d3f7614e702ee3f9d92201453c99ced04ad2519a855ac22011"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_diagonal_constraints.py",
+      "sha256": "5aa476b6cca0113338d1167d600f791f7b8dd1447d5349a51c2c7adf288c3368"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/implementation/checker_support/diagonal_constraint.py",
+        "dag/derivations/26_fsp/checks/fsp-discrete-wdw-constraint.py",
+        "dag/derivations/implementation/checker_tests/test_diagonal_constraints.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 3 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_diagonal_constraints.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 1.792s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_diagonal_constraints.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 4.533s\n\nOK\n"
+    }
+  ]
+}

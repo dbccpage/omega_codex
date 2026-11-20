@@ -1,0 +1,3 @@
+evidence/least_action/variety_graph_lean/mutations/m7.lean:5:30: error: Tactic `decide` proved that the proposition
+  indiffB gk2 1 4 5 = false
+is false

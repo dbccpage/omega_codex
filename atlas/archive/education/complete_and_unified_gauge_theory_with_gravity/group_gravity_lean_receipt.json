@@ -1,0 +1,92 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T21:52:30.722577+00:00",
+  "command": "lake env lean GaugeGroupGravityChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeGroupGravityChecks.equivariance_restricts_to_subgroup' depends on axioms: [propext]\n'GaugeGroupGravityChecks.scalar_phase_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.scalar_i_not_in_standard_su2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.quarter_turn_squared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.quarter_turn_not_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.centralLine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "tool_result": {
+    "chunk_id": "d1a4e8",
+    "wall_time_seconds": 1.78e-05,
+    "exit_code": 0,
+    "original_token_count": 221,
+    "output": "'GaugeGroupGravityChecks.equivariance_restricts_to_subgroup' depends on axioms: [propext]\n'GaugeGroupGravityChecks.scalar_phase_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.scalar_i_not_in_standard_su2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.quarter_turn_squared' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.quarter_turn_not_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.centralLine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "scope": "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+  "source": "lean4/GaugeGroupGravityChecks.lean",
+  "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+  "declarations": [
+    "GaugeGroupGravityChecks.equivariance_restricts_to_subgroup",
+    "GaugeGroupGravityChecks.scalar_phase_determinant",
+    "GaugeGroupGravityChecks.scalar_i_not_in_standard_su2",
+    "GaugeGroupGravityChecks.quarter_turn_squared",
+    "GaugeGroupGravityChecks.quarter_turn_not_involution",
+    "GaugeGroupGravityChecks.centralLine",
+    "GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket",
+    "GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": [],
+  "reused_existing_evidence": [
+    {
+      "receipt": "dark_sector_lean_receipt.json",
+      "source": "lean4/GaugeDarkSectorObstructions.lean",
+      "declarations": 30,
+      "source_sha256": "9ee0db69ef3431906bd43f2b7ae5055bf421c1f04051c00b0eed012918e10c4f",
+      "receipt_sha256": "87feb3f892bd9ae69f4564d89be34332724dde0fe68a0d96ae421be1f2e606dd"
+    },
+    {
+      "receipt": "determinant_lean_receipt.json",
+      "source": "lean4/GaugeDeterminantInformationLoss.lean",
+      "declarations": 4,
+      "source_sha256": "48ff50f6c358f832e8824261f7a8db76a5fc436aed64c0aeb120aeeaea88c526",
+      "receipt_sha256": "be0d0da7b61ddf5bffc8fcde8e5602ebfb88df2253a80ae6193aa16d8967cd66"
+    },
+    {
+      "receipt": "neutrino_mode_lean_receipt.json",
+      "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+      "declarations": 16,
+      "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+      "receipt_sha256": "d5feaf5ff1540e8263ea40618f1d195e73f4f475189a5e57d071676cf338be94"
+    },
+    {
+      "receipt": "spectral_reduction_lean_receipt.json",
+      "source": "lean4/GaugeSpectralReductionObstructions.lean",
+      "declarations": 8,
+      "source_sha256": "0901e0e2af01ecc0cb5ae8a3f2eade982a54b657ca8ad28e2f744acf2c189a82",
+      "receipt_sha256": "d869017f7dcf02ac4921e6cb4194b2f7fe668a0cc16d791f50cee3b03f1db96a"
+    },
+    {
+      "receipt": "torsion_quadratic_lean_receipt.json",
+      "source": "lean4/GaugeTorsionQuadraticObstruction.lean",
+      "declarations": 8,
+      "source_sha256": "22478ccff2b97ccd512cbf2c9fab0cc250e0aa8fb1ee1e861cc3e241c6102b33",
+      "receipt_sha256": "46dfed2d2fecb3cf0a51c6fe76886841ebc9a1ddc2d999bba473b897ed3a78d7"
+    },
+    {
+      "source": "lean4/GaugeIntroductionChecks.lean",
+      "source_sha256": "ecf9433383ccd304865fe68f21531caecb67c063a8aa9ffaf9c6f1c93c8c1fc0",
+      "receipt": "introduction_lean_receipt.json",
+      "receipt_sha256": "5dacec29c94b1cef7b42886b88c3175ed1dd02daa1ce8044ba5077d11113bc07",
+      "declarations": 4
+    }
+  ],
+  "reuse_scope": "Existing source/receipt hashes revalidated; these six modules were not rebuilt in this pass. No duplicate exponential derivative or norm Hessian implementation.",
+  "prior_failed_attempts": [
+    "An explicit complex-number import was missing; the initial elaboration output was rejected.",
+    "Beta reduction and scalar-action normalization were supplied; failed elaborations were rejected."
+  ],
+  "repository_acceptance_score": null,
+  "limits": [
+    "All results are limited to their actual statements.",
+    "The basic horizontal curl field descent is a written geometric bridge, not a Lean manifold theorem.",
+    "Engineering grading remains incomplete."
+  ]
+}

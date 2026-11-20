@@ -1,0 +1,67 @@
+{
+  "schema": "repository_review_checks.v1",
+  "scope": "Observed local atlas, regression, and new-source contract/history checks. No complete engineering grade or manuscript certification.",
+  "recorded_at": "2026-11-13T14:52:23.953Z",
+  "sources": [
+    "lean4/GaugeGravityMeasurementObstructions.lean"
+  ],
+  "checks": [
+    {
+      "name": "atlas",
+      "command": "$auditCheck = @'\nimport sys,runpy; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); sys.argv=['scripts/verify_qm_atlas_loc.py']; runpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "da0dd6",
+      "wall_time_seconds": 2.02998,
+      "exit_code": 0,
+      "original_token_count": 31,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    {
+      "name": "atlas_tests",
+      "command": "$auditCheck = @'\nimport sys,runpy; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); sys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']; runpy.run_module('pytest',run_name='__main__')\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "52aaa5",
+      "wall_time_seconds": 2.8601598,
+      "exit_code": 0,
+      "original_token_count": 207,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.23s\r\n"
+    },
+    {
+      "name": "contract_scope",
+      "command": "$auditCheck = @'\nimport sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/score_scope_contracts.py'); sys.exit(m['command_check'](Path('unused_audit.json'),False,[Path('lean4/GaugeGravityMeasurementObstructions.lean').resolve()],'Explicit source scope; no repository-wide acceptance claim'))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "430c48",
+      "wall_time_seconds": 0.451767,
+      "exit_code": 0,
+      "original_token_count": 144,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 1,\r\n    \"valid_contracts_and_scores\": 1,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Symbolic/Formal\": 1\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 1,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 1\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    {
+      "name": "contract_history",
+      "command": "$auditCheck = @'\nimport sys,runpy; from pathlib import Path; sys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages'); m=runpy.run_path('scripts/contract_scores.py'); sys.exit(m['check'](set(['lean4/GaugeGravityMeasurementObstructions.lean','lean4/GaugeGravityMeasurementObstructions.contract.score.yaml'])))\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "8abf18",
+      "wall_time_seconds": 2.6485916,
+      "exit_code": 0,
+      "original_token_count": 40,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 1,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  ],
+  "known_warning": "pytest-asyncio reports an unset default fixture loop scope; all five atlas tests pass.",
+  "complete": false,
+  "bindings": {
+    "lean4/GaugeGravityMeasurementObstructions.lean": "7dcd05d76165e31c4f18b881eb92f401e48b6f5fd7e71764f77cc4af93bce172",
+    "lean4/GaugeGravityMeasurementObstructions.contract.score.yaml": "a404205fc5a0db40af109a81151600834808712ca117c2ae2bbffc0793f6309e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/gravity_measurement_lean_receipt.json": "7d44005f68075f5ece30a738d5715540e06a1d3a9199a771ac6d2cd0d1d8abae"
+  },
+  "custody_audit": {
+    "source_fragments_verified": 11394,
+    "coordinate_systems": [
+      "logical splitlines",
+      "LF line and column"
+    ],
+    "existing_artifacts_preserved_except_declared_edits": true,
+    "new_source_trailing_whitespace": false,
+    "new_source_forbidden_proof_tokens": false,
+    "all_13_receipts_match_current_sources": true,
+    "graph_unchanged": true,
+    "graph_replayed_this_increment": false,
+    "reason": "No graph nodes or links were changed; atomic mappings for pages 156-165 remain pending."
+  }
+}

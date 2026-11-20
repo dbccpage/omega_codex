@@ -1,0 +1,62 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to one regime carrier: data 1 and forms, instances, rules and requirements all 0, slot sum 1. The same carrier with its rule slot set to 1 differs, and that rule slot is 1. The reach map sends 0 and 1 to 0. The 2026-10-25 lake build of GenesisToHigherLangCore exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node stays OPEN and its lean list stays empty.",
+  "proof_boundary": "This receipt records that lean4/GenesisToHigherLangCore.lean type-checks against the sealed kernel. The recorded arithmetic is the five-slot carrier, the rule-slot variant, the slot sum 1, and the reach map on 0 and 1. No syntax, typing judgement, deep embedding, boxed law, or MSS-N alphabet is in the module. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "0f41028a7c29e5cb4d0f2237408d32fcdc8e081c49fde610282b24734def5f2a",
+    "library": "GenesisToHigherLangCore (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build GenesisToHigherLangCore",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 4409,
+    "module_job_ms": 930,
+    "results": [
+      {
+        "module": "GenesisToHigherLangCore",
+        "dag_node": "GTH-LANG-CORE",
+        "source": "lean4/GenesisToHigherLangCore.lean",
+        "sha256": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa",
+        "sha256_after_build": "636989310f31a266c5c3b1e067e35c9a4adf712214beb041c93a61dab52c9dfa",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "carrier_slots",
+          "carrier_sum",
+          "withRule_differs",
+          "withRule_slots",
+          "reach_collapses"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "carrier_slots": [],
+          "carrier_sum": [],
+          "withRule_differs": [],
+          "withRule_slots": [],
+          "reach_collapses": []
+        },
+        "output": "info: GenesisToHigherLangCore.lean:42:0: 'carrier_slots' does not depend on any axioms\ninfo: GenesisToHigherLangCore.lean:43:0: 'carrier_sum' does not depend on any axioms\ninfo: GenesisToHigherLangCore.lean:44:0: 'withRule_differs' does not depend on any axioms\ninfo: GenesisToHigherLangCore.lean:45:0: 'withRule_slots' does not depend on any axioms\ninfo: GenesisToHigherLangCore.lean:46:0: 'reach_collapses' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

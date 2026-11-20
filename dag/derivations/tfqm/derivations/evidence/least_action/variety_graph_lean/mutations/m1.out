@@ -1,0 +1,20 @@
+evidence/least_action/variety_graph_lean/mutations/m1.lean:272:70: error: unsolved goals
+n : Nat
+g : Graph n
+hc : Connected g
+i j : Fin n
+h : ∀ (m : Nat), IndiffNoMark g m i j
+M1 : Nat
+h1 : ∀ (v : Fin n), Within g M1 i v
+M2 : Nat
+h2 : ∀ (v : Fin n), Within g M2 j v
+f k : Fin n → Fin n
+left✝¹ : ∀ (v : Fin n), Within g (max M1 M2) i v → Within g (max M1 M2) j (f v)
+left✝ : ∀ (w : Fin n), Within g (max M1 M2) j w → Within g (max M1 M2) i (k w)
+hkf : ∀ (v : Fin n), Within g (max M1 M2) i v → k (f v) = v
+hfk : ∀ (w : Fin n), Within g (max M1 M2) j w → f (k w) = w
+hadj : ∀ (u v : Fin n), Within g (max M1 M2) i u → Within g (max M1 M2) i v → (Adj g (f u) (f v) ↔ Adj g u v)
+right✝ : ∀ (u v : Fin n), Within g (max M1 M2) j u → Within g (max M1 M2) j v → (Adj g (k u) (k v) ↔ Adj g u v)
+hi : ∀ (v : Fin n), Within g (max M1 M2) i v
+hj : ∀ (v : Fin n), Within g (max M1 M2) j v
+⊢ f i = j

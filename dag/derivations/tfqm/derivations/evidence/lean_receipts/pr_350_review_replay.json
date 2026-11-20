@@ -1,0 +1,92 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T17:11:40.837061+00:00",
+  "review_base": "7d2f2da31cc4ee714bf045c6a25cf53527bcb279",
+  "source_state": "Working tree including review repairs; source identity is bound by SHA-256.",
+  "proof_boundary": "Campaign: PGW-K-ITEM-DELTA-GRAMMAR — Narrowed: one arity-one census has 9 deltas and 2 separators; status is not promoted. Standalone Lean replay; no Mathlib dependency is imported by this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "lean lean4/PregenesisKItemDeltaGrammar.lean",
+    "cwd": ".",
+    "results": [
+      {
+        "module": "PregenesisKItemDeltaGrammar",
+        "dag_node": "PGW-K-ITEM-DELTA-GRAMMAR",
+        "source": "lean4/PregenesisKItemDeltaGrammar.lean",
+        "sha256": "52b73aa3de75fa53ed068550450f0c7b6cbceb0646de2a6b9633ae16914f996b",
+        "sha256_after_build": "52b73aa3de75fa53ed068550450f0c7b6cbceb0646de2a6b9633ae16914f996b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "PregenesisKItemDeltaGrammar.rule_extension_equalizes",
+          "PregenesisKItemDeltaGrammar.well_formed_singles_are",
+          "PregenesisKItemDeltaGrammar.well_formed_pairs_are",
+          "PregenesisKItemDeltaGrammar.no_single_item_separates",
+          "PregenesisKItemDeltaGrammar.separating_pairs_are_two",
+          "PregenesisKItemDeltaGrammar.ten_atoms",
+          "PregenesisKItemDeltaGrammar.one_hundred_pairs",
+          "PregenesisKItemDeltaGrammar.nine_well_formed",
+          "PregenesisKItemDeltaGrammar.seven_leave_bits_equal",
+          "PregenesisKItemDeltaGrammar.fresh_datum_pairs_do_not_separate",
+          "PregenesisKItemDeltaGrammar.form_rule_both_true",
+          "PregenesisKItemDeltaGrammar.rule_extension_is_longer",
+          "PregenesisKItemDeltaGrammar.off_target_instance_keeps_bits"
+        ],
+        "axioms": {
+          "PregenesisKItemDeltaGrammar.rule_extension_equalizes": [
+            "propext"
+          ],
+          "PregenesisKItemDeltaGrammar.well_formed_singles_are": [],
+          "PregenesisKItemDeltaGrammar.well_formed_pairs_are": [],
+          "PregenesisKItemDeltaGrammar.no_single_item_separates": [],
+          "PregenesisKItemDeltaGrammar.separating_pairs_are_two": [],
+          "PregenesisKItemDeltaGrammar.ten_atoms": [],
+          "PregenesisKItemDeltaGrammar.one_hundred_pairs": [],
+          "PregenesisKItemDeltaGrammar.nine_well_formed": [],
+          "PregenesisKItemDeltaGrammar.seven_leave_bits_equal": [],
+          "PregenesisKItemDeltaGrammar.fresh_datum_pairs_do_not_separate": [],
+          "PregenesisKItemDeltaGrammar.form_rule_both_true": [],
+          "PregenesisKItemDeltaGrammar.rule_extension_is_longer": [],
+          "PregenesisKItemDeltaGrammar.off_target_instance_keeps_bits": []
+        },
+        "output": "'PregenesisKItemDeltaGrammar.well_formed_singles_are' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.well_formed_pairs_are' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.no_single_item_separates' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.separating_pairs_are_two' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.ten_atoms' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.one_hundred_pairs' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.nine_well_formed' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.seven_leave_bits_equal' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.fresh_datum_pairs_do_not_separate' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.form_rule_both_true' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.rule_extension_equalizes' depends on axioms: [propext]\n'PregenesisKItemDeltaGrammar.rule_extension_is_longer' does not depend on any axioms\n'PregenesisKItemDeltaGrammar.off_target_instance_keeps_bits' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/pgw-k-item-delta-grammar.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.013,
+    "output": "checked 29 conditions, 0 failures\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pr-review/350/lakefile-reviewed.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 3.167,
+    "output": ""
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

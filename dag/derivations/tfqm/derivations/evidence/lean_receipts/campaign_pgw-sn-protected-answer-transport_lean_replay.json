@@ -1,0 +1,144 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "824d364170d417d07982013d48d5afe856b493a4",
+  "result": "Lean module ProtectedAnswerTransport compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the ProtectedAnswerTransport library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/ProtectedAnswerTransport.lean type-checks and which axioms its #print axioms lines report. It proves canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, canonical transition lifts, SnCarrier and integer S6Descent instances and counterexamples, and non-implication fences.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "d07ff2a2fc595d852e92eb19bcc86008c383c3d05b71849797f73111384a9aa7",
+    "library": "ProtectedAnswerTransport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build ProtectedAnswerTransport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "ProtectedAnswerTransport",
+        "dag_node": "PGW-SN-PROTECTED-ANSWER-TRANSPORT",
+        "source": "lean4/ProtectedAnswerTransport.lean",
+        "sha256": "8dffedb7cf1be35160e7ff6b9b230efdd40a9da12b2df55d6aac997abfb84338",
+        "sha256_after_build": "8dffedb7cf1be35160e7ff6b9b230efdd40a9da12b2df55d6aac997abfb84338",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ProtectedAnswerTransport.retraction_transport_law",
+          "ProtectedAnswerTransport.typed_retraction_transport_law",
+          "ProtectedAnswerTransport.typed_retraction_transport_refuses",
+          "ProtectedAnswerTransport.transport_unique_on_image",
+          "ProtectedAnswerTransport.transport_off_image_underdetermined",
+          "ProtectedAnswerTransport.transport_counterpart_card",
+          "ProtectedAnswerTransport.commuting_square_iterated",
+          "ProtectedAnswerTransport.commuting_square_preserves_transported_answer",
+          "ProtectedAnswerTransport.canonical_transition_lift_commutes",
+          "ProtectedAnswerTransport.commuting_square_iff_boolean_answers_preserved_on_image",
+          "ProtectedAnswerTransport.transition_square_not_implied_general",
+          "ProtectedAnswerTransport.snRetract_old_image_law",
+          "ProtectedAnswerTransport.snRetract_nonDescent_iff",
+          "ProtectedAnswerTransport.snCarrier_answer_transport",
+          "ProtectedAnswerTransport.snCarrier_canonical_transition_square",
+          "ProtectedAnswerTransport.snCarrier_off_image_underdetermined",
+          "ProtectedAnswerTransport.snCarrier_transition_counterexample",
+          "ProtectedAnswerTransport.s6Descent_old_image_law",
+          "ProtectedAnswerTransport.s6Descent_answer_transport",
+          "ProtectedAnswerTransport.s6Descent_canonical_transition_square",
+          "ProtectedAnswerTransport.s6Descent_transition_counterexample",
+          "ProtectedAnswerTransport.not_conservative_extension_off_image",
+          "ProtectedAnswerTransport.old_image_not_right_inverse",
+          "ProtectedAnswerTransport.old_image_not_left_galois_adjunction",
+          "ProtectedAnswerTransport.unrelated_demand_not_resolved_by_lift",
+          "ProtectedAnswerTransport.snCarrier_s6_demand_active"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ProtectedAnswerTransport.retraction_transport_law": [],
+          "ProtectedAnswerTransport.typed_retraction_transport_law": [],
+          "ProtectedAnswerTransport.typed_retraction_transport_refuses": [],
+          "ProtectedAnswerTransport.transport_unique_on_image": [],
+          "ProtectedAnswerTransport.transport_off_image_underdetermined": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ProtectedAnswerTransport.transport_counterpart_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ProtectedAnswerTransport.commuting_square_iterated": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ProtectedAnswerTransport.commuting_square_preserves_transported_answer": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ProtectedAnswerTransport.canonical_transition_lift_commutes": [],
+          "ProtectedAnswerTransport.commuting_square_iff_boolean_answers_preserved_on_image": [],
+          "ProtectedAnswerTransport.transition_square_not_implied_general": [],
+          "ProtectedAnswerTransport.snRetract_old_image_law": [
+            "propext"
+          ],
+          "ProtectedAnswerTransport.snRetract_nonDescent_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ProtectedAnswerTransport.snCarrier_answer_transport": [
+            "propext"
+          ],
+          "ProtectedAnswerTransport.snCarrier_canonical_transition_square": [
+            "propext"
+          ],
+          "ProtectedAnswerTransport.snCarrier_off_image_underdetermined": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ProtectedAnswerTransport.snCarrier_transition_counterexample": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ProtectedAnswerTransport.s6Descent_old_image_law": [],
+          "ProtectedAnswerTransport.s6Descent_answer_transport": [],
+          "ProtectedAnswerTransport.s6Descent_canonical_transition_square": [],
+          "ProtectedAnswerTransport.s6Descent_transition_counterexample": [],
+          "ProtectedAnswerTransport.not_conservative_extension_off_image": [],
+          "ProtectedAnswerTransport.old_image_not_right_inverse": [],
+          "ProtectedAnswerTransport.old_image_not_left_galois_adjunction": [
+            "propext"
+          ],
+          "ProtectedAnswerTransport.unrelated_demand_not_resolved_by_lift": [],
+          "ProtectedAnswerTransport.snCarrier_s6_demand_active": [
+            "propext"
+          ]
+        },
+        "output": "Build completed successfully (989 jobs)."
+      }
+    ]
+  },
+  "lakefile_sha256": "d07ff2a2fc595d852e92eb19bcc86008c383c3d05b71849797f73111384a9aa7",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  },
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

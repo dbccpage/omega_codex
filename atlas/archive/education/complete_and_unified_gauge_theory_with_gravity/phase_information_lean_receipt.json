@@ -1,0 +1,26 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugePhaseInformationLoss.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugePhaseInformationLoss.circle_outer_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePhaseInformationLoss.outer_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePhaseInformationLoss.normalized_outer_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePhaseInformationLoss.normalized_outer_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugePhaseInformationLoss.finite_phase_average' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Actual Mathlib complex unit-circle action and rank-one matrices: global-phase invariance, Hermitian property, normalized idempotence and trace, and invariance of finite normalized phase averages. No Hopf-bundle, partial-trace, continuous phase-integral or von Neumann entropy theorem is claimed.",
+  "recorded_at": "2026-11-13T10:21:59.317252+00:00",
+  "source": "lean4/GaugePhaseInformationLoss.lean",
+  "source_sha256": "aad90af6618b287736869d3a68e4678f05bc8037209a1e43441440881d9bc91c",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "GaugePhaseInformationLoss.circle_outer_invariant",
+    "GaugePhaseInformationLoss.outer_hermitian",
+    "GaugePhaseInformationLoss.normalized_outer_idempotent",
+    "GaugePhaseInformationLoss.normalized_outer_trace",
+    "GaugePhaseInformationLoss.finite_phase_average"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge"
+}

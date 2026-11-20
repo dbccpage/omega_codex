@@ -1,0 +1,138 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "20b8aaa90c1f54823f9f401bafe8b2aec05c58ca",
+  "result": "Lean module WeightedL1Duality compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the WeightedL1Duality library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/WeightedL1Duality.lean type-checks and which axioms its #print axioms lines report. It proves Farkas lemma via Fourier-Motzkin elimination over any linearly ordered field K, strong LP duality, and weighted l1 cochain approximation strong duality over K and Q, together with 3-cycle witnesses and the separation between (d0, d0^T) and AdjunctionCochain.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1822fa93d30e0f06e4fbd15d122438dbfc47f673437989619ded30766f1b1c6f",
+    "lakefile_sha256_snapshot": "LF bytes of lean4/lakefile.lean at b106c9c2811ead0e0164ccf98ffcc73d686292ce, the campaign commit whose lake build this replay records.",
+    "library": "WeightedL1Duality (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build WeightedL1Duality",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "WeightedL1Duality",
+        "dag_node": "PGW-SN-E08-WEIGHTED-L1-DUALITY",
+        "source": "lean4/WeightedL1Duality.lean",
+        "sha256": "d817dcb21291f1ca63d5f7b3761c9921506a029105073a4202af19026ea794bd",
+        "sha256_after_build": "d817dcb21291f1ca63d5f7b3761c9921506a029105073a4202af19026ea794bd",
+        "sha256_note": "Re-pinned after a docstring-only edit. The lake build compiled the previous bytes 2627f12d8eaa545ba5bf63ee9d792eda2f0c8c262db6906523b1aedd4fc6e1ff. The proof script is unchanged and the build was not rerun.",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "WeightedL1Duality.farkas",
+          "WeightedL1Duality.farkas_fintype",
+          "WeightedL1Duality.lp_weak_duality",
+          "WeightedL1Duality.lp_strong_duality",
+          "WeightedL1Duality.weak_duality",
+          "WeightedL1Duality.certificate_optimal",
+          "WeightedL1Duality.weighted_l1_strong_duality",
+          "WeightedL1Duality.e08_rational",
+          "WeightedL1Duality.cyc_dual_feasible",
+          "WeightedL1Duality.cyc_optimum",
+          "WeightedL1Duality.cyc_residuals_differ",
+          "WeightedL1Duality.cyc_harmonic",
+          "WeightedL1Duality.adjunctionCochain_section_retraction",
+          "WeightedL1Duality.adjunctionCochain_not_cycD_transpose"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "WeightedL1Duality.farkas": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.farkas_fintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.lp_weak_duality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.lp_strong_duality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.weak_duality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.certificate_optimal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.weighted_l1_strong_duality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.e08_rational": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.cyc_dual_feasible": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.cyc_optimum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.cyc_residuals_differ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.cyc_harmonic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.adjunctionCochain_section_retraction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WeightedL1Duality.adjunctionCochain_not_cycD_transpose": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "Build completed successfully (1109 jobs)."
+      }
+    ]
+  },
+  "lakefile_sha256": "785ba1149d1d1f38ae3f5f1b5721c4a3b9052793a76fed7ee24e4028b8889738",
+  "lakefile_sha256_snapshot": "LF bytes of lean4/lakefile.lean at 824d364170d417d07982013d48d5afe856b493a4, the PR head after the origin/main merge. This is the final lakefile for that commit. The nested lean_replay.lakefile_sha256 is the earlier build snapshot named above.",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

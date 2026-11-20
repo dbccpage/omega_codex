@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0117",
+  "lean_file": "lean4/CyclicSelfDualityMu4Characters.lean",
+  "sha256": "7b26e62f429ca05e95b4dc76f330e04ce90d7b64ecb609344db4f32b51dea37b",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_cyclic_add_drop_mod",
+        "description": "Mutate cyclicAdd from (a + b) % N to (a + b), falsifying z3_not_exponent_two_yet_torsion_three_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpr1cio5eq.lean:1:0: error: failed to read file 'C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean\\Aesop\\Search\\Expansion.ir'"
+      },
+      {
+        "id": "M2_gauss_mul_real_part_plus_instead_of_minus",
+        "description": "Mutate gaussMul real part from z.re * w.re - z.im * w.im to z.re * w.re + z.im * w.im, falsifying mu4_add_mod4_homomorphism and z4_character_orthogonality_exact.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp81k4ohed.lean:1:0: error: failed to read file 'c:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\lib\\lean\\Std\\Time\\Notation\\Spec.olean.private'"
+      },
+      {
+        "id": "M3_gauss_conj_drop_negation",
+        "description": "Mutate gaussConj from \u27e8z.re, -z.im\u27e9 to \u27e8z.re, z.im\u27e9, falsifying chi4_unit_gaussian_norm and z4_character_orthogonality_exact.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp2ftz3_ia.lean:1:0: error: failed to read file 'C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean\\Aesop\\Search\\Expansion.olean.private'"
+      },
+      {
+        "id": "M4_c4_loop_holonomy_add_chord_instead_of_subtract",
+        "description": "Mutate c4LoopHolonomy from e01 + e12 + e23 - e03 to e01 + e12 + e23 + e03, falsifying c4_cochain_syndrome_and_sign_fiber_gap_replay.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmplajk_hgs.lean:1:0: error: failed to read file 'C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean\\Aesop\\Search\\Expansion.olean.private'"
+      },
+      {
+        "id": "M5_sign_fiber_intensity_linear_instead_of_squared",
+        "description": "Mutate signFiberIntensity from (s1 + s2) ^ 2 to (s1 + s2), falsifying c4_cochain_syndrome_and_sign_fiber_gap_replay.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp4sf8rqwl.lean:1:0: error: failed to read file 'C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean\\Aesop\\Search\\Expansion.olean.private'"
+      },
+      {
+        "id": "M6_normalized_haar_interval_mass_multiply_by_period",
+        "description": "Mutate normalizedHaarIntervalMass from (1 / P) * L to P * L, falsifying haar_normalization_period_independence_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmppqwfjfx7.lean:1:0: error: failed to read file 'C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean\\Aesop\\Search\\Expansion.ir'"
+      }
+    ]
+  }
+}

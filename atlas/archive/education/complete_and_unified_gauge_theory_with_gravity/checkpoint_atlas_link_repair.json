@@ -1,0 +1,11 @@
+{
+  "scope": "One pre-existing invalid documentation link discovered by the required commit check; no source or claim change.",
+  "path": "docs/QM_PROBLEM_AND_PROOF_ATLAS.md",
+  "old": "sparse_kitaev.rs#L1-L448",
+  "new": "sparse_kitaev.rs#L1-L391",
+  "target": "vendor/engine/engine_majorana/src/sparse_kitaev.rs",
+  "target_lines": 391,
+  "target_sha256": "4b686fab120a67ada6298084067d1edd3bdeebe7856d036808808c4f703d5be7",
+  "target_identical_to_base": true,
+  "disposition": "Temporary one-link correction reverted after the next assertion exposed four pre-existing missing paths. No atlas change is submitted."
+}

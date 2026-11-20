@@ -1,0 +1,29 @@
+{
+  "schema": "review-activity-template-validation/v1",
+  "template_sha256": "ac73e500f642eeddb79b89e40bf125a9547f151dde85b569d086c8f7612d8e4d",
+  "schema_sha256": "db9a2f2e2082c9b80a2f09c7990398f7f91822391189f70ae2a1f23555b646de",
+  "positive_template": true,
+  "negative_controls": [
+    {
+      "control": "bad_digest",
+      "rejected": true
+    },
+    {
+      "control": "unknown_field",
+      "rejected": true
+    },
+    {
+      "control": "secret_capture",
+      "rejected": true
+    },
+    {
+      "control": "unidentified_captured_actor",
+      "rejected": true
+    },
+    {
+      "control": "fabricated_complete_model_identity",
+      "rejected": true
+    }
+  ],
+  "scope": "Structural draft only. No live provider adapter, trusted actor signing, full event-store validator, or automatic replay is implemented."
+}

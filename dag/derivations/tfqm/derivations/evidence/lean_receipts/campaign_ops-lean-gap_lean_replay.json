@@ -1,0 +1,70 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T17:25:00Z",
+  "source_base": "24afb82a6c84690446fb3ae4a9655cd7ae7dba56",
+  "result": "Narrowed to four Boolean parity constraints. No assignment satisfies them together, the exclusive-or of the four left-hand sides is false, the exclusive-or of the four right-hand sides is true, and there are 16 assignments. The lake build of ObserverPresheafLeanGap exited 0 in 17.693 seconds, with the module job at 1.7s. Each printed axiom list is empty. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/ObserverPresheafLeanGap.lean type-checks and which axioms its print-axioms lines report. The recorded table is the four constraints a xor b = false, a xor b' = false, a' xor b = false and a' xor b' = true, the two exclusive-or totals, and the count 16. Global sections, the noncontextual fraction, Vorob'ev, no-signalling, rational weights, and the Rust scenario stay outside this module. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "70cf33533b4975c80c370bc14773987b35ed3b0359a20fb92136766729c8e95d",
+    "library": "ObserverPresheafLeanGap (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build ObserverPresheafLeanGap",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "ObserverPresheafLeanGap",
+        "dag_node": "OPS-LEAN-GAP",
+        "source": "lean4/ObserverPresheafLeanGap.lean",
+        "sha256": "13ecb8c5157328f1c4ab916d0ad64e2d8a8830c238262aa9d119e267c1948d0a",
+        "sha256_after_build": "13ecb8c5157328f1c4ab916d0ad64e2d8a8830c238262aa9d119e267c1948d0a",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 1700,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ObserverPresheafLeanGap.lhsSum",
+          "ObserverPresheafLeanGap.rhsSum",
+          "ObserverPresheafLeanGap.noAssignment",
+          "ObserverPresheafLeanGap.sixteen"
+        ],
+        "axioms": {
+          "ObserverPresheafLeanGap.lhsSum": [],
+          "ObserverPresheafLeanGap.rhsSum": [],
+          "ObserverPresheafLeanGap.noAssignment": [],
+          "ObserverPresheafLeanGap.sixteen": []
+        },
+        "output": "'ObserverPresheafLeanGap.lhsSum' does not depend on any axioms\n'ObserverPresheafLeanGap.rhsSum' does not depend on any axioms\n'ObserverPresheafLeanGap.noAssignment' does not depend on any axioms\n'ObserverPresheafLeanGap.sixteen' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/ops-lean-gap.py"
+    ],
+    "exit_code": 0,
+    "output": "bool4 assignments=16 hits=0 lhs_xor=false rhs_xor=true failures=0\nOPS-LEAN-GAP INDEPENDENT CHECKER PASSED: checks=19 failed=0\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

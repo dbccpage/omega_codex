@@ -1,0 +1,136 @@
+{
+  "schema": "contact_semantic_verification.v1",
+  "recorded_at": "2026-11-14T01:49:28.361386+00:00",
+  "full_goal_complete": false,
+  "checks": {
+    "prior_artifact_bindings_verified": 225,
+    "contact_assessments": 44,
+    "explicit_assumption_records": 44,
+    "revised_assessments": [
+      "contact_prequantization_convention",
+      "contact_transport_uncertainty",
+      "contact_flat_global_frame"
+    ],
+    "substantive_fragments_reread": 263,
+    "layout_fragments": 13,
+    "source_assignments_unchanged": true,
+    "all_graph_relationships_unchanged": true,
+    "new_formal_declarations": 25,
+    "formal_modules": 29,
+    "formal_declarations": 479,
+    "selected_reference_counts": {
+      "claim_references": 78,
+      "distinct_claims": 77,
+      "formal_references": 89,
+      "distinct_formal_declarations": 88
+    },
+    "semantic_completeness_certified": false,
+    "current_formal_sources_and_receipts_checked": 29,
+    "coverage_ledgers_checked": 23,
+    "reader_findings_checked": 19,
+    "local_links_checked": 505,
+    "markdown_anchors_checked": 146,
+    "assumption_ledger_matches_all_44_json_records": true,
+    "changed_existing_artifacts": 12,
+    "unchanged_prior_artifacts": 213
+  },
+  "graph_validator": {
+    "binary": "code/rust/target/debug/examples/validate_claim_dag.exe",
+    "sha256": "12e859fc2be50349ad8e344e297270e33bf1f45181c7f28ea4c65695e43243d2",
+    "runs": [
+      {
+        "input": "source_dependency_graph.json",
+        "sha256": "ab730de52e96dd0cb0f1640e81cad896230f15099b2edb302652d65dfd2459bb",
+        "exit_code": 1,
+        "stderr": "Error: Cycle\n"
+      },
+      {
+        "input": "claim_dag.json",
+        "sha256": "9d8a49594d164b4ea0c77d1398aa4f9cbb1868a437ebc58532866c5829b0ab23",
+        "exit_code": 0,
+        "stderr": ""
+      }
+    ],
+    "negative_controls": {
+      "directed_cycle_refused": true,
+      "duplicate_identity_refused": true,
+      "missing_endpoint_refused": true
+    },
+    "result_binding": "claim_dag_rust_receipt.json"
+  },
+  "repository_checks": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "af2baf",
+        "wall_time_seconds": 5.2766125,
+        "exit_code": 0,
+        "original_token_count": 184,
+        "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 1,\r\n    \"valid_contracts_and_scores\": 1,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Symbolic/Formal\": 1\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 1,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 1\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Only new prequantization module; no global grade claimed.\"\r\n}\r\n{\r\n  \"originals\": null,\r\n  \"combined_files\": 1,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "356f34",
+        "wall_time_seconds": 2.4462118,
+        "exit_code": 0,
+        "original_token_count": 31,
+        "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "e20a2c",
+        "wall_time_seconds": 4.1560227,
+        "exit_code": 0,
+        "original_token_count": 207,
+        "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.71s\r\n"
+      }
+    }
+  ],
+  "cleanup": {
+    "target": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\tmp\\prequantization_pytest",
+    "files_removed": 76,
+    "bytes_removed": 84217,
+    "links_removed": 5,
+    "removed": true,
+    "observed_tool_chunk": "909e6d",
+    "branches_created": 0,
+    "worktrees_created": 0
+  },
+  "primary_reference": {
+    "url": "https://www.matmor.unam.mx/~robert/sem/20080929_FHaas.pdf",
+    "title": "Geometric Quantization on curved Spacetime",
+    "author": "Felix Haas",
+    "date": "2008-09-29",
+    "location": "slide 11, PDF page 45 (successive slide overlays)",
+    "scope": "Trivial-line-bundle prequantization example and separate polarization step; conventions differ from those fixed in our derivation. No general physical-selection inference."
+  },
+  "scope": "Twenty declarations on the full complex polynomial algebra in two variables verify Poisson identities, the prequantum commutator for all polynomial observables and sections, the curvature parameter equivalence, the supplied covariant-derivative formula, and coordinate polarization identities. Five separate exact complex-matrix declarations verify a normalized-state counterexample to nonzero commutator implying nonzero expectation. No manifold-bundle API, general Hilbert-domain/self-adjointness theorem, general uncertainty theorem, or physical derivation is claimed.",
+  "bindings": {
+    "README.md": "d38a77d59cabc7c062fbdb0425d19f7dca81dbb8f6d567e2f0dc120fdf87b5b6",
+    "claim_dag.json": "9d8a49594d164b4ea0c77d1398aa4f9cbb1868a437ebc58532866c5829b0ab23",
+    "claim_dag_rust_receipt.json": "bb698a2b25ae1e847ca5bb78bbd03f1a9d07e07bfa2e38d1136a6dc9b94c9e7f",
+    "contact_assumption_ledger.md": "1af17c802958962a37148ac054d0824016470554c15d6dacf5aa50b9d9e2b73f",
+    "contact_semantic_revision_receipt.json": "ec2d407eafd2c06d7fb08223b163ba208308fc1b5149a67e4f398b665746944b",
+    "contact_transport_claims.json": "4d53d450f45cf2f7aa2134ce3af152bdf7ca5ef772595bb6a86c44d038be9676",
+    "contact_transport_review.md": "93e0e70263078a4aad26ff4d9152b3617047c1f263ef37b5ea1435b5ab6346b3",
+    "dissection.md": "abec3c1d0d9bbbab54f79c12548c792fb5c9ae70339c1ffc4046c9904595b2eb",
+    "prequantization_lean_receipt.json": "823739862a6e3673f8242edd6ec48f927ee86e42d8330191eeae4c7a99db4746",
+    "prequantization_review.md": "95db5c6a71e5e2672520ea6b6254063f014d32a3c2e1eb32e02a6a9ab57f3341",
+    "reader_evidence_guide.md": "13916a6fad4d41d0de79ff1dec65fc969bca8d6a515da6f9a93e567b09eb4985",
+    "reader_evidence_index.json": "43d07096a7f188f4ab1eca0d6813708dc0e94f97089f95c4e5bd5b09790e5e78",
+    "source_dependency_cycles.json": "45c8062e2174b8c7aebcd6eb9104a949e0423392c68acf15c6fb09fe199ae9fe",
+    "source_dependency_graph.json": "ab730de52e96dd0cb0f1640e81cad896230f15099b2edb302652d65dfd2459bb",
+    "source_edition_receipt.json": "e623a1411a0b003a3195c96c2b88a839d04c26b498b5ff599ce3b109ac1cfd49",
+    "source_mapping_receipt.json": "b12341f56b3a538cdf811c464e0fd0891eeb87ea8afd2c988cc8e81a31864761"
+  },
+  "external_bindings": {
+    "lean4/GaugePrequantizationChecks.lean": "0be4593cf9adeeb74bc28deba5a8416888973ff3c577f908764ad43137273a42",
+    "lean4/GaugePrequantizationChecks.contract.score.yaml": "cecd66ecd5def3931f74d1c1a360da6acd6bc6efef3a7344e8a28d89eb743354",
+    "scripts/verify_qm_atlas_loc.py": "853f9db1e79790b6b0d2e19e2b48d0c27ee576c25f22220b8e6389885287f4d8",
+    "code/python/tests/test_qm_atlas_loc.py": "0b0bb0ad75079a0d46236747fa4ea3d48a88206de1820893bfef0250f4d69a4e"
+  }
+}

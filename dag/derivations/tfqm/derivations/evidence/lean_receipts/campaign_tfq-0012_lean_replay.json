@@ -1,0 +1,61 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0012",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "QuaternionQ8GaugeShadow",
+        "dag_node": "TFQ-0012",
+        "source": "lean4/QuaternionQ8GaugeShadow.lean",
+        "sha256": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a",
+        "sha256_after_build": "abfb387db67eeea2138f6c553ba9029cf5c828973ab34b76b6cfd327bde84b2a",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "QuaternionQ8GaugeShadow.q8_group_associativity_unit_and_inverses",
+          "QuaternionQ8GaugeShadow.q8_nonabelian_hamilton_relations_and_class_equation",
+          "QuaternionQ8GaugeShadow.q8_mat2gi_embedding_homomorphism",
+          "QuaternionQ8GaugeShadow.q8_mat2gi_embedding_injective_and_unit_det",
+          "QuaternionQ8GaugeShadow.q8_plaquette_holonomy_conjugation_and_trace_invariance",
+          "QuaternionQ8GaugeShadow.q8_su2_vs_su3_color_dimension_and_center_fence",
+          "QuaternionQ8GaugeShadow.q8_irrep_max_degree_two_no_color_triplet_fence",
+          "QuaternionQ8GaugeShadow.group_like_coproduct_vs_hopf_linearity_fence",
+          "QuaternionQ8GaugeShadow.f001_s000_carrier_coordination_not_color_connection_fence",
+          "QuaternionQ8GaugeShadow.q8_wilson_plaquette_character_discrete_spectrum_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "QuaternionQ8GaugeShadow.q8_group_associativity_unit_and_inverses": [],
+          "QuaternionQ8GaugeShadow.q8_nonabelian_hamilton_relations_and_class_equation": [
+            "propext"
+          ],
+          "QuaternionQ8GaugeShadow.q8_mat2gi_embedding_homomorphism": [],
+          "QuaternionQ8GaugeShadow.q8_mat2gi_embedding_injective_and_unit_det": [],
+          "QuaternionQ8GaugeShadow.q8_plaquette_holonomy_conjugation_and_trace_invariance": [],
+          "QuaternionQ8GaugeShadow.q8_su2_vs_su3_color_dimension_and_center_fence": [
+            "propext"
+          ],
+          "QuaternionQ8GaugeShadow.q8_irrep_max_degree_two_no_color_triplet_fence": [],
+          "QuaternionQ8GaugeShadow.group_like_coproduct_vs_hopf_linearity_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8GaugeShadow.f001_s000_carrier_coordination_not_color_connection_fence": [],
+          "QuaternionQ8GaugeShadow.q8_wilson_plaquette_character_discrete_spectrum_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

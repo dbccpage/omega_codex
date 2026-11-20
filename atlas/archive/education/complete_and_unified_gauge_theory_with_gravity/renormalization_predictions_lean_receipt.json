@@ -1,0 +1,64 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "recorded_at": "2026-11-13T18:21:31.654913+00:00",
+  "command": "lake env lean GaugeRenormalizationPredictionObstructions.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeRenormalizationPredictionObstructions.circle_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.positive_circle_modes_have_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.positive_circle_spectrum_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.square_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.square_finite_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.finite_difference_not_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.beta_coordinate_chain_rule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.unnormalized_scalar_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.scalar_trace_can_change_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.printed_hopf_vertical_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.quoted_planck_time_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.orthogonality_after_operator_not_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.candidate_qgt_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.candidate_qgt_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.candidate_qgt_negative_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.phase_table_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.steering_table_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.polarization_table_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.corrected_neutrino_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.quoted_electron_uncertainty_inflation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.electron_literal_point_offset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.electron_rounding_lower_offset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeRenormalizationPredictionObstructions.supplied_muon_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "output_capture": "Normalized declaration/axiom lines from successful session 9158; only tool line wrapping removed. Completed output contains no errors or warnings.",
+  "scope": "Twenty-three kernel-checked declarations: actual second derivatives of reused circle Fourier modes, their positive gap and unbounded eigenvalues; finite-difference and scale-coordinate beta obstructions; scalar trace normalization; an actual complex Hopf vertical normalization witness; exact Planck-time ratio; an operator/kernel counterexample; a conditional Hermitian quantum-tensor negative quadratic witness; fifteen exact table rounding bounds; reused neutrino-splitting comparisons; electron uncertainty and rounding bounds; supplied muon comparisons. Physical identifications, source measurements, full geometric constructions, renormalization, scattering and experimental response remain supplied or open.",
+  "source": "lean4/GaugeRenormalizationPredictionObstructions.lean",
+  "declarations": [
+    "GaugeRenormalizationPredictionObstructions.circle_second_derivative",
+    "GaugeRenormalizationPredictionObstructions.positive_circle_modes_have_gap",
+    "GaugeRenormalizationPredictionObstructions.positive_circle_spectrum_unbounded",
+    "GaugeRenormalizationPredictionObstructions.square_derivative",
+    "GaugeRenormalizationPredictionObstructions.square_finite_difference",
+    "GaugeRenormalizationPredictionObstructions.finite_difference_not_derivative",
+    "GaugeRenormalizationPredictionObstructions.beta_coordinate_chain_rule",
+    "GaugeRenormalizationPredictionObstructions.unnormalized_scalar_trace",
+    "GaugeRenormalizationPredictionObstructions.scalar_trace_can_change_beta",
+    "GaugeRenormalizationPredictionObstructions.printed_hopf_vertical_normalization",
+    "GaugeRenormalizationPredictionObstructions.quoted_planck_time_ratio",
+    "GaugeRenormalizationPredictionObstructions.orthogonality_after_operator_not_kernel",
+    "GaugeRenormalizationPredictionObstructions.candidate_qgt_hermitian",
+    "GaugeRenormalizationPredictionObstructions.candidate_qgt_quadratic",
+    "GaugeRenormalizationPredictionObstructions.candidate_qgt_negative_witness",
+    "GaugeRenormalizationPredictionObstructions.phase_table_rounding",
+    "GaugeRenormalizationPredictionObstructions.steering_table_rounding",
+    "GaugeRenormalizationPredictionObstructions.polarization_table_rounding",
+    "GaugeRenormalizationPredictionObstructions.corrected_neutrino_comparison",
+    "GaugeRenormalizationPredictionObstructions.quoted_electron_uncertainty_inflation",
+    "GaugeRenormalizationPredictionObstructions.electron_literal_point_offset",
+    "GaugeRenormalizationPredictionObstructions.electron_rounding_lower_offset",
+    "GaugeRenormalizationPredictionObstructions.supplied_muon_comparisons"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "repository_acceptance_score": null,
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "source_sha256": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "lakefile_sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+  "local_imports": [
+    {
+      "source": "lean4/GaugeNeutrinoModeObstructions.lean",
+      "source_sha256": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+      "compiled_artifact": "lean4/b/lib/lean/GaugeNeutrinoModeObstructions.olean",
+      "compiled_artifact_sha256": "71fd722a9ee378d34beee8450afc80a0735f0fff05815d0e52588ee2c116b013",
+      "scope": "Existing source reused unchanged; newly compiled import object is temporary and removed after receipt binding."
+    }
+  ],
+  "build_prerequisites": [
+    {
+      "command": "lake env lean -o b/lib/lean/GaugeNeutrinoModeObstructions.olean GaugeNeutrinoModeObstructions.lean",
+      "cwd": "lean4",
+      "exit_code": 0,
+      "observed_session": 9898
+    }
+  ],
+  "current_reproduction_prerequisite": "lake env lean -o b/lib/lean/GaugeNeutrinoModeObstructions.olean GaugeNeutrinoModeObstructions.lean"
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "renormalization_predictions_repository_check_receipt.v1",
+  "complete": false,
+  "scope": "Substantive review and bounded Lean checks for PDF pp.206-215; individual claim mapping and graph changes remain pending. No whole-paper, repository-wide, physical or empirical acceptance claim.",
+  "checks": {
+    "atlas": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "b5aea1",
+      "wall_time_seconds": 2.2984324,
+      "exit_code": 0,
+      "original_token_count": 31,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    "atlas_tests": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "303f9b",
+      "wall_time_seconds": 2.8835049,
+      "exit_code": 0,
+      "original_token_count": 207,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.27s\r\n"
+    },
+    "contract_scope": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeRenormalizationPredictionObstructions.lean']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit source scope; no repository-wide acceptance claim'))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "1c8bb2",
+      "wall_time_seconds": 0.3996921,
+      "exit_code": 0,
+      "original_token_count": 144,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 1,\r\n    \"valid_contracts_and_scores\": 1,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Symbolic/Formal\": 1\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 1,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 1\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    "contract_history": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeRenormalizationPredictionObstructions.lean','lean4/GaugeRenormalizationPredictionObstructions.contract.score.yaml']\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check'](set(sources)))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "7f017d",
+      "wall_time_seconds": 3.020822,
+      "exit_code": 0,
+      "original_token_count": 40,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 1,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  },
+  "source_custody": {
+    "source_fragments_roundtripped": 11394,
+    "prior_artifact_bindings_revalidated_before_edits": 112,
+    "unchanged_old_artifact_bindings_revalidated_now": 111,
+    "prior_lean_source_bindings_revalidated": 17,
+    "new_lean_declarations": 23,
+    "reused_local_sources_revalidated": 1,
+    "source_unit_statuses": {
+      "unreviewed": 5010,
+      "nonclaim_layout_verified": 302,
+      "mapped_provisional": 6082
+    },
+    "graph_unchanged": true,
+    "rendered_pages": [
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215
+    ],
+    "complete_visible_layout_pages": [
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215
+    ],
+    "pdf_unchanged": true,
+    "raw_transcription_unchanged": true
+  },
+  "formal": {
+    "new_declarations": 23,
+    "audit_modules_total": 18,
+    "audit_declarations_total": 310,
+    "local_implementations_reused": [
+      "lean4/GaugeNeutrinoModeObstructions.lean"
+    ],
+    "new_Rust_implementation": false,
+    "full_formalization": false
+  },
+  "reproduction": {
+    "cwd": "lean4",
+    "commands": [
+      "lake env lean -o b/lib/lean/GaugeNeutrinoModeObstructions.olean GaugeNeutrinoModeObstructions.lean",
+      "lake env lean GaugeRenormalizationPredictionObstructions.lean"
+    ],
+    "scope": "Current lakefile buildDir is b. Recompile the unchanged local import before checking the new module. Existing directories are preserved."
+  },
+  "graph": {
+    "changed": false,
+    "replayed_this_pass": false,
+    "scope": "Existing source graph, condensed view and replay bindings revalidated; pp.206-215 are not yet added."
+  },
+  "cleanup": {
+    "receipt": "renormalization_predictions_cleanup_receipt.json",
+    "files_removed": 11,
+    "bytes_removed": 4029234,
+    "created_branches": 0,
+    "created_worktrees": 0
+  },
+  "limitations": [
+    "Individual claim ledger, complete fragment assignments and explicit/inferred links for pp.206-215 are pending.",
+    "Formal checks have the scopes in the Lean receipt; measured inputs and physical interpretations are not kernel-certified.",
+    "Primary-source checks are targeted. The separate Navier-Stokes full text returned HTTP 403 and was not proof-audited; full apparatus sensitivities and every bibliography entry remain unverified.",
+    "Earlier coverage gaps, pp.216-247, independent numerical formula replays, full formalization and the final source-faithful edition remain open."
+  ],
+  "recorded_at": "2026-11-13T18:24:48.184385+00:00",
+  "bindings": {
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/303EA34A-D120-11F1-8256-DEFD2578C994.pdf": "73456d1aac8e8d10b5e02e3981ed69017d5f8ddb4c24526a2a75f5e58e8ac2a3",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl": "8ea60e8ed735c48d65be4cb097023aa8bf28ad16d1f4ad5d6ae6b90ac9eb79f2",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_manifest.json": "437d216408e81229bf897091d612cfb6015a1db56bcb3015e71d484e9ce93ec0",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/transcription_corrections.json": "36085b8970f7c48ccb4b7a9538b723da7f573cd73868f7e90d418b55c982ab4e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_inventory.json": "ebc65b3018e9bd29e7d829ae2440417485688a34ad914c810df41c64f6e94010",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json": "64843d146ace1d584972190df517df68a17797b4bb355180a428ee40e7ca520b",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json": "ab4d864c6f6699394155b07100e6e7097d6b9f467f7d35629764360dfb54342e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json": "0c0bd473aef98731a4fafa5b9049d2eaf7b638c2b3e8338a7ff6e2c1e6ffd894",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json": "91ab94a735714c950b2b4f6f967312e53ee6955a892b414716ded2f1b315035e",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json": "a0972628d72af8cde54828750f2b17f02660594b35a8ed58ab3cea447d334f0c",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_pending_review.md": "9066f24d8b49e788da8e4310546ff3a4a47632f456b0471ecf997139de27be0d",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_lean_receipt.json": "9204f85cc781cec1399b6de21158794ae2769b47f2372ed753912a07d7f9bb21",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_cleanup_receipt.json": "631787816cec748870765b6c4a8f9b69fc5e18c4443acc9cf5fdac90b2a199ed",
+    "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md": "4cad11fa07dd6e4ccbece9717dc79760228d654b6bbe9de3c694a6e76a7b9ee0",
+    "lean4/GaugeRenormalizationPredictionObstructions.lean": "825ca2960cb3ba9809d283a0d3823522a98ba9c80ea6d65aa6aba50bc97eccf8",
+    "lean4/GaugeRenormalizationPredictionObstructions.contract.score.yaml": "43685eb3c79c6d2b468b3e3e6b67fec3b1c4e0f6f81ef10e81b196c4a4ebc0b8",
+    "lean4/GaugeNeutrinoModeObstructions.lean": "f7d01356c6538e0aafc91d3df05fe3880edfc233bbab8ae8fa5194154eef0a75",
+    "lean4/lakefile.lean": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d",
+    "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1"
+  }
+}

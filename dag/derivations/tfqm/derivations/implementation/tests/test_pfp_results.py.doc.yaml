@@ -1,0 +1,15 @@
+schema_id: finite-qm.code-companion.v1
+subject: dag/test_pfp_results.py
+source_sha256: c3627774628638171db087507ca15e5e1a7698b4e6285544959581a8cb8c33fe
+authority_effect: None
+purpose: Check the review synchronization fixed point, the absence of status promotion, review sha256
+  custody, boilerplate replacement and row coverage.
+design:
+  profile: Pytest over the packaged DAG, JSONL and review files; no floating point.
+  frozen_sources: Review files are read, never written.
+boundaries:
+- Checks synchronization and custody of review text only; it does not check that a review or a node statement
+  is true.
+evidence:
+- dag/derivations/implementation/fragments/pfp_review_decisions.json
+- dag/derivation_dag_reading_note.md

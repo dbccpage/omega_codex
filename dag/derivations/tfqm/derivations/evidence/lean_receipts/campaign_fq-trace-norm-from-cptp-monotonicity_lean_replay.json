@@ -1,0 +1,134 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY",
+  "authority_effect": "None",
+  "checked_at": "2026-11-08T08:10:39+00:00",
+  "source_state": "Source SHA-256 is authoritative; built in a cloud container with Mathlib v4.35.0 compiled from source (cache.mathlib.org not reachable there).",
+  "proof_boundary": "The theorem is stated for norm families monotone under every channel given in Kraus form, a class the module proves to be contained in the CPTP maps. The trace norm of a Hermitian matrix is the sum of the absolute values of its Mathlib eigenvalues.",
+  "lean_replay": {
+    "all_passed": true,
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": [
+      "lake",
+      "build",
+      "TraceNormCptpMonotone"
+    ],
+    "audit_command": [
+      "lake",
+      "env",
+      "lean",
+      ".audit/TraceNormAudit.lean"
+    ],
+    "lakefile_sha256": "7e080482053f391fff18291762187c33a6d9cec62e17ad3fed98b6aa4ea6c4a6",
+    "results": [
+      {
+        "module": "TraceNormCptpMonotone",
+        "dag_node": "FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY",
+        "source": "lean4/TraceNormCptpMonotone.lean",
+        "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
+        "sha256_after_build": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "axiom_allowlist": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "anchors": [
+          "TraceNormCptpMonotone.traceNorm_of_cptp_monotone",
+          "TraceNormCptpMonotone.NormFamily.eq_of_cptp_monotone",
+          "TraceNormCptpMonotone.KrausChannel.completelyPositive",
+          "TraceNormCptpMonotone.KrausChannel.trace_apply",
+          "TraceNormCptpMonotone.KrausChannel.isHermitian_apply",
+          "TraceNormCptpMonotone.measure_apply",
+          "TraceNormCptpMonotone.prepare_apply",
+          "TraceNormCptpMonotone.sum_eigenvalues_smul_Q",
+          "TraceNormCptpMonotone.sum_Q",
+          "TraceNormCptpMonotone.traceNorm_sz",
+          "TraceNormCptpMonotone.traceNorm",
+          "TraceNormCptpMonotone.KrausChannel",
+          "TraceNormCptpMonotone.NormFamily",
+          "TraceNormCptpMonotone.Herm0"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "TraceNormCptpMonotone.traceNorm_of_cptp_monotone": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.NormFamily.eq_of_cptp_monotone": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.KrausChannel.completelyPositive": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.KrausChannel.trace_apply": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.KrausChannel.isHermitian_apply": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.measure_apply": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.prepare_apply": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.sum_eigenvalues_smul_Q": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.sum_Q": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.traceNorm_sz": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.traceNorm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.KrausChannel": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.NormFamily": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "TraceNormCptpMonotone.Herm0": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to the carrier {0, 1}. The 2026-10-25 lake build of PregenesisWdpBridgeOngoing exited 0. Printed axioms are propext and Quot.sound, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/PregenesisWdpBridgeOngoing.lean type-checks with no imports. The coboundary on slots (e00, e11, e01, e10) is (0, 0, g0 - g1, g1 - g0). The unbalanced mark (0, 1, 0) has diagnostic 0 on every coboundary, and adding a coboundary leaves that diagnostic unchanged. A nonzero integer scale of an integer slot difference onto a coboundary is already an integer coboundary. The tables (1, 0, 0, -1) and (0, 1, 0, 0) are closed and not coboundaries. The one-arc table has diagnostic 1. The two-way table has arc sum 2 and arc difference 0. A general carrier, an arbitrary marked family, the degree-1 window, a continuous norm, and carrier-changing term operations stay open. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "985c581db0d6d70cb8d6c33fa7c334da75b36f05f2629a2b5dca87e5ad82beea",
+    "library": "PregenesisWdpBridgeOngoing (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PregenesisWdpBridgeOngoing",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 786,
+    "module_job_ms": 786,
+    "results": [
+      {
+        "module": "PregenesisWdpBridgeOngoing",
+        "dag_node": "PGW-WDP-BRIDGE-ONGOING-TO-WINDOW",
+        "source": "lean4/PregenesisWdpBridgeOngoing.lean",
+        "sha256": "70b6d1d23be815c94d992e1b1c3c50617997cdf2f139ef7c41ef9c3d6e68281a",
+        "sha256_after_build": "70b6d1d23be815c94d992e1b1c3c50617997cdf2f139ef7c41ef9c3d6e68281a",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "cob_slots",
+          "diag_on_coboundary",
+          "diag_after_repair",
+          "denominator_clears",
+          "compensated_loop_closed",
+          "compensated_loop_not_coboundary",
+          "silent_loop_closed",
+          "silent_loop_not_coboundary",
+          "one_arc_diagnostic",
+          "two_way_sum",
+          "two_way_difference"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "cob_slots": [],
+          "diag_on_coboundary": ["propext", "Quot.sound"],
+          "diag_after_repair": ["propext", "Quot.sound"],
+          "denominator_clears": ["propext", "Quot.sound"],
+          "compensated_loop_closed": [],
+          "compensated_loop_not_coboundary": ["propext", "Quot.sound"],
+          "silent_loop_closed": [],
+          "silent_loop_not_coboundary": ["propext", "Quot.sound"],
+          "one_arc_diagnostic": [],
+          "two_way_sum": [],
+          "two_way_difference": []
+        },
+        "output": "info: PregenesisWdpBridgeOngoing.lean:86:0: 'cob_slots' does not depend on any axioms\ninfo: PregenesisWdpBridgeOngoing.lean:87:0: 'diag_on_coboundary' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpBridgeOngoing.lean:88:0: 'diag_after_repair' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpBridgeOngoing.lean:89:0: 'denominator_clears' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpBridgeOngoing.lean:90:0: 'compensated_loop_closed' does not depend on any axioms\ninfo: PregenesisWdpBridgeOngoing.lean:91:0: 'compensated_loop_not_coboundary' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpBridgeOngoing.lean:92:0: 'silent_loop_closed' does not depend on any axioms\ninfo: PregenesisWdpBridgeOngoing.lean:93:0: 'silent_loop_not_coboundary' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpBridgeOngoing.lean:94:0: 'one_arc_diagnostic' does not depend on any axioms\ninfo: PregenesisWdpBridgeOngoing.lean:95:0: 'two_way_sum' does not depend on any axioms\ninfo: PregenesisWdpBridgeOngoing.lean:96:0: 'two_way_difference' does not depend on any axioms\n"
+      }
+    ]
+  }
+}

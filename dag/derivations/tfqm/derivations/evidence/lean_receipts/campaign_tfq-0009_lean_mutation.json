@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0009",
+  "lean_file": "lean4/FiniteGaugeCochainHolonomy.lean",
+  "sha256": "2ddd78dc85a4d49af9ca17ff0a67b74916a43bb3bc323ce966455b676cb28e2c",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_plaquette_boundary_flip_sign",
+        "description": "Mutate plaquetteBoundary2 to flip the fourth edge sign \u27e8c, c, c, -c\u27e9, falsifying chain_boundary_squared_zero_on_plaquette.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\nTry this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain "
+      },
+      {
+        "id": "M2_shared_edge_multiplicity_add_instead_of_sub",
+        "description": "Mutate sharedEdgeMultiplicity from cL - cR to cL + cR, falsifying shared_edge_cancellation_two_plaquettes.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmpmj22f09e.lean:104:9: error: unsolved goals\nc : \u2124\n\u22a2 c * 2 = 0\n'FiniteGaugeCochainHolonomy.chain_bou"
+      },
+      {
+        "id": "M3_coboundary1_drop_fourth_edge",
+        "description": "Mutate coboundary1 from A.a0 + A.a1 + A.a2 + A.a3 to A.a0 + A.a1 + A.a2 - A.a3, falsifying abelian_cochain_coboundary_squared_zero.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmp9bixm24o.lean:148:41: error: unsolved goals\nlam : Vertex0Cochain\n\u22a2 -(lam.l0 * 2) + lam.l3 * 2 = 0\n"
+      },
+      {
+        "id": "M4_cube_bianchi_flip_top_face_sign",
+        "description": "Mutate cubeCurvatureCoboundary2 from f_top - f_bot + ... to f_top + f_bot + ..., falsifying abelian_bianchi_identity_cube.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmp31w0vfwx.lean:191:38: error: unsolved goals\nC : Cube1Cochain\n\u22a2 C.b0 * 2 + C.b1 * 2 + C.b2 * 2 + C."
+      },
+      {
+        "id": "M5_mat2_trace_subtract_diagonal",
+        "description": "Mutate mat2Trace from A.m11 + A.m22 to A.m11 - A.m22, falsifying nonabelian_wilson_loop_trace_gauge_invariant.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmpnmuwm0k2.lean:299:85: error: unsolved goals\nH g0 g0_inv : Mat2Int\nh_inv : mat2Mul g0_inv g0 = mat2"
+      },
+      {
+        "id": "M6_finite_cochain_cardinality_linear_instead_of_pow",
+        "description": "Mutate finiteCochainCardinality from N ^ E to N * E, falsifying finite_cochain_cardinality_and_quotient_bound.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpru3479gx.lean:355:2: error: Tactic `decide` proved that the proposition\n  8 = 16 \u2227 32 = 4096\nis false\n'FiniteGaugeCochainHolonomy.chain_boundary_squared_zero_on_plaquette' depends on axioms: [propext]\n'FiniteGaugeCochainHolonomy.shared_edge_cancellation_two_plaquettes' depends on axioms: [propext]\n'FiniteGaugeCochainHolonomy.abelian_cochain_coboundary_squared_zero' depends on axioms: [propext]\n"
+      }
+    ]
+  }
+}

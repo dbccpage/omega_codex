@@ -1,0 +1,12 @@
+import ClassicalActionCounterexamples
+#print axioms ClassicalActionCounterexamples.der_zero
+#print axioms ClassicalActionCounterexamples.der_one
+#print axioms ClassicalActionCounterexamples.der_neg
+#print axioms ClassicalActionCounterexamples.der_inv
+#print axioms ClassicalActionCounterexamples.gaussian_classical_equations
+#print axioms ClassicalActionCounterexamples.gaussian_residual
+#print axioms ClassicalActionCounterexamples.gaussian_residual_ne_zero
+#print axioms ClassicalActionCounterexamples.cs_derivatives
+#print axioms ClassicalActionCounterexamples.cs_classical_equations
+#print axioms ClassicalActionCounterexamples.cs_residual
+#print axioms ClassicalActionCounterexamples.cs_residual_ne_zero

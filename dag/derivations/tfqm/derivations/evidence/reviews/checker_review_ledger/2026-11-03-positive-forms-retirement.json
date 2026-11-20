@@ -1,0 +1,38 @@
+{
+  "AuthorityEffect": "None",
+  "reason": "Compose overlapping scalar positivity and Gram witness applications into one bounded owned Gram-form verification application; preserve all distinct scientific boundaries and exact historical bytes. No source retirement occurs until replacement verification and scoring complete.",
+  "files": [
+    {
+      "path": "checks/independent/ds-cptp-complete-positivity-import.py",
+      "sha256": "126636a968eb7e9b918e5c8a409003f2d38ebb1564fdd79e7282992ae39b1e22",
+      "archive": "reviews/repository_file_review/retired_positive_form_sources/ds-cptp-complete-positivity-import.py.txt",
+      "replacement": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.py"
+    },
+    {
+      "path": "checks/independent/ds-qm043-decoherence-functional-import.py",
+      "sha256": "b5a5487562973d89262e87edc7225d00c8b43ef1bc0fc5ee6485442b3fb8f0c2",
+      "archive": "reviews/repository_file_review/retired_positive_form_sources/ds-qm043-decoherence-functional-import.py.txt",
+      "replacement": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.py"
+    }
+  ],
+  "original_runs": [
+    {
+      "path": "checks/independent/ds-cptp-complete-positivity-import.py",
+      "checks": 648,
+      "import_stdout": "checks=648 failures=0 pairing=-2 norm=2 zero=0\n",
+      "consumer_search": [
+        ".\\docs\\overclaim\\reviews\\2026-10-26_campaign-ds-cptp-complete-positivity-import-precommit.md"
+      ],
+      "search_returncode": 0
+    },
+    {
+      "path": "checks/independent/ds-qm043-decoherence-functional-import.py",
+      "checks": 3459,
+      "import_stdout": "checks=3459 failures=0 half=(1, 1) kraus=(3, 4) squares=(2, 25) globals=(4, 49)\n",
+      "consumer_search": [
+        ".\\docs\\overclaim\\reviews\\2026-10-26_campaign-ds-qm043-decoherence-functional-import-precommit.md"
+      ],
+      "search_returncode": 0
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "schema": "calibration_appendix_repository_check_receipt.v1",
+  "recorded_at": "2026-11-13T19:04:53.260477+00:00",
+  "complete": false,
+  "scope": "Substantive review and bounded Lean/Rust checks for pp.216-225 and 226:3-22. Claim mapping and graph integration pending. No whole-paper, fresh Rust dependency build or repository acceptance claim.",
+  "checks": {
+    "atlas": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['scripts/verify_qm_atlas_loc.py']\nrunpy.run_path('scripts/verify_qm_atlas_loc.py',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "c855d0",
+      "wall_time_seconds": 2.0034405,
+      "exit_code": 0,
+      "original_token_count": 31,
+      "output": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\r\n"
+    },
+    "atlas_tests": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsys.argv=['pytest','code/python/tests/test_qm_atlas_loc.py','-q']\nrunpy.run_module('pytest',run_name='__main__')\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "0a503a",
+      "wall_time_seconds": 3.1133255,
+      "exit_code": 0,
+      "original_token_count": 207,
+      "output": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\r\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\r\n\r\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\r\n.....                                                                    [100%]\r\n5 passed in 1.22s\r\n"
+    },
+    "contract_scope": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeCalibrationAppendixChecks.lean','code/rust/src/wdp/examples/replay_gauge_appendix.rs']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit source scope; no repository-wide acceptance claim'))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "569528",
+      "wall_time_seconds": 0.4103864,
+      "exit_code": 0,
+      "original_token_count": 154,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": true,\r\n  \"summary\": {\r\n    \"sources\": 2,\r\n    \"valid_contracts_and_scores\": 2,\r\n    \"invalid_or_missing\": 0,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 0,\r\n    \"by_language\": {\r\n      \"Lean 4\": 1,\r\n      \"Rust\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Exact\": 1,\r\n      \"Symbolic/Formal\": 1\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 2,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 2\r\n  },\r\n  \"errors\": [],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    "contract_history": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeCalibrationAppendixChecks.lean','lean4/GaugeCalibrationAppendixChecks.contract.score.yaml','code/rust/src/wdp/examples/replay_gauge_appendix.rs','code/rust/src/wdp/examples/replay_gauge_appendix.contract.score.yaml']\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check'](set(sources)))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "e8218b",
+      "wall_time_seconds": 2.3126989,
+      "exit_code": 0,
+      "original_token_count": 40,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 2,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  },
+  "earlier_check_attempts": {
+    "contract_scope": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeCalibrationAppendixChecks.lean','code/rust/src/wdp/examples/replay_gauge_appendix.rs']\nm=runpy.run_path('scripts/score_scope_contracts.py')\nsys.exit(m['command_check'](Path('unused_audit.json'),False,[Path(x).resolve()for x in sources],'Explicit source scope; no repository-wide acceptance claim'))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "5567a7",
+      "wall_time_seconds": 0.6432033,
+      "exit_code": 1,
+      "original_token_count": 187,
+      "output": "{\r\n  \"audit\": null,\r\n  \"passed\": false,\r\n  \"summary\": {\r\n    \"sources\": 2,\r\n    \"valid_contracts_and_scores\": 1,\r\n    \"invalid_or_missing\": 1,\r\n    \"invalid_but_grandfathered\": 0,\r\n    \"blocking_errors\": 1,\r\n    \"by_language\": {\r\n      \"Lean 4\": 1,\r\n      \"Rust\": 1\r\n    },\r\n    \"by_preliminary_profile\": {\r\n      \"Symbolic/Formal\": 1\r\n    },\r\n    \"completed_scores\": 0,\r\n    \"pinned_boilerplate\": 0,\r\n    \"incomplete_scores\": 2,\r\n    \"generated_governance_twins\": 0,\r\n    \"non_twin_sources\": 2\r\n  },\r\n  \"errors\": [\r\n    {\r\n      \"path\": \"code/rust/src/wdp/examples/replay_gauge_appendix.rs\",\r\n      \"error\": \"current score has an invalid profile or level\"\r\n    }\r\n  ],\r\n  \"scope\": \"Explicit source scope; no repository-wide acceptance claim\"\r\n}\r\n"
+    },
+    "contract_history": {
+      "command": "$auditCheck = @'\nimport sys,runpy\nfrom pathlib import Path\nsys.path.append('C:/Users/a343o/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0/LocalCache/local-packages/Python312/site-packages')\nsources=['lean4/GaugeCalibrationAppendixChecks.lean','lean4/GaugeCalibrationAppendixChecks.contract.score.yaml','code/rust/src/wdp/examples/replay_gauge_appendix.rs','code/rust/src/wdp/examples/replay_gauge_appendix.contract.score.yaml']\nm=runpy.run_path('scripts/contract_scores.py')\nsys.exit(m['check'](set(sources)))\n\n'@\npy -3.12 -I -X utf8 -c $auditCheck\nexit $LASTEXITCODE",
+      "chunk_id": "e9b65d",
+      "wall_time_seconds": 3.4522535,
+      "exit_code": 0,
+      "original_token_count": 40,
+      "output": "{\r\n  \"originals\": null,\r\n  \"combined_files\": 2,\r\n  \"all_passed\": true,\r\n  \"errors\": [],\r\n  \"scope\": \"changed files only; the rest of the tree was not read\"\r\n}\r\n"
+    }
+  },
+  "source_coordinate_audit": {
+    "source_fragments_roundtripped": 11394,
+    "source_unit_statuses": {
+      "unreviewed": 4563,
+      "nonclaim_layout_verified": 328,
+      "mapped_provisional": 6503
+    },
+    "graph_unchanged": true,
+    "prior_artifact_bindings_revalidated_before_edits": 119,
+    "unchanged_old_artifact_bindings_revalidated_now": 117,
+    "lean_source_bindings": 19,
+    "checked_lean_declarations": 320,
+    "transcription_corrections": 210
+  },
+  "visual_review": {
+    "rendered_and_inspected_pages": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226
+    ],
+    "full_substantive_read_pages": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ],
+    "partial_continuation_source_ranges": [
+      [
+        226,
+        3,
+        22
+      ]
+    ],
+    "layout_limits": {
+      "222": "Long explanatory comment extends to the right page boundary; extracted tail not fully visually verified.",
+      "223": "Long comparison string extends to the right page boundary; extracted tail not fully visually verified."
+    }
+  },
+  "pending": [
+    "Map pp.216-225 and the numerical continuation to atomic claims and the source-preserving graph",
+    "Continue Lean appendix from p.226 line 23",
+    "Fresh Rust dependency build and complete source-to-binary provenance",
+    "Earlier coverage gaps, statistical appendix, bibliography, formalization and final readable edition"
+  ],
+  "cleanup": {
+    "receipt": "calibration_appendix_cleanup_receipt.json",
+    "sha256": "dddd8f65436c7c25470b45c232e0ada942b999ec8a7574cd195643d096c80113",
+    "files": 15,
+    "bytes": 325100260,
+    "all_targets_absent": true
+  },
+  "artifact_bindings": [
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md",
+      "sha256": "28be7adf36521934e7410e02aa723d3086713f8e7bf3edf7d97bfd04949db8ff"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_manifest.json",
+      "sha256": "437d216408e81229bf897091d612cfb6015a1db56bcb3015e71d484e9ce93ec0"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_transcription.md",
+      "sha256": "9b06aec4f1d1162d251ff9ffe18d5940f303c976560b7272c36d5897ad32ee93"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_units.jsonl",
+      "sha256": "e63f246063ae3aa70a49a26b7ada94c8dad930c4677d25f09cccc9bb8707779d"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_inventory.json",
+      "sha256": "ebc65b3018e9bd29e7d829ae2440417485688a34ad914c810df41c64f6e94010"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_mapping_receipt.json",
+      "sha256": "236a4e30226255b2af4a222d26eae2925a3652de432752d455920bc958020e2f"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/transcription_corrections.json",
+      "sha256": "cdf7f9012a3dc0869024467459102975f95bc62319e7c4e97f2767fd679cb05c"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_graph.json",
+      "sha256": "88c131c2b27f0c82295b7ebfdd17b1d2a5d4bd41cfdc614d1f3f4836aa5e2cbf"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag.json",
+      "sha256": "2c24cdac714f30835832069c468e60c33afc51a82c03c16a1025edb8ce762081"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/source_dependency_cycles.json",
+      "sha256": "56dfe586f270d0ca68a00a1ccae7e5f27fce48a6f2e2be03338d4a402b768dbd"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/claim_dag_rust_receipt.json",
+      "sha256": "365cd1025206a61733a346ffc0563d52c4006d9e510cb3074a205c618a71ff81"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_pending_review.md",
+      "sha256": "68d1fe6a2e554e88923ddcf2f7b00eeef12784e02fd8fc8d4e4d872adcde9f34"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_numeric_replay.json",
+      "sha256": "f7286758f3a03b327e423d53e67a3379cf0caba6b21375cf75ad8ec06ccd9d15"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_lean_receipt.json",
+      "sha256": "5e3988685d035a089fef6dd8ff50dd8e8827267998d61f4211040e35b4f88e71"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_rust_receipt.json",
+      "sha256": "989d1968740c2975e03e6b1fa3f3e0768ff523d22b4362ff4cd16f3a179628a7"
+    },
+    {
+      "path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_cleanup_receipt.json",
+      "sha256": "dddd8f65436c7c25470b45c232e0ada942b999ec8a7574cd195643d096c80113"
+    },
+    {
+      "path": "lean4/GaugeCalibrationAppendixChecks.lean",
+      "sha256": "c8aa15be5366d1407fcad83ce899316cd14d56f73faaaf0038e0d40dd9555c03"
+    },
+    {
+      "path": "lean4/GaugeCalibrationAppendixChecks.contract.score.yaml",
+      "sha256": "dddf1c937fc78b17e87448a1b0ae53ffeab433b7686cc74114324a7d98765082"
+    },
+    {
+      "path": "code/rust/src/wdp/examples/replay_gauge_appendix.rs",
+      "sha256": "719debda873a5a347a36b283215bd1b45464b3bc49de52b343e7af19baf34495"
+    },
+    {
+      "path": "code/rust/src/wdp/examples/replay_gauge_appendix.contract.score.yaml",
+      "sha256": "f3d0ab17bf837d3f9748bacc7a586f1ded5cf1d9a4bab7e146cf050f7f12dc19"
+    },
+    {
+      "path": "lean4/lakefile.lean",
+      "sha256": "628b1b4bf0dbf86998ce8b5f02c41e9ee7d6ffeffbb4640ad72d8b584ad1320d"
+    },
+    {
+      "path": "lean4/lake-manifest.json",
+      "sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1"
+    }
+  ]
+}

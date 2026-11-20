@@ -1,0 +1,112 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "ba99ab15f06e",
+  "result": "Lean module FermionSignU1WilsonAction compiles under Lean 4.35.0 with pinned Mathlib (commit 56a005855ea17e0b0958f73ec801ae140b0a1679). The twelve printed declarations use only propext, Classical.choice and Quot.sound. fsp_u1_wilson_action states gauge invariance of the U(1) Wilson action on any finite family of closed oriented paths (for g: V -> Circle and for angle shifts) and nonnegativity for beta >= 0; wilsonAction_nonneg_needs_beta shows beta >= 0 cannot be dropped.",
+  "proof_boundary": "Links are functions of ordered vertex pairs; on (ZMod L)^d with L <= 2 the parallel links between neighbours are identified. No fermion-sign consequence, non-abelian action, reflection positivity, transfer matrix or continuum limit is stated.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "75747016c8a14d11cb19d6eb9ccc97f94587ab5103559dc17e50b6c0f28de3c2",
+    "library": "FermionSignU1WilsonAction (lean_lib in lean4/lakefile.lean; not a default target)",
+    "command": "cd lean4 && lake build FermionSignU1WilsonAction",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "results": [
+      {
+        "module": "FermionSignU1WilsonAction",
+        "dag_node": "FSP-U1-WILSON-ACTION",
+        "source": "lean4/FermionSignU1WilsonAction.lean",
+        "sha256": "32237d8b78a0e9602f1c161ab5cf769668891f4fbce58c6d426e632c998f9327",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FermionSignU1WilsonAction.fsp_u1_wilson_action",
+          "FermionSignU1WilsonAction.gaugeAct_gaugeAct",
+          "FermionSignU1WilsonAction.gaugeAct_reversal",
+          "FermionSignU1WilsonAction.holonomy_gaugeAct",
+          "FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
+          "FermionSignU1WilsonAction.hypercubicWilson_nonneg",
+          "FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
+          "FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
+          "FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
+          "FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
+          "FermionSignU1WilsonAction.wilsonAction_nonneg",
+          "FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FermionSignU1WilsonAction.holonomy_gaugeAct": [
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.loopHolonomy_gaugeAct": [
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.gaugeAct_gaugeAct": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.gaugeAct_reversal": [
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.wilsonAction_gauge_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.wilsonAction_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.wilsonAction_eq_zero_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.wilsonAction_linkOfAngle": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.fsp_u1_wilson_action": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignU1WilsonAction.hypercubicWilson_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "info: FermionSignU1WilsonAction.lean:311:0: 'FermionSignU1WilsonAction.holonomy_gaugeAct' depends on axioms: [propext]\ninfo: FermionSignU1WilsonAction.lean:312:0: 'FermionSignU1WilsonAction.loopHolonomy_gaugeAct' depends on axioms: [propext]\ninfo: FermionSignU1WilsonAction.lean:313:0: 'FermionSignU1WilsonAction.gaugeAct_gaugeAct' depends on axioms: [propext, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:314:0: 'FermionSignU1WilsonAction.gaugeAct_reversal' depends on axioms: [propext]\ninfo: FermionSignU1WilsonAction.lean:315:0: 'FermionSignU1WilsonAction.wilsonAction_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:316:0: 'FermionSignU1WilsonAction.wilsonAction_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:317:0: 'FermionSignU1WilsonAction.wilsonAction_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:318:0: 'FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:319:0: 'FermionSignU1WilsonAction.wilsonAction_linkOfAngle' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:320:0: 'FermionSignU1WilsonAction.fsp_u1_wilson_action' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:321:0: 'FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignU1WilsonAction.lean:322:0: 'FermionSignU1WilsonAction.hypercubicWilson_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1995 jobs).\n"
+      }
+    ]
+  },
+  "declaration_scope_note": "The twelve printed declarations are a selected audit, not every theorem in the module. linkOfAngle_gaugeAngle is not separately printed; its use in fsp_u1_wilson_action is covered by that theorem's transitive permitted-axiom report. No separate direct axiom report for that helper is claimed.",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

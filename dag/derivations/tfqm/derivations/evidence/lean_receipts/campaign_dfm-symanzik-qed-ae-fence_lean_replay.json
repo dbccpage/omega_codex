@@ -1,0 +1,62 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "c54ab983ebffd28f05f0e52cd419e647ef5e6cf4",
+  "result": "Narrowed to eight connected 3-edge subsets and omitted-edge sums 247 and 8. The 2026-10-23 lake build of DressingFieldSymanzikQedAeFence exited 0. Every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "Eight masks have one component, masks 19 and 28 have two components, the ten 3-bit masks below 32 are listed, and the omitted-edge sums are 247 and 8. No a_e interval and no continuum Feynman-parameter integral are constructed. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "d0e36351f10005ceb3d7b09073e01ef88ec3fadb124b23ef0b089ac2fff7ddc0",
+    "library": "DressingFieldSymanzikQedAeFence (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build DressingFieldSymanzikQedAeFence",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DressingFieldSymanzikQedAeFence",
+        "dag_node": "DFM-SYMANZIK-QED-AE-FENCE",
+        "source": "lean4/DressingFieldSymanzikQedAeFence.lean",
+        "sha256": "dc8005487bfbfa82b21ba0f01478fdff811ee8b8ccf418763fc6b57ec9c2d516",
+        "sha256_after_build": "dc8005487bfbfa82b21ba0f01478fdff811ee8b8ccf418763fc6b57ec9c2d516",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DressingFieldSymanzikQedAeFence.component_counts",
+          "DressingFieldSymanzikQedAeFence.three_bit_masks_are_listed",
+          "DressingFieldSymanzikQedAeFence.cotree_sums"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DressingFieldSymanzikQedAeFence.component_counts": [
+            "propext"
+          ],
+          "DressingFieldSymanzikQedAeFence.three_bit_masks_are_listed": [
+            "propext"
+          ],
+          "DressingFieldSymanzikQedAeFence.cotree_sums": [
+            "propext"
+          ]
+        },
+        "output": "Build completed successfully (3 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

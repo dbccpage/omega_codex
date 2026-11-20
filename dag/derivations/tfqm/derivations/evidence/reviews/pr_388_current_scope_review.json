@@ -1,0 +1,31 @@
+{
+  "task_id": "L1-QM020-THM2B-MINKOWSKI",
+  "status": "scoped_natural_arithmetic_reviewed",
+  "authority_effect": "None",
+  "reviewer": "Codex source and exact-check review; no independent-author human review claimed.",
+  "historical_review": "dag/results/L1-QM020-THM2B-MINKOWSKI/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+  "claim_boundary": {
+    "supports": "Reviewed scope: Nat values a and b satisfy (a + b) * (a + b) = a * a + b * b + 2 * (a * b). When both are positive, 2 * (a * b) > 0 and a * a + b * b < (a + b) * (a + b). When the left input is 0, 2 * (0 * b) = 0 and (0 + b) * (0 + b) = b * b. When the right input is 0, 2 * (a * 0) = 0 and (a + 0) * (a + 0) = a * a. Nat values a and b satisfy (a + b) * (a + b) * (a + b) = a * a * a + b * b * b + 3 * a * b * (a + b). A disjoint Nat pair satisfies (x + 0) * (x + 0) + (0 + y) * (0 + y) = x * x + y * y.",
+    "narrowest_claim": "Reviewed scope: Nat values a and b satisfy (a + b) * (a + b) = a * a + b * b + 2 * (a * b). When both are positive, 2 * (a * b) > 0 and a * a + b * b < (a + b) * (a + b). When the left input is 0, 2 * (0 * b) = 0 and (0 + b) * (0 + b) = b * b. When the right input is 0, 2 * (a * 0) = 0 and (a + 0) * (a + 0) = a * a. Nat values a and b satisfy (a + b) * (a + b) * (a + b) = a * a * a + b * b * b + 3 * a * b * (a + b). A disjoint Nat pair satisfies (x + 0) * (x + 0) + (0 + y) * (0 + y) = x * x + y * y.",
+    "does_not_support": "Real exponent p>1, a Minkowski comparison on real vectors, strict convexity, roots, and transport past this Nat square, cubic, and one disjoint pair stay outside the standing text. A zero input is an equality case of the square expansion.",
+    "next_test": "Retain the real-analysis import until the original real-p statement is mechanized."
+  },
+  "reviewed_declarations": [
+    "L1MinkowskiSquareExpansion.square_expansion",
+    "L1MinkowskiSquareExpansion.cross_positive",
+    "L1MinkowskiSquareExpansion.square_strict",
+    "L1MinkowskiSquareExpansion.cross_zero_left",
+    "L1MinkowskiSquareExpansion.cross_zero_right",
+    "L1MinkowskiSquareExpansion.square_eq_left_zero",
+    "L1MinkowskiSquareExpansion.square_eq_right_zero",
+    "L1MinkowskiSquareExpansion.cubic_sum",
+    "L1MinkowskiSquareExpansion.disjoint_pair_squares"
+  ],
+  "source_sha256": "bea59885861b46f4bda69ec0df555c595cb37122cad18fb207c2a4baec6c71fd",
+  "independent_check_sha256": "cfe98d59bb392c36f49115328b700fc126f6d862d53352cf77ba3fea94a6573a",
+  "evidence": [
+    "dag/research/pr_388_round2_replay.json",
+    "checks/independent/l1-qm020-thm2b-minkowski.py",
+    "docs/overclaim/reviews/2026-10-25_pr-388-round2.md"
+  ]
+}

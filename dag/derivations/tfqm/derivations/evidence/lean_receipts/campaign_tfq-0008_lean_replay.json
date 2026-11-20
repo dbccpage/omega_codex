@@ -1,0 +1,135 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0008",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "FiniteDynamicsInstrumentsPathSums",
+        "dag_node": "TFQ-0008",
+        "source": "lean4/FiniteDynamicsInstrumentsPathSums.lean",
+        "sha256": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149",
+        "sha256_after_build": "4cbe310cd2c915acbff1235db82ff469c3882a9ff208eb0749d7d038b2fb9149",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FiniteDynamicsInstrumentsPathSums.finite_instrument_trace_preservation_and_idempotence",
+          "FiniteDynamicsInstrumentsPathSums.diamond_path_sum_interference_identities",
+          "FiniteDynamicsInstrumentsPathSums.cayley_unitary_norm_conservation_exact",
+          "FiniteDynamicsInstrumentsPathSums.euler_first_order_generator_norm_inflation_fence",
+          "FiniteDynamicsInstrumentsPathSums.fq_dynamics_cochain_syndromes_and_shadow_replay",
+          "FiniteDynamicsInstrumentsPathSums.transpose_map_preserves_trace_det_and_diagonal_states",
+          "FiniteDynamicsInstrumentsPathSums.stochastic_to_cp_gap_partial_transpose_bell_witness",
+          "FiniteDynamicsInstrumentsPathSums.numerical_cptp_tolerance_false_green_trace_drift_fence",
+          "FiniteDynamicsInstrumentsPathSums.numerical_cptp_tolerance_false_green_negative_choi_eigenvalue_fence",
+          "FiniteDynamicsInstrumentsPathSums.exact_kraus_bit_flip_channel_trace_identity"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FiniteDynamicsInstrumentsPathSums.finite_instrument_trace_preservation_and_idempotence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.diamond_path_sum_interference_identities": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.cayley_unitary_norm_conservation_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.euler_first_order_generator_norm_inflation_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.fq_dynamics_cochain_syndromes_and_shadow_replay": [],
+          "FiniteDynamicsInstrumentsPathSums.transpose_map_preserves_trace_det_and_diagonal_states": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.stochastic_to_cp_gap_partial_transpose_bell_witness": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.numerical_cptp_tolerance_false_green_trace_drift_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.numerical_cptp_tolerance_false_green_negative_choi_eigenvalue_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteDynamicsInstrumentsPathSums.exact_kraus_bit_flip_channel_trace_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      {
+        "module": "FiniteQM",
+        "dag_node": "TFQ-0008",
+        "source": "lean4/FiniteQM.lean",
+        "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "sha256_after_build": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FiniteQM.cayley_planar_step_norm_preserving",
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality",
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation",
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge",
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FiniteQM.cayley_planar_step_norm_preserving": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0038",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/ConfK5TorsionReadings.lean",
+        "module": "ConfK5TorsionReadings",
+        "sha256": "34e101829fbb43c5889f16160965ff12121f2a1b6e515c33ff62cbe730af00dd",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ConfK5TorsionReadings.conf2_graph_1skeleton_betti_numbers_p3_y_c4_k4_k5",
+          "ConfK5TorsionReadings.conf2_c4_and_k4_2complex_rational_betti_numbers",
+          "ConfK5TorsionReadings.k5_map_prose_reading_rank7_betti14_vs_certificate_reading_rank15_betti6",
+          "ConfK5TorsionReadings.universal_coefficient_torsion_rank_identity",
+          "ConfK5TorsionReadings.abelian_1d_character_collapse_boson_fermion",
+          "ConfK5TorsionReadings.non_zero_torsion_rank_does_not_identify_specific_loop_representative",
+          "ConfK5TorsionReadings.exchange_loop_representative_question_remains_open_fence",
+          "ConfK5TorsionReadings.python_comment_order_two_claim_exceeds_certificate_fence",
+          "ConfK5TorsionReadings.k5_rank_mismatch_recorded_beside_certificate_fence",
+          "ConfK5TorsionReadings.tfq0038_k5_torsion_and_exchange_loop_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ConfK5TorsionReadings.conf2_graph_1skeleton_betti_numbers_p3_y_c4_k4_k5": [
+            "propext"
+          ],
+          "ConfK5TorsionReadings.conf2_c4_and_k4_2complex_rational_betti_numbers": [
+            "propext"
+          ],
+          "ConfK5TorsionReadings.k5_map_prose_reading_rank7_betti14_vs_certificate_reading_rank15_betti6": [
+            "propext"
+          ],
+          "ConfK5TorsionReadings.universal_coefficient_torsion_rank_identity": [
+            "propext"
+          ],
+          "ConfK5TorsionReadings.abelian_1d_character_collapse_boson_fermion": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ConfK5TorsionReadings.non_zero_torsion_rank_does_not_identify_specific_loop_representative": [],
+          "ConfK5TorsionReadings.exchange_loop_representative_question_remains_open_fence": [],
+          "ConfK5TorsionReadings.python_comment_order_two_claim_exceeds_certificate_fence": [],
+          "ConfK5TorsionReadings.k5_rank_mismatch_recorded_beside_certificate_fence": [],
+          "ConfK5TorsionReadings.tfq0038_k5_torsion_and_exchange_loop_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

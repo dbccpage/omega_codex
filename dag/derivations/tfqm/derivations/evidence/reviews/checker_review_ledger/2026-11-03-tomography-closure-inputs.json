@@ -1,0 +1,49 @@
+{
+  "AuthorityEffect": "None",
+  "initial_mutations_sha256": "24a581757c48778a384de77a6c3bad3e9a23b59053f9822ce19245d05832f1f6",
+  "test_changes": [
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_inert_prime_geometry.py",
+      "before_sha256": "0d7906c60ef3599cf97dce6b49858f8456093a699ea0421b5ed31424b501bfed",
+      "after_sha256": "bcb98b01814c2c983696b6ab1632c15cfccbd8472d3580c44d3bc62caea49dc3",
+      "added_methods": [
+        "test_accumulated_norm_budget_and_integer_coordinate_order",
+        "test_leading_coordinate_character_can_be_negative"
+      ],
+      "old_AST_unchanged": true
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_tomography_geometry.py",
+      "before_sha256": "efa36f4f4c5af636ee77918054cb6e756023a0a1fe47a19967696405cf8b8655",
+      "after_sha256": "ea3376f8a1a95dce4d9a07803f70de38c1568d2035d12a92070c46441a28ab5d",
+      "added_methods": [
+        "test_complex_quarter_turn_and_zero_ray_preflight",
+        "test_piron_formula_and_fixed_numeric_hermitian_evaluation"
+      ],
+      "old_AST_unchanged": true
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_gaussian_tomography_controls.py",
+      "before_sha256": "96b9e7793e7539a1d27605919af905e02829f4879dfc87af7d4a4c6f11c2b4cc",
+      "after_sha256": "da1c9a0c307f8eca571a7b955b8b77efde3dffebd3b409fcf1f2f201081737b9",
+      "added_methods": [
+        "test_isolated_first_mixture_value_guard"
+      ],
+      "old_AST_unchanged": true
+    }
+  ],
+  "closing_mutations": {
+    "v-norm-prefix-admission": "test_inert_prime_geometry.py:InertPrimeGeometryTests.test_accumulated_norm_budget_and_integer_coordinate_order",
+    "v-coordinate-order": "test_inert_prime_geometry.py:InertPrimeGeometryTests.test_accumulated_norm_budget_and_integer_coordinate_order",
+    "r-leading-character": "test_inert_prime_geometry.py:InertPrimeGeometryTests.test_leading_coordinate_character_can_be_negative",
+    "e-quarter-conjugate": "test_tomography_geometry.py:TomographyGeometryTests.test_complex_quarter_turn_and_zero_ray_preflight",
+    "e-born-zero": "test_tomography_geometry.py:TomographyGeometryTests.test_complex_quarter_turn_and_zero_ray_preflight",
+    "e-piron-rotation": "test_tomography_geometry.py:TomographyGeometryTests.test_piron_formula_and_fixed_numeric_hermitian_evaluation",
+    "a-mixture-guard": "test_gaussian_tomography_controls.py:GaussianTomographyControlTests.test_isolated_first_mixture_value_guard",
+    "h-form-imaginary": "test_tomography_geometry.py:TomographyGeometryTests.test_piron_formula_and_fixed_numeric_hermitian_evaluation",
+    "h-normalized-evaluation": "test_tomography_geometry.py:TomographyGeometryTests.test_piron_formula_and_fixed_numeric_hermitian_evaluation",
+    "h-evaluate-conjugation": "test_tomography_geometry.py:TomographyGeometryTests.test_piron_formula_and_fixed_numeric_hermitian_evaluation"
+  },
+  "manifest_sha256": "3e6c0cb55983a14162cf7f332c5a82f251a0a6f0ea1de6edbcd0589d55ce33db",
+  "policy": "Five additive methods; all oldAST declarations and all99faults retained. Ten selectors are prepended without removing oldselectors. Final worker uses unittest failfast after a recorded failure; deterministic small counterexamples prevent lengthy generated-case shrinking on three previouslyinconclusive faults. Original89killed/7survived/3timeout outcomes remain literal. No timeout counted as a kill."
+}

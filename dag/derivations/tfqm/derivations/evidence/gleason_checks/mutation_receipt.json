@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-17",
+  "mutants": [
+    {
+      "name": "conjugate drops the imaginary sign",
+      "killed": true
+    },
+    {
+      "name": "Hermitian cross product skips a conjugate",
+      "killed": true
+    },
+    {
+      "name": "frame check skips the third orthogonality",
+      "killed": true
+    },
+    {
+      "name": "projection scalar conjugated",
+      "killed": true
+    },
+    {
+      "name": "p-adic residual parity flipped",
+      "killed": true
+    },
+    {
+      "name": "p-adic lead coordinate tested on y",
+      "killed": true
+    },
+    {
+      "name": "fraction text writes d/n",
+      "killed": true
+    },
+    {
+      "name": "max returns the minimum",
+      "killed": true
+    },
+    {
+      "name": "Rayleigh quotient b12 sign",
+      "killed": true
+    },
+    {
+      "name": "coefficient norm drops the factor 2",
+      "killed": true
+    },
+    {
+      "name": "pinned binary valuation count changed",
+      "killed": true
+    },
+    {
+      "name": "canonical ray skips gcd division",
+      "killed": true
+    },
+    {
+      "name": "token match accepts a dotted prefix",
+      "killed": true
+    },
+    {
+      "name": "nested comment depth reset",
+      "killed": true
+    },
+    {
+      "name": "private declarations counted",
+      "killed": true
+    },
+    {
+      "name": "namespace check off",
+      "killed": true
+    },
+    {
+      "name": "print-axioms check off",
+      "killed": true
+    },
+    {
+      "name": "Gram entry without conjugate",
+      "killed": true
+    },
+    {
+      "name": "Hermitian residual check off",
+      "killed": true
+    },
+    {
+      "name": "eigenvalue order allows a negative eigenvalue",
+      "killed": true
+    },
+    {
+      "name": "eigenframe orthogonality of p and q unchecked",
+      "killed": true
+    },
+    {
+      "name": "Stage 10 theorem text check off",
+      "killed": true
+    },
+    {
+      "name": "receipt comparison always passes",
+      "killed": true
+    },
+    {
+      "name": "shadow s3 parity flipped",
+      "killed": true
+    },
+    {
+      "name": "9-ray decoder b12 sign",
+      "killed": true
+    },
+    {
+      "name": "sqrt step count off by one at equality",
+      "killed": true
+    },
+    {
+      "name": "quartic profile is not squared",
+      "killed": true
+    },
+    {
+      "name": "signed cubic profile sign",
+      "killed": true
+    },
+    {
+      "name": "CRT test frame partner sign",
+      "killed": true
+    },
+    {
+      "name": "collar blindness check weakened",
+      "killed": true
+    },
+    {
+      "name": "private declarations inventoried",
+      "killed": true
+    },
+    {
+      "name": "stale pin not reported",
+      "killed": true
+    },
+    {
+      "name": "duplicate report allowed once",
+      "killed": true
+    },
+    {
+      "name": "sorryAx accepted",
+      "killed": true
+    },
+    {
+      "name": "error line ignored",
+      "killed": true
+    },
+    {
+      "name": "unclosed scope accepted",
+      "killed": true
+    },
+    {
+      "name": "keyword boundary before ignored",
+      "killed": true
+    },
+    {
+      "name": "extra compiler declaration accepted",
+      "killed": true
+    },
+    {
+      "name": "unpinned import accepted",
+      "killed": true
+    },
+    {
+      "name": "section names enter the prefix",
+      "killed": true
+    },
+    {
+      "name": "dotted identifier checks weakened",
+      "killed": true
+    },
+    {
+      "name": "missing report ignored",
+      "killed": true
+    },
+    {
+      "name": "inventory drift ignored",
+      "killed": true
+    },
+    {
+      "name": "empty module inventory accepted",
+      "killed": true
+    },
+    {
+      "name": "unicode dump escapes non-ASCII",
+      "killed": true
+    }
+  ],
+  "killed": 45,
+  "survived": 0,
+  "total": 45,
+  "R": "45/45"
+}

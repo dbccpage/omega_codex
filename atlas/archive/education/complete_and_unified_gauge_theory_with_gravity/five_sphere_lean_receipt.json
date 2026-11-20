@@ -1,0 +1,41 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugeFiveSphereObstructions.lean",
+  "cwd": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeFiveSphereObstructions.two_three_wedge_commute' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.even_square_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.even_action_zero_of_leibniz_stokes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFiveSphereObstructions.skew_inner_self_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.skew_real_eigenvalue_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.transitive_invariant_nonempty_eq_univ' depends on axioms: [propext, Quot.sound]\n'GaugeFiveSphereObstructions.fiveSphereZeta_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.fiveSphereZeta_derivative_log_term' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFiveSphereObstructions.fiveSphereZeta_derivative_not_truncated' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFiveSphereObstructions.zeta_three_re_le_zeta_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.five_helicity_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.five_helicity_assembly_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.printed_hopf_rational_is_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.hopf_boundaries_compose_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.hopf_boundary_two_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.hopf_boundary_one_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.hopf_complex_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.hopf_based_torsion_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeFiveSphereObstructions.component_ratio_not_normalized_fraction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeFiveSphereObstructions.printed_bottom_below_reported_interval' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "scope": "Twenty declarations checking exterior-algebra parity, conditional Leibniz/Stokes consequences, real skew-operator obstructions, transitive invariant subsets, actual zeta derivative and bounds, the printed coefficient mismatch, a concrete exact cellular complex and basis ratio, and supplied numerical comparison. Manifold Stokes, adjoint domains, SU(3) transitivity on S5, Hopf-exterior identification, physical observables and empirical values are not established by these proofs.",
+  "recorded_at": "2026-11-13T12:45:07.662520+00:00",
+  "source": "lean4/GaugeFiveSphereObstructions.lean",
+  "source_sha256": "2fae618db98de632738baa11275ac25efedb7297a6988806075b9e6a697de0af",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": [
+    "GaugeFiveSphereObstructions.two_three_wedge_commute",
+    "GaugeFiveSphereObstructions.even_square_leibniz",
+    "GaugeFiveSphereObstructions.even_action_zero_of_leibniz_stokes",
+    "GaugeFiveSphereObstructions.skew_inner_self_zero",
+    "GaugeFiveSphereObstructions.skew_real_eigenvalue_zero",
+    "GaugeFiveSphereObstructions.transitive_invariant_nonempty_eq_univ",
+    "GaugeFiveSphereObstructions.fiveSphereZeta_derivative",
+    "GaugeFiveSphereObstructions.fiveSphereZeta_derivative_log_term",
+    "GaugeFiveSphereObstructions.fiveSphereZeta_derivative_not_truncated",
+    "GaugeFiveSphereObstructions.zeta_three_re_le_zeta_two",
+    "GaugeFiveSphereObstructions.five_helicity_product",
+    "GaugeFiveSphereObstructions.five_helicity_assembly_ne",
+    "GaugeFiveSphereObstructions.printed_hopf_rational_is_zero",
+    "GaugeFiveSphereObstructions.hopf_boundaries_compose_zero",
+    "GaugeFiveSphereObstructions.hopf_boundary_two_injective",
+    "GaugeFiveSphereObstructions.hopf_boundary_one_surjective",
+    "GaugeFiveSphereObstructions.hopf_complex_exact",
+    "GaugeFiveSphereObstructions.hopf_based_torsion_ratio",
+    "GaugeFiveSphereObstructions.component_ratio_not_normalized_fraction",
+    "GaugeFiveSphereObstructions.printed_bottom_below_reported_interval"
+  ],
+  "repository_acceptance_score": "Not assessed; no merge-readiness or complete manuscript certification."
+}

@@ -1,0 +1,481 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23T03:34:36.962860+00:00",
+  "source_base": "611b954f66d5a3464512dd2a5e5ef6f88013ea84",
+  "source_commit": "6cdc1d9eade109f77b9884491039bddccf22afcd",
+  "proof_boundary": "Complete finite slot-context observation in the existing Regime, arbitrary finite arities and multiple holes, uniform all-tuples rules, separation/collapse and quotient class count. First-count existence, Y-2 necessity and external implementation refinement remain open.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "lake_version": "Lake 5.0.0-src+eb6cafb",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "eb68b977957b43e6651bb612e078f9f82f83caa4448ea468679a716a99afddfd",
+    "command": "lake build GenesisContextDecision",
+    "cwd": "lean4",
+    "library": "GenesisContextDecision (non-default lean_lib)",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "results": [
+      {
+        "module": "GenesisContextDecision",
+        "dag_node": "PGW-CONTEXT-DECISION-PROCEDURE",
+        "source": "lean4/GenesisContextDecision.lean",
+        "source_commit": "6cdc1d9eade109f77b9884491039bddccf22afcd",
+        "sha256": "b7d4a08565d18dacd9f3d4f82aa953360601a80ed7ede33392b9d477622f81ed",
+        "exit_code": 0,
+        "anchors": [
+          "GenesisContextDecision.mem_options",
+          "GenesisContextDecision.mem_slotTuples",
+          "GenesisContextDecision.mem_contexts",
+          "GenesisContextDecision.collapseTest_correct",
+          "GenesisContextDecision.separable_iff_not_collapsed",
+          "GenesisContextDecision.witness_none_iff",
+          "GenesisContextDecision.witness_sound",
+          "GenesisContextDecision.mem_profile",
+          "GenesisContextDecision.profile_eq_iff",
+          "GenesisContextDecision.exhaustionTest_correct",
+          "GenesisContextDecision.uniform_rule_exhausted",
+          "GenesisContextDecision.mem_classes",
+          "GenesisContextDecision.holdsTwo_iff_classCount",
+          "GenesisContextDecision.quotientProfile_injective",
+          "GenesisContextDecision.classCount_eq_quotient_card",
+          "GenesisContextDecision.binary_separation",
+          "GenesisContextDecision.multi_hole_witness",
+          "GenesisContextDecision.uniform_rule_merges",
+          "GenesisContextDecision.explicit_class_counts",
+          "GenesisContextDecision.full_context_decides_holding"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GenesisContextDecision.mem_options": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.mem_slotTuples": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.mem_contexts": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.collapseTest_correct": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.separable_iff_not_collapsed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.witness_none_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.witness_sound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.mem_profile": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.profile_eq_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.exhaustionTest_correct": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.uniform_rule_exhausted": [
+            "propext"
+          ],
+          "GenesisContextDecision.mem_classes": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.holdsTwo_iff_classCount": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.quotientProfile_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.classCount_eq_quotient_card": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.binary_separation": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.multi_hole_witness": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.uniform_rule_merges": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.explicit_class_counts": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisContextDecision.full_context_decides_holding": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "hash_basis": "committed LF blob bytes, equal to the compiled file",
+        "output": "warning: mathlib: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\mathlib\nwarning: plausible: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\plausible\nwarning: LeanSearchClient: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\LeanSearchClient\nwarning: importGraph: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\importGraph\nwarning: proofwidgets: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\proofwidgets\nwarning: aesop: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\aesop\nwarning: Qq: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Qq\nwarning: batteries: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\batteries\nwarning: Cli: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Cli\n⚠ [1031/1050] Replayed GenesisComputation\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.List.Infix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean:383:19: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [List.countP_cons]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nwarning: GenesisComputation.lean:395:29: This simp argument is unused:\n  List.countP_cons\n\nHint: Omit it from the simp argument list.\n  [apply] simp [holes] at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:623:0: automatically included section variable(s) unused in theorem `GenesisComputation.mem_succList`:\n  [Fintype α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:647:10: This simp argument is unused:\n  h1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h2, h3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:647:14: This simp argument is unused:\n  h2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h1, h3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:647:18: This simp argument is unused:\n  h3\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h1, h2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:723:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.reach`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:729:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.mono_bound`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:735:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.length_le`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:906:0: automatically included section variable(s) unused in theorem `GenesisComputation.card_lt_two_pow_codeWidth`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:932:0: automatically included section variable(s) unused in theorem `GenesisComputation.enc_length`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:944:0: automatically included section variable(s) unused in theorem `GenesisComputation.encodeWord_append`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\ninfo: GenesisComputation.lean:1072:0: 'GenesisComputation.first_separation_replay' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1073:0: 'GenesisComputation.first_separation_pairwise' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1074:0: 'GenesisComputation.canonicalRegime_pairwise' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1075:0: 'GenesisComputation.Mark2.toDatum_bijective' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1076:0: 'GenesisComputation.separated_marks_not_collapsed' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1077:0: 'GenesisComputation.unarySep_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1078:0: 'GenesisComputation.pairwiseSeparated_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1079:0: 'GenesisComputation.canonicalRegime_four_pairwise_decide' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1080:0: 'GenesisComputation.two_marks_without_forms_collapsed' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1081:0: 'GenesisComputation.Step.context' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1082:0: 'GenesisComputation.Reach.context' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1083:0: 'GenesisComputation.Reach.map' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1084:0: 'GenesisComputation.Reach.of_map' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1085:0: 'GenesisComputation.Step.exists_of_map' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1086:0: 'GenesisComputation.plug1_ofSplit' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1087:0: 'GenesisComputation.holes_ofSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1088:0: 'GenesisComputation.oneHole_iff_split' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1089:0: 'GenesisComputation.ofSplit_injective' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1090:0: 'GenesisComputation.genesis_context_count_n2_a3' does not depend on any axioms\ninfo: GenesisComputation.lean:1091:0: 'GenesisComputation.genesis_one_hole_count_n2_a3' does not depend on any axioms\ninfo: GenesisComputation.lean:1092:0: 'GenesisComputation.rtg_iff_mem_reachN_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1093:0: 'GenesisComputation.card_wordsLE' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1094:0: 'GenesisComputation.mem_succList' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1095:0: 'GenesisComputation.reachB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1096:0: 'GenesisComputation.decideReachB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1097:0: 'GenesisComputation.reachSet_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1098:0: 'GenesisComputation.ReachB.reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1099:0: 'GenesisComputation.Reach.exists_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1100:0: 'GenesisComputation.reach_iff_reachB_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1101:0: 'GenesisComputation.verdict_reachable_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1102:0: 'GenesisComputation.verdict_unreachable_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1103:0: 'GenesisComputation.verdict_boundExceeded_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1104:0: 'GenesisComputation.not_closed_of_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1105:0: 'GenesisComputation.closed_bounds_reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1106:0: 'GenesisComputation.replay_admitDatum_replicate' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1107:0: 'GenesisComputation.genesis_unbounded_admission' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1108:0: 'GenesisComputation.stepE_data_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1109:0: 'GenesisComputation.supply_growth' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1110:0: 'GenesisComputation.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1111:0: 'GenesisComputation.encodeWord_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1112:0: 'GenesisComputation.decodeMarks_encodeMarks' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1113:0: 'GenesisComputation.encodeMarks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1114:0: 'GenesisComputation.encodeMarks_append' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [3138/3139] Built GenesisContextDecision (93s)\nwarning: GenesisContextDecision.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: GenesisContextDecision.lean:232:0: 'GenesisContextDecision.mem_options' depends on axioms: [propext, Quot.sound]\ninfo: GenesisContextDecision.lean:233:0: 'GenesisContextDecision.mem_slotTuples' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:234:0: 'GenesisContextDecision.mem_contexts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:235:0: 'GenesisContextDecision.collapseTest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:236:0: 'GenesisContextDecision.separable_iff_not_collapsed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:237:0: 'GenesisContextDecision.witness_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:238:0: 'GenesisContextDecision.witness_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:239:0: 'GenesisContextDecision.mem_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:240:0: 'GenesisContextDecision.profile_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:241:0: 'GenesisContextDecision.exhaustionTest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:242:0: 'GenesisContextDecision.uniform_rule_exhausted' depends on axioms: [propext]\ninfo: GenesisContextDecision.lean:243:0: 'GenesisContextDecision.mem_classes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:244:0: 'GenesisContextDecision.holdsTwo_iff_classCount' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:245:0: 'GenesisContextDecision.quotientProfile_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:246:0: 'GenesisContextDecision.classCount_eq_quotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:247:0: 'GenesisContextDecision.binary_separation' depends on axioms: [propext, Quot.sound]\ninfo: GenesisContextDecision.lean:248:0: 'GenesisContextDecision.multi_hole_witness' depends on axioms: [propext, Quot.sound]\ninfo: GenesisContextDecision.lean:249:0: 'GenesisContextDecision.uniform_rule_merges' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:250:0: 'GenesisContextDecision.explicit_class_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:251:0: 'GenesisContextDecision.full_context_decides_holding' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3139 jobs).\n"
+      },
+      {
+        "module": "GenesisComputation",
+        "dag_node": "dependency:GenesisComputation",
+        "source": "lean4/GenesisComputation.lean",
+        "source_commit": "6cdc1d9eade109f77b9884491039bddccf22afcd",
+        "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
+        "exit_code": 0,
+        "anchors": [
+          "GenesisComputation.first_separation_replay",
+          "GenesisComputation.first_separation_pairwise",
+          "GenesisComputation.canonicalRegime_pairwise",
+          "GenesisComputation.Mark2.toDatum_bijective",
+          "GenesisComputation.separated_marks_not_collapsed",
+          "GenesisComputation.unarySep_iff",
+          "GenesisComputation.pairwiseSeparated_iff",
+          "GenesisComputation.canonicalRegime_four_pairwise_decide",
+          "GenesisComputation.two_marks_without_forms_collapsed",
+          "GenesisComputation.Step.context",
+          "GenesisComputation.Reach.context",
+          "GenesisComputation.Reach.map",
+          "GenesisComputation.Reach.of_map",
+          "GenesisComputation.Step.exists_of_map",
+          "GenesisComputation.plug1_ofSplit",
+          "GenesisComputation.holes_ofSplit",
+          "GenesisComputation.oneHole_iff_split",
+          "GenesisComputation.ofSplit_injective",
+          "GenesisComputation.genesis_context_count_n2_a3",
+          "GenesisComputation.genesis_one_hole_count_n2_a3",
+          "GenesisComputation.rtg_iff_mem_reachN_card",
+          "GenesisComputation.card_wordsLE",
+          "GenesisComputation.mem_succList",
+          "GenesisComputation.reachB_iff",
+          "GenesisComputation.decideReachB_iff",
+          "GenesisComputation.reachSet_card_le",
+          "GenesisComputation.ReachB.reach",
+          "GenesisComputation.Reach.exists_bound",
+          "GenesisComputation.reach_iff_reachB_of_closed",
+          "GenesisComputation.verdict_reachable_sound",
+          "GenesisComputation.verdict_unreachable_sound",
+          "GenesisComputation.verdict_boundExceeded_witness",
+          "GenesisComputation.not_closed_of_unbounded",
+          "GenesisComputation.closed_bounds_reach",
+          "GenesisComputation.replay_admitDatum_replicate",
+          "GenesisComputation.genesis_unbounded_admission",
+          "GenesisComputation.stepE_data_mono",
+          "GenesisComputation.supply_growth",
+          "GenesisComputation.decode_encode",
+          "GenesisComputation.encodeWord_injective",
+          "GenesisComputation.decodeMarks_encodeMarks",
+          "GenesisComputation.encodeMarks_injective",
+          "GenesisComputation.encodeMarks_append"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GenesisComputation.first_separation_replay": [
+            "propext"
+          ],
+          "GenesisComputation.first_separation_pairwise": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.canonicalRegime_pairwise": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.Mark2.toDatum_bijective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.separated_marks_not_collapsed": [
+            "propext"
+          ],
+          "GenesisComputation.unarySep_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.pairwiseSeparated_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.canonicalRegime_four_pairwise_decide": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.two_marks_without_forms_collapsed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.Step.context": [
+            "propext"
+          ],
+          "GenesisComputation.Reach.context": [
+            "propext"
+          ],
+          "GenesisComputation.Reach.map": [
+            "propext"
+          ],
+          "GenesisComputation.Reach.of_map": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.Step.exists_of_map": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.plug1_ofSplit": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.holes_ofSplit": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.oneHole_iff_split": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.ofSplit_injective": [
+            "propext"
+          ],
+          "GenesisComputation.genesis_context_count_n2_a3": [],
+          "GenesisComputation.genesis_one_hole_count_n2_a3": [],
+          "GenesisComputation.rtg_iff_mem_reachN_card": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.card_wordsLE": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.mem_succList": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.reachB_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.decideReachB_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.reachSet_card_le": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.ReachB.reach": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.Reach.exists_bound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.reach_iff_reachB_of_closed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.verdict_reachable_sound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.verdict_unreachable_sound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.verdict_boundExceeded_witness": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.not_closed_of_unbounded": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.closed_bounds_reach": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.replay_admitDatum_replicate": [
+            "propext"
+          ],
+          "GenesisComputation.genesis_unbounded_admission": [
+            "propext"
+          ],
+          "GenesisComputation.stepE_data_mono": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.supply_growth": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisComputation.decode_encode": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.encodeWord_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.decodeMarks_encodeMarks": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.encodeMarks_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisComputation.encodeMarks_append": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "hash_basis": "committed LF blob bytes, equal to the compiled file",
+        "output": "Dependency built in this campaign; its cached build output and printed axioms are included in the primary row."
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "expected_declarations": [
+      "GenesisContextDecision.mem_options",
+      "GenesisContextDecision.mem_slotTuples",
+      "GenesisContextDecision.mem_contexts",
+      "GenesisContextDecision.collapseTest_correct",
+      "GenesisContextDecision.separable_iff_not_collapsed",
+      "GenesisContextDecision.witness_none_iff",
+      "GenesisContextDecision.witness_sound",
+      "GenesisContextDecision.mem_profile",
+      "GenesisContextDecision.profile_eq_iff",
+      "GenesisContextDecision.exhaustionTest_correct",
+      "GenesisContextDecision.uniform_rule_exhausted",
+      "GenesisContextDecision.mem_classes",
+      "GenesisContextDecision.holdsTwo_iff_classCount",
+      "GenesisContextDecision.quotientProfile_injective",
+      "GenesisContextDecision.classCount_eq_quotient_card",
+      "GenesisContextDecision.binary_separation",
+      "GenesisContextDecision.multi_hole_witness",
+      "GenesisContextDecision.uniform_rule_merges",
+      "GenesisContextDecision.explicit_class_counts",
+      "GenesisContextDecision.full_context_decides_holding"
+    ],
+    "reported_declarations": [
+      "GenesisContextDecision.mem_options",
+      "GenesisContextDecision.mem_slotTuples",
+      "GenesisContextDecision.mem_contexts",
+      "GenesisContextDecision.collapseTest_correct",
+      "GenesisContextDecision.separable_iff_not_collapsed",
+      "GenesisContextDecision.witness_none_iff",
+      "GenesisContextDecision.witness_sound",
+      "GenesisContextDecision.mem_profile",
+      "GenesisContextDecision.profile_eq_iff",
+      "GenesisContextDecision.exhaustionTest_correct",
+      "GenesisContextDecision.uniform_rule_exhausted",
+      "GenesisContextDecision.mem_classes",
+      "GenesisContextDecision.holdsTwo_iff_classCount",
+      "GenesisContextDecision.quotientProfile_injective",
+      "GenesisContextDecision.classCount_eq_quotient_card",
+      "GenesisContextDecision.binary_separation",
+      "GenesisContextDecision.multi_hole_witness",
+      "GenesisContextDecision.uniform_rule_merges",
+      "GenesisContextDecision.explicit_class_counts",
+      "GenesisContextDecision.full_context_decides_holding"
+    ],
+    "unexpected_axioms": []
+  },
+  "compilation_scope": {
+    "compiled": [
+      "GenesisContextDecision",
+      "GenesisComputation",
+      "Lake configuration"
+    ],
+    "not_rebuilt": [
+      "default FiniteQuantum library",
+      "Mathlib dependencies",
+      "any PR #203 module"
+    ],
+    "warnings": "New module imports Mathlib.Tactic in legacy mode to import unchanged GenesisComputation; existing dependency module-system and linter warnings retained. No admissions in the final build.",
+    "initial_attempts": "Module/legacy compatibility and exhaustion normalization errors were corrected before the successful build."
+  },
+  "post_integration_replay": {
+    "commit": "3fb662c0fd0dabad0e4c8284bd85eb64f5e45441",
+    "base_sha": "611b954f66d5a3464512dd2a5e5ef6f88013ea84",
+    "checked_at": "2026-10-23T04:13:26.231061+00:00",
+    "command": "lake build GenesisContextDecision",
+    "exit_code": 0,
+    "source_blobs_identical_to_initial_compilation": true,
+    "replayed_modules": [
+      "GenesisComputation",
+      "GenesisContextDecision"
+    ],
+    "newly_compiled_modules": [],
+    "axiom_audit_passed": true,
+    "output": "warning: mathlib: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\mathlib\nwarning: plausible: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\plausible\nwarning: LeanSearchClient: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\LeanSearchClient\nwarning: importGraph: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\importGraph\nwarning: proofwidgets: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\proofwidgets\nwarning: aesop: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\aesop\nwarning: Qq: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Qq\nwarning: batteries: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\batteries\nwarning: Cli: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Cli\n⚠ [1031/1058] Replayed GenesisComputation\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.List.Infix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean:383:19: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [List.countP_cons]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nwarning: GenesisComputation.lean:395:29: This simp argument is unused:\n  List.countP_cons\n\nHint: Omit it from the simp argument list.\n  [apply] simp [holes] at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:623:0: automatically included section variable(s) unused in theorem `GenesisComputation.mem_succList`:\n  [Fintype α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:647:10: This simp argument is unused:\n  h1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h2, h3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:647:14: This simp argument is unused:\n  h2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h1, h3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:647:18: This simp argument is unused:\n  h3\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h1, h2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:723:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.reach`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:729:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.mono_bound`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:735:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.length_le`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:906:0: automatically included section variable(s) unused in theorem `GenesisComputation.card_lt_two_pow_codeWidth`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:932:0: automatically included section variable(s) unused in theorem `GenesisComputation.enc_length`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:944:0: automatically included section variable(s) unused in theorem `GenesisComputation.encodeWord_append`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\ninfo: GenesisComputation.lean:1072:0: 'GenesisComputation.first_separation_replay' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1073:0: 'GenesisComputation.first_separation_pairwise' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1074:0: 'GenesisComputation.canonicalRegime_pairwise' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1075:0: 'GenesisComputation.Mark2.toDatum_bijective' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1076:0: 'GenesisComputation.separated_marks_not_collapsed' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1077:0: 'GenesisComputation.unarySep_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1078:0: 'GenesisComputation.pairwiseSeparated_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1079:0: 'GenesisComputation.canonicalRegime_four_pairwise_decide' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1080:0: 'GenesisComputation.two_marks_without_forms_collapsed' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1081:0: 'GenesisComputation.Step.context' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1082:0: 'GenesisComputation.Reach.context' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1083:0: 'GenesisComputation.Reach.map' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1084:0: 'GenesisComputation.Reach.of_map' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1085:0: 'GenesisComputation.Step.exists_of_map' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1086:0: 'GenesisComputation.plug1_ofSplit' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1087:0: 'GenesisComputation.holes_ofSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1088:0: 'GenesisComputation.oneHole_iff_split' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1089:0: 'GenesisComputation.ofSplit_injective' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1090:0: 'GenesisComputation.genesis_context_count_n2_a3' does not depend on any axioms\ninfo: GenesisComputation.lean:1091:0: 'GenesisComputation.genesis_one_hole_count_n2_a3' does not depend on any axioms\ninfo: GenesisComputation.lean:1092:0: 'GenesisComputation.rtg_iff_mem_reachN_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1093:0: 'GenesisComputation.card_wordsLE' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1094:0: 'GenesisComputation.mem_succList' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1095:0: 'GenesisComputation.reachB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1096:0: 'GenesisComputation.decideReachB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1097:0: 'GenesisComputation.reachSet_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1098:0: 'GenesisComputation.ReachB.reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1099:0: 'GenesisComputation.Reach.exists_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1100:0: 'GenesisComputation.reach_iff_reachB_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1101:0: 'GenesisComputation.verdict_reachable_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1102:0: 'GenesisComputation.verdict_unreachable_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1103:0: 'GenesisComputation.verdict_boundExceeded_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1104:0: 'GenesisComputation.not_closed_of_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1105:0: 'GenesisComputation.closed_bounds_reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1106:0: 'GenesisComputation.replay_admitDatum_replicate' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1107:0: 'GenesisComputation.genesis_unbounded_admission' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1108:0: 'GenesisComputation.stepE_data_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1109:0: 'GenesisComputation.supply_growth' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1110:0: 'GenesisComputation.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1111:0: 'GenesisComputation.encodeWord_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1112:0: 'GenesisComputation.decodeMarks_encodeMarks' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1113:0: 'GenesisComputation.encodeMarks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1114:0: 'GenesisComputation.encodeMarks_append' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [3138/3139] Replayed GenesisContextDecision\nwarning: GenesisContextDecision.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: GenesisContextDecision.lean:232:0: 'GenesisContextDecision.mem_options' depends on axioms: [propext, Quot.sound]\ninfo: GenesisContextDecision.lean:233:0: 'GenesisContextDecision.mem_slotTuples' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:234:0: 'GenesisContextDecision.mem_contexts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:235:0: 'GenesisContextDecision.collapseTest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:236:0: 'GenesisContextDecision.separable_iff_not_collapsed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:237:0: 'GenesisContextDecision.witness_none_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:238:0: 'GenesisContextDecision.witness_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:239:0: 'GenesisContextDecision.mem_profile' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:240:0: 'GenesisContextDecision.profile_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:241:0: 'GenesisContextDecision.exhaustionTest_correct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:242:0: 'GenesisContextDecision.uniform_rule_exhausted' depends on axioms: [propext]\ninfo: GenesisContextDecision.lean:243:0: 'GenesisContextDecision.mem_classes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:244:0: 'GenesisContextDecision.holdsTwo_iff_classCount' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:245:0: 'GenesisContextDecision.quotientProfile_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:246:0: 'GenesisContextDecision.classCount_eq_quotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:247:0: 'GenesisContextDecision.binary_separation' depends on axioms: [propext, Quot.sound]\ninfo: GenesisContextDecision.lean:248:0: 'GenesisContextDecision.multi_hole_witness' depends on axioms: [propext, Quot.sound]\ninfo: GenesisContextDecision.lean:249:0: 'GenesisContextDecision.uniform_rule_merges' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:250:0: 'GenesisContextDecision.explicit_class_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisContextDecision.lean:251:0: 'GenesisContextDecision.full_context_decides_holding' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3139 jobs).\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

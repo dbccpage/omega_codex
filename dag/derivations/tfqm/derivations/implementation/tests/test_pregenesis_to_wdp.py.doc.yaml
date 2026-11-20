@@ -1,0 +1,14 @@
+schema_id: finite-qm.code-companion.v1
+subject: dag/test_pregenesis_to_wdp.py
+source_sha256: 3d679b5618faf61fbd4d9a6e6b3837c401ba0a387810afe77da1eb5b719b21ab
+authority_effect: None
+purpose: Test generated-file idempotence, JSONL layout, custody pins, links, section 4 children, the parent
+  chain, DAG validity and offline citations for the fragment.
+design:
+  profile: Standard-library Python over JSON and Markdown text; no floating point.
+  frozen_sources: Custody-pinned papers and external checkouts are read, never written.
+boundaries:
+- Structural checks only; no derivation statement is tested for truth.
+evidence:
+- dag/derivations/PREGENESIS_TO_WDP_ROUTE.md
+- dag/derivations/implementation/fragments/pregenesis_to_wdp.json

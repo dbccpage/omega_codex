@@ -1,0 +1,76 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Lean module PregenesisKItemDeltaGrammar compiles under Lean 4.35.0 with pinned Mathlib v4.35.0, built through lake from the non-default PregenesisKItemDeltaGrammar library. Printed axioms are among propext, Classical.choice and Quot.sound. The outcome is Narrowed: one empty base, two data, arity one, and a 10-atom census of length at most 2, not a k-item grammar.",
+  "proof_boundary": "On one empty base with data count 2, the 10-atom universe of a fresh datum, one unary form, two rule targets and six unary instances has 9 well-formed deltas of length at most 2. Two of them separate the target bits. Seven do not. The form-rule delta sets both bits true. A 3-item rule extension equalizes the bits of the argument-0 instance, and a 3-item instance of argument 2 keeps both target bits false. Arity two and a grammar past two items are outside this module. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "713490fd0ae878e3e4a7be970959e0947c6f86120cee17ddb3f90456e192f551",
+    "library": "PregenesisKItemDeltaGrammar (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "lake --no-cache -d lean4 build PregenesisKItemDeltaGrammar",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "PregenesisKItemDeltaGrammar",
+        "dag_node": "PGW-K-ITEM-DELTA-GRAMMAR",
+        "source": "lean4/PregenesisKItemDeltaGrammar.lean",
+        "sha256": "52b73aa3de75fa53ed068550450f0c7b6cbceb0646de2a6b9633ae16914f996b",
+        "sha256_after_build": "52b73aa3de75fa53ed068550450f0c7b6cbceb0646de2a6b9633ae16914f996b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "PregenesisKItemDeltaGrammar.well_formed_singles_are",
+          "PregenesisKItemDeltaGrammar.well_formed_pairs_are",
+          "PregenesisKItemDeltaGrammar.no_single_item_separates",
+          "PregenesisKItemDeltaGrammar.separating_pairs_are_two",
+          "PregenesisKItemDeltaGrammar.ten_atoms",
+          "PregenesisKItemDeltaGrammar.one_hundred_pairs",
+          "PregenesisKItemDeltaGrammar.nine_well_formed",
+          "PregenesisKItemDeltaGrammar.seven_leave_bits_equal",
+          "PregenesisKItemDeltaGrammar.fresh_datum_pairs_do_not_separate",
+          "PregenesisKItemDeltaGrammar.form_rule_both_true",
+          "PregenesisKItemDeltaGrammar.rule_extension_equalizes",
+          "PregenesisKItemDeltaGrammar.rule_extension_is_longer",
+          "PregenesisKItemDeltaGrammar.off_target_instance_keeps_bits"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "PregenesisKItemDeltaGrammar.well_formed_singles_are": [],
+          "PregenesisKItemDeltaGrammar.well_formed_pairs_are": [],
+          "PregenesisKItemDeltaGrammar.no_single_item_separates": [],
+          "PregenesisKItemDeltaGrammar.separating_pairs_are_two": [],
+          "PregenesisKItemDeltaGrammar.ten_atoms": [],
+          "PregenesisKItemDeltaGrammar.one_hundred_pairs": [],
+          "PregenesisKItemDeltaGrammar.nine_well_formed": [],
+          "PregenesisKItemDeltaGrammar.seven_leave_bits_equal": [],
+          "PregenesisKItemDeltaGrammar.fresh_datum_pairs_do_not_separate": [],
+          "PregenesisKItemDeltaGrammar.form_rule_both_true": [],
+          "PregenesisKItemDeltaGrammar.rule_extension_equalizes": [
+            "propext"
+          ],
+          "PregenesisKItemDeltaGrammar.rule_extension_is_longer": [],
+          "PregenesisKItemDeltaGrammar.off_target_instance_keeps_bits": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

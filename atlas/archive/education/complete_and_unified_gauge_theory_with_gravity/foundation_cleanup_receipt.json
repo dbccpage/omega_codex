@@ -1,0 +1,130 @@
+{
+  "schema": "foundation_cleanup_receipt.v1",
+  "recorded_at": "2026-11-13T21:14:33.7592420+00:00",
+  "total_files": 18,
+  "total_bytes": 5022110,
+  "removed": [
+    {
+      "path": "tmp/pdfs/foundation_review-013.png",
+      "pdf_page": 13,
+      "bytes": 276795,
+      "sha256": "d53fb7652f69f59c5448a9c52fadafb4e6fc39577c13ea83186492401547a860"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-014.png",
+      "pdf_page": 14,
+      "bytes": 281821,
+      "sha256": "10f91a2dcf28c9175b5cec446b08105961f167fb0110f4a3735b3efa6bd5bc41"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-015.png",
+      "pdf_page": 15,
+      "bytes": 311896,
+      "sha256": "c483f0a5d3c53c9d4a9c2d6f16ecc9ddd53e6e627a18820180d4689d74b26d66"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-016.png",
+      "pdf_page": 16,
+      "bytes": 259260,
+      "sha256": "5584745641fed0f1de2dbf138b42f9e74517e1447e90747f0b68cd82d45b4b5e"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-017.png",
+      "pdf_page": 17,
+      "bytes": 245810,
+      "sha256": "60769ec9cc2deac2930b079b6d849a982d3388a2b31db5ce319bc88dcff776b7"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-018.png",
+      "pdf_page": 18,
+      "bytes": 228672,
+      "sha256": "bdb773a30c73a5388dccbfdea0876f37574ea7efd847f6aa372df52c111fd2dc"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-019.png",
+      "pdf_page": 19,
+      "bytes": 242829,
+      "sha256": "fdc93fbe05984cda68eaf90115fb9ceda94682c4fcd7aa7aad69998576f392f5"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-020.png",
+      "pdf_page": 20,
+      "bytes": 241742,
+      "sha256": "60566afde90db20460636d4a6e1937e588d1b95cb38a874cde156e46dee444d8"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-021.png",
+      "pdf_page": 21,
+      "bytes": 305727,
+      "sha256": "9149df3f4c08e023af22c8ba75bfec956a5a41771bcbbba058d538f2d5ce5570"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-022.png",
+      "pdf_page": 22,
+      "bytes": 314623,
+      "sha256": "d019eac7609f6449850f2f018d322bc200bf8399be25ac45cd47afba2a8dc37a"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-023.png",
+      "pdf_page": 23,
+      "bytes": 270106,
+      "sha256": "6b15be842b4248f8920d998d5a2161490599a9513e4b85a7b400230f7a5509fc"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-024.png",
+      "pdf_page": 24,
+      "bytes": 291223,
+      "sha256": "cede492480190a0da15a8cf5d871d1e16374a9b80c37614e7e549cd6e523391e"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-025.png",
+      "pdf_page": 25,
+      "bytes": 318290,
+      "sha256": "2d498604a1204a735ae8ebd1696bd05f7d6805d6bd030c6603682d6a8363cdea"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-026.png",
+      "pdf_page": 26,
+      "bytes": 251349,
+      "sha256": "cb2656875dcbed3eec11575ebd4047f532459e48f5c5e3e27f2181ec080cfc73"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-027.png",
+      "pdf_page": 27,
+      "bytes": 283690,
+      "sha256": "47bd0cdf57f695bbfdf6741734fb0a878a15976d1666dcca8b65073d3adf5aeb"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-028.png",
+      "pdf_page": 28,
+      "bytes": 290143,
+      "sha256": "a7f768628c6b6de79e58cfdc62dc9239e74ec775e10ec49ca36a420040329302"
+    },
+    {
+      "path": "tmp/pdfs/foundation_review-029.png",
+      "pdf_page": 29,
+      "bytes": 103402,
+      "sha256": "768b12fa7cb832d4f44d7bf3b3e21f242042120297c23a91752293301c87a2e2"
+    },
+    {
+      "path": "tmp/pdfs/foundation_figure3_detail.png",
+      "pdf_page": 14,
+      "bytes": 504732,
+      "sha256": "9af114cc5fe9bd974707a4f4902228d161e204747836ed5dafc05542e375918f"
+    }
+  ],
+  "cleanup_method": "Verified absolute targets remain under the workspace tmp/pdfs directory, compared length and SHA-256 to the reading receipt, removed exact files with PowerShell Remove-Item -LiteralPath, then checked absence.",
+  "branches_or_worktrees_created": false,
+  "attached_worktrees": [],
+  "former_review_branches_absent": [
+    "review/pr621",
+    "review/classical_action_external_review"
+  ],
+  "preserved": [
+    "Source PDF",
+    "Source transcription and fragment ledger",
+    "Review and formal evidence",
+    "Unrelated working-tree edits",
+    "Existing worktrees and shared caches"
+  ]
+}

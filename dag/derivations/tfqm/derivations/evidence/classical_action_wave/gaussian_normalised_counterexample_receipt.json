@@ -1,0 +1,138 @@
+{
+ "authority_effect": "None",
+ "script": "evidence/classical_action_wave/checks/gaussian_normalised_counterexample_check.py",
+ "script_sha256": "a8ba37f42fa47f369a9acb296e270f0184528f7e5f10756f26bf0a845edb6c0e",
+ "script_sha256_note": "SHA-256 of the script bytes with CRLF replaced by LF",
+ "python": "3.13.18",
+ "sympy": "1.14.0",
+ "unverified_metadata": [
+  "python",
+  "sympy"
+ ],
+ "assertion_set": [
+  "normalised_density_has_integral_one",
+  "unnormalised_density_does_not_have_integral_one",
+  "normalised_gaussian_at_rest_classical_equations",
+  "normalised_gaussian_at_rest_schrodinger_residual",
+  "normalised_gaussian_at_rest_density_is_path_integral_2_6",
+  "normalised_gaussian_fixed_momentum_classical_equations",
+  "normalised_gaussian_fixed_momentum_schrodinger_residual",
+  "normalised_gaussian_fixed_momentum_density_is_path_integral_2_6",
+  "spreading_solution_solves_schrodinger_from_the_same_wave",
+  "spreading_density_equals_closed_form_for_all_x_and_t",
+  "sample_points_agree_and_do_not_replace_the_proof",
+  "spreading_density_has_integral_one_and_decaying_peak",
+  "affine_amplitude_has_unbounded_square_integral",
+  "stationary_gaussian_is_exact_without_harmonic_amplitude",
+  "finite_density_coefficient_differs_from_finite_move_ratio",
+  "density_alone_does_not_determine_signed_amplitude_energy",
+  "complex_action_equation_is_schrodinger_equation_1d_and_3d",
+  "complex_action_equation_splits_into_changed_pair_1d_and_3d",
+  "complex_action_gradient_square_is_bilinear_not_hermitian",
+  "nonvanishing_wave_need_not_have_single_valued_action"
+ ],
+ "passed": true,
+ "checks": [
+  {
+   "check": "normalised_density_has_integral_one",
+   "passed": true,
+   "detail": "integral of rho_0 over the line = 1; a^2 = rho_0"
+  },
+  {
+   "check": "unnormalised_density_does_not_have_integral_one",
+   "passed": true,
+   "detail": "integral of exp(-x^2/(2 sigma^2)) = sqrt(2)*sqrt(pi)*sigma; at sigma = 1 it is sqrt(2)*sqrt(pi)"
+  },
+  {
+   "check": "normalised_gaussian_at_rest_classical_equations",
+   "passed": true,
+   "detail": "Hamilton-Jacobi residual = 0, continuity residual = 0"
+  },
+  {
+   "check": "normalised_gaussian_at_rest_schrodinger_residual",
+   "passed": true,
+   "detail": "S[psi] = hbar^2/(8 m sigma^4) ((x - p t/m)^2 - 2 sigma^2) psi; S[psi]/psi at the centre = -hbar**2/(4*m*sigma**2), not zero"
+  },
+  {
+   "check": "normalised_gaussian_at_rest_density_is_path_integral_2_6",
+   "passed": true,
+   "detail": "paths x(t) = x_s + p t/m solve m dx/dt = d phi/dx; (2.6) keeps rho_0(x_s) on each path"
+  },
+  {
+   "check": "normalised_gaussian_fixed_momentum_classical_equations",
+   "passed": true,
+   "detail": "Hamilton-Jacobi residual = 0, continuity residual = 0"
+  },
+  {
+   "check": "normalised_gaussian_fixed_momentum_schrodinger_residual",
+   "passed": true,
+   "detail": "S[psi] = hbar^2/(8 m sigma^4) ((x - p t/m)^2 - 2 sigma^2) psi; S[psi]/psi at the centre = -hbar**2/(4*m*sigma**2), not zero"
+  },
+  {
+   "check": "normalised_gaussian_fixed_momentum_density_is_path_integral_2_6",
+   "passed": true,
+   "detail": "paths x(t) = x_s + p t/m solve m dx/dt = d phi/dx; (2.6) keeps rho_0(x_s) on each path"
+  },
+  {
+   "check": "spreading_solution_solves_schrodinger_from_the_same_wave",
+   "passed": true,
+   "detail": "psi_t solves i hbar psi_t' + hbar^2/(2m) psi_t'' = 0 and equals a at t = 0"
+  },
+  {
+   "check": "spreading_density_equals_closed_form_for_all_x_and_t",
+   "passed": true,
+   "detail": "psi_t conj(psi_t) - closed form simplifies to 0 for real x, t and positive hbar, m, sigma; modulus of the prefactor: True; real part of the exponent: True"
+  },
+  {
+   "check": "sample_points_agree_and_do_not_replace_the_proof",
+   "passed": true,
+   "detail": "the closed form agrees at two exact rational points; a wrong density built to agree at both points passes the sample comparison and is refused by the symbolic equality"
+  },
+  {
+   "check": "spreading_density_has_integral_one_and_decaying_peak",
+   "passed": true,
+   "detail": "integral over the line of the proved density = 1 at every t; |psi_t(0)|^2 = sqrt(2)*m*sigma/(sqrt(pi)*sqrt(hbar**2*t**2 + 4*m**2*sigma**4)); the constructed wave keeps 1/(sigma sqrt(2 pi))"
+  },
+  {
+   "check": "affine_amplitude_has_unbounded_square_integral",
+   "passed": true,
+   "detail": "integral of (u x + v)^2 over [-R, R] = 2*R*(R**2*u**2 + 3*v**2)/3; its coefficients of R^3 and R are 2 u^2/3 and 2 v^2, both nonnegative, zero only for u = v = 0"
+  },
+  {
+   "check": "stationary_gaussian_is_exact_without_harmonic_amplitude",
+   "passed": true,
+   "detail": "oscillator ground state: S=C=H+Q=0, H=V-hbar omega/2; a_xx(0)=-m omega/hbar < 0"
+  },
+  {
+   "check": "finite_density_coefficient_differs_from_finite_move_ratio",
+   "passed": true,
+   "detail": "neighbors 1,1; center 2; move 1: coefficient ratio 1, finite increment ratio 6/5"
+  },
+  {
+   "check": "density_alone_does_not_determine_signed_amplitude_energy",
+   "passed": true,
+   "detail": "neighbors 1,1; centers +1 and -1 have density 1 but energies 0 and 8"
+  },
+  {
+   "check": "complex_action_equation_is_schrodinger_equation_1d_and_3d",
+   "passed": true,
+   "detail": "for psi = exp(i W/hbar), W complex: S[psi] = -K[W] psi with K[W] = W_t + (grad W . grad W)/(2m) + V - (i hbar/2m) Lap W, where grad W . grad W = sum_j (d_j W)^2 is complex bilinear (no conjugation); without the last term the identity fails"
+  },
+  {
+   "check": "complex_action_equation_splits_into_changed_pair_1d_and_3d",
+   "passed": true,
+   "detail": "with W = phi - i hbar ln a, phi real, a > 0: K[W] = (H + Q) - i hbar C/(2 a^2), so K[W] = 0 exactly when H + Q = 0 and C = 0; and Q = -(hbar^2/2m)(Lap ln a + |grad ln a|^2), ln a real"
+  },
+  {
+   "check": "complex_action_gradient_square_is_bilinear_not_hermitian",
+   "passed": true,
+   "detail": "W = -hbar omega t/2 + i m omega x^2/2, V = m omega^2 x^2/2: S[psi] = 0 and K[W] = 0 with (W_x)^2; with conj(W_x) W_x the same expression equals m omega^2 x^2, so S[psi] = -K[W] psi fails for it"
+  },
+  {
+   "check": "nonvanishing_wave_need_not_have_single_valued_action",
+   "passed": true,
+   "detail": "psi = x + i y with V = 0, off the axis x = y = 0: S[psi] = 0, psi != 0, and the integral of d psi/psi around the unit circle about the axis is 2 pi i; a single-valued W with psi = exp(i W/hbar) would give 0"
+  }
+ ],
+ "scope": "One run of this script on the bytes named by script_sha256. It binds the script and its output; it binds no Lean file and no other record, and it promotes no status."
+}

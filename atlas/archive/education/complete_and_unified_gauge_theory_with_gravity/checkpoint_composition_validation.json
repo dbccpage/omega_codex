@@ -1,0 +1,92 @@
+{
+  "schema": "checkpoint_composition_validation.v1",
+  "recorded_at": "2026-11-14T05:32:57.673836+00:00",
+  "registry_sha256": "b4d60f38c1ffbe3e4e84828f479d6a06a8e668303dac6c1d59cc83a4f41bcd68",
+  "schema_sha256": "a5de7ebbbeedec75d8031d5734a3392636a46d6c73565041b217b357c4275904",
+  "template_sha256": "28831eece1dede8132f94859106e3d2fa11929f0be2fc73e8826f9649afba4d3",
+  "checks": {
+    "schema_documents": 2,
+    "input_bindings": 32,
+    "unique_entity_ids": 24194,
+    "raw_fragment_hashes": 11394,
+    "section_span_hashes": 146,
+    "named_heading_records": 200,
+    "claim_record_and_review_input_hashes": 3852,
+    "premise_and_assumption_field_hashes": 6039,
+    "expression_hashes": 927,
+    "markdown_byte_and_line_spans": 3272,
+    "restored_page_parser_replays": 36,
+    "code_literal_exclusion": true,
+    "equivalent_math_delimiters_accepted": true
+  },
+  "negative_controls": [
+    {
+      "name": "sign_change",
+      "detected": true,
+      "checker": "pinned kit compare_math"
+    },
+    {
+      "name": "duplicate_deleted",
+      "detected": true,
+      "checker": "pinned kit compare_math"
+    },
+    {
+      "name": "order_changed",
+      "detected": true,
+      "checker": "pinned kit compare_math"
+    },
+    {
+      "name": "grouping_changed",
+      "detected": true,
+      "checker": "pinned kit compare_math"
+    },
+    {
+      "name": "internal_text_space",
+      "detected": true,
+      "checker": "pinned kit compare_math"
+    },
+    {
+      "name": "inline_display_type",
+      "detected": true,
+      "checker": "pinned kit compare_math"
+    },
+    {
+      "name": "changed_statement_stales_review",
+      "detected": true,
+      "checker": "review_input_sha256 recomputation"
+    },
+    {
+      "name": "changed_premises_stales_review",
+      "detected": true,
+      "checker": "review_input_sha256 recomputation"
+    },
+    {
+      "name": "shifted_byte_span",
+      "detected": true,
+      "checker": "exact slice hash"
+    },
+    {
+      "name": "changed_source_fragment",
+      "detected": true,
+      "checker": "raw text digest"
+    },
+    {
+      "name": "invalid_digest",
+      "detected": true,
+      "checker": "JSON schema"
+    },
+    {
+      "name": "unknown_root_field",
+      "detected": true,
+      "checker": "JSON schema"
+    },
+    {
+      "name": "missing_source_digest",
+      "detected": true,
+      "checker": "JSON schema"
+    }
+  ],
+  "scope": "Exact current records, locations, structural contracts and deliberately altered controls. Not complete PDF equation extraction, independent glyph equivalence, scientific correctness or a production ingestion service.",
+  "complete_within_scope": true,
+  "full_goal_complete": false
+}

@@ -1,0 +1,41 @@
+{
+  "AuthorityEffect": "None",
+  "production": "All prior declarations preserved exactly at AST level, with one added composed call.",
+  "tests": "All prior declarations preserved exactly at AST level after only two count literal updates, with one added regression method.",
+  "originals": [
+    {
+      "path": "checks/independent/fq-prim-to-qm-selection-open.py",
+      "sha256": "c34d80dd31d3b6b62f4773165707bfd5c67a3de6834a1941bfc5e7dadbf45760",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.py.txt"
+    },
+    {
+      "path": "checks/independent/fq-prim-to-qm-selection-open.contract.score.yaml",
+      "sha256": "ad914f183f6a3249ff07ff8494606527d211b73508424088936811bebe7b17a1",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.contract.score.yaml.txt"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.py",
+      "sha256": "4dcfb6f1fa67d11c33284657e4cdc333848ff80df7b557390a93f5c19099830a",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-ds-positive-form-controls.py.txt"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.contract.score.yaml",
+      "sha256": "25586732d9767048b9671edc0eedd36892b401b777781fce4880d23a445f890e",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-ds-positive-form-controls.contract.score.yaml.txt"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_positive_form_controls.py",
+      "sha256": "e953590dcfabaa561bddd6caa3294afe70198765f4609da74fd544d3e37692cd",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-test_positive_form_controls.py.txt"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_positive_form_controls.contract.score.yaml",
+      "sha256": "4fcf3c824c1dc3b87d2731fce2d66892fd977eec9defc8aa68b575af7af218ec",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-test_positive_form_controls.contract.score.yaml.txt"
+    }
+  ],
+  "original_guard_map": {
+    "path": "reviews/repository_file_review/2026-11-05-selection-original-obligations.json",
+    "sha256": "249a23a9fd2b3bcb12e95e431035ece145052d40e7fb74baf21acfd0144a6cb9"
+  }
+}

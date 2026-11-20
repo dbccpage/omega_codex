@@ -1,0 +1,94 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T19:35:20Z",
+  "source_base": "2bdd4226e5cee99de42593bed26eb248a7617a13",
+  "result": "Narrowed: for natural numbers a and b at least 1, a + b is not 1. The pair (1, 1) sums to 2. The empty mass 0 is not 1. In the rationals, 1/2 + 1/2 = 1, 1 + 1 is not 1, and (1, 1) is not (1/2, 1/2). If a + b is positive, a/(a + b) + b/(a + b) = 1. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/PositivePairMass.lean type-checks and which axioms its print-axioms lines report. The finite positive-mass separation is the claim. A general Boolean valuation, the Rust modules, and an empty carrier refused by Fin n stay outside this module. The node stays OPEN. The earlier BooleanValuationVsSimplex receipt is not replaced.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "8657ce94858c4ae3bef4883f8eede480f58c1f2afc223c8fab8d6075acea4031",
+    "library": "PositivePairMass (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache. The module imports Mathlib tactics. The shared package tree was not written.",
+    "command": "cd lean4 && lake build PositivePairMass",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "PositivePairMass",
+        "dag_node": "TFQ-0171",
+        "source": "lean4/PositivePairMass.lean",
+        "sha256": "5ad58988787f7c988782851eb2e917c4d703fa1fb51ea2db6ab3c1f571737c5e",
+        "sha256_after_build": "5ad58988787f7c988782851eb2e917c4d703fa1fb51ea2db6ab3c1f571737c5e",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_s": 26,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "PositivePairMass.positivePairMassNotOne",
+          "PositivePairMass.oneOneMass",
+          "PositivePairMass.twoNotOne",
+          "PositivePairMass.emptyMassNotOne",
+          "PositivePairMass.halfPairSumsToOne",
+          "PositivePairMass.oneOneNotUnit",
+          "PositivePairMass.unnormalizedPairDiffers",
+          "PositivePairMass.normalizeByTotal"
+        ],
+        "axioms": {
+          "PositivePairMass.positivePairMassNotOne": [],
+          "PositivePairMass.oneOneMass": [],
+          "PositivePairMass.twoNotOne": [],
+          "PositivePairMass.emptyMassNotOne": [],
+          "PositivePairMass.halfPairSumsToOne": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "PositivePairMass.oneOneNotUnit": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "PositivePairMass.unnormalizedPairDiffers": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "PositivePairMass.normalizeByTotal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'PositivePairMass.positivePairMassNotOne' does not depend on any axioms\n'PositivePairMass.oneOneMass' does not depend on any axioms\n'PositivePairMass.twoNotOne' does not depend on any axioms\n'PositivePairMass.emptyMassNotOne' does not depend on any axioms\n'PositivePairMass.halfPairSumsToOne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PositivePairMass.oneOneNotUnit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PositivePairMass.unnormalizedPairDiffers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PositivePairMass.normalizeByTotal' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/tfq-0171.py"
+    ],
+    "exit_code": 0,
+    "output": "TFQ-0171 INDEPENDENT CHECKER PASSED: checks=519 failed=0\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

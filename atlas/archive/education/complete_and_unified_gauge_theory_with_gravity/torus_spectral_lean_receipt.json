@@ -1,0 +1,73 @@
+{
+  "schema": "lean_review_receipt.v1",
+  "command": "lake env lean GaugeTorusSpectralChecks.lean",
+  "cwd": "lean4",
+  "exit_code": 0,
+  "stdout": "'GaugeTorusSpectralChecks.positiveCurlZeta_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.positiveCurlZeta_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.positiveCurl_logdet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.positiveCurl_logdet_not_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.even_evolution_ne_heat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cyclic_invariance_does_not_select_weight' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeTorusSpectralChecks.quadratic_not_amplitude_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.quadratic_radial_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.curlTerm_summable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cutoffCurlZeta_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.curlTerm_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cutoffCurlZeta_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cutoff_logdet_successor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cutoff_logdet_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cutoff_logdet_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cutoff_determinant_ratio_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cutoff_determinant_ratio_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.framing_phase_not_positive_dressing' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeTorusSpectralChecks.left_invariant_nonempty_eq_univ' depends on axioms: [propext, Quot.sound]\n'GaugeTorusSpectralChecks.trefoil_quadratic_unique_other_root' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeTorusSpectralChecks.printed_muon_outside_reported_error' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+  "scope": "Kernel checks of the positive-branch Dirichlet series and its analytic derivative, plus the actual cutoff family printed in (89): continuation by finite subtraction, derivative, recurrence and exact determinant ratios at n=2,3. Also checks finite-circle invariance versus weight, quadratic scaling, evolution versus heat, a unit-modulus framing phase versus positive dressing, group translation invariance, the trefoil quadratic other-root count, and an exact muon rounding-interval inequality. Geometric operator identification, integral/physical bridges, full torsion theory and empirical numerical inputs remain written imports or open; no combined theory-error significance is asserted.",
+  "recorded_at": "2026-11-13T12:17:02.290897+00:00",
+  "source": "lean4/GaugeTorusSpectralChecks.lean",
+  "source_sha256": "41d187e93180fe2f4620a7ec45e51a11f85417f278051db5c11ffaaea0dfdc98",
+  "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+  "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": [
+    "GaugeTorusSpectralChecks.positiveCurlZeta_series",
+    "GaugeTorusSpectralChecks.positiveCurlZeta_derivative",
+    "GaugeTorusSpectralChecks.positiveCurl_logdet",
+    "GaugeTorusSpectralChecks.positiveCurl_logdet_not_truncated",
+    "GaugeTorusSpectralChecks.even_evolution_ne_heat",
+    "GaugeTorusSpectralChecks.cyclic_invariance_does_not_select_weight",
+    "GaugeTorusSpectralChecks.quadratic_not_amplitude_invariant",
+    "GaugeTorusSpectralChecks.quadratic_radial_derivative",
+    "GaugeTorusSpectralChecks.curlTerm_summable",
+    "GaugeTorusSpectralChecks.cutoffCurlZeta_series",
+    "GaugeTorusSpectralChecks.curlTerm_derivative",
+    "GaugeTorusSpectralChecks.cutoffCurlZeta_derivative",
+    "GaugeTorusSpectralChecks.cutoff_logdet_successor",
+    "GaugeTorusSpectralChecks.cutoff_logdet_two",
+    "GaugeTorusSpectralChecks.cutoff_logdet_three",
+    "GaugeTorusSpectralChecks.cutoff_determinant_ratio_two",
+    "GaugeTorusSpectralChecks.cutoff_determinant_ratio_three",
+    "GaugeTorusSpectralChecks.framing_phase_not_positive_dressing",
+    "GaugeTorusSpectralChecks.left_invariant_nonempty_eq_univ",
+    "GaugeTorusSpectralChecks.trefoil_quadratic_unique_other_root",
+    "GaugeTorusSpectralChecks.printed_muon_outside_reported_error"
+  ],
+  "repository_acceptance_score": "not assessed; not ready for merge",
+  "prior_checks": [
+    {
+      "schema": "lean_review_receipt.v1",
+      "command": "lake env lean GaugeTorusSpectralChecks.lean",
+      "cwd": "lean4",
+      "exit_code": 0,
+      "stdout": "'GaugeTorusSpectralChecks.positiveCurlZeta_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.positiveCurlZeta_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.positiveCurl_logdet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.positiveCurl_logdet_not_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.even_evolution_ne_heat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.cyclic_invariance_does_not_select_weight' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'GaugeTorusSpectralChecks.quadratic_not_amplitude_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GaugeTorusSpectralChecks.quadratic_radial_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "scope": "The actual printed positive-branch Dirichlet series equals a difference of Mathlib Riemann zeta functions on Re(s)>3. Its analytic derivative at zero retains a nonzero logarithmic contribution. Also checks real exponential/heat mismatch, actual circle-function cyclic invariance versus weight two, and quadratic amplitude scaling/radial variation. The geometric curl identification, zeta derivative at -2, Hopf-form specialization, helicity integral and particle interpretation remain written imports or open.",
+      "recorded_at": "2026-11-13T11:29:49.799068+00:00",
+      "source": "lean4/GaugeTorusSpectralChecks.lean",
+      "source_sha256": "ad83998fceaf0d7b10c1928510a1b3519c3897739104d5f08712c1b78830fcdd",
+      "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+      "tool_version": "Lean 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "declarations": [
+        "GaugeTorusSpectralChecks.positiveCurlZeta_series",
+        "GaugeTorusSpectralChecks.positiveCurlZeta_derivative",
+        "GaugeTorusSpectralChecks.positiveCurl_logdet",
+        "GaugeTorusSpectralChecks.positiveCurl_logdet_not_truncated",
+        "GaugeTorusSpectralChecks.even_evolution_ne_heat",
+        "GaugeTorusSpectralChecks.cyclic_invariance_does_not_select_weight",
+        "GaugeTorusSpectralChecks.quadratic_not_amplitude_invariant",
+        "GaugeTorusSpectralChecks.quadratic_radial_derivative"
+      ],
+      "repository_acceptance_score": "not assessed; not ready for merge"
+    }
+  ]
+}

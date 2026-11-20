@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0026",
+  "lean_file": "lean4/LatticeDiracDoubling.lean",
+  "sha256": "6b52f421e3f14c6ced4577a8d5b63c47d51ad57b9cdcfda426933a295039a6eb",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_gamma1_diagonal_instead_of_off_diagonal",
+        "description": "Mutate gamma1 from \u27e8giZero, giOne, giOne, giZero\u27e9 to \u27e8giOne, giZero, giZero, giOne\u27e9, falsifying euclidean_clifford_anticommutator_relations.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp7lm0zq63.lean:113:2: error: Tactic `decide` proved that the proposition\n  mat2GIMul gamma1 gamma1 = mat2GIId \u2227\n    mat2GIMul gamma2 gamma2 = mat2GIId \u2227\n      mat2GIMul gamma5 gamma5 = mat2GIId \u2227\n        mat2GIAnticomm gamma1 gamma2 = mat2GIZero \u2227\n          mat2GIAnticomm gamma1 gamma5 = mat2GIZero \u2227 mat2GIAnticomm gamma2 gamma5 = mat2GIZero\nis false\n'LatticeDiracDoubling.euclidean_clifford_"
+      },
+      {
+        "id": "M2_naive_symmetric_diff_plus_instead_of_minus",
+        "description": "Mutate naiveSymmetricDiff from psi_plus - psi_minus to psi_plus + psi_minus, falsifying naive_symmetric_difference_vanishes_at_zero_and_pi_modes.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmp71358lbl.lean:130:9: error: unsolved goals\ns : \u2124\n\u22a2 s * 2 = 0\nTry this:\n  [apply] ring_nf\n  \n  The "
+      },
+      {
+        "id": "M3_axis_periodic_zero_modes_constant_two",
+        "description": "Mutate axisPeriodicZeroModes from if N % 2 = 0 then 2 else 1 to 2, falsifying even_vs_odd_period_pi_mode_periodicity.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmptlilvxvt.lean:133:27: warning: Variable name `N` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _N\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\ntmptlilvxvt.lean:144:45: error: unsolved goals\nm : \u2115\nheven : 2 * m % 2 = 0\nho"
+      },
+      {
+        "id": "M4_wilson_corner_mass_drop_wilson_term",
+        "description": "Mutate wilsonCornerMass from m + 2 * r * (c : \u211a) to m, falsifying wilson_term_lifts_nonzero_pi_corners and wilson_critical_mass_selects_corner_shell.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpzjcbwh1k.lean:167:24: warning: Variable name `r` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _r\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\ntmpzjcbwh1k.lean:167:32: warning: Variable name `c` is not explicitly referen"
+      },
+      {
+        "id": "M5_admit_lattice_carrier_raise_cap_to_256",
+        "description": "Mutate admitLatticeCarrier cap from 128 to 256, falsifying carrier_dimension_admission_guard_128.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp8oi8d7me.lean:216:2: error: Tactic `decide` proved that the proposition\n  32 = 32 \u2227\n    128 = 128 \u2227\n      256 = 256 \u2227\n        decide (3 \u2264 4 \u2227 32 \u2264 256) = true \u2227\n          decide (3 \u2264 4 \u2227 128 \u2264 256) = true \u2227 decide (3 \u2264 4 \u2227 256 \u2264 256) = false \u2227 decide (3 \u2264 2 \u2227 8 \u2264 256) = false\nis false\n'LatticeDiracDoubling.euclidean_clifford_anticommutator_relations' does not depend on any axioms\n'CampaignT"
+      },
+      {
+        "id": "M6_repo_ledger_claim_continuum_limit_taken",
+        "description": "Mutate tfq0026RepoLedger takesContinuumLimit from false to true, falsifying tfq0026_tri_language_replay_scope_ledger_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpffvwfiap.lean:263:2: error: Tactic `decide` proved that the proposition\n  tfq0026RepoLedger.hasLeanDoublingReplay = true \u2227\n    tfq0026RepoLedger.hasPythonDoublingReplay = true \u2227\n      tfq0026RepoLedger.enforcesMaxCarrier128 = true \u2227 tfq0026RepoLedger.takesContinuumLimit = false\nis false\n'LatticeDiracDoubling.euclidean_clifford_anticommutator_relations' does not depend on any axioms\n'Campaig"
+      }
+    ]
+  }
+}

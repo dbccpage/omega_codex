@@ -1,0 +1,71 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0039",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "ContinuumVolumeInterfaceInventory",
+        "dag_node": "TFQ-0039",
+        "source": "lean4/ContinuumVolumeInterfaceInventory.lean",
+        "sha256": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c",
+        "sha256_after_build": "ae1239514efe3a7c0ea6a85c24fc04b0bef0b549132de84801122bda11b24b1c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ContinuumVolumeInterfaceInventory.finite_qcd_control_exact_rational_summary",
+          "ContinuumVolumeInterfaceInventory.finite_cyclic_dual_order_equals_lattice_period",
+          "ContinuumVolumeInterfaceInventory.f002_s001_empty_book_list_and_open_bridge_gap",
+          "ContinuumVolumeInterfaceInventory.pontryagin_dual_of_free_z_requires_unpaid_continuum_circle_fence",
+          "ContinuumVolumeInterfaceInventory.finite_qcd_controls_do_not_discharge_continuum_qcd_exit_fence",
+          "ContinuumVolumeInterfaceInventory.one_loop_beta0_polynomial_not_nonperturbative_continuum_mass_gap_fence",
+          "ContinuumVolumeInterfaceInventory.strong_coupling_plaquette_ratio_breaks_down_in_weak_coupling_continuum_limit_fence",
+          "ContinuumVolumeInterfaceInventory.wilson_torus_doubler_count_not_continuum_chiral_fermion_measure_fence",
+          "ContinuumVolumeInterfaceInventory.topological_anyon_catalog_not_continuum_su3_confining_vacuum_fence",
+          "ContinuumVolumeInterfaceInventory.tfq0039_f002_s001_open_bridge_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ContinuumVolumeInterfaceInventory.finite_qcd_control_exact_rational_summary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ContinuumVolumeInterfaceInventory.finite_cyclic_dual_order_equals_lattice_period": [
+            "propext"
+          ],
+          "ContinuumVolumeInterfaceInventory.f002_s001_empty_book_list_and_open_bridge_gap": [],
+          "ContinuumVolumeInterfaceInventory.pontryagin_dual_of_free_z_requires_unpaid_continuum_circle_fence": [],
+          "ContinuumVolumeInterfaceInventory.finite_qcd_controls_do_not_discharge_continuum_qcd_exit_fence": [
+            "propext"
+          ],
+          "ContinuumVolumeInterfaceInventory.one_loop_beta0_polynomial_not_nonperturbative_continuum_mass_gap_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ContinuumVolumeInterfaceInventory.strong_coupling_plaquette_ratio_breaks_down_in_weak_coupling_continuum_limit_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ContinuumVolumeInterfaceInventory.wilson_torus_doubler_count_not_continuum_chiral_fermion_measure_fence": [
+            "propext"
+          ],
+          "ContinuumVolumeInterfaceInventory.topological_anyon_catalog_not_continuum_su3_confining_vacuum_fence": [],
+          "ContinuumVolumeInterfaceInventory.tfq0039_f002_s001_open_bridge_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

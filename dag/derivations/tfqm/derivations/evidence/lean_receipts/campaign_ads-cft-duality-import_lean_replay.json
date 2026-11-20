@@ -1,0 +1,175 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "2b5832ea2",
+  "result": "Lean module AdsCftDualityImport compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the AdsCftDualityImport library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/AdsCftDualityImport.lean type-checks and which axioms its #print axioms lines report. It establishes the rational GKPW scalar mass-dimension quadratic and Breitenlohner-Freedman stability bound, the polynomial t Hooft ribbon-graph genus factorization and planar-vs-torus N^2 suppression, and the finite isometric bulk-to-boundary operator dictionary together with its non-surjectivity witness.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "ea0158210404942bc8b6347d4b1c728183afa5cea423dec7550b4ebe4c3699b4",
+    "library": "AdsCftDualityImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build AdsCftDualityImport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "AdsCftDualityImport",
+        "dag_node": "ADS-CFT-DUALITY-IMPORT",
+        "source": "lean4/AdsCftDualityImport.lean",
+        "sha256": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b",
+        "sha256_after_build": "19365b284177fa7eb6fbe532f016248ea5143a1a8ead08e77d772539ac89f61b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "AdsCftDualityImport.shadowDimension_involutive",
+          "AdsCftDualityImport.shadowDimension_sum",
+          "AdsCftDualityImport.gkpwMassSq_shadow_eq",
+          "AdsCftDualityImport.gkpw_vieta_product",
+          "AdsCftDualityImport.gkpw_completed_square",
+          "AdsCftDualityImport.gkpw_roots_from_square_discriminant",
+          "AdsCftDualityImport.bf_bound_iff_discriminant_nonneg",
+          "AdsCftDualityImport.bf_saturation_double_root",
+          "AdsCftDualityImport.gkpwMassSq_ge_bfBound",
+          "AdsCftDualityImport.no_rational_root_below_bf_bound",
+          "AdsCftDualityImport.recorded_ads5_and_ads3_gkpw_points",
+          "AdsCftDualityImport.thooft_factorization",
+          "AdsCftDualityImport.thooft_planar_vs_torus_suppression",
+          "AdsCftDualityImport.recorded_thooft_and_gauge_counts",
+          "AdsCftDualityImport.pullback_pushforward_id",
+          "AdsCftDualityImport.pushforward_mul_of_isometry",
+          "AdsCftDualityImport.correlator_dictionary_pullback",
+          "AdsCftDualityImport.correlator_dictionary_match",
+          "AdsCftDualityImport.codeIsometry12_is_isometry",
+          "AdsCftDualityImport.codeIsometry12_projector_ne_one",
+          "AdsCftDualityImport.boundary_annihilator_obstruction"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "AdsCftDualityImport.shadowDimension_involutive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.shadowDimension_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.gkpwMassSq_shadow_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.gkpw_vieta_product": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.gkpw_completed_square": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.gkpw_roots_from_square_discriminant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.bf_bound_iff_discriminant_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.bf_saturation_double_root": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.gkpwMassSq_ge_bfBound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.no_rational_root_below_bf_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.recorded_ads5_and_ads3_gkpw_points": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.thooft_factorization": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.thooft_planar_vs_torus_suppression": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.recorded_thooft_and_gauge_counts": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.pullback_pushforward_id": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.pushforward_mul_of_isometry": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.correlator_dictionary_pullback": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.correlator_dictionary_match": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.codeIsometry12_is_isometry": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.codeIsometry12_projector_ne_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsCftDualityImport.boundary_annihilator_obstruction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

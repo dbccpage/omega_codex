@@ -1,0 +1,77 @@
+'VarietyGraph.Adj' does not depend on any axioms
+'VarietyGraph.Within' does not depend on any axioms
+'VarietyGraph.Indiff' does not depend on any axioms
+'VarietyGraph.KLeast' does not depend on any axioms
+'VarietyGraph.RLeast' does not depend on any axioms
+'VarietyGraph.Leibnizian' does not depend on any axioms
+'VarietyGraph.Connected' does not depend on any axioms
+'VarietyGraph.IsAut' does not depend on any axioms
+'VarietyGraph.within_zero' does not depend on any axioms
+'VarietyGraph.adj_irrefl' does not depend on any axioms
+'VarietyGraph.indiff_zero' does not depend on any axioms
+'VarietyGraph.k_ge_one' does not depend on any axioms
+'VarietyGraph.r_ge_one' does not depend on any axioms
+'VarietyGraph.isAut_symm' does not depend on any axioms
+'VarietyGraph.within_map' does not depend on any axioms
+'VarietyGraph.automorphism_indiff' does not depend on any axioms
+'VarietyGraph.within_mono' does not depend on any axioms
+'VarietyGraph.fin_sup' depends on axioms: [propext, Quot.sound]
+'VarietyGraph.exists_all_within' depends on axioms: [propext, Quot.sound]
+'VarietyGraph.aut_of_indiff_all' depends on axioms: [propext, Quot.sound]
+'VarietyGraph.leibnizian_iff_trivial_automorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.within_one' does not depend on any axioms
+'VarietyGraph.path3' does not depend on any axioms
+'VarietyGraph.path3_not_indiff_one' depends on axioms: [propext]
+'VarietyGraph.consF' does not depend on any axioms
+'VarietyGraph.allFns' does not depend on any axioms
+'VarietyGraph.mem_allFns' depends on axioms: [propext, Quot.sound]
+'VarietyGraph.symmB' does not depend on any axioms
+'VarietyGraph.irreflB' does not depend on any axioms
+'VarietyGraph.cutOK' does not depend on any axioms
+'VarietyGraph.autCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.invOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.hasNontrivAut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.checkAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.connected_cutOK' depends on axioms: [propext, Quot.sound]
+'VarietyGraph.autCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.checkAll_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.no_leibnizian_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.check_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.check_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.check_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.no_connected_leibnizian_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.no_connected_leibnizian_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.no_connected_leibnizian_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.reachB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.within_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.within_self' does not depend on any axioms
+'VarietyGraph.edgeAdj' does not depend on any axioms
+'VarietyGraph.gk2' does not depend on any axioms
+'VarietyGraph.connected_of_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.path3_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.path3_K01' depends on axioms: [propext]
+'VarietyGraph.allFnsDep' depends on axioms: [propext]
+'VarietyGraph.mem_allFnsDep' depends on axioms: [propext, Quot.sound]
+'VarietyGraph.cand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.indiffB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.indiffB_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.not_indiff_of_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.sw02' depends on axioms: [propext]
+'VarietyGraph.sw45' depends on axioms: [propext]
+'VarietyGraph.gk2_indiff1_02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_indiff1_45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.isK2' does not depend on any axioms
+'VarietyGraph.gk2_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_not_indiff2_02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_not_indiff1_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_K02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_K13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_leibnizian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_not_vertex_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.kleast_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.kleast_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.rleast_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_R0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VarietyGraph.gk2_not_R0_one' depends on axioms: [propext, Classical.choice, Quot.sound]
