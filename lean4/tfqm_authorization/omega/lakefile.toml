@@ -1,0 +1,15 @@
+name = "tfqm_omega_authorization_comparison"
+version = "0.1.0"
+defaultTargets = ["AuthorizationComparison"]
+
+[[require]]
+name = "omega_codex"
+path = "../../.."
+
+[[lean_lib]]
+name = "SourceAuthorization"
+srcDir = "../.."
+roots = ["Core", "AuthIncompleteness.Core", "AuthIncompleteness.GlobalLift", "AuthIncompleteness.PDBridge"]
+
+[[lean_lib]]
+name = "AuthorizationComparison"
