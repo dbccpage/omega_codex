@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "result": "PASS",
+  "working_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "command": "python -B experiments/institutional_knowledge_transfer/python/validate.py",
+  "scope": "Independent structural, local source and recorded evidence checks. The formal and browser receipts identify their own executions. This validator does not invoke Lean, Rust, Node or a browser.",
+  "checks": {
+    "graph_schema": {
+      "version": "1.0"
+    },
+    "graph": {
+      "nodes": 725,
+      "edges": 1040,
+      "claims": 110,
+      "terms": 272,
+      "obligations": 12,
+      "receipts": 10,
+      "raw_scc_cycles": 0,
+      "by_status": {
+        "ASSUMED": 1,
+        "CHECKED": 21,
+        "CONJECTURE": 4,
+        "PROVED": 78,
+        "REFUTED": 4,
+        "UNRESOLVED": 2
+      }
+    },
+    "ledgers": {
+      "source_audit_rows": 110,
+      "csv_rows": 110,
+      "matching_yaml_ledgers": 3
+    },
+    "source_custody": {
+      "manifest_files": 120,
+      "selected_declaration_editions": 120,
+      "corpus_trees": 15,
+      "canonical_registry_entries": 40,
+      "canonical_induced_relations": 23,
+      "edition_revisions": [
+        "245a3c538d1235f2f9640addec3c96afbcb653d3",
+        "18104e53a94f4f4bd585a6f6f81a24b3aa73230e"
+      ]
+    },
+    "archive": {
+      "paper_packages": 8,
+      "archive_files": 365,
+      "source_rows": 238,
+      "archive_declaration_editions": 548,
+      "historical_nodes": 662,
+      "historical_raw_edges": 50,
+      "historical_union_scc_cycles": 0,
+      "canonical_lggr_induced_edges": 59
+    },
+    "receipt_scope": {
+      "receipt_bindings": 10,
+      "application_declarations": 19,
+      "explicit_evidence_pointers": 33,
+      "matched_group_runs": 128,
+      "finite_relations_in_bound_receipt": 256,
+      "fresh_new_declarations": 5,
+      "cached_declarations_inspected": 46,
+      "declaration_to_declaration_links_checked": 162
+    },
+    "display": {
+      "views": {
+        "overview": {
+          "nodes": 19,
+          "edges": 13
+        },
+        "all": {
+          "nodes": 725,
+          "edges": 1040
+        },
+        "ancestry": {
+          "nodes": 42,
+          "edges": 47
+        },
+        "bridges": {
+          "nodes": 8,
+          "edges": 5
+        }
+      },
+      "raster": {
+        "width": 2442,
+        "height": 1831,
+        "sampled_annotation_bands": 43,
+        "sampled_cards": 19
+      },
+      "browser_filters": 6,
+      "all_claim_annotations": 110,
+      "working_local_page_links": 12
+    },
+    "documents": {
+      "documents": 8,
+      "local_markdown_links": 95
+    },
+    "mutation_controls": {
+      "positive_cycle_fixture": {
+        "cyclic_components": 2,
+        "internal_edges": 4
+      },
+      "rejected": 14,
+      "negative_controls": [
+        {
+          "control": "Boolean used as integer band",
+          "result": "rejected",
+          "matched_diagnostic": "expected integer"
+        },
+        {
+          "control": "Duplicate node identity",
+          "result": "rejected",
+          "matched_diagnostic": "duplicate id"
+        },
+        {
+          "control": "Dangling edge target",
+          "result": "rejected",
+          "matched_diagnostic": "missing endpoint"
+        },
+        {
+          "control": "Citation promoted to foundation",
+          "result": "rejected",
+          "matched_diagnostic": "cannot establish a proof"
+        },
+        {
+          "control": "Open result loses its obligation",
+          "result": "rejected",
+          "matched_diagnostic": "missing obligation"
+        },
+        {
+          "control": "Executable result promoted to theorem",
+          "result": "rejected",
+          "matched_diagnostic": "without a declaration or written proof"
+        },
+        {
+          "control": "Fabricated primary excerpt",
+          "result": "rejected",
+          "matched_diagnostic": "quoted words absent"
+        },
+        {
+          "control": "Right Lean basename in wrong namespace",
+          "result": "rejected",
+          "matched_diagnostic": "no declaration named"
+        },
+        {
+          "control": "Wrong file digest",
+          "result": "rejected",
+          "matched_diagnostic": "SHA-256"
+        },
+        {
+          "control": "Existing receipt from the wrong formal scope",
+          "result": "rejected",
+          "matched_diagnostic": "outside formal receipt scope"
+        },
+        {
+          "control": "Hidden internal edge in a reported cycle",
+          "result": "rejected",
+          "matched_diagnostic": "control SCC"
+        },
+        {
+          "control": "Visible edge omitted while metadata remains intact",
+          "result": "rejected",
+          "matched_diagnostic": "displayed edge set"
+        },
+        {
+          "control": "Wrong visible claim ID with intact embedded graph",
+          "result": "rejected",
+          "matched_diagnostic": "interactive node labels"
+        },
+        {
+          "control": "SVG from a different graph",
+          "result": "rejected",
+          "matched_diagnostic": "graph digest"
+        }
+      ]
+    }
+  },
+  "output_sha256": {
+    "audit/adversary/claims.json": "122027e6d7690d99bad3b9874df9f84ba532385e4749d45637c2c18058de2a8c",
+    "audit/adversary/js/network.mjs": "57df66c0d269c762bc16dcb6fff11b0bc8d8754764f05e15c3ed0c40800bb11b",
+    "audit/adversary/js/replay.mjs": "d7c5462d7b4cccb8d9087f94db156632b1ae579b1844be2c3f681b8ce542ad0c",
+    "audit/adversary/README.md": "b7d6811a581f62b6c629be37ad0d9ebb824b27cef5954ae8e7f8d7750a2f46c5",
+    "audit/applications/claims.json": "9f418ede8530c2c339ad1e0f663a3cf9c960a5f0f066abbe3bd158e366eff190",
+    "audit/applications/inventory.json": "bc28a711c65ba800f3e85d78074355f3df4c3a26d1b37e21cea6c565c003e5eb",
+    "audit/archive_index.html": "ae5439b3bcd03613500ab2fe72a06313a65c11b85d3f532c320e014958234e4d",
+    "audit/encounters/claims.json": "3623556e31ce9a02f77ee6a81f1d4c83afe47af39e5f3ee00cd94bbface0a1c4",
+    "audit/encounters/Model.md": "1a0317f96430f1fd154f6dd62c9e5ea3817a089de11704cfbb2bb1d114012a76",
+    "audit/formal/claims.json": "b410c9a599d3614cc7631dfef15bc3f2bf9c098f4c31fec972b722f7c771abeb",
+    "audit/formal/python/replay.py": "ae3b11775273834c9f179afa99b4ca4fd69f9aebaaf94b5e748d119f1e488c92",
+    "audit/formal/README.md": "d027665bb71c71740509e08ee3f4b30d9845efa00e1d6dbe5755a269fcbcd808",
+    "audit/lggr/claims.json": "ace743c485f806d4d9ea7cc6a9992b76fe5200d1cd82f81b6d7a147ef982a05f",
+    "audit/lggr/comparison_receipt.json": "44e265dbeb7943ccdaf3269cf1784db75b91f699bf305703fc4a1a8e36788464",
+    "audit/lggr/declarations.json": "70e7240e754ed61973c1c541105b6cf7ddd5f66086316af082d76590ae633df3",
+    "audit/lggr/finite_receipt.json": "67fe76900eca44f6384e92aba7ff8cd80212729ea29c9edadd684a3d845b9fdf",
+    "audit/lggr/python/audit_sources.py": "9dd04ccbd4de884d630e9680ced2dc3751d6ccdefb608f636063455b57b451df",
+    "audit/lggr/python/selected.py": "f8258a0e4f1d18c3e7fa1a4d8696999da55ebcc64c7819bbe3c853929ea7cccf",
+    "audit/lggr/raw_dependencies.json": "7139edddd56a7d41327ac68de85ee87671b5aac6509932af59c0af515c345e6e",
+    "audit/lggr/README.md": "41c13d2d458dd91e4a913342fab0ca561617aa56baf3dd922c3fa96067e42370",
+    "audit/lggr/source_rows.json": "25afcc4e6988fcc404faca46c36a1f22b6fdb3bfb914c731148e8012e6ac0e0c",
+    "audit/lggr/sources.json": "8ee0b68f500639eeae15d435de988c9f9fadd2857f3fdf152af2cbbbd6ae5ed8",
+    "audit/protocol/Attribution.md": "5751ac0ecaeaebbda34db8ade5d074dab85415b4d3888e0f6e2a0b09c7f55642",
+    "audit/protocol/Bound.md": "70177c5e1e2057400bf7562228f26851523f2fd7d573ee2b938b6c901ad88440",
+    "audit/protocol/claims.json": "a0f51cdff309c07529dc4ff8d87ea37985395f9ef3047eff4450e4faa1425004",
+    "audit/protocol/theses.json": "2cf5f8db4b0f4f308ba268809189899e37d2511e64296493b493b56b1250316f",
+    "claim_map.csv": "8784bb179a064abfd9481f621bd2bf837b4e21d15172f56d8e2baa3a594d585c",
+    "claims.yaml": "75c82fd35d25ef21d6be327537b559e7a0e25d0259d0a9763aba4b0f921375d0",
+    "graph.schema.json": "04cb5c5ab4a51a8f44d6944ca5284196c592c899ce88596e85af51d27da8ab2a",
+    "knowledge_graph.json": "9f8cca702d7e7148e46b99650cdc0a2907263fffbfef8c0e1a6d350838b6ff65",
+    "lean4/PartialSender.lean": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+    "obligations.yaml": "37e62837285d0fd9b8808614f1e4f7ea320d5e9f74d8bea2695ccf5990a52b04",
+    "python/application_receipts.py": "f9ceac310993c62afed5c4405362b2ed30c78da6abe49db12d2169cf55ec9129",
+    "python/archive_index.py": "b825ab42dae0fac4c1fb41abe083a9f5c21e63529e739859df0063adcacc956b",
+    "python/build_graph.py": "a1db6c20706cca13cd5e3ce8d9c36e9758bc4baa845211dac87511a673e79a81",
+    "python/check_bound.py": "b0349f086a5d15720e2d86f83f61ee6aa16ca08af3e3ba2df05cc30d7ed27e3f",
+    "python/corpus.py": "ead8737dc493ca2a38545a74189cf845492064bc68c64530bd62002f16a0c83b",
+    "python/editions.py": "6c29606f63da4e5748a274295b97ad9ce766a56a90c4516a8503606b5cd2b4a8",
+    "python/encounter_learner.py": "f7dbdbed275b46e3be1c33799520a65a6e558d044525a5727d3995ecc2a80cdd",
+    "python/encounter_networks.py": "7c45d3f0cc4a37da21c79250ee9017de2e9a689208730396c626fbf94e568c81",
+    "python/encounters.py": "24d702d76086dd354302b14f7261b779fdf335ab0fb769af3042d77723fcba86",
+    "python/provenance.py": "b1864eebe8d7a2796710d3aac19b05de034fe4490eb9cf135271e02ff1a38865",
+    "python/render_map.py": "c3bf00dd65af1bfcc707aff831a820e89f7f2234e7be9be83577bd0cda81bbd6",
+    "python/theses.py": "a02886f0076e7063db19994825a3d1de7023ec9360417e7898a3384fa094fda6",
+    "python/validate.py": "25f699017de82e935ae1a12ff87adcd061d615f10ec5ba01926a05ebfc2b02e4",
+    "README.md": "5cf8484d7267aa162ee28e9d7e050204ace1075d64d73a121971e429cf726968",
+    "receipts/adversary.json": "cf1ab11e39aa3c1965eefa8e2e9ccd5da5fa180df6358ca8db323a60f05c994e",
+    "receipts/application_sources.json": "8e55379f1e196a612e87fee3f5363c31fb5997ad389fe19a2bd3d0ad5b683df0",
+    "receipts/bound.json": "8f8fdc252b51e2f8137d6830a0bbee6c7f3dfc3f9559620de168ea2f33543be1",
+    "receipts/collective.json": "dd60d7f860dd993bc674b194fef2edccadfef9967ac45ef6d461b51e1c8290d6",
+    "receipts/editions.json": "4bc5672bdb895cca7a9eb29069a90ebafb13c5ef2fcecfc867c526aa2f43d36e",
+    "receipts/encounters.json": "57439d5fb05522f4e4faf1d430e0955eadca03c37c0cc5bbdd8eab43162a76a1",
+    "receipts/formal_canonical.json": "55f6fdd9ae6466dc3d5418dacdc55221f750b1f7877add49942563cfe2777293",
+    "receipts/formal_editions.json": "1d26b6157a7a3bda4dbb29ec0d8832775014046cc9e44c17fd496b90664cf1f7",
+    "receipts/formal_new.json": "e59389da773ba48eee7a1d380b399adda3f95eae2bc90ca13245063a12203a34",
+    "research_report.md": "c69f027a75c6513a4c54169e34797274407161f937e616b1327429cdec227298",
+    "rust/conflict_check.rs": "e6ca0a6c369e0c692e8e67231d5da487176f7249f15cbabec0d231ebf8e94c1f",
+    "source_manifest.json": "9da67c7efe9f86b0e234bdddbc443b8ed32b08de0b785d6b973a293c9796a33f",
+    "terms_ledger.yaml": "e6ef0966b102a7b73b70bad9fcd86462916768d889a16bd8520e4d0a3e2091d1",
+    "visualization/all.svg": "7f424b98e068274cd9bab53fa1fc7cf9b6f2728021844e8385b4274d8eb5db2b",
+    "visualization/ancestry.svg": "b97be6e15396d07f9365e37049809ea6ead5d9176841226b4bf6d3a94de29743",
+    "visualization/bridges.svg": "a8584dbd13043c4065911263ec62ac98d2bc71c1176979fc74f53149742cb895",
+    "visualization/browser_check.cjs": "150d6b738ec6c947cd9c6c2ee67ecbbef0cb3a8f6ab788b9c2c16c06171c9c7f",
+    "visualization/browser_receipt.json": "abf5968ab253613bda96d98467c7b2ed4a5c131f7001b13af60b3447227cbd07",
+    "visualization/map.html": "fe00bfe9537fb776e23d9c0cdb7aab35505b29c77d2f0194bdca6b1ce29a2b13",
+    "visualization/map.png": "5947a4d33e042c33fe5e65a6105b0ebb7d59ddca0c0bd98811e20a10a233f34f",
+    "visualization/map.svg": "bf76f8918687a0a5c4ab17f9ad0308b53858a11cd47dd2eac6ee94e13a51b8be",
+    "visualization/viewer.css": "c89853cf41fbdaf85a0e0b1a78d3329b0538c4639b36f51b17782e3e77f84e92",
+    "visualization/viewer.html.in": "e4b3d178ddb5074e444b5376078d4b914a104013336fc62872098034025d22fe",
+    "visualization/viewer.js": "6fd462fa0c5f33142581506f7429b11ff91254483078e795af913572f1c35839"
+  }
+}

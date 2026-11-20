@@ -1,0 +1,63 @@
+{
+  "rows": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "columns": [
+    "Alice's private bit",
+    "Bob's private bit",
+    "institutional output"
+  ],
+  "alice_splits": [
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "bob_splits": [
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "gate": "contacts in series",
+  "output_observed_by_members": false,
+  "correct": 4,
+  "source_sha256": "a02886f0076e7063db19994825a3d1de7023ec9360417e7898a3384fa094fda6",
+  "command": "python -B python/theses.py",
+  "exit_code": 0
+}

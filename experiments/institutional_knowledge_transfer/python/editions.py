@@ -1,0 +1,51 @@
+"""Compare pinned working and named-source editions without changing either checkout."""
+import hashlib
+import json
+import subprocess
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parents[1]
+ROOT = OUT.parents[1]
+BASE = "245a3c538d1235f2f9640addec3c96afbcb653d3"
+NAMED = "18104e53a94f4f4bd585a6f6f81a24b3aa73230e"
+INPUTS = [
+    {"input":"Original task with Markdown", "filename":"pasted-text-1.txt", "sha256":"59ded1bfa48d93ae579f2c7d7aca8c746d11cfda7144404f391c036da76e858e"},
+    {"input":"Key document with export header", "filename":"Pasted text.txt", "sha256":"e01afd2d6ac81293091708b90b885a38ffdd6b68528354e2743786ce03c698da"}
+]
+
+def git(*args):
+    return subprocess.check_output(["git",*args],cwd=ROOT)
+def sha(raw): return hashlib.sha256(raw).hexdigest()
+def git_file(rev, name): return git("show",rev+":"+name)
+def record():
+    dag="dag/derivation_dag.json"
+    original,extra=[json.loads(git_file(k,dag)) for k in (BASE,NAMED)]
+    a,b=[{n["id"]:n for n in j["nodes"]} for j in (original,extra)]
+    notes={
+      "DER-16103":"Clique bound and strict pentagon. Its largest clique has two elements, yet the pentagon requires three colors.",
+      "DER-16107":"Fixed later report uses the very same coloring criterion as DER-11010. The separate all-later-reports quantifier changes the task and yields a different count.",
+      "DER-16111":"Block coding and memoryless rate on explicit source/channel terms. The current experiments are single use and worst case.",
+      "DER-16117":"Minimum width for a surjective three-way reading; a comparison to the width of a three-color code.",
+      "DER-16119":"Exact capacity for arbitrary full binary histories. Our teaching tasks constrain the rule family."
+    }
+    blobs={}
+    for k in notes:
+        n=b[k]; src=n["artifacts"]["lean_file"];p=git_file(NAMED,src)
+        blobs[k]=dict(title=n["title"],statement=n["statement"],lean_file=src,
+                      lean_declarations=n["artifacts"]["lean_theorems"],sha256=sha(p),assessment=notes[k])
+    packages=sorted(p for p in (ROOT/"atlas/archive/100_lggr").glob("0[1-8]0_*") if p.is_dir())
+    required=[p.relative_to(ROOT).as_posix() for p in packages]+["atlas/archive/100_cognitive_warfare","experiments/institutional_dark_age","lean4/Reasoning","lean4/CognitiveWarfare","code/cognitive_warfare"]
+    same=[]
+    for d in required:
+        x,y=(git("rev-parse",rev+":"+d).decode().strip() for rev in [BASE,NAMED])
+        same.append(dict(directory=d,working_tree_object=x,named_tree_object=y,equal=x==y))
+    return dict(working_revision=BASE,named_source_revision=NAMED,canonical_path=dag,
+                worktree_dag_nodes=len(a),named_source_dag_nodes=len(b),working_dag_sha256=sha(git_file(BASE,dag)),
+                named_dag_sha256=sha(git_file(NAMED,dag)),directory_comparison=same,newer_related_rows=blobs,
+                state_before_work="Working index and tracked files clean; untracked .local-gate/ pre-existed. Named checkout tracked files clean. Output initially absent.",
+                byte_comparison="Git tree and blob identity at the two recorded revisions. Exact live source hashes of the working edition are inventoried separately.",
+                external_inputs=INPUTS)
+
+if __name__=="__main__":
+    dest=OUT/"receipts/editions.json"
+    dest.write_text(json.dumps(record(),indent=2)+"\n",encoding="utf-8")

@@ -1,0 +1,2879 @@
+{
+  "working_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "named_source_revision": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "initial_worktree": "Working index and tracked files clean; untracked .local-gate/ pre-existed. Named checkout tracked files clean. Output initially absent.",
+  "task_documents": [
+    {
+      "input": "Original task with Markdown",
+      "filename": "pasted-text-1.txt",
+      "sha256": "59ded1bfa48d93ae579f2c7d7aca8c746d11cfda7144404f391c036da76e858e"
+    },
+    {
+      "input": "Key document with export header",
+      "filename": "Pasted text.txt",
+      "sha256": "e01afd2d6ac81293091708b90b885a38ffdd6b68528354e2743786ce03c698da"
+    }
+  ],
+  "working_toolchain": "leanprover/lean4:v4.33.0",
+  "dag_format": "JSON schema_version 1.0.0, nodes, edges (from,to,kind), terms_catalog and buckets",
+  "corpus_directories": [
+    {
+      "path": "dag",
+      "purpose": "canonical DAG",
+      "git_tree": "5f59be57590cd3d1ac5181a58d12f16064f51a2e",
+      "tracked_file_count": 6023,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "dag/derivations",
+      "purpose": "derivation manuscripts and receipts",
+      "git_tree": "2aa590037476074848c9570acfed9a7dbedf0d86",
+      "tracked_file_count": 6009,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "lean4",
+      "purpose": "pinned formal root",
+      "git_tree": "c919b095a4a68c923d63923583c1d475d75d174e",
+      "tracked_file_count": 827,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "code/rust/src",
+      "purpose": "Rust kernels",
+      "git_tree": "667976e104c505043dae2efcca848aa62facdfea",
+      "tracked_file_count": 4841,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "code/cognitive_warfare/src",
+      "purpose": "cognitive-warfare Rust crate",
+      "git_tree": "8a25f464cf680c86a16d49a85a15d2a47a78cf28",
+      "tracked_file_count": 95,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "experiments/institutional_dark_age",
+      "purpose": "institutional experiment and edition history",
+      "git_tree": "e12d44d2c4a53e31a6c384a28e335cbd3a56382c",
+      "tracked_file_count": 81,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare",
+      "purpose": "cognitive warfare, communication, RSI and Bell archives",
+      "git_tree": "df29b258541ff7f2153c301f4bcc17950318b6fe",
+      "tracked_file_count": 1218,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "8efb296756c595be66f2df6d28882bbe4c8a3699",
+      "tracked_file_count": 87,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "c476478e7ed8d81e2fe416dd08f42b8c0eaa5305",
+      "tracked_file_count": 50,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "ca9e00da2d34f303afa1567129011b4c9077e997",
+      "tracked_file_count": 53,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "b28e835a9bf33ff383c1af8246b01a09b43ce185",
+      "tracked_file_count": 40,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "c81bb2d77ed7203da2f3d4bc2dff8ea85681964a",
+      "tracked_file_count": 56,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "d00618e0ac22923f04220a2128ef168a32d7141d",
+      "tracked_file_count": 45,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "d88efcb05ae0ac35f4fd47c4f3ec2cf04e405374",
+      "tracked_file_count": 14,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    },
+    {
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing",
+      "purpose": "explicitly supplied LGGR paper",
+      "git_tree": "3918c56c35cee3e29398a01b68e265c1ddf9f0ad",
+      "tracked_file_count": 20,
+      "coverage": "Directory inventory. Individual claim records specify which contents were semantically audited."
+    }
+  ],
+  "cognitive_warfare_companions": [
+    {
+      "paper": "CW 000",
+      "main": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.md",
+      "sha256": "a9730b3945faee80ce744194689e942075eb843755a8ce252e7ecaa60cb7b817",
+      "edition": "<div align=\"center\">Version 1.2.3</div>",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_claim_ledger.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 001",
+      "main": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/contextual_prediction_monograph.md",
+      "sha256": "61529a76327af844cd516a0ef3975ce30ab97d86b90df649a33cda0e69e0ed66",
+      "edition": "<div align=\"center\">Version 1.8.3</div>",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/contextual_prediction_math_spine.json",
+        "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 002",
+      "main": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+      "sha256": "01aa2c1d27ee1d9667e91b75a8ecc44ee886e5b4f1ed59705974801b72d44a42",
+      "edition": "<div align=\"center\">Version 0.1.0</div>",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_claim_ledger.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 003",
+      "main": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.md",
+      "sha256": "63266b6c5b0462bf0936f00c41199fb84acdb42d29d15d785dd47da26d53e63a",
+      "edition": "**Version:** 0.13.0, research draft for author review",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/claim_ledger.json"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 004",
+      "main": "atlas/archive/100_cognitive_warfare/050_institutional_knowledge_and_witnessed_difference/README.md",
+      "sha256": "7fc436cbeb0c6a90c813e4131785221ba5d0ba02765dcda395725eaf899382c0",
+      "edition": "**Research paper — draft 0.1, consolidating the dated notes of 2026-10-31.**",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/050_institutional_knowledge_and_witnessed_difference/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 005",
+      "main": "atlas/archive/100_cognitive_warfare/060_cognitive_warfare_and_optimization/README.md",
+      "sha256": "62e317ad69210f9c1b002df9263fe1495e91fde01bb4c7ee62d8a5eabcecc536",
+      "edition": "**Research paper — draft 0.1, 2026-11-02.** Jeremy H. Carroll.",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/060_cognitive_warfare_and_optimization/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 006",
+      "main": "atlas/archive/100_cognitive_warfare/070_uncertainty_abstraction_and_observer_limits/README.md",
+      "sha256": "795d02c34c481e1add7b018f4ca7ab3ed0c806aea3b6e4a22e2abe7563a7b8c4",
+      "edition": "**Research note — draft, 2026-11-06.** Jeremy H. Carroll.",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/070_uncertainty_abstraction_and_observer_limits/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 007",
+      "main": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/README.md",
+      "sha256": "8c2d2dcc63f252679f76ef065f518a0698c3982fdf3ed4da3f62814d00b1b2e3",
+      "edition": "**Research paper — draft 0.3, 2026-11-09.** Jeremy H. Carroll, with the referee pass run as an adversarial investigation.",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 008",
+      "main": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/README.md",
+      "sha256": "9a3294e4748cc6149ecc73a6cbc25f2b10b7b2d31b4a6dcaaaa9c7c828f53293",
+      "edition": "**Research paper — recreated from the Zenodo deposit, version 0.1.0 (May 2026), with a 0.2.0 development section dated 2026-11-08 and revised 2026-11-09 after review.** Jeremy H. Carroll.",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 009",
+      "main": "atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/README.md",
+      "sha256": "288dbc6c9bd669fe888f2b7052fa65b8f8ccf7e3a8c04fcc4427ecf9260361ce",
+      "edition": "- **Status:** Active implementation paper (draft 0.1, 2026-11-15)",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 010",
+      "main": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md",
+      "sha256": "4ff2ee4b8c1ff170da107b91ab1f4037d4752ea5a33f26251a2773cedcba40e6",
+      "edition": "- **Status:** Active companion paper (draft 0.1, 2026-11-15)",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 011",
+      "main": "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/README.md",
+      "sha256": "4fca095ef992785b46790d9f9f8c5d33f7ad9622e59a255a22ddd49f9c0f88c8",
+      "edition": "- **Status:** Active companion paper (draft 0.1, 2026-11-15)",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 012",
+      "main": "atlas/archive/100_cognitive_warfare/130_witnessed_constraint_guided_repair/readme.md",
+      "sha256": "d61015fe20a65367b2625c729676e54074906abd0b51e78b0c1396f8028a1a4a",
+      "edition": "Draft 0.1 · 2026-11-15 · Research synthesis and Omega Engine experiment design",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/130_witnessed_constraint_guided_repair/readme.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 013",
+      "main": "atlas/archive/100_cognitive_warfare/140_same_assertion_benchmark/README.md",
+      "sha256": "ccd7f18538be57dd57d7ad57a00308f43282e68d7a3c73ede999bfddada6ea4d",
+      "edition": "- **Status:** Active implementation paper (draft 0.1, 2026-11-15)",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/140_same_assertion_benchmark/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "CW 014",
+      "main": "atlas/archive/100_cognitive_warfare/150_evaluation_authority_separation/README.md",
+      "sha256": "df9005ff95d6b6124b00d49e43e88ad0c834738ad6a4cf5172a81986352b30f6",
+      "edition": "- **Status:** Active implementation paper (draft 0.1, 2026-11-15)",
+      "ledger": [
+        "atlas/archive/100_cognitive_warfare/150_evaluation_authority_separation/README.md"
+      ],
+      "notes": "Current package path. Pre-integration and source-input copies are historical. Selected communication passages have individual ledger entries."
+    },
+    {
+      "paper": "Institutional Darkening",
+      "main": "experiments/institutional_dark_age/paper.md",
+      "sha256": "8523a46c597247a02b833c6fb1b6aa81db353ef239d3c3afc0f8dcd27447aef0",
+      "edition": "source edition at pinned revision",
+      "ledger": [
+        "experiments/institutional_dark_age/paper_claim_ledger.md"
+      ]
+    },
+    {
+      "paper": "Institutional Darkening",
+      "main": "experiments/institutional_dark_age/paper_change_log.md",
+      "sha256": "16a91a0393a84a2d9b6aa14c83ca5826dbbfb8d78efbb5cf861120e64ec26c76",
+      "edition": "source edition at pinned revision",
+      "ledger": [
+        "experiments/institutional_dark_age/paper_claim_ledger.md"
+      ]
+    },
+    {
+      "paper": "Institutional Darkening",
+      "main": "experiments/institutional_dark_age/paper_claim_ledger.md",
+      "sha256": "de782602b4391ce1dbc465670ac8f120262b47c9fff9c7f3014c6f6bc11a3d29",
+      "edition": "source edition at pinned revision",
+      "ledger": [
+        "experiments/institutional_dark_age/paper_claim_ledger.md"
+      ]
+    }
+  ],
+  "lggr_edition_index": "audit/lggr/sources.json",
+  "lggr_ledger_index": "audit/lggr/source_rows.json",
+  "selected_declarations": [
+    {
+      "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E4_local_dashboard_does_not_carry_global_or_delta",
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "line": 185,
+      "last_line": 194,
+      "source_sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "declaration_sha256_lf": "5c9bbcdd93a397491757e90a356085a65d710852c9afdca93a960c9ca7189c40",
+      "imports": [
+        "core"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem E4_local_dashboard_does_not_carry_global_or_delta :\n    localDashboardPrimitiveDifference.ZeroRel allGreenTriple lggrTriple ∧\n    (¬ OmegaCore.PrimitiveDifference.InvariantCongruent\n        localDashboardPrimitiveDifference isGlobalGreenTriple) ∧\n    (¬ OmegaCore.PrimitiveDifference.InvariantCongruent\n        localDashboardPrimitiveDifference tripleEvaluatorDefect) :=\n  ⟨local_dashboard_zero_identifies_all_green_and_lggr,\n   global_classifier_not_invariant_on_local_dashboard_zero,\n   evaluator_defect_not_invariant_on_local_dashboard_zero⟩",
+      "namespace_evidence": [
+        "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels"
+      ]
+    },
+    {
+      "name": "PaperAE004.defect_packet_plus_global_determines_local",
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "line": 88,
+      "last_line": 98,
+      "source_sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
+      "declaration_sha256_lf": "e729a2a52b3eb88cbb196a08a6e4b9a06abe3688a4ea32a117c67388a5371468",
+      "imports": [
+        "«17_defect_packet_non_sufficiency»"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem defect_packet_plus_global_determines_local\n    {x y : EvalTriple}\n    (hpacket : defectPacket x = defectPacket y)\n    (hglobal : isGlobalGreenTriple x = isGlobalGreenTriple y) :\n    isLocalGreenTriple x = isLocalGreenTriple y ",
+      "namespace_evidence": [
+        "PaperAE004"
+      ]
+    },
+    {
+      "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E14_defect_packet_plus_local_determines_global",
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "line": 255,
+      "last_line": 260,
+      "source_sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "declaration_sha256_lf": "de3f2547e60bbc3948e38c616101b4d57051a125c416aa6b88afff0db07457aa",
+      "imports": [
+        "core"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem E14_defect_packet_plus_local_determines_global {x y : EvalTriple}\n    (hPacket : defectPacket x = defectPacket y)\n    (hLocal : isLocalGreenTriple x = isLocalGreenTriple y) :\n    isGlobalGreenTriple x = isGlobalGreenTriple y :=\n  defect_packet_plus_local_determines_global hPacket hLocal",
+      "namespace_evidence": [
+        "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_local_determines_global",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "line": 478,
+      "last_line": 484,
+      "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "declaration_sha256_lf": "dd5eff7169987a56a4b7feb4667c0f992295c052cf42f00caf6a4474d809c231",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem delta_plus_local_determines_global {x y : EvalTriple}\n    (hd : delta x = delta y) (hl : loc x = loc y) : x.eg = y.eg ",
+      "namespace_evidence": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "line": 485,
+      "last_line": 491,
+      "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "declaration_sha256_lf": "9256752ca743dae5b20cf3ceb7990b9eacd5cf88137344b56b58363acdc79493",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem delta_plus_global_determines_local {x y : EvalTriple}\n    (hd : delta x = delta y) (hg : x.eg = y.eg) : loc x = loc y ",
+      "namespace_evidence": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ]
+    },
+    {
+      "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.E16_bool_dashboard_cannot_be_exact",
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "line": 267,
+      "last_line": 271,
+      "source_sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "declaration_sha256_lf": "1faee10102e6d7a87f68fb20867625907ea89d5fa0100e1abf9353417179904d",
+      "imports": [
+        "core"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem E16_bool_dashboard_cannot_be_exact :\n    ¬ ∃ key : EvalTriple → Bool,\n      ∀ x y : EvalTriple, key x = key y ↔ diagnosticDashboardPrimitiveDifference.ZeroRel x y :=\n  bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+      "namespace_evidence": [
+        "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.EvaluatorGluingDefect.no_bool_key_exact",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "line": 507,
+      "last_line": 515,
+      "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "declaration_sha256_lf": "77d0d2d2107010229bff7a6ab8c9920bfb95cb482ea36bffab0e233f187d0c58",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_bool_key_exact :\n    ¬ ∃ f : EvalTriple → Bool, ∀ x y, (f x = f y ↔ diagClass x = diagClass y) ",
+      "namespace_evidence": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.EvaluatorGluingDefect.no_three_valued_key_exact",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "line": 527,
+      "last_line": 538,
+      "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "declaration_sha256_lf": "26d86ad1229381e82f35c41d14e6a27aa10d5d7c3d28a07c583458fa14143a29",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_three_valued_key_exact :\n    ¬ ∃ f : EvalTriple → Fin 3, ∀ x y, (f x = f y ↔ diagClass x = diagClass y) ",
+      "namespace_evidence": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.EvaluatorGluingDefect.key4_exact",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "line": 547,
+      "last_line": 552,
+      "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "declaration_sha256_lf": "ce0437eb8b60ab477b3f7404a598de6c65477c0cefcee6f6ab6055f64733a769",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem key4_exact (x y : EvalTriple) :\n    key4 x = key4 y ↔ diagClass x = diagClass y ",
+      "namespace_evidence": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ]
+    },
+    {
+      "name": "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.I1_verdict_ceiling",
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "line": 346,
+      "last_line": 350,
+      "source_sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "declaration_sha256_lf": "f226c945ece2c7be5486ef77182eb3e015650efef5ef735e9e99b8203e535b96",
+      "imports": [
+        "core"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem I1_verdict_ceiling {Ω P : Type} (π : Ω → P) (e : P → Bool) (T : Ω → Bool)\n    {γ γ' : Ω} (hpi : π γ = π γ') (hT : T γ ≠ T γ') :\n    ∃ ω : Ω, inducedEvaluator π e ω ≠ T ω :=\n  verdict_ceiling π e T hpi hT",
+      "namespace_evidence": [
+        "n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.verdict_ceiling_comp",
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "line": 202,
+      "last_line": 206,
+      "source_sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
+      "declaration_sha256_lf": "e7db1c61c5d2d4ef54a44f5fa2af9f8e8b367c50b3d4db1f642cbdb8f8f64a53",
+      "imports": [
+        "WitnessedDifference.ComponentReports"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem verdict_ceiling_comp [DecidableEq B] (p : X → A) (q : X → B) (E : A → B)\n    (x y : X) (hxy : p x = p y) (hne : q x ≠ q y) :\n    E (p x) ≠ q x ∨ E (p y) ≠ q y :=\n  verdict_ceiling p q (fun z => E (p z)) (fun _ _ h => congrArg E h) x y hxy hne",
+      "namespace_evidence": [
+        "WitnessedDifference.FiberMinimaxAcceptor"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision",
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "line": 215,
+      "last_line": 221,
+      "source_sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
+      "declaration_sha256_lf": "22e97b36d725eee2ac90512fe34c56a3df5830d0e42ff2bf5ab5f91e79fc9639",
+      "imports": [
+        "WitnessedDifference.ComponentReports"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_exact_evaluator_of_collision (p : X → A) (q ev : X → B)\n    (hev : ReportOnly p ev) (hcol : Collision p q) : ¬ ∀ x, ev x = q x ",
+      "namespace_evidence": [
+        "WitnessedDifference.FiberMinimaxAcceptor"
+      ]
+    },
+    {
+      "name": "PaperAE005.weak_boundary_sufficiency_does_not_force_factorization",
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean",
+      "line": 28,
+      "last_line": 37,
+      "source_sha256": "aa2e308719c668fd9a6dc75e042ac4e3f53ed36826479197655dce597e1e09ef",
+      "declaration_sha256_lf": "203b4a829ac4ff114de6600d41b63378a0a55143b542d561fdb4f10bb229ccd8",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem weak_boundary_sufficiency_does_not_force_factorization :\n    ∃ b : BooleanBoundary,\n      weakBoundarySufficiency b ∧\n      b.gAuth = true ∧\n      b.gTime = true ∧\n      ¬ evaluatorFactorization b ",
+      "namespace_evidence": [
+        "PaperAE005"
+      ]
+    },
+    {
+      "name": "PaperAE005.boundary_carrier_mixing_blocks_quotient_factorization",
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean",
+      "line": 82,
+      "last_line": 99,
+      "source_sha256": "d4835f736995ec5a1abbda52d660e7fb870cf49dfb788b5923ab171eecaeb356",
+      "declaration_sha256_lf": "2660afd1ea4339fe5b5d4488dcb9aa05e1ff3dd710eec81da6f37834d878cb05",
+      "imports": [
+        "primitive_difference",
+        "«03_non_additivity»"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem boundary_carrier_mixing_blocks_quotient_factorization\n    {α : Type u} {β : Type v} {P : Type w} {Q : Type z}\n    (π1 : α → P) (π2 : β → Q)\n    (Eg : ComposedTrace α β → Bool) {c c' : ComposedTrace α β}\n    (hclass : jointCarrier π1 π2 c = jointCarrier π1 π2 c')\n    (hmix : Eg c ≠ Eg c') :\n    ¬ (∃ F : (jointCarrierPD π1 π2).ResidualQuotient → Bool,\n        ∀ x : ComposedTrace α β,\n          F ((jointCarrierPD π1 π2).classOf x) = Eg x) ",
+      "namespace_evidence": [
+        "PaperAE005"
+      ]
+    },
+    {
+      "name": "PaperAE005.boundary_carrier_mixing_forces_lggr",
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean",
+      "line": 51,
+      "last_line": 81,
+      "source_sha256": "d4835f736995ec5a1abbda52d660e7fb870cf49dfb788b5923ab171eecaeb356",
+      "declaration_sha256_lf": "ba0b09c7892db1393bbae9fb6252bf8dd4b02b9b6f3c3f807168ac83db3d6eaa",
+      "imports": [
+        "primitive_difference",
+        "«03_non_additivity»"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem boundary_carrier_mixing_forces_lggr\n    {α : Type u} {β : Type v} {P : Type w} {Q : Type z}\n    (π1 : α → P) (π2 : β → Q) (e1 : P → Bool) (e2 : Q → Bool)\n    (Eg : ComposedTrace α β → Bool) {c c' : ComposedTrace α β}\n    (hclass : jointCarrier π1 π2 c = jointCarrier π1 π2 c')\n    (hgreen : LocallyGreen π1 π2 e1 e2 c)\n    (hmix : Eg c ≠ Eg c') :\n    ∃ d : ComposedTrace α β,\n      (d = c ∨ d = c') ∧\n      jointCarrier π1 π2 d = jointCarrier π1 π2 c ∧\n      orgDeltaComposed π1 π2 e1 e2 Eg d = -1 ",
+      "namespace_evidence": [
+        "PaperAE005"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "line": 622,
+      "last_line": 630,
+      "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "declaration_sha256_lf": "40c4ff4ffe6630f689e626ec2dd48950589f12daedd7c2c4f39099b56c2ef716",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem locally_green_class_transport {Ω₁ : Type u} {Ω₂ : Type v} {P₁ : Type w} {P₂ : Type z}\n    (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n    {c c' : Composed Ω₁ Ω₂}\n    (hclass : jointCarrier π₁ π₂ c = jointCarrier π₁ π₂ c')\n    (hgreen : LocallyGreen π₁ π₂ e₁ e₂ c) : LocallyGreen π₁ π₂ e₁ e₂ c' ",
+      "namespace_evidence": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect",
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "line": 641,
+      "last_line": 658,
+      "source_sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "declaration_sha256_lf": "77cac8f1f1b1fc661285fbe1977cbc4ebc37e601fdd07fdd7c3a82a0e0f19fd0",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem green_mixed_forces_negative_defect {Ω₁ : Type u} {Ω₂ : Type v} {P₁ : Type w} {P₂ : Type z}\n    (π₁ : Ω₁ → P₁) (π₂ : Ω₂ → P₂) (e₁ : P₁ → Bool) (e₂ : P₂ → Bool)\n    (Eg : Composed Ω₁ Ω₂ → Bool) {c c' : Composed Ω₁ Ω₂}\n    (hclass : jointCarrier π₁ π₂ c = jointCarrier π₁ π₂ c')\n    (hgreen : LocallyGreen π₁ π₂ e₁ e₂ c) (hmix : Eg c ≠ Eg c') :\n    ∃ d : Composed Ω₁ Ω₂, (d = c ∨ d = c') ∧\n      jointCarrier π₁ π₂ d = jointCarrier π₁ π₂ c ∧\n      deltaC π₁ π₂ e₁ e₂ Eg d = -1 ",
+      "namespace_evidence": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ]
+    },
+    {
+      "name": "PaperAE005.governancePrerequisitesSatisfied",
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/01_certified_closure.lean",
+      "line": 44,
+      "last_line": 45,
+      "source_sha256": "8e1734dc981aa612915380f975c26b6033f225075b701a04f13727fb95f6e1f4",
+      "declaration_sha256_lf": "29e1705c926152161fd98c8143f1734ad72d84e1733984f7756a0cb611d37326",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "abbrev governancePrerequisitesSatisfied := certifiedClosurePossible",
+      "namespace_evidence": [
+        "PaperAE005"
+      ]
+    },
+    {
+      "name": "PaperAE005.governance_prerequisites_require_auth",
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/01_certified_closure.lean",
+      "line": 46,
+      "last_line": 49,
+      "source_sha256": "8e1734dc981aa612915380f975c26b6033f225075b701a04f13727fb95f6e1f4",
+      "declaration_sha256_lf": "f9922d57cb7175770fb14b82b3febae55a4907a11dbfcdd98b8341e4205b1b60",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem governance_prerequisites_require_auth (c : BoundaryClosureConditions)\n    (h : governancePrerequisitesSatisfied c = true) : c.gAuth = true :=\n  certified_closure_requires_auth c h",
+      "namespace_evidence": [
+        "PaperAE005"
+      ]
+    },
+    {
+      "name": "LGGR3.quotient_evaluator_constant",
+      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lean4/Core.lean",
+      "line": 188,
+      "last_line": 202,
+      "source_sha256": "d6029a1e8406a085a4b5c0214b53ce1252888c9de853137f4140e11a747c60a1",
+      "declaration_sha256_lf": "28af83d01618ffc9c5c20f6c1a911d57e30f37d99ac291b19b7085d650bcbaaf",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem quotient_evaluator_constant\n    {X : Type u} (s : Setoid X)\n    (evaluate : X → Bool)\n    (descended : Quotient s → Bool)\n    (hdesc : ∀ z, descended (Quotient.mk s z) = evaluate z)\n    (x y : X)\n    (hxy : s.r x y) :\n    evaluate x = evaluate y ",
+      "namespace_evidence": [
+        "LGGR3"
+      ]
+    },
+    {
+      "name": "LGGR3.six_roles",
+      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lean4/Core.lean",
+      "line": 133,
+      "last_line": 135,
+      "source_sha256": "d6029a1e8406a085a4b5c0214b53ce1252888c9de853137f4140e11a747c60a1",
+      "declaration_sha256_lf": "afdea0e465570f1d4e1899cc9ff87d84b9b70bba4a31d4f8bc2d3fc272604b08",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem six_roles : roles.length = 6 ",
+      "namespace_evidence": [
+        "LGGR3"
+      ]
+    },
+    {
+      "name": "LggrIV.finite_notFinDesc_iff_collisions",
+      "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean",
+      "line": 158,
+      "last_line": 169,
+      "source_sha256": "64e83ba478cfcb283e9c5195da26af4b346a95f562f7a2f5bce5355a8d406f7e",
+      "declaration_sha256_lf": "2cf489cb5b7736011a4a9a4d1cd8dd2585dd53688a03b342a24f84a4ab1f8811",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem finite_notFinDesc_iff_collisions {X Y : Type} [DecidableEq Y]\n    (proj : Nat → X → Nat) (D : X → Y) (xs : List X) (y0 : Y)\n    (complete : ∀ x : X, x ∈ xs) :\n    (¬ FinDesc proj D) ↔\n      ∀ i : Nat, ∃ x y : X, x ∈ xs ∧ y ∈ xs ∧ proj i x = proj i y ∧ D x ≠ D y ",
+      "namespace_evidence": [
+        "LggrIV"
+      ]
+    },
+    {
+      "name": "LggrIV.finite_chain_limit_nonempty",
+      "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean",
+      "line": 319,
+      "last_line": 326,
+      "source_sha256": "64e83ba478cfcb283e9c5195da26af4b346a95f562f7a2f5bce5355a8d406f7e",
+      "declaration_sha256_lf": "d57f07fb665c744a0fb33ff947b75222756a6ef9d459f0fe431779aec0d27e9c",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem finite_chain_limit_nonempty {α : Type} (top : α) (steps : List (α → α)) :\n    consecutiveOk steps (pullThread top steps) ∧\n    (pullThread top steps).getLast? = some top ∧\n    (pullThread top steps) ≠ [] ",
+      "namespace_evidence": [
+        "LggrIV"
+      ]
+    },
+    {
+      "name": "LggrIV.reflection_descent_criterion",
+      "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean",
+      "line": 252,
+      "last_line": 255,
+      "source_sha256": "64e83ba478cfcb283e9c5195da26af4b346a95f562f7a2f5bce5355a8d406f7e",
+      "declaration_sha256_lf": "d0d244f122fc13cfa3e0adbffe8e6e02268007a5c63aa04a06b581548f369ea5",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem reflection_descent_criterion {X X_hat : Type} (eta : X → X_hat) (R_hat : X_hat → Prop) (r_hat : X_hat) :\n  ReflectionDescent eta R_hat r_hat ↔ (R_hat r_hat ∧ ∃ (x : X), eta x = r_hat) ",
+      "namespace_evidence": [
+        "LggrIV"
+      ]
+    },
+    {
+      "name": "ObserverVisibility.allGreen_iff_kernel",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "line": 116,
+      "last_line": 126,
+      "source_sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "declaration_sha256_lf": "ef0c37cefdf180888a6945ccc2a486f340935190084c63eb2866e9c3026fedfc",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem allGreen_iff_kernel (C : Carrier A F V) (Δ : ∀ e, F e) :\n    AllGreen C Δ ↔ ∀ e a, e ∈ C.watched a → C.obs a e (Δ e) = 0 ",
+      "namespace_evidence": [
+        "ObserverVisibility"
+      ]
+    },
+    {
+      "name": "PO000.ObserverVisibility.allGreen_iff_kernel",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
+      "line": 101,
+      "last_line": 111,
+      "source_sha256": "aa34acc95bf399ac085ee4fcc379f6490e691e4bcb557d4ebe24200b6230f295",
+      "declaration_sha256_lf": "ef0c37cefdf180888a6945ccc2a486f340935190084c63eb2866e9c3026fedfc",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem allGreen_iff_kernel (C : Carrier A F V) (Δ : ∀ e, F e) :\n    AllGreen C Δ ↔ ∀ e a, e ∈ C.watched a → C.obs a e (Δ e) = 0 ",
+      "namespace_evidence": [
+        "PO000.ObserverVisibility"
+      ]
+    },
+    {
+      "name": "ObserverVisibility.master_soundness_iff",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "line": 162,
+      "last_line": 176,
+      "source_sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "declaration_sha256_lf": "56a36f114ac879dfffda2c43b65459b7979135febededa3c18a22866f2f42fdb",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem master_soundness_iff (C : Carrier A F V) (S : Set (∀ e, F e))\n    (hnorm_zero : ∀ Δ ∈ S, rawNorm Δ = 0 ↔ Δ = 0) :\n    (∀ Δ ∈ S, AllGreen C Δ → rawNorm Δ = 0) ↔ (∀ Δ ∈ S, Δ ∈ jointKernel C → Δ = 0) ",
+      "namespace_evidence": [
+        "ObserverVisibility"
+      ]
+    },
+    {
+      "name": "ObserverVisibility.ThreePatch.no_recovery_modulus",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "line": 296,
+      "last_line": 306,
+      "source_sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "declaration_sha256_lf": "f4b4ecc271a1ad58826963d3f170f0c9cd1267766d531d0d6220a9ea9ee8ce46",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_recovery_modulus (f : ℝ → ℝ) :\n    ∃ lam : ℝ, AllGreen carrier (scaledDefect lam) ∧\n      (∀ a, tally carrier a (scaledDefect lam) = 0) ∧\n      f 0 < rawNorm (scaledDefect lam) ",
+      "namespace_evidence": [
+        "ObserverVisibility",
+        "ObserverVisibility.ThreePatch"
+      ]
+    },
+    {
+      "name": "ObserverVisibility.ThreePatch.vector_no_recovery_modulus",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "line": 314,
+      "last_line": 325,
+      "source_sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "declaration_sha256_lf": "711ff3ea6dc021cf4725446579d8c2bdfa7dd06a59cf433f3f8a7a91c9929bab",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem vector_no_recovery_modulus (f : (Fin 3 → ℝ) → ℝ) :\n    ∃ lam : ℝ, AllGreen carrier (scaledDefect lam) ∧\n      f (scoreVector (scaledDefect lam)) < rawNorm (scaledDefect lam) ",
+      "namespace_evidence": [
+        "ObserverVisibility",
+        "ObserverVisibility.ThreePatch"
+      ]
+    },
+    {
+      "name": "PO000.ObserverVisibility.ThreePatch.no_recovery_modulus",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
+      "line": 256,
+      "last_line": 265,
+      "source_sha256": "aa34acc95bf399ac085ee4fcc379f6490e691e4bcb557d4ebe24200b6230f295",
+      "declaration_sha256_lf": "f4b4ecc271a1ad58826963d3f170f0c9cd1267766d531d0d6220a9ea9ee8ce46",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_recovery_modulus (f : ℝ → ℝ) :\n    ∃ lam : ℝ, AllGreen carrier (scaledDefect lam) ∧\n      (∀ a, tally carrier a (scaledDefect lam) = 0) ∧\n      f 0 < rawNorm (scaledDefect lam) ",
+      "namespace_evidence": [
+        "PO000.ObserverVisibility",
+        "PO000.ObserverVisibility.ThreePatch"
+      ]
+    },
+    {
+      "name": "ObserverVisibility.Coupled.allGreen_forces_zero",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "line": 399,
+      "last_line": 418,
+      "source_sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "declaration_sha256_lf": "bd4a34ddf77e8de0ea90185dc7f72cba07c126049c32adeedefa31113442eb5b",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem allGreen_forces_zero (sx : Fib2)\n    (hgreen : AllGreen carrier (coupledDefect sx)) :\n    rawNorm (coupledDefect sx) = 0 ",
+      "namespace_evidence": [
+        "ObserverVisibility",
+        "ObserverVisibility.ThreePatch",
+        "ObserverVisibility.Coupled"
+      ]
+    },
+    {
+      "name": "ObserverVisibility.Coupled.full_coverage",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "line": 376,
+      "last_line": 378,
+      "source_sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "declaration_sha256_lf": "8bf9617442b6531b10a938480186b03d5f1db7cd01f94b1c49a41a2d3826e2d1",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem full_coverage : ∀ e : Fin 2, ∃ a, e ∈ carrier.watched a :=\n  fun e => ⟨e, Finset.mem_singleton_self e⟩",
+      "namespace_evidence": [
+        "ObserverVisibility",
+        "ObserverVisibility.ThreePatch",
+        "ObserverVisibility.Coupled"
+      ]
+    },
+    {
+      "name": "ObserverVisibility.Coupled.joint_kernel_nontrivial",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "line": 381,
+      "last_line": 393,
+      "source_sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "declaration_sha256_lf": "a3e93cf12017ca00b0a614c633d1e5848867d57d987c7abf31d22c96f71b12b8",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem joint_kernel_nontrivial (e : Fin 2) :\n    ∃ v : Fib2, v ≠ 0 ∧ ∀ a, e ∈ carrier.watched a → carrier.obs a e v = 0 ",
+      "namespace_evidence": [
+        "ObserverVisibility",
+        "ObserverVisibility.ThreePatch",
+        "ObserverVisibility.Coupled"
+      ]
+    },
+    {
+      "name": "PO000.ObserverVisibility.Coupled.allGreen_forces_zero",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
+      "line": 339,
+      "last_line": 358,
+      "source_sha256": "aa34acc95bf399ac085ee4fcc379f6490e691e4bcb557d4ebe24200b6230f295",
+      "declaration_sha256_lf": "bd4a34ddf77e8de0ea90185dc7f72cba07c126049c32adeedefa31113442eb5b",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem allGreen_forces_zero (sx : Fib2)\n    (hgreen : AllGreen carrier (coupledDefect sx)) :\n    rawNorm (coupledDefect sx) = 0 ",
+      "namespace_evidence": [
+        "PO000.ObserverVisibility",
+        "PO000.ObserverVisibility.ThreePatch",
+        "PO000.ObserverVisibility.Coupled"
+      ]
+    },
+    {
+      "name": "PO000.ObserverVisibility.Coupled.full_coverage",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
+      "line": 316,
+      "last_line": 318,
+      "source_sha256": "aa34acc95bf399ac085ee4fcc379f6490e691e4bcb557d4ebe24200b6230f295",
+      "declaration_sha256_lf": "8bf9617442b6531b10a938480186b03d5f1db7cd01f94b1c49a41a2d3826e2d1",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem full_coverage : ∀ e : Fin 2, ∃ a, e ∈ carrier.watched a :=\n  fun e => ⟨e, Finset.mem_singleton_self e⟩",
+      "namespace_evidence": [
+        "PO000.ObserverVisibility",
+        "PO000.ObserverVisibility.ThreePatch",
+        "PO000.ObserverVisibility.Coupled"
+      ]
+    },
+    {
+      "name": "PO000.ObserverVisibility.Coupled.joint_kernel_nontrivial",
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
+      "line": 321,
+      "last_line": 333,
+      "source_sha256": "aa34acc95bf399ac085ee4fcc379f6490e691e4bcb557d4ebe24200b6230f295",
+      "declaration_sha256_lf": "a3e93cf12017ca00b0a614c633d1e5848867d57d987c7abf31d22c96f71b12b8",
+      "imports": [
+        "Mathlib"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem joint_kernel_nontrivial (e : Fin 2) :\n    ∃ v : Fib2, v ≠ 0 ∧ ∀ a, e ∈ carrier.watched a → carrier.obs a e v = 0 ",
+      "namespace_evidence": [
+        "PO000.ObserverVisibility",
+        "PO000.ObserverVisibility.ThreePatch",
+        "PO000.ObserverVisibility.Coupled"
+      ]
+    },
+    {
+      "name": "LGGRVI.postprocessing_invariance",
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+      "line": 9,
+      "last_line": 17,
+      "source_sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+      "declaration_sha256_lf": "8247113e1a998f4fa9a5f0f7ab634427bea230b662237481120c81f935aa8ea9",
+      "imports": [
+        "Init.Data.Rat.Lemmas",
+        "Init.Grind.Ordered.Ring"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem postprocessing_invariance\n    {State Observation Verdict : Type}\n    (observe : State → Observation)\n    (postprocess : Observation → Verdict)\n    {left right : State}\n    (h : observe left = observe right) :\n    postprocess (observe left) = postprocess (observe right) ",
+      "namespace_evidence": [
+        "LGGRVI"
+      ]
+    },
+    {
+      "name": "LGGRVI.gram_detectable_iff",
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+      "line": 297,
+      "last_line": 304,
+      "source_sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+      "declaration_sha256_lf": "8205a492adfdd3b37131d487b8d504f9f9255c191d0dd41fb857f9459c8ad686",
+      "imports": [
+        "Init.Data.Rat.Lemmas",
+        "Init.Grind.Ordered.Ring"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem gram_detectable_iff {r c : Nat} (matrix : Mat r c) (x : Vec c) :\n    applyGram matrix x ≠ (fun _ => (0 : Rat)) ↔ mulVec matrix x ≠ (fun _ => (0 : Rat)) ",
+      "namespace_evidence": [
+        "LGGRVI"
+      ]
+    },
+    {
+      "name": "LGGRVI.gram_kernel_iff",
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+      "line": 278,
+      "last_line": 296,
+      "source_sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+      "declaration_sha256_lf": "ddd6d1cf15936eeb339fd9b0f087f7a71ab18001d3ff7e329c5848a9e200a9af",
+      "imports": [
+        "Init.Data.Rat.Lemmas",
+        "Init.Grind.Ordered.Ring"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem gram_kernel_iff {r c : Nat} (matrix : Mat r c) (x : Vec c) :\n    applyGram matrix x = (fun _ => (0 : Rat)) ↔ mulVec matrix x = (fun _ => (0 : Rat)) ",
+      "namespace_evidence": [
+        "LGGRVI"
+      ]
+    },
+    {
+      "name": "LGGRVI.sign_cube_recovers",
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+      "line": 659,
+      "last_line": 675,
+      "source_sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+      "declaration_sha256_lf": "9393733ce9357c3146e405958b52255fe2c598874fafee1b13b0a23626c068af",
+      "imports": [
+        "Init.Data.Rat.Lemmas",
+        "Init.Grind.Ordered.Ring"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem sign_cube_recovers\n    {r c : Nat} (matrix : Mat r c) (x : Vec c) {step : Rat} (hstep : step ≠ 0) (i : Fin c) :\n    signSum (fun sign =>\n      ((energy matrix (addVec x (smulVec step sign)) -\n          energy matrix (subVec x (smulVec step sign))) / (2 * step)) * sign i) /\n      twoPow c =\n    applyGram matrix x i ",
+      "namespace_evidence": [
+        "LGGRVI"
+      ]
+    },
+    {
+      "name": "LggrVII.collision_blocks_factorization",
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean",
+      "line": 35,
+      "last_line": 44,
+      "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "declaration_sha256_lf": "b7c23576a0211c7a59bbe01186ffb3e79b90db51e97734cd9515231b52cba77b",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem collision_blocks_factorization {X A B : Type} (p : X → A) (q : X → B)\n    (x y : X) (hcol : IsCollision p q x y) :\n    ¬ FactorsThrough p q ",
+      "namespace_evidence": [
+        "LggrVII"
+      ]
+    },
+    {
+      "name": "LggrVII.verdict_ceiling_on_collision",
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean",
+      "line": 56,
+      "last_line": 67,
+      "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "declaration_sha256_lf": "813af78a13da34a4c6fa182c6623e23860d207e78a647539a395329ab3550064",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem verdict_ceiling_on_collision {X A B : Type} [DecidableEq B]\n    (p : X → A) (q : X → B) (E : A → B) (x y : X)\n    (hcol : IsCollision p q x y) :\n    E (p x) ≠ q x ∨ E (p y) ≠ q y ",
+      "namespace_evidence": [
+        "LggrVII"
+      ]
+    },
+    {
+      "name": "LggrVII.unsigned_report_collision_good_vs_bad",
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean",
+      "line": 143,
+      "last_line": 147,
+      "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "declaration_sha256_lf": "c9d22572a9ad44bdab7b95b5e807f935c5047ece80c81456f032930d1d8619b3",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem unsigned_report_collision_good_vs_bad :\n    IsCollision unsignedTwoStepReport endpointQueryBool (0, 1, 0) (0, 1, 2) ",
+      "namespace_evidence": [
+        "LggrVII"
+      ]
+    },
+    {
+      "name": "LggrVII.observer_fiber_two_point_minimax",
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean",
+      "line": 228,
+      "last_line": 239,
+      "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "declaration_sha256_lf": "89a394793a6c03c58a28a25bff5c5db6ece016c95ed5a0062f842a1354cd169e",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem observer_fiber_two_point_minimax (a b z m : Int) (hab : a ≤ b) (hmid : a + b = 2 * m) :\n    absInt (a - z) + absInt (b - z) ≥ b - a ∧\n    (2 * absInt (a - z) ≥ b - a ∨ 2 * absInt (b - z) ≥ b - a) ∧\n    2 * absInt (a - m) = b - a ∧\n    2 * absInt (b - m) = b - a ",
+      "namespace_evidence": [
+        "LggrVII"
+      ]
+    },
+    {
+      "name": "LggrVII.contextual_fraction_packing_mass_identity",
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean",
+      "line": 245,
+      "last_line": 251,
+      "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "declaration_sha256_lf": "915b323d78077048dd2c6241aa24fc8d8028b33891d2941a7909c9d0f0afb18b",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem contextual_fraction_packing_mass_identity (S m N U R Gamma : Int)\n    (hU : U = S + N) (hR : R = m * N) (hpack : Gamma ≥ U - R) :\n    U - R = S - (m * N - N) ∧ S - Gamma ≤ m * N - N ",
+      "namespace_evidence": [
+        "LggrVII"
+      ]
+    },
+    {
+      "name": "LggrVII.ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal",
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean",
+      "line": 263,
+      "last_line": 280,
+      "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "declaration_sha256_lf": "c72bbd82cde8ac00f88d0d81a4ba5130d5f25b59881a57a545b557be4742ecd6",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem ghz_rnd2_cf_gt_two_neg_mass_and_order_reversal :\n    let scale : Int := 768\n    let pack_pstar : Int := 540\n    let cf_pstar : Int := scale - pack_pstar     -- 228 / 768 = 19 / 64\n    let n_pstar : Int := 75                      -- 75 / 768 = 25 / 256\n    let cf_q58 : Int := 192                      -- 192 / 768 = 1 / 4\n    let n_q58 : Int := 96                        -- 96 / 768 = 1 / 8\n    cf_pstar = 228 ∧\n    cf_pstar * 64 = 19 * scale ∧\n    n_pstar * 256 = 25 * scale ∧\n    cf_pstar - 2 * n_pstar = 78 ∧\n    78 * 128 = 13 * scale ∧\n    cf_pstar > 2 * n_pstar ∧\n    cf_pstar ≤ (8 - 1) * n_pstar ∧\n    cf_q58 < cf_pstar ∧\n    n_q58 > n_pstar ",
+      "namespace_evidence": [
+        "LggrVII"
+      ]
+    },
+    {
+      "name": "LggrVIII.collision_monotonicity",
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean",
+      "line": 39,
+      "last_line": 44,
+      "source_sha256": "090edff770a9d8ec8da8654b7bbcaf43955e7765c8889084ce0c72a7a8429260",
+      "declaration_sha256_lf": "c9df3a56816eed6f90e99e1d9587024d217c46862b5d3b519b2941b233b4c924",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem collision_monotonicity {X A B : Type} (p : X → A) (q : X → B)\n    (T T' : List X) (hcol : HasCollision p q T) (hsub : ∀ z, z ∈ T → z ∈ T') :\n    HasCollision p q T' ",
+      "namespace_evidence": [
+        "LggrVIII"
+      ]
+    },
+    {
+      "name": "LggrVIII.prefix_violation_monotonicity",
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean",
+      "line": 184,
+      "last_line": 198,
+      "source_sha256": "090edff770a9d8ec8da8654b7bbcaf43955e7765c8889084ce0c72a7a8429260",
+      "declaration_sha256_lf": "99ba07e0e777b6f6cc72c6245d9c6c2cee973dd0ca68375f2a532bd1679305a0",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem prefix_violation_monotonicity (B : Int) (H H' : List Int)\n    (hviol : ¬ PrefixBounded B H) :\n    ¬ PrefixBounded B (H ++ H') ",
+      "namespace_evidence": [
+        "LggrVIII"
+      ]
+    },
+    {
+      "name": "LggrVIII.boundary_sufficient_gluing_certifies_lggg",
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean",
+      "line": 285,
+      "last_line": 290,
+      "source_sha256": "090edff770a9d8ec8da8654b7bbcaf43955e7765c8889084ce0c72a7a8429260",
+      "declaration_sha256_lf": "fcadf5ad14029bf719ca1fce4bba46b710164061e0dde06376e87f7de6edecc9",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem boundary_sufficient_gluing_certifies_lggg (e1 e2 eg : Bool)\n    (h_gluing : eg = (e1 && e2)) (he1 : e1 = true) (he2 : e2 = true) :\n    eg = true ∧ evalDefect2 e1 e2 eg = 0 ",
+      "namespace_evidence": [
+        "LggrVIII"
+      ]
+    },
+    {
+      "name": "InstitutionalKnowledgeTransfer.PartialSender.encoder_decodes_iff_proper",
+      "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+      "line": 34,
+      "last_line": 48,
+      "source_sha256": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+      "declaration_sha256_lf": "34f1e10fcf87b5810387dabd5e7d659192e206c5f0c3acd72e43650679f7e779",
+      "imports": [
+        "RetentionAndRefusal",
+        "WitnessedDifference.SequentialRetention"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem encoder_decodes_iff_proper [DecidableEq P] [DecidableEq M] [DecidableEq A]\n    (cases : List X) (see : X → S) (prior : X → P) (target : X → A) (enc : S → M) :\n    Decodes cases (fun x => (prior x, enc (see x))) target ↔\n      Proper cases see prior target enc ",
+      "namespace_evidence": [
+        "InstitutionalKnowledgeTransfer.PartialSender"
+      ]
+    },
+    {
+      "name": "InstitutionalKnowledgeTransfer.PartialSender.fixed_bits_iff_coloring",
+      "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+      "line": 50,
+      "last_line": 59,
+      "source_sha256": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+      "declaration_sha256_lf": "4bb43874bf32c39016f12e006f3b3177507ab5c9e89d819e2897063e3f38c59d",
+      "imports": [
+        "RetentionAndRefusal",
+        "WitnessedDifference.SequentialRetention"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem fixed_bits_iff_coloring [DecidableEq P] [DecidableEq A]\n    (cases : List X) (see : X → S) (prior : X → P) (target : X → A) (b : Nat) :\n    (∃ enc : S → Fin (2 ^ b), Decodes cases (fun x => (prior x, enc (see x))) target) ↔\n      ∃ color : S → Fin (2 ^ b), Proper cases see prior target color ",
+      "namespace_evidence": [
+        "InstitutionalKnowledgeTransfer.PartialSender"
+      ]
+    },
+    {
+      "name": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin",
+      "path": "lean4/RetentionAndRefusal.lean",
+      "line": 263,
+      "last_line": 270,
+      "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "declaration_sha256_lf": "cfcd597de7637cac8a565d867ed8ae9e02a549bcbd297fd17cacb464288a9115",
+      "imports": [
+        "TorsorAndOperations",
+        "ZeroEquivalence"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem oq06_history_report_criterion_fin {Hist V S : Type} [DecidableEq V]\n    (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S) :\n    (∃ decode : V → S, ∀ h ∈ H, decode (report h) = state h) ↔\n    (∀ h1 ∈ H, ∀ h2 ∈ H, report h1 = report h2 → state h1 = state h2) :=\n  ⟨decode_implies_fiber_const H report state,\n   fun hfib => ⟨decodeFin H report state defaultS,\n     fiber_const_implies_decodeFin_exact H report state defaultS hfib⟩⟩",
+      "namespace_evidence": [
+        "OmegaCodex.RetentionAndRefusal"
+      ]
+    },
+    {
+      "name": "OmegaCodex.PrimitiveDifference.irrefl_witness_ne",
+      "path": "lean4/PrimitiveDifference.lean",
+      "line": 19,
+      "last_line": 22,
+      "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "declaration_sha256_lf": "8fbc70ce22bdd8a7b3b823093b354519cb261890b3f8019babdbc71075b11d86",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem irrefl_witness_ne {α : Type u} {r : α → α → Prop}\n    (hi : Irrefl r) {a b : α} (h : r a b) : a ≠ b :=\n  fun he => hi b (he ▸ h)",
+      "namespace_evidence": [
+        "OmegaCodex.PrimitiveDifference"
+      ]
+    },
+    {
+      "name": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
+      "path": "lean4/PrimitiveDifference.lean",
+      "line": 24,
+      "last_line": 31,
+      "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "declaration_sha256_lf": "92369db627b140ce4bdce49fd1ef2b0e047968b890c357095d51b61f16f68cb5",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem irrefl_iff_soundness {α : Type u} (r : α → α → Prop) :\n    Irrefl r ↔ ∀ a b, r a b → a ≠ b ",
+      "namespace_evidence": [
+        "OmegaCodex.PrimitiveDifference"
+      ]
+    },
+    {
+      "name": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl",
+      "path": "lean4/PrimitiveDifference.lean",
+      "line": 45,
+      "last_line": 52,
+      "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "declaration_sha256_lf": "1924b318b8d27e5e4c49bceddbcefc9a58b545b2d51b452525ecaa134401e4ae",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem local_pair_does_not_force_irrefl :\n    ∃ r : Bool → Bool → Prop,\n      r false true ∧ false ≠ true ∧ ¬ Irrefl r ",
+      "namespace_evidence": [
+        "OmegaCodex.PrimitiveDifference"
+      ]
+    },
+    {
+      "name": "OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant",
+      "path": "lean4/Reasoning/ReportDescent.lean",
+      "line": 129,
+      "last_line": 135,
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "declaration_sha256_lf": "efe8bcf93118a9a6e51105137ffc9187d82cf41ac5923d3a62235019bc6acfba",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem descends_iff_fibre_constant (q : Fin n → K) (a : Fin n → Int) :\n    Descends q a ↔ FibreConstant q a :=\n  ⟨fibre_constant_of_descends q a, descends_of_fibre_constant q a⟩\n\ninstance (q : Fin n → K) (a : Fin n → Int) : Decidable (FibreConstant q a) ",
+      "namespace_evidence": [
+        "OmegaCodex.Reasoning.ReportDescent"
+      ]
+    },
+    {
+      "name": "OmegaCodex.Reasoning.ReportDescent.two_records_one_report",
+      "path": "lean4/Reasoning/ReportDescent.lean",
+      "line": 137,
+      "last_line": 141,
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "declaration_sha256_lf": "2299e32e6077b5462a2880e02a177d5ab6df3c5cfe3ab16cd748775715d5e41f",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem two_records_one_report :\n    ¬ Descends (fun _ : Fin 2 => (0 : Fin 1)) (fun x => (x.val : Int)) ",
+      "namespace_evidence": [
+        "OmegaCodex.Reasoning.ReportDescent"
+      ]
+    },
+    {
+      "name": "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent",
+      "path": "lean4/Reasoning/ReportDescent.lean",
+      "line": 160,
+      "last_line": 172,
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "declaration_sha256_lf": "b6a9e7274ef91eb0056ef305c93649510809cd0c9148608c7c7de7f33b14acca",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem answers_iff_joint_descent {k : Nat} (q : Fin n → K) (m : Fin n → Fin k)\n    (a : Fin n → Int) :\n    Answers q m a ↔ ∀ x y, q x = q y → m x = m y → a x = a y ",
+      "namespace_evidence": [
+        "OmegaCodex.Reasoning.ReportDescent"
+      ]
+    },
+    {
+      "name": "OmegaCodex.Reasoning.ReportDescent.memory_separates",
+      "path": "lean4/Reasoning/ReportDescent.lean",
+      "line": 174,
+      "last_line": 179,
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "declaration_sha256_lf": "1b14a3e8b68370d0e900bbdad1db4a3cc60e64dfdfa05719175f16f7cb60fdf5",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem memory_separates {k : Nat} (q : Fin n → K) (m : Fin n → Fin k)\n    (a : Fin n → Int) (h : Answers q m a) (x y : Fin n)\n    (hq : q x = q y) (ha : a x ≠ a y) : m x ≠ m y ",
+      "namespace_evidence": [
+        "OmegaCodex.Reasoning.ReportDescent"
+      ]
+    },
+    {
+      "name": "OmegaCodex.Reasoning.ReportDescent.fibre_memory_bound",
+      "path": "lean4/Reasoning/ReportDescent.lean",
+      "line": 182,
+      "last_line": 192,
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "declaration_sha256_lf": "8a07c7eefc7d7796f3cf86ab62c39b90ab61b87a02c9dfb7caaef118821f0282",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem fibre_memory_bound {k j : Nat} (q : Fin n → K) (m : Fin n → Fin k)\n    (a : Fin n → Int) (h : Answers q m a) (ρ : K) (e : Fin j → Fin n)\n    (he : ∀ i, q (e i) = ρ) (hd : ∀ i i', a (e i) = a (e i') → i = i') :\n    j ≤ k ",
+      "namespace_evidence": [
+        "OmegaCodex.Reasoning.ReportDescent"
+      ]
+    },
+    {
+      "name": "SideRecordMinimum.side_record_iff",
+      "path": "lean4/SideRecordMinimum.lean",
+      "line": 330,
+      "last_line": 337,
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "declaration_sha256_lf": "8321ad319371db0e00ee3e94fa02a7221390398eeddb053f6e7cfac5604f2029",
+      "imports": [
+        "ProfilePreorderAndGenerator",
+        "Computation.BinaryCoding",
+        "RetentionAndRefusal"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem side_record_iff (X : List α) (C : α → β) (s : α → γ) (b : Nat) :\n    (∃ side, SideRecovers X C s b side) ↔ maxMult X C s ≤ 2 ^ b ",
+      "namespace_evidence": [
+        "SideRecordMinimum"
+      ]
+    },
+    {
+      "name": "SideRecordMinimum.side_bits_iff",
+      "path": "lean4/SideRecordMinimum.lean",
+      "line": 344,
+      "last_line": 364,
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "declaration_sha256_lf": "693451cc9d3a26a13245a1a7eda2ca5bdd7b737c88bb789a492b84444e94a0b9",
+      "imports": [
+        "ProfilePreorderAndGenerator",
+        "Computation.BinaryCoding",
+        "RetentionAndRefusal"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem side_bits_iff (X : List α) (C : α → β) (s : α → γ) (b : Nat) :\n    (∃ side, SideBitsRecover X C s b side) ↔ maxMult X C s ≤ 2 ^ b ",
+      "namespace_evidence": [
+        "SideRecordMinimum"
+      ]
+    },
+    {
+      "name": "SideRecordMinimum.side_record_min",
+      "path": "lean4/SideRecordMinimum.lean",
+      "line": 418,
+      "last_line": 421,
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "declaration_sha256_lf": "1ca2934a51af42b35168a45709c63d9887b5eeb1cc4ac01fb9940419608c6b8f",
+      "imports": [
+        "ProfilePreorderAndGenerator",
+        "Computation.BinaryCoding",
+        "RetentionAndRefusal"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem side_record_min (X : List α) (C : α → β) (s : α → γ) (b : Nat) :\n    (∃ side, SideRecovers X C s b side) ↔ minSideBits X C s ≤ b :=\n  (side_record_iff X C s b).trans (clog2_le_iff _ b).symm",
+      "namespace_evidence": [
+        "SideRecordMinimum"
+      ]
+    },
+    {
+      "name": "SideRecordMinimum.code_count_le_of_decoder",
+      "path": "lean4/SideRecordMinimum.lean",
+      "line": 446,
+      "last_line": 456,
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "declaration_sha256_lf": "b101b5f792cdc878e421327b9c9ba550cda6f39e98549a0ec3c539d014f14fd3",
+      "imports": [
+        "ProfilePreorderAndGenerator",
+        "Computation.BinaryCoding",
+        "RetentionAndRefusal"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem code_count_le_of_decoder {ζ : Type} [DecidableEq ζ] (X : List α) (Q : α → γ) (e : α → ζ)\n    (dec : ζ → γ) (hdec : ∀ x ∈ X, dec (e x) = Q x) : codeCount X Q ≤ codeCount X e ",
+      "namespace_evidence": [
+        "SideRecordMinimum"
+      ]
+    },
+    {
+      "name": "SideRecordMinimum.code_count_minimum",
+      "path": "lean4/SideRecordMinimum.lean",
+      "line": 470,
+      "last_line": 476,
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "declaration_sha256_lf": "5dd628eccca6bd4450e1a4b597589db7dbc7debe15a6cb6483df28f05f8a313a",
+      "imports": [
+        "ProfilePreorderAndGenerator",
+        "Computation.BinaryCoding",
+        "RetentionAndRefusal"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem code_count_minimum (X : List α) (Q : α → γ) :\n    (∃ e : α → γ, (∃ dec : γ → γ, ∀ x ∈ X, dec (e x) = Q x) ∧ codeCount X e = codeCount X Q) ∧\n    ∀ {ζ : Type} [DecidableEq ζ] (e : α → ζ),\n      (∃ dec : ζ → γ, ∀ x ∈ X, dec (e x) = Q x) → codeCount X Q ≤ codeCount X e :=\n  ⟨⟨Q, ⟨fun v => v, fun _ _ => rfl⟩, rfl⟩,\n    fun e ⟨dec, hdec⟩ => code_count_le_of_decoder X Q e dec hdec⟩",
+      "namespace_evidence": [
+        "SideRecordMinimum"
+      ]
+    },
+    {
+      "name": "InstitutionalReasoning.recoverable_iff_fiber_constant",
+      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "line": 34,
+      "last_line": 42,
+      "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "declaration_sha256_lf": "1f97e0716550437e4322e07219ad33d20222aafb3b9d9a2f148e050d6af20c1c",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem recoverable_iff_fiber_constant {X : Type u} {Y : Type v} {Z : Type w}\n    (C : X → Y) (q : X → Z) : Recoverable C q ↔ FiberConstant C q ",
+      "namespace_evidence": [
+        "InstitutionalReasoning"
+      ]
+    },
+    {
+      "name": "InstitutionalReasoning.profile_fiber_constant_iff",
+      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "line": 43,
+      "last_line": 52,
+      "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "declaration_sha256_lf": "efe4a18ac9e4151b2629a8e35f48ddd7a4fb97c7b4f92139a83ae304a3acce4c",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem profile_fiber_constant_iff {X : Type u} {Y : Type v} {Z : Type w}\n    {I : Type t} (C : X → Y) (q : I → X → Z) :\n    FiberConstant C (fun x i => q i x) ↔ ∀ i, FiberConstant C (q i) ",
+      "namespace_evidence": [
+        "InstitutionalReasoning"
+      ]
+    },
+    {
+      "name": "InstitutionalReasoning.profile_recoverable_iff",
+      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "line": 53,
+      "last_line": 57,
+      "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "declaration_sha256_lf": "a068847cb0adc2f78ba18a71fbb47e43ed1c08e5b2a751368f2818f111c7e3cc",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem profile_recoverable_iff {X : Type u} {Y : Type v} {Z : Type w}\n    {I : Type t} (C : X → Y) (q : I → X → Z) :\n    Recoverable C (fun x i => q i x) ↔ ∀ i, FiberConstant C (q i) ",
+      "namespace_evidence": [
+        "InstitutionalReasoning"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 86,
+      "last_line": 118,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "aa6ac63b4bd10d012b4fc0c27b1c04e5cbb7676dcfbbca98fc6a5d20731aad36",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem panel_decodes_iff_covers_unresolved\n    {K Q R A P : Type} [DecidableEq Q] [DecidableEq R] [DecidableEq A] [DecidableEq P]\n    (ks : List K) (dflt : A) (p : K → R) (ans : K → A)\n    (obs : Q → K → P) (panel : List Q) :\n    (∃ dec : R × List P → A, ∀ x ∈ ks, dec (transcript p obs panel x) = ans x) ↔\n      panelCovers ks p ans obs panel ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 156,
+      "last_line": 174,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "104036b257f47c0af40080dbd2114e28a8e2e32de41e3c058659b2feb77cb135",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem pair_covered_locally_yet_jointly_banned :\n    (probeInd1 ⟨0, by decide⟩ ≠ probeInd1 ⟨1, by decide⟩) ∧\n    (probeInd2 ⟨0, by decide⟩ ≠ probeInd2 ⟨2, by decide⟩) ∧\n    (∀ use1 use2 : Bool, ¬(use1 = true ∧ use2 = true) →\n      ∃ x y : Fin 3, threeTarget x ≠ threeTarget y ∧\n        (use1 = true → probeInd1 x = probeInd1 y) ∧\n        (use2 = true → probeInd2 x = probeInd2 y)) ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 178,
+      "last_line": 186,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "92a6f09c71b891ae62986aeb526b5c7a5a67d63f3a4f22b8cc09ca17b790819d",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem pair_covered_mutation_probe2_eq_target_solvable :\n    ¬ (∀ use1 use2 : Bool, ¬(use1 = true ∧ use2 = true) →\n      ∃ x y : Fin 3, threeTarget x ≠ threeTarget y ∧\n        (use1 = true → probeInd1 x = probeInd1 y) ∧\n        (use2 = true → threeTarget x = threeTarget y)) ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 191,
+      "last_line": 197,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "d596696663f956e5e70e39a959e5ed79df6dc81e18115351aef705eb7673529c",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem adaptive_tree_factors_through_union_panel {S Q V : Type}\n    (observe : Q → S → Bool) (panelPred : Q → Prop)\n    (p : AdaptiveQueries.Plan Q V) (hp : planUsesOnly panelPred p)\n    (x y : S) (hSame : ∀ q, panelPred q → observe q x = observe q y) :\n    p.eval observe x = p.eval observe y :=\n  AdaptiveQueries.permitted_plan_equal_on_indistinguishable observe panelPred x y p hp hSame",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 214,
+      "last_line": 219,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "2a1c8af5e9aa370f5129d9d5fb02046622a507787ed3f415d09899e0a743ffa7",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem four_world_tree_cost_two :\n    fourPlan.elapsed (fun _ => 1) = 2 ∧ ∀ s : W4, fourPlan.eval obs4 s = s ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 220,
+      "last_line": 233,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "a631a947542d0b0855e0730e16c14a0cae39f4ddce2d82518b4d3ced4253d7f3",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem four_world_panel_requires_all_three :\n    ∀ panel : List Q4,\n      panelCovers [(false,false),(false,true),(true,false),(true,true)]\n        (fun _ : W4 => (0 : Nat)) id obs4 panel →\n      Q4.group ∈ panel ∧ Q4.low ∈ panel ∧ Q4.high ∈ panel ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 298,
+      "last_line": 340,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "25a2fbecddd915b8ee311a8eac80c6f1a609f882d4c5aa84c7fba5ae96df6fc6",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem four_world_union_vs_path_billing :\n    (fourPlan.elapsed (fun _ => 1) = 2) ∧\n    (∀ (U : Q4 → Prop) (p : AdaptiveQueries.Plan Q4 W4),\n      planUsesOnly U p → (∀ s : W4, p.eval obs4 s = s) →\n      U .group ∧ U .low ∧ U .high) ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff",
+      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "line": 28,
+      "last_line": 80,
+      "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "declaration_sha256_lf": "67021422dcc0839e6acd07ba23bae51faba9ce12ccf09f590a3b3423603334d7",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem benchmark_adequate_for_all_reports_iff\n    {α γ₁ γ₂ : Type} [DecidableEq α] [DecidableEq γ₁] [DecidableEq γ₂]\n    (K_bench : α → Prop) [DecidablePred K_bench] (q_bench : α → γ₁)\n    (K_ext : α → Prop) (q_ext : α → γ₂) :\n    BenchmarkAdequateFor (fun _ : α → Option α => True) K_bench q_bench K_ext q_ext ↔\n      PairSubsumed K_bench q_bench K_ext q_ext ",
+      "namespace_evidence": [
+        "CognitiveWarfare.BenchmarkWarrant"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy",
+      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "line": 90,
+      "last_line": 104,
+      "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "declaration_sha256_lf": "6ab47ad7fa01cd94a05ffae8586d6ab4a6a5cc5358f5e66a4384989d262150ee",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rsi_anchored_chain_preserves_adequacy\n    {α β γ₁ γ₂ : Type} [DecidableEq γ₂]\n    (K_anchor : α → Prop) (q_anchor : α → γ₁)\n    (K_ext : α → Prop) (q_ext : α → γ₂)\n    (hSub : PairSubsumed K_anchor q_anchor K_ext q_ext)\n    (steps : List (α → β))\n    (hChain : AnchoredChainAdmissible K_anchor q_anchor steps) :\n    ∀ r ∈ steps, ScopedWarrant K_ext r q_ext ",
+      "namespace_evidence": [
+        "CognitiveWarfare.BenchmarkWarrant"
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy",
+      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "line": 105,
+      "last_line": 120,
+      "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "declaration_sha256_lf": "b5e14984b31a51d127fc27d4efbdcdd82a9482645933e13d19a9425a3a741c1e",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rsi_kernel_refining_step_preserves_adequacy\n    {α β₁ β₂ γ₁ γ₂ : Type} [DecidableEq γ₂]\n    (K_anchor : α → Prop) (q_anchor : α → γ₁)\n    (K_ext : α → Prop) (q_ext : α → γ₂)\n    (hSub : PairSubsumed K_anchor q_anchor K_ext q_ext)\n    (r_prev : α → β₁) (r_next : α → β₂)\n    (hPrev : ScopedWarrant K_anchor r_prev q_anchor)\n    (hRef : RefinesOn K_anchor r_prev r_next) :\n    ScopedWarrant K_ext r_next q_ext ",
+      "namespace_evidence": [
+        "CognitiveWarfare.BenchmarkWarrant"
+      ]
+    },
+    {
+      "name": "MinimumRSI.program_result_and_cost",
+      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "line": 26,
+      "last_line": 34,
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "declaration_sha256_lf": "3fda2ed2df44fcd55a9aba592227a6518f0f4da8c1598ee6addba1edf888e274",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem program_result_and_cost (taps : Nat) (input : Card) :\n    run (program taps) input = (deleteTap input, taps + 1) ",
+      "namespace_evidence": [
+        "MinimumRSI"
+      ]
+    },
+    {
+      "name": "MinimumRSI.all_programs_same_output",
+      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "line": 35,
+      "last_line": 38,
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "declaration_sha256_lf": "d7d4db227c8ffc181c16481dcd29f398080c195340f1443da6cf1651a115d8e8",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem all_programs_same_output (left right : Nat) (input : Card) :\n    (run (program left) input).1 = (run (program right) input).1 ",
+      "namespace_evidence": [
+        "MinimumRSI"
+      ]
+    },
+    {
+      "name": "MinimumRSI.successor_removes_one_tap",
+      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "line": 39,
+      "last_line": 42,
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "declaration_sha256_lf": "49a4dbc0ae332d9324e17eb0d896ec9f0c2d22ae20d76b0f0716a7110806d2fb",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem successor_removes_one_tap (taps : Nat) : step (program (taps + 1)) = program taps ",
+      "namespace_evidence": [
+        "MinimumRSI"
+      ]
+    },
+    {
+      "name": "MinimumRSI.strict_step_cost",
+      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "line": 43,
+      "last_line": 47,
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "declaration_sha256_lf": "a972df107440914271f4c433f22c35ae7747b43e738e06677220a21e5e980e0c",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem strict_step_cost (taps : Nat) (input : Card) :\n    (run (step (program (taps + 1))) input).2 < (run (program (taps + 1)) input).2 ",
+      "namespace_evidence": [
+        "MinimumRSI"
+      ]
+    },
+    {
+      "name": "MinimumRSI.delete_card_fixed",
+      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "line": 48,
+      "last_line": 49,
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "declaration_sha256_lf": "0b3ef6503b01734ae0d0a3b062f81456062b0b7ced6f943d99bedd0785106827",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem delete_card_fixed : step (program 0) = program 0 := rfl",
+      "namespace_evidence": [
+        "MinimumRSI"
+      ]
+    },
+    {
+      "name": "PairwiseGlobalObstruction.pairs_satisfiable",
+      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "line": 12,
+      "last_line": 17,
+      "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "declaration_sha256_lf": "ba06042d48b48000ecb6eac46c41eef5c7d5cc92b0e24bc348d16df9c9dc3658",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem pairs_satisfiable :\n    (∃ x, ab x ∧ bc x) ∧ (∃ x, bc x ∧ ca x) ∧ (∃ x, ca x ∧ ab x) ",
+      "namespace_evidence": [
+        "PairwiseGlobalObstruction"
+      ]
+    },
+    {
+      "name": "PairwiseGlobalObstruction.singleton_projections_full",
+      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "line": 18,
+      "last_line": 27,
+      "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "declaration_sha256_lf": "f9e46ef5d3bff8b58494f09f1cf44815c863761618a1fb5abb2d43225fefc26c",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem singleton_projections_full (v : Bool) :\n    (∃ x, ab x ∧ x.a = v ∧ x.b = v) ∧\n    (∃ x, bc x ∧ x.b = v ∧ x.c = v) ∧\n    (∃ x, ca x ∧ x.a = v) ∧ (∃ x, ca x ∧ x.c = v) ",
+      "namespace_evidence": [
+        "PairwiseGlobalObstruction"
+      ]
+    },
+    {
+      "name": "PairwiseGlobalObstruction.no_global_assignment",
+      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "line": 28,
+      "last_line": 31,
+      "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "declaration_sha256_lf": "af5f51dcf8307b59bae0ca424eda53c398e7c503de3f4b692bff16075c74a66c",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_global_assignment : ¬ ∃ x, ab x ∧ bc x ∧ ca x ",
+      "namespace_evidence": [
+        "PairwiseGlobalObstruction"
+      ]
+    },
+    {
+      "name": "Paper003Bell.quad_xor_clears",
+      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "line": 27,
+      "last_line": 30,
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "declaration_sha256_lf": "b221926e3b7fbc9e6a0d06ece34fc2cfba0b49799894caf232af9a5f1a1898f2",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem quad_xor_clears (x1 y1 x2 y2 x3 y3 : Bool) :\n    quadXor x1 y1 x2 y2 x3 y3 = false ",
+      "namespace_evidence": [
+        "Paper003Bell"
+      ]
+    },
+    {
+      "name": "Paper003Bell.ghz_pattern_refused",
+      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "line": 31,
+      "last_line": 41,
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "declaration_sha256_lf": "549a619572bb0ed6ef17faa225be5ebb6272f674b78efa444fad7bed7d54c4c8",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem ghz_pattern_refused (x1 y1 x2 y2 x3 y3 : Bool)\n    (h1 : xor3 x1 y2 y3 = false)\n    (h2 : xor3 y1 x2 y3 = false)\n    (h3 : xor3 y1 y2 x3 = false) :\n    xor3 x1 x2 x3 = false ",
+      "namespace_evidence": [
+        "Paper003Bell"
+      ]
+    },
+    {
+      "name": "Paper003Bell.ghz_hits_le_three",
+      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "line": 51,
+      "last_line": 54,
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "declaration_sha256_lf": "f43bb203d2851ac1e3bf5b68556c680866b6a1ed39aa471993aa2629a582f8fd",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem ghz_hits_le_three (x1 y1 x2 y2 x3 y3 : Bool) :\n    ghzHits x1 y1 x2 y2 x3 y3 ≤ 3 ",
+      "namespace_evidence": [
+        "Paper003Bell"
+      ]
+    },
+    {
+      "name": "Paper003Bell.all_plus_hits_three",
+      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "line": 55,
+      "last_line": 58,
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "declaration_sha256_lf": "22bfc851b6f4cef3401228492c2424ffbc73674797aeb578e23594598ab7632a",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem all_plus_hits_three :\n    ghzHits false false false false false false = 3 ",
+      "namespace_evidence": [
+        "Paper003Bell"
+      ]
+    },
+    {
+      "name": "OmegaCodex.Reasoning.ReportClosure.closure_iff",
+      "path": "lean4/Reasoning/ReportClosure.lean",
+      "line": 91,
+      "last_line": 100,
+      "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+      "declaration_sha256_lf": "1ebb5a4c089dc49b05393d7ec6bde8f0e71870ac27dbd36cb6bc4dc74bfda1d9",
+      "imports": [
+        "Reasoning.WalkHolonomy"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem closure_iff (F : Fin f → Fin n → Fin r) (a : Fin n → Int) :\n    Recoverable F a ↔ ∀ x y, Same F x y → a x = a y ",
+      "namespace_evidence": [
+        "OmegaCodex.Reasoning.ReportClosure"
+      ]
+    },
+    {
+      "name": "OmegaCodex.Reasoning.ReportClosure.combined_reports",
+      "path": "lean4/Reasoning/ReportClosure.lean",
+      "line": 148,
+      "last_line": 152,
+      "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+      "declaration_sha256_lf": "ca8838088dc3206df22a8fee64fd5c0acf9a99cb2d57debb4e02cb1287f7bbc3",
+      "imports": [
+        "Reasoning.WalkHolonomy"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem combined_reports :\n    ¬ Recoverable (fun _ : Fin 1 => r12 0) a3 ∧\n    ¬ Recoverable (fun _ : Fin 1 => r12 1) a3 ∧ Recoverable r12 a3 ",
+      "namespace_evidence": [
+        "OmegaCodex.Reasoning.ReportClosure"
+      ]
+    },
+    {
+      "name": "InstitutionalKnowledgeTransfer.PartialSender.decodes_before_postprocessing",
+      "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+      "line": 74,
+      "last_line": 79,
+      "source_sha256": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+      "declaration_sha256_lf": "cc331506c87527d77923c68b8aec4b8401802d8480fa795e910545ba09404788",
+      "imports": [
+        "RetentionAndRefusal",
+        "WitnessedDifference.SequentialRetention"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem decodes_before_postprocessing (cases : List X) (report : X → T) (post : T → U)\n    (target : X → A) (downstream : Decodes cases (post ∘ report) target) :\n    Decodes cases report target ",
+      "namespace_evidence": [
+        "InstitutionalKnowledgeTransfer.PartialSender"
+      ]
+    },
+    {
+      "name": "InstitutionalKnowledgeTransfer.PartialSender.conflict_loop_forbids_every_encoder",
+      "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+      "line": 60,
+      "last_line": 66,
+      "source_sha256": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+      "declaration_sha256_lf": "4f58c4bc8277f0315b2347f48a7f98825993e14779a1d8e0ebedeb735cc6a290",
+      "imports": [
+        "RetentionAndRefusal",
+        "WitnessedDifference.SequentialRetention"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem conflict_loop_forbids_every_encoder [DecidableEq P] [DecidableEq M] [DecidableEq A]\n    (cases : List X) (see : X → S) (prior : X → P) (target : X → A) (u : S)\n    (loop : Conflict cases see prior target u u) (enc : S → M) :\n    ¬ Decodes cases (fun x => (prior x, enc (see x))) target ",
+      "namespace_evidence": [
+        "InstitutionalKnowledgeTransfer.PartialSender"
+      ]
+    },
+    {
+      "name": "InstitutionalKnowledgeTransfer.PartialSender.two_unseen_cases",
+      "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+      "line": 68,
+      "last_line": 72,
+      "source_sha256": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+      "declaration_sha256_lf": "c95d593d8a6fe149f5541157b9046b324a76b2b9d62fbdfd0cf99f9f0b0c581d",
+      "imports": [
+        "RetentionAndRefusal",
+        "WitnessedDifference.SequentialRetention"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem two_unseen_cases [DecidableEq M] (enc : Unit → M) :\n    ¬ Decodes [false, true] (fun _ : Bool => ((), enc ())) id ",
+      "namespace_evidence": [
+        "InstitutionalKnowledgeTransfer.PartialSender"
+      ]
+    },
+    {
+      "name": "InstitutionalReasoning.recoverable_iff_fiber_constant",
+      "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/Core.lean",
+      "line": 31,
+      "last_line": 43,
+      "source_sha256": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
+      "declaration_sha256_lf": "efd63d69055a9226886735326e8e2a457f35094a11c62fc5537fcd8b8add626a",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": true,
+      "type_excerpt": "theorem recoverable_iff_fiber_constant {X : Type u} {Y : Type v} {Z : Type w}\n    (C : X → Y) (q : X → Z) : Recoverable C q ↔ FiberConstant C q ",
+      "namespace_evidence": [
+        "InstitutionalReasoning"
+      ]
+    },
+    {
+      "name": "Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades",
+      "path": "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean",
+      "line": 143,
+      "last_line": 171,
+      "source_sha256": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
+      "declaration_sha256_lf": "ef11a681f4c640ddf46949f64da7c6910a43fdb160fe2856e84fcb69780a987b",
+      "imports": [
+        "CognitiveWarfare.ObserverCompletion",
+        "CognitiveWarfare.BenchmarkWarrant"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rsi_unanchored_self_score_improves_while_adequacy_degrades :\n    (selfRubricScore ⟨0, by decide⟩ = 1 ∧\n     selfRubricScore ⟨1, by decide⟩ = 2 ∧\n     selfRubricScore ⟨2, by decide⟩ = 3) ∧\n    (internalSelfConflict ⟨0, by decide⟩ = 1 ∧\n     internalSelfConflict ⟨1, by decide⟩ = 0 ∧\n     internalSelfConflict ⟨2, by decide⟩ = 0) ∧\n    (ScopedWarrant benchFull rsiRep0 benchTarget ∧\n     ScopedWarrant benchFull rsiRep0 extCapabilityTarget) ∧\n    (ScopedWarrant benchFull rsiRep1 benchTarget ∧\n     ¬ ScopedWarrant benchFull rsiRep1 extCapabilityTarget) ∧\n    (¬ ScopedWarrant benchFull rsiRep2 benchTarget ∧\n     ¬ ScopedWarrant benchFull rsiRep2 extCapabilityTarget) ",
+      "namespace_evidence": [
+        "Experiment.ObserverCompletionModel",
+        "Q4",
+        "OptVal"
+      ]
+    },
+    {
+      "name": "Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update",
+      "path": "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean",
+      "line": 177,
+      "last_line": 186,
+      "source_sha256": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
+      "declaration_sha256_lf": "ddb9a6a7cf1cd66904d8e9ffb08471ab9918cafb6074e30fdce1f0bae7db4913",
+      "imports": [
+        "CognitiveWarfare.ObserverCompletion",
+        "CognitiveWarfare.BenchmarkWarrant"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rsi_self_trace_indistinguishable_from_adequate_update :\n    selfGeneratedPassTrace extCapabilityTarget extCapabilityTarget = [true, true, true] ∧\n    selfGeneratedPassTrace (fun _ => false) (fun _ => false) = [true, true, true] ∧\n    ScopedWarrant benchFull extCapabilityTarget extCapabilityTarget ∧\n    ¬ ScopedWarrant benchFull (fun _ => false) extCapabilityTarget ",
+      "namespace_evidence": [
+        "Experiment.ObserverCompletionModel",
+        "Q4",
+        "OptVal"
+      ]
+    },
+    {
+      "name": "AdaptiveQueries.permitted_plan_equal_on_indistinguishable",
+      "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "line": 268,
+      "last_line": 281,
+      "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+      "declaration_sha256_lf": "d1c831826a1f8b2c80e379ee53a18bc3ecce6e927724e952a543622a38969c4f",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem permitted_plan_equal_on_indistinguishable {S Q V : Type}\n    (observe : Q → S → Bool) (allowed : Q → Prop) (x y : S) (p : Plan Q V)\n    (permitted : p.permitted allowed)\n    (same : ∀ q, allowed q → observe q x = observe q y) :\n    p.eval observe x = p.eval observe y ",
+      "namespace_evidence": [
+        "AdaptiveQueries"
+      ]
+    },
+    {
+      "name": "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis",
+      "path": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
+      "line": 235,
+      "last_line": 243,
+      "source_sha256": "ef7ba617900de6f016950df2db01c869491e4bc0722fc07beb7c8c482af3dbdf",
+      "declaration_sha256_lf": "b547d1a83008a10d14cf56b778424025a15481e2c6dddd5afb24fafa1b533bb6",
+      "imports": [
+        "CognitiveWarfare.Source.InstitutionsCore",
+        "CognitiveWarfare.Source.CheckedArchive",
+        "CognitiveWarfare.Papers009to014"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem stale_keep_refutes_schema_diagnosis :\n    let keepCfg      : ConfigState := ⟨true, .red, true⟩\n    let staleKeepCfg : ConfigState := ⟨true, .blue, true⟩\n    keepCfg.hasTokenSlot = staleKeepCfg.hasTokenSlot ∧\n    keepCfg.writerGrant = staleKeepCfg.writerGrant ∧\n    execCorrector keepCfg = [false, true] ∧\n    execCorrector staleKeepCfg = [false] ",
+      "namespace_evidence": [
+        "Experiment.InstitutionalCorrectionModel"
+      ]
+    },
+    {
+      "name": "Bell.positive_extension_iff_local",
+      "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean",
+      "line": 168,
+      "last_line": 174,
+      "source_sha256": "865b74f6cc0201a0753c796cd160ec76feea79d803c5415cf8df3fb8fd7c540b",
+      "declaration_sha256_lf": "26ceaa99d3c2bb727b2bc224e5229140c5f31ff516a498bb1d5950019d37e99f",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+        "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Algebra.Subalgebra.Basic",
+        "Mathlib.Algebra.Module.LinearMap.Defs",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem positive_extension_iff_local {X Y A B : Type} [Fintype X] [Fintype Y]\n    [Fintype A] [Fintype B] (p : Behavior X Y A B) :\n    PositiveExtension p ↔ Nonempty (LocalModel p) ",
+      "namespace_evidence": [
+        "Bell"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.SequentialRetention.adequate_iff_proper",
+      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "line": 99,
+      "last_line": 123,
+      "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "declaration_sha256_lf": "d8a8bfc7bbd08e93daacc9ad297846b6dfb555e2768040d415bfca628ab45a5d",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem adequate_iff_proper [DecidableEq δ] (X : List α) (O₁ : α → β) (O₂ : α → γ) (q : α → δ)\n    (τ : β → ζ) : Adequate X O₁ O₂ q τ ↔ Proper X O₁ O₂ q τ ",
+      "namespace_evidence": [
+        "WitnessedDifference.SequentialRetention"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop",
+      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "line": 125,
+      "last_line": 140,
+      "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "declaration_sha256_lf": "cc4f853eacb822fdc6c4c378fe126abd6b468079bb85f7384a6eda8b30e7f616",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem jointlyDetermined_iff_no_loop [DecidableEq δ] (X : List α) (O₁ : α → β) (O₂ : α → γ)\n    (q : α → δ) : JointlyDetermined X O₁ O₂ q ↔ ∀ b, ¬ Conflict X O₁ O₂ q b b ",
+      "namespace_evidence": [
+        "WitnessedDifference.SequentialRetention"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.SequentialRetention.lookup_decodes",
+      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "line": 171,
+      "last_line": 187,
+      "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "declaration_sha256_lf": "ccd3ab80678f1bf88ce44ddc3903cdea3a706dd91caa8d15675b55565f2f39b9",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem lookup_decodes [DecidableEq ζ] [DecidableEq γ] (X : List α) (O₁ : α → β) (O₂ : α → γ)\n    (q : α → δ) (τ : β → ζ) (h : Adequate X O₁ O₂ q τ) :\n    ∀ x, x ∈ X → lookup X O₁ O₂ q τ (τ (O₁ x)) (O₂ x) = some (q x) ",
+      "namespace_evidence": [
+        "WitnessedDifference.SequentialRetention"
+      ]
+    },
+    {
+      "name": "WitnessedDifference.SequentialRetention.adequate_iff_decoder",
+      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "line": 200,
+      "last_line": 206,
+      "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "declaration_sha256_lf": "5c2b116acaf629cc2c9c4df1046b49f80fddcc693b03c4d4ce21baec2144671d",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem adequate_iff_decoder [DecidableEq ζ] [DecidableEq γ] (X : List α) (O₁ : α → β)\n    (O₂ : α → γ) (q : α → δ) (τ : β → ζ) :\n    Adequate X O₁ O₂ q τ ↔\n      ∃ dec : ζ → γ → Option δ, ∀ x, x ∈ X → dec (τ (O₁ x)) (O₂ x) = some (q x) :=\n  ⟨fun h => ⟨lookup X O₁ O₂ q τ, lookup_decodes X O₁ O₂ q τ h⟩,\n   fun ⟨dec, h⟩ => adequate_of_decoder X O₁ O₂ q τ dec h⟩",
+      "namespace_evidence": [
+        "WitnessedDifference.SequentialRetention"
+      ]
+    },
+    {
+      "name": "OmegaRelationalRsi.rsi_impossible",
+      "path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
+      "line": 491,
+      "last_line": 511,
+      "source_sha256": "9bd17b0f31e98dff38000c122e2f7bf4850cd7ca3c5cae3b6f125c8b34f37b2a",
+      "declaration_sha256_lf": "bc00ae04ab049435eb7396ecdaf05e07e350fef177f512ab51bb4762e7615576",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rsi_impossible\n    {State Report : Type} [DecidableEq Report]\n    (U : FiniteRelationalUniverse State Report) :\n    ¬ Nonempty (AdmissibleRsiInUniverse U) ",
+      "namespace_evidence": [
+        "OmegaRelationalRsi"
+      ]
+    },
+    {
+      "name": "Papers004to008.rule30_futures",
+      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "line": 55,
+      "last_line": 59,
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "declaration_sha256_lf": "814017dd0d1c6e9ffb894175b21c06c537a4ceb07982d7a071af46ce283dfc19",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rule30_futures :\n    futOr 30 false false false true false false = true ∧\n      futOr 30 false false true false false false = false ",
+      "namespace_evidence": [
+        "Papers004to008"
+      ]
+    },
+    {
+      "name": "ObserverBridge.kerLE_of_translates",
+      "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/lean/ObserverBridge.lean",
+      "line": 26,
+      "last_line": 33,
+      "source_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+      "declaration_sha256_lf": "2c2ffad603d1f12d0c86fae94d0bfd26c7f0613a3488f75f9ed94c11e40ce120",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem kerLE_of_translates {QA : S → OA} {QB : S → OB}\n    (h : Translates QA QB) : KerLE QA QB ",
+      "namespace_evidence": [
+        "ObserverBridge"
+      ]
+    },
+    {
+      "name": "ObserverBridge.translates_of_kerLE_classical",
+      "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/lean/ObserverBridge.lean",
+      "line": 37,
+      "last_line": 45,
+      "source_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+      "declaration_sha256_lf": "8322ffdb1653b0a330e9a610def0d7495cb12257a74a0683555c0865e5100f14",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": true,
+      "type_excerpt": "theorem translates_of_kerLE_classical [Inhabited OB]\n    {QA : S → OA} {QB : S → OB} (h : KerLE QA QB) : Translates QA QB ",
+      "namespace_evidence": [
+        "ObserverBridge"
+      ]
+    },
+    {
+      "name": "WTFATA.no_carrier_independent_interpretation",
+      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/WTFATA.lean",
+      "line": 72,
+      "last_line": 85,
+      "source_sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
+      "declaration_sha256_lf": "a883f85126347b48df6e651275b4713483c46e460df00ba824aa451446b0ae80",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_carrier_independent_interpretation :\n    ¬ ∃ f : Inscription → Meaning,\n        ∀ K : Carrier, ∀ e : Inscription, f e = K.interp e ",
+      "namespace_evidence": [
+        "WTFATA"
+      ]
+    },
+    {
+      "name": "Papers004to008.no_shared_reading",
+      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "line": 216,
+      "last_line": 224,
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "declaration_sha256_lf": "069e6376020ad065bc377ba01cc1e6f41c8775832afd92729b4e0393d3ef1804",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_shared_reading :\n    ¬ ∃ f : Mark → Bool, ∀ K : Reading, ∀ e : Mark, f e = K.interp e ",
+      "namespace_evidence": [
+        "Papers004to008"
+      ]
+    },
+    {
+      "name": "Papers009to014.postprocess_cannot_create_decoder",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 42,
+      "last_line": 48,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "ed0fd9965968a48b713f9f072dbbd0c39115224fea22daacae8356a5a5c6ac08",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem postprocess_cannot_create_decoder {H R R1 B : Type}\n    (r : H -> R) (k : R -> R1) (q : H -> B)\n    (hd : HasReportDecoder (fun h => k (r h)) q) : HasReportDecoder r q ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ]
+    },
+    {
+      "name": "SituatedInquiry.rehearsal_succeeds_locally_fails_transfer",
+      "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean",
+      "line": 204,
+      "last_line": 212,
+      "source_sha256": "59cf03318795ac8afebe723f8332e7e94c7d17cd2808729f7c99943a7f55b63e",
+      "declaration_sha256_lf": "c491e18c99242429e0ddb2bfd1724346e3e2317661441bb9340ef6df6473e29d",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rehearsal_succeeds_locally_fails_transfer :\n    (∀ x, rehearsalShortcut .rehearsedSurface x = surfaceQuestion .rehearsedSurface x) ∧\n    (∀ x, rehearsalShortcut .novelTransferSurface x ≠ surfaceQuestion .novelTransferSurface x) ∧\n    (∀ p x, structuralRule p x = surfaceQuestion p x) ",
+      "namespace_evidence": [
+        "SituatedInquiry"
+      ]
+    },
+    {
+      "name": "Papers009to014.rehearsal_misses_transfer",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 389,
+      "last_line": 393,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "c8cc8c949d1e06afa0ce78becb7bb084b341043f466629d12c664597b2e91e0e",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rehearsal_misses_transfer (x : Bool) :\n    rehearsalShortcut .rehearsed x = surfaceQuestion .rehearsed x /\\\n      Not (rehearsalShortcut .novel x = surfaceQuestion .novel x) ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ]
+    },
+    {
+      "name": "Papers009to014.three_copies_agree_and_miss",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 442,
+      "last_line": 445,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "60fc91b3d124afa2401dee9b5e6f9781c672f9332f7cd8c62053e69e9e503a6d",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem three_copies_agree_and_miss (w : Bool) :\n    (!w = !w) /\\ Not (!w = w) /\\ Not (w = !w) ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ]
+    },
+    {
+      "name": "Papers009to014.shared_ancestry_same_kernel",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 415,
+      "last_line": 428,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "dc5e748a99b3305f521f93e7fecf8ccd0811f56d64c7bca88941a720416f9bb2",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem shared_ancestry_same_kernel {H R : Type} (r : H -> R) (k : Nat) (h1 h2 : H) :\n    repeatReport r (k + 1) h1 = repeatReport r (k + 1) h2 <-> r h1 = r h2 ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ]
+    },
+    {
+      "name": "Papers009to014.masks_differ_only_at_world_one",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 569,
+      "last_line": 575,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "a4fddcf1a315e82f375c9e913c6c9bf95d5355bc9dd58065bb9cd87f43404545",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem masks_differ_only_at_world_one :\n    maskConsent 0 = false /\\ maskWelcome 0 = false /\\\n      maskConsent 1 = true /\\ maskWelcome 1 = false /\\\n      maskConsent 2 = false /\\ maskWelcome 2 = false /\\\n      maskConsent 3 = true /\\ maskWelcome 3 = true ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ]
+    },
+    {
+      "name": "Papers009to014.reported_does_not_entail_finding",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 654,
+      "last_line": 657,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "b76a669f65c38494151dc3ab01a1186107c44d74579a307083683fd8a5ff8792",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem reported_does_not_entail_finding :\n    reported hostileReport = true /\\ finding hostileReport = false ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ]
+    },
+    {
+      "name": "Papers009to014.finding_does_not_entail_authorization",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 658,
+      "last_line": 661,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "ee98270564f7b3c2526fdc2afcf940ffc313d4580c99e8c3da0bb2c0129a8ceb",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem finding_does_not_entail_authorization :\n    finding checkedFinding = true /\\ authorized checkedFinding = false ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ]
+    },
+    {
+      "name": "InstitutionalReasoning.profile_recoverable_iff",
+      "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/Core.lean",
+      "line": 54,
+      "last_line": 58,
+      "source_sha256": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
+      "declaration_sha256_lf": "a068847cb0adc2f78ba18a71fbb47e43ed1c08e5b2a751368f2818f111c7e3cc",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem profile_recoverable_iff {X : Type u} {Y : Type v} {Z : Type w}\n    {I : Type t} (C : X → Y) (q : I → X → Z) :\n    Recoverable C (fun x i => q i x) ↔ ∀ i, FiberConstant C (q i) ",
+      "namespace_evidence": [
+        "InstitutionalReasoning"
+      ]
+    }
+  ],
+  "file_hashes": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "0d4b646a7b4679ed1f8fc1c94ea8fc2c6382265643d9b479f27c7965361c8723",
+      "bytes": 4575
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "d6ca8bcd2d32f93c7312becbad2e5e5a0eb58f1bb91780e3e5beae8a4ae2e1a8",
+      "bytes": 22121
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
+      "sha256": "9bd17b0f31e98dff38000c122e2f7bf4850cd7ca3c5cae3b6f125c8b34f37b2a",
+      "bytes": 38105
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_claim_ledger.md",
+      "sha256": "bd9e3c458e4696d4c0e432877d7ec38e0b62cd213912dfb1c125be4325561e66",
+      "bytes": 1869
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.md",
+      "sha256": "a9730b3945faee80ce744194689e942075eb843755a8ce252e7ecaa60cb7b817",
+      "bytes": 28025
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/README.md",
+      "sha256": "e692fd5d6fce402c8d17e3a33c7d180ae1569d2099e9bafea0c86b707b500dd6",
+      "bytes": 10695
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/contextual_prediction_math_spine.json",
+      "sha256": "b918c12906309fe2362364d349567cdb25844dc13b9d6ade4adc24a06dcaf8bc",
+      "bytes": 4149
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/contextual_prediction_monograph.md",
+      "sha256": "61529a76327af844cd516a0ef3975ce30ab97d86b90df649a33cda0e69e0ed66",
+      "bytes": 63694
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_claim_ledger.md",
+      "sha256": "a79ccf30f407fdef71cf79f378b85f72a8aa89cf60482e091f2984fa04ae97f4",
+      "bytes": 3976
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+      "sha256": "01aa2c1d27ee1d9667e91b75a8ecc44ee886e5b4f1ed59705974801b72d44a42",
+      "bytes": 61785
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/Core.lean",
+      "sha256": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
+      "bytes": 3768
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.md",
+      "sha256": "63266b6c5b0462bf0936f00c41199fb84acdb42d29d15d785dd47da26d53e63a",
+      "bytes": 120289
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/claim_ledger.json",
+      "sha256": "ef7791460f3acc9da336f370f3216a211ce6611b0e725439e97529c835c63129",
+      "bytes": 8743
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean",
+      "sha256": "865b74f6cc0201a0753c796cd160ec76feea79d803c5415cf8df3fb8fd7c540b",
+      "bytes": 7207
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/050_institutional_knowledge_and_witnessed_difference/README.md",
+      "sha256": "7fc436cbeb0c6a90c813e4131785221ba5d0ba02765dcda395725eaf899382c0",
+      "bytes": 37227
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/060_cognitive_warfare_and_optimization/README.md",
+      "sha256": "62e317ad69210f9c1b002df9263fe1495e91fde01bb4c7ee62d8a5eabcecc536",
+      "bytes": 5747
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/070_uncertainty_abstraction_and_observer_limits/README.md",
+      "sha256": "795d02c34c481e1add7b018f4ca7ab3ed0c806aea3b6e4a22e2abe7563a7b8c4",
+      "bytes": 16505
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/README.md",
+      "sha256": "8c2d2dcc63f252679f76ef065f518a0698c3982fdf3ed4da3f62814d00b1b2e3",
+      "bytes": 52330
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/lean/ObserverBridge.lean",
+      "sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+      "bytes": 13097
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/README.md",
+      "sha256": "9a3294e4748cc6149ecc73a6cbc25f2b10b7b2d31b4a6dcaaaa9c7c828f53293",
+      "bytes": 32102
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/WTFATA.lean",
+      "sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
+      "bytes": 8277
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/README.md",
+      "sha256": "288dbc6c9bd669fe888f2b7052fa65b8f8ccf7e3a8c04fcc4427ecf9260361ce",
+      "bytes": 18087
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md",
+      "sha256": "4ff2ee4b8c1ff170da107b91ab1f4037d4752ea5a33f26251a2773cedcba40e6",
+      "bytes": 9502
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean",
+      "sha256": "59cf03318795ac8afebe723f8332e7e94c7d17cd2808729f7c99943a7f55b63e",
+      "bytes": 9831
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/README.md",
+      "sha256": "4fca095ef992785b46790d9f9f8c5d33f7ad9622e59a255a22ddd49f9c0f88c8",
+      "bytes": 6954
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/130_witnessed_constraint_guided_repair/readme.md",
+      "sha256": "d61015fe20a65367b2625c729676e54074906abd0b51e78b0c1396f8028a1a4a",
+      "bytes": 19290
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/140_same_assertion_benchmark/README.md",
+      "sha256": "ccd7f18538be57dd57d7ad57a00308f43282e68d7a3c73ede999bfddada6ea4d",
+      "bytes": 4444
+    },
+    {
+      "path": "atlas/archive/100_cognitive_warfare/150_evaluation_authority_separation/README.md",
+      "sha256": "df9005ff95d6b6124b00d49e43e88ad0c834738ad6a4cf5172a81986352b30f6",
+      "bytes": 2860
+    },
+    {
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
+      "bytes": 5059
+    },
+    {
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0",
+      "bytes": 24773
+    },
+    {
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/01_certified_closure.lean",
+      "sha256": "8e1734dc981aa612915380f975c26b6033f225075b701a04f13727fb95f6e1f4",
+      "bytes": 2138
+    },
+    {
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean",
+      "sha256": "aa2e308719c668fd9a6dc75e042ac4e3f53ed36826479197655dce597e1e09ef",
+      "bytes": 1483
+    },
+    {
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean",
+      "sha256": "d4835f736995ec5a1abbda52d660e7fb870cf49dfb788b5923ab171eecaeb356",
+      "bytes": 3802
+    },
+    {
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+      "sha256": "6456511a833d665dd6b33fa775400f3cb321301f51cd0bb693b0ba4b7de9f476",
+      "bytes": 12575
+    },
+    {
+      "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing_claim_ledger.md",
+      "sha256": "a17ec878cb42a0affe72b1acaaf0f68ed764cf51cd964664a6d70d08f64ddd51",
+      "bytes": 5856
+    },
+    {
+      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lean4/Core.lean",
+      "sha256": "d6029a1e8406a085a4b5c0214b53ce1252888c9de853137f4140e11a747c60a1",
+      "bytes": 6265
+    },
+    {
+      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
+      "sha256": "b2efb882b72141d286b4b518a2ce37cda978ca3ccf99ddf78620cc9fbec0b008",
+      "bytes": 16590
+    },
+    {
+      "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay_claim_ledger.md",
+      "sha256": "795ac99b8597a80c267caebf6c20e1e7a76b989f45e985cd93ae86ec78de50cb",
+      "bytes": 9479
+    },
+    {
+      "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean",
+      "sha256": "64e83ba478cfcb283e9c5195da26af4b346a95f562f7a2f5bce5355a8d406f7e",
+      "bytes": 20088
+    },
+    {
+      "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
+      "sha256": "969c464fc11a0a25eaf3187acfbcf4e7b7ace9828eb0b8824bd9ca937c90c85d",
+      "bytes": 26087
+    },
+    {
+      "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md",
+      "sha256": "1d42121f9b9cd1754adcb3742f5d4d2f8df35d5101f671f6d994f79836a13c07",
+      "bytes": 6678
+    },
+    {
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean",
+      "sha256": "7b712dfb896f8bf7d299ca37ca5a650fa8bf686b3e0d8394560bbe0f39af48f3",
+      "bytes": 66403
+    },
+    {
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean",
+      "sha256": "aa34acc95bf399ac085ee4fcc379f6490e691e4bcb557d4ebe24200b6230f295",
+      "bytes": 18786
+    },
+    {
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+      "sha256": "61662ba05369ffbe35bf17fd2bc017800a9cb6a65aa2e4c22c25e3f8aaf18772",
+      "bytes": 37182
+    },
+    {
+      "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+      "sha256": "2c60b53d3c270c531d91e7c6296d03fe0ca113a5ec8c611c4c5101aa91659fd2",
+      "bytes": 21994
+    },
+    {
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean",
+      "sha256": "c6fb5639ac69477581111327fcc73a4a190720a0b067c5aa1b69d5787a361494",
+      "bytes": 26931
+    },
+    {
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
+      "sha256": "70d940f17d301bfaf818a9a895bbe714f038f6211a78c72af48dea64a39a7563",
+      "bytes": 12335
+    },
+    {
+      "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_claim_ledger.md",
+      "sha256": "ce065e31f7fb17a92ea161ba6b1e65660ba1a4dd1d10908185f3d5a6788e7983",
+      "bytes": 2740
+    },
+    {
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean",
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
+      "bytes": 13620
+    },
+    {
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+      "sha256": "d50022822587e77a7aa80dd2e4766cc497fc5ac6cf0f24fc7c13b463e08b3f24",
+      "bytes": 16518
+    },
+    {
+      "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+      "sha256": "b8152d851d3da4b61970d830a8b4813e639a02702fae27a12ad77f838f64c397",
+      "bytes": 3961
+    },
+    {
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean",
+      "sha256": "090edff770a9d8ec8da8654b7bbcaf43955e7765c8889084ce0c72a7a8429260",
+      "bytes": 27188
+    },
+    {
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+      "sha256": "9ba2214cc08ef8535cb67469c850b6cd1bbda74cf20325f8bd3e2de35d50ad35",
+      "bytes": 24620
+    },
+    {
+      "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+      "sha256": "bbc37d7f410a9f12f4f0c8cad542d7ce7b75c7340e0344d1cdac57524bfe568a",
+      "bytes": 4830
+    },
+    {
+      "path": "code/cognitive_warfare/Cargo.toml",
+      "sha256": "836a0062549a1c6aaa3e46320ec4d3fff06f1a2f9ac3afa64ff8a120f3c1a5fd",
+      "bytes": 588
+    },
+    {
+      "path": "code/cognitive_warfare/src/institution.rs",
+      "sha256": "017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47",
+      "bytes": 24797
+    },
+    {
+      "path": "code/cognitive_warfare/src/institutional_correction.rs",
+      "sha256": "45243b12bfe4c03e6c0e5d79c146dede47cd5603e4d9481a4f90aa22e8a935ad",
+      "bytes": 8196
+    },
+    {
+      "path": "code/cognitive_warfare/src/minimum_rsi.rs",
+      "sha256": "60f8db6ce0f1c4466cd2dd6ebd1a42ce8b1a955c5b68bc46cd19760ee8a6df46",
+      "bytes": 865
+    },
+    {
+      "path": "code/cognitive_warfare/src/report_fibers.rs",
+      "sha256": "39445e30635dbbfbc1c179cdc13ca614f1f134d269c6e558c2e8b00af0f8b18c",
+      "bytes": 4853
+    },
+    {
+      "path": "code/cognitive_warfare/src/situated_inquiry.rs",
+      "sha256": "f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c",
+      "bytes": 13479
+    },
+    {
+      "path": "code/rust/Cargo.toml",
+      "sha256": "78da1b54f9ce750d7a2dcb5e7e4552e0e8489013a720a53ad053425f23220478",
+      "bytes": 3315
+    },
+    {
+      "path": "code/rust/src/lib.rs",
+      "sha256": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
+      "bytes": 18853
+    },
+    {
+      "path": "dag/derivation_dag.json",
+      "sha256": "404e0ced8fc0a77a0481f288de209e2ca75a96e17e333635760e436a3ed10f70",
+      "bytes": 8470484
+    },
+    {
+      "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+      "sha256": "dc099aab73e1460644b5f09c7519f1c1790d8aa5c2c3a567b66b0287a46e7131",
+      "bytes": 7127
+    },
+    {
+      "path": "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md",
+      "sha256": "1ea30d0ab872e9679251e8657631efacd6f4e18a1e69ae27f0fb463e8ab8e1a9",
+      "bytes": 6321
+    },
+    {
+      "path": "dag/derivations/09_information/der_11010_sequential_retention.md",
+      "sha256": "e85c94cf1a604309182b2fdc67c471252093900f5a11f23a34f0a9e790f317fb",
+      "bytes": 6583
+    },
+    {
+      "path": "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md",
+      "sha256": "6360e2a18ba5c2d317875cb064dd4452ed99f52e7ce5e24deaaae5e70ab66939",
+      "bytes": 11951
+    },
+    {
+      "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
+      "sha256": "4d8245611dbbab7602c25cc60e653053c5b712be4cf65882a2437f5b005c4bbe",
+      "bytes": 3783
+    },
+    {
+      "path": "dag/derivations/12_reasoning/der_13004_report_closure.md",
+      "sha256": "3ffb135edebd202578fa01649d6af4f9821a87c332b88db626ecdca27ac24caa",
+      "bytes": 2750
+    },
+    {
+      "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
+      "sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "bytes": 1104
+    },
+    {
+      "path": "dag/derivations/cw_migration/source/minimum_rsi/README.md",
+      "sha256": "35d29b3a3716d2b7ecc130a9dfd3256fd958528b82f431f05c45040549e56208",
+      "bytes": 685
+    },
+    {
+      "path": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
+      "sha256": "ef7ba617900de6f016950df2db01c869491e4bc0722fc07beb7c8c482af3dbdf",
+      "bytes": 13770
+    },
+    {
+      "path": "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean",
+      "sha256": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
+      "bytes": 7775
+    },
+    {
+      "path": "experiments/institutional_dark_age/paper.md",
+      "sha256": "8523a46c597247a02b833c6fb1b6aa81db353ef239d3c3afc0f8dcd27447aef0",
+      "bytes": 21600
+    },
+    {
+      "path": "experiments/institutional_dark_age/paper_change_log.md",
+      "sha256": "16a91a0393a84a2d9b6aa14c83ca5826dbbfb8d78efbb5cf861120e64ec26c76",
+      "bytes": 15052
+    },
+    {
+      "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+      "sha256": "de782602b4391ce1dbc465670ac8f120262b47c9fff9c7f3014c6f6bc11a3d29",
+      "bytes": 19342
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/adversary/README.md",
+      "sha256": "b7d6811a581f62b6c629be37ad0d9ebb824b27cef5954ae8e7f8d7750a2f46c5",
+      "bytes": 15773
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/applications/claims.json",
+      "sha256": "9f418ede8530c2c339ad1e0f663a3cf9c960a5f0f066abbe3bd158e366eff190",
+      "bytes": 28194
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/applications/inventory.json",
+      "sha256": "bc28a711c65ba800f3e85d78074355f3df4c3a26d1b37e21cea6c565c003e5eb",
+      "bytes": 10426
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+      "sha256": "1a0317f96430f1fd154f6dd62c9e5ea3817a089de11704cfbb2bb1d114012a76",
+      "bytes": 17318
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/formal/README.md",
+      "sha256": "d027665bb71c71740509e08ee3f4b30d9845efa00e1d6dbe5755a269fcbcd808",
+      "bytes": 7679
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/lggr/claims.json",
+      "sha256": "ace743c485f806d4d9ea7cc6a9992b76fe5200d1cd82f81b6d7a147ef982a05f",
+      "bytes": 74967
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/lggr/comparison_receipt.json",
+      "sha256": "44e265dbeb7943ccdaf3269cf1784db75b91f699bf305703fc4a1a8e36788464",
+      "bytes": 621
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/lggr/declarations.json",
+      "sha256": "70e7240e754ed61973c1c541105b6cf7ddd5f66086316af082d76590ae633df3",
+      "bytes": 562674
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/lggr/finite_receipt.json",
+      "sha256": "67fe76900eca44f6384e92aba7ff8cd80212729ea29c9edadd684a3d845b9fdf",
+      "bytes": 7957
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/lggr/raw_dependencies.json",
+      "sha256": "7139edddd56a7d41327ac68de85ee87671b5aac6509932af59c0af515c345e6e",
+      "bytes": 16011
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/lggr/source_rows.json",
+      "sha256": "25afcc4e6988fcc404faca46c36a1f22b6fdb3bfb914c731148e8012e6ac0e0c",
+      "bytes": 664324
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/lggr/sources.json",
+      "sha256": "8ee0b68f500639eeae15d435de988c9f9fadd2857f3fdf152af2cbbbd6ae5ed8",
+      "bytes": 202837
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/protocol/Attribution.md",
+      "sha256": "5751ac0ecaeaebbda34db8ade5d074dab85415b4d3888e0f6e2a0b09c7f55642",
+      "bytes": 4092
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/audit/protocol/Bound.md",
+      "sha256": "70177c5e1e2057400bf7562228f26851523f2fd7d573ee2b938b6c901ad88440",
+      "bytes": 7670
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+      "sha256": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+      "bytes": 4513
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/adversary.json",
+      "sha256": "cf1ab11e39aa3c1965eefa8e2e9ccd5da5fa180df6358ca8db323a60f05c994e",
+      "bytes": 119287
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/application_sources.json",
+      "sha256": "8e55379f1e196a612e87fee3f5363c31fb5997ad389fe19a2bd3d0ad5b683df0",
+      "bytes": 23486
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/bound.json",
+      "sha256": "8f8fdc252b51e2f8137d6830a0bbee6c7f3dfc3f9559620de168ea2f33543be1",
+      "bytes": 748
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/collective.json",
+      "sha256": "dd60d7f860dd993bc674b194fef2edccadfef9967ac45ef6d461b51e1c8290d6",
+      "bytes": 838
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+      "sha256": "57439d5fb05522f4e4faf1d430e0955eadca03c37c0cc5bbdd8eab43162a76a1",
+      "bytes": 280250
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/formal_canonical.json",
+      "sha256": "55f6fdd9ae6466dc3d5418dacdc55221f750b1f7877add49942563cfe2777293",
+      "bytes": 86800
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/formal_editions.json",
+      "sha256": "1d26b6157a7a3bda4dbb29ec0d8832775014046cc9e44c17fd496b90664cf1f7",
+      "bytes": 16171
+    },
+    {
+      "path": "experiments/institutional_knowledge_transfer/receipts/formal_new.json",
+      "sha256": "e59389da773ba48eee7a1d380b399adda3f95eae2bc90ca13245063a12203a34",
+      "bytes": 12717
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "71f2d72cf72725fb9c6dbddd1ed729eee7fcd0ba71c67f967c5c841dce87c820",
+      "bytes": 44619
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "bytes": 25
+    },
+    {
+      "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "bytes": 5456
+    },
+    {
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "bytes": 15258
+    },
+    {
+      "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "bytes": 5109
+    },
+    {
+      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "bytes": 11204
+    },
+    {
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "bytes": 23329
+    },
+    {
+      "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+      "bytes": 16220
+    },
+    {
+      "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "bytes": 3863
+    },
+    {
+      "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "bytes": 1817
+    },
+    {
+      "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "bytes": 1232
+    },
+    {
+      "path": "lean4/PrimitiveDifference.lean",
+      "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "bytes": 6978
+    },
+    {
+      "path": "lean4/Reasoning/ReportClosure.lean",
+      "sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+      "bytes": 10463
+    },
+    {
+      "path": "lean4/Reasoning/ReportDescent.lean",
+      "sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "bytes": 9628
+    },
+    {
+      "path": "lean4/RetentionAndRefusal.lean",
+      "sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "bytes": 23548
+    },
+    {
+      "path": "lean4/SideRecordMinimum.lean",
+      "sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "bytes": 27313
+    },
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "bytes": 32032
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+      "sha256": "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b",
+      "bytes": 29342
+    },
+    {
+      "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "bytes": 15032
+    }
+  ],
+  "selection": "All eight named LGGR packages, with every historical source row indexed. Fifteen cognitive-warfare manuscripts (000–014), the institutional-darkening paper and its ledger, and relevant primitive, reasoning, Bell, side-record and institutional owners. Physical extensions, legacy build trees and other unrelated archive series lie outside the stated question.",
+  "technology": "Local source inspections and newly executed checks are distinguished in the claim and receipt records. Git tree IDs cover the inventory; a directory hash is not a proof.",
+  "external_background": [
+    {
+      "title": "Functional Compression Through Graph Coloring",
+      "url": "https://devavrat.mit.edu/wp-content/uploads/2017/10/Functional-compression-through-graph-coloring.pdf",
+      "role": "Primary-source precedent for the characteristic graph; no rate result imported."
+    },
+    {
+      "title": "The Extended Mind",
+      "url": "https://www.jstor.org/stable/3328150",
+      "role": "Primary philosophical orientation for the notebook comparison; no behavioral evidence imported."
+    }
+  ]
+}

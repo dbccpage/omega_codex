@@ -1,0 +1,688 @@
+[
+  {
+    "claim_id": "IK-CLM-0301",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 17
+      }
+    ],
+    "source_statement": "Both closed archives answer the constant question alone.",
+    "formal_statement": "On all four (a,b) cases, empty receiver records determine only the constant among a, b, XOR and the constant.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Four assigned binary pairs",
+      "No message can reach the recipient",
+      "Declared four-question family"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Four assigned binary pairs",
+      "No message can reach the recipient",
+      "Declared four-question family"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "A different question domain or an opened interface changes availability."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/01_unopened_box"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0302",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 18
+      }
+    ],
+    "source_statement": "A two-bit address and a one-bit answer recover the selected entry in all 64 table/query trials.",
+    "formal_statement": "For every binary table of length four and each of the four chosen addresses, the fixed two-bit address code followed by a one-bit ideal return yields the requested entry. Each response alone leaves eight possible tables at that address.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Perfect addressed lookup",
+      "Shared two-bit address code",
+      "Four arbitrary independent entries"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Perfect addressed lookup",
+      "Shared two-bit address code",
+      "Four arbitrary independent entries"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "Setup and verification require supplied conventions."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/02_indexed_oracle"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0303",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 19
+      }
+    ],
+    "source_statement": "rereading a locally and receiving a fresh correct a leave the two prior classes intact.",
+    "formal_statement": "For (a,b) in {0,1} squared, the observation partitions of a and (a,a) coincide; (a,b) has four classes. Confirmation consumes one source access and one return bit in the fixed-slot protocol.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Correct retained prior a",
+      "Fixed question slot",
+      "Granted source truth and event identity"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Correct retained prior a",
+      "Fixed question slot",
+      "Granted source truth and event identity"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "The experiment neither authenticates an open channel nor measures subjective confidence."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/03_known_answer"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0304",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 20
+      }
+    ],
+    "source_statement": "The lookup learner reproduces all sixteen four-label records and answers all 64 previously seen prompts.",
+    "formal_statement": "For every binary-affine rule on three-bit inputs, the keyed dictionary learner copies its four training labels and answers every seen key, then abstains at all four unseen keys. The same observed labels distinguish every rule.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Dictionary lookup with abstention on absent keys",
+      "Four fixed training keys",
+      "Literal versus held-out task readout"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Dictionary lookup with abstention on absent keys",
+      "Four fixed training keys",
+      "Literal versus held-out task readout"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "Other learners with a public rule family can use those records."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/04_copy_without_application"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0305",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 21
+      }
+    ],
+    "source_statement": "Four labels teach each of sixteen affine rules on three-bit inputs, including four previously unqueried answers per rule.",
+    "formal_statement": "For every affine rule on F2 cubed, training the table-consensus learner at 0,1,2,4 determines every output. Its four newly computed labels at 3,5,6,7 train a disconnected newcomer who answers all original keys. Each stage passes 64/64 unseen-key trials.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Sixteen-row public rule family",
+      "Generic table-consensus interpreter",
+      "Four scheduled binary lesson slots",
+      "Onward use after disconnection"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Sixteen-row public rule family",
+      "Generic table-consensus interpreter",
+      "Four scheduled binary lesson slots",
+      "Onward use after disconnection"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "The initial interpreter, rule table and schedules are priced. Human learning or the least possible setup cost remains untested."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/05_structured_compression"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0306",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 22
+      }
+    ],
+    "source_statement": "The two cases 00 and 01 share report a=0 and require different b.",
+    "formal_statement": "In the four-pair domain, a one-bit b supplements a for the profile (a,b,a XOR b), while any zero-bit supplement leaves the pair 00,01 unresolved. Among the 16 deterministic reconstructions from a, the minimum worst-case Hamming loss is one on the two-coordinate object.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Full-answer sender",
+      "Receiver retains a",
+      "Deterministic fixed bits",
+      "Worst-case Hamming loss for approximate copying"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Full-answer sender",
+      "Receiver retains a",
+      "Deterministic fixed bits",
+      "Worst-case Hamming loss for approximate copying"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "A partially observing sender faces a different bound."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [
+      "IK-CLM-0001"
+    ],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/06_missing_distinction"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0307",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 23
+      }
+    ],
+    "source_statement": "Comparing food value with personal effort changes one of four initially salient choices.",
+    "formal_statement": "Among food values 2,5 and effort levels 1,4, applying the participant's chosen value-greater-than-effort rule changes one of four initial get-up actions. A local note storing one of two effort levels reproduces all four later comparisons after forgetting.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Chosen value and effort numbers",
+      "Local reconsideration rule",
+      "One external notebook bit",
+      "No interpersonal messages"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Chosen value and effort numbers",
+      "Local reconsideration rule",
+      "One external notebook bit",
+      "No interpersonal messages"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "A formal preference rule supplies its own success criterion. Its outputs provide no observations of a person's experience."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/07_internal_reflection"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0308",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 24
+      }
+    ],
+    "source_statement": "A silent actor with both rule labels answers all twelve questions locally.",
+    "formal_statement": "For every one of four two-bit rules a trained actor can stay silent while answering all three questions, an untrained actor can emit the same empty report, and communicating each inverted output under the unchanged reference gets zero of twelve trials correct.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Individual competence measured as later correct action",
+      "Sharing measured as current interpersonal transmission",
+      "Fixed recipient interpretation"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Individual competence measured as later correct action",
+      "Sharing measured as current interpersonal transmission",
+      "Fixed recipient interpretation"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "The finite counterexamples address specified versions of necessary and sufficient sharing. They do not address all possible meanings of knowing."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/08_silent_competence_fluent_error"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0309",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 25
+      }
+    ],
+    "source_statement": "A one-bit scope tag recovers whether the external warrant was documented.",
+    "formal_statement": "Among three cases with a positive benchmark, the bare headline merges different documented transfer warrants. Its scope-tag supplement determines the warrant, while two no-bridge cases with opposite external truth remain indistinguishable.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Correct local result",
+      "Explicit documented bridge flag",
+      "External outcome varied independently where the bridge is absent"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Correct local result",
+      "Explicit documented bridge flag",
+      "External outcome varied independently where the bridge is absent"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "A scope tag alone cannot establish external performance; the checked bridge is an explicit input."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/09_headline_transfer"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0310",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 26
+      }
+    ],
+    "source_statement": "Open access, aligned interpretation, and permission to update fix both initially wrong ledger entries.",
+    "formal_statement": "Across the four (initial ledger, truthful witness) combinations, the open correction procedure fixes both erroneous entries. Separately revoking access, reversing references, and revoking write authority each prevents both repairs; reversal also spoils both originally correct cases.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Witness retains the correct bit",
+      "Desk access gate",
+      "Reference dictionary",
+      "Explicit write mandate"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Witness retains the correct bit",
+      "Desk access gate",
+      "Reference dictionary",
+      "Explicit write mandate"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "These are stipulated access, decoding and authority controls. They yield no estimate of institutional collapse."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/experiments/10_institutional_correction"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0311",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 36
+      }
+    ],
+    "source_statement": "The three complete transcripts are 0, 110 and 111, a prefix-free set.",
+    "formal_statement": "For each binary pair, the paid conditional evidence request yields sufficient trusted operands for AND. The path costs one or three serial bits; zero bare verdicts pass the operand checker, though the direct ideal answer is correct on all four cases.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Fixed AND task",
+      "Granted source-origin operand events",
+      "Paid request bit after first operand is one",
+      "Completion-based certificate"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Fixed AND task",
+      "Granted source-origin operand events",
+      "Paid request bit after first operand is one",
+      "Completion-based certificate"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "Certificate checking presupposes the stated identity and accuracy of the operand readings."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/adaptive_evidence"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  },
+  {
+    "claim_id": "IK-CLM-0312",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 65
+      }
+    ],
+    "source_statement": "Every-member answering succeeds in every pooled, headcount-proportional row.",
+    "formal_statement": "Across all four topologies and n in {2,3,5,10}, on each of four rules and each of three questions, every member answers after the scheduled dissemination with two cells and 2n total wire bits. Under fixed total resources, all-member correct counts at n=10 are respectively 32,32,36,56 out of 120 for chain, star, ring and broadcast.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Same four cases and truthful two-bit grants",
+      "Public legal topology and schedule",
+      "Declared total or per-member resources",
+      "Actual member-local readout"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Same four cases and truthful two-bit grants",
+      "Public legal topology and schedule",
+      "Declared total or per-member resources",
+      "Actual member-local readout"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "The chosen routing, empty excess cells, fixed cell allocation, drop policy, public fanout tariff and program access are terms. Optimality across protocols is open."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/group_comparisons/rows"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited.",
+    "participant_counts": [
+      2,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0313",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 65
+      }
+    ],
+    "source_statement": "The two-teacher pupil attains 12/12 for every size, regime and topology at four wire bits including oracle grants.",
+    "formal_statement": "At all tested n and on all four topologies in both regimes, two complementary holders use distinct authorized teaching ports to train a newcomer who answers (a,b,XOR) on all four cases. At n=10 fixed-total chain, teacher 0 alone yields no decided pupil answers within eight wire bits.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Two authorized teaching ports",
+      "Fresh two-cell learner",
+      "Held-out XOR application",
+      "Shared learner table and scheduled prompts"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Two authorized teaching ports",
+      "Fresh two-cell learner",
+      "Held-out XOR application",
+      "Shared learner table and scheduled prompts"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "Changing which teaching ports are legally accessible changes the task."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/group_comparisons/rows"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited.",
+    "participant_counts": [
+      2,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0314",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 67
+      }
+    ],
+    "source_statement": "The authorized actuator reads both deposits and performs the correct parity action on all four cases.",
+    "formal_statement": "For each tested n, private holders of complementary source coordinates contribute to a separately authorized two-port XOR actuator which returns the correct action on all four cases. No member can independently decide even one case's parity from its own retained input.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Two private receipt ports",
+      "Origin and honest transport granted",
+      "Authorized parity action",
+      "Members have no actuator read-back"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Two private receipt ports",
+      "Origin and honest transport granted",
+      "Authorized parity action",
+      "Members have no actuator read-back"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "The actuator is an institutional mechanism outside the member count. It does not authenticate real users."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/distributed_authorized_action"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited.",
+    "participant_counts": [
+      2,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0315",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 69
+      }
+    ],
+    "source_statement": "A common inversion produces unanimous error.",
+    "formal_statement": "For n in {2,3,5,10} on all four cases a common participant inversion yields agreement and zero correct votes despite correct source returns. A separately calibrated last actor's inverted orientation restores unanimous correctness in the dictionary variant. Private complementary records yield complete pooled information while the isolated desk has four of twelve case answers.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Truthful source grants",
+      "Fixed vote and tie rule",
+      "Individual report/transcription control",
+      "Authorized desk access"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Truthful source grants",
+      "Fixed vote and tie rule",
+      "Individual report/transcription control",
+      "Authorized desk access"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "Unanimity, reachability and truth have distinct scores here. Effects in actual groups remain empirical."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/group_perturbations"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited.",
+    "participant_counts": [
+      2,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0316",
+    "paper": "Finite communication encounters",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/encounters/Model.md",
+        "line": 73
+      }
+    ],
+    "source_statement": "Supplied bijections and changed words preserve the aligned task.",
+    "formal_statement": "On the displayed finite carriers, supplied bijections preserve the recoverable coordinate and its collision pairs. An identical word from an unmarked opposite frame loses room side; adding orientation recovers it in all four cases. Empty, singleton, duplicate, constant, incomparable and expanded-scope fixtures are checked separately.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Specified local frames",
+      "Case alignment",
+      "Supplied invertible dictionary",
+      "Explicit question family"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Specified local frames",
+      "Case alignment",
+      "Supplied invertible dictionary",
+      "Explicit question family"
+    ],
+    "status": "CHECKED",
+    "claimed_source_status": "new finite experiment",
+    "audited_standing": "exactly checked on the enumerated cases",
+    "evidence_kind": "finite executable check",
+    "verification_state": "fresh source-bound Python replay",
+    "scope_limits": [
+      "No unrestricted claim about which future questions can arise follows."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [],
+    "receipt_path": "experiments/institutional_knowledge_transfer/receipts/encounters.json",
+    "receipt_keys": [
+      "/boundary_and_representation"
+    ],
+    "mapping_note": "This specific protocol, score or countermodel is new; related general source claims are separately audited."
+  }
+]

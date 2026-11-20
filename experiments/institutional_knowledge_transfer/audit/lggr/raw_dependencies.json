@@ -1,0 +1,749 @@
+{
+  "sources": [
+    {
+      "path": "dag/derivations/lggr/derivation_dag.json",
+      "bytes": 2171724,
+      "sha256": "75130c72101a24adef33683da767c0ba519387c7e38dfcf8cb141b60f72e3c54"
+    },
+    {
+      "path": "dag/derivation_dag.json",
+      "bytes": 8470484,
+      "sha256": "404e0ced8fc0a77a0481f288de209e2ca75a96e17e333635760e436a3ed10f70"
+    }
+  ],
+  "historical_node_count": 662,
+  "historical_edges_verbatim": [
+    {
+      "from": "LGGR-C01",
+      "to": "LGGR-C02",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-L-PrimitiveDifference",
+      "to": "LGGR-C02",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C01",
+      "to": "LGGR-C03",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C01",
+      "to": "LGGR-C04",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C01",
+      "to": "LGGR-C31",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C01",
+      "to": "LGGR-C11",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C05",
+      "to": "LGGR-C29",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C04",
+      "to": "LGGR-C30",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C05",
+      "to": "LGGR-C30",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C06",
+      "to": "LGGR-C07",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C06",
+      "to": "LGGR-C08",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C01",
+      "to": "LGGR-C09",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C07",
+      "to": "LGGR-C09",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C08",
+      "to": "LGGR-C10",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C06",
+      "to": "LGGR-C12",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C07",
+      "to": "LGGR-C12",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C14",
+      "to": "LGGR-C15",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C14",
+      "to": "LGGR-C17",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C16",
+      "to": "LGGR-C19",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C19",
+      "to": "LGGR-C20",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C16",
+      "to": "LGGR-C20",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C04",
+      "to": "LGGR-C21",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C21",
+      "to": "LGGR-C37",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C21",
+      "to": "LGGR-C22",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C21",
+      "to": "LGGR-C23",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C03",
+      "to": "LGGR-C23",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C25",
+      "to": "LGGR-C26",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C27",
+      "to": "LGGR-C28",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C32",
+      "to": "LGGR-C33",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C32",
+      "to": "LGGR-C34",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C02",
+      "to": "LGGR-C35",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C12",
+      "to": "LGGR-C35",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C15",
+      "to": "LGGR-C35",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C16",
+      "to": "LGGR-C35",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C17",
+      "to": "LGGR-C35",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C19",
+      "to": "LGGR-C35",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C32",
+      "to": "LGGR-E01",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C34",
+      "to": "LGGR-E01",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-E01",
+      "to": "LGGR-E02",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C32",
+      "to": "LGGR-E03",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C33",
+      "to": "LGGR-E03",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C23",
+      "to": "LGGR-E04",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C05",
+      "to": "LGGR-E07",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C30",
+      "to": "LGGR-E07",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C02",
+      "to": "LGGR-O01",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C14",
+      "to": "LGGR-O02",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C22",
+      "to": "LGGR-O02",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C27",
+      "to": "LGGR-O04",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-C28",
+      "to": "LGGR-O04",
+      "kind": "depends_on"
+    },
+    {
+      "from": "LGGR-E07",
+      "to": "LGGR-O05",
+      "kind": "depends_on"
+    }
+  ],
+  "historical_per_node_dependencies": {
+    "LGGR-C02": [
+      "LGGR-C01",
+      "LGGR-L-PrimitiveDifference"
+    ],
+    "LGGR-C03": [
+      "LGGR-C01"
+    ],
+    "LGGR-C04": [
+      "LGGR-C01"
+    ],
+    "LGGR-C31": [
+      "LGGR-C01"
+    ],
+    "LGGR-C11": [
+      "LGGR-C01"
+    ],
+    "LGGR-C29": [
+      "LGGR-C05"
+    ],
+    "LGGR-C30": [
+      "LGGR-C04",
+      "LGGR-C05"
+    ],
+    "LGGR-C07": [
+      "LGGR-C06"
+    ],
+    "LGGR-C08": [
+      "LGGR-C06"
+    ],
+    "LGGR-C09": [
+      "LGGR-C01",
+      "LGGR-C07"
+    ],
+    "LGGR-C10": [
+      "LGGR-C08"
+    ],
+    "LGGR-C12": [
+      "LGGR-C06",
+      "LGGR-C07"
+    ],
+    "LGGR-C15": [
+      "LGGR-C14"
+    ],
+    "LGGR-C17": [
+      "LGGR-C14"
+    ],
+    "LGGR-C19": [
+      "LGGR-C16"
+    ],
+    "LGGR-C20": [
+      "LGGR-C19",
+      "LGGR-C16"
+    ],
+    "LGGR-C21": [
+      "LGGR-C04"
+    ],
+    "LGGR-C37": [
+      "LGGR-C21"
+    ],
+    "LGGR-C22": [
+      "LGGR-C21"
+    ],
+    "LGGR-C23": [
+      "LGGR-C21",
+      "LGGR-C03"
+    ],
+    "LGGR-C26": [
+      "LGGR-C25"
+    ],
+    "LGGR-C28": [
+      "LGGR-C27"
+    ],
+    "LGGR-C33": [
+      "LGGR-C32"
+    ],
+    "LGGR-C34": [
+      "LGGR-C32"
+    ],
+    "LGGR-C35": [
+      "LGGR-C02",
+      "LGGR-C12",
+      "LGGR-C15",
+      "LGGR-C16",
+      "LGGR-C17",
+      "LGGR-C19"
+    ],
+    "LGGR-E01": [
+      "LGGR-C32",
+      "LGGR-C34"
+    ],
+    "LGGR-E02": [
+      "LGGR-E01"
+    ],
+    "LGGR-E03": [
+      "LGGR-C32",
+      "LGGR-C33"
+    ],
+    "LGGR-E04": [
+      "LGGR-C23"
+    ],
+    "LGGR-E07": [
+      "LGGR-C05",
+      "LGGR-C30"
+    ],
+    "LGGR-O01": [
+      "LGGR-C02"
+    ],
+    "LGGR-O02": [
+      "LGGR-C14",
+      "LGGR-C22"
+    ],
+    "LGGR-O04": [
+      "LGGR-C27",
+      "LGGR-C28"
+    ],
+    "LGGR-O05": [
+      "LGGR-E07"
+    ]
+  },
+  "explicit_only": [],
+  "node_field_only": [],
+  "historical_union_scc_cycles": [],
+  "archive_rows_with_historical_derivation_parents": [],
+  "canonical_lggr_induced_edges": [
+    {
+      "from": "DER-16001",
+      "to": "DER-16002",
+      "kind": "derives",
+      "note": "DER-16002 derives from DER-16001."
+    },
+    {
+      "from": "DER-16001",
+      "to": "DER-16003",
+      "kind": "derives",
+      "note": "DER-16003 derives from DER-16001."
+    },
+    {
+      "from": "DER-16001",
+      "to": "DER-16004",
+      "kind": "derives",
+      "note": "DER-16004 derives from DER-16001."
+    },
+    {
+      "from": "DER-16006",
+      "to": "DER-16007",
+      "kind": "derives",
+      "note": "DER-16007 derives from DER-16006."
+    },
+    {
+      "from": "DER-16006",
+      "to": "DER-16008",
+      "kind": "derives",
+      "note": "DER-16008 derives from DER-16006."
+    },
+    {
+      "from": "DER-16001",
+      "to": "DER-16009",
+      "kind": "derives",
+      "note": "DER-16009 derives from DER-16001."
+    },
+    {
+      "from": "DER-16007",
+      "to": "DER-16009",
+      "kind": "derives",
+      "note": "DER-16009 derives from DER-16007."
+    },
+    {
+      "from": "DER-16008",
+      "to": "DER-16010",
+      "kind": "derives",
+      "note": "DER-16010 derives from DER-16008."
+    },
+    {
+      "from": "DER-16001",
+      "to": "DER-16011",
+      "kind": "derives",
+      "note": "DER-16011 derives from DER-16001."
+    },
+    {
+      "from": "DER-16006",
+      "to": "DER-16012",
+      "kind": "derives",
+      "note": "DER-16012 derives from DER-16006."
+    },
+    {
+      "from": "DER-16007",
+      "to": "DER-16012",
+      "kind": "derives",
+      "note": "DER-16012 derives from DER-16007."
+    },
+    {
+      "from": "DER-16014",
+      "to": "DER-16015",
+      "kind": "derives",
+      "note": "DER-16015 derives from DER-16014."
+    },
+    {
+      "from": "DER-16014",
+      "to": "DER-16017",
+      "kind": "derives",
+      "note": "DER-16017 derives from DER-16014."
+    },
+    {
+      "from": "DER-16016",
+      "to": "DER-16019",
+      "kind": "derives",
+      "note": "DER-16019 derives from DER-16016."
+    },
+    {
+      "from": "DER-16019",
+      "to": "DER-16020",
+      "kind": "derives",
+      "note": "DER-16020 derives from DER-16019."
+    },
+    {
+      "from": "DER-16016",
+      "to": "DER-16020",
+      "kind": "derives",
+      "note": "DER-16020 derives from DER-16016."
+    },
+    {
+      "from": "DER-16004",
+      "to": "DER-16021",
+      "kind": "derives",
+      "note": "DER-16021 derives from DER-16004."
+    },
+    {
+      "from": "DER-16021",
+      "to": "DER-16022",
+      "kind": "derives",
+      "note": "DER-16022 derives from DER-16021."
+    },
+    {
+      "from": "DER-16021",
+      "to": "DER-16023",
+      "kind": "derives",
+      "note": "DER-16023 derives from DER-16021."
+    },
+    {
+      "from": "DER-16003",
+      "to": "DER-16023",
+      "kind": "derives",
+      "note": "DER-16023 derives from DER-16003."
+    },
+    {
+      "from": "DER-16025",
+      "to": "DER-16026",
+      "kind": "derives",
+      "note": "DER-16026 derives from DER-16025."
+    },
+    {
+      "from": "DER-16027",
+      "to": "DER-16028",
+      "kind": "derives",
+      "note": "DER-16028 derives from DER-16027."
+    },
+    {
+      "from": "DER-16005",
+      "to": "DER-16029",
+      "kind": "derives",
+      "note": "DER-16029 derives from DER-16005."
+    },
+    {
+      "from": "DER-16004",
+      "to": "DER-16030",
+      "kind": "derives",
+      "note": "DER-16030 derives from DER-16004."
+    },
+    {
+      "from": "DER-16005",
+      "to": "DER-16030",
+      "kind": "derives",
+      "note": "DER-16030 derives from DER-16005."
+    },
+    {
+      "from": "DER-16001",
+      "to": "DER-16031",
+      "kind": "derives",
+      "note": "DER-16031 derives from DER-16001."
+    },
+    {
+      "from": "DER-16032",
+      "to": "DER-16033",
+      "kind": "derives",
+      "note": "DER-16033 derives from DER-16032."
+    },
+    {
+      "from": "DER-16032",
+      "to": "DER-16034",
+      "kind": "derives",
+      "note": "DER-16034 derives from DER-16032."
+    },
+    {
+      "from": "DER-16002",
+      "to": "DER-16035",
+      "kind": "derives",
+      "note": "DER-16035 derives from DER-16002."
+    },
+    {
+      "from": "DER-16012",
+      "to": "DER-16035",
+      "kind": "derives",
+      "note": "DER-16035 derives from DER-16012."
+    },
+    {
+      "from": "DER-16015",
+      "to": "DER-16035",
+      "kind": "derives",
+      "note": "DER-16035 derives from DER-16015."
+    },
+    {
+      "from": "DER-16016",
+      "to": "DER-16035",
+      "kind": "derives",
+      "note": "DER-16035 derives from DER-16016."
+    },
+    {
+      "from": "DER-16017",
+      "to": "DER-16035",
+      "kind": "derives",
+      "note": "DER-16035 derives from DER-16017."
+    },
+    {
+      "from": "DER-16019",
+      "to": "DER-16035",
+      "kind": "derives",
+      "note": "DER-16035 derives from DER-16019."
+    },
+    {
+      "from": "DER-16021",
+      "to": "DER-16037",
+      "kind": "derives",
+      "note": "DER-16037 derives from DER-16021."
+    },
+    {
+      "from": "DER-16001",
+      "to": "DER-16038",
+      "kind": "derives",
+      "note": "DER-16038 consolidates constructive Lean inventory from DER-16001."
+    },
+    {
+      "from": "DER-16032",
+      "to": "OWE-8101",
+      "kind": "extends_to",
+      "note": "DER-16032 extends to empirical observation OWE-8101."
+    },
+    {
+      "from": "DER-16034",
+      "to": "OWE-8101",
+      "kind": "extends_to",
+      "note": "DER-16034 extends to empirical observation OWE-8101."
+    },
+    {
+      "from": "OWE-8101",
+      "to": "OWE-8102",
+      "kind": "extends_to",
+      "note": "OWE-8101 extends to empirical observation OWE-8102."
+    },
+    {
+      "from": "DER-16032",
+      "to": "OWE-8103",
+      "kind": "extends_to",
+      "note": "DER-16032 extends to empirical observation OWE-8103."
+    },
+    {
+      "from": "DER-16033",
+      "to": "OWE-8103",
+      "kind": "extends_to",
+      "note": "DER-16033 extends to empirical observation OWE-8103."
+    },
+    {
+      "from": "DER-16023",
+      "to": "OWE-8104",
+      "kind": "extends_to",
+      "note": "DER-16023 extends to empirical observation OWE-8104."
+    },
+    {
+      "from": "DER-16005",
+      "to": "OWE-8107",
+      "kind": "extends_to",
+      "note": "DER-16005 extends to empirical observation OWE-8107."
+    },
+    {
+      "from": "DER-16030",
+      "to": "OWE-8107",
+      "kind": "extends_to",
+      "note": "DER-16030 extends to empirical observation OWE-8107."
+    },
+    {
+      "from": "DER-16002",
+      "to": "OWE-8108",
+      "kind": "extends_to",
+      "note": "DER-16002 extends to open obligation OWE-8108."
+    },
+    {
+      "from": "DER-16014",
+      "to": "OWE-8109",
+      "kind": "extends_to",
+      "note": "DER-16014 extends to open obligation OWE-8109."
+    },
+    {
+      "from": "DER-16022",
+      "to": "OWE-8109",
+      "kind": "extends_to",
+      "note": "DER-16022 extends to open obligation OWE-8109."
+    },
+    {
+      "from": "DER-16027",
+      "to": "OWE-8111",
+      "kind": "extends_to",
+      "note": "DER-16027 extends to open obligation OWE-8111."
+    },
+    {
+      "from": "DER-16028",
+      "to": "OWE-8111",
+      "kind": "extends_to",
+      "note": "DER-16028 extends to open obligation OWE-8111."
+    },
+    {
+      "from": "OWE-8107",
+      "to": "OWE-8112",
+      "kind": "extends_to",
+      "note": "OWE-8107 extends to open obligation OWE-8112."
+    },
+    {
+      "from": "DER-16038",
+      "to": "OWE-8113",
+      "kind": "extends_to",
+      "note": "DER-16038 constructive inventory isolates choice-bearing declarations in OWE-8113."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8114",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8114."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8115",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8115."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8116",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8116."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8117",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8117."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8118",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8118."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8119",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8119."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8120",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8120."
+    },
+    {
+      "from": "DER-16001",
+      "to": "OWE-8121",
+      "kind": "extends_to",
+      "note": "DER-16001 registers archive paper package obligation OWE-8121."
+    }
+  ],
+  "canonical_lggr_induced_scc_cycles": [],
+  "scope": "All 662 historical LGGR nodes. The separate Omega slice uses only the induced listed LGGR canonical IDs. Source dependency, custody, lexical import and scholarly reference are distinct relationships."
+}

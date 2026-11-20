@@ -1,0 +1,63 @@
+{
+  "graph_sha256": "9f8cca702d7e7148e46b99650cdc0a2907263fffbfef8c0e1a6d350838b6ff65",
+  "html_sha256": "fe00bfe9537fb776e23d9c0cdb7aab35505b29c77d2f0194bdca6b1ce29a2b13",
+  "engine": "157.0.4341.60",
+  "network_requests": [],
+  "tested_filters": {
+    "claim-filter": {
+      "value": "IK-CLM-0126",
+      "nodes": 1,
+      "edges": 0
+    },
+    "dag-filter": {
+      "value": "OWE-8120",
+      "nodes": 7,
+      "edges": 0
+    },
+    "paper-filter": {
+      "value": "LGGR IV",
+      "nodes": 3,
+      "edges": 0
+    },
+    "status-filter": {
+      "value": "REFUTED",
+      "nodes": 4,
+      "edges": 0
+    },
+    "participant-filter": {
+      "value": "5",
+      "nodes": 5,
+      "edges": 0
+    },
+    "obligation-filter": {
+      "value": "IK-OBL-HUMAN",
+      "nodes": 5,
+      "edges": 0
+    }
+  },
+  "view_counts": {
+    "overview": {
+      "nodes": 19,
+      "edges": 13
+    },
+    "all": {
+      "nodes": 725,
+      "edges": 1040
+    },
+    "ancestry": {
+      "nodes": 42,
+      "edges": 47
+    },
+    "bridges": {
+      "nodes": 8,
+      "edges": 5
+    }
+  },
+  "page_errors": [],
+  "keyboard_selection": "IK-CLM-0126",
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "result": "passed"
+}

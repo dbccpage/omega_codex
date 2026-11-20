@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1446 1140" width="1446" height="1140" role="img" aria-labelledby="title desc">
+<title id="title">Institutional knowledge transfer</title>
+<desc id="desc">Columns show supported dependency depth. Rows identify construction. Every line joins a recorded pair of nodes.</desc>
+<metadata id="render-metadata">{&quot;graph_sha256&quot;:&quot;9f8cca702d7e7148e46b99650cdc0a2907263fffbfef8c0e1a6d350838b6ff65&quot;,&quot;view&quot;:&quot;bridges&quot;,&quot;node_ids&quot;:[&quot;IK-OBL-ALIGN&quot;,&quot;IK-OBL-FOUND&quot;,&quot;IK-OBL-HUMAN&quot;,&quot;IK-OBL-LIVE&quot;,&quot;IK-NODE-0416&quot;,&quot;IK-NODE-0014&quot;,&quot;IK-NODE-0011&quot;,&quot;IK-NODE-0203&quot;],&quot;edge_ids&quot;:[&quot;IK-EDGE-49B14093F18090&quot;,&quot;IK-EDGE-48D0EC8528FF83&quot;,&quot;IK-EDGE-1C270A2E72C160&quot;,&quot;IK-EDGE-86543810C4E73B&quot;,&quot;IK-EDGE-3B4AACD48ED36B&quot;],&quot;depth_rule&quot;:&quot;longest supported dependency path on the proof-edge SCC condensation&quot;}</metadata>
+<defs><marker id="ar-support" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#446e61"/></marker><marker id="ar-bridge" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#98611f"/></marker><marker id="ar-counter" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#a0474d"/></marker><marker id="ar-record" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#5c7484"/></marker><marker id="ar-reference" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 Z" fill="#8b948c"/></marker></defs>
+<rect x="0" y="0" width="1446" height="1140" rx="0" fill="#f5f4ee" stroke="none"/>
+<text x="24" y="43" fill="#142a29" font-size="30" font-family="Georgia,serif" font-weight="400">Open bridges in communication and teaching</text>
+<text x="25" y="70" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Horizontal position counts supported prerequisites. Rows identify the kind of construction.</text>
+<text x="162" y="104" fill="#485957" font-size="12" font-family="Consolas,monospace" font-weight="650">DEPTH 0</text>
+<polyline points="162,109 426,109" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="494" y="104" fill="#485957" font-size="12" font-family="Consolas,monospace" font-weight="650">DEPTH 1</text>
+<polyline points="494,109 758,109" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="826" y="104" fill="#485957" font-size="12" font-family="Consolas,monospace" font-weight="650">DEPTH 2</text>
+<polyline points="826,109 1090,109" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="1158" y="104" fill="#485957" font-size="12" font-family="Consolas,monospace" font-weight="650">DEPTH 3</text>
+<polyline points="1158,109 1422,109" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<rect x="0" y="118" width="1446" height="554" rx="0" fill="#ecefe7" stroke="none"/>
+<polyline points="0,118 1446,118" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="18" y="150" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Institutional</text>
+<text x="18" y="168" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="650">coordination</text>
+<rect x="0" y="672" width="1446" height="219" rx="0" fill="#f5f4ee" stroke="none"/>
+<polyline points="0,672 1446,672" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="18" y="704" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Receiver</text>
+<text x="18" y="722" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="650">competence</text>
+<rect x="0" y="891" width="1446" height="219" rx="0" fill="#ecefe7" stroke="none"/>
+<polyline points="0,891 1446,891" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="18" y="923" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Primitive</text>
+<text x="18" y="941" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="650">distinctions and</text>
+<text x="18" y="959" fill="#485957" font-size="15" font-family="Segoe UI,Arial,sans-serif" font-weight="650">supplied objects</text>
+<path data-edge="IK-EDGE-49B14093F18090" data-kind="proposed-bridge" d="M 426.0,189.5 C 456.6,189.5 463.4,772.5 494.0,772.5" fill="none" stroke="#98611f" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#ar-bridge)"><title>proposed-bridge · Boundary of an extension; the conditional local result keeps its stated standing.</title></path>
+<path data-edge="IK-EDGE-48D0EC8528FF83" data-kind="proposed-bridge" d="M 426.0,320.5 C 755.4,320.5 828.6,991.5 1158.0,991.5" fill="none" stroke="#98611f" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#ar-bridge)"><title>proposed-bridge · Boundary of an extension; the conditional local result keeps its stated standing.</title></path>
+<path data-edge="IK-EDGE-1C270A2E72C160" data-kind="proposed-bridge" d="M 426.0,451.5 C 456.6,451.5 463.4,218.5 494.0,218.5" fill="none" stroke="#98611f" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#ar-bridge)"><title>proposed-bridge · Boundary of an extension; the conditional local result keeps its stated standing.</title></path>
+<path data-edge="IK-EDGE-86543810C4E73B" data-kind="proposed-bridge" d="M 426.0,582.5 C 606.0,582.5 646.0,218.5 826.0,218.5" fill="none" stroke="#98611f" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#ar-bridge)"><title>proposed-bridge · Boundary of an extension; the conditional local result keeps its stated standing.</title></path>
+<path data-edge="IK-EDGE-3B4AACD48ED36B" data-kind="proposed-bridge" d="M 426.0,582.5 C 456.6,582.5 463.4,218.5 494.0,218.5" fill="none" stroke="#98611f" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#ar-bridge)"><title>proposed-bridge · Boundary of an extension; the conditional local result keeps its stated standing.</title></path>
+<g data-node="IK-OBL-ALIGN" data-depth="0" data-band="0" data-x="162" data-y="133" data-width="264" data-height="113" transform="translate(162,133)"><title>Grounding a common reference</title>
+<rect x="0" y="0" width="264" height="113" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<polyline points="1,12 1,101" fill="none" stroke="#865816" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="17,15 15,15 15,27 18,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="24,15 27,15 27,27 25,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,17 21,22" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,25 21,26" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#865816" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">OPEN</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">obligation</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Grounding a common</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">reference</text>
+<polyline points="15,82 249,82" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="96" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-OBL-ALIGN</text>
+</g>
+<g data-node="IK-OBL-FOUND" data-depth="0" data-band="0" data-x="162" data-y="264" data-width="264" data-height="113" transform="translate(162,264)"><title>From witnessed relation to communicating roles</title>
+<rect x="0" y="0" width="264" height="113" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<polyline points="1,12 1,101" fill="none" stroke="#865816" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="17,15 15,15 15,27 18,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="24,15 27,15 27,27 25,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,17 21,22" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,25 21,26" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#865816" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">OPEN</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">obligation</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">From witnessed relation to</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">communicating roles</text>
+<polyline points="15,82 249,82" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="96" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-OBL-FOUND</text>
+</g>
+<g data-node="IK-OBL-HUMAN" data-depth="0" data-band="0" data-x="162" data-y="395" data-width="264" data-height="113" transform="translate(162,395)"><title>Transfer to human reflective activity</title>
+<rect x="0" y="0" width="264" height="113" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<polyline points="1,12 1,101" fill="none" stroke="#865816" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="17,15 15,15 15,27 18,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="24,15 27,15 27,27 25,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,17 21,22" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,25 21,26" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#865816" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">OPEN</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">obligation</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Transfer to human reflective</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">activity</text>
+<polyline points="15,82 249,82" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="96" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-OBL-HUMAN</text>
+</g>
+<g data-node="IK-OBL-LIVE" data-depth="0" data-band="0" data-x="162" data-y="526" data-width="264" data-height="113" transform="translate(162,526)"><title>From an oracle protocol to institutional correction</title>
+<rect x="0" y="0" width="264" height="113" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<polyline points="1,12 1,101" fill="none" stroke="#865816" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="17,15 15,15 15,27 18,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="24,15 27,15 27,27 25,27" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,17 21,22" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,25 21,26" fill="none" stroke="#865816" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#865816" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">OPEN</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">obligation</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">From an oracle protocol to</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">institutional correction</text>
+<polyline points="15,82 249,82" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="96" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-OBL-LIVE</text>
+</g>
+<g data-node="IK-NODE-0416" data-depth="1" data-band="0" data-x="494" data-y="133" data-width="264" data-height="171" transform="translate(494,133)"><title>The proposed council advantage</title>
+<rect x="0" y="0" width="264" height="171" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<desc>Terms. chosen · Four roles · chosen · Matched budgets · chosen · Held-out outcomes</desc>
+<polyline points="1,12 1,159" fill="none" stroke="#785218" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="16,26 16,22" fill="none" stroke="#785218" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="21,26 21,18" fill="none" stroke="#785218" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="26,26 26,15" fill="none" stroke="#785218" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#785218" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">CONJECTURE</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">empirical claim</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">The proposed council</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">advantage</text>
+<text x="15" y="89" fill="#785218" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Terms  3 chosen</text>
+<text x="15" y="104" fill="#785218" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">2 open obligations</text>
+<polyline points="15,112 249,112" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="126" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-CLM-0416</text>
+<text x="15" y="140" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">DAG no exact reference</text>
+<text x="15" y="154" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-NODE-0416</text>
+</g>
+<g data-node="IK-NODE-0014" data-depth="2" data-band="0" data-x="826" data-y="133" data-width="264" data-height="171" transform="translate(826,133)"><title>Two participants, one joint action</title>
+<rect x="0" y="0" width="264" height="171" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<desc>Terms. chosen · Specified participation window · chosen · Fixed meaning of sharing · chosen · Declared action or attribution target</desc>
+<polyline points="1,12 1,159" fill="none" stroke="#205a75" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="16,16 26,16 26,26 16,26 16,16" fill="none" stroke="#205a75" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="18,21 20,23 24,19" fill="none" stroke="#205a75" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#205a75" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">CHECKED</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">finite check</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Two participants, one joint</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">action</text>
+<text x="15" y="89" fill="#205a75" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Terms  3 chosen</text>
+<text x="15" y="104" fill="#205a75" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">1 open obligation</text>
+<polyline points="15,112 249,112" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="126" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-CLM-0014</text>
+<text x="15" y="140" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">DAG no exact reference</text>
+<text x="15" y="154" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-NODE-0014</text>
+</g>
+<g data-node="IK-NODE-0011" data-depth="1" data-band="1" data-x="494" data-y="687" data-width="264" data-height="171" transform="translate(494,687)"><title>Copying suffices for novel application</title>
+<rect x="0" y="0" width="264" height="171" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<desc>Terms. chosen · Specified participation window · chosen · Fixed meaning of sharing · chosen · Declared action or attribution target</desc>
+<polyline points="1,12 1,159" fill="none" stroke="#973e40" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="16,16 26,16 26,26 16,26 16,16" fill="none" stroke="#973e40" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="18,21 20,23 24,19" fill="none" stroke="#973e40" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#973e40" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">REFUTED</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">finite check</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Copying suffices for novel</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">application</text>
+<text x="15" y="89" fill="#973e40" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Terms  3 chosen</text>
+<text x="15" y="104" fill="#973e40" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">1 open obligation</text>
+<polyline points="15,112 249,112" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="126" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-CLM-0011</text>
+<text x="15" y="140" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">DAG no exact reference</text>
+<text x="15" y="154" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-NODE-0011</text>
+</g>
+<g data-node="IK-NODE-0203" data-depth="3" data-band="4" data-x="1158" data-y="906" data-width="264" data-height="171" transform="translate(1158,906)"><title>Witnessed irreflexive difference</title>
+<rect x="0" y="0" width="264" height="171" rx="8" fill="#fffefa" stroke="#d4d8ce"/>
+<desc>Terms. chosen · Carrier and relation · chosen · Local witness and irreflexivity for the inequality conclusion</desc>
+<polyline points="1,12 1,159" fill="none" stroke="#245b50" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="21,15 25,17 27,21 25,25 21,27 17,25 15,21 17,17 21,15" fill="none" stroke="#245b50" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="18,21 20,23 24,19" fill="none" stroke="#245b50" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="35" y="25" fill="#245b50" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="650">PROVED</text>
+<text x="130" y="25" fill="#485957" font-size="11" font-family="Segoe UI,Arial,sans-serif" font-weight="400">theorem</text>
+<text x="15" y="48" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">Witnessed irreflexive</text>
+<text x="15" y="69" fill="#142a29" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="650">difference</text>
+<text x="15" y="89" fill="#245b50" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">Terms  2 chosen</text>
+<text x="15" y="104" fill="#245b50" font-size="12" font-family="Segoe UI,Arial,sans-serif" font-weight="400">1 open obligation</text>
+<polyline points="15,112 249,112" fill="none" stroke="#d4d8ce" stroke-width="1" stroke-linejoin="round"/>
+<text x="15" y="126" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-CLM-0203</text>
+<text x="15" y="140" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">DAG DER-01</text>
+<text x="15" y="154" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">IK-NODE-0203</text>
+</g>
+<text x="22" y="1131" fill="#485957" font-size="11" font-family="Consolas,monospace" font-weight="400">8 nodes · 5 links · bridges view</text>
+</svg>

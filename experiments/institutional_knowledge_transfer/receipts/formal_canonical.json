@@ -1,0 +1,2402 @@
+{
+  "revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "id": "IK-RCT-FORMAL-02",
+  "state": "Fresh inspection of cached proofs plus historical source-bound kernel receipts",
+  "cache_revision": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "cache_artifacts": {
+    "lean4/PrimitiveDifference.lean": {
+      "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "olean_sha256": "4e92d2c254c746f6b529d25d3b63121b739bb237e2e61406499ca7fe36ee89e3",
+      "lake_trace_sha256": "8383bce74c8ac795633c65d41306f3312d1f3b70fa0795cf010665d36ebff71a",
+      "lake_output_key": "0f0d10ac7e23743d"
+    },
+    "lean4/RetentionAndRefusal.lean": {
+      "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "olean_sha256": "d24d5c7af42aae804d993d9a0a30a7e5a957e430a59800e7f94280faca74568a",
+      "lake_trace_sha256": "3ae78fc3af729d4cb5303d86f37d8da0fef9cb402677fe12fc1da4a9e1f52232",
+      "lake_output_key": "0f0ec7dd40d65ed3"
+    },
+    "lean4/TorsorAndOperations.lean": {
+      "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "olean_sha256": "b189bd1595acacdbe03346294675ab48f80963159ab1d3c94b64b868322655ed",
+      "lake_trace_sha256": "7e375a84fafef7d5b6b08622591dbd89b01f3742195b7da9bbb24ce11245e47c",
+      "lake_output_key": "98367fc504387583"
+    },
+    "lean4/ZeroEquivalence.lean": {
+      "source_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "olean_sha256": "72cb6f95cbd51cfaae822685f4e0429bd5932a87040bdf16fa71d5df877d40dc",
+      "lake_trace_sha256": "858e2c259fdb008e0bad681c436e66908bbaca3b4786737b2d701e658f7433c7",
+      "lake_output_key": "6145de548c7a98fa"
+    },
+    "lean4/MirrorNonIdentification.lean": {
+      "source_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "olean_sha256": "d6d94ea108d05f34c88f47f918e2db99d2ead7554b4329eeed9682269a3de56c",
+      "lake_trace_sha256": "c82f4418d1020db092f601ebde95be3c3246662198e0b833b6a8748397097de8",
+      "lake_output_key": "8bcb0e614e26b286"
+    },
+    "lean4/Reasoning/ReportDescent.lean": {
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "olean_sha256": "d84bb193020d48c219aad0033393cf6e26c63d597a03d895e6e7e5a7bd4d1899",
+      "lake_trace_sha256": "1eb743ab5069880572a3f09c98af08ca944d14dd085c9ec756c71da75e62f79d",
+      "lake_output_key": "2bb7da36830e9b82"
+    },
+    "lean4/Reasoning/ReportClosure.lean": {
+      "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+      "olean_sha256": "ce79e97221fd2e9cb115a17d6622915bc893789b44c246692ab8f256dfd301b3",
+      "lake_trace_sha256": "8b5aa0659e790a8360909431d8be852a9d7bf153ff9daa72671ae28aa62de7ff",
+      "lake_output_key": "3dad8de51ec10cea"
+    },
+    "lean4/Reasoning/WalkHolonomy.lean": {
+      "source_sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+      "olean_sha256": "d4ff0e53cc8460fe8cda8b5dd2cd62d697dc8718f0bb7d1ac20b9db3ce35fefb",
+      "lake_trace_sha256": "0b5ee3ed10a8e02e5f2b72bacc5ba5e54d62f081732c2e335160626b77d5b2fa",
+      "lake_output_key": "3255fdd9453ebce5"
+    },
+    "lean4/SideRecordMinimum.lean": {
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "olean_sha256": "964991cf2c26bb08eb76a6247b70dc7aedb303f05ebda243261a5cba284f234b",
+      "lake_trace_sha256": "cfe1d7777d1a5e223294e8016edab53c0689268893e14cfa56641670cfb4251e",
+      "lake_output_key": "53262c9c173b475d"
+    },
+    "lean4/ProfilePreorderAndGenerator.lean": {
+      "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "olean_sha256": "24a54aedf0a9ade4328bd07aa40140e873bec123bc4079ca418e2d11f39c6ac9",
+      "lake_trace_sha256": "d09762c5f771c1c1a0d5a3e1c356679e935839a6996687b5e26a277920f0485c",
+      "lake_output_key": "7df24bac1b33755e"
+    },
+    "lean4/Computation/BinaryCoding.lean": {
+      "source_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+      "olean_sha256": "ed3ca499f8f1c6230bd911cf72db0d1f81f584f38c034feb62bf88bb34b2657c",
+      "lake_trace_sha256": "3b2ae81d39fa58d453e426667445385c0f80b2435615df7c585cd200aed9738a",
+      "lake_output_key": "cb1c42ee110a18c2"
+    },
+    "lean4/WitnessedDifference/SequentialRetention.lean": {
+      "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "olean_sha256": "4a2fa185f80b1ac9b37efcb3a88e7e90222fa93ba9ab96c0de43282377fb96c7",
+      "lake_trace_sha256": "9a93ce40433e54ad2835e4aa606f47dcfe53f874292c8df711f17b4090c8ab79",
+      "lake_output_key": "4d39729c6cc07ce3"
+    },
+    "lean4/CognitiveWarfare/ObserverCompletion.lean": {
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "olean_sha256": "5d7ec539f96385acdf64f0655e777630eed51ced23ac5e7e406989d9878bd56b",
+      "lake_trace_sha256": "e4d118902104f495da62ec785770b3b3db27c5f927ed54cf5af97f8dc20a75c0",
+      "lake_output_key": "846b31c7a5bbb281"
+    },
+    "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": {
+      "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+      "olean_sha256": "1eba4cabce9652d9e0a94bb8b1ae002ecc51c3cb3ac63ea3f0f0c84876b5ee21",
+      "lake_trace_sha256": "4538798a0b40c6cad0688a8811f67658de6123ef55d104c7536089311b46c980",
+      "lake_output_key": "2633dc8d10784df7"
+    },
+    "lean4/CognitiveWarfare/BenchmarkWarrant.lean": {
+      "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "olean_sha256": "17095850f45abf65c61d7f353a2ac8291f08cbd081b388e984662dfc839e4288",
+      "lake_trace_sha256": "2b8e2e34bda0644983c2012e995a2580a232bd46109c0948ec9bd896250ed287",
+      "lake_output_key": "c65a6d81d75c510f"
+    },
+    "lean4/CognitiveWarfare/Source/InstitutionsCore.lean": {
+      "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "olean_sha256": "f97052a524d266854fd098de18333e89877d6737b14bec899d4b99244b4fa741",
+      "lake_trace_sha256": "e1d23722d52af270f7e4bf3b7a9606c859068b29ec915aca93e22df33c76bc51",
+      "lake_output_key": "a513afd0e2c583aa"
+    },
+    "lean4/CognitiveWarfare/Source/MinimumRSI.lean": {
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "olean_sha256": "a10ffd608c0ac0021f2384e2ab428517159e1cdb3102a6cce63bf5a6fcc53fa4",
+      "lake_trace_sha256": "9a20323d6a2a48469c6af19d29fcd545ead2a450af2e2e3acc5c12f44e3059bc",
+      "lake_output_key": "78c1b3a3cc0761ab"
+    },
+    "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean": {
+      "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "olean_sha256": "5c5f43511133c2e1290fdbf2ea2dc392d686445da8210c01acc167fdcedfad2a",
+      "lake_trace_sha256": "b05f060ab3c949690b53b1e4c5faf2c54a3dbac8f76bc2ae78d5e81ebb139969",
+      "lake_output_key": "48aa1c95266b124c"
+    },
+    "lean4/CognitiveWarfare/Paper003Bell.lean": {
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "olean_sha256": "a6217138ad1b05274b6c5ad147e2af9ee4936ba1f1f3e49c8eaefe8e407f9f22",
+      "lake_trace_sha256": "e93d60189f9ae7f36bbc4f057f8b54c9f68e707bb77c4ad174e8e61510674737",
+      "lake_output_key": "34dab79ff46ab70b"
+    }
+  },
+  "modules": {
+    "PrimitiveDifference": {
+      "source": "lean4/PrimitiveDifference.lean",
+      "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "historical_receipt": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
+      "historical_receipt_sha256": "7c098b40780e9f8a8c47ce60f0b4318a0acd5821bcfe4aab63a85256fafbde5b",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 26
+    },
+    "RetentionAndRefusal": {
+      "source": "lean4/RetentionAndRefusal.lean",
+      "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "historical_receipt": "dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json",
+      "historical_receipt_sha256": "379f1eb631580a967fd10384d973dad67447ed37f6bbb3e82fc66a69494c79b7",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+        "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+        "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+        "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+        "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+      },
+      "direct_imports": {
+        "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+        "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+      },
+      "historical_theorems_in_module": 29
+    },
+    "Reasoning.ReportDescent": {
+      "source": "lean4/Reasoning/ReportDescent.lean",
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "historical_receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_descent_verification.json",
+      "historical_receipt_sha256": "83a7e131c5d84a763968b51ffe7d2bb639e789112e57a70757f68ec7e93580a0",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 16
+    },
+    "Reasoning.ReportClosure": {
+      "source": "lean4/Reasoning/ReportClosure.lean",
+      "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+      "historical_receipt": "dag/derivations/12_reasoning/lean_receipts/reasoning_report_closure_verification.json",
+      "historical_receipt_sha256": "a9d44632713d8d8e3c4b6da4e786d0d700a707b607f535b15390fa093be42325",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+        "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+      },
+      "direct_imports": {
+        "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+      },
+      "historical_theorems_in_module": 12
+    },
+    "SideRecordMinimum": {
+      "source": "lean4/SideRecordMinimum.lean",
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "historical_receipt": "dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json",
+      "historical_receipt_sha256": "405ba8912df01327fae650a166917ce329acf251aa3388ceb7d78699031015d4",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/SideRecordMinimum.lean": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+        "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+        "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+        "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+        "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+        "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+        "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+        "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+      },
+      "direct_imports": {
+        "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+        "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+        "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc"
+      },
+      "historical_theorems_in_module": 38
+    },
+    "WitnessedDifference.SequentialRetention": {
+      "source": "lean4/WitnessedDifference/SequentialRetention.lean",
+      "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "historical_receipt": "dag/derivations/09_information/lean_receipts/wdp_sequential_retention_verification.json",
+      "historical_receipt_sha256": "b7cbbb79ba4ccb56b932c4a95f9e0a8890061f3156af56fab4aaae58051e874a",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/WitnessedDifference/SequentialRetention.lean": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 19
+    },
+    "CognitiveWarfare.ObserverCompletion": {
+      "source": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "historical_receipt": "dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json",
+      "historical_receipt_sha256": "5c6cdd9f0244b7cc4b09d50be43e6963849459387fefa0085dd084eaf78a60e7",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/CognitiveWarfare/ObserverCompletion.lean": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+        "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930"
+      },
+      "direct_imports": {
+        "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930"
+      },
+      "historical_theorems_in_module": 18
+    },
+    "CognitiveWarfare.BenchmarkWarrant": {
+      "source": "lean4/CognitiveWarfare/BenchmarkWarrant.lean",
+      "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "historical_receipt": "dag/derivations/cw_migration/lean_receipts/benchmark_warrant_verification.json",
+      "historical_receipt_sha256": "5a92b2ba98468d940a95da61ee1def83982ac2eb4f200daf12f2d8ee5455b616",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/CognitiveWarfare/BenchmarkWarrant.lean": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 3
+    },
+    "CognitiveWarfare.Source.InstitutionsCore": {
+      "source": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+      "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "historical_receipt": "dag/derivations/cw_migration/lean_receipts/institutions_core_verification.json",
+      "historical_receipt_sha256": "bc96827bca88522a7f249ba43bdb76359f09295df11aea6c49ed6c590e43d7c1",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/CognitiveWarfare/Source/InstitutionsCore.lean": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 8
+    },
+    "CognitiveWarfare.Source.MinimumRSI": {
+      "source": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "historical_receipt": "dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json",
+      "historical_receipt_sha256": "f46b23f1341596a85a56068f88673eef78280ff9e88cc185cfea60f2fd15bb83",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/CognitiveWarfare/Source/MinimumRSI.lean": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 5
+    },
+    "CognitiveWarfare.Source.PairwiseGlobalObstruction": {
+      "source": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+      "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "historical_receipt": "dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json",
+      "historical_receipt_sha256": "70a095d9d44f94c0034986582102cddf9909e9b59bea1b419af610c0e748b6ca",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 3
+    },
+    "CognitiveWarfare.Source.AdaptiveQueries": {
+      "source": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+      "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+      "historical_receipt": "dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json",
+      "historical_receipt_sha256": "6c57e206e9d46900c2f847defbbf6b063026f53331b93cbe4c778c6720565cb4",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 16
+    },
+    "CognitiveWarfare.Paper003Bell": {
+      "source": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "historical_receipt": "dag/derivations/cw_migration/paper003_bell_verification.json",
+      "historical_receipt_sha256": "12e7bc713eb7ef38fc5df351bf827950471017d8e1378792622994c1080452ee",
+      "historical_lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+      "source_and_imports_checked": {
+        "lean4/CognitiveWarfare/Paper003Bell.lean": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4"
+      },
+      "direct_imports": {},
+      "historical_theorems_in_module": 27
+    }
+  },
+  "declarations": {
+    "OmegaCodex.PrimitiveDifference.irrefl_witness_ne": {
+      "line": 19,
+      "source_signature": "theorem irrefl_witness_ne {α : Type u} {r : α → α → Prop}\n    (hi : Irrefl r) {a b : α} (h : r a b) : a ≠ b",
+      "module": "PrimitiveDifference",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "Eq",
+        "Eq.rec",
+        "Eq.symm",
+        "OmegaCodex.PrimitiveDifference.Irrefl"
+      ],
+      "direct_type_constants": [
+        "Ne",
+        "OmegaCodex.PrimitiveDifference.Irrefl"
+      ]
+    },
+    "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness": {
+      "line": 24,
+      "source_signature": "theorem irrefl_iff_soundness {α : Type u} (r : α → α → Prop) :\n    Irrefl r ↔ ∀ a b, r a b → a ≠ b",
+      "module": "PrimitiveDifference",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "Iff.intro",
+        "Ne",
+        "OmegaCodex.PrimitiveDifference.Irrefl",
+        "OmegaCodex.PrimitiveDifference.irrefl_witness_ne",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "Iff",
+        "Ne",
+        "OmegaCodex.PrimitiveDifference.Irrefl"
+      ]
+    },
+    "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl": {
+      "line": 45,
+      "source_signature": "theorem local_pair_does_not_force_irrefl :\n    ∃ r : Bool → Bool → Prop,\n      r false true ∧ false ≠ true ∧ ¬ Irrefl r",
+      "module": "PrimitiveDifference",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "Bool",
+        "Bool.false",
+        "Bool.true",
+        "Decidable.decide",
+        "Eq",
+        "Eq.refl",
+        "Exists.intro",
+        "Ne",
+        "Not",
+        "OmegaCodex.PrimitiveDifference.Irrefl",
+        "Or",
+        "id",
+        "instDecidableAnd",
+        "instDecidableEqBool",
+        "instDecidableNot",
+        "instDecidableOr",
+        "of_decide_eq_true"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Bool",
+        "Bool.false",
+        "Bool.true",
+        "Exists",
+        "Ne",
+        "Not",
+        "OmegaCodex.PrimitiveDifference.Irrefl"
+      ]
+    },
+    "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin": {
+      "line": 263,
+      "source_signature": "theorem oq06_history_report_criterion_fin {Hist V S : Type} [DecidableEq V]\n    (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S) :\n    (∃ decode : V → S, ∀ h ∈ H, decode (report h) = state h) ↔\n    (∀ h1 ∈ H, ∀ h2 ∈ H, report h1 = report h2 → state h1 = state h2)",
+      "module": "RetentionAndRefusal",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Eq",
+        "Exists",
+        "Exists.intro",
+        "Iff.intro",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "OmegaCodex.RetentionAndRefusal.decodeFin",
+        "OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const",
+        "OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Eq",
+        "Exists",
+        "Iff",
+        "List",
+        "List.instMembership",
+        "Membership.mem"
+      ]
+    },
+    "OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant": {
+      "line": 129,
+      "source_signature": "theorem descends_iff_fibre_constant (q : Fin n → K) (a : Fin n → Int) :\n    Descends q a ↔ FibreConstant q a",
+      "module": "Reasoning.ReportDescent",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Fin",
+        "Iff.intro",
+        "Int",
+        "Nat",
+        "OmegaCodex.Reasoning.ReportDescent.Descends",
+        "OmegaCodex.Reasoning.ReportDescent.FibreConstant",
+        "OmegaCodex.Reasoning.ReportDescent.descends_of_fibre_constant",
+        "OmegaCodex.Reasoning.ReportDescent.fibre_constant_of_descends"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Fin",
+        "Iff",
+        "Int",
+        "Nat",
+        "OmegaCodex.Reasoning.ReportDescent.Descends",
+        "OmegaCodex.Reasoning.ReportDescent.FibreConstant"
+      ]
+    },
+    "OmegaCodex.Reasoning.ReportDescent.two_records_one_report": {
+      "line": 137,
+      "source_signature": "theorem two_records_one_report :\n    ¬ Descends (fun _ : Fin 2 => (0 : Fin 1)) (fun x => (x.val : Int))",
+      "module": "Reasoning.ReportDescent",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "Bool",
+        "Bool.true",
+        "Decidable.decide",
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "Fin",
+        "Fin.instOfNat",
+        "Fin.val",
+        "Int",
+        "Nat",
+        "Nat.cast",
+        "Nat.instNeZeroSucc",
+        "Not",
+        "OfNat.ofNat",
+        "OmegaCodex.Reasoning.ReportDescent.Descends",
+        "OmegaCodex.Reasoning.ReportDescent.FibreConstant",
+        "OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant",
+        "OmegaCodex.Reasoning.ReportDescent.instDecidableFibreConstant",
+        "congrArg",
+        "id",
+        "instDecidableEqFin",
+        "instDecidableNot",
+        "instNatCastInt",
+        "instOfNatNat",
+        "of_decide_eq_true",
+        "propext"
+      ],
+      "direct_type_constants": [
+        "Fin",
+        "Fin.instOfNat",
+        "Fin.val",
+        "Int",
+        "Nat",
+        "Nat.cast",
+        "Nat.instNeZeroSucc",
+        "Not",
+        "OfNat.ofNat",
+        "OmegaCodex.Reasoning.ReportDescent.Descends",
+        "instNatCastInt",
+        "instOfNatNat"
+      ]
+    },
+    "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent": {
+      "line": 160,
+      "source_signature": "theorem answers_iff_joint_descent {k : Nat} (q : Fin n → K) (m : Fin n → Fin k)\n    (a : Fin n → Int) :\n    Answers q m a ↔ ∀ x y, q x = q y → m x = m y → a x = a y",
+      "module": "Reasoning.ReportDescent",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "Exists.casesOn",
+        "Exists.intro",
+        "Fin",
+        "Iff.intro",
+        "Int",
+        "Nat",
+        "OmegaCodex.Reasoning.ReportDescent.Answers",
+        "OmegaCodex.Reasoning.ReportDescent.Descends",
+        "OmegaCodex.Reasoning.ReportDescent.FibreConstant",
+        "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent.match_1_1",
+        "OmegaCodex.Reasoning.ReportDescent.descends_of_fibre_constant",
+        "Prod",
+        "Prod.fst",
+        "Prod.mk",
+        "Prod.snd",
+        "congrArg",
+        "id",
+        "instDecidableEqFin",
+        "instDecidableEqProd"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Eq",
+        "Fin",
+        "Iff",
+        "Int",
+        "Nat",
+        "OmegaCodex.Reasoning.ReportDescent.Answers"
+      ]
+    },
+    "OmegaCodex.Reasoning.ReportDescent.memory_separates": {
+      "line": 174,
+      "source_signature": "theorem memory_separates {k : Nat} (q : Fin n → K) (m : Fin n → Fin k)\n    (a : Fin n → Int) (h : Answers q m a) (x y : Fin n)\n    (hq : q x = q y) (ha : a x ≠ a y) : m x ≠ m y",
+      "module": "Reasoning.ReportDescent",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Eq",
+        "Fin",
+        "Iff.mp",
+        "Int",
+        "Nat",
+        "Ne",
+        "OmegaCodex.Reasoning.ReportDescent.Answers",
+        "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Eq",
+        "Fin",
+        "Int",
+        "Nat",
+        "Ne",
+        "OmegaCodex.Reasoning.ReportDescent.Answers"
+      ]
+    },
+    "OmegaCodex.Reasoning.ReportDescent.fibre_memory_bound": {
+      "line": 182,
+      "source_signature": "theorem fibre_memory_bound {k j : Nat} (q : Fin n → K) (m : Fin n → Fin k)\n    (a : Fin n → Int) (h : Answers q m a) (ρ : K) (e : Fin j → Fin n)\n    (he : ∀ i, q (e i) = ρ) (hd : ∀ i i', a (e i) = a (e i') → i = i') :\n    j ≤ k",
+      "module": "Reasoning.ReportDescent",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Eq",
+        "Eq.symm",
+        "Eq.trans",
+        "Fin",
+        "Int",
+        "Int.instDecidableEq",
+        "Nat",
+        "Not",
+        "OmegaCodex.Reasoning.ReportDescent.Answers",
+        "OmegaCodex.Reasoning.ReportDescent.fin_injective_le",
+        "OmegaCodex.Reasoning.ReportDescent.memory_separates",
+        "absurd",
+        "dite"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Eq",
+        "Fin",
+        "Int",
+        "LE.le",
+        "Nat",
+        "OmegaCodex.Reasoning.ReportDescent.Answers",
+        "instLENat"
+      ]
+    },
+    "OmegaCodex.Reasoning.ReportClosure.closure_iff": {
+      "line": 91,
+      "source_signature": "theorem closure_iff (F : Fin f → Fin n → Fin r) (a : Fin n → Int) :\n    Recoverable F a ↔ ∀ x y, Same F x y → a x = a y",
+      "module": "Reasoning.ReportClosure",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "Eq.symm",
+        "Exists.intro",
+        "Fin",
+        "Fin.isLt",
+        "Iff.intro",
+        "Int",
+        "Nat",
+        "OmegaCodex.Reasoning.ReportClosure.Recoverable",
+        "OmegaCodex.Reasoning.ReportClosure.Same",
+        "OmegaCodex.Reasoning.ReportClosure.closure_iff.match_1_1",
+        "OmegaCodex.Reasoning.ReportClosure.findJoint",
+        "OmegaCodex.Reasoning.ReportClosure.findJoint_spec",
+        "congrArg",
+        "funext",
+        "id"
+      ],
+      "direct_type_constants": [
+        "Eq",
+        "Fin",
+        "Iff",
+        "Int",
+        "Nat",
+        "OmegaCodex.Reasoning.ReportClosure.Recoverable",
+        "OmegaCodex.Reasoning.ReportClosure.Same"
+      ]
+    },
+    "OmegaCodex.Reasoning.ReportClosure.combined_reports": {
+      "line": 148,
+      "source_signature": "theorem combined_reports :\n    ¬ Recoverable (fun _ : Fin 1 => r12 0) a3 ∧\n    ¬ Recoverable (fun _ : Fin 1 => r12 1) a3 ∧ Recoverable r12 a3",
+      "module": "Reasoning.ReportClosure",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "Bool",
+        "Bool.true",
+        "Decidable.decide",
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "Fin",
+        "Fin.instOfNat",
+        "Int",
+        "Int.instDecidableEq",
+        "Nat",
+        "Nat.decidableForallFin",
+        "Nat.instNeZeroSucc",
+        "Not",
+        "OfNat.ofNat",
+        "OmegaCodex.Reasoning.ReportClosure.Recoverable",
+        "OmegaCodex.Reasoning.ReportClosure.Same",
+        "OmegaCodex.Reasoning.ReportClosure.a3",
+        "OmegaCodex.Reasoning.ReportClosure.closure_iff",
+        "OmegaCodex.Reasoning.ReportClosure.r12",
+        "congrArg",
+        "forall_prop_decidable",
+        "id",
+        "instDecidableEqFin",
+        "instDecidableNot",
+        "instOfNatNat",
+        "of_decide_eq_true",
+        "propext"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Fin",
+        "Fin.instOfNat",
+        "Nat",
+        "Nat.instNeZeroSucc",
+        "Not",
+        "OfNat.ofNat",
+        "OmegaCodex.Reasoning.ReportClosure.Recoverable",
+        "OmegaCodex.Reasoning.ReportClosure.a3",
+        "OmegaCodex.Reasoning.ReportClosure.r12",
+        "instOfNatNat"
+      ]
+    },
+    "SideRecordMinimum.side_record_iff": {
+      "line": 330,
+      "source_signature": "theorem side_record_iff (X : List α) (C : α → β) (s : α → γ) (b : Nat) :\n    (∃ side, SideRecovers X C s b side) ↔ maxMult X C s ≤ 2 ^ b",
+      "module": "SideRecordMinimum",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Exists",
+        "Exists.intro",
+        "HPow.hPow",
+        "Iff.intro",
+        "Iff.mpr",
+        "LE.le",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Nat",
+        "OfNat.ofNat",
+        "SideRecordMinimum.SideRecovers",
+        "SideRecordMinimum.maxMult",
+        "SideRecordMinimum.maxOver",
+        "SideRecordMinimum.maxOver_le_iff",
+        "SideRecordMinimum.mult",
+        "SideRecordMinimum.sideIndex",
+        "SideRecordMinimum.side_record_attained",
+        "SideRecordMinimum.side_record_iff.match_1_1",
+        "SideRecordMinimum.side_record_lower_bound",
+        "instHPow",
+        "instLENat",
+        "instNatPowNat",
+        "instOfNatNat",
+        "instPowNat"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Exists",
+        "HPow.hPow",
+        "Iff",
+        "LE.le",
+        "List",
+        "Nat",
+        "OfNat.ofNat",
+        "SideRecordMinimum.SideRecovers",
+        "SideRecordMinimum.maxMult",
+        "instHPow",
+        "instLENat",
+        "instNatPowNat",
+        "instOfNatNat",
+        "instPowNat"
+      ]
+    },
+    "SideRecordMinimum.side_bits_iff": {
+      "line": 344,
+      "source_signature": "theorem side_bits_iff (X : List α) (C : α → β) (s : α → γ) (b : Nat) :\n    (∃ side, SideBitsRecover X C s b side) ↔ maxMult X C s ≤ 2 ^ b",
+      "module": "SideRecordMinimum",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And.intro",
+        "Bool",
+        "DecidableEq",
+        "Eq",
+        "Eq.mp",
+        "Eq.mpr",
+        "Eq.symm",
+        "Exists",
+        "Exists.intro",
+        "HMod.hMod",
+        "HPow.hPow",
+        "Iff",
+        "Iff.intro",
+        "LE.le",
+        "LT.lt",
+        "List",
+        "List.instMembership",
+        "List.length",
+        "Membership.mem",
+        "Nat",
+        "Nat.instMod",
+        "Nat.mod_eq_of_lt",
+        "OfNat.ofNat",
+        "OmegaCodex.Computation.BinaryCoding.ofBits",
+        "OmegaCodex.Computation.BinaryCoding.ofBits_lt",
+        "OmegaCodex.Computation.BinaryCoding.ofBits_toBits",
+        "OmegaCodex.Computation.BinaryCoding.toBits",
+        "OmegaCodex.Computation.BinaryCoding.toBits_length",
+        "OmegaCodex.Computation.BinaryCoding.toBits_ofBits",
+        "Option",
+        "Option.some",
+        "SideRecordMinimum.SideBitsRecover",
+        "SideRecordMinimum.SideRecovers",
+        "SideRecordMinimum.maxMult",
+        "SideRecordMinimum.side_bits_iff.match_1_1",
+        "SideRecordMinimum.side_bits_iff.match_1_3",
+        "SideRecordMinimum.side_record_iff",
+        "congrArg",
+        "id",
+        "instHMod",
+        "instHPow",
+        "instLENat",
+        "instLTNat",
+        "instNatPowNat",
+        "instOfNatNat",
+        "instPowNat",
+        "propext"
+      ],
+      "direct_type_constants": [
+        "Bool",
+        "DecidableEq",
+        "Exists",
+        "HPow.hPow",
+        "Iff",
+        "LE.le",
+        "List",
+        "Nat",
+        "OfNat.ofNat",
+        "SideRecordMinimum.SideBitsRecover",
+        "SideRecordMinimum.maxMult",
+        "instHPow",
+        "instLENat",
+        "instNatPowNat",
+        "instOfNatNat",
+        "instPowNat"
+      ]
+    },
+    "SideRecordMinimum.side_record_min": {
+      "line": 418,
+      "source_signature": "theorem side_record_min (X : List α) (C : α → β) (s : α → γ) (b : Nat) :\n    (∃ side, SideRecovers X C s b side) ↔ minSideBits X C s ≤ b",
+      "module": "SideRecordMinimum",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Exists",
+        "HPow.hPow",
+        "Iff.symm",
+        "Iff.trans",
+        "LE.le",
+        "List",
+        "Nat",
+        "OfNat.ofNat",
+        "SideRecordMinimum.SideRecovers",
+        "SideRecordMinimum.clog2",
+        "SideRecordMinimum.clog2_le_iff",
+        "SideRecordMinimum.maxMult",
+        "SideRecordMinimum.minSideBits",
+        "SideRecordMinimum.side_record_iff",
+        "instHPow",
+        "instLENat",
+        "instNatPowNat",
+        "instOfNatNat",
+        "instPowNat"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Exists",
+        "Iff",
+        "LE.le",
+        "List",
+        "Nat",
+        "SideRecordMinimum.SideRecovers",
+        "SideRecordMinimum.minSideBits",
+        "instLENat"
+      ]
+    },
+    "SideRecordMinimum.code_count_le_of_decoder": {
+      "line": 446,
+      "source_signature": "theorem code_count_le_of_decoder {ζ : Type} [DecidableEq ζ] (X : List α) (Q : α → γ) (e : α → ζ)\n    (dec : ζ → γ) (hdec : ∀ x ∈ X, dec (e x) = Q x) : codeCount X Q ≤ codeCount X e",
+      "module": "SideRecordMinimum",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "And.intro",
+        "And.left",
+        "And.right",
+        "DecidableEq",
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "Eq.symm",
+        "Exists",
+        "Exists.casesOn",
+        "Exists.intro",
+        "GetElem?.getElem?",
+        "Iff.mp",
+        "Iff.mpr",
+        "LT.lt",
+        "List",
+        "List.instGetElem?NatLtLength",
+        "List.instMembership",
+        "List.length",
+        "List.map",
+        "Membership.mem",
+        "Nat",
+        "Option",
+        "Option.map",
+        "Option.some",
+        "SideRecordMinimum.ND_undup",
+        "SideRecordMinimum.codeCount",
+        "SideRecordMinimum.firstIdx",
+        "SideRecordMinimum.firstIdx_spec",
+        "SideRecordMinimum.length_le_of_cover",
+        "SideRecordMinimum.mem_undup_map",
+        "SideRecordMinimum.undup",
+        "congrArg",
+        "id",
+        "instLTNat",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Eq",
+        "LE.le",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Nat",
+        "SideRecordMinimum.codeCount",
+        "instLENat"
+      ]
+    },
+    "SideRecordMinimum.code_count_minimum": {
+      "line": 470,
+      "source_signature": "theorem code_count_minimum (X : List α) (Q : α → γ) :\n    (∃ e : α → γ, (∃ dec : γ → γ, ∀ x ∈ X, dec (e x) = Q x) ∧ codeCount X e = codeCount X Q) ∧\n    ∀ {ζ : Type} [DecidableEq ζ] (e : α → ζ),\n      (∃ dec : ζ → γ, ∀ x ∈ X, dec (e x) = Q x) → codeCount X Q ≤ codeCount X e",
+      "module": "SideRecordMinimum",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "DecidableEq",
+        "Eq",
+        "Exists",
+        "Exists.intro",
+        "LE.le",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Nat",
+        "SideRecordMinimum.codeCount",
+        "SideRecordMinimum.code_count_le_of_decoder",
+        "SideRecordMinimum.code_count_minimum.match_1_1",
+        "instLENat",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "And",
+        "DecidableEq",
+        "Eq",
+        "Exists",
+        "LE.le",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Nat",
+        "SideRecordMinimum.codeCount",
+        "instLENat"
+      ]
+    },
+    "WitnessedDifference.SequentialRetention.adequate_iff_proper": {
+      "line": 99,
+      "source_signature": "theorem adequate_iff_proper [DecidableEq δ] (X : List α) (O₁ : α → β) (O₂ : α → γ) (q : α → δ)\n    (τ : β → ζ) : Adequate X O₁ O₂ q τ ↔ Proper X O₁ O₂ q τ",
+      "module": "WitnessedDifference.SequentialRetention",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "And.intro",
+        "And.left",
+        "And.right",
+        "Decidable",
+        "Decidable.casesOn",
+        "Decidable.isFalse",
+        "Decidable.isTrue",
+        "DecidableEq",
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "Exists",
+        "Exists.casesOn",
+        "Exists.intro",
+        "False",
+        "Iff.intro",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Ne",
+        "Not",
+        "WitnessedDifference.SequentialRetention.Adequate",
+        "WitnessedDifference.SequentialRetention.Conflict",
+        "WitnessedDifference.SequentialRetention.Proper",
+        "absurd",
+        "congrArg",
+        "id",
+        "inferInstance",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Iff",
+        "List",
+        "WitnessedDifference.SequentialRetention.Adequate",
+        "WitnessedDifference.SequentialRetention.Proper"
+      ]
+    },
+    "WitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop": {
+      "line": 125,
+      "source_signature": "theorem jointlyDetermined_iff_no_loop [DecidableEq δ] (X : List α) (O₁ : α → β) (O₂ : α → γ)\n    (q : α → δ) : JointlyDetermined X O₁ O₂ q ↔ ∀ b, ¬ Conflict X O₁ O₂ q b b",
+      "module": "WitnessedDifference.SequentialRetention",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "And.left",
+        "And.right",
+        "Decidable",
+        "Decidable.casesOn",
+        "Decidable.isFalse",
+        "Decidable.isTrue",
+        "DecidableEq",
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "Eq.symm",
+        "Exists",
+        "Exists.casesOn",
+        "Exists.intro",
+        "False",
+        "Iff.intro",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Ne",
+        "Not",
+        "WitnessedDifference.SequentialRetention.Conflict",
+        "WitnessedDifference.SequentialRetention.JointlyDetermined",
+        "absurd",
+        "congrArg",
+        "id",
+        "inferInstance",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Iff",
+        "List",
+        "Not",
+        "WitnessedDifference.SequentialRetention.Conflict",
+        "WitnessedDifference.SequentialRetention.JointlyDetermined"
+      ]
+    },
+    "WitnessedDifference.SequentialRetention.lookup_decodes": {
+      "line": 171,
+      "source_signature": "theorem lookup_decodes [DecidableEq ζ] [DecidableEq γ] (X : List α) (O₁ : α → β) (O₂ : α → γ)\n    (q : α → δ) (τ : β → ζ) (h : Adequate X O₁ O₂ q τ) :\n    ∀ x, x ∈ X → lookup X O₁ O₂ q τ (τ (O₁ x)) (O₂ x) = some (q x)",
+      "module": "WitnessedDifference.SequentialRetention",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "And.left",
+        "And.right",
+        "Bool",
+        "Bool.true",
+        "Decidable.decide",
+        "DecidableEq",
+        "Eq",
+        "Eq.mpr",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "Iff.mp",
+        "List",
+        "List.find?",
+        "List.find?_eq_none",
+        "List.find?_some",
+        "List.instMembership",
+        "List.mem_of_find?_eq_some",
+        "Membership.mem",
+        "Not",
+        "Option",
+        "Option.casesOn",
+        "Option.none",
+        "Option.some",
+        "Unit",
+        "WitnessedDifference.SequentialRetention.Adequate",
+        "WitnessedDifference.SequentialRetention.lookup",
+        "WitnessedDifference.SequentialRetention.lookup.match_1",
+        "absurd",
+        "congrArg",
+        "decide_eq_true",
+        "id",
+        "instDecidableAnd",
+        "of_decide_eq_true",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Eq",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Option",
+        "Option.some",
+        "WitnessedDifference.SequentialRetention.Adequate",
+        "WitnessedDifference.SequentialRetention.lookup"
+      ]
+    },
+    "WitnessedDifference.SequentialRetention.adequate_iff_decoder": {
+      "line": 200,
+      "source_signature": "theorem adequate_iff_decoder [DecidableEq ζ] [DecidableEq γ] (X : List α) (O₁ : α → β)\n    (O₂ : α → γ) (q : α → δ) (τ : β → ζ) :\n    Adequate X O₁ O₂ q τ ↔\n      ∃ dec : ζ → γ → Option δ, ∀ x, x ∈ X → dec (τ (O₁ x)) (O₂ x) = some (q x)",
+      "module": "WitnessedDifference.SequentialRetention",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "DecidableEq",
+        "Eq",
+        "Exists",
+        "Exists.intro",
+        "Iff.intro",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Option",
+        "Option.some",
+        "WitnessedDifference.SequentialRetention.Adequate",
+        "WitnessedDifference.SequentialRetention.adequate_iff_decoder.match_1_1",
+        "WitnessedDifference.SequentialRetention.adequate_of_decoder",
+        "WitnessedDifference.SequentialRetention.lookup",
+        "WitnessedDifference.SequentialRetention.lookup_decodes"
+      ],
+      "direct_type_constants": [
+        "DecidableEq",
+        "Eq",
+        "Exists",
+        "Iff",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Option",
+        "Option.some",
+        "WitnessedDifference.SequentialRetention.Adequate"
+      ]
+    },
+    "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved": {
+      "line": 86,
+      "source_signature": "theorem panel_decodes_iff_covers_unresolved\n    {K Q R A P : Type} [DecidableEq Q] [DecidableEq R] [DecidableEq A] [DecidableEq P]\n    (ks : List K) (dflt : A) (p : K → R) (ans : K → A)\n    (obs : Q → K → P) (panel : List Q) :\n    (∃ dec : R × List P → A, ∀ x ∈ ks, dec (transcript p obs panel x) = ans x) ↔\n      panelCovers ks p ans obs panel",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "historical_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "Bool",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.listLookupDecoder",
+        "CognitiveWarfare.ObserverCompletion.listLookupDecoder.match_1",
+        "CognitiveWarfare.ObserverCompletion.panelCovers",
+        "CognitiveWarfare.ObserverCompletion.transcript",
+        "Decidable.decide",
+        "DecidableEq",
+        "Eq",
+        "Eq.mp",
+        "Eq.mpr",
+        "Eq.symm",
+        "Eq.trans",
+        "Exists",
+        "Exists.casesOn",
+        "Exists.intro",
+        "False",
+        "False.elim",
+        "Iff.intro",
+        "Iff.mp",
+        "Iff.mpr",
+        "List",
+        "List.find?",
+        "List.instMembership",
+        "List.map",
+        "Membership.mem",
+        "Ne",
+        "Not",
+        "Option",
+        "Option.some",
+        "Prod",
+        "Prod.ext",
+        "Prod.fst",
+        "Prod.mk",
+        "Prod.snd",
+        "Unit",
+        "_private.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.find_diff_in_list",
+        "_private.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.find_some_mem_and_true",
+        "_private.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.find_some_of_mem_true",
+        "_private.CognitiveWarfare.ObserverCompletion.0.CognitiveWarfare.ObserverCompletion.list_map_eq_iff",
+        "congrArg",
+        "decide_eq_true",
+        "dite",
+        "id",
+        "instDecidableEqList",
+        "instDecidableEqProd",
+        "of_decide_eq_true",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "CognitiveWarfare.ObserverCompletion.panelCovers",
+        "CognitiveWarfare.ObserverCompletion.transcript",
+        "DecidableEq",
+        "Eq",
+        "Exists",
+        "Iff",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Prod"
+      ]
+    },
+    "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned": {
+      "line": 156,
+      "source_signature": "theorem pair_covered_locally_yet_jointly_banned :\n    (probeInd1 ⟨0, by decide⟩ ≠ probeInd1 ⟨1, by decide⟩) ∧\n    (probeInd2 ⟨0, by decide⟩ ≠ probeInd2 ⟨2, by decide⟩) ∧\n    (∀ use1 use2 : Bool, ¬(use1 = true ∧ use2 = true) →\n      ∃ x y : Fin 3, threeTarget x ≠ threeTarget y ∧\n        (use1 = true → probeInd1 x = probeInd1 y) ∧\n        (use2 = true → probeInd2 x = probeInd2 y))",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "Bool",
+        "Bool.casesOn",
+        "Bool.false",
+        "Bool.noConfusion",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.probeInd1",
+        "CognitiveWarfare.ObserverCompletion.probeInd2",
+        "CognitiveWarfare.ObserverCompletion.threeTarget",
+        "Decidable.decide",
+        "Eq",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "Exists",
+        "Exists.intro",
+        "False.elim",
+        "Fin",
+        "Fin.mk",
+        "LT.lt",
+        "Nat",
+        "Nat.decLt",
+        "Ne",
+        "Not",
+        "OfNat.ofNat",
+        "id",
+        "instDecidableEqBool",
+        "instDecidableNot",
+        "instLTNat",
+        "instOfNatNat",
+        "of_decide_eq_true",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Bool",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.probeInd1",
+        "CognitiveWarfare.ObserverCompletion.probeInd2",
+        "CognitiveWarfare.ObserverCompletion.threeTarget",
+        "Decidable.decide",
+        "Eq",
+        "Eq.refl",
+        "Exists",
+        "Fin",
+        "Fin.mk",
+        "LT.lt",
+        "Nat",
+        "Nat.decLt",
+        "Ne",
+        "Not",
+        "OfNat.ofNat",
+        "id",
+        "instLTNat",
+        "instOfNatNat",
+        "of_decide_eq_true"
+      ]
+    },
+    "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable": {
+      "line": 178,
+      "source_signature": "theorem pair_covered_mutation_probe2_eq_target_solvable :\n    ¬ (∀ use1 use2 : Bool, ¬(use1 = true ∧ use2 = true) →\n      ∃ x y : Fin 3, threeTarget x ≠ threeTarget y ∧\n        (use1 = true → probeInd1 x = probeInd1 y) ∧\n        (use2 = true → threeTarget x = threeTarget y))",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "Bool",
+        "Bool.false",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.probeInd1",
+        "CognitiveWarfare.ObserverCompletion.threeTarget",
+        "Decidable.decide",
+        "Eq",
+        "Eq.refl",
+        "Exists",
+        "Exists.casesOn",
+        "False",
+        "Fin",
+        "Nat",
+        "Ne",
+        "Not",
+        "OfNat.ofNat",
+        "id",
+        "instDecidableAnd",
+        "instDecidableEqBool",
+        "instDecidableNot",
+        "instOfNatNat",
+        "of_decide_eq_true",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Bool",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.probeInd1",
+        "CognitiveWarfare.ObserverCompletion.threeTarget",
+        "Eq",
+        "Exists",
+        "Fin",
+        "Nat",
+        "Ne",
+        "Not",
+        "OfNat.ofNat",
+        "instOfNatNat"
+      ]
+    },
+    "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel": {
+      "line": 191,
+      "source_signature": "theorem adaptive_tree_factors_through_union_panel {S Q V : Type}\n    (observe : Q → S → Bool) (panelPred : Q → Prop)\n    (p : AdaptiveQueries.Plan Q V) (hp : planUsesOnly panelPred p)\n    (x y : S) (hSame : ∀ q, panelPred q → observe q x = observe q y) :\n    p.eval observe x = p.eval observe y",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "AdaptiveQueries.Plan",
+        "AdaptiveQueries.permitted_plan_equal_on_indistinguishable",
+        "Bool",
+        "CognitiveWarfare.ObserverCompletion.planUsesOnly",
+        "Eq"
+      ],
+      "direct_type_constants": [
+        "AdaptiveQueries.Plan",
+        "AdaptiveQueries.Plan.eval",
+        "Bool",
+        "CognitiveWarfare.ObserverCompletion.planUsesOnly",
+        "Eq"
+      ]
+    },
+    "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two": {
+      "line": 214,
+      "source_signature": "theorem four_world_tree_cost_two :\n    fourPlan.elapsed (fun _ => 1) = 2 ∧ ∀ s : W4, fourPlan.eval obs4 s = s",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "AdaptiveQueries.Plan.elapsed",
+        "AdaptiveQueries.Plan.eval",
+        "And.intro",
+        "Bool",
+        "Bool.casesOn",
+        "Bool.false",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.Q4",
+        "CognitiveWarfare.ObserverCompletion.W4",
+        "CognitiveWarfare.ObserverCompletion.fourPlan",
+        "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two.match_1_1",
+        "CognitiveWarfare.ObserverCompletion.obs4",
+        "Eq",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "Nat",
+        "OfNat.ofNat",
+        "Prod.mk",
+        "instOfNatNat",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "AdaptiveQueries.Plan.elapsed",
+        "AdaptiveQueries.Plan.eval",
+        "And",
+        "CognitiveWarfare.ObserverCompletion.Q4",
+        "CognitiveWarfare.ObserverCompletion.W4",
+        "CognitiveWarfare.ObserverCompletion.fourPlan",
+        "CognitiveWarfare.ObserverCompletion.obs4",
+        "Eq",
+        "Nat",
+        "OfNat.ofNat",
+        "instOfNatNat"
+      ]
+    },
+    "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three": {
+      "line": 220,
+      "source_signature": "theorem four_world_panel_requires_all_three :\n    ∀ panel : List Q4,\n      panelCovers [(false,false),(false,true),(true,false),(true,true)]\n        (fun _ : W4 => (0 : Nat)) id obs4 panel →\n      Q4.group ∈ panel ∧ Q4.low ∈ panel ∧ Q4.high ∈ panel",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "And.intro",
+        "Bool",
+        "Bool.and",
+        "Bool.and_false",
+        "Bool.and_self",
+        "Bool.and_true",
+        "Bool.false",
+        "Bool.false_eq_true",
+        "Bool.not",
+        "Bool.not_false",
+        "Bool.not_true",
+        "Bool.true",
+        "Bool.true_eq_false",
+        "CognitiveWarfare.ObserverCompletion.Q4",
+        "CognitiveWarfare.ObserverCompletion.Q4.casesOn",
+        "CognitiveWarfare.ObserverCompletion.Q4.group",
+        "CognitiveWarfare.ObserverCompletion.Q4.high",
+        "CognitiveWarfare.ObserverCompletion.Q4.low",
+        "CognitiveWarfare.ObserverCompletion.W4",
+        "CognitiveWarfare.ObserverCompletion.obs4",
+        "CognitiveWarfare.ObserverCompletion.panelCovers",
+        "Decidable.decide",
+        "Eq",
+        "Eq.mp",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "Eq.trans",
+        "Exists",
+        "Exists.casesOn",
+        "False",
+        "False.elim",
+        "List",
+        "List.cons",
+        "List.instMembership",
+        "List.mem_cons._simp_1",
+        "List.nil",
+        "List.not_mem_nil._simp_1",
+        "Membership.mem",
+        "Nat",
+        "Ne",
+        "Not",
+        "OfNat.ofNat",
+        "Or",
+        "Prod",
+        "Prod.fst",
+        "Prod.mk",
+        "Prod.mk.injEq",
+        "True",
+        "and_false",
+        "and_self",
+        "and_true",
+        "congr",
+        "congrArg",
+        "congrFun'",
+        "eq_self",
+        "id",
+        "instDecidableEqBool",
+        "instDecidableEqNat",
+        "instDecidableEqProd",
+        "instDecidableNot",
+        "instOfNatNat",
+        "not_true_eq_false",
+        "of_decide_eq_true",
+        "of_eq_true",
+        "or_false",
+        "or_self",
+        "or_true",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Bool",
+        "Bool.false",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.Q4",
+        "CognitiveWarfare.ObserverCompletion.Q4.group",
+        "CognitiveWarfare.ObserverCompletion.Q4.high",
+        "CognitiveWarfare.ObserverCompletion.Q4.low",
+        "CognitiveWarfare.ObserverCompletion.W4",
+        "CognitiveWarfare.ObserverCompletion.obs4",
+        "CognitiveWarfare.ObserverCompletion.panelCovers",
+        "List",
+        "List.cons",
+        "List.instMembership",
+        "List.nil",
+        "Membership.mem",
+        "Nat",
+        "OfNat.ofNat",
+        "Prod",
+        "Prod.mk",
+        "id",
+        "instDecidableEqBool",
+        "instDecidableEqNat",
+        "instDecidableEqProd",
+        "instOfNatNat"
+      ]
+    },
+    "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing": {
+      "line": 298,
+      "source_signature": "theorem four_world_union_vs_path_billing :\n    (fourPlan.elapsed (fun _ => 1) = 2) ∧\n    (∀ (U : Q4 → Prop) (p : AdaptiveQueries.Plan Q4 W4),\n      planUsesOnly U p → (∀ s : W4, p.eval obs4 s = s) →\n      U .group ∧ U .low ∧ U .high)",
+      "module": "CognitiveWarfare.ObserverCompletion",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "AdaptiveQueries.Plan",
+        "AdaptiveQueries.Plan.elapsed",
+        "AdaptiveQueries.Plan.eval",
+        "And",
+        "And.intro",
+        "Bool",
+        "Bool.casesOn",
+        "Bool.ctorIdx",
+        "Bool.false",
+        "Bool.true",
+        "CognitiveWarfare.ObserverCompletion.Q4",
+        "CognitiveWarfare.ObserverCompletion.Q4.casesOn",
+        "CognitiveWarfare.ObserverCompletion.Q4.group",
+        "CognitiveWarfare.ObserverCompletion.Q4.high",
+        "CognitiveWarfare.ObserverCompletion.Q4.low",
+        "CognitiveWarfare.ObserverCompletion.W4",
+        "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel",
+        "CognitiveWarfare.ObserverCompletion.fourPlan",
+        "CognitiveWarfare.ObserverCompletion.instDecidableEqQ4",
+        "CognitiveWarfare.ObserverCompletion.obs4",
+        "CognitiveWarfare.ObserverCompletion.planUsesOnly",
+        "CognitiveWarfare.ObserverCompletion.planUsesOnly_usesProbe",
+        "CognitiveWarfare.ObserverCompletion.usesProbe",
+        "CognitiveWarfare.ObserverCompletion.usesProbe_sound",
+        "Eq",
+        "Eq.casesOn",
+        "Eq.mp",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "False.elim",
+        "HEq",
+        "HEq.refl",
+        "Nat",
+        "OfNat.ofNat",
+        "Prod",
+        "Prod.mk",
+        "Prod.mk.noConfusion",
+        "congrArg",
+        "eq_of_heq",
+        "instOfNatNat",
+        "noConfusion_of_Nat",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "AdaptiveQueries.Plan",
+        "AdaptiveQueries.Plan.elapsed",
+        "AdaptiveQueries.Plan.eval",
+        "And",
+        "CognitiveWarfare.ObserverCompletion.Q4",
+        "CognitiveWarfare.ObserverCompletion.Q4.group",
+        "CognitiveWarfare.ObserverCompletion.Q4.high",
+        "CognitiveWarfare.ObserverCompletion.Q4.low",
+        "CognitiveWarfare.ObserverCompletion.W4",
+        "CognitiveWarfare.ObserverCompletion.fourPlan",
+        "CognitiveWarfare.ObserverCompletion.obs4",
+        "CognitiveWarfare.ObserverCompletion.planUsesOnly",
+        "Eq",
+        "Nat",
+        "OfNat.ofNat",
+        "instOfNatNat"
+      ]
+    },
+    "CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff": {
+      "line": 28,
+      "source_signature": "theorem benchmark_adequate_for_all_reports_iff\n    {α γ₁ γ₂ : Type} [DecidableEq α] [DecidableEq γ₁] [DecidableEq γ₂]\n    (K_bench : α → Prop) [DecidablePred K_bench] (q_bench : α → γ₁)\n    (K_ext : α → Prop) (q_ext : α → γ₂) :\n    BenchmarkAdequateFor (fun _ : α → Option α => True) K_bench q_bench K_ext q_ext ↔\n      PairSubsumed K_bench q_bench K_ext q_ext",
+      "module": "CognitiveWarfare.BenchmarkWarrant",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "And.intro",
+        "Bool",
+        "Bool.false",
+        "Bool.true",
+        "CognitiveWarfare.BenchmarkWarrant.BenchmarkAdequateFor",
+        "CognitiveWarfare.BenchmarkWarrant.PairSubsumed",
+        "CognitiveWarfare.BenchmarkWarrant.ScopedWarrant",
+        "Decidable.decide",
+        "DecidableEq",
+        "DecidablePred",
+        "Eq",
+        "Eq.casesOn",
+        "Eq.mp",
+        "Eq.mpr",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "False.elim",
+        "HEq",
+        "HEq.refl",
+        "Iff.intro",
+        "Ne",
+        "Not",
+        "Option",
+        "Option.ctorIdx",
+        "Option.none",
+        "Option.some",
+        "Option.some.noConfusion",
+        "Or",
+        "Or.casesOn",
+        "Or.inl",
+        "Or.inr",
+        "True",
+        "congrArg",
+        "decide_eq_false",
+        "decide_eq_true",
+        "dite",
+        "eq_of_heq",
+        "id",
+        "instDecidableAnd",
+        "instDecidableEqBool",
+        "instDecidableNot",
+        "instDecidableOr",
+        "ite",
+        "noConfusion_of_Nat",
+        "rfl",
+        "trivial"
+      ],
+      "direct_type_constants": [
+        "CognitiveWarfare.BenchmarkWarrant.BenchmarkAdequateFor",
+        "CognitiveWarfare.BenchmarkWarrant.PairSubsumed",
+        "DecidableEq",
+        "DecidablePred",
+        "Iff",
+        "Option",
+        "True"
+      ]
+    },
+    "CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy": {
+      "line": 90,
+      "source_signature": "theorem rsi_anchored_chain_preserves_adequacy\n    {α β γ₁ γ₂ : Type} [DecidableEq γ₂]\n    (K_anchor : α → Prop) (q_anchor : α → γ₁)\n    (K_ext : α → Prop) (q_ext : α → γ₂)\n    (hSub : PairSubsumed K_anchor q_anchor K_ext q_ext)\n    (steps : List (α → β))\n    (hChain : AnchoredChainAdmissible K_anchor q_anchor steps) :\n    ∀ r ∈ steps, ScopedWarrant K_ext r q_ext",
+      "module": "CognitiveWarfare.BenchmarkWarrant",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "CognitiveWarfare.BenchmarkWarrant.AnchoredChainAdmissible",
+        "CognitiveWarfare.BenchmarkWarrant.PairSubsumed",
+        "DecidableEq",
+        "Eq",
+        "False.elim",
+        "List",
+        "List.instMembership",
+        "Membership.mem",
+        "Ne",
+        "Not",
+        "dite"
+      ],
+      "direct_type_constants": [
+        "CognitiveWarfare.BenchmarkWarrant.AnchoredChainAdmissible",
+        "CognitiveWarfare.BenchmarkWarrant.PairSubsumed",
+        "CognitiveWarfare.BenchmarkWarrant.ScopedWarrant",
+        "DecidableEq",
+        "List",
+        "List.instMembership",
+        "Membership.mem"
+      ]
+    },
+    "CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy": {
+      "line": 105,
+      "source_signature": "theorem rsi_kernel_refining_step_preserves_adequacy\n    {α β₁ β₂ γ₁ γ₂ : Type} [DecidableEq γ₂]\n    (K_anchor : α → Prop) (q_anchor : α → γ₁)\n    (K_ext : α → Prop) (q_ext : α → γ₂)\n    (hSub : PairSubsumed K_anchor q_anchor K_ext q_ext)\n    (r_prev : α → β₁) (r_next : α → β₂)\n    (hPrev : ScopedWarrant K_anchor r_prev q_anchor)\n    (hRef : RefinesOn K_anchor r_prev r_next) :\n    ScopedWarrant K_ext r_next q_ext",
+      "module": "CognitiveWarfare.BenchmarkWarrant",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "CognitiveWarfare.BenchmarkWarrant.PairSubsumed",
+        "CognitiveWarfare.BenchmarkWarrant.RefinesOn",
+        "CognitiveWarfare.BenchmarkWarrant.ScopedWarrant",
+        "DecidableEq",
+        "Eq",
+        "False.elim",
+        "Ne",
+        "Not",
+        "dite"
+      ],
+      "direct_type_constants": [
+        "CognitiveWarfare.BenchmarkWarrant.PairSubsumed",
+        "CognitiveWarfare.BenchmarkWarrant.RefinesOn",
+        "CognitiveWarfare.BenchmarkWarrant.ScopedWarrant",
+        "DecidableEq"
+      ]
+    },
+    "InstitutionalReasoning.recoverable_iff_fiber_constant": {
+      "line": 34,
+      "source_signature": "theorem recoverable_iff_fiber_constant {X : Type u} {Y : Type v} {Z : Type w}\n    (C : X → Y) (q : X → Z) : Recoverable C q ↔ FiberConstant C q",
+      "module": "CognitiveWarfare.Source.InstitutionsCore",
+      "historical_axioms": [
+        "Quot.sound"
+      ],
+      "axioms": [
+        "Quot.sound"
+      ],
+      "direct_body_constants": [
+        "Eq",
+        "Eq.symm",
+        "Eq.trans",
+        "Exists.casesOn",
+        "Exists.intro",
+        "Iff.intro",
+        "InstitutionalReasoning.FiberConstant",
+        "InstitutionalReasoning.Image",
+        "InstitutionalReasoning.Recoverable",
+        "InstitutionalReasoning.compress",
+        "Quot.lift",
+        "Quot.sound",
+        "congrArg",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "Iff",
+        "InstitutionalReasoning.FiberConstant",
+        "InstitutionalReasoning.Recoverable"
+      ]
+    },
+    "InstitutionalReasoning.profile_fiber_constant_iff": {
+      "line": 43,
+      "source_signature": "theorem profile_fiber_constant_iff {X : Type u} {Y : Type v} {Z : Type w}\n    {I : Type t} (C : X → Y) (q : I → X → Z) :\n    FiberConstant C (fun x i => q i x) ↔ ∀ i, FiberConstant C (q i)",
+      "module": "CognitiveWarfare.Source.InstitutionsCore",
+      "historical_axioms": [
+        "Quot.sound"
+      ],
+      "axioms": [
+        "Quot.sound"
+      ],
+      "direct_body_constants": [
+        "Eq",
+        "Iff.intro",
+        "InstitutionalReasoning.FiberConstant",
+        "congrFun",
+        "funext"
+      ],
+      "direct_type_constants": [
+        "Iff",
+        "InstitutionalReasoning.FiberConstant"
+      ]
+    },
+    "InstitutionalReasoning.profile_recoverable_iff": {
+      "line": 53,
+      "source_signature": "theorem profile_recoverable_iff {X : Type u} {Y : Type v} {Z : Type w}\n    {I : Type t} (C : X → Y) (q : I → X → Z) :\n    Recoverable C (fun x i => q i x) ↔ ∀ i, FiberConstant C (q i)",
+      "module": "CognitiveWarfare.Source.InstitutionsCore",
+      "historical_axioms": [
+        "Quot.sound"
+      ],
+      "axioms": [
+        "Quot.sound"
+      ],
+      "direct_body_constants": [
+        "Iff.trans",
+        "InstitutionalReasoning.FiberConstant",
+        "InstitutionalReasoning.Recoverable",
+        "InstitutionalReasoning.profile_fiber_constant_iff",
+        "InstitutionalReasoning.recoverable_iff_fiber_constant"
+      ],
+      "direct_type_constants": [
+        "Iff",
+        "InstitutionalReasoning.FiberConstant",
+        "InstitutionalReasoning.Recoverable"
+      ]
+    },
+    "MinimumRSI.program_result_and_cost": {
+      "line": 26,
+      "source_signature": "theorem program_result_and_cost (taps : Nat) (input : Card) :\n    run (program taps) input = (deleteTap input, taps + 1)",
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "HAdd.hAdd",
+        "HAppend.hAppend",
+        "List",
+        "List.cons",
+        "List.instAppend",
+        "List.nil",
+        "List.replicate",
+        "MinimumRSI.Card",
+        "MinimumRSI.Instruction",
+        "MinimumRSI.Instruction.delete",
+        "MinimumRSI.Instruction.tap",
+        "MinimumRSI.deleteTap",
+        "MinimumRSI.program",
+        "MinimumRSI.run",
+        "MinimumRSI.run.eq_2",
+        "MinimumRSI.run.match_1",
+        "Nat",
+        "Nat.recAux",
+        "OfNat.ofNat",
+        "Prod",
+        "Prod.mk",
+        "congrArg",
+        "eq_self",
+        "id",
+        "instAddNat",
+        "instHAdd",
+        "instHAppendOfAppend",
+        "instOfNatNat",
+        "of_eq_true"
+      ],
+      "direct_type_constants": [
+        "Eq",
+        "HAdd.hAdd",
+        "MinimumRSI.Card",
+        "MinimumRSI.deleteTap",
+        "MinimumRSI.program",
+        "MinimumRSI.run",
+        "Nat",
+        "OfNat.ofNat",
+        "Prod",
+        "Prod.mk",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ]
+    },
+    "MinimumRSI.all_programs_same_output": {
+      "line": 35,
+      "source_signature": "theorem all_programs_same_output (left right : Nat) (input : Card) :\n    (run (program left) input).1 = (run (program right) input).1",
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "Eq",
+        "Eq.mpr",
+        "Eq.refl",
+        "HAdd.hAdd",
+        "MinimumRSI.Card",
+        "MinimumRSI.deleteTap",
+        "MinimumRSI.program",
+        "MinimumRSI.program_result_and_cost",
+        "MinimumRSI.run",
+        "Nat",
+        "OfNat.ofNat",
+        "Prod",
+        "Prod.fst",
+        "Prod.mk",
+        "congrArg",
+        "id",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ],
+      "direct_type_constants": [
+        "Eq",
+        "MinimumRSI.Card",
+        "MinimumRSI.program",
+        "MinimumRSI.run",
+        "Nat",
+        "Prod.fst"
+      ]
+    },
+    "MinimumRSI.successor_removes_one_tap": {
+      "line": 39,
+      "source_signature": "theorem successor_removes_one_tap (taps : Nat) : step (program (taps + 1)) = program taps",
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "Eq",
+        "Eq.mpr",
+        "Eq.trans",
+        "HAdd.hAdd",
+        "HAppend.hAppend",
+        "List",
+        "List.cons",
+        "List.instAppend",
+        "List.nil",
+        "List.replicate",
+        "MinimumRSI.Card",
+        "MinimumRSI.Instruction",
+        "MinimumRSI.Instruction.delete",
+        "MinimumRSI.Instruction.tap",
+        "MinimumRSI.deleteTap",
+        "MinimumRSI.deleteTap.eq_2",
+        "MinimumRSI.program",
+        "MinimumRSI.program_result_and_cost",
+        "MinimumRSI.run",
+        "MinimumRSI.step",
+        "MinimumRSI.step.eq_1",
+        "Nat",
+        "OfNat.ofNat",
+        "Prod",
+        "Prod.fst",
+        "Prod.mk",
+        "True",
+        "congrArg",
+        "congrFun'",
+        "eq_self",
+        "id",
+        "instAddNat",
+        "instHAdd",
+        "instHAppendOfAppend",
+        "instOfNatNat",
+        "of_eq_true"
+      ],
+      "direct_type_constants": [
+        "Eq",
+        "HAdd.hAdd",
+        "MinimumRSI.Card",
+        "MinimumRSI.program",
+        "MinimumRSI.step",
+        "Nat",
+        "OfNat.ofNat",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ]
+    },
+    "MinimumRSI.strict_step_cost": {
+      "line": 43,
+      "source_signature": "theorem strict_step_cost (taps : Nat) (input : Card) :\n    (run (step (program (taps + 1))) input).2 < (run (program (taps + 1)) input).2",
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "Eq",
+        "Eq.mpr",
+        "HAdd.hAdd",
+        "LT.lt",
+        "MinimumRSI.Card",
+        "MinimumRSI.deleteTap",
+        "MinimumRSI.program",
+        "MinimumRSI.program_result_and_cost",
+        "MinimumRSI.run",
+        "MinimumRSI.step",
+        "MinimumRSI.successor_removes_one_tap",
+        "Nat",
+        "Nat.lt_succ_self",
+        "OfNat.ofNat",
+        "Prod",
+        "Prod.mk",
+        "Prod.snd",
+        "congrArg",
+        "id",
+        "instAddNat",
+        "instHAdd",
+        "instLTNat",
+        "instOfNatNat"
+      ],
+      "direct_type_constants": [
+        "HAdd.hAdd",
+        "LT.lt",
+        "MinimumRSI.Card",
+        "MinimumRSI.program",
+        "MinimumRSI.run",
+        "MinimumRSI.step",
+        "Nat",
+        "OfNat.ofNat",
+        "Prod.snd",
+        "instAddNat",
+        "instHAdd",
+        "instLTNat",
+        "instOfNatNat"
+      ]
+    },
+    "MinimumRSI.delete_card_fixed": {
+      "line": 48,
+      "source_signature": "theorem delete_card_fixed : step (program 0) = program 0",
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "MinimumRSI.Card",
+        "MinimumRSI.program",
+        "MinimumRSI.step",
+        "Nat",
+        "OfNat.ofNat",
+        "instOfNatNat",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "Eq",
+        "MinimumRSI.Card",
+        "MinimumRSI.program",
+        "MinimumRSI.step",
+        "Nat",
+        "OfNat.ofNat",
+        "instOfNatNat"
+      ]
+    },
+    "PairwiseGlobalObstruction.pairs_satisfiable": {
+      "line": 12,
+      "source_signature": "theorem pairs_satisfiable :\n    (∃ x, ab x ∧ bc x) ∧ (∃ x, bc x ∧ ca x) ∧ (∃ x, ca x ∧ ab x)",
+      "module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "Bool",
+        "Bool.false",
+        "Bool.true",
+        "Decidable.decide",
+        "Eq",
+        "Eq.refl",
+        "Exists",
+        "Exists.intro",
+        "Ne",
+        "PairwiseGlobalObstruction.Point",
+        "PairwiseGlobalObstruction.Point.a",
+        "PairwiseGlobalObstruction.Point.b",
+        "PairwiseGlobalObstruction.Point.c",
+        "PairwiseGlobalObstruction.Point.mk",
+        "PairwiseGlobalObstruction.ab",
+        "PairwiseGlobalObstruction.bc",
+        "PairwiseGlobalObstruction.ca",
+        "id",
+        "instDecidableEqBool",
+        "instDecidableNot",
+        "of_decide_eq_true",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Exists",
+        "PairwiseGlobalObstruction.Point",
+        "PairwiseGlobalObstruction.ab",
+        "PairwiseGlobalObstruction.bc",
+        "PairwiseGlobalObstruction.ca"
+      ]
+    },
+    "PairwiseGlobalObstruction.singleton_projections_full": {
+      "line": 18,
+      "source_signature": "theorem singleton_projections_full (v : Bool) :\n    (∃ x, ab x ∧ x.a = v ∧ x.b = v) ∧\n    (∃ x, bc x ∧ x.b = v ∧ x.c = v) ∧\n    (∃ x, ca x ∧ x.a = v) ∧ (∃ x, ca x ∧ x.c = v)",
+      "module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.intro",
+        "Bool",
+        "Bool.casesOn",
+        "Bool.false",
+        "Bool.not",
+        "Bool.true",
+        "Decidable.decide",
+        "Eq",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "Exists",
+        "Exists.intro",
+        "Ne",
+        "Ne.symm",
+        "PairwiseGlobalObstruction.Point",
+        "PairwiseGlobalObstruction.Point.a",
+        "PairwiseGlobalObstruction.Point.b",
+        "PairwiseGlobalObstruction.Point.c",
+        "PairwiseGlobalObstruction.Point.mk",
+        "PairwiseGlobalObstruction.ab",
+        "PairwiseGlobalObstruction.bc",
+        "PairwiseGlobalObstruction.ca",
+        "id",
+        "instDecidableEqBool",
+        "instDecidableNot",
+        "of_decide_eq_true",
+        "rfl"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Bool",
+        "Eq",
+        "Exists",
+        "PairwiseGlobalObstruction.Point",
+        "PairwiseGlobalObstruction.Point.a",
+        "PairwiseGlobalObstruction.Point.b",
+        "PairwiseGlobalObstruction.Point.c",
+        "PairwiseGlobalObstruction.ab",
+        "PairwiseGlobalObstruction.bc",
+        "PairwiseGlobalObstruction.ca"
+      ]
+    },
+    "PairwiseGlobalObstruction.no_global_assignment": {
+      "line": 28,
+      "source_signature": "theorem no_global_assignment : ¬ ∃ x, ab x ∧ bc x ∧ ca x",
+      "module": "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "And",
+        "And.casesOn",
+        "Bool",
+        "Eq.symm",
+        "Eq.trans",
+        "Exists",
+        "Exists.casesOn",
+        "False",
+        "PairwiseGlobalObstruction.Point",
+        "PairwiseGlobalObstruction.Point.a",
+        "PairwiseGlobalObstruction.Point.b",
+        "PairwiseGlobalObstruction.Point.c",
+        "PairwiseGlobalObstruction.ab",
+        "PairwiseGlobalObstruction.bc",
+        "PairwiseGlobalObstruction.ca"
+      ],
+      "direct_type_constants": [
+        "And",
+        "Exists",
+        "Not",
+        "PairwiseGlobalObstruction.Point",
+        "PairwiseGlobalObstruction.ab",
+        "PairwiseGlobalObstruction.bc",
+        "PairwiseGlobalObstruction.ca"
+      ]
+    },
+    "AdaptiveQueries.permitted_plan_equal_on_indistinguishable": {
+      "line": 268,
+      "source_signature": "theorem permitted_plan_equal_on_indistinguishable {S Q V : Type}\n    (observe : Q → S → Bool) (allowed : Q → Prop) (x y : S) (p : Plan Q V)\n    (permitted : p.permitted allowed)\n    (same : ∀ q, allowed q → observe q x = observe q y) :\n    p.eval observe x = p.eval observe y",
+      "module": "CognitiveWarfare.Source.AdaptiveQueries",
+      "historical_axioms": [
+        "propext"
+      ],
+      "axioms": [
+        "propext"
+      ],
+      "direct_body_constants": [
+        "AdaptiveQueries.Plan",
+        "AdaptiveQueries.Plan.answer",
+        "AdaptiveQueries.Plan.ask",
+        "AdaptiveQueries.Plan.eval",
+        "AdaptiveQueries.Plan.permitted",
+        "AdaptiveQueries.Plan.rec",
+        "And",
+        "And.casesOn",
+        "Bool",
+        "Bool.casesOn",
+        "Bool.false",
+        "Bool.false_eq_true",
+        "Bool.true",
+        "Eq",
+        "Eq.mpr",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "Eq.trans",
+        "False",
+        "True",
+        "congr",
+        "congrArg",
+        "congrFun'",
+        "eq_self",
+        "id",
+        "instDecidableEqBool",
+        "ite_cond_eq_false",
+        "ite_cond_eq_true"
+      ],
+      "direct_type_constants": [
+        "AdaptiveQueries.Plan",
+        "AdaptiveQueries.Plan.eval",
+        "AdaptiveQueries.Plan.permitted",
+        "Bool",
+        "Eq"
+      ]
+    },
+    "Paper003Bell.quad_xor_clears": {
+      "line": 27,
+      "source_signature": "theorem quad_xor_clears (x1 y1 x2 y2 x3 y3 : Bool) :\n    quadXor x1 y1 x2 y2 x3 y3 = false",
+      "module": "CognitiveWarfare.Paper003Bell",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "Bool",
+        "Bool.casesOn",
+        "Bool.false",
+        "Bool.true",
+        "Eq",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "Paper003Bell.quadXor"
+      ],
+      "direct_type_constants": [
+        "Bool",
+        "Bool.false",
+        "Eq",
+        "Paper003Bell.quadXor"
+      ]
+    },
+    "Paper003Bell.ghz_pattern_refused": {
+      "line": 31,
+      "source_signature": "theorem ghz_pattern_refused (x1 y1 x2 y2 x3 y3 : Bool)\n    (h1 : xor3 x1 y2 y3 = false)\n    (h2 : xor3 y1 x2 y3 = false)\n    (h3 : xor3 y1 y2 x3 = false) :\n    xor3 x1 x2 x3 = false",
+      "module": "CognitiveWarfare.Paper003Bell",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "Bool",
+        "Bool.false",
+        "Eq",
+        "Eq.mp",
+        "Paper003Bell.bxor",
+        "Paper003Bell.bxor_false_left",
+        "Paper003Bell.bxor_false_right",
+        "Paper003Bell.quadXor",
+        "Paper003Bell.quad_xor_clears",
+        "Paper003Bell.xor3",
+        "congrArg"
+      ],
+      "direct_type_constants": [
+        "Bool",
+        "Bool.false",
+        "Eq",
+        "Paper003Bell.xor3"
+      ]
+    },
+    "Paper003Bell.ghz_hits_le_three": {
+      "line": 51,
+      "source_signature": "theorem ghz_hits_le_three (x1 y1 x2 y2 x3 y3 : Bool) :\n    ghzHits x1 y1 x2 y2 x3 y3 ≤ 3",
+      "module": "CognitiveWarfare.Paper003Bell",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "Bool",
+        "Bool.casesOn",
+        "Bool.false",
+        "Bool.true",
+        "Decidable.decide",
+        "Eq",
+        "Eq.ndrec",
+        "Eq.refl",
+        "Eq.symm",
+        "LE.le",
+        "Nat",
+        "Nat.decLe",
+        "OfNat.ofNat",
+        "Paper003Bell.ghzHits",
+        "id",
+        "instLENat",
+        "instOfNatNat",
+        "of_decide_eq_true"
+      ],
+      "direct_type_constants": [
+        "Bool",
+        "LE.le",
+        "Nat",
+        "OfNat.ofNat",
+        "Paper003Bell.ghzHits",
+        "instLENat",
+        "instOfNatNat"
+      ]
+    },
+    "Paper003Bell.all_plus_hits_three": {
+      "line": 55,
+      "source_signature": "theorem all_plus_hits_three :\n    ghzHits false false false false false false = 3",
+      "module": "CognitiveWarfare.Paper003Bell",
+      "historical_axioms": [],
+      "axioms": [],
+      "direct_body_constants": [
+        "Bool",
+        "Bool.false",
+        "Bool.true",
+        "Decidable.decide",
+        "Eq",
+        "Eq.refl",
+        "Nat",
+        "OfNat.ofNat",
+        "Paper003Bell.ghzHits",
+        "id",
+        "instDecidableEqNat",
+        "instOfNatNat",
+        "of_decide_eq_true"
+      ],
+      "direct_type_constants": [
+        "Bool.false",
+        "Eq",
+        "Nat",
+        "OfNat.ofNat",
+        "Paper003Bell.ghzHits",
+        "instOfNatNat"
+      ]
+    }
+  },
+  "proof_inspection": {
+    "command": [
+      "C:/Users/a343o/source/repos/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean.exe",
+      "--stdin"
+    ],
+    "exit_code": 0,
+    "input_sha256": "cd32d4ede4bfad3f781272d23232fb4e6a8ba491b536712dfd36e0b29189d4de",
+    "method": "Lean Expr.getUsedConstants of value and type separately, and collectAxioms. Core constants and generated helpers are retained.",
+    "proof_bodies_reelaborated": false
+  },
+  "scope": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified."
+}

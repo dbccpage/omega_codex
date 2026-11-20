@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Institutional knowledge transfer · Omega Codex</title><style>/* {{CSS}} */</style></head>
+<body><a class="skip" href="#network-panel">Skip to map</a>
+<header>
+  <nav class="topnav" aria-label="Project navigation"><a class="brand" href="../README.md">Omega Codex</a><span class="subbrand">Research atlas</span>
+    <div class="navlinks"><a href="../research_report.md">Research report</a><a href="map.svg">Overview SVG</a><a href="map.png">PNG</a><a href="all.svg">Full SVG</a></div></nav>
+  <div class="heading"><div><h1>Institutional knowledge transfer</h1><p>When can another participant use an answer held by its source?</p></div><p class="stats" id="stats"></p></div>
+</header>
+<main>
+  <section class="controls" aria-label="Explore the graph">
+    <div class="control-lead"><div class="modes" role="group" aria-label="Graph view">
+      <button type="button" data-view="overview" aria-pressed="true">Overview</button>
+      <button type="button" data-view="ancestry" aria-pressed="false">Proof ancestry</button>
+      <button type="button" data-view="bridges" aria-pressed="false">Open bridges</button>
+      <button type="button" data-view="all" aria-pressed="false">All nodes</button>
+    </div><label class="search"><span aria-hidden="true">⌕</span><span class="sr">Search graph</span><input id="search" type="search" placeholder="Find a claim, term or declaration" autocomplete="off"></label></div>
+    <details class="filter-box"><summary>Filter the map <span id="filter-indicator"></span></summary>
+      <div class="filter-grid">
+        <label>Claim ID<input id="claim-filter" type="search" placeholder="IK-CLM-…" list="claim-list" autocomplete="off"></label><datalist id="claim-list"></datalist>
+        <label>Existing DAG ID<input id="dag-filter" type="search" placeholder="DER-… or OWE-…" list="dag-list" autocomplete="off"></label><datalist id="dag-list"></datalist>
+        <label>Paper<select id="paper-filter"><option value="">All papers</option></select></label>
+        <label>Status<select id="status-filter"><option value="">All statuses</option></select></label>
+        <label>Participants<select id="participant-filter"><option value="">Any count</option></select></label>
+        <label>Obligation<select id="obligation-filter"><option value="">All claims</option><option value="*">With an obligation</option><option value="none">Without a registered obligation</option></select></label>
+        <button type="button" id="clear">Clear filters</button>
+      </div>
+    </details>
+  </section>
+  <div class="workspace">
+    <section class="chart-panel" id="network-panel" aria-label="Graph canvas">
+      <div class="chart-head"><div><h2 id="view-name">Overview</h2><p id="view-note">Rightward depth counts supported prerequisites. Vertical bands identify constructions.</p></div>
+        <div class="zoom" role="group" aria-label="Zoom"><button aria-label="Zoom out" id="minus">−</button><button id="fit" title="Fit the chart width">Fit width</button><button aria-label="Zoom in" id="plus">+</button></div></div>
+      <div class="legend" aria-label="Edge styles"><span><i class="support"></i>Supported dependency</span><span><i class="bridge"></i>Missing bridge</span><span><i class="counter"></i>Counterexample</span><span><i class="record"></i>Record or reference</span></div>
+      <div class="scrollbox" id="scrollbox" tabindex="0" role="region" aria-label="Scrollable dependency diagram">
+        <svg id="network" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Click a node or use Tab and Enter to inspect it"></svg>
+        <div id="empty" hidden>No nodes match these filters. <button type="button" id="empty-clear">Clear filters</button></div>
+      </div>
+      <div class="chart-footer"><span id="shown" aria-live="polite"></span><span>Scroll to pan · Select a node to inspect it</span></div>
+      <details class="results"><summary>Visible node index</summary><div id="visible-index"></div></details>
+    </section>
+    <aside id="detail" class="detail" aria-label="Selected node details" tabindex="-1"></aside>
+  </div>
+</main>
+<footer><span>Numbered and supplementary LGGR passages beyond the selected claims retain the standing recorded by their sources. <a href="../audit/lggr/source_rows.json">Full paper index</a></span><div><a href="ancestry.svg">Ancestry SVG</a><a href="bridges.svg">Bridge SVG</a><a href="../knowledge_graph.json">Graph JSON</a></div></footer>
+<noscript><p>Open the <a href="all.svg">complete labeled map</a> or the <a href="../research_report.md">research report</a>.</p></noscript>
+<script type="application/json" id="graph-data">{{GRAPH}}</script><script type="application/json" id="map-config">{{CONFIG}}</script>
+<script>/* {{JS}} */</script></body></html>

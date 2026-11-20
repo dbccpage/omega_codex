@@ -1,0 +1,1478 @@
+[
+  {
+    "claim_id": "IK-CLM-0201",
+    "paper": "Partial sender and receiver priors (this investigation)",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+        "line": 13
+      }
+    ],
+    "source_statement": "A fixed-width message from a partially informed sender suffices exactly when the sender observations can be colored with the available words so that every conflict has different endpoint colors.",
+    "formal_statement": "For all finite lists X, observation maps s, receiver priors p, target profiles a and b≥0, some encoder s→Fin(2^b) and total decoder (p,word)→Option A answer a on X iff the conflict relation on observations admits a proper Fin(2^b)-coloring. A conflict is witnessed by same-prior cases with unequal targets.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-11",
+      "DER-11010"
+    ],
+    "formal_objects": [
+      "Decodes",
+      "Conflict",
+      "Proper",
+      "Fin (2^b)",
+      "Option profile",
+      "DER-11 finite lookup"
+    ],
+    "lean_declarations": [
+      {
+        "name": "InstitutionalKnowledgeTransfer.PartialSender.encoder_decodes_iff_proper",
+        "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean"
+      },
+      {
+        "name": "InstitutionalKnowledgeTransfer.PartialSender.fixed_bits_iff_coloring",
+        "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean"
+      }
+    ],
+    "required_terms": [
+      "Listed cases and deterministic sender observation",
+      "Receiver prior and declared target profile",
+      "Decidable equality on priors and target profiles",
+      "Fixed length binary messages and shared design table",
+      "One message without side channels"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Local conditional theorem; proof obligation checked in this investigation",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "New Lean adapter combining two registered theorems, with the existing conflict definition and a fixed-width alphabet.",
+    "verification_state": "fresh_pinned_kernel",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-01"
+    ],
+    "scope_limits": [
+      "Codebook construction, storage, runtime and verification are outside the bit charge. There may be loops. Unobserved sender symbols give isolated vertices. Zero bits offer one word."
+    ],
+    "gap_notes": [
+      "The exact conflict criterion and optional lookup are established in DER-11010. This unregistered adapter uses its graph directly and DER-11 for pair-input decoding. The existing identifiers locate the supporting theorems."
+    ],
+    "proof_dependencies": [
+      "IK-CLM-0202",
+      "IK-CLM-0227"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0202",
+    "paper": "Finite history report factorization",
+    "source_locations": [
+      {
+        "path": "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md",
+        "line": 45
+      }
+    ],
+    "source_statement": "state factors through report on H iff state is constant on report-fibers",
+    "formal_statement": "For any types H,V,S, list of histories, report H→V with decidable equality on V, state H→S and default in S, a total decoding function is exact on listed histories iff equal reports there imply equal states. First-match decoding realizes sufficiency.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-11"
+    ],
+    "formal_objects": [
+      "List Hist",
+      "report",
+      "state",
+      "decodeFin"
+    ],
+    "lean_declarations": [
+      {
+        "name": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin",
+        "path": "lean4/RetentionAndRefusal.lean"
+      }
+    ],
+    "required_terms": [
+      "List of cases",
+      "Decidable report equality",
+      "Output fallback for total decoder"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Includes empty lists when the default exists. This function consumes the supplied list and state table."
+    ],
+    "gap_notes": [
+      "No paper claim identifier is stated in this DAG manuscript."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0203",
+    "paper": "Primitive difference",
+    "source_locations": [
+      {
+        "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
+        "line": 69
+      }
+    ],
+    "source_statement": "Global pairwise soundness of a relation R (every related pair is non-identical) is equivalent to irreflexivity of R",
+    "formal_statement": "For every type α, binary relation r and a,b: a witnessed r(a,b) plus ∀x, ¬r(x,x) implies a≠b. The universal implication for all pairs is equivalent to irreflexivity. A designated off-diagonal occurrence alone permits a loop elsewhere.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-01"
+    ],
+    "formal_objects": [
+      "type α",
+      "relation r",
+      "Irrefl",
+      "witness r(a,b)",
+      "equality"
+    ],
+    "lean_declarations": [
+      {
+        "name": "OmegaCodex.PrimitiveDifference.irrefl_witness_ne",
+        "path": "lean4/PrimitiveDifference.lean"
+      },
+      {
+        "name": "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness",
+        "path": "lean4/PrimitiveDifference.lean"
+      },
+      {
+        "name": "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl",
+        "path": "lean4/PrimitiveDifference.lean"
+      }
+    ],
+    "required_terms": [
+      "Carrier and relation",
+      "Local witness and irreflexivity for the inequality conclusion"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "An empty carrier can satisfy irreflexivity vacuously but supplies no witnessed pair. A constant report requires a chosen report and target."
+    ],
+    "gap_notes": [
+      "The source gives N03–N08 provenance rows for the module, without assigning a single paper ID to this excerpt. No checked map builds an agent, signal, shared decoder or performed witnessing from r."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0204",
+    "paper": "Report descent and its memory cost",
+    "source_locations": [
+      {
+        "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
+        "line": 25
+      }
+    ],
+    "source_statement": "`a = ā ∘ q` for some `ā` iff `q x = q y → a x = a y` (`descends_iff_fibre_constant`).",
+    "formal_statement": "For every n, q:Fin n→K with decidable equality and a:Fin n→Int, ∃g:K→Int, ∀x,a(x)=g(q(x)) iff ∀x,y,q(x)=q(y)→a(x)=a(y). Two records with one report and unequal integer outputs defeat recovery.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-13002"
+    ],
+    "formal_objects": [
+      "Descends",
+      "FibreConstant",
+      "findVal",
+      "Fin n",
+      "Int"
+    ],
+    "lean_declarations": [
+      {
+        "name": "OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant",
+        "path": "lean4/Reasoning/ReportDescent.lean"
+      },
+      {
+        "name": "OmegaCodex.Reasoning.ReportDescent.two_records_one_report",
+        "path": "lean4/Reasoning/ReportDescent.lean"
+      }
+    ],
+    "required_terms": [
+      "Chosen report and readout",
+      "Finite indexed records",
+      "Decidable report equality"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Integer readouts, explicit finite enumeration and total decoder with 0 off image. No proof body uses PrimitiveDifference."
+    ],
+    "gap_notes": [
+      "No paper claim identifier supplied by the DER-13002 source."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0205",
+    "paper": "Report descent and its memory cost",
+    "source_locations": [
+      {
+        "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
+        "line": 32
+      }
+    ],
+    "source_statement": "different readouts need `j ≤ k` states (`fibre_memory_bound`, pigeonhole).",
+    "formal_statement": "For ∀q,m,a of the declared finite record types, an actor answers a exactly iff all records sharing both q and m agree on a. If j selected records in one q-fibre have distinct readouts, answerability with k memory states forces j≤k.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-13002"
+    ],
+    "formal_objects": [
+      "Answers",
+      "Fin k",
+      "joint report (q,m)",
+      "fin_injective_le"
+    ],
+    "lean_declarations": [
+      {
+        "name": "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent",
+        "path": "lean4/Reasoning/ReportDescent.lean"
+      },
+      {
+        "name": "OmegaCodex.Reasoning.ReportDescent.memory_separates",
+        "path": "lean4/Reasoning/ReportDescent.lean"
+      },
+      {
+        "name": "OmegaCodex.Reasoning.ReportDescent.fibre_memory_bound",
+        "path": "lean4/Reasoning/ReportDescent.lean"
+      }
+    ],
+    "required_terms": [
+      "Readout a:Fin n→Int",
+      "Memory m:Fin n→Fin k and a decoder",
+      "Selected same-report records with distinct readouts"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Assigned memory values do not specify acquisition, storage durability, or a write/read policy."
+    ],
+    "gap_notes": [
+      "No independent manuscript ID accompanies the registered theorem."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0206",
+    "paper": "Institutions That Can Know",
+    "source_locations": [
+      {
+        "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+        "line": 185
+      }
+    ],
+    "source_statement": "Thus the minimum fixed length is $\\lceil\\log_2\\max_y m_y\\rceil$ bits.",
+    "formal_statement": "For any finite list X, summary C and profile s with decidable output equality, a full-case deterministic encoder plus lookup table recovers s from C and b side bits iff maxMult(X,C,s)≤2^b. The least b is clog2(maxMult).",
+    "existing_claim_ids": [
+      "IK-05"
+    ],
+    "existing_dag_ids": [
+      "DER-209"
+    ],
+    "formal_objects": [
+      "SideRecovers",
+      "sideIndex",
+      "tableDecoder",
+      "maxMult",
+      "clog2"
+    ],
+    "lean_declarations": [
+      {
+        "name": "SideRecordMinimum.side_record_iff",
+        "path": "lean4/SideRecordMinimum.lean"
+      },
+      {
+        "name": "SideRecordMinimum.side_bits_iff",
+        "path": "lean4/SideRecordMinimum.lean"
+      },
+      {
+        "name": "SideRecordMinimum.side_record_min",
+        "path": "lean4/SideRecordMinimum.lean"
+      }
+    ],
+    "required_terms": [
+      "Encoder can inspect the full record and the design table",
+      "Receiver has the same table and summary",
+      "Reusable fixed-length binary side record",
+      "Exact worst-case answers"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Archived paper PROSE_PROOF, separate later canonical proof",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "A sender observing only a coarsening need not realize the per-fibre coloring. The Lean list model also handles the empty list by its max/ceil conventions."
+    ],
+    "gap_notes": [
+      "Archived IK-05 labels its own general cardinality result PROSE_PROOF. DER-209 is a separate later formalization. Shared table, specification and verification costs are excluded."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0207",
+    "paper": "Side-record and code-count minimum",
+    "source_locations": [
+      {
+        "path": "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md",
+        "line": 51
+      }
+    ],
+    "source_statement": "`codeCount X Q`, attained by `e := Q`.",
+    "formal_statement": "On the listed finite cases, the attained code count of any decodable encoding with decidable code equality is at least the number of distinct target profiles. Encoding the profile itself attains equality.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-209"
+    ],
+    "formal_objects": [
+      "codeCount",
+      "undup",
+      "list of attained codewords"
+    ],
+    "lean_declarations": [
+      {
+        "name": "SideRecordMinimum.code_count_le_of_decoder",
+        "path": "lean4/SideRecordMinimum.lean"
+      },
+      {
+        "name": "SideRecordMinimum.code_count_minimum",
+        "path": "lean4/SideRecordMinimum.lean"
+      }
+    ],
+    "required_terms": [
+      "Declared list and task",
+      "Deterministic encoding and exact total decoder",
+      "Decidable code/profile equality"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Counts attained symbols. Bit length requires an additional coding convention. No minimization of CPU or verification costs."
+    ],
+    "gap_notes": [
+      "The DER-209 code-count subsection does not give a separate manuscript claim identifier."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0208",
+    "paper": "Institutions That Can Know, canonical quotient port",
+    "source_locations": [
+      {
+        "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+        "line": 161
+      }
+    ],
+    "source_statement": "**Proposition 2 — Question recoverability.** A decoder $d:C(X)\\to Z$ satisfying $d(C(x))=q(x)$ for every $x\\in X$ exists if and only if $q$ is constant on every fiber of $C$.",
+    "formal_statement": "For arbitrary types X,Y,Z and maps C,q, a decoder on Quot(x∼x′ iff C(x)=C(x′)) recovers q iff q is constant on equal-C pairs. `Quot.lift` constructs the decoder and `Quot.sound` identifies classes.",
+    "existing_claim_ids": [
+      "IK-02"
+    ],
+    "existing_dag_ids": [
+      "DER-10601"
+    ],
+    "formal_objects": [
+      "Image as quotient",
+      "compress",
+      "FiberConstant",
+      "Recoverable",
+      "Quot.lift"
+    ],
+    "lean_declarations": [
+      {
+        "name": "InstitutionalReasoning.recoverable_iff_fiber_constant",
+        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean"
+      }
+    ],
+    "required_terms": [
+      "Source type and task",
+      "Equality of C defines the quotient relation"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Input to the ported decoder is a quotient class. No executable conversion of an arbitrary raw report into a quotient class is supplied by this theorem."
+    ],
+    "gap_notes": [
+      "Archived subtype and canonical quotient have identical declaration names but different definitions. See the separate edition receipt."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0209",
+    "paper": "Institutions That Can Know, canonical quotient port",
+    "source_locations": [
+      {
+        "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+        "line": 165
+      }
+    ],
+    "source_statement": "For a declared finite question family $\\mathcal Q$, define the answer profile $s(x)=(q(x))_{q\\in\\mathcal Q}$. Compression preserves that family exactly when $s$ factors through $C$. It need not preserve everything else.",
+    "formal_statement": "For any indexed family q:I→X→Z, the entire answer function is recoverable on the quotient image iff every coordinate qᵢ is constant on the C-fibres.",
+    "existing_claim_ids": [
+      "IK-03"
+    ],
+    "existing_dag_ids": [
+      "DER-10601"
+    ],
+    "formal_objects": [
+      "FiberConstant",
+      "Recoverable",
+      "function extensionality",
+      "question index"
+    ],
+    "lean_declarations": [
+      {
+        "name": "InstitutionalReasoning.profile_fiber_constant_iff",
+        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean"
+      },
+      {
+        "name": "InstitutionalReasoning.profile_recoverable_iff",
+        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean"
+      }
+    ],
+    "required_terms": [
+      "Chosen indexed question family",
+      "Equality of output profiles",
+      "Supplied summary C"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "The formal I may be infinite. Testing all relevant future contexts is a separate coverage claim."
+    ],
+    "gap_notes": [
+      "An existential decoder for this family does not measure any participant applying or explaining the rule."
+    ],
+    "proof_dependencies": [
+      "IK-CLM-0208"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0210",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+        "line": 20
+      }
+    ],
+    "source_statement": "For supplied finite cases and deterministic total probes, a panel decodes the target vector iff it separates every target-different pair sharing the initial report.",
+    "formal_statement": "For any list of cases and panel, an exact decoder from (base report, list of probe replies) exists precisely when each base-tied, target-different pair has a separating probe in that panel.",
+    "existing_claim_ids": [
+      "IDA-P01"
+    ],
+    "existing_dag_ids": [
+      "DER-10608"
+    ],
+    "formal_objects": [
+      "transcript",
+      "panelCovers",
+      "listLookupDecoder"
+    ],
+    "lean_declarations": [
+      {
+        "name": "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved",
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      }
+    ],
+    "required_terms": [
+      "Listed cases and probes",
+      "Deterministic total observation",
+      "Supplied fallback answer",
+      "Decidable equality for query, report, answer and probe output types"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "This constructs a table decoder for the panel. Legality, runtime, access and probe cost require their own terms."
+    ],
+    "gap_notes": [
+      "The module imports AdaptiveQueries. This proof uses the four private list/lookup lemmas rather than any adaptive-plan theorem."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0211",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+        "line": 22
+      }
+    ],
+    "source_statement": "On target \\((0,1,1)\\), probes \\((0,1,0),(0,0,1)\\), and a joint ban, every target-distinct pair has a legal singleton separator but every legal panel leaves a split. Replacing the second probe by the target defeats the obstruction.",
+    "formal_statement": "On Fin 3, the two indicator probes individually separate the indicated target-different pairs. For every allowed subset omitting at least one of the probes, some target-different pair remains tied; replacing one probe with the target removes the obstruction.",
+    "existing_claim_ids": [
+      "IDA-P03"
+    ],
+    "existing_dag_ids": [
+      "DER-10608"
+    ],
+    "formal_objects": [
+      "threeTarget",
+      "probeInd1",
+      "probeInd2",
+      "two Boolean inclusion flags"
+    ],
+    "lean_declarations": [
+      {
+        "name": "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned",
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      },
+      {
+        "name": "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable",
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      }
+    ],
+    "required_terms": [
+      "Three cases",
+      "Two specified indicators",
+      "Ban simultaneous selection"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Pairwise availability does not imply a jointly legal separating bundle."
+    ],
+    "gap_notes": [
+      "The construction is an ordinary legal-probe counterexample and supplies no Bell measurement or distribution."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0212",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper.md",
+        "line": 115
+      }
+    ],
+    "source_statement": "Agreement on all queries allowed in a tree gives agreement of its output.",
+    "formal_statement": "For every deterministic binary-query plan using only queries in U, two cases agreeing on every U-query yield the same plan output.",
+    "existing_claim_ids": [
+      "IDA-P04"
+    ],
+    "existing_dag_ids": [
+      "DER-10608"
+    ],
+    "formal_objects": [
+      "Plan.permitted",
+      "Plan.eval",
+      "planUsesOnly"
+    ],
+    "lean_declarations": [
+      {
+        "name": "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel",
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      }
+    ],
+    "required_terms": [
+      "Supplied set U",
+      "Binary deterministic observations",
+      "Permitted plan"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "A simultaneously readable legal union is additional. The general six optima and their comparisons are broader arguments."
+    ],
+    "gap_notes": [
+      "The theorem body is a direct application of AdaptiveQueries.permitted_plan_equal_on_indistinguishable."
+    ],
+    "proof_dependencies": [
+      "IK-CLM-0224"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0213",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper.md",
+        "line": 115
+      }
+    ],
+    "source_statement": "With three unit-cost probes and four worlds, the displayed tree reads group then low or high and decodes in two steps. Every decoding panel and every decoding tree uses all three probe identities in its support.",
+    "formal_statement": "For the four Boolean pairs, the displayed tree always decodes using path cost 2; all three probes are needed by any covering panel, and any correct permitted tree has all three identities in its allowed set.",
+    "existing_claim_ids": [
+      "IDA-P05"
+    ],
+    "existing_dag_ids": [
+      "DER-10608"
+    ],
+    "formal_objects": [
+      "fourPlan",
+      "obs4",
+      "Q4",
+      "Plan.elapsed",
+      "usesProbe"
+    ],
+    "lean_declarations": [
+      {
+        "name": "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      },
+      {
+        "name": "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      },
+      {
+        "name": "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing",
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      }
+    ],
+    "required_terms": [
+      "Four listed Boolean pairs",
+      "Three named deterministic unit-cost probes",
+      "Exact recovery of the pair"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "The universal binary depth lower bound is an additional counting argument. A longer exact tree is permitted."
+    ],
+    "gap_notes": [
+      "A unit path length and cost of supporting all possible branches answer different questions."
+    ],
+    "proof_dependencies": [
+      "IK-CLM-0212"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0214",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper.md",
+        "line": 128
+      }
+    ],
+    "source_statement": "For **every report `r : α → Option α`**, benchmark warrant implies external warrant exactly when `D(K_ext,q_ext) ⊆ D(K_bench,q_bench)`.",
+    "formal_statement": "For all Option α-valued reports, benchmark ScopedWarrant implies external ScopedWarrant iff every unequal-target external pair also lies in the benchmark with unequal benchmark targets. Necessity constructs a report that ties just an uncovered pair.",
+    "existing_claim_ids": [
+      "IDA-C10"
+    ],
+    "existing_dag_ids": [
+      "DER-10609"
+    ],
+    "formal_objects": [
+      "ScopedWarrant",
+      "BenchmarkAdequateFor",
+      "PairSubsumed",
+      "Option α"
+    ],
+    "lean_declarations": [
+      {
+        "name": "CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff",
+        "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+      }
+    ],
+    "required_terms": [
+      "Decidable equality on α and both target types",
+      "Decidable benchmark membership",
+      "All Option α-valued reports"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Arbitrary α, including infinite types. Restricted report families can exclude the pair-merging witness; distributional or empirical transfer requires more terms."
+    ],
+    "gap_notes": [
+      "No finite sample establishes the external pair-subsumption premise."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0215",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper.md",
+        "line": 132
+      }
+    ],
+    "source_statement": "If the anchor covers the external pairs and every report in a supplied list warrants the anchor, every listed report warrants the external target (`IDA-C11`). For one step, if the predecessor warrants the anchor, equality under the successor on that scope must imply equality under the predecessor (`IDA-C12`).",
+    "formal_statement": "Every listed report which already warrants an anchor warrants the pair-subsumed external target. A successor which refines a previous warranting report on the anchor also warrants that external target.",
+    "existing_claim_ids": [
+      "IDA-C11",
+      "IDA-C12"
+    ],
+    "existing_dag_ids": [
+      "DER-10609"
+    ],
+    "formal_objects": [
+      "AnchoredChainAdmissible",
+      "RefinesOn",
+      "PairSubsumed",
+      "ScopedWarrant"
+    ],
+    "lean_declarations": [
+      {
+        "name": "CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy",
+        "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+      },
+      {
+        "name": "CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy",
+        "path": "lean4/CognitiveWarfare/BenchmarkWarrant.lean"
+      }
+    ],
+    "required_terms": [
+      "External-pair subsumption",
+      "Anchor warrant for each listed report, or predecessor warrant plus kernel refinement",
+      "Decidable external target equality"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Preservation is conditional on stated warrants or refinement. No improvement process or search speed appears."
+    ],
+    "gap_notes": [
+      "The two proofs directly use these predicates. Neither invokes benchmark_adequate_for_all_reports_iff."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0216",
+    "paper": "The minimum recursive improvement trace",
+    "source_locations": [
+      {
+        "path": "dag/derivations/cw_migration/source/minimum_rsi/README.md",
+        "line": 3
+      }
+    ],
+    "source_statement": "For every tap count \\(n\\) and every finite target \\(x\\), running \\(T^nD\\) returns \\(d(x)\\) at cost \\(n+1\\), where \\(d\\) removes the first tap. Running \\(T^{n+1}D\\) on its own card returns \\(T^nD\\), and adopting the successor decreases the next run's count by one with the same output on every target. Running D on its own card leaves it fixed. These claims use snapshot input and the stated abstract instruction count.",
+    "formal_statement": "For all tap counts n and target cards x, run(program n,x)=(deleteTap x,n+1); a positive self-step removes one tap, so every next application has identical output at strictly lower abstract instruction count. program 0 is a fixed point.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-10592"
+    ],
+    "formal_objects": [
+      "Card",
+      "program",
+      "step",
+      "run",
+      "deleteTap"
+    ],
+    "lean_declarations": [
+      {
+        "name": "MinimumRSI.program_result_and_cost",
+        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+      },
+      {
+        "name": "MinimumRSI.all_programs_same_output",
+        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+      },
+      {
+        "name": "MinimumRSI.successor_removes_one_tap",
+        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+      },
+      {
+        "name": "MinimumRSI.strict_step_cost",
+        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+      },
+      {
+        "name": "MinimumRSI.delete_card_fixed",
+        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean"
+      }
+    ],
+    "required_terms": [
+      "Instruction semantics and snapshot input",
+      "Adopt the returned card",
+      "Charge one per tap/delete until termination"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Shows a family of finite cost reductions. Receiving, verifying, learning, or explaining an output is absent."
+    ],
+    "gap_notes": [
+      "No per-claim identifier appears in the migrated minimum-RSI source note."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0217",
+    "paper": "Institutions That Can Know",
+    "source_locations": [
+      {
+        "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+        "line": 213
+      }
+    ],
+    "source_statement": "**Example 1 — Local agreement of projections, global obstruction.** Pairwise satisfiability and matching single-variable projections do not imply a joint satisfying assignment.",
+    "formal_statement": "For Boolean triples with constraints a=b,b=c,c≠a, each pair has a satisfying assignment and every single endpoint projection includes both values, while no assignment satisfies all three.",
+    "existing_claim_ids": [
+      "IK-06"
+    ],
+    "existing_dag_ids": [
+      "DER-10577"
+    ],
+    "formal_objects": [
+      "Point",
+      "ab",
+      "bc",
+      "ca"
+    ],
+    "lean_declarations": [
+      {
+        "name": "PairwiseGlobalObstruction.pairs_satisfiable",
+        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
+      },
+      {
+        "name": "PairwiseGlobalObstruction.singleton_projections_full",
+        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
+      },
+      {
+        "name": "PairwiseGlobalObstruction.no_global_assignment",
+        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean"
+      }
+    ],
+    "required_terms": [
+      "Three Boolean variables",
+      "Three equality/inequality constraints",
+      "Shared variable identities"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Archived IK-06 WORKED_EXAMPLE; canonical full Boolean counterexample",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "This is a support/constraint example. No quantum state, measurement law or quantum-realizability claim."
+    ],
+    "gap_notes": [
+      "The archive ledger assigns Python the local witnesses. The later canonical three-declaration module proves them directly."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0218",
+    "paper": "Paper 003 Bell, migrated finite fragment",
+    "source_locations": [
+      {
+        "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
+        "line": 5
+      }
+    ],
+    "source_statement": "predetermined triple products cancel in pairs, so the GHZ sign pattern matches at most 3 of 4 products.",
+    "formal_statement": "For all six preassigned Boolean settings, xor of the four selected triple products cancels. Thus the three indicated false parities force the fourth false; at most three of the four specified signs match and the all-false assignment attains three.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-10517"
+    ],
+    "formal_objects": [
+      "bxor",
+      "xor3",
+      "quadXor",
+      "ghzHits"
+    ],
+    "lean_declarations": [
+      {
+        "name": "Paper003Bell.quad_xor_clears",
+        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+      },
+      {
+        "name": "Paper003Bell.ghz_pattern_refused",
+        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+      },
+      {
+        "name": "Paper003Bell.ghz_hits_le_three",
+        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+      },
+      {
+        "name": "Paper003Bell.all_plus_hits_three",
+        "path": "lean4/CognitiveWarfare/Paper003Bell.lean"
+      }
+    ],
+    "required_terms": [
+      "One joint deterministic assignment to six bits",
+      "Four specified parity targets"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "This fragment tests simultaneous assignment. A coarse communication transcript alone supplies no set of measurement contexts or contradictory parities."
+    ],
+    "gap_notes": [
+      "The finite migration document has no literal BELL-* ID for this four-parity fragment. BELL-01 has a different, probabilistic proposition."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0219",
+    "paper": "Report closure",
+    "source_locations": [
+      {
+        "path": "dag/derivations/12_reasoning/der_13004_report_closure.md",
+        "line": 26
+      }
+    ],
+    "source_statement": "`combined_reports`: two insufficient reports, jointly enough.",
+    "formal_statement": "On any Fin n and finite report family, exact integer readout from the whole profile iff records agreeing on all reports agree on the target. On three records r1=(0,0,1),r2=(0,1,1),a=(0,1,0), neither individual report suffices and their pair does.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-13004"
+    ],
+    "formal_objects": [
+      "Same",
+      "Recoverable",
+      "findJoint",
+      "r12",
+      "a3"
+    ],
+    "lean_declarations": [
+      {
+        "name": "OmegaCodex.Reasoning.ReportClosure.closure_iff",
+        "path": "lean4/Reasoning/ReportClosure.lean"
+      },
+      {
+        "name": "OmegaCodex.Reasoning.ReportClosure.combined_reports",
+        "path": "lean4/Reasoning/ReportClosure.lean"
+      }
+    ],
+    "required_terms": [
+      "Finite cases and report indices",
+      "Entire ordered report profile available to a decoder",
+      "Fixed integer readout"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "Recovers at a pooled interface. Who may collect the profile and how it reaches an authorized actor are further claims."
+    ],
+    "gap_notes": [
+      "No paper claim identifier supplied here. Although WalkHolonomy is imported, these proofs use finite lookup and closure_iff."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0220",
+    "paper": "Institutional Darkening, postprocessing corollary",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+        "line": 10
+      }
+    ],
+    "source_statement": "Recoverability under a coarsening implies recoverability before it",
+    "formal_statement": "For every case list X, report r, deterministic map f and task a, if a decoder answers from f∘r on X, its composition with f answers from r.",
+    "existing_claim_ids": [
+      "IDA-K02"
+    ],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Decodes",
+      "function composition"
+    ],
+    "lean_declarations": [
+      {
+        "name": "InstitutionalKnowledgeTransfer.PartialSender.decodes_before_postprocessing",
+        "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean"
+      }
+    ],
+    "required_terms": [
+      "Deterministic post-map with no additional input",
+      "Fixed target and cases"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Local conditional theorem; proof obligation checked in this investigation",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "fresh_pinned_kernel",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-01"
+    ],
+    "scope_limits": [
+      "Preserves an existing obstruction. A procedure may still make a computable implicit answer easier to extract."
+    ],
+    "gap_notes": [
+      "Fresh local proof of one implication of IDA-K02. The theorem is unregistered."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0221",
+    "paper": "Partial sender and receiver priors (this investigation)",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+        "line": 12
+      }
+    ],
+    "source_statement": "The conflict relation permits a loop, which rules out every message alphabet.",
+    "formal_statement": "If some two scoped cases have the same sender observation and receiver prior but distinct targets, *every* deterministic encoder to any decidably comparable message type fails to yield exact decoding. Two opposite Boolean targets with constant sender and receiver observations realize the obstruction.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Conflict loop",
+      "Bool",
+      "Unit",
+      "Option profile"
+    ],
+    "lean_declarations": [
+      {
+        "name": "InstitutionalKnowledgeTransfer.PartialSender.conflict_loop_forbids_every_encoder",
+        "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean"
+      },
+      {
+        "name": "InstitutionalKnowledgeTransfer.PartialSender.two_unseen_cases",
+        "path": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean"
+      }
+    ],
+    "required_terms": [
+      "Deterministic single transmission based on sender observation",
+      "Equal prior",
+      "Decidable comparison of messages and targets"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Local conditional theorem; proof obligation checked in this investigation",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "fresh_pinned_kernel",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-01"
+    ],
+    "scope_limits": [
+      "One case cannot produce a target-different pair. A query exposing another observation or a different prior changes the premise."
+    ],
+    "gap_notes": [
+      "No manuscript or canonical node identifies this local corollary."
+    ],
+    "proof_dependencies": [
+      "IK-CLM-0201"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0222",
+    "paper": "Institutions That Can Know, archived attained-subtype proof",
+    "source_locations": [
+      {
+        "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/institutions_that_can_know_monograph.md",
+        "line": 161
+      }
+    ],
+    "source_statement": "**Proposition 2 — Question recoverability.** A decoder $d:C(X)\\to Z$ satisfying $d(C(x))=q(x)$ for every $x\\in X$ exists if and only if $q$ is constant on every fiber of $C$.",
+    "formal_statement": "The archived declaration uses Image C={y//∃x,Cx=y}. Classical.choose supplies a preimage and fibre constancy makes the answer independent of that choice. It proves exact recovery on the occupied image for arbitrary types.",
+    "existing_claim_ids": [
+      "IK-02"
+    ],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Attained subtype Image C",
+      "compress",
+      "FiberConstant",
+      "Classical.choose"
+    ],
+    "lean_declarations": [
+      {
+        "name": "InstitutionalReasoning.recoverable_iff_fiber_constant",
+        "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/Core.lean"
+      }
+    ],
+    "required_terms": [
+      "Maps C and q",
+      "Exact equality",
+      "A witnessed occupied image value"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "edition_specific_check_see_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-03"
+    ],
+    "scope_limits": [
+      "No inhabited answer type is required even for the empty domain, because the image is then empty. An effective decoder algorithm is not supplied by the choice proof."
+    ],
+    "gap_notes": [
+      "DER-10601 uses a different quotient implementation and OWE-8008 records an earlier unported proof. No canonical DAG ID is asserted for the literal archived proof."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0223",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper.md",
+        "line": 136
+      }
+    ],
+    "source_statement": "On three specified reports the assigned scores are 1,2,3 and the assigned conflicts 1,0,0. The two external targets have recovery counts 2,1,0. A faithful report/grader pair and a constant pair can also emit the same three passes while their external warrant differs.",
+    "formal_statement": "On three Fin 3 reports the assigned scores 1,2,3 and conflicts 1,0,0 coexist with recoveries 2,1,0. The self-target pass trace of both the external task and a constant report is [true,true,true], while only one warrants the fixed external task.",
+    "existing_claim_ids": [
+      "IDA-E01",
+      "IDA-E02"
+    ],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "selfRubricScore",
+      "selfGeneratedPassTrace",
+      "ScopedWarrant",
+      "extCapabilityTarget"
+    ],
+    "lean_declarations": [
+      {
+        "name": "Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades",
+        "path": "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean"
+      },
+      {
+        "name": "Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update",
+        "path": "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean"
+      }
+    ],
+    "required_terms": [
+      "Three prescribed reports and graders",
+      "Fixed external task",
+      "Assigned per-stage score"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "edition_specific_check_see_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-03"
+    ],
+    "scope_limits": [
+      "Stages and scores are given fixtures. There is no self-modification dynamics, sampled population or measured teaching outcome."
+    ],
+    "gap_notes": [
+      "Canonical DER-10609 supplies the definition ScopedWarrant. Its general theorems are unnecessary to this fixture. No separate registered node."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0224",
+    "paper": "Adaptive queries",
+    "source_locations": [
+      {
+        "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean",
+        "line": 268
+      }
+    ],
+    "source_statement": "theorem permitted_plan_equal_on_indistinguishable {S Q V : Type}",
+    "formal_statement": "For every binary query plan p permitted by U, and cases x,y that agree on every permitted query, evaluating p returns the same result on x,y. Proof by structural induction over the plan.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-10575"
+    ],
+    "formal_objects": [
+      "Plan.answer",
+      "Plan.ask",
+      "Plan.permitted",
+      "Plan.eval"
+    ],
+    "lean_declarations": [
+      {
+        "name": "AdaptiveQueries.permitted_plan_equal_on_indistinguishable",
+        "path": "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean"
+      }
+    ],
+    "required_terms": [
+      "Binary deterministic probes",
+      "Permitted query family",
+      "Pointwise agreement"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "This proof counts no queries and assumes available replies. It enforces equality only on the specified paths and terms."
+    ],
+    "gap_notes": [
+      "No per-claim manuscript identifier accompanies this source declaration."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0225",
+    "paper": "Institutional Darkening",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_dark_age/paper_claim_ledger.md",
+        "line": 31
+      }
+    ],
+    "source_statement": "With the reference task fixed at red/target1, identical field-presence and grant metadata permit stored-red versus stored-blue corrector outcomes. Schema inventory alone does not determine fidelity or this correction outcome.",
+    "formal_statement": "Two explicitly given stored configurations have equal field-presence and grant metadata, yet the specified corrector delivers different Boolean outcomes on the fixed target.",
+    "existing_claim_ids": [
+      "IDA-C03"
+    ],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "ConfigState",
+      "execCorrector",
+      "TokenVal"
+    ],
+    "lean_declarations": [
+      {
+        "name": "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis",
+        "path": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean"
+      }
+    ],
+    "required_terms": [
+      "Fixed reference task",
+      "Given stored values and grant",
+      "Specified corrector"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "edition_specific_check_see_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-03"
+    ],
+    "scope_limits": [
+      "A field inventory does not give its value; this finite illustration does not establish general institutional collapse."
+    ],
+    "gap_notes": [
+      "Experiment-local declaration. The submitted revision and checked-in revision have distinct bytes."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0226",
+    "paper": "Bell’s theorem as a positive-extension obstruction (archived)",
+    "source_locations": [
+      {
+        "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/claim_ledger.json",
+        "line": 7
+      }
+    ],
+    "source_statement": "Positive local extension iff finite stochastic locality or a probability-integral local model",
+    "formal_statement": "For finite setting/outcome types, existence of a nonnegative unit-mass distribution on joint deterministic strategies matching every context is equivalent to a finite stochastic local model. The probability-integral extension has separate hypotheses and proof.",
+    "existing_claim_ids": [
+      "BELL-01"
+    ],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Behavior",
+      "PositiveExtension",
+      "Nonempty (LocalModel p)",
+      "deterministic strategies",
+      "context marginals"
+    ],
+    "lean_declarations": [
+      {
+        "name": "Bell.positive_extension_iff_local",
+        "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean"
+      }
+    ],
+    "required_terms": [
+      "Finite setting and outcome types",
+      "Normalized nonnegative weights",
+      "Given response table and matching marginals"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Archived BELL-01 LEAN4_PROOF, finite and integral statements listed separately",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "edition_specific_check_see_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-03"
+    ],
+    "scope_limits": [
+      "The archived claim also names an arbitrary probability-integral model. Only its finite stochastic component is credited to this declaration. Ordinary loss of a bit supplies none of the specified extension data."
+    ],
+    "gap_notes": [
+      "DER-10517 is a different finite parity fragment. No registration of this archived declaration in the canonical DAG was established."
+    ],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0227",
+    "paper": "Sequential retention",
+    "source_locations": [
+      {
+        "path": "dag/derivations/09_information/der_11010_sequential_retention.md",
+        "line": 27
+      }
+    ],
+    "source_statement": "a summary is adequate exactly when it is proper",
+    "formal_statement": "For any list of states, observed record O₁, later report O₂, query q and summary τ of the record, adequacy of (τ(O₁),O₂) is equivalent to proper coloring of the conflict relation. Existence of an exact optional lookup decoder is separately proved. A loop is equivalent to failure of joint determination under decidable query equality.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-11010"
+    ],
+    "formal_objects": [
+      "Adequate",
+      "JointlyDetermined",
+      "Conflict",
+      "Proper",
+      "lookup"
+    ],
+    "lean_declarations": [
+      {
+        "name": "WitnessedDifference.SequentialRetention.adequate_iff_proper",
+        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+      },
+      {
+        "name": "WitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop",
+        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+      },
+      {
+        "name": "WitnessedDifference.SequentialRetention.lookup_decodes",
+        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+      },
+      {
+        "name": "WitnessedDifference.SequentialRetention.adequate_iff_decoder",
+        "path": "lean4/WitnessedDifference/SequentialRetention.lean"
+      }
+    ],
+    "required_terms": [
+      "Finite case list and maps for sender observation, later report and task",
+      "Deterministic summary of sender observation",
+      "Decision procedures for equality of targets for coloring and of code and later report for lookup"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "Source asserts formal proof on its declared terms",
+    "audited_standing": "Conditional theorem on the scope in formal_statement",
+    "evidence_kind": "Lean theorem",
+    "proof_method": "Lean proof inspected; declaration-specific axioms in the receipt",
+    "verification_state": "source_bound_historical_kernel_receipt",
+    "receipt_ids": [
+      "IK-RCT-FORMAL-02"
+    ],
+    "scope_limits": [
+      "The formal decoder consumes the stored design table. The chronology of O₂ does not change its role as decoder side information. This edition defines the coloring equivalence and proves specified fixture optima."
+    ],
+    "gap_notes": [
+      "No standalone manuscript claim ID; exact support-size minimum also has a later cross-checkout registration."
+    ],
+    "proof_dependencies": []
+  }
+]

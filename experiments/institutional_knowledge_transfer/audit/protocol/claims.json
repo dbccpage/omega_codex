@@ -1,0 +1,220 @@
+[
+  {
+    "claim_id": "IK-CLM-0001",
+    "paper": "Communication bound",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Bound.md",
+        "line": 9
+      }
+    ],
+    "source_statement": "The optimum supplementary alphabet is the chromatic number",
+    "formal_statement": "For a finite nonempty encounter domain with deterministic fixed-width encoders of s, an exact decoder from (r,message) exists iff the conflict graph is loop-free and colorable with the available alphabet. Least bits b satisfy 2^b ≥ χ.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [
+      "DER-11010",
+      "DER-11"
+    ],
+    "formal_objects": [
+      "Permitted sender observation",
+      "Complete prior at receiver",
+      "Fixed-width one-way channel",
+      "Shared codebook"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Permitted sender observation",
+      "Complete prior at receiver",
+      "Fixed-width one-way channel",
+      "Shared codebook"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "finite mathematical proof",
+    "audited_standing": "proved under the stated scope",
+    "evidence_kind": "finite mathematical proof",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Finite task-relative interface; realization, access and interpretation have their own terms."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [
+      "IK-CLM-0201"
+    ],
+    "mapping_note": "Existing ingredients in the working edition. The explicit prior-first protocol and comparison are unregistered. DER-16107 is a separate later-edition reference in receipts/editions.json."
+  },
+  {
+    "claim_id": "IK-CLM-0002",
+    "paper": "Communication bound",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Bound.md",
+        "line": 19
+      }
+    ],
+    "source_statement": "Three symbols are therefore the smallest possible strict gap of this form.",
+    "formal_statement": "Three sender observations suffice for a loop-free conflict triangle with two profiles per receiver fibre; two cannot exhibit a chromatic number exceeding two.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Three sender symbols",
+      "Three two-answer receiver contexts",
+      "Fixed common codebook"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Three sender symbols",
+      "Three two-answer receiver contexts",
+      "Fixed common codebook"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "finite constructive proof and Rust check",
+    "audited_standing": "proved under the stated scope",
+    "evidence_kind": "finite constructive proof and Rust check",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Finite task-relative interface; realization, access and interpretation have their own terms."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [
+      "IK-CLM-0001"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0003",
+    "paper": "Communication bound",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Bound.md",
+        "line": 23
+      }
+    ],
+    "source_statement": "With targets represented as acceptability sets",
+    "formal_statement": "For finite outputs and deterministic communication at tolerance ε, decoding is possible precisely when all permissible output sets in each occupied final cell have nonempty joint intersection. Binary Hamming triples at radius one need two centres.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Specified loss and tolerance",
+      "Worst-case success on every row",
+      "Finite allowed outputs"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Specified loss and tolerance",
+      "Worst-case success on every row",
+      "Finite allowed outputs"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "finite mathematical proof and Rust fixture",
+    "audited_standing": "proved under the stated scope",
+    "evidence_kind": "finite mathematical proof and Rust fixture",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Finite task-relative interface; realization, access and interpretation have their own terms."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0004",
+    "paper": "Communication bound",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Bound.md",
+        "line": 19
+      }
+    ],
+    "source_statement": "One newly accessible discriminating bit repairs that witness.",
+    "formal_statement": "Two cases with the same sender observation and receiver prior but opposite answers cannot be distinguished at any message width. A single distinguishing bit from a permitted full-answer oracle suffices.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Two opposing profiles",
+      "Identical prior",
+      "Permitted observation"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Two opposing profiles",
+      "Identical prior",
+      "Permitted observation"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "explicit counterexample",
+    "audited_standing": "proved under the stated scope",
+    "evidence_kind": "explicit counterexample",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Finite task-relative interface; realization, access and interpretation have their own terms."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": [
+      "IK-CLM-0001"
+    ]
+  },
+  {
+    "claim_id": "IK-CLM-0005",
+    "paper": "Communication bound",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Bound.md",
+        "line": 31
+      }
+    ],
+    "source_statement": "An interface can ground a universally correct attribution only if",
+    "formal_statement": "For an attribution target on the named cases, equality of total interface evidence must preserve that target if every attribution is to be correct.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Complete accessible report",
+      "Declared attribution target"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Complete accessible report",
+      "Declared attribution target"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "elementary necessity by substitution",
+    "audited_standing": "proved under the stated scope",
+    "evidence_kind": "elementary necessity by substitution",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Finite task-relative interface; realization, access and interpretation have their own terms."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": []
+  },
+  {
+    "claim_id": "IK-CLM-0006",
+    "paper": "Communication bound",
+    "source_locations": [
+      {
+        "path": "experiments/institutional_knowledge_transfer/audit/protocol/Bound.md",
+        "line": 25
+      }
+    ],
+    "source_statement": "Partitions ordered by refinement describe retained distinctions",
+    "formal_statement": "On a fixed carrier, quotienting reports by equal kernels orders partitions by inclusion. Independent coordinate projections on two Boolean coordinates are incomparable.",
+    "existing_claim_ids": [],
+    "existing_dag_ids": [],
+    "formal_objects": [
+      "Fixed finite comparison carrier",
+      "Declared questions"
+    ],
+    "lean_declarations": [],
+    "required_terms": [
+      "Fixed finite comparison carrier",
+      "Declared questions"
+    ],
+    "status": "PROVED",
+    "claimed_source_status": "four-case construction",
+    "audited_standing": "proved under the stated scope",
+    "evidence_kind": "four-case construction",
+    "verification_state": "source inspected",
+    "scope_limits": [
+      "Finite task-relative interface; realization, access and interpretation have their own terms."
+    ],
+    "gap_notes": [],
+    "proof_dependencies": []
+  }
+]

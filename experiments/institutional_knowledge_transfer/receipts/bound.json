@@ -1,0 +1,16 @@
+{
+  "command": "rustc --edition=2021 rust/conflict_check.rs -o <temp>/conflicts; <temp>/conflicts",
+  "scope": "Every subset of the 2 x 2 x 2 ternary relation; alphabets of size 1, 2, 3. Explicit triangle and all binary length-three radius-one codebooks.",
+  "revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "source": "experiments/institutional_knowledge_transfer/rust/conflict_check.rs",
+  "sha256": "e6ca0a6c369e0c692e8e67231d5da487176f7249f15cbabec0d231ebf8e94c1f",
+  "exit_code": 0,
+  "result": {
+    "relations": 256,
+    "decoder_coloring_comparisons": 768,
+    "triangle_alphabet": 3,
+    "full_view_alphabet": 2,
+    "radius_one_binary_triple_centres": 2
+  }
+}
