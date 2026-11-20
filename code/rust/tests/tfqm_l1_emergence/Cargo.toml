@@ -1,0 +1,11 @@
+[package]
+name = "tfqm_l1_emergence_replay"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[[test]]
+name = "windows"
+path = "windows.rs"

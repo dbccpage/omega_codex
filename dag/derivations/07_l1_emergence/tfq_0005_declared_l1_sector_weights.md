@@ -2,7 +2,7 @@
 
 > **Stage**: `L1_EMERGENCE` | **Status**: `GAP`  
 > **UUID**: `2a6092a9-b7d9-5575-b78d-d5a61f3df2f5`  
-> **Parent Derivation**: [TFQ-0004](../06_wdp/tfq_0004_witnessed_difference_degree_1_window.md)
+> **Parent Derivation**: [TFQ-0004](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/06_wdp/tfq_0004_witnessed_difference_degree_1_window.md)
 
 ---
 
@@ -35,8 +35,8 @@ In accordance with strict constructive principles:
 
 ## 4. Downstream Derivations (Outgoing DAG Links)
 
-- [TFQ-0006](../08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md)
-- [TFQ-0279](../08_l1_to_l2/tfq_0279_finite_nonnegative_sector_weights.md)
+- [TFQ-0006](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md)
+- [TFQ-0279](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0279_finite_nonnegative_sector_weights.md)
 
 ---
 
