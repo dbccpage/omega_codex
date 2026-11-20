@@ -1,0 +1,1676 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "omega_comparison_revision": "28b3667b930e5d54dcd5db99d4267d4670886d52",
+  "source_stage": "FERMION_SIGN",
+  "stage_records": 41,
+  "directly_cited_paths": 27,
+  "distinct_source_declaration_axiom_lists": 401,
+  "reported_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    {
+      "path": "atlas/archive/papers/core/fsp/lean4/FermionGinCore.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-GIN-EQUAL-WEIGHT-PAIRING",
+          "symbol": "involution_pair_cancels_sign",
+          "audited_name_in_matched_receipts": "FermionGinCore.involution_pair_cancels_sign"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json",
+          "blob": "fe62d8490cc105b1dd9022fcee6e8e05266ba848",
+          "audited_names": 1
+        }
+      ],
+      "source_blob": "94ba76dd4134c42fe3f35bd3815020983993b8e8",
+      "sha256": "256bae210455bd503809c9ef8a10e44b6692daa633ac8e13e253dcf78995d0b8",
+      "imports": [],
+      "transfer": "source and replay receipt"
+    },
+    {
+      "path": "atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-MASTER-DICHOTOMY-REFUTED",
+          "symbol": "package_mechanization_total",
+          "audited_name_in_matched_receipts": null
+        }
+      ],
+      "receipts": [],
+      "source_blob": "fc23cb4b05a56a9bcb2a021915333a70dc3e0130",
+      "sha256": "d86d833204ee0cefd0486bd5cf9622844712608771854534daa4991d62706866",
+      "imports": [
+        "FermionSignCore",
+        "GenesisFspBridge",
+        "FermionGinCore",
+        "HaltingQuotient",
+        "MeronClusterInvolution",
+        "MeronCharacter",
+        "NormalFormLaws",
+        "BqnfSignPacket",
+        "FrustratedSpectrumObstruction",
+        "NonAbelianGaugeSigns",
+        "ReggePachnerWdw",
+        "ChiralAnomalyInflow",
+        "FqhLaughlinBraiding",
+        "FibonacciAnyonBraiding",
+        "IsingMajoranaBraiding",
+        "BfLinkedFluxBraiding",
+        "NonAbelianBfBraiding",
+        "Higher2GroupBraiding",
+        "Cobordism5dAnomaly",
+        "InstantonDyonGas",
+        "FoliatedFracton2Gauge"
+      ],
+      "transfer": "pinned source"
+    },
+    {
+      "path": "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-FREE-TRIANGLE-REPRESENTATION",
+          "symbol": "disjoint_spectra_obstructs_involution",
+          "audited_name_in_matched_receipts": "FrustratedSpectrumObstruction.disjoint_spectra_obstructs_involution"
+        },
+        {
+          "id": "FSP-FREE-TRIANGLE-REPRESENTATION",
+          "symbol": "disjoint_pair_residual_nonzero",
+          "audited_name_in_matched_receipts": "FrustratedSpectrumObstruction.disjoint_pair_residual_nonzero"
+        },
+        {
+          "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
+          "symbol": "bipartite_pair_exact_cancellation",
+          "audited_name_in_matched_receipts": "FrustratedSpectrumObstruction.bipartite_pair_exact_cancellation"
+        },
+        {
+          "id": "FSP-MASTER-DICHOTOMY-REFUTED",
+          "symbol": "disjoint_spectra_obstructs_involution",
+          "audited_name_in_matched_receipts": "FrustratedSpectrumObstruction.disjoint_spectra_obstructs_involution"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json",
+          "blob": "fe62d8490cc105b1dd9022fcee6e8e05266ba848",
+          "audited_names": 3
+        }
+      ],
+      "source_blob": "64c3e588ca57c03de9977107f9a5b590575f8734",
+      "sha256": "85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd",
+      "imports": [],
+      "transfer": "source and replay receipt"
+    },
+    {
+      "path": "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
+          "symbol": "unequal_three_term_cancellation",
+          "audited_name_in_matched_receipts": "MeronCharacter.unequal_three_term_cancellation"
+        },
+        {
+          "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
+          "symbol": "observable_doublet_counterexample",
+          "audited_name_in_matched_receipts": "MeronCharacter.observable_doublet_counterexample"
+        },
+        {
+          "id": "FSP-MASTER-DICHOTOMY-REFUTED",
+          "symbol": "unequal_three_term_cancellation",
+          "audited_name_in_matched_receipts": "MeronCharacter.unequal_three_term_cancellation"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json",
+          "blob": "fe62d8490cc105b1dd9022fcee6e8e05266ba848",
+          "audited_names": 2
+        }
+      ],
+      "source_blob": "66a5867a977ff3a4953646edad91e632bbe07fe0",
+      "sha256": "0252c6f943a0bdf6a9975a60cbc041c932c58fe9cf335fa3381f1c987b9e1870",
+      "imports": [],
+      "transfer": "source and replay receipt"
+    },
+    {
+      "path": "atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
+          "symbol": "meron_pair_exact_cancellation",
+          "audited_name_in_matched_receipts": "MeronClusterInvolution.meron_pair_exact_cancellation"
+        },
+        {
+          "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
+          "symbol": "fixed_point_contradiction",
+          "audited_name_in_matched_receipts": "MeronClusterInvolution.fixed_point_contradiction"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json",
+          "blob": "fe62d8490cc105b1dd9022fcee6e8e05266ba848",
+          "audited_names": 2
+        }
+      ],
+      "source_blob": "410c5df5803275136f81a3d9eafc54ab7e90f611",
+      "sha256": "82aec60d21a474e25be9f3c7f1165b201bb6b6e2a972f047b6ae88758ba4044f",
+      "imports": [],
+      "transfer": "source and replay receipt"
+    },
+    {
+      "path": "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
+          "symbol": "integral_sound",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
+          "symbol": "integral_idempotent",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
+          "symbol": "integral_complete",
+          "audited_name_in_matched_receipts": null
+        }
+      ],
+      "receipts": [],
+      "source_blob": "24f9536488eada035d1d51e12283532881f96476",
+      "sha256": "dc82b0698c3db4b4e7d61b75c69f150910e89a71cbfe6a14dcfec046b8e76021",
+      "imports": [
+        "Std"
+      ],
+      "transfer": "source only"
+    },
+    {
+      "path": "lean4/BfCocycleObstruction.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-BF-2GROUP-SIGN-CLAIM",
+          "symbol": "BfCocycleObstruction.normalized_cocycle",
+          "audited_name_in_matched_receipts": "BfCocycleObstruction.normalized_cocycle"
+        },
+        {
+          "id": "FSP-BF-2GROUP-SIGN-CLAIM",
+          "symbol": "BfCocycleObstruction.cocycle_identity",
+          "audited_name_in_matched_receipts": "BfCocycleObstruction.cocycle_identity"
+        },
+        {
+          "id": "FSP-BF-2GROUP-SIGN-CLAIM",
+          "symbol": "BfCocycleObstruction.normalized_coboundary_at_generator",
+          "audited_name_in_matched_receipts": "BfCocycleObstruction.normalized_coboundary_at_generator"
+        },
+        {
+          "id": "FSP-BF-2GROUP-SIGN-CLAIM",
+          "symbol": "BfCocycleObstruction.not_a_normalized_coboundary",
+          "audited_name_in_matched_receipts": "BfCocycleObstruction.not_a_normalized_coboundary"
+        },
+        {
+          "id": "FSP-BF-2GROUP-SIGN-CLAIM",
+          "symbol": "BfCocycleObstruction.generator_sign_survives_rephasing",
+          "audited_name_in_matched_receipts": "BfCocycleObstruction.generator_sign_survives_rephasing"
+        },
+        {
+          "id": "FSP-BF-2GROUP-SIGN-CLAIM",
+          "symbol": "BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive",
+          "audited_name_in_matched_receipts": "BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-bf-2group-sign-claim_lean_replay.json",
+          "blob": "7a5c4a49089600522d253c338e14b0b01b7b5f98",
+          "audited_names": 11
+        }
+      ],
+      "source_blob": "df9adce834ef87a0529d95b4cf1eb7a3298765fe",
+      "sha256": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0",
+      "imports": [
+        "Std"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/BfCocycleObstruction.contract.score.yaml"
+    },
+    {
+      "path": "lean4/ConstraintKernelProjector.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.constraint_symmetric",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.constraint_symmetric"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.kernel_characterization",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.kernel_characterization"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.projector_idempotent",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.projector_idempotent"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.projected_vector_satisfies_constraint",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.projected_vector_satisfies_constraint"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.projector_fixes_exactly_kernel",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.projector_fixes_exactly_kernel"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.projection_residual_orthogonal_to_kernel",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.projection_residual_orthogonal_to_kernel"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.nontrivial_kernel",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.nontrivial_kernel"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.constraint_is_indefinite",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.constraint_is_indefinite"
+        },
+        {
+          "id": "FSP-DISCRETE-WDW-CONSTRAINT",
+          "symbol": "ConstraintKernelProjector.constraint_is_not_projector",
+          "audited_name_in_matched_receipts": "ConstraintKernelProjector.constraint_is_not_projector"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json",
+          "blob": "b4cdda4f788f9887863937e63c6a0fb8b27a2e06",
+          "audited_names": 15
+        }
+      ],
+      "source_blob": "64b816fe7a001534888f4b13022f95c64dfffeca",
+      "sha256": "daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f",
+      "imports": [
+        "Mathlib.Tactic.Ring"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/ConstraintKernelProjector.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignHubbardProtected.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-HUBBARD-PROTECTED-REPRESENTATIONS",
+          "symbol": "FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted",
+          "audited_name_in_matched_receipts": "FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted"
+        },
+        {
+          "id": "FSP-HUBBARD-PROTECTED-REPRESENTATIONS",
+          "symbol": "FermionSignHubbardProtected.not_unconditional_positivity",
+          "audited_name_in_matched_receipts": "FermionSignHubbardProtected.not_unconditional_positivity"
+        },
+        {
+          "id": "FSP-HUBBARD-PROTECTED-REPRESENTATIONS",
+          "symbol": "FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg"
+        },
+        {
+          "id": "FSP-HUBBARD-PROTECTED-REPRESENTATIONS",
+          "symbol": "FermionSignHubbardProtected.attractive_weight_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignHubbardProtected.attractive_weight_nonneg"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-hubbard-protected-representations_lean_replay.json",
+          "blob": "41e24b33a9bfca9f99ff205908000fb671cd2986",
+          "audited_names": 15
+        }
+      ],
+      "source_blob": "7f4b214e390c3bdda69ed4a29ad621692ff6dbfe",
+      "sha256": "365483617d0e2261ff3450ab9e5a891e0c51a8bc2ee69bfecbb702d00544f2e9",
+      "imports": [
+        "Mathlib.Algebra.Order.Ring.Basic",
+        "Mathlib.Algebra.Order.Field.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignHubbardProtected.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignImaginaryMuRealDet.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-IMAGINARY-MU-REAL-DET",
+          "symbol": "staggered_adjoint",
+          "audited_name_in_matched_receipts": "FermionSignImaginaryMuRealDet.staggered_adjoint"
+        },
+        {
+          "id": "FSP-IMAGINARY-MU-REAL-DET",
+          "symbol": "det_real_of_involution",
+          "audited_name_in_matched_receipts": "FermionSignImaginaryMuRealDet.det_real_of_involution"
+        },
+        {
+          "id": "FSP-IMAGINARY-MU-REAL-DET",
+          "symbol": "two_flavor_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignImaginaryMuRealDet.two_flavor_nonneg"
+        },
+        {
+          "id": "FSP-IMAGINARY-MU-REAL-DET",
+          "symbol": "staggered_det_pos",
+          "audited_name_in_matched_receipts": "FermionSignImaginaryMuRealDet.staggered_det_pos"
+        },
+        {
+          "id": "FSP-IMAGINARY-MU-REAL-DET",
+          "symbol": "gamma_hermitian_negative",
+          "audited_name_in_matched_receipts": "FermionSignImaginaryMuRealDet.gamma_hermitian_negative"
+        },
+        {
+          "id": "FSP-IMAGINARY-MU-REAL-DET",
+          "symbol": "centerSum_periodic",
+          "audited_name_in_matched_receipts": "FermionSignImaginaryMuRealDet.centerSum_periodic"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-imaginary-mu-real-det_lean_replay.json",
+          "blob": "18252dd5e83df35d4efbeb3e6de29f71bb874b45",
+          "audited_names": 16
+        }
+      ],
+      "source_blob": "b8612b693f8795b7b8d653e07a7e5aa2b777c2b7",
+      "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.Block",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+        "Mathlib.LinearAlgebra.Matrix.PosDef",
+        "Mathlib.Analysis.Complex.Order",
+        "Mathlib.Tactic"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignImaginaryMuRealDet.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignLatticeAnomalyInflow.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.hopping_covariant",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.hopping_covariant"
+        },
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.det_transport",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.det_transport"
+        },
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det"
+        },
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.schur_covariant",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.schur_covariant"
+        },
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.cs_chain_variation",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.cs_chain_variation"
+        },
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.slab_three_cs",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.slab_three_cs"
+        },
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.slab_four_cs",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.slab_four_cs"
+        },
+        {
+          "id": "FSP-LATTICE-ANOMALY-INFLOW",
+          "symbol": "FermionSignLatticeAnomalyInflow.phase_times_det_ne",
+          "audited_name_in_matched_receipts": "FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-lattice-anomaly-inflow_lean_replay.json",
+          "blob": "33e0443523288a04d89f0c2dbf20223dd51f2331",
+          "audited_names": 18
+        }
+      ],
+      "source_blob": "cf244d80f0bba31d44de85ca2916e7a3645a0f2b",
+      "sha256": "cc2e2d8e2b63de8c4fe5f349ba20e6a3bf75a48be27f1f81957668c4f48da1a1",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.Tactic"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignLatticeAnomalyInflow.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignLatticeWessZuminoSusy.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.fermionParity_sq",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.fermionParity_sq"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.supercharge_sq_zero"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness"
+        },
+        {
+          "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+          "symbol": "FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero",
+          "audited_name_in_matched_receipts": "FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-lattice-wess-zumino-susy_lean_replay.json",
+          "blob": "5246dd9aeb4b5010b89ceba8e4f4a4ceec7ebc83",
+          "audited_names": 26
+        }
+      ],
+      "source_blob": "c79aaa4c85672fced5e098b3b62c25aec00f268f",
+      "sha256": "b17aae3a3fe8abed680b6308d08b54ae9715045220c27438fd4c10c53ff18ac4",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.LinearAlgebra.Matrix.Block",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignLatticeWessZuminoSusy.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignQcdChemicalPotentialDet.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.det_conj_by_involution"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.diracMu_det_conj"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su3ClockLink_det"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness"
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
+          "audited_name_in_matched_receipts": "FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-qcd-chemical-potential-det_lean_replay.json",
+          "blob": "2a1385b1565925435818d4fb363757aadffd7326",
+          "audited_names": 17
+        }
+      ],
+      "source_blob": "827a5ff988e17d4da8ad7bd016cb1b71f854093c",
+      "sha256": "019d4ab1b47d30170969daf29ec72bba44cdf575c30b2ffe1e8c83d6776a5255",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.LinearAlgebra.Matrix.Block",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignQcdChemicalPotentialDet.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignSu2AdjointRealDet.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.reality_not_positivity_witness"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq"
+        },
+        {
+          "id": "FSP-SU2-ADJOINT-REAL-DET",
+          "symbol": "FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip",
+          "audited_name_in_matched_receipts": "FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-su2-adjoint-real-det_lean_replay.json",
+          "blob": "7b58d7c162fb9c71c167e70a85c5391562fd261e",
+          "audited_names": 16
+        }
+      ],
+      "source_blob": "aee534f5df8fb81c34333a7f78d03dc7b7ff7a7e",
+      "sha256": "b1f2169bb234f72a581c893a37b6a968ddaf9e121e955c66d23ac42165cf5ecf",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.LinearAlgebra.Matrix.Block",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignSu2AdjointRealDet.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignThetaTermComplexWeight.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.quarter0",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.quarter0"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.quarter1",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.quarter1"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.quarter2",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.quarter2"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.quarter3",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.quarter3"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.quarter4",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.quarter4"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.mulNegI_eq_gMul"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.phaseProduct",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.phaseProduct"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight00",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight00"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight10",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight10"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight20",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight20"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight30",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight30"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight01",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight01"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight11",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight11"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight21",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight21"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.weight31",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.weight31"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.im01",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.im01"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.im11",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.im11"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.im21",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.im21"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.im31",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.im31"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.im11_ne",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.im11_ne"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.im31_ne",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.im31_ne"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.re21",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.re21"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.notPositive21",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.notPositive21"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.positive01",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.positive01"
+        },
+        {
+          "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+          "symbol": "FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero",
+          "audited_name_in_matched_receipts": "FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-theta-term-complex-weight_lean_replay.json",
+          "blob": "5d21af23dc0403d15404184b09fc5e8061f5246d",
+          "audited_names": 25
+        }
+      ],
+      "source_blob": "2fc255b533ff753fb64edb2c71fa77c8394fe65e",
+      "sha256": "8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb",
+      "imports": [],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignThetaTermComplexWeight.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignU1WilsonAction.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.fsp_u1_wilson_action",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.fsp_u1_wilson_action"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.wilsonAction_gauge_invariant"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.wilsonAction_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.wilsonAction_nonneg"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.loopHolonomy_gaugeAct"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.holonomy_gaugeAct",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.holonomy_gaugeAct"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.linkOfAngle_gaugeAngle",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.wilsonAction_linkOfAngle"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.wilsonAction_eq_zero_iff"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant"
+        },
+        {
+          "id": "FSP-U1-WILSON-ACTION",
+          "symbol": "FermionSignU1WilsonAction.hypercubicWilson_nonneg",
+          "audited_name_in_matched_receipts": "FermionSignU1WilsonAction.hypercubicWilson_nonneg"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-u1-wilson-action_lean_replay.json",
+          "blob": "c3c25161debeb02e5caec7b3c48a34fc7e4b7756",
+          "audited_names": 12
+        }
+      ],
+      "source_blob": "089f2f349e9dff4b937ddbc5cbb7210ceb0a9911",
+      "sha256": "32237d8b78a0e9602f1c161ab5cf769668891f4fbce58c6d426e632c998f9327",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Analysis.Complex.Circle",
+        "Mathlib.Analysis.Complex.Trigonometric",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.ZMod.Basic"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignU1WilsonAction.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FermionSignWilsonDiracGamma5.lean",
+      "stage_citations": [],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-wilson-dirac-gamma5_lean_replay.json",
+          "blob": "5a4e30e3ccb020b4661dc2531ff5a56f67c18f04",
+          "audited_names": 5
+        }
+      ],
+      "source_blob": "d5f7a501cdf54967e5f3e4656e1e3bec2199e114",
+      "sha256": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Algebra.Polynomial.Div",
+        "Mathlib.Basic.Complex.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.LinearAlgebra.Matrix.Block",
+        "Mathlib.LinearAlgebra.Matrix.Charpoly.Basic",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+        "Mathlib.LinearAlgebra.Matrix.Kronecker",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormDet"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FermionSignWilsonDiracGamma5.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FiniteGroupPachner.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.face_is_in_a_facet",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.face_is_in_a_facet"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.local_facets_have_five_vertices",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.local_facets_have_five_vertices"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.facet_counts",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.facet_counts"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.one_boundary_skeleton",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.one_boundary_skeleton"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.two_boundary_skeleton",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.two_boundary_skeleton"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.three_boundary_skeleton",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.three_boundary_skeleton"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.nonflat_boundary_has_no_extension",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.nonflat_boundary_has_no_extension"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.oneFillingEquiv",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.oneFillingEquiv"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.pachner_one_five",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.pachner_one_five"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.pachner_two_four",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.pachner_two_four"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.pachner_three_three",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.pachner_three_three"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.glued_one_five",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.glued_one_five"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.glued_two_four",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.glued_two_four"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.glued_three_three",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.glued_three_three"
+        },
+        {
+          "id": "FSP-PACHNER-INVARIANCE-CLAIM",
+          "symbol": "FiniteGroupPachner.unnormalized_one_five_iff",
+          "audited_name_in_matched_receipts": "FiniteGroupPachner.unnormalized_one_five_iff"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json",
+          "blob": "f524b3966b8f4da3b205b0c34a92bd5cd77c2af1",
+          "audited_names": 99
+        }
+      ],
+      "source_blob": "d534c0f872b2f174bbb68885b0fc4af90158fd53",
+      "sha256": "2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e",
+      "imports": [
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Algebra.Field.Rat",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FiniteGroupPachner.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FoliatedFracton2Gauge.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.hinge_path_preserves_relative_order",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.hinge_path_preserves_relative_order"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.hinge_path_exchange_impossible",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.hinge_path_exchange_impossible"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.discrete_ivt_zero",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.discrete_ivt_zero"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two"
+        },
+        {
+          "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
+          "symbol": "FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample",
+          "audited_name_in_matched_receipts": "FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_tfq-1219_lean_replay.json",
+          "blob": "d74119db7034cd202e766dff2862c605085ca33e",
+          "audited_names": 12
+        }
+      ],
+      "source_blob": "6e4a7f401a527ae6e9d5377d6839fb0a7e37fa07",
+      "sha256": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9",
+      "imports": [
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FoliatedFracton2Gauge.contract.score.yaml"
+    },
+    {
+      "path": "lean4/FQCD/StrongCouplingAreaLaw.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FQCD.assembledWilsonDiracChemPotMatrix_gamma5_intertwine",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FQCD.assembledWilsonDiracChemPotMatrix_det_inv_eq_star",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+          "symbol": "FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity",
+          "audited_name_in_matched_receipts": "FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_tfq-1050_lean_replay.json",
+          "blob": "ea599e69692c2505076b296ee481dbe10c925157",
+          "audited_names": 33
+        },
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json",
+          "blob": "1bd3aeb2274e65581cf62a7a50cb1a086ff01899",
+          "audited_names": 33
+        }
+      ],
+      "source_blob": "19ea99bbd2081e5b2eb8aef01973fc7668a78b1b",
+      "sha256": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Tactic.FinCases",
+        "FermionSignWilsonDiracGamma5"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/FQCD/StrongCouplingAreaLaw.contract.score.yaml"
+    },
+    {
+      "path": "lean4/KitaevSectorBlock.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+          "symbol": "KitaevSectorBlock.flux_involution",
+          "audited_name_in_matched_receipts": "KitaevSectorBlock.flux_involution"
+        },
+        {
+          "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+          "symbol": "KitaevSectorBlock.hopping_involution",
+          "audited_name_in_matched_receipts": "KitaevSectorBlock.hopping_involution"
+        },
+        {
+          "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+          "symbol": "KitaevSectorBlock.flux_commutes_hopping",
+          "audited_name_in_matched_receipts": "KitaevSectorBlock.flux_commutes_hopping"
+        },
+        {
+          "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+          "symbol": "KitaevSectorBlock.project_commutes_hopping",
+          "audited_name_in_matched_receipts": "KitaevSectorBlock.project_commutes_hopping"
+        },
+        {
+          "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+          "symbol": "KitaevSectorBlock.sector_decomposition",
+          "audited_name_in_matched_receipts": "KitaevSectorBlock.sector_decomposition"
+        },
+        {
+          "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+          "symbol": "KitaevSectorBlock.restricted_hopping",
+          "audited_name_in_matched_receipts": "KitaevSectorBlock.restricted_hopping"
+        },
+        {
+          "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+          "symbol": "KitaevSectorBlock.sectors_distinct",
+          "audited_name_in_matched_receipts": "KitaevSectorBlock.sectors_distinct"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json",
+          "blob": "f822c2166d18273efbd52cc83b74f91adf180f80",
+          "audited_names": 12
+        }
+      ],
+      "source_blob": "ef49d6bd41255ff11b38fa5485ba592bc7f9e9bc",
+      "sha256": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
+      "imports": [
+        "Std"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/KitaevSectorBlock.contract.score.yaml"
+    },
+    {
+      "path": "lean4/LaughlinRootAmbiguity.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-LAUGHLIN-EXCHANGE-PHASE",
+          "symbol": "LaughlinRootAmbiguity.two_distinct_exchange_roots",
+          "audited_name_in_matched_receipts": "LaughlinRootAmbiguity.two_distinct_exchange_roots"
+        },
+        {
+          "id": "FSP-LAUGHLIN-EXCHANGE-PHASE",
+          "symbol": "LaughlinRootAmbiguity.monodromy_not_injective",
+          "audited_name_in_matched_receipts": "LaughlinRootAmbiguity.monodromy_not_injective"
+        },
+        {
+          "id": "FSP-LAUGHLIN-EXCHANGE-PHASE",
+          "symbol": "LaughlinRootAmbiguity.roots_at_third_filling",
+          "audited_name_in_matched_receipts": "LaughlinRootAmbiguity.roots_at_third_filling"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json",
+          "blob": "faa1bad27d05c83abf7b0f10f02c0397c5f15040",
+          "audited_names": 4
+        }
+      ],
+      "source_blob": "ce6b055f57ec25e06c9e766e20f578aedcb5e2fd",
+      "sha256": "aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9",
+      "imports": [
+        "Std"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/LaughlinRootAmbiguity.contract.score.yaml"
+    },
+    {
+      "path": "lean4/MajoranaCliffordParity.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-MAJORANA-CLIFFORD-PARITY",
+          "symbol": "MajoranaCliffordParity.CARFamily.gamma_star",
+          "audited_name_in_matched_receipts": "MajoranaCliffordParity.CARFamily.gamma_star"
+        },
+        {
+          "id": "FSP-MAJORANA-CLIFFORD-PARITY",
+          "symbol": "MajoranaCliffordParity.CARFamily.gamma_ac",
+          "audited_name_in_matched_receipts": "MajoranaCliffordParity.CARFamily.gamma_ac"
+        },
+        {
+          "id": "FSP-MAJORANA-CLIFFORD-PARITY",
+          "symbol": "MajoranaCliffordParity.CARFamily.generated_algebra",
+          "audited_name_in_matched_receipts": "MajoranaCliffordParity.CARFamily.generated_algebra"
+        },
+        {
+          "id": "FSP-MAJORANA-CLIFFORD-PARITY",
+          "symbol": "MajoranaCliffordParity.CARFamily.occupation_sq",
+          "audited_name_in_matched_receipts": "MajoranaCliffordParity.CARFamily.occupation_sq"
+        },
+        {
+          "id": "FSP-MAJORANA-CLIFFORD-PARITY",
+          "symbol": "MajoranaCliffordParity.CARFamily.localParity_pair",
+          "audited_name_in_matched_receipts": "MajoranaCliffordParity.CARFamily.localParity_pair"
+        },
+        {
+          "id": "FSP-MAJORANA-CLIFFORD-PARITY",
+          "symbol": "MajoranaCliffordParity.CARFamily.parity_action",
+          "audited_name_in_matched_receipts": "MajoranaCliffordParity.CARFamily.parity_action"
+        },
+        {
+          "id": "FSP-MAJORANA-CLIFFORD-PARITY",
+          "symbol": "MajoranaCliffordParity.parity_superselection_not_forced",
+          "audited_name_in_matched_receipts": "MajoranaCliffordParity.parity_superselection_not_forced"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-majorana-clifford-parity_lean_replay.json",
+          "blob": "4eae096149d9b6de4a6cd4abbd4a8e569b440ea1",
+          "audited_names": 32
+        }
+      ],
+      "source_blob": "ae402ec4542fd6ed6c9e5dc29ec9c6b9a81b3118",
+      "sha256": "fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.PosDef",
+        "Mathlib.Analysis.Complex.Order",
+        "Mathlib.Algebra.Algebra.Subalgebra.Basic",
+        "Mathlib.Tactic"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/MajoranaCliffordParity.contract.score.yaml"
+    },
+    {
+      "path": "lean4/MeronCharacter.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-MERON-CHARACTER-CANCELLATION",
+          "symbol": "meron_orbit_cancels",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-MERON-CHARACTER-CANCELLATION",
+          "symbol": "zero_meron_orbit_positive",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-MERON-CHARACTER-CANCELLATION",
+          "symbol": "compression_preserves_partition",
+          "audited_name_in_matched_receipts": null
+        }
+      ],
+      "receipts": [],
+      "source_blob": "99dbb138e68b283d505ea6132426d912283c3aa1",
+      "sha256": "bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d",
+      "imports": [],
+      "transfer": "source only",
+      "companion": "lean4/MeronCharacter.contract.score.yaml"
+    },
+    {
+      "path": "lean4/ReggeFiniteAction.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-REGGE-DEFICIT-ACTION",
+          "symbol": "ReggeFiniteAction.deficit_expansion",
+          "audited_name_in_matched_receipts": "ReggeFiniteAction.deficit_expansion"
+        },
+        {
+          "id": "FSP-REGGE-DEFICIT-ACTION",
+          "symbol": "ReggeFiniteAction.area_linearity",
+          "audited_name_in_matched_receipts": "ReggeFiniteAction.area_linearity"
+        },
+        {
+          "id": "FSP-REGGE-DEFICIT-ACTION",
+          "symbol": "ReggeFiniteAction.flat_deficits_give_zero",
+          "audited_name_in_matched_receipts": "ReggeFiniteAction.flat_deficits_give_zero"
+        },
+        {
+          "id": "FSP-REGGE-DEFICIT-ACTION",
+          "symbol": "ReggeFiniteAction.same_deficit_area_split",
+          "audited_name_in_matched_receipts": "ReggeFiniteAction.same_deficit_area_split"
+        },
+        {
+          "id": "FSP-REGGE-DEFICIT-ACTION",
+          "symbol": "ReggeFiniteAction.zero_action_does_not_imply_flat",
+          "audited_name_in_matched_receipts": "ReggeFiniteAction.zero_action_does_not_imply_flat"
+        },
+        {
+          "id": "FSP-REGGE-DEFICIT-ACTION",
+          "symbol": "ReggeFiniteAction.declared_areas_change_action",
+          "audited_name_in_matched_receipts": "ReggeFiniteAction.declared_areas_change_action"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json",
+          "blob": "1f11ec70cbe601c896dea7bffa8c07dde10f5eca",
+          "audited_names": 7
+        }
+      ],
+      "source_blob": "c38108984fe6e6f1900fcade28cb070464198f9d",
+      "sha256": "86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc",
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Ring"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/ReggeFiniteAction.contract.score.yaml"
+    },
+    {
+      "path": "lean4/SignedTriangleSwitching.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-COBORDISM-INTRINSIC-SIGN",
+          "symbol": "SignedTriangleSwitching.parity_invariant",
+          "audited_name_in_matched_receipts": "SignedTriangleSwitching.parity_invariant"
+        },
+        {
+          "id": "FSP-COBORDISM-INTRINSIC-SIGN",
+          "symbol": "SignedTriangleSwitching.switching_normal_form",
+          "audited_name_in_matched_receipts": "SignedTriangleSwitching.switching_normal_form"
+        },
+        {
+          "id": "FSP-COBORDISM-INTRINSIC-SIGN",
+          "symbol": "SignedTriangleSwitching.positive_switching_iff",
+          "audited_name_in_matched_receipts": "SignedTriangleSwitching.positive_switching_iff"
+        },
+        {
+          "id": "FSP-COBORDISM-INTRINSIC-SIGN",
+          "symbol": "SignedTriangleSwitching.negative_cycle_obstruction",
+          "audited_name_in_matched_receipts": "SignedTriangleSwitching.negative_cycle_obstruction"
+        },
+        {
+          "id": "FSP-COBORDISM-INTRINSIC-SIGN",
+          "symbol": "SignedTriangleSwitching.edge_product_is_cycle_sign",
+          "audited_name_in_matched_receipts": "SignedTriangleSwitching.edge_product_is_cycle_sign"
+        },
+        {
+          "id": "FSP-COBORDISM-INTRINSIC-SIGN",
+          "symbol": "SignedTriangleSwitching.explicit_negative_cycle",
+          "audited_name_in_matched_receipts": "SignedTriangleSwitching.explicit_negative_cycle"
+        },
+        {
+          "id": "FSP-COBORDISM-INTRINSIC-SIGN",
+          "symbol": "SignedTriangleSwitching.balanced_negative_edges_are_removable",
+          "audited_name_in_matched_receipts": "SignedTriangleSwitching.balanced_negative_edges_are_removable"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json",
+          "blob": "592f00284bf52aaec99fc28f6c6ae23b184512ab",
+          "audited_names": 12
+        }
+      ],
+      "source_blob": "7d993451d38da0aa28585b092318551f0d2d0a95",
+      "sha256": "4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8",
+      "imports": [
+        "Std"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/SignedTriangleSwitching.contract.score.yaml"
+    },
+    {
+      "path": "lean4/SwitchingNormalForm.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-SWITCHING-NORMAL-FORM",
+          "symbol": "normal_sound",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-SWITCHING-NORMAL-FORM",
+          "symbol": "same_class_iff",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-SWITCHING-NORMAL-FORM",
+          "symbol": "numChord_identity",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-SWITCHING-NORMAL-FORM",
+          "symbol": "normalForms_length",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-SWITCHING-NORMAL-FORM",
+          "symbol": "normalForms_nodup",
+          "audited_name_in_matched_receipts": null
+        },
+        {
+          "id": "FSP-SWITCHING-NORMAL-FORM",
+          "symbol": "mem_normalForms_iff",
+          "audited_name_in_matched_receipts": null
+        }
+      ],
+      "receipts": [],
+      "source_blob": "c2ee07c22c4f8788777167f38c199db71eb99841",
+      "sha256": "e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05",
+      "imports": [
+        "Std"
+      ],
+      "transfer": "source only",
+      "companion": "lean4/SwitchingNormalForm.contract.score.yaml"
+    },
+    {
+      "path": "lean4/WittenPairing.lean",
+      "stage_citations": [
+        {
+          "id": "FSP-WITTEN-INDEX-INVARIANCE",
+          "symbol": "WittenPairing.paired_trace",
+          "audited_name_in_matched_receipts": "WittenPairing.paired_trace"
+        },
+        {
+          "id": "FSP-WITTEN-INDEX-INVARIANCE",
+          "symbol": "WittenPairing.weight_independent",
+          "audited_name_in_matched_receipts": "WittenPairing.weight_independent"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json",
+          "blob": "84fe193477139cf2ff66136bc28993a7b7bece4a",
+          "audited_names": 6
+        }
+      ],
+      "source_blob": "2eb9ab3666e51a9917d5d90dbefca33c40665d62",
+      "sha256": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
+      "imports": [
+        "Std"
+      ],
+      "transfer": "source and replay receipt",
+      "companion": "lean4/WittenPairing.contract.score.yaml"
+    }
+  ],
+  "citation_occurrences": 213,
+  "citation_occurrences_with_axiom_list": 197
+}
