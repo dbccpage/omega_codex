@@ -26,6 +26,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # [TFQ-0319] certified-term-map-from-sealed-derivation-into-carrier
 
+The [two-mark receipt crosswalk](../integration/tfqm/stage_03_finite_obstruction.md#tfq-0319-and-the-sealed-receipt) gives the source witness, the Omega factorization theorem instantiated on its four pairings, and the outstanding certified term-map obligation.
+
 > **Stage**: `03_finite_obstruction` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `c34f2334-02b2-58fa-a470-5ff473e457ac`  
 > **Parent Derivation(s)**: TFQ-0003  

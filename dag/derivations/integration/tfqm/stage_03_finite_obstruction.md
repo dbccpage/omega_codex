@@ -33,11 +33,19 @@ The source checker enumerates bounded repair boxes. The Lean inequalities quanti
 
 ## Other shared Stage 03 identifiers
 
+### TFQ-0319 and the sealed receipt
+
+The [source proof in Omega](../../../../lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean) has SHA-256 `b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25`. It preserves the eleven declarations in TFQM's `lean4/TwoMarkCoboundary.lean` at the source pin above. The seven nibbles encode `3100c4e`. Pairing the same receipt and green bit with each function from two marks to two marks gives edge coboundaries 0, 1, 1 and 0 in map-index order. [Pinned source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TwoMarkCoboundary.lean)
+
+The [Omega adapter](../../../../lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkReport.lean) instantiates `no_report_decision` with the receipt projection and edge readout. Map indices 0 and 1 witness that no function of the receipt alone recovers the edge bit on every pairing. Reading the supplied index recovers it on all pairings. Lean 4.33.0 built all eleven source theorems and both adapter theorems. Each depends only on `propext`. Replay with `lake build +ProjectionObstruction.Factorization.AuthorizationBoundary.TwoMarkReport`.
+
+The [Rust fixture](../../../../code/rust/tests/port/po/two_mark_receipt.rs) calls Omega's existing descent checker. It finds exactly four conflicting unordered pairs when only the receipt is visible, and zero when the index is visible. All 85 tests in `port_po` passed. TFQM's independent checker passed 58 conditions. The certified term map from the sealed Genesis derivation remains open. [Source checker](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/03_finite_obstruction/checks/tfq-0319.py)
+
 These are statement-level comparisons of the pinned DAGs. The named source modules and source records retain their own evidence and review status.
 
 | ID | TFQM status and scope | Omega entry and remaining work |
 |---|---|---|
-| TFQ-0319 | OPEN. A certified term map from the sealed record into the candidate carrier. `TwoMarkCoboundary` checks a finite nibble and pairing witness. | `AuthorizationBoundary` checks when a validity decision factors through a report. Replay the source witness and check the separate term-map requirement. |
+| TFQ-0319 | OPEN. A certified term map from the sealed record into the candidate carrier. | The source witness and its receipt-projection obstruction replay locally as described above. Selecting a carrier map still requires extra terms. |
 | TFQ-0320 | SOURCE_RECORD. A witnessed pair of distinct marks precedes any choice of quotient or gauge. | Omega's artifact is the dual-witness triangle certificate. Track the raw-distinction record separately. |
 | TFQ-0321 | OPEN. Declared zero laws and correspondence to the shared primitive-difference kernel. | `ZeroGap` supplies an arithmetic identity. Correspondence between the two kernel presentations remains open. |
 | TFQ-0322 | OPEN. Carrier, comparison, residual and gauge are additional data. The host census remains open. | `DiscreteCoordinateL1` supplies norm counterexamples. Review which hosts and extra data those examples cover. |

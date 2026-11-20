@@ -26,6 +26,7 @@ import ProjectionObstruction.Presheaf.PrimeTriadRouter
 import ProjectionObstruction.Presheaf.SheafContextuality
 
 import ProjectionObstruction.Factorization.AuthorizationBoundary
+import ProjectionObstruction.Factorization.AuthorizationBoundary.TwoMarkReport
 import ProjectionObstruction.Factorization.ProjectionFactor
 import ProjectionObstruction.Factorization.EvalAuthFactor
 import ProjectionObstruction.Factorization.ShortTimeJets
