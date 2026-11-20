@@ -459,3 +459,6 @@ dag/derivations/02_genesis/tfq_0504_endogenous_demand_ob1.md -text
 dag/derivations/evidence/least_action/variety_graph_engine/** -text
 dag/derivations/evidence/least_action/classical_action_wave_engine/** -text
 dag/derivations/evidence/ravera_dfm/dossier.json -text
+
+# Preserve the original bytes of the Mark I and Mark II evidence package.
+/dag/derivations/integration/mark_i_mark_ii_witness/** -text -whitespace

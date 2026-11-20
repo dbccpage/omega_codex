@@ -4,7 +4,7 @@ The [November 9 legacy integration package](legacy_2026-11-09/) collects work us
 
 All 132 original files retain their bytes, including the unit maps, verification records, and registry output. The historical package uses paths from its original layout. For those links and instructions, open the [package at the relocation base](https://github.com/dbccpage/omega_codex/tree/791ac3c6756d78eb28e5e895e7f55f4d5ce1218f/research/integration/legacy_2026-11-09).
 
-The current [Mark I and Mark II provenance record](../../../atlas/archive/010_mark_i_mark_ii_witness/README.md) links its conceptual note to the historical registry entry.
+The current [Mark I and Mark II provenance record](mark_i_mark_ii_witness/README.md) links its conceptual note to the historical registry entry. From the repository root, replay the finite checks with `cargo test --offline --manifest-path dag/derivations/integration/mark_i_mark_ii_witness/code/Cargo.toml` and `lake -d dag/derivations/integration/mark_i_mark_ii_witness/lean4 build`.
 
 From the repository root, verify the current registry with:
 

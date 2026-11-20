@@ -4449,7 +4449,7 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -4643,7 +4643,7 @@
             "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -4752,7 +4752,7 @@
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -9931,7 +9931,7 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N21",
@@ -51643,7 +51643,7 @@
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
             "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",
