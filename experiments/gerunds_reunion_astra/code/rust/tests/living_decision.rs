@@ -16,6 +16,10 @@ const BOB_TIMES_FIVE: [Mat; 2] = [[[3, 4], [4, -3]], [[3, -4], [-4, -3]]];
 // On Phi+, <A tensor B> = trace(A^T B)/2. Bit zero denotes the positive
 // eigenvalue for both instruments. The two projectors give denominator 40.
 fn born_table() -> BipartiteBox {
+    born_table_with_bob(&BOB_TIMES_FIVE)
+}
+
+fn born_table_with_bob(bob_times_five: &[Mat; 2]) -> BipartiteBox {
     std::array::from_fn(|u| {
         std::array::from_fn(|y| {
             std::array::from_fn(|a| {
@@ -24,7 +28,7 @@ fn born_table() -> BipartiteBox {
                     for i in 0..2 {
                         for j in 0..2 {
                             let left = I[i][j] + (1 - 2 * a as i64) * CREW[u][i][j];
-                            let right = 5 * I[i][j] + (1 - 2 * b as i64) * BOB_TIMES_FIVE[y][i][j];
+                            let right = 5 * I[i][j] + (1 - 2 * b as i64) * bob_times_five[y][i][j];
                             numerator += left * right;
                         }
                     }
@@ -395,4 +399,246 @@ fn station_support_optical_codes_recording_and_extreme_case() {
     assert_eq!(ratio / 60, 2922);
     let bound_m = C_LIGHT.powi(2) * f64::from(ratio).ln() / 10.0;
     near(bound_m / (C_LIGHT * f64::from(year)), 11.47046831, 1e-8);
+}
+
+// Outward radial flight in hundredths of T0. Integrate 1/t with a midpoint
+// lower bound and two trapezoids above, rounding the interval outwards.
+fn flight_centitick_bounds(from: i64, to: i64) -> (i64, i64) {
+    let (lo, hi) = (from - 1, to - 1);
+    let mid = (lo + hi) / 2;
+    let base = 100 * (to - from);
+    let lower = 200 * (hi - lo) / (hi + lo);
+    let num = (mid - lo) * (lo + mid) * hi + (hi - mid) * (mid + hi) * lo;
+    let den = 2 * lo * mid * hi;
+    (base + lower, base + (100 * num + den - 1) / den)
+}
+
+#[test]
+fn exact_clock_offsets_calibration_and_packet_retractions() {
+    let cl = flight_centitick_bounds(100, 200);
+    let lr = flight_centitick_bounds(200, 400);
+    let source = (cl.0 + lr.0, cl.1 + lr.1);
+    let command = (10100 + lr.0, 10100 + lr.1);
+    for (offset, early) in [(0, false), (100, true)] {
+        let cutoff = 30050 + offset;
+        let latch = cutoff + 1;
+        let pulse = (-10200 + offset + lr.0, -10200 + offset + lr.1);
+        assert!(pulse.1 < cl.0 && cl.1 < 10100);
+        if early {
+            assert!(pulse.0 > 9900 && source.1 < cutoff);
+        } else {
+            assert!(pulse.1 < 9900 && source.0 > latch);
+        }
+        assert!(command.0 > latch);
+    }
+}
+
+#[test]
+fn cue_conditional_minimax_and_rejection_risks() {
+    let p = born_table();
+    for (x, zero, den, win, total, risk_den) in [(0, 3, 8, 11, 16, 5), (1, 4, 9, 13, 18, 10)] {
+        for bob in [Communicate, Quantum] {
+            let mix = zero * wins(&p, x, x, Communicate, bob)
+                + (den - zero) * wins(&p, x, x, Quantum, bob);
+            assert_eq!(mix * total, win * 40 * den);
+        }
+        for a in 0..2 {
+            let mut observed = 0;
+            let mut rejected = 0;
+            for y in 0..2 {
+                for b in 0..2 {
+                    let cell = p[x][y][a][b];
+                    observed += cell;
+                    if (a ^ b) != x * y {
+                        rejected += cell;
+                    }
+                }
+            }
+            assert_eq!(observed, 20);
+            assert_eq!(rejected * risk_den, observed);
+        }
+    }
+    // Before a uniform cue, the same hidden clock offset applies to both rows.
+    for bob in [Communicate, Quantum] {
+        let mass: i64 = [7, 0]
+            .into_iter()
+            .enumerate()
+            .map(|(x, zero)| {
+                zero * wins(&p, x, x, Communicate, bob) + (8 - zero) * wins(&p, x, x, Quantum, bob)
+            })
+            .sum();
+        assert_eq!(mass * 32, 23 * 80 * 8);
+    }
+}
+
+// The eight policy bits are two crew outputs, two late Bob outputs,
+// and four early Bob outputs. A crew rule sees x on both branches.
+fn best_classical_flag_mass(early: [i64; 2], den: i64) -> i64 {
+    (0_u16..256)
+        .map(|policy| {
+            let bit = |i: usize| usize::from((policy >> i) & 1);
+            let mut score = 0;
+            for (x, e) in early.into_iter().enumerate() {
+                for y in 0..2 {
+                    let want = bit(x) ^ (x * y);
+                    if bit(2 + y) == want {
+                        score += den - e;
+                    }
+                    if bit(4 + 2 * x + y) == want {
+                        score += e;
+                    }
+                }
+            }
+            score
+        })
+        .max()
+        .unwrap()
+}
+
+// Denominator 80 * flag_den * vis_den. All four inputs and both flags
+// are scored against the source bit. The white-noise cell weighs 5/20.
+fn fixed_flag_mass(
+    p: &BipartiteBox,
+    early: [i64; 2],
+    flag_den: i64,
+    visibility: i64,
+    vis_den: i64,
+) -> i64 {
+    let mut score = 0;
+    for (x, e) in early.into_iter().enumerate() {
+        for y in 0..2 {
+            for a in 0..2 {
+                for b in 0..2 {
+                    let cell = visibility * p[x][y][a][b] + (vis_den - visibility) * 5;
+                    if (a ^ b) == x * y {
+                        score += (flag_den - e) * cell;
+                    }
+                    if a == 0 {
+                        score += e * cell;
+                    }
+                }
+            }
+        }
+    }
+    score
+}
+
+#[test]
+fn independent_arrival_visibility_grid_uses_the_same_classical_information() {
+    let p = born_table();
+    // Five arrival fractions, five visibilities. Includes both pure-state
+    // boundary alpha=1/6 and late-only boundary v=5/7.
+    for (a, d) in [(0, 1), (1, 6), (1, 2), (5, 6), (1, 1)] {
+        let classical = best_classical_flag_mass([a; 2], d);
+        assert_eq!(classical, 3 * d + a);
+        for (v, h) in [(0, 1), (1, 2), (5, 7), (3, 4), (1, 1)] {
+            let fixed = fixed_flag_mass(&p, [a; 2], d, v, h);
+            assert_eq!(fixed, 40 * d * h + 28 * v * (d - a));
+            assert_eq!(
+                fixed.cmp(&(20 * h * classical)),
+                (7 * v * (d - a)).cmp(&(5 * h * (d + a)))
+            );
+        }
+    }
+}
+
+#[test]
+fn input_dependent_arrival_and_amended_same_basis_control() {
+    let p = born_table();
+    assert_eq!(best_classical_flag_mass([1, 3], 4), 15); // denominator 16
+    assert_eq!(fixed_flag_mass(&p, [1, 3], 4, 1, 1), 212); // 212/320 = 53/80
+    let scaled_crew = CREW.map(|basis| basis.map(|row| row.map(|v| 5 * v)));
+    let same_basis = born_table_with_bob(&scaled_crew);
+    let mut early_wins = 0;
+    for x in 0..2 {
+        assert_eq!(same_basis[x][x], [[10, 0], [0, 10]]);
+        for y in 0..2 {
+            for a in 0..2 {
+                for b_prime in 0..2 {
+                    let b = b_prime ^ (x * y);
+                    if (a ^ b) == x * y {
+                        early_wins += same_basis[x][x][a][b_prime];
+                    }
+                }
+            }
+        }
+    }
+    let late_wins: i64 = (0..2).map(|x| wins(&p, x, x, Quantum, Quantum)).sum();
+    for a in 0..=6 {
+        let amended = (6 - a) * late_wins + a * early_wins;
+        assert_eq!(amended, 4 * (17 * 6 + 3 * a));
+        assert_eq!(
+            amended - 20 * best_classical_flag_mass([a; 2], 6),
+            8 * (6 - a)
+        );
+    }
+}
+
+#[test]
+fn transverse_common_boost_fits_all_directed_clock_transfers_numerically() {
+    let n_lapse = [CAMERA, CREW_RADIUS, BOB_RADIUS].map(lapse);
+    let s = [0.0, flight(CAMERA, CREW_RADIUS), flight(CAMERA, BOB_RADIUS)];
+    let direction = |k: f64, i: usize| {
+        let rapidity = k * s[i];
+        (1.0 - n_lapse[0] / n_lapse[i] + 2.0 * (rapidity / 2.0).sinh().powi(2)) / rapidity.sinh()
+    };
+    let residual = |k| direction(k, 1) - direction(k, 2);
+    let (mut lo, mut hi) = (0.0003, 0.0004);
+    assert!(residual(lo) > 0.0 && residual(hi) < 0.0);
+    for _ in 0..60 {
+        let mid = (lo + hi) / 2.0;
+        if residual(mid) > 0.0 {
+            lo = mid
+        } else {
+            hi = mid
+        }
+    }
+    let k = (lo + hi) / 2.0;
+    let n = direction(k, 1);
+    near(k, 0.0003532410311633, 1e-15);
+    near(n, 0.08849322186, 1e-11);
+    let rho = n_lapse.map(|v| v / k);
+    let transverse: [f64; 3] =
+        std::array::from_fn(|i| rho[i] * (k * s[i]).sinh() * (1.0 - n * n).sqrt());
+    for i in 0..3 {
+        for j in 0..3 {
+            if i == j {
+                continue;
+            }
+            let distance = (rho[i] - rho[j]).hypot(transverse[i] - transverse[j]);
+            let flat_delay = 2.0 / k * (distance / (2.0 * (rho[i] * rho[j]).sqrt())).asinh();
+            near(flat_delay, (s[j] - s[i]).abs(), 1e-10);
+            near(rho[i] / rho[j], n_lapse[i] / n_lapse[j], 1e-13);
+            for u in [-102.0 * T0, 0.0, 101.0 * T0] {
+                let flat_reading = rho[j] / rho[i] * u + T0 * k * rho[j] * flat_delay;
+                let curved_reading =
+                    n_lapse[j] / n_lapse[i] * u + T0 * n_lapse[j] * (s[j] - s[i]).abs();
+                near(flat_reading, curved_reading, 1e-7);
+            }
+        }
+    }
+    near(C_LIGHT / (T0 * rho[1]), 10.61647414, 1e-7);
+}
+
+#[test]
+fn local_acceleration_margin_has_an_exact_conservative_readout_certificate() {
+    // ln(199/198) > 1/199, d_CL < 101, and 997/1000 < N_L < 1.
+    let c = 299_792_458_i64;
+    assert!(flight_centitick_bounds(100, 200).1 < 10100);
+    assert!(997_i64.pow(2) * 200 < 199 * 1000_i64.pow(2));
+    let boost_den = 10_000 * 2 * 199 * 101;
+    let schwarz_den = 10_000 * 2 * 200_i64.pow(2) * 997;
+    assert!(100 * c > 74 * boost_den);
+    assert!(1_000_000 * c < 376 * schwarz_den);
+    // These strict rational bounds put all readings with +/- 0.18 on
+    // opposite sides of 0.56, including either limit of the error budget.
+    let threshold_milli = 560;
+    let error_milli = 180;
+    assert!(376 + error_milli < threshold_milli);
+    assert!(740 - error_milli >= threshold_milli);
+    let flat_min = C_LIGHT / (T0 * lapse(CREW_RADIUS)) * (lapse(CREW_RADIUS) / lapse(CAMERA)).ln()
+        / flight(CAMERA, CREW_RADIUS);
+    let schwarz = C_LIGHT / (2.0 * T0 * CREW_RADIUS.powi(2) * lapse(CREW_RADIUS));
+    near(flat_min, 0.7517924009, 1e-9);
+    near((flat_min - schwarz) / 2.0, 0.1880557246, 1e-9);
 }
