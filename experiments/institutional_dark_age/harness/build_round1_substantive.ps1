@@ -195,7 +195,7 @@ $omittedList = @(
   },
   [ordered]@{
     source = "omega_codex@40baab7b"
-    path = "code/cognitive_warfare/src/*.rs"
+    path = "code/rust/src/cognitive_warfare/src/*.rs"
     reason = "Rust ports summarized via canonical path & DAG derivations; full Rust snapshots preserved in  for Round 2 independent verification."
   }
 )

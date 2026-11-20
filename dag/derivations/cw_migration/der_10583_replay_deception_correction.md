@@ -80,7 +80,7 @@ namespace `ReplayDeceptionCorrection`.
 
 ## Byte and witness checks
 
-`code/cognitive_warfare/tests/m32_replay_deception_correction.rs` reads this
+`code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs` reads this
 table independently of the fixture directory. It compares directory and leaf
 sets, checks bytes before parsing, checks the three manuscript markers, and
 parses both JSON roles in every row. It does not require a confidence field.
@@ -104,7 +104,7 @@ stay at DER-10525; see `der_10525_papers009to014.md`
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplayDeceptionCorrection --verify-receipt dag/derivations/cw_migration/lean_receipts/replay_deception_correction_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
-cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m32_replay_deception_correction
+cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m32_replay_deception_correction
 ```
 
 ## Claim hygiene

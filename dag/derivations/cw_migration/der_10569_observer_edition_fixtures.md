@@ -44,7 +44,7 @@ compiled modules. In the coverage statement, a missing view is not a false flag.
 
 ## Rust tests
 
-Target: `code/cognitive_warfare/tests/observer_edition_fixtures.rs`
+Target: `code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs`
 
 | Test | Check |
 | --- | --- |
@@ -83,5 +83,5 @@ SHA-256 digests. The test does not fetch or hash the 208 referenced objects.
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ObserverEditionFixtures --verify-receipt dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
-cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test observer_edition_fixtures
+cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test observer_edition_fixtures
 ```

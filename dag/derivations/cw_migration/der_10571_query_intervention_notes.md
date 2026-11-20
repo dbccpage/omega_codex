@@ -51,7 +51,7 @@ Directory base: `dag/derivations/cw_migration/source/`. Append `/README.md` to e
 | `ReportFibers` | 1 | DER-10595 |
 | **6 modules** | **18** | |
 
-| `code/cognitive_warfare/src/` file | Notes |
+| `code/rust/src/cognitive_warfare/src/` file | Notes |
 |---|---:|
 | `intervention_planning.rs` | 11 |
 | `adaptive_queries.rs` | 2 |
@@ -61,7 +61,7 @@ Directory base: `dag/derivations/cw_migration/source/`. Append `/README.md` to e
 | `guarded_updates.rs` | 1 |
 | **6 source files** | **18** |
 
-| `code/cognitive_warfare/tests/` file | Notes | Historical cases |
+| `code/rust/src/cognitive_warfare/tests/` file | Notes | Historical cases |
 |---|---:|---:|
 | `intervention_planning.rs` | 11 | 19 |
 | `adaptive_queries.rs` | 2 | 8 |
@@ -83,7 +83,7 @@ Directory base: `dag/derivations/cw_migration/source/`. Append `/README.md` to e
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.QueryInterventionNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
-cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m20_query_intervention_notes
+cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m20_query_intervention_notes
 ```
 
 ## Claim hygiene

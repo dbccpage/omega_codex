@@ -68,7 +68,7 @@ regenerate expected pins from the tree during a test.
 
 ## Byte check and semantic coverage
 
-`code/cognitive_warfare/tests/m31_replay_institution.rs` reads the table above,
+`code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs` reads the table above,
 checks the directory and leaf sets, and checks the bytes before parsing them.
 It checks the manuscript markers and the role and mechanism of both records.
 The two 01 projections consume record data. The N-INS-03 and U-INS-15 sweeps
@@ -90,7 +90,7 @@ Paper 009 to 014 warrant numerals stay at DER-10525.
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplayInstitution --verify-receipt dag/derivations/cw_migration/lean_receipts/replay_institution_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
-cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m31_replay_institution
+cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m31_replay_institution
 ```
 
 ## Claim Hygiene

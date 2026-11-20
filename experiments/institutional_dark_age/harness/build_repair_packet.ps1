@@ -49,8 +49,8 @@ $ast02Out       = Read-Utf8 (Join-Path $callsDir "AST-02_output.md")
 $ast08Out       = Read-Utf8 (Join-Path $callsDir "AST-08_output.md")
 $falsifiersJson = Read-Utf8 (Join-Path $receiptDir "ast08_falsifiers_receipt.json")
 $rustRecJson    = Read-Utf8 (Join-Path $receiptDir "rust_checker_receipt.json")
-$rustLib        = Read-Utf8 (Join-Path $repoRoot "code\cognitive_warfare\src\institutional_dark_age.rs")
-$rustTests      = Read-Utf8 (Join-Path $repoRoot "code\cognitive_warfare\tests\institutional_dark_age.rs")
+$rustLib        = Read-Utf8 (Join-Path $repoRoot "code\rust\src\cognitive_warfare\src\institutional_dark_age.rs")
+$rustTests      = Read-Utf8 (Join-Path $repoRoot "code\rust\src\cognitive_warfare\tests\institutional_dark_age.rs")
 $leanInst       = Read-Utf8 (Join-Path $expRoot "lean4\InstitutionalCorrectionModel.lean")
 $leanObs        = Read-Utf8 (Join-Path $expRoot "lean4\ObserverCompletionModel.lean")
 
@@ -142,7 +142,7 @@ __FALSIFIERS_JSON__
 __RUST_REC_JSON__
 ``````
 
-## 3. Independent Rust Checker Implementation (`code/cognitive_warfare/src/institutional_dark_age.rs` & `tests/decisive_cases.rs`)
+## 3. Independent Rust Checker Implementation (`code/rust/src/cognitive_warfare/src/institutional_dark_age.rs` & `tests/decisive_cases.rs`)
 ``````rust
 __RUST_LIB__
 
@@ -194,8 +194,8 @@ $manifest = [ordered]@{
     "prompts_and_outputs/AST-08_output.md",
     "receipts/ast08_falsifiers_receipt.json",
     "receipts/rust_checker_receipt.json",
-    "code/cognitive_warfare/src/institutional_dark_age.rs",
-    "code/cognitive_warfare/tests/institutional_dark_age.rs",
+    "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs",
+    "code/rust/src/cognitive_warfare/tests/institutional_dark_age.rs",
     "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
     "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean"
   )

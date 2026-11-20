@@ -2,6 +2,14 @@
 
 M01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported to 4.33 and made choice-free). They are registered as DER-10563 through DER-10602 and OWE-8031 through OWE-8034; see der_10568_bulk_registration.md. Milestones with no Lean receipt and no admitted Rust check are owed nodes. See the bulk move section below.
 
+## Rust workspace relocation
+
+The [inquiry-boundary package](../../../code/rust/src/cognitive_warfare/Cargo.toml) moved from the standalone Omega package at Git tree `c04693201e00e33168b78e1cf6edbdbc33a180be`. Cargo lists the same 76 target names, kinds and package-relative source paths. The [workspace lockfile](../../../code/rust/Cargo.lock) now controls builds. The [standalone lockfile](standalone.Cargo.lock) preserves the previous resolution. The workspace uses its existing versions of itoa (1.0.18), quote (1.0.40), and syn (3.0.9) in place of 1.0.19, 1.0.47, and 3.0.10 respectively.
+
+The [three Rust CI gates](../../../operations/cicd/gates.toml) select the existing integration tests by package. The DAG runner uses the same workspace package for each registered test. Historical receipts and the November 17 inventory below describe their original runs.
+
+On 2026-11-20 the three CI gates passed all 69 tests across 15 targets. The two additional integration targets `finite_decisions` and `blind_source_strong_control` passed all 14 tests. These runs used `cargo test --offline --locked --jobs 1 --manifest-path code/rust/Cargo.toml -p inquiry-boundary` with the named test targets. The three `checks_g03` validator unit tests passed with the same flags and `--lib validate::tests::`. The DAG validator ran in its default structural mode. The proof-obligation integration test that invokes Lean was outside this verification run.
+
 | id | theme | status |
 |---|---|---|
 | M01 | paper 000 relational memory and embedded limits | done |

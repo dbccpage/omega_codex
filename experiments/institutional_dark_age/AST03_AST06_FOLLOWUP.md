@@ -37,10 +37,10 @@ For a finite comparison, record the candidate models, capability tasks and scope
 Run from the repository root with Rust dependencies already cached. The final binary prints the per-case schedule and all three complete matrices for each split to standard output.
 
 ```powershell
-cargo test --offline --locked --manifest-path code/cognitive_warfare/Cargo.toml --lib --test institutional_dark_age --test papers_009_011 --test blind_source_strong_control
-cargo test --offline --locked --manifest-path code/cognitive_warfare/Cargo.toml --doc institutional_dark_age
-cargo run --offline --locked --manifest-path code/cognitive_warfare/Cargo.toml --bin replay_ast06
-cargo run --offline --locked --manifest-path code/cognitive_warfare/Cargo.toml --bin replay_papers_009_011
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --lib --test institutional_dark_age --test papers_009_011 --test blind_source_strong_control
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --doc institutional_dark_age
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --bin replay_ast06
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --bin replay_papers_009_011
 ```
 
 The focused Rust run passed 44 tests and one compile-fail doctest on Rust 1.99.0. The Papers 009–011 replay reproduced four committed JSON receipts and the axiom reports for 45 declarations on Lean 4.35.0.
