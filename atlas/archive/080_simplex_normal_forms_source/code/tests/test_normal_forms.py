@@ -22,7 +22,7 @@ from normal_forms.domain import (
 from normal_forms.domain.tower_forms import verify_dhnf, verify_zfnf
 from normal_forms.observer_freshness_example import evaluate_freshness
 
-REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 FORBIDDEN_PATTERNS = [
     re.compile(r"\bproves\b", re.IGNORECASE),
