@@ -16,7 +16,17 @@ Rules for this folder:
 
 | Folder | What it is | Landed |
 |---|---|---|
-| `swarm3/` | Five-seat OpenAI swarm with optional local Rust/Lean execution, advisory falsifiers and an integrator. Generated code is recorded without execution by default; results retain candidate status. | No DAG promotion. `review_293.md` records the finite p=5 classification and follow-up repairs; `review_293_replay.json` binds the native Lean, Rust and PowerShell checks to their source bytes. One general `contract.md` plus one file per family in `families/`; problems in `problems/` name their family (`calibration_seed_false.md`, the explicitly scoped p=7 `phase_kernels_place_cost.md`). |
+| [Swarm3 archive](https://github.com/dbccpage/anomalon/tree/8c0a3919912078101362db744d557bd15b263691/omega_engine_ppo/architecture_review/swarm3) | Five-seat experiment with a frozen claim, advisory critique, and a local evidence step. | The source files moved to Anomalon alongside the Witnessed Reasoning Swarm design. The archived review records the finite p=5 findings and their replay. |
 | `institutional_dark_age/` | Two-round Astra 6.2 (`effort=max`) investigation, adversarial review (`AST-08`), bounded repair (`REPAIR-01`), Lean 4.33.0 core formalizations, and claim adjudication on `institutional_dark_age_review_bundle`. | Relocated candidate Rust verifier (`code/cognitive_warfare/src/institutional_dark_age.rs`), `8`-test integration suite (`code/cognitive_warfare/tests/institutional_dark_age.rs`), flattened `code/cognitive_warfare/src/` Papers 009–011 modules, and core Lean checks under `experiments/institutional_dark_age/lean4/` (`15 + 9` theorems in `{propext, Quot.sound}`). No DAG node promotion yet. |
+
+## Swarm3 relocation
+
+The archive contains the same 55 Git blobs as the pinned Omega Codex source. Older evidence can still resolve its original source paths at that revision. [Original Swarm3 tree](https://github.com/dbccpage/omega_codex/tree/13b2038047214bbb70fc225136fd3caa6ead497a/experiments/swarm3)
+
+The `OWE-206` document reference leads here. The frozen problem was written for `OWE-201` and is preserved at both revisions. [Original problem](https://github.com/dbccpage/omega_codex/blob/13b2038047214bbb70fc225136fd3caa6ead497a/experiments/swarm3/problems/left_tail_06_owe201_formers.md) · [Relocated problem](https://github.com/dbccpage/anomalon/blob/8c0a3919912078101362db744d557bd15b263691/omega_engine_ppo/architecture_review/swarm3/problems/left_tail_06_owe201_formers.md)
+
+The DER-14852 regression loads the frozen family and held-out manifest from the Omega Codex Git objects and checks their existing SHA-256 commitments. [Frozen learning swarm family](https://github.com/dbccpage/omega_codex/blob/13b2038047214bbb70fc225136fd3caa6ead497a/experiments/swarm3/families/learning_swarm.md) · [Frozen 32-obligation manifest](https://github.com/dbccpage/omega_codex/blob/13b2038047214bbb70fc225136fd3caa6ead497a/experiments/swarm3/problems/learning_swarm_03_heldout_32_manifest.md)
+
+The archived phase-kernel problem and its review retain the source for the quantum intake. [Phase-kernel problem](https://github.com/dbccpage/anomalon/blob/8c0a3919912078101362db744d557bd15b263691/omega_engine_ppo/architecture_review/swarm3/problems/phase_kernels_place_cost.md) · [Finite replay review](https://github.com/dbccpage/anomalon/blob/8c0a3919912078101362db744d557bd15b263691/omega_engine_ppo/architecture_review/swarm3/review_293.md)
 
 Started 2026-11-17 at Jeremy's request.
