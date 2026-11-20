@@ -1,17 +1,13 @@
 [package]
 autoexamples = false
 autobins = false
-autotests = false
 name = "engine_lie_theory"
 version = "0.1.0"
 edition = "2021"
 description = "Exact finite groups, Lie groups and Lie algebras over number fields: Cayley charts, SU(2)/SO(3), Lorentz boosts, su(N), Clifford algebras, Pauli/symplectic groups, Weyl-Heisenberg (AuthorityEffect None)"
 license = "PolyForm-Noncommercial-1.0.0"
 
-# Upstream unit tests and examples are not built here; code/rust only links the library.
-[lib]
-test = false
-doctest = false
+[workspace]
 
 [dependencies]
 engine_category_theory = { path = "../engine_category_theory" }
