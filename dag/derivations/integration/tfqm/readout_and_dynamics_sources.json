@@ -1,0 +1,3661 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "omega_comparison_revision": "4552ad602bb3205d7829a237a5f7856a069468d6",
+  "stage_counts": {
+    "L1_EMERGENCE": 9,
+    "L1_TO_L2": 48,
+    "FINITE_QM_CORE": 40,
+    "FINITE_HILBERT": 8,
+    "FINITE_QM_DYNAMICS": 24,
+    "CONTINUUM_INTERFACE": 46
+  },
+  "verified_record_rows": [
+    {
+      "paper": "atlas/archive/finite_carriers_to_born/finite_carriers_to_born.md",
+      "rows": 105,
+      "distinct": 105
+    },
+    {
+      "paper": "atlas/archive/finite_dynamics_and_action/finite_dynamics_and_action.md",
+      "rows": 71,
+      "distinct": 70
+    }
+  ],
+  "source_graph": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "source_ledger": "d52b620c514a242436126be92d336bd535587ab3",
+  "archived_files": {
+    "atlas/archive/finite_carriers_to_born/finite_carriers_to_born.md": {
+      "source_blob": "acba2578dbc0c40048a9e64c4df8608750bfb796",
+      "destination_blob": "acba2578dbc0c40048a9e64c4df8608750bfb796"
+    },
+    "atlas/archive/finite_carriers_to_born/references.md": {
+      "source_blob": "26241e6ffb09208a95917153eb764a26ced8efca",
+      "destination_blob": "897c4524f28e233c9bb1ed971b0e8ff3aaca25f9"
+    },
+    "atlas/archive/finite_carriers_to_born/review_controls.rs": {
+      "source_blob": "1396b4262c3679bc0b9faac9f391a2e5a2691e1d",
+      "destination_blob": "1396b4262c3679bc0b9faac9f391a2e5a2691e1d"
+    },
+    "atlas/archive/finite_dynamics_and_action/finite_dynamics_and_action.md": {
+      "source_blob": "ebbf16406d3066b7bef2a31ae5c2deda58f1160f",
+      "destination_blob": "ebbf16406d3066b7bef2a31ae5c2deda58f1160f"
+    },
+    "atlas/archive/finite_dynamics_and_action/references.md": {
+      "source_blob": "9df5d009e4ebf00b250e2360dd9caa3d3c723a4b",
+      "destination_blob": "b39e181705ff3c55335a2dffc6288c383f219551"
+    }
+  },
+  "proof_sources": {
+    "lean4/BornGaussianFiniteModel.lean": "b44d7f8fd17b295713107eaebd6aacac496bee1d",
+    "lean4/BornGaussianRationalNoColouring.lean": "67dda6ae4d18851f48df3d82ad744ead0be018c7",
+    "lean4/BornHermitianTraceRepresentation.lean": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d",
+    "lean4/GleasonBornCompletion.lean": "2722fbebe1154b52de055be87f58aca579496ed1",
+    "lean4/BornGaussianRationalFrameObstruction.lean": "39c7fbffdaa1f53a3fe0e3fb274ec4cb2cd147ae",
+    "lean4/BornLinearExtension.lean": "6bd11902da791c8b44633ef75e27f095a56466dc",
+    "lean4/BornHermitianCarrier.lean": "b46610907c21eba363cc8553ef5db284b6940316",
+    "lean4/BornHermitianPsdDecomposition.lean": "03f82276a48f89cc33ae5630d0d1716c556f9f8e",
+    "lean4/GleasonGaussianBridge.lean": "1959113744949d7d3d8b194cf1955a6b0b9b1617",
+    "lean4/BornGaussRat.lean": "0de09e6886dbff66cdf6b57434c220fa5f7441fd",
+    "lean4/BornEffectValuation.lean": "8a24a1bb3f908021fbf47f48a5b6e46681969af3",
+    "lean4/GleasonComplexSphere.lean": "ed04dacdf1a204932c7211226b53f138c32c7cb7",
+    "lean4/BornGaussianParallelogramRigidity.lean": "7c9c28e560cd720d71970afbc1726c94bb3054af",
+    "lean4/GleasonRealSphere.lean": "25f812ee09fa5de8afd76137726166b37c813b7f",
+    "lean4/BornGaussianTomographyReduction.lean": "57108f9fabfadf8684f1fedd43d2bbf5bde10648",
+    "lean4/BornGaussianFrameRays.lean": "6f30f44670f5c867d58e0acba1fc30f0ba448dd2"
+  },
+  "historical_lean_replay": {
+    "audit": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
+    "replay": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/replay.json",
+    "matching_modules": [
+      "lean4/BornGaussianFiniteModel.lean",
+      "lean4/BornGaussianRationalNoColouring.lean",
+      "lean4/BornHermitianTraceRepresentation.lean",
+      "lean4/GleasonBornCompletion.lean",
+      "lean4/BornGaussianRationalFrameObstruction.lean",
+      "lean4/BornLinearExtension.lean",
+      "lean4/BornHermitianCarrier.lean",
+      "lean4/BornHermitianPsdDecomposition.lean",
+      "lean4/GleasonGaussianBridge.lean",
+      "lean4/BornGaussRat.lean",
+      "lean4/BornEffectValuation.lean",
+      "lean4/GleasonComplexSphere.lean",
+      "lean4/BornGaussianParallelogramRigidity.lean",
+      "lean4/GleasonRealSphere.lean",
+      "lean4/BornGaussianTomographyReduction.lean",
+      "lean4/BornGaussianFrameRays.lean"
+    ],
+    "fixture_sha256": "da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055",
+    "fixture_audit_declarations": 398
+  },
+  "omega_cayley_kernel": {
+    "path": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+    "blob": "7497bd5b31decc4573aa45a9c787848eedd04e29"
+  },
+  "companion_links": [
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "finite_carriers_to_born.md",
+      "destination": "finite_carriers_to_born.md"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../dag/derivation_dag.json",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivation_dag.json"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-chain-d1d0-axiom",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-chain-d1d0-axiom"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-observer-axioms-h1-h5",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-observer-axioms-h1-h5"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-wdp-window-phi1-gamma2",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-wdp-window-phi1-gamma2"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-wdp-witness-mass",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-wdp-witness-mass"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-framework-kkt-cert",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-framework-kkt-cert"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean",
+      "destination": "../../../lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-gs000-edgewise-l1",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-gs000-edgewise-l1"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean",
+      "destination": "../../../lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch8.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-gs001-gauge-l1",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-gs001-gauge-l1"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1SignedPermutationGauge.lean",
+      "destination": "../../../lean4/L1SignedPermutationGauge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1SignedPermutationGauge.lean",
+      "destination": "../../../lean4/L1SignedPermutationGauge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1SignedPermutationGauge.lean",
+      "destination": "../../../lean4/L1SignedPermutationGauge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1SignedPermutationGauge.lean",
+      "destination": "../../../lean4/L1SignedPermutationGauge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-operator-lift-trace-embed-013",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-operator-lift-trace-embed-013"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Imported/OperatorLifts/Lifts.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/OperatorLifts/Lifts.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm002-o022a-phi1-quotient",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm002-o022a-phi1-quotient"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-wdp-ch08-c01-replica-l1",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-wdp-ch08-c01-replica-l1"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1ReplicaScale.lean",
+      "destination": "../../../lean4/L1ReplicaScale.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0280",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0280"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-born-normalization-redundancy",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-born-normalization-redundancy"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm003-c17-composable-factorization",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm003-c17-composable-factorization"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm1-direct-normalization",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm1-direct-normalization"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm2a-l1-additivity-defect",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm2a-l1-additivity-defect"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm2b-minkowski",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm2b-minkowski"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1MinkowskiSquareExpansion.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1MinkowskiSquareExpansion.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1MinkowskiSquareExpansion.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1MinkowskiSquareExpansion.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1MinkowskiSquareExpansion.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1MinkowskiSquareExpansion.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1MinkowskiSquareExpansion.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1MinkowskiSquareExpansion.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-residual-sector-weights-declared",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-residual-sector-weights-declared"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1ResidualSectorWeights.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1ResidualSectorWeights.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1ResidualSectorWeights.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1ResidualSectorWeights.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1ResidualSectorWeights.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1ResidualSectorWeights.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/L1ResidualSectorWeights.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/L1ResidualSectorWeights.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0279",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0279"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0281",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0281"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0282",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0282"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0289",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0289"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteDensity.lean",
+      "destination": "../../../lean4/FiniteDensity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0315",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0315"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteDensity.lean",
+      "destination": "../../../lean4/FiniteDensity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GaussianMatrixRecoveryLift.lean",
+      "destination": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GaussianMatrixRecoveryLift.lean",
+      "destination": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GaussianMatrixRecoveryLift.lean",
+      "destination": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-interference-nondescent",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-interference-nondescent"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/InterferenceNonDescent.lean",
+      "destination": "../../../lean4/InterferenceNonDescent.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/InterferenceNonDescent.lean",
+      "destination": "../../../lean4/InterferenceNonDescent.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-phase-blind-descent-zero-retained",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-phase-blind-descent-zero-retained"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-phase-fiber-quotient",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-phase-fiber-quotient"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PhaseFiber.lean",
+      "destination": "../../../lean4/PhaseFiber.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PhaseFiber.lean",
+      "destination": "../../../lean4/PhaseFiber.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkPhaseBlindPresentation.lean",
+      "destination": "../../../lean4/HilbertWalkPhaseBlindPresentation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-density-lift-signed-sqrt-pub009",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-density-lift-signed-sqrt-pub009"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Imported/ConditionalDensityLift/Xi.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Imported/ConditionalDensityLift/Xi.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm3-row-sparsity",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm3-row-sparsity"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornRedundancy.lean",
+      "destination": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm4-hilbert-lift-redundancy",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm4-hilbert-lift-redundancy"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornNormalization.lean",
+      "destination": "../../../lean4/BornNormalization.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm5-phase-averaged-shadow",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm5-phase-averaged-shadow"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm6-p1-scope-fence",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm6-p1-scope-fence"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornPairingBoundary.lean",
+      "destination": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm7-representation-capacity",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm7-representation-capacity"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm121-ladder-rungs-2-6",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm121-ladder-rungs-2-6"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GaussianMatrixRecoveryLift.lean",
+      "destination": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GaussianMatrixRecoveryLift.lean",
+      "destination": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm122-born-pairing-nonunique",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm122-born-pairing-nonunique"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornPairingBoundary.lean",
+      "destination": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornPairingBoundary.lean",
+      "destination": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornPairingBoundary.lean",
+      "destination": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornPairingBoundary.lean",
+      "destination": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm122-phase-blind-fiber-interference",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm122-phase-blind-fiber-interference"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkPhaseBlindPresentation.lean",
+      "destination": "../../../lean4/HilbertWalkPhaseBlindPresentation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/InterferenceNonDescent.lean",
+      "destination": "../../../lean4/InterferenceNonDescent.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/InterferenceNonDescent.lean",
+      "destination": "../../../lean4/InterferenceNonDescent.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PhaseBlindFiber.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PhaseBlindFiber.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gap-u1-circle",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-u1-circle"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/U1PythagoreanObstruction.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1PythagoreanObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/U1PowerMapInjectivity.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1PowerMapInjectivity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-import-circle-u1",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-import-circle-u1"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CircleU1Import.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CircleU1Import.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CircleU1Import.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CircleU1Import.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CircleU1Import.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CircleU1Import.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CircleU1Import.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CircleU1Import.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-import-complex-field",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-import-complex-field"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ComplexFieldImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ComplexFieldImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ComplexFieldImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ComplexFieldImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ComplexFieldImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ComplexFieldImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ComplexFieldImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ComplexFieldImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-complex-field",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-complex-field"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Complexification.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/Complexification.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ComplexFieldSelection.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ComplexFieldSelection.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-haar-independent-phases",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-haar-independent-phases"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-hilbert-inner-product",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-hilbert-inner-product"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/InnerProductAdmission.lean",
+      "destination": "../../../lean4/InnerProductAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/InnerProductAdmission.lean",
+      "destination": "../../../lean4/InnerProductAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/SectorFormUniqueness.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/SectorFormUniqueness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-linear-isometric-dynamics",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-linear-isometric-dynamics"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ReversibilityGate.lean",
+      "destination": "../../../lean4/ReversibilityGate.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PermutationUnitary.lean",
+      "destination": "../../../lean4/PermutationUnitary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteWignerKernel.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteWignerKernel.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-orthogonal-additivity",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-orthogonal-additivity"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FrameAdditivity.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FrameAdditivity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkSameContract.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkSameContract.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornPairingBoundary.lean",
+      "destination": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-sector-symmetry-law",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-sector-symmetry-law"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/SectorFormUniqueness.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/SectorFormUniqueness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/SectorFormUniqueness.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/SectorFormUniqueness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/SectorFormUniqueness.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/SectorFormUniqueness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/SectorFormUniqueness.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/SectorFormUniqueness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-sqrt-field",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-sqrt-field"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-transition-probability-law",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-transition-probability-law"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteWignerTheorem.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteWignerTheorem.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteWignerKernel.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteWignerKernel.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteWignerKernel.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteWignerKernel.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteWignerSimilarity.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteWignerSimilarity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-imp-u1-phases",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-imp-u1-phases"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/U1SelectorBoundary.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1SelectorBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkCircle.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkCircle.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm122-circle-selector-boundary",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm122-circle-selector-boundary"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/U1SelectorBoundary.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1SelectorBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/U1SelectorBoundary.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1SelectorBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkCircle.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkCircle.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkCircle.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkCircle.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-u1-selector-other-segment",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-u1-selector-other-segment"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/U1SelectorBoundary.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1SelectorBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-wdp-realification-j",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-wdp-realification-j"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0006",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0006"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GaussianMatrixRecoveryLift.lean",
+      "destination": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0283",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0283"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0287",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0287"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0297",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0297"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0298",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0298"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-fin-gauss-matrix-algebra",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-fin-gauss-matrix-algebra"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkGleasonFin.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFin.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm122-leftover-mnc-not-recovered",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm122-leftover-mnc-not-recovered"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkGleasonFinish.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFinish.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkGleasonFin.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFin.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0313",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0313"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Z4ModuleOperatorAlgebra.lean",
+      "destination": "../../../lean4/Z4ModuleOperatorAlgebra.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Z4ModuleOperatorAlgebra.lean",
+      "destination": "../../../lean4/Z4ModuleOperatorAlgebra.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Z4ModuleOperatorAlgebra.lean",
+      "destination": "../../../lean4/Z4ModuleOperatorAlgebra.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/Z4ModuleOperatorAlgebra.lean",
+      "destination": "../../../lean4/Z4ModuleOperatorAlgebra.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0314",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0314"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0316",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0316"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteDensity.lean",
+      "destination": "../../../lean4/FiniteDensity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DualWitness.lean",
+      "destination": "../../../lean4/DualWitness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DualWitness.lean",
+      "destination": "../../../lean4/DualWitness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DualWitness.lean",
+      "destination": "../../../lean4/DualWitness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-continuum-hilbert-lift-construction",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-continuum-hilbert-lift-construction"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertLiftFiniteTower.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertLiftFiniteTower.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertLiftRationalUniformity.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertLiftRationalUniformity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertLiftCompletion.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertLiftCompletion.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertLiftComplexCarrier.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertLiftComplexCarrier.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gap-continuum-hilbert-lift",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-continuum-hilbert-lift"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuumHilbertLiftIntegerSlice.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuumHilbertLiftIntegerSlice.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuumHilbertLiftIntegerSlice.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuumHilbertLiftIntegerSlice.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuumHilbertLiftIntegerSlice.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuumHilbertLiftIntegerSlice.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuumHilbertLiftIntegerSlice.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuumHilbertLiftIntegerSlice.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-import-continuum-hilbert",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-import-continuum-hilbert"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuumHilbertImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuumHilbertImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuumHilbertImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuumHilbertImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-entropy-dichotomy-baker",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-entropy-dichotomy-baker"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/EntropyDichotomy.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/EntropyDichotomy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/EntropyDichotomy.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/EntropyDichotomy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/EntropyPurity.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/EntropyPurity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-power-rule-p2-selection",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-power-rule-p2-selection"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-sorkin-readout-class-qm208",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-sorkin-readout-class-qm208"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-trace-norm-from-cptp-monotonicity",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-trace-norm-from-cptp-monotonicity"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TraceNormCptpMonotone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TraceNormCptpMonotone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TraceNormCptpMonotone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TraceNormCptpMonotone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TraceNormCptpMonotone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TraceNormCptpMonotone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TraceNormCptpMonotone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TraceNormCptpMonotone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-import-gleason",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-import-gleason"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-thm6-p2-gleason",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-thm6-p2-gleason"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonTheorem.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonTheorem.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkGleason.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleason.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0007",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0007"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0288",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0288"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0308",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0308"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gap-born-uniqueness-gleason",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-born-uniqueness-gleason"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkGleason.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleason.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/QuarticRivalSeparation.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/QuarticRivalSeparation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-born-qi3-continuum-completion",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-born-qi3-continuum-completion"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gleason-c3-continuous-frame-functions",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gleason-c3-continuous-frame-functions"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonComplexSphere.lean",
+      "destination": "../../../lean4/GleasonComplexSphere.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonRealSphere.lean",
+      "destination": "../../../lean4/GleasonRealSphere.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonContinuumDevelopment.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonContinuumDevelopment.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonContinuumDevelopment.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonContinuumDevelopment.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gleason-d2-rational-plane-obstruction",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gleason-d2-rational-plane-obstruction"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonRationalPlane.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonRationalPlane.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonRationalPlane.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonRationalPlane.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonTheorem.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonTheorem.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gleason-frame-carriers",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gleason-frame-carriers"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianRationalFrameObstruction.lean",
+      "destination": "../../../lean4/BornGaussianRationalFrameObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianRationalFrameObstruction.lean",
+      "destination": "../../../lean4/BornGaussianRationalFrameObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonRealSphere.lean",
+      "destination": "../../../lean4/GleasonRealSphere.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonComplexSphere.lean",
+      "destination": "../../../lean4/GleasonComplexSphere.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gleason-qi3-frame-functions",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gleason-qi3-frame-functions"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianRationalNoColouring.lean",
+      "destination": "../../../lean4/BornGaussianRationalNoColouring.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianRationalExtensionObstruction.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/BornGaussianRationalExtensionObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianRationalExtensionObstruction.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/BornGaussianRationalExtensionObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianTomographyReduction.lean",
+      "destination": "../../../lean4/BornGaussianTomographyReduction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gleason-qi3-pointwise-to-uniform",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gleason-qi3-pointwise-to-uniform"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianTomographyReduction.lean",
+      "destination": "../../../lean4/BornGaussianTomographyReduction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianTomographyReduction.lean",
+      "destination": "../../../lean4/BornGaussianTomographyReduction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianFiniteModel.lean",
+      "destination": "../../../lean4/BornGaussianFiniteModel.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gleason-qi3-uniform-ray-continuity",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gleason-qi3-uniform-ray-continuity"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonGaussianBridge.lean",
+      "destination": "../../../lean4/GleasonGaussianBridge.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-cabello-frame-polytope-146",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-cabello-frame-polytope-146"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-cabello-no-integer-frame",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-cabello-no-integer-frame"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonCyclotomicObstruction.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonCyclotomicObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/GleasonCyclotomicObstruction.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonCyclotomicObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/EverettForkingTree.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/EverettForkingTree.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-contextuality-cech-f2",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-contextuality-cech-f2"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContextualityObstruction.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContextualityObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContextualityObstruction.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContextualityObstruction.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DualWitness.lean",
+      "destination": "../../../lean4/DualWitness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-bell-classical-joint-extension",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-bell-classical-joint-extension"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/QuantumCorrelation.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/QuantumCorrelation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/EverettForkingTree.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/EverettForkingTree.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-bell-rational-violation-14-5",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-bell-rational-violation-14-5"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/EverettForkingTree.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/EverettForkingTree.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/QuantumCorrelation.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/QuantumCorrelation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-chsh-norm-admission-comparison",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-chsh-norm-admission-comparison"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CHSHNormAdmission.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CHSHNormAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CHSHNormAdmission.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CHSHNormAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CHSHNormAdmission.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CHSHNormAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CHSHNormAdmission.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CHSHNormAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gap-tensor-uniqueness",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-tensor-uniqueness"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TensorUniquenessOuterProducts.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TensorUniquenessOuterProducts.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TensorUniquenessOuterProducts.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TensorUniquenessOuterProducts.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-operational-local-tomography",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-operational-local-tomography"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OperationalTomography.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OperationalTomography.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OperationalTomography.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OperationalTomography.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OperationalFieldSelection.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OperationalFieldSelection.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OperationalFilterFamily.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OperationalFilterFamily.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-positive-weights-admitted",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-positive-weights-admitted"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-trace-zero-duality-k23",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-trace-zero-duality-k23"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TraceZeroDuality.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TraceZeroDuality.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DualWitness.lean",
+      "destination": "../../../lean4/DualWitness.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-tsirelson-sos-q-sqrt2",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-tsirelson-sos-q-sqrt2"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/QuantumCorrelation.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/QuantumCorrelation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContextualityThresholds.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContextualityThresholds.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PromptStructure.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PromptStructure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PromptStructure.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PromptStructure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-carrier-contract-v2",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-carrier-contract-v2"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CyclotomicTowerDirected.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CyclotomicTowerDirected.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HigherDimConductorBounds.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HigherDimConductorBounds.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-declared-quantum-interface",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-declared-quantum-interface"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-prim-to-qm-selection-open",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-prim-to-qm-selection-open"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PrimToQmSelection.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PrimToQmSelection.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PrimToQmSelection.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PrimToQmSelection.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PrimToQmSelection.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PrimToQmSelection.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-primdiff-quotient-kernel",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-primdiff-quotient-kernel"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PrimitiveDifference.lean",
+      "destination": "../../../dag/derivations/integration/recovered_sources/tfqm/PrimitiveDifference.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FinitePresentedCarrier.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FinitePresentedCarrier.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/FinitePresentedCarrier.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FinitePresentedCarrier.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-drop-one-census",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-drop-one-census"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkGleasonExtrasDropOne.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonExtrasDropOne.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkGleasonFinish.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFinish.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-import-continuous-time",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-import-continuous-time"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuousDynamicsFork.lean",
+      "destination": "../../../lean4/ContinuousDynamicsFork.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuousDynamicsFork.lean",
+      "destination": "../../../lean4/ContinuousDynamicsFork.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/ContinuousTimeImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-import-cptp-class",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-import-cptp-class"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CollapseDilations.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CollapseDilations.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CptpClassImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CptpClassImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CptpClassImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CptpClassImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#gp-import-tensor-product",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#gp-import-tensor-product"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BilinearProduct.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/BilinearProduct.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertWalkInterface.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkInterface.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/TensorProductImport.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/TensorProductImport.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#l1-qm020-c10-branch-localization",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#l1-qm020-c10-branch-localization"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gap-c500-original-targets",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-c500-original-targets"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OriginalTargetNumerals.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OriginalTargetNumerals.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OriginalTargetNumerals.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OriginalTargetNumerals.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OriginalTargetNumerals.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OriginalTargetNumerals.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/OriginalTargetNumerals.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/OriginalTargetNumerals.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gap-corpus-rewrite",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-corpus-rewrite"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#fq-gap-custody-and-receipts",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-custody-and-receipts"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CustodyReceiptNumerals.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CustodyReceiptNumerals.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CustodyReceiptNumerals.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CustodyReceiptNumerals.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/CustodyReceiptNumerals.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CustodyReceiptNumerals.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0284",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0284"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0285",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0285"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../atlas_claim_ledger.md#tfq-0286",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0286"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PromptStructure.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PromptStructure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PromptStructure.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PromptStructure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PromptStructure.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PromptStructure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/PrimToQmSelection.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PrimToQmSelection.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertLiftOperators.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertLiftOperators.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/HilbertLiftCompletion.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertLiftCompletion.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornGaussianFiniteModel.lean",
+      "destination": "../../../lean4/BornGaussianFiniteModel.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornEffectValuation.lean",
+      "destination": "../../../lean4/BornEffectValuation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/BornHermitianTraceRepresentation.lean",
+      "destination": "../../../lean4/BornHermitianTraceRepresentation.lean"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "review_controls.rs",
+      "destination": "review_controls.rs"
+    },
+    {
+      "from": "atlas/archive/finite_carriers_to_born/references.md",
+      "target": "../../../lean4/lean-toolchain",
+      "destination": "../../../lean4/tfqm_born_readout/lean-toolchain"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "finite_dynamics_and_action.md",
+      "destination": "finite_dynamics_and_action.md"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../dag/derivation_dag.json",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/30dd106e1175ae672956baff31b9109802aac80c/dag/derivation_dag.json"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/lean-toolchain",
+      "destination": "../../../lean4/tfqm_born_readout/lean-toolchain"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../classical_action_waves/references.md#how-to-rerun-each-kind-of-evidence",
+      "destination": "../../../experiments/classical_action_waves/references.md#how-to-rerun-each-kind-of-evidence"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM030-GRADED-PATHSUM.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm030-graded-pathsum"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/discrete_walk.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/discrete_walk.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM030-TRANSFER-OPERATOR-SHADOW.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm030-transfer-operator-shadow"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/discrete_walk.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/discrete_walk.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM030-UNGRADED-OVERCOUNT.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm030-ungraded-overcount"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/discrete_walk.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/discrete_walk.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM032-FINITE-FEYNMAN-SHADOW.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm032-finite-feynman-shadow"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/interference.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/interference.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0008.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0008"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteDynamicsInstrumentsPathSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteDynamicsInstrumentsPathSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteDynamicsInstrumentsPathSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteDynamicsInstrumentsPathSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteDynamicsInstrumentsPathSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteDynamicsInstrumentsPathSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteDynamicsInstrumentsPathSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteDynamicsInstrumentsPathSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteDynamicsInstrumentsPathSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteDynamicsInstrumentsPathSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteDynamicsInstrumentsPathSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteDynamicsInstrumentsPathSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/cptp_channel.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/cptp_channel.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/discrete_dynamics.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/discrete_dynamics.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM032-FINITE-FEYNMAN-SHADOW.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm032-finite-feynman-shadow"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/interference.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/interference.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM032-CONTINUUM-LIMIT-CONDITIONAL.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm032-continuum-limit-conditional"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/interference.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/interference.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM033-SCHRODINGER-DISCRETE-COCHAIN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm033-schrodinger-discrete-cochain"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/discrete_dynamics.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/discrete_dynamics.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/FQ-DISCRETE-DYNAMICS-DICHOTOMY.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-discrete-dynamics-dichotomy"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DynamicsDichotomy.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DynamicsDichotomy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DynamicsDichotomy.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DynamicsDichotomy.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/dynamics_dichotomy.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/dynamics_dichotomy.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/FQ-GAP-STONE-CONTINUOUS-TIME.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-stone-continuous-time"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/StoneContinuousTimeIntegerSlice.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/StoneContinuousTimeIntegerSlice.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/StoneContinuousTimeIntegerSlice.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/StoneContinuousTimeIntegerSlice.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteTimeStoneSpec.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteTimeStoneSpec.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteTimeStoneSpec.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteTimeStoneSpec.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteTimeStoneSpec.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteTimeStoneSpec.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteTimeStoneSpec.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteTimeStoneSpec.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteTimeStoneSpec.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteTimeStoneSpec.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteTimeStoneSpec.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteTimeStoneSpec.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteTimeStoneSpec.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteTimeStoneSpec.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/U1QuadraticTowerAndCayleyStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1QuadraticTowerAndCayleyStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/U1QuadraticTowerAndCayleyStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1QuadraticTowerAndCayleyStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/U1QuadraticTowerAndCayleyStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1QuadraticTowerAndCayleyStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/U1QuadraticTowerAndCayleyStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1QuadraticTowerAndCayleyStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/U1QuadraticTowerAndCayleyStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1QuadraticTowerAndCayleyStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/U1PhaseSynthesis.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1PhaseSynthesis.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/discrete_time_stone.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/discrete_time_stone.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/dynamics.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/dynamics.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/FQ-DISCRETE-TIME-STONE-AMBIGUITY.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-discrete-time-stone-ambiguity"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteDynamicsStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteDynamicsStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteDynamicsStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteDynamicsStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteDynamicsStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteDynamicsStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/discrete_time_stone.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/discrete_time_stone.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/dynamics.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/dynamics.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-CONTINUOUS-TIME-EXP-GENERATOR.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-continuous-time-exp-generator"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousDynamicsFork.lean",
+      "destination": "../../../lean4/ContinuousDynamicsFork.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DiscreteDynamicsStone.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DiscreteDynamicsStone.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuousTimeExpGenerator.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuousTimeExpGenerator.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/discrete_time_stone.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/discrete_time_stone.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/FQ-COMMUTATOR-TRACE-OBSTRUCTION.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-commutator-trace-obstruction"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ContinuumLiftBoundary.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ContinuumLiftBoundary.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/WeylCcrResidual.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/WeylCcrResidual.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DYN-ALGEBRAIC-HAMILTON.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#dyn-algebraic-hamilton"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/heisenberg_unique.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/heisenberg_unique.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DYN-CLASSICAL-HAMILTON-NOETHER.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#dyn-classical-hamilton-noether"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/discrete_dynamics.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/discrete_dynamics.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM041-HEISENBERG-PICTURE-FINITE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm041-heisenberg-picture-finite"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/heisenberg_unique.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/heisenberg_unique.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM040-GAUSSINT-LAMBDA-COMMUTATOR-WITNESS.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm040-gaussint-lambda-commutator-witness"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm043-decoherence-functional-import"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DecoherenceFunctionalGram.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DecoherenceFunctionalGram.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/interference.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/interference.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM043-OFFDIAG-GLOBAL-WEIGHT-IDENTITY.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm043-offdiag-global-weight-identity"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/interference.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/interference.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-everett-rational-sector-boundary"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/RationalSector.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/RationalSector.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/RationalSector.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/RationalSector.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/RationalSector.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/RationalSector.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/FQ-GAP-REAL-EMBEDDING-CHOICE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#fq-gap-real-embedding-choice"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/EmbeddingRelativity.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/EmbeddingRelativity.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteQM.lean",
+      "destination": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/embedding_relativity.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/embedding_relativity.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0237.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0237"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/PathSumCayleyEulerStep.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/PathSumCayleyEulerStep.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/sector_conditioning.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/sector_conditioning.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0238.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0238"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/FiniteDynamicsInstrumentsPathSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FiniteDynamicsInstrumentsPathSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/cptp_channel.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/cptp_channel.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM034-035-050-051-095-RESERVED-STUBS.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm034-035-050-051-095-reserved-stubs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/campaigns/dynamics_dichotomy.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/campaigns/dynamics_dichotomy.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/qm/dag_witnesses.rs",
+      "destination": "../../../code/rust/src/tfqm_import/qm/dag_witnesses.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/DS-QM033-064-074-083-QHELD-CONTINUUM.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#ds-qm033-064-074-083-qheld-continuum"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DerivationDagQMClosure.lean",
+      "destination": "../../../lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-ACTION-EQUALS-VARIETY.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-action-equals-variety"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-BARBOUR-SMOLIN-1992-SOURCE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-barbour-smolin-1992-source"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-GRAPH-LEIBNIZ-IFF-TRIVIAL-AUT-LEAN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-graph-leibniz-iff-trivial-aut-lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-GRAPH-NO-CONNECTED-LEIBNIZIAN-2-TO-4-LEAN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-graph-no-connected-leibnizian-2-to-4-lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyGraph.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyGraph.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-graph-leibniz-iff-asymmetric"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/variety_graph/lib.rs",
+      "destination": "../../../code/rust/src/variety_graph/lib.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-GRAPH-CENSUS-N7-RUST.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-graph-census-n7-rust"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/variety_graph/lib.rs",
+      "destination": "../../../code/rust/src/variety_graph/lib.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-BS-CONTINUUM-AND-QUANTUM-CONJECTURES.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-bs-continuum-and-quantum-conjectures"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-SCHRODINGER-RESIDUAL-IDENTITY.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-schrodinger-residual-identity"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-exactness-iff-harmonic-amplitude"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-BRANCH-SUM-OF-EXACT-BRANCHES.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-branch-sum-of-exact-branches"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-LOHMILLER-SLOTINE-2026-SOURCE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-lohmiller-slotine-2026-source"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-LEMMA-3-1-AS-STATED.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-lemma-3-1-as-stated"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionWave.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionWave.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-LEMMA31-GAUSSIAN-COUNTEREXAMPLE-LEAN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-lemma31-gaussian-counterexample-lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionCounterexamples.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionCounterexamples.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionCounterexamples.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionCounterexamples.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionCounterexamples.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionCounterexamples.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-LEMMA31-CONSTANT-START-LEAN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-lemma31-constant-start-lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionCounterexamples.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionCounterexamples.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionCounterexamples.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionCounterexamples.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/ClassicalActionCounterexamples.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/ClassicalActionCounterexamples.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-PAPER-EXAMPLES-HARMONIC-CLASS.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-paper-examples-harmonic-class"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-RESIDUAL-ENGINE-RUST.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-residual-engine-rust"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/classical_action_wave/cases.rs",
+      "destination": "../../../code/rust/src/classical_action_wave/cases.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/classical_action_wave/wave.rs",
+      "destination": "../../../code/rust/src/classical_action_wave/wave.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/classical_action_wave/tests/reference_agreement.rs",
+      "destination": "../../../code/rust/src/classical_action_wave/tests/reference_agreement.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-STEP-BARRIER-MATCHING.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-step-barrier-matching"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-BOX-EXAMPLE-REFLECTION-SIGN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-box-example-reflection-sign"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-QUATERNION-ACTION-CHAIN-RULE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-quaternion-action-chain-rule"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-BELL-SPINOR-DETECTOR.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-bell-spinor-detector"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/CHSHNormAdmission.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CHSHNormAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/CHSHNormAdmission.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CHSHNormAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/CHSHNormAdmission.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CHSHNormAdmission.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-COLLAPSE-AS-DENSITY-UPDATE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-collapse-as-density-update"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-BORN-RULE-RETAINED.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-born-rule-retained"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-SOURCE-EXCHANGE-2026.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-source-exchange-2026"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-KERNEL-RESTRICTED-CLAIM.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-kernel-restricted-claim"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-RELATIVISTIC-EXTENSIONS.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-relativistic-extensions"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-QUANTIZATION-AND-COULOMB.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-quantization-and-coulomb"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-KERNEL-PROPAGATOR-EQUIVALENCE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-kernel-propagator-equivalence"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/CAW-LEAST-ACTION-ADMISSION-LEDGER.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#caw-least-action-admission-ledger"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-SMOLIN-2015-SOURCE.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-smolin-2015-source"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-FISHER-EL-IS-Q-LEAN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-fisher-el-is-q-lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-fisher-variation-is-bohm-potential"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+      "destination": "../../../code/rust/src/tfqm_import/variety_fisher/tests/fisher_q_identities.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-WAVE-EXACT-WITH-Q-LEAN.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-wave-exact-with-q-lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/VarietyFisher.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/VarietyFisher.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-SMOLIN-FINITE-VARIETY-READINGS-RUST.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-smolin-finite-variety-readings-rust"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../code/rust/src/variety_fisher/lib.rs",
+      "destination": "../../../code/rust/src/tfqm_import/variety_fisher/lib.rs"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-SMOLIN-LARGE-N-ADMISSIONS.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-smolin-large-n-admissions"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-SMOLIN-BORN-BY-IDENTIFICATION.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-smolin-born-by-identification"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-SMOLIN-FINITE-N-DEPARTURES.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-smolin-finite-n-departures"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/VAR-LEAST-ACTION-ADMISSION-LEDGER.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#var-least-action-admission-ledger"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0085.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0085"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0112.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0112"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0116.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0116"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0117.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0117"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/CyclicSelfDualityMu4Characters.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CyclicSelfDualityMu4Characters.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0118.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0118"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/CyclicInclusionCharacterSums.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/CyclicInclusionCharacterSums.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0119.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0119"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/DyadicDirectLimitCircle.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DyadicDirectLimitCircle.lean"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0120.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0120"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0121.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0121"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../docs/evidence/nodes/TFQ-0123.md",
+      "destination": "../../../dag/derivations/integration/tfqm/readout_and_dynamics_records.md#tfq-0123"
+    },
+    {
+      "from": "atlas/archive/finite_dynamics_and_action/references.md",
+      "target": "../../../lean4/LossLedgerAssociativity.lean",
+      "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/LossLedgerAssociativity.lean"
+    }
+  ]
+}

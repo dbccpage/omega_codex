@@ -1,0 +1,2 @@
+    Finished `test` profile [unoptimized] target(s) in 0.09s
+     Running tests/lean_audit.rs (code/rust/target/debug/deps/lean_audit-ed7e659e828e1b88)
