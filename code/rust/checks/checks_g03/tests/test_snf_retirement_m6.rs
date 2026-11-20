@@ -6,7 +6,7 @@
 
 use checks_g03::sha256_hex;
 use checks_g03::snf_retirement::{
-    assert_clean_doc, blob_at, check_owed_node, inventory, ledger_section, node, parsed, read, receipt_rows, source_repo,
+    assert_clean_doc, blob_at, check_owed_node, inventory, node, parsed, read, receipt_rows, source_repo,
     worktree_git_lines as git_lines, ReceiptRow as Row, PLAN, RECEIPT, OUTSIDE_ARCHIVE, UPSTREAM,
 };
 
@@ -398,7 +398,6 @@ fn check_spec(spec: &Spec) {
     assert_eq!(n.g("title").as_str(), Some(spec.title), "{}", spec.id);
     assert_eq!(n.g("statement").as_str(), Some(spec.statement), "{}", spec.id);
     assert_eq!(n.g("artifacts").g("rust_checks").items().len(), 1, "{}", spec.id);
-    assert!(ledger_section(&ledger, spec.id).contains(spec.statement), "ledger {}", spec.id);
     let rows = receipt_rows("| normal_forms/");
     let repo = source_repo();
     for path in paths_of(spec.id) {

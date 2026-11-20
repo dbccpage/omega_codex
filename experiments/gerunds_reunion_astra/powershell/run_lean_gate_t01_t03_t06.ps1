@@ -13,7 +13,8 @@ branches, worktrees, and .git/index untouched.
 [CmdletBinding()]
 param(
     [string]$PinnedCommit = '3133ab2abc94473f341c7bdaed04e60379fb6135',
-    [string]$ReceiptPath
+    [string]$ReceiptPath,
+    [switch]$IncludeEncounter
 )
 
 $ErrorActionPreference = 'Stop'
@@ -169,6 +170,20 @@ $targetSpecs = @(
 )
 
 $archiveRes = $null
+if ($IncludeEncounter) {
+    $targetSpecs += @(
+        [ordered]@{ target = 'A'; kind = 'verified'; file = 'encounter_schedule.lean'; expected_theorems = @(
+            'Reunion.EncounterSchedule.opticalBounds','Reunion.EncounterSchedule.bilateralMargins',
+            'Reunion.EncounterSchedule.earlyExposureControl','Reunion.EncounterSchedule.commonFuture',
+            'Reunion.EncounterSchedule.cameraGate'
+        ) },
+        [ordered]@{ target = 'B'; kind = 'verified'; file = 'encounter_payoff.lean'; expected_theorems = @(
+            'EncounterPayoff.win_count_identity','EncounterPayoff.uniform_payoff','EncounterPayoff.local_payoff_bound',
+            'EncounterPayoff.resource_payoff','EncounterPayoff.realized_resource','EncounterPayoff.control_payoff','EncounterPayoff.matched_marginals',
+            'EncounterPayoff.no_signalling','EncounterPayoff.uniform_control','EncounterPayoff.reversed_crew_payoff'
+        ) }
+    )
+}
 $tarRes = $null
 $lakeBuildRes = $null
 $runs = New-Object System.Collections.Generic.List[object]
@@ -201,9 +216,17 @@ try {
 
     foreach ($spec in $targetSpecs) {
         $filePath = Join-Path $GateDir $spec.file
+        $leanArgs = @('env', 'lean')
+        if ($IncludeEncounter -and $spec.file -eq 't06_verified.lean') {
+            # The payoff imports this exact source as a module of the temporary project.
+            $copy = Join-Path $TempGateDir 'lean4/t06_verified.lean'
+            Copy-Item -LiteralPath $filePath -Destination $copy
+            $filePath = $copy
+            $leanArgs += @('-o', (Join-Path $TempGateDir '.lake/build/lib/lean/t06_verified.olean'))
+        }
         $sha = Get-FileSha256 -Path $filePath
         $forbidden = @(Scan-ForbiddenTokens -Path $filePath)
-        $leanRes = Invoke-NativeCapture -FileName 'lake' -Arguments @('env', 'lean', $filePath) -WorkingDirectory $TempGateDir
+        $leanRes = Invoke-NativeCapture -FileName 'lake' -Arguments ($leanArgs + $filePath) -WorkingDirectory $TempGateDir
 
         $combined = ($leanRes.stdout + "`n" + $leanRes.stderr).Trim()
         $axInfo = Parse-PrintAxioms -CombinedText $combined
@@ -244,7 +267,7 @@ $verbatimRuns = @($runs | Where-Object { $_.kind -eq 'verbatim' })
 
 $allVerifiedPassed = (
     ($lakeBuildRes.exit_code -eq 0) -and
-    ($verifiedRuns.Count -eq 3) -and
+    ($verifiedRuns.Count -eq @($targetSpecs | Where-Object { $_.kind -eq 'verified' }).Count) -and
     (($verifiedRuns | Where-Object {
         $_.exit_code -ne 0 -or
         $_.forbidden_source_tokens.Count -gt 0 -or

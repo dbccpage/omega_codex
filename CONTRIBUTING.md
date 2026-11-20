@@ -83,12 +83,14 @@ This builds the scoped Lean target, runs the independent executable comparison,
 checks the source-bound theorem receipt, and rejects semantic definition mutants.
 The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
-Normal checks leave committed receipts unchanged. The S4 capability extension
-changes the verified Rust source closure. The current S3 gate explicitly checks
-`s4/review/f5_main_integration/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
-historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
-the separate PR stack integration regression/circuit receipts after a source review. Do not use it
-to refresh historical receipts or to conceal a failing comparison.
+Normal checks leave committed receipts unchanged. The S3 and S4 gates check
+the source-bound successors under
+[`s4/review/ast_dag_promotion/`](dag/derivations/integration/omega_products_2026-11-13/s4/review/ast_dag_promotion/).
+Earlier S3 and S4 receipts record the source configurations used in those runs.
+`OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` records the results of a fresh Lean replay at the active paths.
+The ATPU S4 gate checks the cross-built UF2 fixture in that directory against
+the current firmware sources and build identity. The firmware handoff below
+retains its own image and source manifest.
 
 ## Approved S4 software and firmware
 

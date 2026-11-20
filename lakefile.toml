@@ -896,7 +896,7 @@ roots = [
 [[lean_lib]]
 name = "CognitiveWarfare"
 srcDir = "lean4"
-roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.TestCiv.WitnessIndependence", "CognitiveWarfare.TestCiv.IdentityAcrossPresentations", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials"]
+roots = ["CognitiveWarfare.Paper000Relational", "CognitiveWarfare.Paper001Contextual", "CognitiveWarfare.Paper002Institutions", "CognitiveWarfare.Paper003Bell", "CognitiveWarfare.Papers004to008", "CognitiveWarfare.Papers009to014", "CognitiveWarfare.CapabilityAdequacy", "CognitiveWarfare.SuppressionCorrection", "CognitiveWarfare.TestCiv.WitnessIndependence", "CognitiveWarfare.TestCiv.IdentityAcrossPresentations", "CognitiveWarfare.ResearchDossiers", "CognitiveWarfare.AtlasSpineLinks", "CognitiveWarfare.CodeArena", "CognitiveWarfare.PerceptionDivergence", "CognitiveWarfare.DeficiencyLp", "CognitiveWarfare.ProbabilisticGluing", "CognitiveWarfare.CochainBoundary", "CognitiveWarfare.GuardedQuery", "CognitiveWarfare.ReportFibers", "CognitiveWarfare.SyntheticTrials"]
 
 # Cognitive warfare M19-M29 source modules, copied from cognitive_warfare@75e7487a and ported
 # from Lean 4.35 to 4.33 (shims only). Core only; axioms within propext and Quot.sound.
@@ -910,10 +910,12 @@ roots = [
   "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
   "CognitiveWarfare.Source.CheckedArchive",
   "CognitiveWarfare.Source.ContextGraphBoundary",
+  "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
   "CognitiveWarfare.Source.Divergence",
   "CognitiveWarfare.Source.FiberMinimax",
   "CognitiveWarfare.Source.FinitePrefixBudget",
   "CognitiveWarfare.Source.FiniteSupportGluing",
+  "CognitiveWarfare.Source.GluingCycleRepairNotes",
   "CognitiveWarfare.Source.InquiryBoundary",
   "CognitiveWarfare.Source.Institution",
   "CognitiveWarfare.Source.InstitutionsCore",
@@ -921,11 +923,17 @@ roots = [
   "CognitiveWarfare.Source.JointReportStopping",
   "CognitiveWarfare.Source.LatencyEndpoints",
   "CognitiveWarfare.Source.MinimumRSI",
+  "CognitiveWarfare.Source.ObserverEditionFixtures",
   "CognitiveWarfare.Source.PairwiseGlobalObstruction",
+  "CognitiveWarfare.Source.ProgrammeProtocols",
   "CognitiveWarfare.Source.ProofKnowledgeObligations",
+  "CognitiveWarfare.Source.QueryInterventionNotes",
+  "CognitiveWarfare.Source.ReplayObserverContext",
   "CognitiveWarfare.Source.ReportFibers",
   "CognitiveWarfare.Source.ReportGroundedRanking",
+  "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
   "CognitiveWarfare.Source.SharedReportRanking",
+  "CognitiveWarfare.Source.UnitCatalogue",
   "CognitiveWarfare.Source.WholeFiberAcceptance"
 ]
 

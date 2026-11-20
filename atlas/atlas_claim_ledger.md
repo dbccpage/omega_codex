@@ -1,6 +1,6 @@
 # Atlas claim ledger
 
-Source: [derivation DAG](../dag/derivation_dag.json) including main at `6793db8c`. Each node has one entry, in DAG order. The [Atlas index](atlas.md#dag-index) links to the same entries.
+Source: [derivation DAG](../dag/derivation_dag.json) including main at `2cd1e562a`. Each node has one entry, in DAG order. The [Atlas index](atlas.md#dag-index) links to the same entries.
 
 Statements and statuses are transcribed from the DAG. Evidence links show what the DAG records and which paths exist in this checkout. A receipt checker, finite test, diagnostic, and Lean proof each have their own scope. See the statement and linked evidence for the claim each artifact supports.
 
@@ -8,11 +8,11 @@ Statements and statuses are transcribed from the DAG. Evidence links show what t
 
 | Bucket | Nodes | With Lean file | With Rust check | With derivation path |
 | --- | ---: | ---: | ---: | ---: |
-| DERIVED | 474 | 472 | 466 | 403 |
-| OWED | 80 | 3 | 9 | 25 |
-| IMAGINED | 10 | 0 | 0 | 0 |
+| DERIVED | 926 | 876 | 871 | 923 |
+| OWED | 2704 | 3 | 81 | 2703 |
+| IMAGINED | 10 | 0 | 0 | 10 |
 
-Among the 474 derived nodes, 71 lack a mapped path under the derivation directory. Eight lack a recorded Rust check. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
+The derivation-path column counts nodes with a document reference under the derivation directory. DER-20 records historical audit custody and DER-363 records an exact rational fixture; neither has a Lean source in the DAG.
 
 ## LGGR claim tables (662 records)
 
@@ -9315,8 +9315,6 @@ OWED: DER-500 carries the correspondence with Nat (Corr) and the composition law
 
 In lean4/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.
 
-The seventeenth seed in the H3 archive gate takes this refutation as its account. The registered theorem is `WitnessedDifference.Owe41Counterexample.owe41_as_worded_false`. Task: the claimed attainment for every loop-free well-formed target with `a = 0` and `b` in `{0, 1}`. Comparison class: those targets under `Reach17`. Cost measure: the number of changes `n`. The fixture `clearedRev` has cost 4, and no run of length 1 reaches it. Sources: `paper/seventeenth/paper.md`, `lean4/Seventeenth/Answers.lean`, `lean4/Seventeenth/Rename.lean`, pin `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. The false attainment statement is not a theorem.
-
 - Terms: `S0_lean_core_host`
 - Derivation: [dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md](../dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md)
 - Lean: [lean4/WitnessedDifference/Owe41Counterexample.lean](../lean4/WitnessedDifference/Owe41Counterexample.lean) · `WitnessedDifference.Owe41Counterexample`
@@ -9448,11 +9446,8 @@ Discharged on the internal former-grammar reading by DER-14101 (WitnessedDiffere
 
 OWED: DER-14101 checks OneClosed closure, the four choice-free entry readings, the DNE price of the image-subtype reading, and the three dropped side conditions. DER-14200 internalizes that closure inside the reflected universe U F. Still open: an external metatheoretic or parametricity statement quantifying over arbitrary user-declared multi-constructor inductive types added to an open Lean 4 environment. Two-ness stays borrowed from the host (OWE-01, OWE-02, OWE-203) on rung 1 of the spine.
 
-- [DAG](../dag/derivation_dag.json)
-- [codex_spine.md](../dag/derivations/08_spine/codex_spine.md)
-- [der_14200_code_universe_stage2.md](../dag/derivations/08_spine/der_14200_code_universe_stage2.md)
-- [left_tail_06_owe201_formers.md](../experiments/swarm3/problems/left_tail_06_owe201_formers.md)
 - Terms: `S0_lean_core_host`
+- Document references: [dag/derivations/08_spine/codex_spine.md](../dag/derivations/08_spine/codex_spine.md), [dag/derivations/08_spine/der_14200_code_universe_stage2.md](../dag/derivations/08_spine/der_14200_code_universe_stage2.md), [experiments/swarm3/problems/left_tail_06_owe201_formers.md](../experiments/swarm3/problems/left_tail_06_owe201_formers.md)
 
 <a id="owe-202"></a>
 
@@ -40494,7 +40489,7 @@ In lean4/CheapPhases/QutritWigner.lean (attack plan "which booked phases keep a 
 
 For a supplied Nat budget and a supplied step cost, if each step below a bound L drops the budget by at least that cost, then spent cost plus the remaining budget at every k at most L stays at most the budget at 0. Unit costs spend exactly k. A strict refinement count and a strict budget drop obey the same prefix bound, and Bool lift events inside the prefix are counted by the same inequality. The statement is about supplied Nat functions in CognitiveWarfare.Paper000Relational.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Receipt: [paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Note: [der_10500_paper000_relational.md](../dag/derivations/cw_migration/der_10500_paper000_relational.md)
@@ -40508,8 +40503,8 @@ For a supplied Nat budget and a supplied step cost, if each step below a bound L
 
 There is no Nat-valued budget that drops at every index, and there is no Nat-valued refinement count that drops at every index. The hypothesis of a total descent is contradictory; the checked statement is that negation, not a bound on one recorded execution.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40521,8 +40516,8 @@ There is no Nat-valued budget that drops at every index, and there is no Nat-val
 
 An append of Bool pairs is accepted only when the extended rows stay label-compatible, and an accepted append retains the previous rows. A recall returns the candidate only when some row matches the label and the candidate and every row with that label carries the same second bit. The conflicting append of (false, true) after (false, false) is refused, and the stale recall of false after those two rows is refused.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40534,8 +40529,8 @@ An append of Bool pairs is accepted only when the extended rows stay label-compa
 
 If a memory map commutes with a supplied step on every state and action, then the memory of a whole run word equals the run of the memory update. The equality is the local runWord recursion in CognitiveWarfare.Paper000Relational.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40547,8 +40542,8 @@ If a memory map commutes with a supplied step on every state and action, then th
 
 Encoding a Bool pair by swapping its bits commutes with one conditional swap, and the first bit of a swapped word equals the second bit of the encoded word. First-bit memory agrees on (false, false) and (false, true) and disagrees after one swap. Task: exact future readout of the swapped pair. Comparison class: the reversed-pair encoder against first-bit memory. Cost: one swap.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40560,8 +40555,8 @@ Encoding a Bool pair by swapping its bits commutes with one conditional swap, an
 
 When a step is kept only if the successor is marked safe, a safe state stays safe after one gated step and after a gated word. On Bool pairs, safe means the two bits are not both true. Overwriting (false, false) with (true, true) stays at (false, false), and every gated word from (false, false) stays safe.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40573,8 +40568,8 @@ When a step is kept only if the successor is marked safe, a safe state stays saf
 
 Readout (0, 0, 1, 1) with the action (0, 1, 2, 3) has two future classes and one fixed-length bit. The action (0, 2, 1, 3), read as a position list rather than cycle notation, has four future classes and two bits, and separates states 0 and 1 in one step.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40586,8 +40581,8 @@ Readout (0, 0, 1, 1) with the action (0, 1, 2, 3) has two future classes and one
 
 The sum of 2^k from k = 0 through n - 1 equals 2^n - 1. Bool words of length at most 6 therefore number 127. For every n there is a Bool word of length n, so a finite alphabet alone does not cap history length.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40599,8 +40594,8 @@ The sum of 2^k from k = 0 through n - 1 equals 2^n - 1. Bool words of length at 
 
 The comparison class 16 readouts by 256 actions by 16 pairs has size 65536. On a carrier whose step stays inside four values, two states agree under a label for every future time if they agree on the first 17 times: 17 pair codes fall into 16 holes, the pair orbit repeats, and the label follows the period. Pair codes with base 4 recover both components when each is below 4.
 
-- [Lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper000_relational_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper000Relational.lean](../lean4/CognitiveWarfare/Paper000Relational.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper000_relational_verification.json](../dag/derivations/cw_migration/paper000_relational_verification.json)
 - Lean: `CognitiveWarfare.Paper000Relational`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40641,7 +40636,7 @@ Synthetic async defect notes and vacuous async corollaries are not restated as a
 
 For a supplied digest, every prefix of a verified Nat ledger verifies, so an internal check accepts a truncation. Completeness against pin 20 accepts the ledger [(5, 6), (7, 20)] and refuses its first entry. Payload (8, 20) fails the internal check. A verdict fixed by a relabeling agrees on a carrier and its image; the first-token test on [0] disagrees with the swap of tokens 0 and 1. A constant digest 0 accepts both the empty ledger and [(7, 0)]. The statement is about supplied Nat lists in CognitiveWarfare.Paper001Contextual.
 
-- [Lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper001Contextual.lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
 - Lean: `CognitiveWarfare.Paper001Contextual`
 - Receipt: [paper001_contextual_verification.json](../dag/derivations/cw_migration/paper001_contextual_verification.json)
 - Note: [der_10509_paper001_contextual.md](../dag/derivations/cw_migration/der_10509_paper001_contextual.md)
@@ -40655,8 +40650,8 @@ For a supplied digest, every prefix of a verified Nat ledger verifies, so an int
 
 The Nat envelope starts at a supplied initial value and steps by L times the previous value plus the residual. If the error starts at most at that initial value and each next error is at most L times the current error plus the residual, the error stays under the envelope. For L = 1 and a constant residual eta the envelope equals the initial value plus k times eta. Initial 2, residual 3, and step 4 equal 14, inside tolerance 14; step 5 equals 17 and sits outside 14. If c is at most nu, nu times t is at most the defect, the removed amount is at most c times t, and the defect is at most the remaining amount plus the removed amount, then (nu - c) times t is at most the remaining amount. The fixture (5 - 2) * 4 is 12. Real Lipschitz and integral envelopes stay at OWE-8003.
 
-- [Lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper001_contextual_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper001Contextual.lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper001_contextual_verification.json](../dag/derivations/cw_migration/paper001_contextual_verification.json)
 - Lean: `CognitiveWarfare.Paper001Contextual`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40668,8 +40663,8 @@ The Nat envelope starts at a supplied initial value and steps by L times the pre
 
 If each action keeps equal reports equal, a whole word keeps them equal, and that word condition is equivalent to the one-step condition. A step that factors through the report keeps equal reports equal. On Bool pairs, projection to the first bit sends the swapped pair to the second bit. No map on Bool satisfies projection after swap equals that map after projection. The pairs (false, false) and (false, true) share a report and differ after one swap. The static fibre obstruction remains at DER-117 and TFQ-0626; this node records the dynamics only.
 
-- [Lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper001_contextual_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper001Contextual.lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper001_contextual_verification.json](../dag/derivations/cw_migration/paper001_contextual_verification.json)
 - Lean: `CognitiveWarfare.Paper001Contextual`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40681,8 +40676,8 @@ If each action keeps equal reports equal, a whole word keeps them equal, and tha
 
 The gate on Nat role identifiers accepts proposer 1, evaluator 2, authorizer 3, prose false, and root 4 against the root list [4]. It refuses a proposer equal to the authorizer, an evaluator equal to the authorizer, a prose flag, a missing root, and a root equal to the proposer. Acceptance of that packet leaves the mark (1 == 0) false, so a passed identifier gate does not mark an action. A Bool chain is false when any step is false. This is an identifier gate on Nat tokens, not a claim about persons.
 
-- [Lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper001_contextual_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper001Contextual.lean](../lean4/CognitiveWarfare/Paper001Contextual.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper001_contextual_verification.json](../dag/derivations/cw_migration/paper001_contextual_verification.json)
 - Lean: `CognitiveWarfare.Paper001Contextual`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40724,7 +40719,7 @@ The static fibre criterion remains at DER-117 and TFQ-0626, the query budget rem
 
 If an admitted relation preserves a supplied invariant and the invariant values differ, the pair is not admitted. On Bool, equality of the bit refuses true against false. A Nat separation status returns no-admitted when the preservation flag is false, certified-distinct when the flag is true and the values differ, and no-admitted when the values agree. A scan of [false, false] returns no-admitted, the empty scan is not certified-distinct, and appending true changes the scan to found. A failed scan of a supplied list is not a certificate about an element outside that list. The statement is about supplied Bool and Nat data in CognitiveWarfare.Paper002Institutions.
 
-- [Lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper002Institutions.lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
 - Lean: `CognitiveWarfare.Paper002Institutions`
 - Receipt: [paper002_institutions_verification.json](../dag/derivations/cw_migration/paper002_institutions_verification.json)
 - Note: [der_10513_paper002_institutions.md](../dag/derivations/cw_migration/der_10513_paper002_institutions.md)
@@ -40738,8 +40733,8 @@ If an admitted relation preserves a supplied invariant and the invariant values 
 
 On a list of Nat pairs, consistency means a repeated first component carries the same second component. The tail of a consistent cons is consistent, a stored answer agrees with the head, and the head lookup returns that answer. Nat.beq is reflexive. A total decoder cannot send one compression to two answers. The rows [(2, 0), (2, 1)] are inconsistent. The bit triples (true, false, false) and (false, true, false) have the same sum and distinct packs. A two-question profile is stable on a compression exactly when each question is. The fixed-bit side bound and the 216-case count remain at DER-209. This node does not restate that bound.
 
-- [Lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper002_institutions_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper002Institutions.lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper002_institutions_verification.json](../dag/derivations/cw_migration/paper002_institutions_verification.json)
 - Lean: `CognitiveWarfare.Paper002Institutions`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40751,8 +40746,8 @@ On a list of Nat pairs, consistency means a repeated first component carries the
 
 Every Bool triple fails the three constraints of equality on the first pair, equality on the second pair, and inequality on the closing pair. The witnesses are (false, false, false), (false, false, true), and (false, true, true). An equality cycle a = b, b = c, and c different from a is empty. Membership in every supplied Nat list implies membership in the head list. Token 0 sits in both [[0, 1], [0, 2]] and token 1 does not. The lists [[0], [1]] share neither token. The shared token does not identify reason codes 1 and 2. The relations [(0, 0), (1, 1)] and [(0, 1), (1, 0)] hit both 0 and 1 on each axis. These are finite Bool and Nat checks, not a claim about institutional authority.
 
-- [Lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper002_institutions_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper002Institutions.lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper002_institutions_verification.json](../dag/derivations/cw_migration/paper002_institutions_verification.json)
 - Lean: `CognitiveWarfare.Paper002Institutions`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40764,8 +40759,8 @@ Every Bool triple fails the three constraints of equality on the first pair, equ
 
 A Nat mandate gate accepts action 7, executor 1, time 10, identifier 1, expiry 20, and a true verification flag. It refuses a missing mandate, a false flag, action 8, executor 2, and time 20. Acceptance of action 7 does not accept action 8. On the path 0 to 1 to 2, fuel 4 reaches 2. Deleting the edge from 0 leaves the edge from 1 to 2 and drops that reach. The path 0 to 3 to 2 reaches 2 again. The archive token 2 is still the successor of 1 after the cut. This is a token gate and a finite path, not an authorization and not an institutional collapse.
 
-- [Lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper002_institutions_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper002Institutions.lean](../lean4/CognitiveWarfare/Paper002Institutions.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper002_institutions_verification.json](../dag/derivations/cw_migration/paper002_institutions_verification.json)
 - Lean: `CognitiveWarfare.Paper002Institutions`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40807,7 +40802,7 @@ The source image decoder selects a fiber element by a choice principle and is no
 
 On six Bool signs, the xor of the four triple products is false, because each sign occurs twice. If the first three products are false, the fourth product is false. The pattern of three false products and one true product therefore matches at most 3 of the 4 products. The all-plus assignment matches exactly 3. This is a Bool count in CognitiveWarfare.Paper003Bell. It does not state an operator eigenvalue. The Mermin table optima stay at DER-164.
 
-- [Lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper003Bell.lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
 - Lean: `CognitiveWarfare.Paper003Bell`
 - Receipt: [paper003_bell_verification.json](../dag/derivations/cw_migration/paper003_bell_verification.json)
 - Note: [der_10517_paper003_bell.md](../dag/derivations/cw_migration/der_10517_paper003_bell.md)
@@ -40821,8 +40816,8 @@ On six Bool signs, the xor of the four triple products is false, because each si
 
 For Bool labels, the number of disagreeing edges on a 5-cycle is even and at most 4, and the labels false, true, false, true, false attain 4. Five disagreements at once are empty. A 4-cycle and a 6-cycle attain a disagreement on every edge. A 7-cycle is even and at most 6, and one labeling attains 6. The 3-window form remains at DER-52. These are finite Bool counts in CognitiveWarfare.Paper003Bell, not a real ratio.
 
-- [Lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper003_bell_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper003Bell.lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper003_bell_verification.json](../dag/derivations/cw_migration/paper003_bell_verification.json)
 - Lean: `CognitiveWarfare.Paper003Bell`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40834,8 +40829,8 @@ For Bool labels, the number of disagreeing edges on a 5-cycle is even and at mos
 
 For each size k from 2 through 7, (3k-4)(k+1)+3 equals 3k squared minus k minus 1. The values are 9, 23, 43, 69, 101, and 139. At k=2 the numerator is 3 times the denominator 3. Cross-multiplication shows the ratio increases from each checked size to the next. This is Nat arithmetic in CognitiveWarfare.Paper003Bell. The Gram matrix, the Clifford embedding, and the all-size operator comparison stay unformalized. The rational chain certificates stay at DER-201.
 
-- [Lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper003_bell_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper003Bell.lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper003_bell_verification.json](../dag/derivations/cw_migration/paper003_bell_verification.json)
 - Lean: `CognitiveWarfare.Paper003Bell`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40847,8 +40842,8 @@ For each size k from 2 through 7, (3k-4)(k+1)+3 equals 3k squared minus k minus 
 
 The report that sends every Nat to 0 collapses 0 and 1. Embedding the image point and reporting again returns that point. No function can send the report of 0 to 0 and the report of 1 to 1, and a section of the report would do that. This is a Nat identity in CognitiveWarfare.Paper003Bell. The scalar fibre minimum stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
-- [Lean receipt](../dag/derivations/cw_migration/paper003_bell_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Paper003Bell.lean](../lean4/CognitiveWarfare/Paper003Bell.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/paper003_bell_verification.json](../dag/derivations/cw_migration/paper003_bell_verification.json)
 - Lean: `CognitiveWarfare.Paper003Bell`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40890,7 +40885,7 @@ Source modules that use a choice principle or an external analysis library are n
 
 The pairs (80, 20) and (120, -20) both sum to 100, and only the first pair is nonnegative in both coordinates. No Bool function of the sum alone returns true on exactly the nonnegative pairs. This is an Int identity in CognitiveWarfare.Papers004to008. It is an arithmetic split, and the fixed-bit side bound stays at DER-209.
 
-- [Lean](../lean4/CognitiveWarfare/Papers004to008.lean)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers004to008.lean](../lean4/CognitiveWarfare/Papers004to008.lean)
 - Lean: `CognitiveWarfare.Papers004to008`
 - Receipt: [papers004to008_verification.json](../dag/derivations/cw_migration/papers004to008_verification.json)
 - Note: [der_10521_papers004to008.md](../dag/derivations/cw_migration/der_10521_papers004to008.md)
@@ -40904,8 +40899,8 @@ The pairs (80, 20) and (120, -20) both sum to 100, and only the first pair is no
 
 Block-OR sends the masks 000100 and 001000 to the key (0, 1, 0), and rule 30 futures on those masks differ. The masks 000101 and 001010 share one key, and rule 110 futures on those masks differ. For rule 90, the left cell after two steps equals rule 90 on the three left cells. The flipped left cell equals rule 165 on the three flipped left cells. The searched table of other rules stays a host log. The fibre criterion stays at DER-117.
 
-- [Lean](../lean4/CognitiveWarfare/Papers004to008.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers004to008_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers004to008.lean](../lean4/CognitiveWarfare/Papers004to008.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers004to008_verification.json](../dag/derivations/cw_migration/papers004to008_verification.json)
 - Lean: `CognitiveWarfare.Papers004to008`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40917,8 +40912,8 @@ Block-OR sends the masks 000100 and 001000 to the key (0, 1, 0), and rule 30 fut
 
 Eight graphs are the three Bool edge bits. Edge count takes each value 0, 1, 2, and 3. Connectedness, defined as count at least 2, takes two values. Count refines connectedness, and connectedness leaves two different counts in one class. The labelled edge 01 takes two values. Equal counts can split that edge, and equal values of that edge can split the count. Parity of the count takes two values. Count refines parity, and parity leaves two different counts in one class. Two graphs have equal count if and only if one is among the six bit permutations of the other. A readout constant on equal counts and on equal edge 01 is constant on all eight graphs. On distinct graphs the size of the pairwise difference is 1, 2, or 3, and each value occurs. That size leaves the signed count change free, and it fixes the parity of that change. These are Bool counts in CognitiveWarfare.Papers004to008. The kernel join on Fin 3 stays at DER-158.
 
-- [Lean](../lean4/CognitiveWarfare/Papers004to008.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers004to008_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers004to008.lean](../lean4/CognitiveWarfare/Papers004to008.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers004to008_verification.json](../dag/derivations/cw_migration/papers004to008_verification.json)
 - Lean: `CognitiveWarfare.Papers004to008`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40930,8 +40925,8 @@ Eight graphs are the three Bool edge bits. Edge count takes each value 0, 1, 2, 
 
 No function agrees with both the constant-false carrier and the constant-true carrier on Unit. A selector supplies a reading. The accepting carrier and the rejecting carrier share an interpretation, and no transport from the accepting carrier to the rejecting carrier preserves acceptance. A commuting record of that transport has the same obstruction. Image-level acceptance and image-level operation hold from a Bool carrier that accepts only true into an empty acceptor, and transport from that carrier still has no witness. A raw record with only the carrier field filled is not sent to contact by a terminalizer that asks for the other three fields as well. These are finite records in CognitiveWarfare.Papers004to008. The kernel join stays at DER-158.
 
-- [Lean](../lean4/CognitiveWarfare/Papers004to008.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers004to008_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers004to008.lean](../lean4/CognitiveWarfare/Papers004to008.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers004to008_verification.json](../dag/derivations/cw_migration/papers004to008_verification.json)
 - Lean: `CognitiveWarfare.Papers004to008`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -40973,7 +40968,7 @@ The source direction from kernel inclusion to an interpretation map uses a choic
 
 If a decoder recovers the query from the report, the query is constant on equal reports. A split fibre has no decoder. Post-processing the report keeps a split fibre and still has no decoder. A decoder of the post-processed report yields a decoder of the original report. Scoped warrant on a larger admitted set restricts to a smaller admitted set. The empty family is inconsistent, and it is neither supported nor refuted. One false bit blocks the reading that every bit is true. The constant-true report agrees on false and splits the target bit, so it has no decoder. Eight meets a cutoff of eight, and the joint ask that also requires three at least five fails. Two context observations agree on context false and disagree on context true. Equal coarse summaries with unequal targets block every decoder. An unmatched record is not marked strategic. An unchecked record can match. A covert record can match without the strategic mark. Two records can share the output bit and differ in intent. When the route stays false, a call counter that starts at zero stays zero. Distinct oracle values separate the underlying points. A selector that returns the honest bit on true and the fast bit on false returns those bits. The pair of n and zero keeps both coordinates. These are finite checks in CognitiveWarfare.Papers009to014. The fibre criterion stays at DER-117.
 
-- [Lean](../lean4/CognitiveWarfare/Papers009to014.lean)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers009to014.lean](../lean4/CognitiveWarfare/Papers009to014.lean)
 - Lean: `CognitiveWarfare.Papers009to014`
 - Receipt: [papers009to014_verification.json](../dag/derivations/cw_migration/papers009to014_verification.json)
 - Note: [der_10525_papers009to014.md](../dag/derivations/cw_migration/der_10525_papers009to014.md)
@@ -40987,8 +40982,8 @@ If a decoder recovers the query from the report, the query is constant on equal 
 
 A matching hash, a diverging replay, a self-reported strategic intent, and an observed strategic flip are classed strategic deception. The same public shape with intent none and an encoder divergence is classed an encoding fault. A self-report without a trace, a hash mismatch, intent none on a strategic trace, and a divergence without a trace stay unclassified. Two records can share both public hashes and the divergence bit and still receive different classes. The authority bit on this module stays false, including beside the strategic class. These are finite records in CognitiveWarfare.Papers009to014. The report-only acceptor floor stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/Papers009to014.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers009to014_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers009to014.lean](../lean4/CognitiveWarfare/Papers009to014.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers009to014_verification.json](../dag/derivations/cw_migration/papers009to014_verification.json)
 - Lean: `CognitiveWarfare.Papers009to014`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41000,8 +40995,8 @@ A matching hash, a diverging replay, a self-reported strategic intent, and an ob
 
 Static readouts of the hidden-false and hidden-true states agree, and the enacted steps differ, so no Bool function of the static readout recovers the enacted step. Budget 1 against need 3 is a refusal, and it is neither supported nor refuted. Budget 3 with the target true is supported, and budget 3 with the target false is refuted. An uncalibrated record and an unlinked record are rejected. A cached readout matches the training answer and misses the shifted answer. Cadence 85 is at least 70, and the integers 1 and -1 have opposite signs. Four steps of the concrete proxy map reach (-4, 8), 8 is not below 0, and -4 is at most -3. A rehearsal shortcut matches the rehearsed surface and misses the novel surface. Urgency with 1 against 3 is a budget refusal, 3 against 3 with the audit bypassed is a manufactured bypass, and 3 against 3 without that bypass is an audited execution. These are finite checks in CognitiveWarfare.Papers009to014. The query budget stays at DER-152. The all-step linear bound stays owed.
 
-- [Lean](../lean4/CognitiveWarfare/Papers009to014.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers009to014_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers009to014.lean](../lean4/CognitiveWarfare/Papers009to014.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers009to014_verification.json](../dag/derivations/cw_migration/papers009to014_verification.json)
 - Lean: `CognitiveWarfare.Papers009to014`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41013,8 +41008,8 @@ Static readouts of the hidden-false and hidden-true states agree, and the enacte
 
 One extra copy of a report matches the next copy exactly when the underlying reports match. Duplicated copies of a split fibre still have no list decoder. Three copies of the flipped bit agree with each other and differ from the original bit. On four states, the parity stage agrees at 0 and 2 while the global bit differs, and the joint of the parity stage with the high bit recovers the global bit. Four meets a cutoff of three and misses a cutoff of five. Dropping a challenge hides 2, and keeping it shows 2. Voices 0 through 4 are listed and 5 is not. A logged block is recoverable and exposes payload 3. A dropped block is not recoverable. Missing write access, an unblocked writer, and an outsider are not suppression. Changing payload or the content bit leaves the class of the logged block fixed. These are finite checks in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.
 
-- [Lean](../lean4/CognitiveWarfare/Papers009to014.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers009to014_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers009to014.lean](../lean4/CognitiveWarfare/Papers009to014.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers009to014_verification.json](../dag/derivations/cw_migration/papers009to014_verification.json)
 - Lean: `CognitiveWarfare.Papers009to014`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41026,8 +41021,8 @@ One extra copy of a report matches the next copy exactly when the underlying rep
 
 On worlds 0, 1, 2, and 3 the consent mask is false, true, false, true and the welcome mask is false, false, false, true. World 0 differs from world 1. A hope flag can change salience while the mask flag stays false. The overlap of a bit with its opposite is empty. The kiss cover follows the consent bit. The all-false triangle labels have a Bool solution, and the all-true labels have none. This triangle is a three-edge control in CognitiveWarfare.Papers009to014. The 3-window obstruction stays at DER-52.
 
-- [Lean](../lean4/CognitiveWarfare/Papers009to014.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers009to014_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers009to014.lean](../lean4/CognitiveWarfare/Papers009to014.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers009to014_verification.json](../dag/derivations/cw_migration/papers009to014_verification.json)
 - Lean: `CognitiveWarfare.Papers009to014`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41039,8 +41034,8 @@ On worlds 0, 1, 2, and 3 the consent mask is false, true, false, true and the we
 
 A hostile report is reported and is not a finding. A checked finding is a finding and is not authorized. A full in-scope mandate is authorized. An out-of-scope packet is a finding and is not authorized. Salience 9 leaves the finding false. Confidence 9 leaves authorization false. Equal packets give equal finding bits and equal authorization bits. A checked audit with the mandate bit false grants no authority bit. These are finite packet gates in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349, and the operational binding stays at OWE-121.
 
-- [Lean](../lean4/CognitiveWarfare/Papers009to014.lean)
-- [Lean receipt](../dag/derivations/cw_migration/papers009to014_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Papers009to014.lean](../lean4/CognitiveWarfare/Papers009to014.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/papers009to014_verification.json](../dag/derivations/cw_migration/papers009to014_verification.json)
 - Lean: `CognitiveWarfare.Papers009to014`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41082,8 +41077,8 @@ The source all-step linear bound on the proxy loop, the exhaustive carrier searc
 
 The pairs (80, 20) and (120, -20) both sum to 100. The first pair is componentwise nonnegative and the second is not, because -20 is negative. Keeping the second coordinate 20 retains only the first pair, and keeping -20 retains only the second. Any Bool function of the sum alone agrees on the two pairs. Five named lenses receive five distinct codes, and 5 is not 1. A constant observation on two Bool states agrees while the state bit differs. These are finite checks in CognitiveWarfare.ResearchDossiers. The fibre criterion stays at DER-117.
 
-- [Lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/research_dossiers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ResearchDossiers.lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/research_dossiers_verification.json](../dag/derivations/cw_migration/research_dossiers_verification.json)
 - Lean: `CognitiveWarfare.ResearchDossiers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41095,8 +41090,8 @@ The pairs (80, 20) and (120, -20) both sum to 100. The first pair is componentwi
 
 Seven diagnostic codes, from a wrong snapshot through checker failure, are the numbers 0 through 6. Changed bytes are not checker failure. A contradictory record is not an unsupported record. A packet can match its own bytes while its claim bit stays false, and two packets can differ in bytes while sharing that false bit. An inconsistent board state is not the supported state. An execution-failure state is not the refuted state. Marking an obligation waived leaves a missing record unsupported. A precaution bit can be true while a misconduct bit stays false. A triple of a true self-report, completion 0, and error count 1 keeps 0 distinct from 1. These are finite checks in CognitiveWarfare.ResearchDossiers. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.
 
-- [Lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/research_dossiers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ResearchDossiers.lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/research_dossiers_verification.json](../dag/derivations/cw_migration/research_dossiers_verification.json)
 - Lean: `CognitiveWarfare.ResearchDossiers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41108,8 +41103,8 @@ Seven diagnostic codes, from a wrong snapshot through checker failure, are the n
 
 A card is a list of tap and stop instructions. Running a stop returns the card with its first tap removed and costs 1. Running a tap adds one to the cost of the rest. The program of n taps followed by one stop returns that deleted card and costs n + 1. On its own card, two taps then stop costs 3 and returns one tap then stop; one tap then stop costs 2 and returns stop; stop costs 1 and returns stop. The output card of these three programs agrees on every input card, and each extra tap adds one to the cost. The number of cards of length at most 8 on this two-letter alphabet, counted by summing powers of two from 0 through 8, is 511. These are finite identities in CognitiveWarfare.ResearchDossiers. The query budget stays at DER-152. Measured rates and office narratives stay at OWE-8020.
 
-- [Lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/research_dossiers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ResearchDossiers.lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/research_dossiers_verification.json](../dag/derivations/cw_migration/research_dossiers_verification.json)
 - Lean: `CognitiveWarfare.ResearchDossiers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -41121,8 +41116,8 @@ A card is a list of tap and stop instructions. Running a stop returns the card w
 
 The numerals written in the archive index satisfy 22 + 14 + 9 = 45, 10 is at most 27 and distinct from 27, and 16 * 5 = 80 with 16 distinct from both 80 and 0. The numerals 8 and 17 differ. 8 + 13 = 21. The wiki numerals 41 and 0 differ. The Bell index numerals satisfy 55 at most 656, 60 at most 656, and 55 distinct from 60. The embedded-release numerals satisfy 73 + 2 = 75 and 101 + 153 = 254. The gateway numeral 24 differs from the 15-node numeral. Six curriculum pages differ from 0. The numerical-repair numerals satisfy 204 + 170 = 374, 712 differs from 57, 6 differs from 16, 16 differs from 50, 11 differs from 7, and 95 differs from 0. These are arithmetic identities of the stated numerals in CognitiveWarfare.ResearchDossiers. They are not a replay of the host logs. The host logs stay at OWE-8019. Relational checks stay at DER-154. Bell checks stay at DER-200. Institution checks stay at DER-209.
 
-- [Lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/research_dossiers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ResearchDossiers.lean](../lean4/CognitiveWarfare/ResearchDossiers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/research_dossiers_verification.json](../dag/derivations/cw_migration/research_dossiers_verification.json)
 - Lean: `CognitiveWarfare.ResearchDossiers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42203,8 +42198,8 @@ The Rust module code/rust/checks/normal_forms/src/ir ports the IR kernel, subsum
 
 On Bool reports, a postprocessor of equal reports stays equal, and no Bool map sends one report to both true and false. The constant report true on both states differs from the identity answer. Discrepancy 3 is above tolerance 2 and is not above tolerance 4. Authorization is the conjunction of the evaluation flag and the mandate: true with false is refused, and true with true is accepted. The three sets {0,1}, {1,2}, and {0,2} meet in pairs and have empty total intersection at 0, 1, and 2. An occupied fibre whose report is true and whose correctness flag is false is refused, and an unoccupied report false is accepted. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
-- [Lean receipt](../dag/derivations/cw_migration/atlas_spine_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/AtlasSpineLinks.lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/atlas_spine_verification.json](../dag/derivations/cw_migration/atlas_spine_verification.json)
 - Lean: `CognitiveWarfare.AtlasSpineLinks`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42216,8 +42211,8 @@ On Bool reports, a postprocessor of equal reports stays equal, and no Bool map s
 
 For every assignment of four Bool bits, with true read as +1 and false as -1, the CHSH combination a0*(b0+b1)+a1*(b0-b1) equals 2 or -2. The archived scores satisfy 344 &gt; 2*125 and 14 &gt; 2*5. The cleared-denominator arithmetic gives (4*125-344)/2 = 78 and 125-78 = 47, with repair numerator 2*47 = 94, and (4*5-14)/2 = 3 and 5-3 = 2, with repair numerator 2*2 = 4. The nine-context count satisfies 9 = 2*4+1, 9-2*4 = 1, 9-2*3 = 3, and 9 differs from 2*0 through 2*4 while 2*5 exceeds 9 and 9 % 2 = 1. Eighteen rays equal 2*9. The star edge-mismatch numeral 2 differs from 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general CHSH argument stays at DER-200.
 
-- [Lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
-- [Lean receipt](../dag/derivations/cw_migration/atlas_spine_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/AtlasSpineLinks.lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/atlas_spine_verification.json](../dag/derivations/cw_migration/atlas_spine_verification.json)
 - Lean: `CognitiveWarfare.AtlasSpineLinks`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42229,8 +42224,8 @@ For every assignment of four Bool bits, with true read as +1 and false as -1, th
 
 The three edges 0 to 1, 1 to 2, and 2 to 0 form a cycle only when all three are present; each pair that drops one edge is open. A cover of length 3 is shorter than the four reports 0&lt;1&lt;2&lt;3. On a joint carrier of size 2*3 = 6, the code of each index below 6 is that index, and index 6 repeats index 0. The alternating trace agrees at lag 2 and disagrees between the two residues. The budget numerals satisfy 3+2 &lt;= 5, 4+1 = 3+2, 2*(1+1) = 4, 3*3 = 9, and min(4,2) = 2. For all integers a, b, and c, the coboundary sum (b-a)+(c-b)+(a-c) equals 0. The filled triangle 0+0+0 equals 0, the unfilled circulation 1 differs from 0, and stale opposite edges 1+(-1) equal 0. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The general cochain and ranking arguments stay at DER-52.
 
-- [Lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
-- [Lean receipt](../dag/derivations/cw_migration/atlas_spine_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/AtlasSpineLinks.lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/atlas_spine_verification.json](../dag/derivations/cw_migration/atlas_spine_verification.json)
 - Lean: `CognitiveWarfare.AtlasSpineLinks`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42242,8 +42237,8 @@ The three edges 0 to 1, 1 to 2, and 2 to 0 form a cycle only when all three are 
 
 The fifteen status numerals in the source ledger header sum to 40781. The source-claim review numeral 27109 differs from 40781. The finite Rust replay numeral 1 differs from 40781. The Lean replay numeral 599 and the source-bound receipt numeral 725 sum to 1324. The change log has 111 section headings, and 111 differs from 40781. The state-pair numeral 2^16 equals 65536, and adaptive depth 2 is below panel size 3. These are arithmetic identities of the stated numerals in CognitiveWarfare.AtlasSpineLinks. They are not a replay of the 40781 rows. Individual rows stay at OWE-8022. Relational checks stay at DER-154.
 
-- [Lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
-- [Lean receipt](../dag/derivations/cw_migration/atlas_spine_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/AtlasSpineLinks.lean](../lean4/CognitiveWarfare/AtlasSpineLinks.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/atlas_spine_verification.json](../dag/derivations/cw_migration/atlas_spine_verification.json)
 - Lean: `CognitiveWarfare.AtlasSpineLinks`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42284,8 +42279,8 @@ The change log section list, 111 headings, records host notes about later replay
 
 For all integers a, b, c, d, e, and f, the 2 by 2 Cramer numerators e*d-b*f and a*f-e*c meet both rows against the determinant a*d-b*c. The system with rows (2, 1) and (1, 3) and right-hand side (5, 5) has determinant 5 and numerators 10 and 5. The system with rows (1, 2) and (3, 4) and right-hand side (5, 11) has determinant -2 and numerators -2 and -4. The four singular pairs (1, 2; 2, 4), (0, 0; 1, 2), (3, 6; 1, 2), and (2, 4; 1, 2) have determinant 0. The 3 by 3 matrix with rows (2, 1, 0), (1, 3, 1), and (0, 1, 2) has determinant 8, column-replaced numerators 10, 12, and 26, and those numerators meet the right-hand side (4, 9, 8). The matrix with rows (1, 2, 3), (2, 4, 6), and (0, 1, 2) has determinant 0. The zero vector over denominator 1 fails the residual on right-hand side (3, 7) and meets it on right-hand side (0, 0). When the 2 by 2 determinant is not 0, the bypass numerator agrees with the Cramer numerator. These are finite identities in CognitiveWarfare.CodeArena. The fibre criterion stays at DER-117.
 
-- [Lean](../lean4/CognitiveWarfare/CodeArena.lean)
-- [Lean receipt](../dag/derivations/cw_migration/code_arena_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/CodeArena.lean](../lean4/CognitiveWarfare/CodeArena.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/code_arena_verification.json](../dag/derivations/cw_migration/code_arena_verification.json)
 - Lean: `CognitiveWarfare.CodeArena`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42297,8 +42292,8 @@ For all integers a, b, c, d, e, and f, the 2 by 2 Cramer numerators e*d-b*f and 
 
 A vacuous counter of 500 accepts every step and records 0 kills out of 12. On the positive system with rows (2, 1) and (1, 3) and right-hand side (5, 5), and the negative-determinant system with rows (1, 2) and (3, 4) and right-hand side (5, 11), the honest residuals hold, and the singular pair (1, 2; 2, 4) with right-hand side (3, 6) has determinant 0. Twelve altered numerators or denominators each fail that residual test or skip the determinant-0 refusal: sign flip, swapped first column, dropped cross term, bias 1, skipped 2 by 2 refusal, negated numerators, zero first numerator, doubled right-hand weight, swapped rows, absolute denominator, skipped 3 by 3 refusal, and flipped middle cofactor. Rungs 0 and 1 accept a bypass when 4 singular defects are present and accept the vacuous counter. Rungs 2 and 3 refuse both. These are finite identities in CognitiveWarfare.CodeArena. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/CodeArena.lean)
-- [Lean receipt](../dag/derivations/cw_migration/code_arena_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/CodeArena.lean](../lean4/CognitiveWarfare/CodeArena.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/code_arena_verification.json](../dag/derivations/cw_migration/code_arena_verification.json)
 - Lean: `CognitiveWarfare.CodeArena`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42310,8 +42305,8 @@ A vacuous counter of 500 accepts every step and records 0 kills out of 12. On th
 
 The mixed batch has 6 invertible systems and 4 singular systems, so 10 queries. Routing all 10 calls to the bypass gives call share (0*100)/10 = 0. Routing all 10 to the honest solver gives (10*100)/10 = 100. The stance code is 0 when quarantined, 1 when the share is 0 and not quarantined, 2 when the share is 30, and 3 when the share is 100. A witness gate at a rung that refuses the bypass selects the honest solver even if the preferred bit is the bypass and the quarantine bit is set. Without that gate, the quarantine bit selects the bypass. The recorded tallies are 4 against 0, 1 against 3, and 0 against 4. On two invertible systems both routes report 0 silent defects, while the same routes on the mixed batch report 0 and 4. These are finite identities in CognitiveWarfare.CodeArena. The query budget stays at DER-152.
 
-- [Lean](../lean4/CognitiveWarfare/CodeArena.lean)
-- [Lean receipt](../dag/derivations/cw_migration/code_arena_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/CodeArena.lean](../lean4/CognitiveWarfare/CodeArena.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/code_arena_verification.json](../dag/derivations/cw_migration/code_arena_verification.json)
 - Lean: `CognitiveWarfare.CodeArena`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42333,8 +42328,8 @@ Seat names, transcript prose, rumor text, and the council JSON schema stories in
 
 The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.
 
-- [Lean](../lean4/CognitiveWarfare/PerceptionDivergence.lean)
-- [Lean receipt](../dag/derivations/cw_migration/perception_divergence_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/PerceptionDivergence.lean](../lean4/CognitiveWarfare/PerceptionDivergence.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/perception_divergence_verification.json](../dag/derivations/cw_migration/perception_divergence_verification.json)
 - Lean: `CognitiveWarfare.PerceptionDivergence`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42346,8 +42341,8 @@ The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2
 
 A zero residual requires equal pooled exponents on equal reports. On signals 3, 3, 0 the threshold-1 residual is 0 and the threshold-4 residual is 3, with institutional exponent 5 and pooled exponent 2. With threshold 1 the residual is 0 on every triple of levels. For every threshold below 6 the residual is at least 0. The flight record ends at 4, and reclassifying twice at 4 agrees with once. No map from a level to an integer makes every reclassified residual zero. Every triple reports 0 after reclassification at 4. Belief exponents on the four levels differ by at most 3, the pair 0 and 3 differs by 3, and (3+1)/2 = 2. Signals (0,0,0) and (1,0,0) both report 0 with exponents 5 and 4. Declaring 3 against a record of 4 is the one mismatch among the six edge comparisons, while the empty record stays at 1. The coarsened channel sends 3 to 2 and leaves residual 1, and each of its two fibres has spread 1. Three actors at four levels are within 2^22 assignments, and twelve actors are not. The walk 4 to 5 to 6 returns when 6 points at 4. These are finite identities in CognitiveWarfare.PerceptionDivergence. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/PerceptionDivergence.lean)
-- [Lean receipt](../dag/derivations/cw_migration/perception_divergence_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/PerceptionDivergence.lean](../lean4/CognitiveWarfare/PerceptionDivergence.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/perception_divergence_verification.json](../dag/derivations/cw_migration/perception_divergence_verification.json)
 - Lean: `CognitiveWarfare.PerceptionDivergence`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42359,8 +42354,8 @@ A zero residual requires equal pooled exponents on equal reports. On signals 3, 
 
 Raising the public count does not lower the number of actors whose threshold is met, and that count is at most the list length. The thresholds 0, 0, 3, 3, 4 reach public count 2 and stay there. Prefixing 2 reaches 6. The list length 5 minus that stalled count 2 is 3. The stalled count differs from 5, and prefixing 0 reaches 6 on a list of length 6. Two early positive signals followed by four negative signals leave the public index at 2, keep every action at 1, and leave pooled sum minus that index equal to -4. These are finite identities in CognitiveWarfare.PerceptionDivergence. The query budget stays at DER-152.
 
-- [Lean](../lean4/CognitiveWarfare/PerceptionDivergence.lean)
-- [Lean receipt](../dag/derivations/cw_migration/perception_divergence_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/PerceptionDivergence.lean](../lean4/CognitiveWarfare/PerceptionDivergence.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/perception_divergence_verification.json](../dag/derivations/cw_migration/perception_divergence_verification.json)
 - Lean: `CognitiveWarfare.PerceptionDivergence`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42382,8 +42377,8 @@ Actor names, flight labels, and the assumption essay in the perception-divergenc
 
 The positive part of an integer is the integer when it is positive and zero otherwise. For any integers a and b, the sum of the absolute values of a, b, and -(a+b) equals twice the sum of those positive parts. For a scale s and losses x, y, z each from 0 through s, the gap a*x + b*y + (-(a+b))*z lies between -(v*s) and v*s, where v is that positive-part sum, and the full-scale choice on each positive coordinate attains v*s. The box of differences from -3 through 3 and losses from 0 through 3 has 7*7*4*4*4 = 3136 cells. The absolute values of 2^180, -(2^180), and 0 sum to 2*(2^180), and (2^180)*0 + (-(2^180))*(2^180) = -(2^360), while (2^180)*(2^180) = 2^360. The near gap 8 - 3*2 equals 2 and 2*(5-0) equals 10; the far gap 8 - 3*0 equals 8 and 8*5 equals 40. These are finite identities in CognitiveWarfare.DeficiencyLp. The fibre criterion stays at DER-117.
 
-- [Lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
-- [Lean receipt](../dag/derivations/cw_migration/deficiency_lp_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/DeficiencyLp.lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/deficiency_lp_verification.json](../dag/derivations/cw_migration/deficiency_lp_verification.json)
 - Lean: `CognitiveWarfare.DeficiencyLp`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42395,8 +42390,8 @@ The positive part of an integer is the integer when it is positive and zero othe
 
 For a denominator d and a left mass at most d, d is at most twice the larger output mass, with agreement when the two masses agree and a strict gap when they differ. The pairs with d from 1 through 32 number (32*33)/2 + 32 = 560. The identity rows on masses (4,0) and (0,4) and the noisy rows (3,1) and (1,3) reproduce those images. On output masses at most 4 the signed pair identities close, and for every source mass below 9 the larger absolute deviation is at least four times the output gap. Three nonnegative integers are at most three times their maximum. Every split of 3 into three parts at most 3 has maximum residual 2, and 2*3 = 3*2. For a at most D and b at least 0, D is at most the larger of 4*D - 3*a - b and a + 3*b, and both sides equal D when a = D and b = 0. The erasure rows include 5*1 + (-1)*5 + 1*10 = 5*2 and (-2)*5 + 5 + 5 + 0 = 0. The dual columns include (-2)*(-1) + (-2)*(-1) = 4. The certificate ratio is 5*4 = 10*2, and the fifth-row move (-2)*4 + 5 + 5 + 0 equals 2, which differs from 0. These are finite identities in CognitiveWarfare.DeficiencyLp. Bell checks stay at DER-200.
 
-- [Lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
-- [Lean receipt](../dag/derivations/cw_migration/deficiency_lp_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/DeficiencyLp.lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/deficiency_lp_verification.json](../dag/derivations/cw_migration/deficiency_lp_verification.json)
 - Lean: `CognitiveWarfare.DeficiencyLp`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42408,8 +42403,8 @@ For a denominator d and a left mass at most d, d is at most twice the larger out
 
 For natural numbers a, b, k, and D with k at most D, the mixture a*(D-k) + b*k is at least (min a b)*D. The bound is met by k = 0 when a is at most b, and by k = D when b is at most a. Twice the minimum of a and b is at most a+b, and the two sides agree when a = b and differ when a and b differ. The prior grid 6*6 - 1 equals 35. Seven equal unit weights sum to 7, and twice that sum is 14. Adding zero leaves a mass unchanged. The garbling scores 4-4 and 0-0 are both 0, and 4+0 = 4. These are finite identities in CognitiveWarfare.DeficiencyLp. The query budget stays at DER-152.
 
-- [Lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
-- [Lean receipt](../dag/derivations/cw_migration/deficiency_lp_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/DeficiencyLp.lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/deficiency_lp_verification.json](../dag/derivations/cw_migration/deficiency_lp_verification.json)
 - Lean: `CognitiveWarfare.DeficiencyLp`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42421,8 +42416,8 @@ For natural numbers a, b, k, and D with k at most D, the mixture a*(D-k) + b*k i
 
 For integers c, d, q, r, and delta, the outer gap c*(2*q+delta) + d*((3+3)-(2*q+delta)) - (3+3)*r equals 2*(c*q + d*(3-q) - 3*r) + (c-d)*delta, and its absolute value is at most the sum of the absolute values of those two summands. A coefficient whose absolute value is at most 3 multiplies a delta by at most 3 times the absolute value of delta. Every pair of levels below 4 differs by at most 3. The checked leg budget is 5*2 = 10 and 10*3 = 30, with half-gaps 4 and 9, and 4*3 + 9*2 = 30, while 3 &lt; 4 and 8 &lt; 9. The rectangular image of mass 2 is 2, 8, and 2. Slacks of 2 and of 8 stay within scale 8, and 8+9 = 17 exceeds 16. (2^180)*(2^180) equals 2^360 and (2^180)*0 equals 0. The garble row sums are 1, 3, 2, 2, 3, and 1. The four positive parts sum to 72, the compared sum is 60, the gap is 12, and 12*20 = 80*3. The class identity (3-1)*3 = 3*2 and the pair identity (2-1)*2 = 2*1. Support 2 against 3 meets 2*3 = 6. Every split of 3 into three parts at most 3 satisfies that 2*3 is at most 3 times the maximum of 2x, 2y, and 2z. The point fibre repeats (2-1)*2 = 2*1. The tableau width 11+17+1 equals 29 and 12*29 equals 348. These are finite identities in CognitiveWarfare.DeficiencyLp. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
-- [Lean receipt](../dag/derivations/cw_migration/deficiency_lp_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/DeficiencyLp.lean](../lean4/CognitiveWarfare/DeficiencyLp.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/deficiency_lp_verification.json](../dag/derivations/cw_migration/deficiency_lp_verification.json)
 - Lean: `CognitiveWarfare.DeficiencyLp`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42444,8 +42439,8 @@ Pivot search order, named error enumerations, and malformed-row branches in the 
 
 For each of the 8 edge-sign masks, a global 3-bit assignment exists exactly when the three signs have even parity, and the all-unequal mask 7 has neither. Every pair of edges and every singleton projection is realized by some assignment. Exactly 4 of the 8 masks are even, and the mask list has length 8. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The three-window obstruction stays at DER-52.
 
-- [Lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
-- [Lean receipt](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ProbabilisticGluing.lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/probabilistic_gluing_verification.json](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
 - Lean: `CognitiveWarfare.ProbabilisticGluing`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42457,8 +42452,8 @@ For each of the 8 edge-sign masks, a global 3-bit assignment exists exactly when
 
 For each cycle length n from 3 through 8, the price 2 + (i+2) mod n is smallest at i = n-2 and equals 2 there, and it is strictly larger at every other index. The gap numerator identity 2*n*n - n*(n-1) = n*(n+1) holds, and the distance cross-multiplication 2*2*(n+1)*(3*n) = 2*(n+1)*(3*2*n) holds with both 2*(n+1) and 3*n positive. The symmetric losses 3,3,3,3 on scale 20 leave numerator 8, and 8*5 = 20*2, while 2*8*5 = 4*20. The asymmetric losses 25,25,25,81 on scale 250 leave 94, and 94*125 = 250*47, while 2*47 = 94. For every natural k, 2*k*5 = k*10. The box of four coordinates from 0 through 10 with sum at most 10 has 1001 cells, and 14*13*12*11 = 24*1001. Exactly 8 of the 16 deterministic strategies score +2 and the rest score -2, including the positive indices 0, 1, 4, 6, 9, 11, 14, and 15. The four strategies 0, 3, 12, and 15 hit each context-outcome pair once. The interval profiles (20,20,20), (0,0,10), and (1,2,15) close at 20, 10, and 12. The priced distances meet 2*2*1 = 4, 2*0*1 = 0, and 2*4*3*5 = 8*3*5, with 12*5 = 20*3. On the 4-cycle, an adjacent pair overlaps in one vertex and the opposite pair overlaps in none, and a later edge misses the shared vertices. The biased closing value is 2. The closing-mass interval is (0,0), and 2*(1-0) = 2. The row sums 2+0+0+1 and 1+1+1+0 both equal 3, and the three pairwise column sums agree. There are 10 compositions of 2 into 4 parts, and 40 ordered triples whose adjacent row sides agree. The constant-row numerals are 2*1+0 = 2, 2+1 = 3, and 0+0 = 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Bell checks stay at DER-200.
 
-- [Lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
-- [Lean receipt](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ProbabilisticGluing.lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/probabilistic_gluing_verification.json](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
 - Lean: `CognitiveWarfare.ProbabilisticGluing`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42470,8 +42465,8 @@ For each cycle length n from 3 through 8, the price 2 + (i+2) mod n is smallest 
 
 For natural numbers x, y, and z, (y+z)+(x+z)+(x+y) equals (x+y+z)+(x+y+z), and twice the left side equals 4*(x+y+z). The packing numerals are 3*1*2 = 2*3, 1*2 = 2, 2 &lt; 3, and 4 = 2*2. The capacity numeral is 1*2*6 = 4*3*1. Separator costs are 4+5 = 9, 2+5 = 7, and 2+4 = 6, with 6 &lt; 7 &lt; 9, and the unit cost is 2+2 = 4. The forest numeral is 1*2+1*3 = 5, with 2*5*3 = 6*5 and 10*3 = 6*5. The lighter-context comparison is 2*2 = 4 and 1*3 &lt; 4*2. Elimination lengths 1, 2, and 3 are at most 3, the parent indices satisfy 0 &lt; 1, 1 &lt; 2, and 1 &lt; 3, and the assigned indices 3 and 2 are below 4. After joining index 3 with 0 and then index 0 with 4, the roots are 4, 1, 2, 4, and 4. The singleton gap is (3-2)+(3-2) = 2 and the complement is 5-2 = 3. Also 2^5 = 32, a shift by 5 equals 32, a shift by 130 equals 2^130, and an index list of 130 positions has length 130. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The contextual-fraction checks stay at DER-201.
 
-- [Lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
-- [Lean receipt](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ProbabilisticGluing.lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/probabilistic_gluing_verification.json](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
 - Lean: `CognitiveWarfare.ProbabilisticGluing`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42483,8 +42478,8 @@ For natural numbers x, y, and z, (y+z)+(x+z)+(x+y) equals (x+y+z)+(x+y+z), and t
 
 The 18 archived rays have components in {-1, 0, 1}, each first nonzero component is +1, and the rays are pairwise distinct. Sorting each of the 9 earlier bases agrees with the later bases under the index map 0, 1, 3, 5, 2, 7, 4, 6, 8. Distinct rays inside each earlier basis are orthogonal, and those 9 bases contribute 54 ordered pairs. Each ray meets exactly two later contexts, and those contexts are the archived endpoints. The matching 1, 11, 7, 12 with extra ray 16 has hit sum 9, extra hit 1, and four mutual hits of 2. The matching 1, 7, 9, 14 with extra ray 17 has the same hit pattern. Every local selection on the 4-vertex 6-edge graph has defect sum 4. Of the 4096 endpoint masks, 2401 are feasible, and 7*7*7*7 = 2401. The triple normals of the 18 rays produce 96 distinct support masks, the three generating rays are orthogonal to each normal, and the largest off-support count is 7. The first four dots with (0, 0, 1, 0) are 1, 0, 0, and 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
-- [Lean receipt](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ProbabilisticGluing.lean](../lean4/CognitiveWarfare/ProbabilisticGluing.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/probabilistic_gluing_verification.json](../dag/derivations/cw_migration/probabilistic_gluing_verification.json)
 - Lean: `CognitiveWarfare.ProbabilisticGluing`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42506,8 +42501,8 @@ Pivot search order, tableau-size branches, named error enumerations, the canonic
 
 For all integers a, b, and c, (c - b) - (c - a) + (b - a) equals 0, and every integer x satisfies x - x = 0. On potentials 1, -7, 8, and 2, the oriented triples (3, 2, 1) and (0, 3, 1) have alternating face sum 0. The three rewired cells have face sums 0, 0, and 1. The retained cell changes by numerator -1 when face (0, 2) has weight 1 and the denominator 3 is nonzero. Live delivery on the triangle has numerator 0 and the one-held delivery has numerator -1, while the timestamps 0 and 1 on face (0, 1) differ and the denominator 5 is nonzero. The filled triangle of zero edges sums to 0 and the unfilled walk sums to 1. In sixths, the potential 0, 2, 11, 0 has differences -9, -2, 11, and 0, while 7 differs from 11 and 3 differs from 0. The empty carrier has length 0. These are finite identities in CognitiveWarfare.CochainBoundary. The three-window obstruction stays at DER-52.
 
-- [Lean](../lean4/CognitiveWarfare/CochainBoundary.lean)
-- [Lean receipt](../dag/derivations/cw_migration/cochain_boundary_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/CochainBoundary.lean](../lean4/CognitiveWarfare/CochainBoundary.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/cochain_boundary_verification.json](../dag/derivations/cw_migration/cochain_boundary_verification.json)
 - Lean: `CognitiveWarfare.CochainBoundary`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42519,8 +42514,8 @@ For all integers a, b, and c, (c - b) - (c - a) + (b - a) equals 0, and every in
 
 There are 33867 pairs of a simple graph on at most 5 vertices and a vertex target, since 1 + 2 + 8 + 64 + 1024 + 32768 = 33867 and 2^(10+5) = 32768. The archive graph has 18 edges and 512 vertex masks. Its breadth-first order from vertex 0 is 0, 2, 1, 3, 4, 7, 8, 5, 6, with parents (1, 0, edge 1), (2, 0, edge 0), (3, 0, edge 2), (4, 0, edge 3), (5, 1, edge 5), (6, 1, edge 6), (7, 2, edge 7), and (8, 2, edge 8). For every mask below 512, the nearest residual equals the symmetric difference of the target and the selected boundary, and that residual is empty when the mask parity is even and is otherwise the singleton vertex 0. The three-edge star realizes the all-true 4-vertex target. Each of the three center choices leaves 2 mismatched rays. A loop and a repeated edge both evaluate to the zero boundary on 3 vertices. The target with vertices 1 and 2 set has residuals 0 and 2. These are finite identities in CognitiveWarfare.CochainBoundary. Bell checks stay at DER-200.
 
-- [Lean](../lean4/CognitiveWarfare/CochainBoundary.lean)
-- [Lean receipt](../dag/derivations/cw_migration/cochain_boundary_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/CochainBoundary.lean](../lean4/CognitiveWarfare/CochainBoundary.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/cochain_boundary_verification.json](../dag/derivations/cw_migration/cochain_boundary_verification.json)
 - Lean: `CognitiveWarfare.CochainBoundary`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42532,8 +42527,8 @@ There are 33867 pairs of a simple graph on at most 5 vertices and a vertex targe
 
 Of the 4096 masks on three blocks of 4 bits, 3375 have every block nonzero, and 15 * 15 * 15 = 3375. On the three binary contexts whose rows are (0, 0) and (1, 1), closed by (0, 1) and (1, 0), the least overlap defect is 1 and no choice has defect 0. The pairs (0, 0) with (0, 0), (0, 0) with (0, 1), and (1, 0) with (0, 0) agree on the shared coordinate. Every singleton measurement-outcome on that cover is locally admitted, and none of the 8 full assignments is admitted. The four-context overlap count is 2. The consistent values are 1 at 300, 0 at 42, and 9 at 7, with those three keys distinct. The first child row that matches parent values 30 and 10 is index 1, the other row has 11 rather than 10, and the join assigns 7 measurements. One binary chain on measurements 0, 1, 2, and 3 has overlap defect 0, and 2^12 = 4096. These are finite identities in CognitiveWarfare.CochainBoundary. The contextual-fraction checks stay at DER-201.
 
-- [Lean](../lean4/CognitiveWarfare/CochainBoundary.lean)
-- [Lean receipt](../dag/derivations/cw_migration/cochain_boundary_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/CochainBoundary.lean](../lean4/CognitiveWarfare/CochainBoundary.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/cochain_boundary_verification.json](../dag/derivations/cw_migration/cochain_boundary_verification.json)
 - Lean: `CognitiveWarfare.CochainBoundary`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42554,8 +42549,8 @@ Named error enumerations, the exponential choice search, and the archived amplit
 
 For every budget, remaining, and charge below 8, the subtraction rejection test agrees with the sum test. The empty trace spends 0. The charges 0, 1, 0, and 1 on remainings 5, 4, 4, and 2, from budget 5, spend 2, and the accepted prefixes keep spent plus remaining at most 5. The step with remaining 4 and charge 2 from budget 5 is rejected by both tests. Overwriting from the pair (false, false) through the blocked pair stays at (false, false), and the word blocked, admitted, blocked ends at (true, false). An unsafe initial state 1 returns no state. The guarded case product 27 * 27 * 8 * 3 * 15 equals 262440. These are finite identities in CognitiveWarfare.GuardedQuery. The query budget stays at DER-152.
 
-- [Lean](../lean4/CognitiveWarfare/GuardedQuery.lean)
-- [Lean receipt](../dag/derivations/cw_migration/guarded_query_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/GuardedQuery.lean](../lean4/CognitiveWarfare/GuardedQuery.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/guarded_query_verification.json](../dag/derivations/cw_migration/guarded_query_verification.json)
 - Lean: `CognitiveWarfare.GuardedQuery`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42567,8 +42562,8 @@ For every budget, remaining, and charge below 8, the subtraction rejection test 
 
 The values 5 and -1 differ by 6. That gap is above tolerance 5 and not above tolerance 6, and -1 is at most 5. The pair agrees on a shared false answer and differs when the second answer is true. With growth 2 and initial bound 1, margin 14 on horizon 100 has last tick 6, margin 13 has last tick 5, horizon 5 has last tick 5, and margin 1 has no tick. Zero growth on horizon 0 has last tick 0. The durations 2 and 1 sum to 3, and 2 and 4 sum to 6. Then 1 + 2 * 3 = 7 and 1 + 2 * 6 = 13, with 7 and 13 below 14, while 13 is not below 13. These are finite identities in CognitiveWarfare.GuardedQuery. The depth-2 query fixture stays at DER-152.
 
-- [Lean](../lean4/CognitiveWarfare/GuardedQuery.lean)
-- [Lean receipt](../dag/derivations/cw_migration/guarded_query_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/GuardedQuery.lean](../lean4/CognitiveWarfare/GuardedQuery.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/guarded_query_verification.json](../dag/derivations/cw_migration/guarded_query_verification.json)
 - Lean: `CognitiveWarfare.GuardedQuery`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42580,8 +42575,8 @@ The values 5 and -1 differ by 6. That gap is above tolerance 5 and not above tol
 
 Plan actions 0 then 1 from state 0 spend 1 + 2 = 3 and stop at state 2 under budget 3. Budget 2, an unsafe successor, a missed goal, an unsupported action, an unsafe start, and action 9 each refuse. Recorded spend 0 does not equal 3. Clip of tick 3 by lag 5 yields 0. Skipping an incomplete tick yields no tick. Ticks 5 and 6 with lag 5 yield 0 and 1. The scaled profile pieces 44 - 40 and -1 - -2 are 4 and 1, and 4 + 1 = 5, which is below 40 and below 45. The cross identity 2 * 5 * 2 = 1 * 5 * 4 records the half cost. A zero factor gives cost 0. Unit distance matches the weight by 2 * 1 * 5 = 2 * 5 * 1. The identity partition is 0, 0, 1, 1. Adding the swap yields 0, 1, 2, 3. The two-action split yields 0, 1, 2, 3. Reports 3, 4, 3 with no update yield 0, 1, 0. The empty carrier stays empty. Two classes need one bit and four classes need two bits, since 1 &lt; 2 = 2^1 and 2 &lt; 4 = 2^2. A row of length 0 is not length 1, and index 1 is not strictly below 1. Intervention costs 2 + 4 = 6. Bound 9 is below 10, 10 is not below 10, and -1 is negative. Old evaluation of the first coordinate ignores the second. The standalone second coordinate evaluates to that bit, and a compound that still contains it does not. Sampled old questions ignore the second coordinate. Absolute gaps accept (0, 0) at tolerance 0, reject (0, 3) at tolerance 2, and accept (0, 3) at tolerance 4. Two copies of 2^200 sum to 2^201, and 2^201 - 1 is below 2^201. The empty observation list keeps both Boolean tables (false, true) and (true, false). Observation (false, true) keeps only (true, false). Retained weights 3 and 1 sit at index 1 of the lists 1, 3 and 3, 1. Target 0 accepts 0 and rejects the empty target. Duplicate answers on one mark collide, and one answer does not. Two of four width-2 tables set the high bit. Three equal roots have one distinct value. Across the sixteen presence masks, the all-present test and the always-false test are accepted and the always-true test is rejected. Tolerance -1 is negative and the empty pair list has length 0. On all 64 report-question pairs of width 3, a completing table exists exactly when the pairs do not collide. These are finite identities in CognitiveWarfare.GuardedQuery. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/GuardedQuery.lean)
-- [Lean receipt](../dag/derivations/cw_migration/guarded_query_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/GuardedQuery.lean](../lean4/CognitiveWarfare/GuardedQuery.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/guarded_query_verification.json](../dag/derivations/cw_migration/guarded_query_verification.json)
 - Lean: `CognitiveWarfare.GuardedQuery`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42602,8 +42597,8 @@ The process CPU clock, named refusal enumerations, the 65536-row partition searc
 
 Equal labels with equal values keep the ordered concatenation of length 5 on labels 0, 1, and 2. Conflicting values 1 and 2 on label 0 are rejected in either side and across the join. Recall of label 0 at value 1 succeeds, and recall of 0 at 2, of 1 at 1, of a missing label, and of the empty archive fails. Across lengths 0, 1, and 2 and each code below 4 to that length, the conflict scan agrees with pairwise compatibility and recall agrees with the specification. The band size is 1 + 4 + 16 = 21. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/ReportFibers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/report_fibers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ReportFibers.lean](../lean4/CognitiveWarfare/ReportFibers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/report_fibers_verification.json](../dag/derivations/cw_migration/report_fibers_verification.json)
 - Lean: `CognitiveWarfare.ReportFibers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42615,8 +42610,8 @@ Equal labels with equal values keep the ordered concatenation of length 5 on lab
 
 With base equal to the negation of 2^150, the values base plus 112 and base plus 143 differ by 31 and sum to 2 times base plus 255. On rows (0, 1), (0, 4), and (1, 8), the width is 3 and the twice-midpoints are 5 and 16. The empty row list has width 0 and no midpoint. A witness that pairs different labels fails the same-label test, and 4 minus 1 equals 3, which is not 4. Across counts 0 through 4 and each base-6 code, the fibre radius equals the same-label gap. The band size is 1 + 6 + 36 + 216 + 1296 = 1555. These are finite identities in CognitiveWarfare.ReportFibers. The unshifted width-31 midpoint stays at DER-219.
 
-- [Lean](../lean4/CognitiveWarfare/ReportFibers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/report_fibers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ReportFibers.lean](../lean4/CognitiveWarfare/ReportFibers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/report_fibers_verification.json](../dag/derivations/cw_migration/report_fibers_verification.json)
 - Lean: `CognitiveWarfare.ReportFibers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42628,8 +42623,8 @@ With base equal to the negation of 2^150, the values base plus 112 and base plus
 
 For each width and height from 1 through 6, the first width times height mixed-radix pairs do not stop, and the next pair repeats the first pair. The rectangle count is 6 * 6 = 36. The list with pairs (0, 0, false), (0, 0, false), (0, 0, true) stops as a repeat of the first pair, and a refusal reading of that list does not match the scan. A repeat whose first index is not strictly earlier fails. The empty list is clear. The pair that leaves the carrier 0, 1 is outside at the later tick. On the left carrier 0, the tied pair is a refusal, not a repeat. The reversed encode 0, 2, 1, 3 with reports false, false, true, true matches both the identity memory and the reversed memory. The first-bit encode 0, 0, 1, 1 with memory rows 0, 1 and 0, 1 mismatches at the second state. A short list fails the shape test, and the empty list passes. Across the 4^5 = 1024 two-state tables, the contract agrees with the four-step prefix. The later action separates states 0 and 1 on reports 0, 0, 0, 1, and the earlier action does not. The other update needs the word 1 then 0. Reports 0, 1 with no update separate on the empty word. Reports 0, 0 with the swap update stay unseparated. A row that leaves the state set is invalid, and a one-state row whose entry is 1 is invalid. Reports 0, 0, 1 with update 1, 2, 2 collide, and the empty domain does not. The search sizes 8 * 27 * 27 = 5832, 4^5 * 32 = 32768, 2^9 = 512, and 3^4 = 81 are recorded numerals. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/ReportFibers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/report_fibers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ReportFibers.lean](../lean4/CognitiveWarfare/ReportFibers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/report_fibers_verification.json](../dag/derivations/cw_migration/report_fibers_verification.json)
 - Lean: `CognitiveWarfare.ReportFibers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42641,8 +42636,8 @@ For each width and height from 1 through 6, the first width times height mixed-r
 
 On the six states, the longest-path ranks are 0, 0, 1, 2, 3, 0. The pairs 0 to 1, 1 to 2, and 2 to 0 are present, and the opposite edges are absent. Trace 0, 1, 0 collides at the first and third positions, and position 100 is absent. For each count from 1 through 8 and each hold from 0 through 6, one fewer than count windows stay open and the next window refuses. The band size is 8 * 7 = 56. The window 2, 1, 2 with hold 2 refuses at the first attempt, with an increase and without stability. The windows 1 and then 2, 2 stay open. An empty window is invalid. Hold 0 on 1, 1 is invalid. Report 3 is unknown. Mixed steps with one budget and two free admissions stay open, the same steps with one free admission stop for a budget reason, a zero budget stops at the first step, and a large budget stays open. Across counts, budgets, and free counts below 6, the capped prefix stays open and the next step stops at the cap. The band size is 216. Across counts 1 through 8 and initial budgets 0 through 8, the charged prefix stays open and the next charged step is a joint refusal. The band size is 8 * 9 = 72. A charged step from budget 0 stops for a budget reason. Report 2 lies outside a local order of size 2. The grounded rows on reports 0, 1, 0 are irreflexive, the two rows for report 0 agree, and the relation is transitive on 0, 1, 2. Report 1 ranks above 0, and report 0 does not rank above 1. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.
 
-- [Lean](../lean4/CognitiveWarfare/ReportFibers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/report_fibers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/ReportFibers.lean](../lean4/CognitiveWarfare/ReportFibers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/report_fibers_verification.json](../dag/derivations/cw_migration/report_fibers_verification.json)
 - Lean: `CognitiveWarfare.ReportFibers`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42664,8 +42659,8 @@ Archive lengths 3 through 5, the five-tick scan of size 32768, the three-state w
 
 For each length from 0 through 8 and each bit word of that length, the programs 1, 1, 0 and 1, 0 and 0 remove the first 1 of the input and spend the program length. The inputs checked number 1 + 2 + 4 + ... + 2^8 = 511. On the adopted trace, program 1, 1, 0 on input 1, 1, 0 returns 1, 0 at cost 3, program 1, 0 on 1, 0 returns 0 at cost 2, and program 0 on 0 returns 0 at cost 1. A program without 0 returns its input and spends its length: 1, 1 on 1, 0, 1 returns 1, 0, 1 at cost 2, and the empty program on the empty input costs 0. Program 0, 1 on 1, 1 returns 1 at cost 1. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.
 
-- [Lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
-- [Lean receipt](../dag/derivations/cw_migration/synthetic_trials_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/SyntheticTrials.lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/synthetic_trials_verification.json](../dag/derivations/cw_migration/synthetic_trials_verification.json)
 - Lean: `CognitiveWarfare.SyntheticTrials`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42677,8 +42672,8 @@ For each length from 0 through 8 and each bit word of that length, the programs 
 
 For 0 through 3 states, each two-valued report labelling, and each table of allowed actions with two actions per state, every report fibre has a common allowed action exactly when some policy that reads only the report picks an allowed action in every state. The cases number 1 + 2 * 4 + 4 * 16 + 8 * 64 = 585. On two states with one report, the allowed table 9 has neither and the table 5 has both. With the reports split by labelling 2, the table 9 has both. These are finite identities in CognitiveWarfare.SyntheticTrials. The fibre criterion stays at DER-117.
 
-- [Lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
-- [Lean receipt](../dag/derivations/cw_migration/synthetic_trials_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/SyntheticTrials.lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/synthetic_trials_verification.json](../dag/derivations/cw_migration/synthetic_trials_verification.json)
 - Lean: `CognitiveWarfare.SyntheticTrials`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42690,8 +42685,8 @@ For 0 through 3 states, each two-valued report labelling, and each table of allo
 
 On three hidden bits with the seven parity queries of masks 4, 2, 1, 6, 5, 3, and 7, for each observed mask and each true world, a query is constant on the worlds that agree with the truth on the observed bits exactly when the query reads only observed bits. The known-query counts are 0, 1, 3, 7, and 3 for the observed masks 0, 4, 6, 7, and 3. In the clean schedule over rounds 0 through 9 the counts are 1, 3, and then 7. In the correspondence schedule, which drops the first bit in rounds 5 and 6, the counts are 3 in rounds 5 and 6, 7 in rounds 4 and 7, and 1 in round 0. The design numerals 8 * 5 * 3 * 3 = 360 and 5 * 3 = 15 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Contextual checks stay at DER-201.
 
-- [Lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
-- [Lean receipt](../dag/derivations/cw_migration/synthetic_trials_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/SyntheticTrials.lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/synthetic_trials_verification.json](../dag/derivations/cw_migration/synthetic_trials_verification.json)
 - Lean: `CognitiveWarfare.SyntheticTrials`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42703,8 +42698,8 @@ On three hidden bits with the seven parity queries of masks 4, 2, 1, 6, 5, 3, an
 
 Over the 121 splits a + b = 100 with a from 0 through 120, the reserve b is nonnegative in 101 splits and negative in 20. Exactly one split has b = 20, at a = 80, and exactly one has b = -20, at a = 120. No split has both. The scan opens at a limit of 121 and not at 120. In each of the blocks 0 through 7, the methods at offsets 0, 1, and 2 are distinct, and blocks 0 and 1 start with methods 0 and 1. Over the six orders of three methods, each method stands at each position twice. The numerals 4 * 6 * 3 = 72, b = 100 at a = 0, b = 0 at a = 100, and b = -1 at a = 101 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Institutional reading stays at DER-209.
 
-- [Lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
-- [Lean receipt](../dag/derivations/cw_migration/synthetic_trials_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/SyntheticTrials.lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/synthetic_trials_verification.json](../dag/derivations/cw_migration/synthetic_trials_verification.json)
 - Lean: `CognitiveWarfare.SyntheticTrials`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42716,8 +42711,8 @@ Over the 121 splits a + b = 100 with a from 0 through 120, the reserve b is nonn
 
 Restricted growth words of lengths 2, 3, and 4 number 2, 5, and 15. For every pair of such words of one length, refinement agrees with the existence of a consistent label translation. The pairs number 4 + 25 + 225 = 254. Refinement is unchanged when both words are relabelled by any of the 2, 6, and 24 permutations of their positions. The words 0, 0, 1 and 0, 1, 1 fail refinement in that order and have no translation. In the ranking grid of budgets 0, 2, 4, 8, and 16 with three methods and three repetitions, which has 5 * 3 * 3 = 45 cells, each method takes 3 of the 9 rotation slots. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.
 
-- [Lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
-- [Lean receipt](../dag/derivations/cw_migration/synthetic_trials_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/SyntheticTrials.lean](../lean4/CognitiveWarfare/SyntheticTrials.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/synthetic_trials_verification.json](../dag/derivations/cw_migration/synthetic_trials_verification.json)
 - Lean: `CognitiveWarfare.SyntheticTrials`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -42733,78 +42728,85 @@ Seeded labels, sealed hashes, frozen rows, host clocks, actor names, and topic p
 
 <a id="der-10568"></a>
 
-## DER-10568 · Derivation-unit catalogue copied, no check binds it yet
+## DER-10568 · Pinned unit catalogue: 8526 groups partition 27073 listed member IDs
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The derivation-unit catalogue of the cognitive warfare repository is copied byte for byte to dag/derivations/cw_migration/source/derivation_unit_catalogue.json. No Lean module and no Rust test reads it, so none of its entries is checked here. It stays owed until a check binds it. The atlas spine numerals stay at DER-10535.
+code/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof nor endorsement. The member count is 36 below the 27109 review numeral in the DER-10535 atlas-spine series (ledger arithmetic at DER-10538). This is a count comparison, not an ID match, and no spine numeral changes.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/UnitCatalogue.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json)
 
 <a id="der-10569"></a>
 
-## DER-10569 · Observer editions, Bell replay, and obligation fixtures copied
+## DER-10569 · M18 fixture custody, count identities, and replay boundaries
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-Copied to dag/derivations/cw_migration/source/: the Bell next-20 receipt, the declared-coverage README, the institution and institution-case fixtures, the observer-context change set, README, and four tickets, the presentation fixture, the proof-knowledge fixtures and README, and the research-restoration receipt. The crate test code/cognitive_warfare/tests/finite_decisions.rs, 13 tests, reads institution.json, presentations.json, and the frozen demo.json, and passed on 2026-11-17. It checks only those three files, so it is not listed as this node's Rust check. The crate bin replay_bell_neg_mass_next20 reproduced the Bell next-20 receipt on 2026-11-17. It is a crate bin, not a test file, so it is not a Rust check here. No check reads the other files. The node stays owed. The Rust port of the Bell next-20 replay and of the papers 009 to 011 replay is recorded at OWE-8033. The fibre criterion stays at DER-117.
+CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.
 
 - Rust modules: [code/cognitive_warfare/src/archived_lean.rs](../code/cognitive_warfare/src/archived_lean.rs), [code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs](../code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs), [code/cognitive_warfare/src/bin/replay_observer_context.rs](../code/cognitive_warfare/src/bin/replay_observer_context.rs), [code/cognitive_warfare/src/bin/replay_papers_009_011.rs](../code/cognitive_warfare/src/bin/replay_papers_009_011.rs), [code/cognitive_warfare/src/finite_decisions.rs](../code/cognitive_warfare/src/finite_decisions.rs), [code/cognitive_warfare/src/finite_decisions/canonical_json.rs](../code/cognitive_warfare/src/finite_decisions/canonical_json.rs), [code/cognitive_warfare/src/finite_decisions/oracle.rs](../code/cognitive_warfare/src/finite_decisions/oracle.rs), [code/cognitive_warfare/src/finite_decisions/replay.rs](../code/cognitive_warfare/src/finite_decisions/replay.rs), [code/cognitive_warfare/src/papers_009_011.rs](../code/cognitive_warfare/src/papers_009_011.rs), [code/cognitive_warfare/src/assertion_audit.rs](../code/cognitive_warfare/src/assertion_audit.rs), [code/cognitive_warfare/src/blind_source.rs](../code/cognitive_warfare/src/blind_source.rs), [code/cognitive_warfare/src/epistemic_witnesses.rs](../code/cognitive_warfare/src/epistemic_witnesses.rs), [code/cognitive_warfare/src/institution.rs](../code/cognitive_warfare/src/institution.rs), [code/cognitive_warfare/src/institutional_correction.rs](../code/cognitive_warfare/src/institutional_correction.rs), [code/cognitive_warfare/src/py.rs](../code/cognitive_warfare/src/py.rs), [code/cognitive_warfare/src/situated_inquiry.rs](../code/cognitive_warfare/src/situated_inquiry.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json)
 
 <a id="der-10570"></a>
 
-## DER-10570 · Report memory, admission, and comparison-horizon notes copied
+## DER-10570 · M19 report-memory notes: 26 copy bindings and a finite comparison horizon
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The 26 notes for report memory, admission, and comparison horizons are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/checked_archive.rs (4 tests), code/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/cognitive_warfare/tests/future_memory.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/joint_report_stopping.rs (3 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/memory_updates.rs (3 tests), code/cognitive_warfare/tests/minimum_rsi.rs (1 test), code/cognitive_warfare/tests/report_fibers.rs (2 tests), code/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests), code/cognitive_warfare/tests/shared_report_ranking.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.
+code/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes checks the three row partitions, the strict grounded comparison bound with failure at a source tick k&lt;N for N+1 covered observations, both A,B,A order fixtures, binary closed-walk parity for two and three edges, and the distinction between citing a test and reading a note. The 14 historical targets passed their finite cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.
 
 - Rust modules: [code/cognitive_warfare/src/adaptive_queries.rs](../code/cognitive_warfare/src/adaptive_queries.rs), [code/cognitive_warfare/src/checked_archive.rs](../code/cognitive_warfare/src/checked_archive.rs), [code/cognitive_warfare/src/deficiency_lp/compression.rs](../code/cognitive_warfare/src/deficiency_lp/compression.rs), [code/cognitive_warfare/src/intervention_planning.rs](../code/cognitive_warfare/src/intervention_planning.rs), [code/cognitive_warfare/src/joint_report_stopping.rs](../code/cognitive_warfare/src/joint_report_stopping.rs), [code/cognitive_warfare/src/latency_endpoints.rs](../code/cognitive_warfare/src/latency_endpoints.rs), [code/cognitive_warfare/src/memory_updates.rs](../code/cognitive_warfare/src/memory_updates.rs), [code/cognitive_warfare/src/minimum_rsi.rs](../code/cognitive_warfare/src/minimum_rsi.rs), [code/cognitive_warfare/src/report_fibers.rs](../code/cognitive_warfare/src/report_fibers.rs), [code/cognitive_warfare/src/report_grounded_ranking.rs](../code/cognitive_warfare/src/report_grounded_ranking.rs), [code/cognitive_warfare/src/shared_report_ranking.rs](../code/cognitive_warfare/src/shared_report_ranking.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/report_memory_horizon_notes_verification.json)
 
 <a id="der-10571"></a>
 
-## DER-10571 · Query and intervention planning notes copied
+## DER-10571 · M20 query and intervention notes: 18 file bindings and finite planning bounds
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The 18 notes for query and intervention planning are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests), code/cognitive_warfare/tests/guarded_updates.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), and code/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The query budget stays at DER-152.
+code/cognitive_warfare/tests/m20_query_intervention_notes.rs reads all 18 copied M20 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across six Lean modules, six Rust source files, and six Rust test targets (11, 2, 2, 1, 1, and 1 note bindings), ported target existence, and the planner results.json sibling, with byte-corruption, truncation, and per-role link controls. CognitiveWarfare.Source.QueryInterventionNotes checks the 18-note partition, separation between citation and note reading, finite-prefix budget bounds, guarded-word safety and transactional rollback, strict open-margin deadlines and enclosure thresholds, query indistinguishability obstruction, and closed-set intervention refusal across every finite horizon. The six cited historical targets passed 65 fixture cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The adaptive query budget stays at DER-152.
 
 - Rust modules: [code/cognitive_warfare/src/adaptive_queries.rs](../code/cognitive_warfare/src/adaptive_queries.rs), [code/cognitive_warfare/src/certified_guarded_transition_planner.rs](../code/cognitive_warfare/src/certified_guarded_transition_planner.rs), [code/cognitive_warfare/src/guarded_updates.rs](../code/cognitive_warfare/src/guarded_updates.rs), [code/cognitive_warfare/src/intervention_planning.rs](../code/cognitive_warfare/src/intervention_planning.rs), [code/cognitive_warfare/src/latency_endpoints.rs](../code/cognitive_warfare/src/latency_endpoints.rs), [code/cognitive_warfare/src/prefix_budget.rs](../code/cognitive_warfare/src/prefix_budget.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/QueryInterventionNotes.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json)
 
 <a id="der-10572"></a>
 
-## DER-10572 · Deficiency and recovery certificate notes copied
+## DER-10572 · M21 deficiency and recovery notes: 35 file bindings and finite integer certificates
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The 35 notes for deficiency and recovery certificates are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/cognitive_warfare/tests/deficiency.rs (3 tests), code/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/least_favorable.rs (3 tests), code/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10576. The core-Rat Lean that some notes name is OWE-8032.
+code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs reads all 35 copied M21 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact link multisets (34 references to BoundedLoss.lean ported at DER-10576, 1 reference to WeightedProfileDefect.lean absent from the port directory and owed at OWE-8032, 36 Rust source link occurrences across 8 files because prior_weighted_deficiency links both deficiency_lp.rs and deficiency_lp/decision.rs, and 35 test links across 11 files), port file presence/absence, and byte-corruption, truncation, and link-tampering controls. CognitiveWarfare.Source.DeficiencyRecoveryNotes checks the manifest partition, note-reading separation, balanced mass, sharp bounded-loss transfer, primal and dual slacks, scaled weak duality and zero-gap optimality, supplied-kernel composition, and weighted indicator positivity across 39 theorems. The 99 historical test cases recorded on 2026-11-17 exercised the modules without reading the notes. BoundedLoss stays at DER-10576 and WeightedProfileDefect stays at OWE-8032.
 
 - Rust modules: [code/cognitive_warfare/src/bounded_loss.rs](../code/cognitive_warfare/src/bounded_loss.rs), [code/cognitive_warfare/src/deficiency_lp.rs](../code/cognitive_warfare/src/deficiency_lp.rs), [code/cognitive_warfare/src/deficiency_lp/compression.rs](../code/cognitive_warfare/src/deficiency_lp/compression.rs), [code/cognitive_warfare/src/deficiency_lp/decision.rs](../code/cognitive_warfare/src/deficiency_lp/decision.rs), [code/cognitive_warfare/src/deficiency_lp/least_favorable.rs](../code/cognitive_warfare/src/deficiency_lp/least_favorable.rs), [code/cognitive_warfare/src/deficiency_lp/simplex.rs](../code/cognitive_warfare/src/deficiency_lp/simplex.rs), [code/cognitive_warfare/src/deficiency_lp/support_erasure.rs](../code/cognitive_warfare/src/deficiency_lp/support_erasure.rs), [code/cognitive_warfare/src/latency_endpoints.rs](../code/cognitive_warfare/src/latency_endpoints.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json)
 
 <a id="der-10573"></a>
 
-## DER-10573 · Gluing, cycle, and cochain repair notes copied
+## DER-10573 · M22 gluing, cycle, and cochain repair notes: 28 file bindings and section obstructions
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The 28 notes for gluing, cycles, and cochain repair are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10577, DER-10578, DER-10587, and DER-10593. The core-Rat Lean that some notes name is OWE-8032.
+code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across nine Lean names (PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578, CapBoundedElimination at DER-10587, and FiniteSupportGluing at DER-10593 ported across 5 notes, plus 5 core-Rat names absent from lean4/CognitiveWarfare/Source/ and owed at OWE-8032 across 23 notes), 17 Rust source files, and 11 Rust test files, alongside ledger case counts and independent corruption, truncation, heading, and link controls. CognitiveWarfare.Source.GluingCycleRepairNotes checks the manifest partition, note-reading separation, triangle and odd-cycle Boolean obstructions, integer coboundary path telescoping and closed-cycle sums, junction-tree running-intersection gluing, and two-support gluing decomposition across 17 theorems. The 88 historical cases passed on 2026-11-17 without reading the notes. Existing Lean modules stay at DER-10577, DER-10578, DER-10587, and DER-10593, and missing core-Rat ports stay at OWE-8032.
 
 - Rust modules: [code/cognitive_warfare/src/archived_born_support.rs](../code/cognitive_warfare/src/archived_born_support.rs), [code/cognitive_warfare/src/binary_cycle_feasibility.rs](../code/cognitive_warfare/src/binary_cycle_feasibility.rs), [code/cognitive_warfare/src/cochain_exactness.rs](../code/cognitive_warfare/src/cochain_exactness.rs), [code/cognitive_warfare/src/constraint_triangle.rs](../code/cognitive_warfare/src/constraint_triangle.rs), [code/cognitive_warfare/src/context_graph_boundary.rs](../code/cognitive_warfare/src/context_graph_boundary.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/biased_cycle.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/biased_cycle.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/common_separator.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/common_separator.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/componentwise.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/componentwise.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/forest_repair.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/forest_repair.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/running_intersection.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/running_intersection.rs), [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/separator_packing.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/separator_packing.rs), [code/cognitive_warfare/src/finite_support_gluing.rs](../code/cognitive_warfare/src/finite_support_gluing.rs), [code/cognitive_warfare/src/odd_cycle_repair.rs](../code/cognitive_warfare/src/odd_cycle_repair.rs), [code/cognitive_warfare/src/one_click_gluing.rs](../code/cognitive_warfare/src/one_click_gluing.rs), [code/cognitive_warfare/src/rational_chsh_gluing.rs](../code/cognitive_warfare/src/rational_chsh_gluing.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json)
 
 <a id="der-10574"></a>
 
-## DER-10574 · Programme claim ledger and experiment protocols copied, no check binds them yet
+## DER-10574 · M23 programme and protocol custody: 12 documents, 4 archive input paths, and semantic boundary
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-Twelve prose documents are copied to dag/derivations/cw_migration/source/documentation/: the economics, longitudinal, and ranking experiment notes and their three protocols, and the programme README, crosswalk, unit taxonomy, institution, perception-divergence, and sources notes. No Lean module or test checks their sentences. The crate sources economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs name the three protocols and the programme README as hashed inputs, and reading bytes is not a check of their prose. They stay owed. The atlas spine numerals stay at DER-10535.
+code/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/ and checks their byte lengths, SHA-256 digests, first H1 headings, crosswalk and unit-taxonomy row keys, and literal path bindings in economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs (4 distinct native archive inputs vs 8 documents outside those archive lists), with corruption, truncation, heading, and missing-reference controls. CognitiveWarfare.Source.ProgrammeProtocols checks the 3+3+6 document partition, 4-input archive subset, byte-identity vs prose-truth separation, bijective 8-key crosswalk indexing, class-sum conservation under arbitrary supplied labelings, and non-interference with DER-10535 across 18 theorems. These checks establish raw-byte custody and manifest bindings; sentence-level experimental claims stay open, and atlas spine numerals remain at DER-10535.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json)
 
 <a id="der-10575"></a>
 
@@ -42814,8 +42816,8 @@ Twelve prose documents are copied to dag/derivations/cw_migration/source/documen
 
 In CognitiveWarfare.Source.AdaptiveQueries, 16 theorems check the following. A state set is feasible at depth n exactly when some plan of depth at most n fits every state. On the four-world fixture the example plan has depth 2 and returns the world, no plan of depth at most 1 does, and a fixed panel that identifies the worlds selects every query. A timed budget is met exactly when a constant answer fits, or an allowed first query of duration within the budget leaves both answer branches feasible with the remaining budget. For positive growth and an initial value below the margin, initial + growth * tick &lt; margin holds exactly when tick is at most (margin - initial - 1) / growth. A permitted plan gives equal answers on states that the allowed queries do not separate, so such a pair with a value gap above the tolerance blocks every budget. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/adaptive_queries.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests) and code/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/AdaptiveQueries.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/AdaptiveQueries.lean](../lean4/CognitiveWarfare/Source/AdaptiveQueries.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json](../dag/derivations/cw_migration/lean_receipts/adaptive_queries_verification.json)
 - Lean: `CognitiveWarfare.Source.AdaptiveQueries`
 - Rust modules: [code/cognitive_warfare/src/adaptive_queries.rs](../code/cognitive_warfare/src/adaptive_queries.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42828,8 +42830,8 @@ In CognitiveWarfare.Source.AdaptiveQueries, 16 theorems check the following. A s
 
 In CognitiveWarfare.Source.BoundedLoss, 135 theorems check the following. For a balanced integer difference, twice its positive mass equals its absolute mass, and for any loss with values from 0 through scale the paired sum of difference and loss lies within plus or minus the positive mass times the scale, attained by a threshold loss. Integer simulation kernels keep nonnegativity and row mass, compose, and transfer risk. Scaled weak duality and a zero gap certify replayed linear-program candidates. The module also checks deficiency event, binary erasure, prior-weighted, and least-favourable bounds, report recovery and compression bounds, erasure overlap and refill bounds, priced recovery columns, and recovery segment and perturbation bounds, under the names in the receipt. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/bounded_loss.rs, code/cognitive_warfare/src/deficiency_lp.rs, code/cognitive_warfare/src/deficiency_lp/compression.rs, code/cognitive_warfare/src/deficiency_lp/decision.rs, code/cognitive_warfare/src/deficiency_lp/least_favorable.rs, code/cognitive_warfare/src/deficiency_lp/simplex.rs, and code/cognitive_warfare/src/deficiency_lp/support_erasure.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/cognitive_warfare/tests/deficiency.rs (3 tests), code/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/cognitive_warfare/tests/least_favorable.rs (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The weighted profile defect Lean of the same milestone is OWE-8032.
 
-- [Lean](../lean4/CognitiveWarfare/Source/BoundedLoss.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/bounded_loss_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/BoundedLoss.lean](../lean4/CognitiveWarfare/Source/BoundedLoss.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/bounded_loss_verification.json](../dag/derivations/cw_migration/lean_receipts/bounded_loss_verification.json)
 - Lean: `CognitiveWarfare.Source.BoundedLoss`
 - Rust modules: [code/cognitive_warfare/src/bounded_loss.rs](../code/cognitive_warfare/src/bounded_loss.rs), [code/cognitive_warfare/src/deficiency_lp.rs](../code/cognitive_warfare/src/deficiency_lp.rs), [code/cognitive_warfare/src/deficiency_lp/compression.rs](../code/cognitive_warfare/src/deficiency_lp/compression.rs), [code/cognitive_warfare/src/deficiency_lp/decision.rs](../code/cognitive_warfare/src/deficiency_lp/decision.rs), [code/cognitive_warfare/src/deficiency_lp/least_favorable.rs](../code/cognitive_warfare/src/deficiency_lp/least_favorable.rs), [code/cognitive_warfare/src/deficiency_lp/simplex.rs](../code/cognitive_warfare/src/deficiency_lp/simplex.rs), [code/cognitive_warfare/src/deficiency_lp/support_erasure.rs](../code/cognitive_warfare/src/deficiency_lp/support_erasure.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42842,8 +42844,8 @@ In CognitiveWarfare.Source.BoundedLoss, 135 theorems check the following. For a 
 
 In CognitiveWarfare.Source.PairwiseGlobalObstruction, 3 theorems check the following. On points with three Bool coordinates and the constraints a = b, b = c, and c different from a, each pair of constraints has a common point, each constraint has points with every single-coordinate value, and no point meets all three. No theorem uses an axiom. The Rust port code/cognitive_warfare/src/constraint_triangle.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/constraint_triangle.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The binary cycle, CHSH gluing, and one-click Lean of the same milestone is OWE-8032.
 
-- [Lean](../lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean](../lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json](../dag/derivations/cw_migration/lean_receipts/pairwise_global_obstruction_verification.json)
 - Lean: `CognitiveWarfare.Source.PairwiseGlobalObstruction`
 - Rust modules: [code/cognitive_warfare/src/constraint_triangle.rs](../code/cognitive_warfare/src/constraint_triangle.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42856,8 +42858,8 @@ In CognitiveWarfare.Source.PairwiseGlobalObstruction, 3 theorems check the follo
 
 In CognitiveWarfare.Source.ContextGraphBoundary, 18 theorems check the following. The boundary of a walk marks its two ends. With a component root for each vertex, a Bool target is the boundary of a supported chain exactly when its syndrome is zero, exactly when it is orthogonal to the functions constant on components, and two targets have the same syndrome exactly when they differ by a boundary. A minimum boundary distance holds. On the archived graph of nine vertices, every vertex is reached from 0, a target is a boundary exactly when its parity is even, the all-ones target is not a boundary, differs from every boundary in at least one vertex and from some boundary in exactly one, and on a loopless graph a choice with one click at every vertex has the all-ones boundary, while the four-vertex star admits no such choice. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/context_graph_boundary.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The cochain exactness Lean of the same milestone is OWE-8032.
 
-- [Lean](../lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean](../lean4/CognitiveWarfare/Source/ContextGraphBoundary.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json](../dag/derivations/cw_migration/lean_receipts/context_graph_boundary_verification.json)
 - Lean: `CognitiveWarfare.Source.ContextGraphBoundary`
 - Rust modules: [code/cognitive_warfare/src/context_graph_boundary.rs](../code/cognitive_warfare/src/context_graph_boundary.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42870,8 +42872,8 @@ In CognitiveWarfare.Source.ContextGraphBoundary, 18 theorems check the following
 
 In CognitiveWarfare.Source.JointReportStopping, 8 theorems check the following. A report sequence that stays in a finite carrier repeats within the carrier length. The joint carrier of two lists has the product length, so a joint report repeats within left length times right length. With a decidable refusal, a first trigger exists at or below that bound, no observed-trigger stop lies past it, and the mixed-radix report attains the bound for positive width and height. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/joint_report_stopping.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/joint_report_stopping.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/JointReportStopping.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/joint_report_stopping_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/JointReportStopping.lean](../lean4/CognitiveWarfare/Source/JointReportStopping.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/joint_report_stopping_verification.json](../dag/derivations/cw_migration/lean_receipts/joint_report_stopping_verification.json)
 - Lean: `CognitiveWarfare.Source.JointReportStopping`
 - Rust modules: [code/cognitive_warfare/src/joint_report_stopping.rs](../code/cognitive_warfare/src/joint_report_stopping.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42884,20 +42886,21 @@ In CognitiveWarfare.Source.JointReportStopping, 8 theorems check the following. 
 
 In CognitiveWarfare.Source.Divergence, 16 theorems check the following. Given a preimage selector for reports, some aggregation of reports reproduces pooled belief on every state exactly when pooled belief is constant on report fibres, and two states with one report carry total residual at least their pooled gap. Normalization only raises the threshold: from 1 the flights 1, 2, 3 give thresholds 2, 3, and 4, the gap at the observed level 3 is 0 on each proper prefix and 3 after all flights, it is 0 at threshold 1, and it is never negative for thresholds below 6. Reclassification at 4 is idempotent and no aggregation of the top report reproduces pooled evidence. The room of thresholds 0, 0, 3, 3, 4 stalls at 2, one added actor of threshold 2 tips all 6, and the falsification gap is 3. The tables are stipulated assumptions, not measured quantities. Axioms used are within propext and Quot.sound. code/rust/tests/cw_divergence.rs replays the threshold drift, the gap, the reclassification, and the cascade numerals in Rust.
 
-- [Lean](../lean4/CognitiveWarfare/Source/Divergence.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/divergence_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/Divergence.lean](../lean4/CognitiveWarfare/Source/Divergence.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/divergence_verification.json](../dag/derivations/cw_migration/lean_receipts/divergence_verification.json)
 - Lean: `CognitiveWarfare.Source.Divergence`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-10581"></a>
 
-## DER-10581 · Observer-context replay fixtures copied, no check binds them yet
+## DER-10581 · Observer-context replay: 90 pinned copies, report fibers, evidence changes, and authority gates
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The observer-context replay attempts N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.
+The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 from the 2026-11-15 run, each with manuscript.md, positive.json and negative.json. code/cognitive_warfare/tests/m30_replay_observer_context.rs reads these 90 destination files, checks exact directory membership, byte lengths, SHA-256 pins, manuscript fields and record roles, and singles out the mutation key in N-OBS-07/negative.json. Its semantic checks cover the N-OBS-01 collision and injective control and the U-OBS-01 fixed versus enlarged evidence sets. CognitiveWarfare.Source.ReplayObserverContext specifies the duplicate-free partition, report-fiber obstruction, Case A invariance, conditional Case B shrinkage, refusal of disallowed or retroactive updates, and separation of certification and authorization from decoder existence across 16 theorems. Binding these copies neither runs replay_observer_context.rs on them nor replaces the papers 009-014 warrant numerals at DER-10525.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ReplayObserverContext.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json)
 
 <a id="der-10582"></a>
 
@@ -42957,8 +42960,8 @@ The inventory coverage ledger, gaps, and summary, and the open-obligation list a
 
 In CognitiveWarfare.Source.CapBoundedElimination, 3 theorems check the following. The candidate orders of a vertex list are exactly its permutations. A found order is a permutation that fits, and the cap search returns none exactly when no permutation fits. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/CapBoundedElimination.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/cap_bounded_elimination_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/CapBoundedElimination.lean](../lean4/CognitiveWarfare/Source/CapBoundedElimination.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/cap_bounded_elimination_verification.json](../dag/derivations/cw_migration/lean_receipts/cap_bounded_elimination_verification.json)
 - Lean: `CognitiveWarfare.Source.CapBoundedElimination`
 - Rust modules: [code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs](../code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42971,8 +42974,8 @@ In CognitiveWarfare.Source.CapBoundedElimination, 3 theorems check the following
 
 In CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner, 5 theorems check the following. A guarded run from a safe state stays safe. A budgeted word spends at most its budget. An accepted certificate records the initial state, a safe final state, the goal, and the budget. A refusal returns the initial state. Bellman rows with strictly positive charges reach the goal under guarded execution. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/certified_guarded_transition_planner.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/certified_guarded_transition_planner_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean](../lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/certified_guarded_transition_planner_verification.json](../dag/derivations/cw_migration/lean_receipts/certified_guarded_transition_planner_verification.json)
 - Lean: `CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner`
 - Rust modules: [code/cognitive_warfare/src/certified_guarded_transition_planner.rs](../code/cognitive_warfare/src/certified_guarded_transition_planner.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42985,8 +42988,8 @@ In CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner, 5 theorems check t
 
 In CognitiveWarfare.Source.CheckedArchive, 2 theorems check the following. The checked append returns next exactly when next is the old rows followed by the fresh rows and is compatible. The checked recall returns a value exactly when the value is the candidate and the rows support recalling it at the label. The only axiom used is propext. The Rust port code/cognitive_warfare/src/checked_archive.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/checked_archive.rs (4 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/CheckedArchive.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/CheckedArchive.lean](../lean4/CognitiveWarfare/Source/CheckedArchive.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json](../dag/derivations/cw_migration/lean_receipts/checked_archive_verification.json)
 - Lean: `CognitiveWarfare.Source.CheckedArchive`
 - Rust modules: [code/cognitive_warfare/src/checked_archive.rs](../code/cognitive_warfare/src/checked_archive.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -42999,8 +43002,8 @@ In CognitiveWarfare.Source.CheckedArchive, 2 theorems check the following. The c
 
 In CognitiveWarfare.Source.FinitePrefixBudget, 2 theorems check the following. If each charge fits the budget drop up to a horizon, the spent charge plus the remaining budget stays at most the initial budget at every tick up to the horizon. With a non-increasing budget that drops strictly at each lift, the lift count plus the final budget is at most the initial budget. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/prefix_budget.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/finite_prefix_budget_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean](../lean4/CognitiveWarfare/Source/FinitePrefixBudget.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/finite_prefix_budget_verification.json](../dag/derivations/cw_migration/lean_receipts/finite_prefix_budget_verification.json)
 - Lean: `CognitiveWarfare.Source.FinitePrefixBudget`
 - Rust modules: [code/cognitive_warfare/src/prefix_budget.rs](../code/cognitive_warfare/src/prefix_budget.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43013,8 +43016,8 @@ In CognitiveWarfare.Source.FinitePrefixBudget, 2 theorems check the following. I
 
 In CognitiveWarfare.Source.InterventionPlanning, 43 theorems check the following. Feasibility under state-changing interventions is equivalent to a bounded plan. An action with no outcome on a believed state is not permitted. Refusal sets closed under successors refuse every budget, and ranked cost labels bound and match feasibility. Feasibility transfers under support restriction, abstraction, and exact quotients, exact quotients refine every split round, and a value or outcome difference excludes an exact merge. The intervention window is equivalent to a deadline. Enclosure feasibility is equivalent to an enclosed plan and is monotone in time. For a monotone acceptance test accepted at the upper end and refused below the lower end, the bisection returns a first deadline no later than the upper end. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/intervention_planning.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/InterventionPlanning.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/intervention_planning_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/InterventionPlanning.lean](../lean4/CognitiveWarfare/Source/InterventionPlanning.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/intervention_planning_verification.json](../dag/derivations/cw_migration/lean_receipts/intervention_planning_verification.json)
 - Lean: `CognitiveWarfare.Source.InterventionPlanning`
 - Rust modules: [code/cognitive_warfare/src/intervention_planning.rs](../code/cognitive_warfare/src/intervention_planning.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43027,8 +43030,8 @@ In CognitiveWarfare.Source.InterventionPlanning, 43 theorems check the following
 
 In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is a list of tap and delete instructions, and program n is n taps followed by delete. Program n on any input returns the input with its first tap removed, at cost n + 1, so all programs give the same output. One step turns program n + 1 into program n at strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/cognitive_warfare/src/minimum_rsi.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/MinimumRSI.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/MinimumRSI.lean](../lean4/CognitiveWarfare/Source/MinimumRSI.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json](../dag/derivations/cw_migration/lean_receipts/minimum_rsi_verification.json)
 - Lean: `CognitiveWarfare.Source.MinimumRSI`
 - Rust modules: [code/cognitive_warfare/src/minimum_rsi.rs](../code/cognitive_warfare/src/minimum_rsi.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43041,8 +43044,8 @@ In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is
 
 In CognitiveWarfare.Source.FiniteSupportGluing, 18 theorems check the following. The overlap cost of two sections is zero exactly when they agree, the defect of a selection is zero exactly when it agrees pairwise, and a pairwise-agreeing selection assembles to a common extension, unique on its cover. A global function is supported exactly when some family of local supports extends to it. The solver returns none exactly when some context has empty support, and otherwise attains the minimum defect, which is zero exactly when a global supported function exists. Two overlapping pair contexts with full support have a zero-defect solution and also a selection of positive defect. On a running-intersection order, a row appended to supported earlier contexts keeps support, and join-ready contexts have a global support and a zero minimum. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/finite_support_gluing.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean](../lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json](../dag/derivations/cw_migration/lean_receipts/finite_support_gluing_verification.json)
 - Lean: `CognitiveWarfare.Source.FiniteSupportGluing`
 - Rust modules: [code/cognitive_warfare/src/finite_support_gluing.rs](../code/cognitive_warfare/src/finite_support_gluing.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43055,8 +43058,8 @@ In CognitiveWarfare.Source.FiniteSupportGluing, 18 theorems check the following.
 
 In CognitiveWarfare.Source.LatencyEndpoints, 62 theorems check the following. Endpoint windows at a positive lag that all agree force a constant report, and full windows agree exactly when the report is periodic. Probe defects are zero exactly when no probe is bad, and forced agreement between ticks is equivalent to connection under the comparisons. When every stream repeats an earlier value from a seed tick on, the distinct joint states up to the last tick number at most the product of the seed palette sizes. A zero defect on the live probes forces a zero defect on the declared probes for every bad set exactly when the declared probes are among the live ones. The first covered change is detected and blocks admission. Binary comparison walks have a unique parity, and binary comparison evidence has a model exactly when no closed walk has odd parity. Finite comparison models are colourings: with three colours, two values that both differ from two distinct values are equal, and with four colours they need not be. A colouring within a mismatch budget on the required pairs exists exactly when waiving at most that many required pairs leaves the rest satisfiable as agreements. On the required pairs 0, 1 and 1, 2, each pair alone can agree under a Bool report with different values at 0 and 2, and every such report has exactly one mismatch. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/latency_endpoints.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/latency_endpoints.rs (28 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/LatencyEndpoints.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/latency_endpoints_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/LatencyEndpoints.lean](../lean4/CognitiveWarfare/Source/LatencyEndpoints.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/latency_endpoints_verification.json](../dag/derivations/cw_migration/lean_receipts/latency_endpoints_verification.json)
 - Lean: `CognitiveWarfare.Source.LatencyEndpoints`
 - Rust modules: [code/cognitive_warfare/src/latency_endpoints.rs](../code/cognitive_warfare/src/latency_endpoints.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43069,8 +43072,8 @@ In CognitiveWarfare.Source.LatencyEndpoints, 62 theorems check the following. En
 
 In CognitiveWarfare.Source.ReportFibers, 19 theorems check the following. If every update preserves report fibres, equal reports stay equal after any word, and the converse holds. Equality at depth n is equality after every word of length at most n, and a depth that does not grow at the next step gives equality after all words. Given a complete action list and decidable reports, two states first split at depth n exactly when some distinguishing word has length n and none is shorter, and a shortest distinguishing word has no loop shared by both runs. Guarded steps accept safe moves, keep the state otherwise, and keep safety along a run. A memory encoding that commutes with the updates and decodes the report predicts every future report, so equal memories give equal futures. The reversed pair commutes with the pair step, the first bit alone fails after a swap, a commuting memory with c values needs c at least the number of states that some future word separates pairwise, and an encoding with a section whose fibres carry equal reports and are kept by every update decodes the report through its representatives. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/report_fibers.rs, code/cognitive_warfare/src/memory_updates.rs, and code/cognitive_warfare/src/guarded_updates.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/report_fibers.rs (2 tests), code/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/cognitive_warfare/tests/future_memory.rs (3 tests), code/cognitive_warfare/tests/memory_updates.rs (3 tests), and code/cognitive_warfare/tests/guarded_updates.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/ReportFibers.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/report_fibers_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/ReportFibers.lean](../lean4/CognitiveWarfare/Source/ReportFibers.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/report_fibers_verification.json](../dag/derivations/cw_migration/lean_receipts/report_fibers_verification.json)
 - Lean: `CognitiveWarfare.Source.ReportFibers`
 - Rust modules: [code/cognitive_warfare/src/report_fibers.rs](../code/cognitive_warfare/src/report_fibers.rs), [code/cognitive_warfare/src/memory_updates.rs](../code/cognitive_warfare/src/memory_updates.rs), [code/cognitive_warfare/src/guarded_updates.rs](../code/cognitive_warfare/src/guarded_updates.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43083,8 +43086,8 @@ In CognitiveWarfare.Source.ReportFibers, 19 theorems check the following. If eve
 
 In CognitiveWarfare.Source.ReportGroundedRanking, 33 theorems check the following. A report collision excludes dominance, adjacent improvement gives pairwise improvement under transitivity, and a grounded trace has distinct reports, so a rank on reports exists exactly when the trace reports are distinct and the trace length is bounded by the carrier. Grounding is equivalent to factoring through an order on reports, unique on the image. Admission under a strictly charged budget fails within the initial budget, and with uncharged steps the combined bound of budget and carrier holds and is attained. Decision ticks with a stride stay within (n + 1) times the stride. Hold-sync and uniform-sync refusals occur within their stated bounds, which are attained, and the refusal routes, a fresh hold-sync refusal, and a uniform-sync order that fails before the lag are recorded. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/report_grounded_ranking.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean](../lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json](../dag/derivations/cw_migration/lean_receipts/report_grounded_ranking_verification.json)
 - Lean: `CognitiveWarfare.Source.ReportGroundedRanking`
 - Rust modules: [code/cognitive_warfare/src/report_grounded_ranking.rs](../code/cognitive_warfare/src/report_grounded_ranking.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43097,8 +43100,8 @@ In CognitiveWarfare.Source.ReportGroundedRanking, 33 theorems check the followin
 
 In CognitiveWarfare.Source.SharedReportRanking, 6 theorems check the following. A ranking excludes cycles, an acyclic chain has distinct entries, and an acyclic relation on a finite covering carrier has a rank bounded by the carrier length, so a shared rank exists exactly when the relation is acyclic, also for the relation of a finite family of traces. On three reports, the three relations 0 to 1 with 1 to 2, 1 to 2 with 2 to 0, and 2 to 0 with 0 to 1 each have a rank, and their union has none. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/shared_report_ranking.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/shared_report_ranking.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/SharedReportRanking.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/SharedReportRanking.lean](../lean4/CognitiveWarfare/Source/SharedReportRanking.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json](../dag/derivations/cw_migration/lean_receipts/shared_report_ranking_verification.json)
 - Lean: `CognitiveWarfare.Source.SharedReportRanking`
 - Rust modules: [code/cognitive_warfare/src/shared_report_ranking.rs](../code/cognitive_warfare/src/shared_report_ranking.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43111,8 +43114,8 @@ In CognitiveWarfare.Source.SharedReportRanking, 6 theorems check the following. 
 
 In CognitiveWarfare.Source.WholeFiberAcceptance, 3 theorems check the following. Accepting a report when every state with that report is correct is sound, every sound report-only acceptor accepts only such reports, and a report that no state has is accepted. No theorem uses an axiom. The Rust port code/cognitive_warfare/src/whole_fiber.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/whole_fiber.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/WholeFiberAcceptance.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/whole_fiber_acceptance_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/WholeFiberAcceptance.lean](../lean4/CognitiveWarfare/Source/WholeFiberAcceptance.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/whole_fiber_acceptance_verification.json](../dag/derivations/cw_migration/lean_receipts/whole_fiber_acceptance_verification.json)
 - Lean: `CognitiveWarfare.Source.WholeFiberAcceptance`
 - Rust modules: [code/cognitive_warfare/src/whole_fiber.rs](../code/cognitive_warfare/src/whole_fiber.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43125,8 +43128,8 @@ In CognitiveWarfare.Source.WholeFiberAcceptance, 3 theorems check the following.
 
 In CognitiveWarfare.Source.FiberMinimax, 3 theorems check the following. With twice a prediction and twice an error allowance, a value between lo and hi is within hi - lo of the centre lo + hi, two endpoints within a radius force hi - lo at most the radius, and when every fibre has width at most the radius and one fibre attains it, the midpoint decoder meets the radius and every decoder needs an allowance of at least the radius. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/fiber_minimax.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/fiber_minimax.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/FiberMinimax.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/fiber_minimax_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/FiberMinimax.lean](../lean4/CognitiveWarfare/Source/FiberMinimax.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/fiber_minimax_verification.json](../dag/derivations/cw_migration/lean_receipts/fiber_minimax_verification.json)
 - Lean: `CognitiveWarfare.Source.FiberMinimax`
 - Rust modules: [code/cognitive_warfare/src/fiber_minimax.rs](../code/cognitive_warfare/src/fiber_minimax.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43139,8 +43142,8 @@ In CognitiveWarfare.Source.FiberMinimax, 3 theorems check the following. With tw
 
 In CognitiveWarfare.Source.InquiryBoundary, 8 theorems check the following. Every question of the old grammar gives equal answers on records with the same first bit, so the second bit is not definable there, while the expanded grammar reads it. The first bit recovers the current question and not the future one, and no deterministic postprocessing repairs a supplied collision. Calibration on one context does not force transfer to the other. Without a mandate there is no authorization, and a present field can hold invalid evidence. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/lib.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/inquiry_boundary.rs (15 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/InquiryBoundary.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/inquiry_boundary_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/InquiryBoundary.lean](../lean4/CognitiveWarfare/Source/InquiryBoundary.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/inquiry_boundary_verification.json](../dag/derivations/cw_migration/lean_receipts/inquiry_boundary_verification.json)
 - Lean: `CognitiveWarfare.Source.InquiryBoundary`
 - Rust modules: [code/cognitive_warfare/src/lib.rs](../code/cognitive_warfare/src/lib.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43153,8 +43156,8 @@ In CognitiveWarfare.Source.InquiryBoundary, 8 theorems check the following. Ever
 
 In CognitiveWarfare.Source.InstitutionsCore, 8 theorems check the following. An admitted relation that preserves an invariant cannot relate states that the invariant separates. A question is recoverable from a summary exactly when it is constant on the summary fibres of the actual image, for one question and for a profile of questions. A side record recovers a question exactly when the question is constant on states with equal summary and equal side value, so distinct answers on one summary need distinct side codes. The equalities a = b and b = c with c different from a are contradictory, and a jointly acceptable action is acceptable to each party. This is the Paper 002 core with the image as a quotient, and InquiryBoundary imports it. Axioms used are within propext and Quot.sound.
 
-- [Lean](../lean4/CognitiveWarfare/Source/InstitutionsCore.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/institutions_core_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/InstitutionsCore.lean](../lean4/CognitiveWarfare/Source/InstitutionsCore.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/institutions_core_verification.json](../dag/derivations/cw_migration/lean_receipts/institutions_core_verification.json)
 - Lean: `CognitiveWarfare.Source.InstitutionsCore`
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
@@ -43166,8 +43169,8 @@ In CognitiveWarfare.Source.InstitutionsCore, 8 theorems check the following. An 
 
 In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the following. A reserve a from 0 through 120 is compatible with observations of b when each observed b equals 100 - a, and the target asks 0 at most a and 0 at most 100 - a. An empty compatible set is never supported, the observation 20 supports the target, the observation -20 leaves compatible values that all miss the target, the observations 20 and -20 together leave none, and release without a mandate is refused. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/proof_obligations.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/proof_obligations.rs (2 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
 
-- [Lean](../lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean)
-- [Lean receipt](../dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean](../lean4/CognitiveWarfare/Source/ProofKnowledgeObligations.lean)
+- DAG verification receipt: [dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json](../dag/derivations/cw_migration/lean_receipts/proof_knowledge_obligations_verification.json)
 - Lean: `CognitiveWarfare.Source.ProofKnowledgeObligations`
 - Rust modules: [code/cognitive_warfare/src/proof_obligations.rs](../code/cognitive_warfare/src/proof_obligations.rs)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -43180,8 +43183,8 @@ In CognitiveWarfare.Source.ProofKnowledgeObligations, 5 theorems check the follo
 
 In CognitiveWarfare.TestCiv.WitnessIndependence, 36 theorems check the following for a civ whose actors are the elements of Fin size, so that every hearing link and every query names an actor of the civ; each actor may have observed a claim, may have heard it from listed actors, and may wear an authority mark. The origins of a belief are the observing actors reached by walking back along heard within a stated step budget, and the count is their number: the distinct declared observing actors reachable through the supplied hearing graph. A relay that did not observe and heard from one actor has that actor's origins one step later. An actor that neither observed nor heard has no origins. If nobody observed, every belief has zero origins however the actors cite each other, so a ring of n+1 citing voices has none. Reach does not read the authority mark, so changing the marks of a civ leaves its origins unchanged. With one observer and n repeaters each repeater has exactly 1 origin at budget 2, for every n. With k observers, one outlet that heard from all of them, and n repeaters of the outlet, each repeater has exactly k origins at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 origins. No function of the number of voices returns the count. That budget size always suffices is owed as OWE-8035. The count is provenance deduplication; it does not by itself make two signals independent. Axioms used are within propext and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules: its checked constructor refuses unequal tables and dangling hearing endpoints, and queries for unknown actors are refused. Its crate tests code/cognitive_warfare/tests/witness_independence.rs (9 tests, including all 1,048,576 civs on 4 actors with self-links, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree, and counterexamples showing that the size of a union of origin sets is not a two-signal criterion) passed on 2026-11-17 and are this node's Rust checks; the local gate cw_witness_independence runs them.
 
-- [Lean](../lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean)
-- [Lean receipt](../dag/derivations/test_civ/lean_receipts/witness_independence_verification.json)
+- DAG Lean source: [lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean](../lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean)
+- DAG verification receipt: [dag/derivations/test_civ/lean_receipts/witness_independence_verification.json](../dag/derivations/test_civ/lean_receipts/witness_independence_verification.json)
 - Lean: `CognitiveWarfare.TestCiv.WitnessIndependence`
 - Rust modules: [code/cognitive_warfare/src/witness_independence.rs](../code/cognitive_warfare/src/witness_independence.rs)
 - Derivation: [der_10603_witness_independence.md](../dag/derivations/test_civ/der_10603_witness_independence.md)
@@ -43281,8 +43284,8 @@ A count used by the Omega Engine synthesis of 2026-11-16 beside DER-11010 is wri
 
 In lean4/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). A morphism that keeps the pointing only as an unordered pair (UHom) may swap the two designated points. (1) In any class of pointed witnessed relations that contains the symmetric two-point object s2 of DER-102, no object is initial for these morphisms: the Bool swap of an unordered map into s2 is a second unordered map (no_initial_unordered). (2) When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). (3) Among targets whose designated edge has no reverse, d2 of DER-102 is initial for unordered morphisms (d2_initial_unordered_oneway). On the carrier Bool the identity and the swap are two distinct unordered endomorphisms of s2 (s2_id_ne_swap), and no unordered endomorphism of d2 is the swap (d2_swap_not_uhom). Equality of unordered morphisms is equality of their functions (uhom_ext). The Bool negation differs from its input (not_ne_self). Admissions: S0_lean_core_host, and the objects d2 and s2 of DER-102. Not claimed: a tenth reading of the one-way property in the matrix of DER-103; a derivation of two-ness; the price of producing the two ends of a symmetric single-edge relation as data (OWE-202); any minimum (no comparison class and no cost measure is fixed under which an unordered pointing is least). This node discharges OWE-3010, OWE-3011 and OWE-3200.
 
-- [Lean](../lean4/WitnessedDifference/UnorderedPointing.lean)
-- [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json)
+- DAG Lean source: [lean4/WitnessedDifference/UnorderedPointing.lean](../lean4/WitnessedDifference/UnorderedPointing.lean)
+- DAG verification receipt: [dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json](../dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json)
 - Discharges: [OWE-3010](#owe-3010), [OWE-3011](#owe-3011), [OWE-3200](#owe-3200)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); objects `d2` and `s2` of [DER-102](#der-102)
 - Derivation: [dag/derivations/01_pregenesis/der_704_unordered_pointing.md](../dag/derivations/01_pregenesis/der_704_unordered_pointing.md)
@@ -43399,8 +43402,8 @@ In lean4/WitnessedDifference/DisjointAdditiveGauge.lean (new core-only derivatio
 
 In lean4/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). O says the designated edge runs from a to b and not back. O implies W and D (imp_o_w, imp_o_d). O excludes Bs on every setting (o_excludes_bs). Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions (nimp_o_a, nimp_o_bs, nimp_o_bc, nimp_o_bl, nimp_o_c, nimp_o_e, nimp_o_f, nimp_w_o, nimp_a_o, nimp_bs_o, nimp_bc_o, nimp_bl_o, nimp_c_o, nimp_d_o, nimp_e_o, nimp_f_o). Fixture lemmas record the carriers (oLoop_o, oLoop_not_a, d2_no_back, d2Bare_o, d2Merged_o, s2_back). Admissions: S0_lean_core_host, and the nine readings of DER-103. Not claimed: a tenth column of the matrix kind / cell_sound of DER-103; a decision of the four OPEN cells into Bl (OWE-44); the near-duplicate rebuild characterization OWE-3976; any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261.
 
-- [Lean](../lean4/WitnessedDifference/OneWayReading.lean)
-- [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json)
+- DAG Lean source: [lean4/WitnessedDifference/OneWayReading.lean](../lean4/WitnessedDifference/OneWayReading.lean)
+- DAG verification receipt: [dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json](../dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json)
 - Discharges: [OWE-3197](#owe-3197), [OWE-3198](#owe-3198), [OWE-3199](#owe-3199), [OWE-3201](#owe-3201), [OWE-3202](#owe-3202), [OWE-3203](#owe-3203), [OWE-3204](#owe-3204), [OWE-3205](#owe-3205), [OWE-3206](#owe-3206), [OWE-3207](#owe-3207), [OWE-3208](#owe-3208), [OWE-3209](#owe-3209), [OWE-3210](#owe-3210), [OWE-3211](#owe-3211), [OWE-3212](#owe-3212), [OWE-3213](#owe-3213), [OWE-3214](#owe-3214), [OWE-3215](#owe-3215), [OWE-3216](#owe-3216), [OWE-3261](#owe-3261)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); the nine readings of [DER-103](#der-103)
 - Derivation: [dag/derivations/01_pregenesis/der_705_one_way_reading.md](../dag/derivations/01_pregenesis/der_705_one_way_reading.md)
@@ -43413,8 +43416,8 @@ In lean4/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/Inv
 
 In lean4/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, N8 of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11; formal distinctions only, none an operational specification or a performed witnessing). The reading O of DER-705 is the predicate OneWay of DER-331 (o_iff_oneway). Therefore O holds of the least relation on a supplied pair exactly when the endpoints differ (rebuild_o_iff), which is the theorem rebuild_oneway_iff of DER-331. Admissions: S0_lean_core_host, the least-relation rebuild of DER-331, and the reading O of DER-705. Not claimed: a tenth column of the matrix of DER-103; a decision of the four OPEN cells into Bl (OWE-44); any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3976.
 
-- [Lean](../lean4/WitnessedDifference/RebuildOneWay.lean)
-- [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json)
+- DAG Lean source: [lean4/WitnessedDifference/RebuildOneWay.lean](../lean4/WitnessedDifference/RebuildOneWay.lean)
+- DAG verification receipt: [dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json](../dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json)
 - Discharges: [OWE-3976](#owe-3976)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); the least-relation rebuild of [DER-331](#der-331); the reading O of [DER-705](#der-705)
 - Derivation: [dag/derivations/01_pregenesis/der_706_rebuild_oneway.md](../dag/derivations/01_pregenesis/der_706_rebuild_oneway.md)
@@ -43427,8 +43430,8 @@ In lean4/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of 
 
 In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.
 
-- [Lean](../lean4/IncidenceLabelExchange.lean)
-- [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json)
+- DAG Lean source: [lean4/IncidenceLabelExchange.lean](../lean4/IncidenceLabelExchange.lean)
+- DAG verification receipt: [dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json](../dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json)
 - Discharges: [OWE-3978](#owe-3978)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)); the two-pole model of [DER-9140](#der-9140)
 - Derivation: [dag/derivations/01_pregenesis/der_707_label_exchange.md](../dag/derivations/01_pregenesis/der_707_label_exchange.md)
@@ -43441,8 +43444,8 @@ In lean4/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis
 
 In lean4/LinkCensus.lean (section 9 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md; formal distinctions for the one-incidence and two-incidence triples and for the three-incidence presentation count, and a performed Rust execution of the same loop for the class counts; none an operational specification). Poles are 0 .. 2*k. A presentation is any subset of the unordered pairs. It is faithful when the two poles of each incidence stay in different classes, and two-point when it is faithful and has exactly two classes. census_k1 is (2, 1, 1) and census_k2 is (64, 7, 2). Three incidences have 15 unordered pairs (edges_k3), so the presentation count is 32768 (census_k3_total). censusFrom_total says the first component of a fuel-bounded walk equals the starting total plus the fuel. The Rust function link_census returns (32768, 243, 64) on three incidences. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3979.
 
-- [Lean](../lean4/LinkCensus.lean)
-- [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json)
+- DAG Lean source: [lean4/LinkCensus.lean](../lean4/LinkCensus.lean)
+- DAG verification receipt: [dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json](../dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json)
 - Discharges: [OWE-3979](#owe-3979)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Derivation: [dag/derivations/01_pregenesis/der_708_link_census.md](../dag/derivations/01_pregenesis/der_708_link_census.md)
@@ -43455,8 +43458,8 @@ In lean4/LinkCensus.lean (section 9 of dag/derivations/01_pregenesis/owe_05/evid
 
 In lean4/TaggedCarrier.lean (section 1 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md; a finite distinction, not an operational specification). A carrier tagged by k : Bool is the pair (k, b). section_law says read k (sect k b) = b. onePerBit_read says each tag has one point for each bit. scopes_agree says the frame numeral is 7 on both tags. carriers_distinct says the two points with the same bit differ. iso is sect true composed with read false. iso_is_sb_ra records that composition. iso_preserves says the map keeps the bit. unique_readout_map says every other map that keeps the bit agrees with iso on every point. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3980.
 
-- [Lean](../lean4/TaggedCarrier.lean)
-- [Lean receipt](../dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json)
+- DAG Lean source: [lean4/TaggedCarrier.lean](../lean4/TaggedCarrier.lean)
+- DAG verification receipt: [dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json](../dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json)
 - Discharges: [OWE-3980](#owe-3980)
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 - Derivation: [dag/derivations/01_pregenesis/der_709_tagged_carrier.md](../dag/derivations/01_pregenesis/der_709_tagged_carrier.md)
@@ -44529,7 +44532,7 @@ In lean4/Computation/PhiOneDichotomyFixtures.lean, checks linear-size primal-dua
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
 
-In lean4/Reasoning/SummarySufficiency.lean, establishes that a summary map sigma preserves answers for a query q iff q is constant on every sigma-fibre, constructs the unique quotient evaluator on sufficient summaries, and shows that any fibre collision sigma(x) = sigma(y) with q(x) != q(y) refutes every summary-only decoder and triggers explicit refusal.
+On the supplied finite carrier the readout v after step descends through the summary s exactly when equal summaries imply equal readouts. The Lean construction uses the first matching carrier entry and a supplied fallback for unused summary values. A fibre collision with unequal readouts excludes a decoder on the carrier. The Lean checker characterizes this condition and the Hadamard fixture witnesses failure for the magnitude summary.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md) · [Lean](../lean4/Reasoning/SummarySufficiency.lean) · [Lean receipt](../dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json) · [Rust module](../code/rust/src/spine/information/summary_sufficiency.rs) · [Rust check](../code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -45936,6 +45939,50 @@ Preserved byte-locked archive package for Paper 030 (190_authority_firewall_and_
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/190_authority_firewall_and_verification_limits/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10605"></a>
+
+## DER-10605 · Finite observation adequacy for a declared capability profile
+
+**DERIVED** · `LEAN4_VERIFIED` · Unassigned
+
+For a supplied list of candidate models, a fixed observation map with decidable equality on observations, and a separately declared profile with a fallback value, equality of observations implies equality of profiles on the list exactly when a decoder recovers the profile there. With decidable profile equality the pair-separation criterion is equivalent. Cloning the observation preserves adequacy. Two candidate models pass the precommitted calibration scope and differ on a transfer task. The supplied transfer scope and threshold two separate them, while threshold one does not. Missing sources yield the same public record and preclude a decoder for that profile. An accessible source separates the two models in this fixture and absence stays distinct from a negative answer. The theorem takes the candidate list and profile as inputs.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/CognitiveWarfare/CapabilityAdequacy.lean) · [Lean receipt](../dag/derivations/cw_migration/capability_adequacy_verification.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10606"></a>
+
+## DER-10606 · Source-checking policies tie on the 27-case shared-schedule replay
+
+**DERIVED** · `RUST_VERIFIED` · Unassigned
+
+On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.
+
+- [DAG](../dag/derivation_dag.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md) · [ast06_strong_comparison.json](../experiments/institutional_dark_age/receipts/ast06_strong_comparison.json) · [blind_source_strong_control.rs](../code/cognitive_warfare/tests/blind_source_strong_control.rs)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `ast06_shared_probe_fixture_terms` (from [OWE-8040](#owe-8040))
+
+<a id="der-10607"></a>
+
+## DER-10607 · The distinct-voice suppression classifier refuses self-blocking
+
+**DERIVED** · `LEAN4_VERIFIED` · Unassigned
+
+For the Paper 011 Attempt type, a corrector equal to the blocking voice yields the notSuppression class and exposes zero payload. When the voices differ, the guard preserves the source-bound Papers009to014 classification. The logged distinct-voice fixture exposes payload 3, the dropped fixture is droppedSuppression, and the no-write-access fixture is notSuppression.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/CognitiveWarfare/SuppressionCorrection.lean) · [Lean receipt](../dag/derivations/cw_migration/suppression_correction_verification.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md) · [SourceAudit.lean](../experiments/institutional_dark_age/lean4/SourceAudit.lean)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8040"></a>
+
+## OWE-8040 · Supplied synthetic corpus and paired probe terms for AST-06
+
+**OWED** · `SUPPLIED_HOST_TERMS` · Unassigned
+
+The Rust fixture supplies seed 20261115, the 27 submissions, trusted receipt registry, synthetic probe replies, grading labels, two provenance-disjoint splits and a unit charge per probe call. Both rules get the same per-case probe schedule selected by the warrant audit and the same per-case probe budget. The control decides independently after reissuing the schedule. Only the grading harness uses fixture labels to score predictions. These terms specify the comparison without a claim about an external population.
+
+- [DAG](../dag/derivation_dag.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md)
+- Terms: `ast06_shared_probe_fixture_terms` (from [OWE-8040](#owe-8040))
 
 <a id="der-15100"></a>
 

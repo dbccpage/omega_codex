@@ -1,0 +1,1772 @@
+{
+  "created_at": "2026-11-20T03:29:30.694631+00:00",
+  "response_id": "resp_06a3512b596d4191006affbc7f00ec87d2ad28db400c943ed8",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "max_output_tokens": 64000,
+  "usage": {
+    "input_tokens": 84527,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 12145,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 12145
+      }
+    },
+    "output_tokens": 35777,
+    "output_tokens_details": {
+      "reasoning_tokens": 21035
+    },
+    "total_tokens": 120304
+  },
+  "store_ids": [
+    "vs_6afe8c5b70008191b26eb42c46186f49",
+    "vs_6aff20e304608191aae6483eab1d590b"
+  ],
+  "corpus": "all",
+  "section": null,
+  "balanced": true,
+  "filters": null,
+  "pre_retrieval": {
+    "query": "DER-10573 CW-M22-READMES GluingCycleRepairNotes FiniteSupportGluing CapBoundedElimination OWE-8032",
+    "literature_hits": [
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-BF4dsPfyit2v3LLySVmBvU",
+        "filename": "LIB-020459_leaky_forcing_extending_z.md",
+        "score": 0.7735199954406728,
+        "attributes": {
+          "source_name": "08_general_foundations/LIB-020459_leaky_forcing_extending_z.md",
+          "orig_ext": ".md",
+          "section": "08_general_foundations",
+          "sha256": "1cf1a259c7ad09bb56557c2b8908ac435253b6851a32ed86793f2b4636d30087",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-3jmDaADyPw8mVH5WiSCBof",
+        "filename": "LIB-014695_extremal_simplicial_distr.md",
+        "score": 0.7610317924755622,
+        "attributes": {
+          "sha256": "9cd9b2724fbd085d3604614a54d2ab526eb2823adc84dfb33f4b3058122d3e99",
+          "source_name": "LIB-014695_extremal_simplicial_distr.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-RKyayjr3qkNdDx2sv8EkkC",
+        "filename": "LIB-014103_memory_as_structured_traj.md",
+        "score": 0.7586733898138368,
+        "attributes": {
+          "sha256": "5fdb5f5afba27835cf381a113fec1d412425144fba240fc0d048f49bb7a0ec84",
+          "source_name": "LIB-014103_memory_as_structured_traj.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-BF4dsPfyit2v3LLySVmBvU",
+        "filename": "LIB-020459_leaky_forcing_extending_z.md",
+        "score": 0.7551488910301356,
+        "attributes": {
+          "source_name": "08_general_foundations/LIB-020459_leaky_forcing_extending_z.md",
+          "orig_ext": ".md",
+          "section": "08_general_foundations",
+          "sha256": "1cf1a259c7ad09bb56557c2b8908ac435253b6851a32ed86793f2b4636d30087",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-JM4H9XP3RHBLb3cf7HAa8u",
+        "filename": "LIB-012595_the_general_theory_o.md",
+        "score": 0.7284205620746139,
+        "attributes": {
+          "sha256": "947ae67c6fdb7d8042054f0e59e8d76cfc2bb6d4cb54913cc226a4cbb5e4e8f9",
+          "source_name": "LIB-012595_the_general_theory_o.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-RswiD1zWYuMQdnhmUhgRnZ",
+        "filename": "arxiv_2411.04766.md",
+        "score": 0.7183384306498285,
+        "attributes": {}
+      }
+    ],
+    "repo_hits": [
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+        "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+        "score": 0.7760187783253795,
+        "attributes": {
+          "orig_ext": ".md",
+          "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+          "section": "atlas",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "atlas/atlas_claim_ledger.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-Cj4uJzue5PokMqHWMWXNYf",
+        "filename": "omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md",
+        "score": 0.7585310982814956,
+        "attributes": {
+          "sha256": "95ebd9d481a75b7aae48654fe57babd838398cadda31cf62ff6e1db22bdc8509",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/der_10568_bulk_registration.md"
+        }
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-QmAFNzNpVixN5zFcm7Mafm",
+        "filename": "omega_codex__code__rust__checks__checks_g03__src__bqnf_exactness.rs.md",
+        "score": 0.7403987657039912,
+        "attributes": {
+          "orig_ext": ".rs",
+          "sha256": "15225d007482ec4254be95c3df3587bbd6df62956418edc2433638dcdd68383d",
+          "section": "code",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": true,
+          "repo_path": "code/rust/checks/checks_g03/src/bqnf_exactness.rs"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+        "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+        "score": 0.7357812123525594,
+        "attributes": {
+          "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+        }
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-S2byUSL11TWG8zQGQi8pWS",
+        "filename": "omega_codex__code__rust__src__presentation__observers__histories.rs.md",
+        "score": 0.7148670723992766,
+        "attributes": {
+          "sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09",
+          "orig_ext": ".rs",
+          "section": "code",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": true,
+          "repo_path": "code/rust/src/presentation/observers/histories.rs"
+        }
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-GJC1sAu8raAxKwCDxNXtYT",
+        "filename": "omega_codex__code__rust__checks__normal_forms__tests__composition_support__mod.rs.md",
+        "score": 0.7091418379798321,
+        "attributes": {
+          "orig_ext": ".rs",
+          "sha256": "a3366612fab3a9c892387580cdbaee990b54bb5fe61cc868487bfa90afe1d3d0",
+          "section": "code",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": true,
+          "repo_path": "code/rust/checks/normal_forms/tests/composition_support/mod.rs"
+        }
+      }
+    ]
+  },
+  "file_search_calls": [
+    {
+      "call_index": 0,
+      "output_index": 1,
+      "id": "fs_06a3512b596d4191006affbc8403b487d28ad7a0efbc876ac6",
+      "status": "completed",
+      "queries": [
+        "How is DER-10573 (CW-M22-READMES) registered in der_10568_bulk_registration, and how are FiniteSupportGluing, CapBoundedElimination, ContextGraphBoundary, PairwiseGlobalObstruction and OWE-8032 related to the 28 gluing, cycle, and cochain repair notes?",
+        "omega_codex FiniteSupportGluing.lean DER-10593 running_intersection_gluing source README.md Rust archived links finite_support_gluing.rs",
+        "omega_codex CapBoundedElimination.lean DER-10587 cap_bounded_elimination README.md elimination.rs exact paths Rust Lean",
+        "omega_codex ContextGraphBoundary.lean DER-10578 context_graph_boundary README.md archived code path",
+        "omega_codex PairwiseGlobalObstruction.lean DER-10577 pairwise_global_obstruction constraint_triangle.rs README.md terms boundary theorem"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4697,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M22) |\n| dag/derivations/bag_decomposed_probabilistic_repair/README.md | bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact repair on a supplied decomposition into bags | copied to dag/derivations/cw_migration/source/bag_decomposed_probabilistic_repair/README.md (M22) |\n| dag/derivations/balanced_erasure_recovery/REA"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-4cn9gPPECVXDFa6gEHXYbi",
+          "filename": "omega_codex__lean4__WitnessedDifference__HarmonicResidualL1.lean.md",
+          "store_id": null,
+          "score": 0.4652,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "/-- Every potential costs at least `4\u00b7|c|`. -/\ntheorem two_lower_bound (c u0 u1 u2 u3 : Int) :\n    4 * c.natAbs \u2264 twoCost (twoResidual (4 * c) u0 u1 u2 u3) := by\n  simp only [twoCost, twoResidual]\n  omega\n\n/-- The zero potential costs exactly `4\u00b7|c|`: the whole claim stays on the shared edge. -/\ntheorem two_attained (c : Int) : twoCost (twoResidual (4 * c) 0 0 0 0) = 4 * c.natAbs := by\n  simp only"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4268,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Triangle repair and the weight-versus-mix pair are already DER-51 and DER-173 |\n| dag/derivations/anomalon_pedagogy/aps/test_aps.py | f93529ce1af5a496549a66553a0b2ff5fa867dc9118a6f3cc85a8282c36f7560 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Python def module(name,. | none: pedagogy site or handoff; not a new theorem. Triangle repair and the weight-versus-mix pair are already DER-51"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-1ZFn9wrEgMdA8Tm9d4r4po",
+          "filename": "omega_codex__lean4__WitnessedDifference__ComplexTensorBalancing.lean.md",
+          "store_id": null,
+          "score": 0.4185,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "# `lean4/WitnessedDifference/ComplexTensorBalancing.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `lean4/WitnessedDifference/ComplexTensorBalancing.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb`\n\n```lean\n/-!\n# Integer coefficient laws of the decla"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+          "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+          "store_id": null,
+          "score": 0.411,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-31mAJmEFZbc97UyyNXFsQg",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10549_probabilistic_gluing.md",
+          "store_id": null,
+          "score": 0.3424,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10549_probabilistic_gluing.md` | **SHA-256:** `d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a`\n\n# Probabilistic gluing and cycle repair\n\nSide branch for the triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table. T"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-QDZMSRLs8ZJceTmD87D1co",
+          "filename": "omega_codex__dag__derivations__integration__tfqm_pfprust_2026-11-11__WAVE_T1_REPORT.md",
+          "store_id": null,
+          "score": 0.3408,
+          "attributes": {
+            "repo_path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/WAVE_T1_REPORT.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "397ab6a5d85b26c5024b0ab4ed718bb855b8d18e060b83b90fa0455024aaf029",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/integration/tfqm_pfprust_2026-11-11/WAVE_T1_REPORT.md` | **SHA-256:** `397ab6a5d85b26c5024b0ab4ed718bb855b8d18e060b83b90fa0455024aaf029`\n\n# Wave T1 integration report (TFQM and PFP Rust)\n\nDate: 2026-11-11. Base: origin/main `750d35e` (built on `f74d69d`, then main merged in; no Lean source of "
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-39A9KPJ8sjskPNneNUSUA6",
+          "filename": "omega_codex__dag__derivations__08_succession__der_147_carrying_map_obstruction_split_mono.md",
+          "store_id": null,
+          "score": 0.337,
+          "attributes": {
+            "repo_path": "dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3c722b47b6d50200a516d1306038b68d7f3870d3557034f7870404616d07bc8c",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md` | **SHA-256:** `3c722b47b6d50200a516d1306038b68d7f3870d3557034f7870404616d07bc8c`\n\n---\nid: \"DER-147\"\ncode: \"H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO\"\ntitle: \"Carrying Maps Along Changes Without Removal, Persisting Obstructions, and t"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-PDo9LKYcURBRiHPULUeMPp",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10509_paper001_contextual.md",
+          "store_id": null,
+          "score": 0.3361,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10509_paper001_contextual.md` | **SHA-256:** `ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb`\n\n# Paper 001 contextual prediction and self-certification\n\nSide branch for the contextual-prediction archive, anchored to existing nodes. The checked statements live"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-TZRqoQ2Nhm8ZQV26YQfw3D",
+          "filename": "omega_codex__lean4__FiniteQuantum__ContextualityObstruction.lean.md",
+          "store_id": null,
+          "score": 0.3328,
+          "attributes": {
+            "repo_path": "lean4/FiniteQuantum/ContextualityObstruction.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "f6bb18ace1f9f4a8cd8fb5e78fbe96a76b33a3b4f61a352928571e5ab9ce500c",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "contexts_X1]\n      exact h8\n    | n + 9 => omega\n\n  have h_geom := cabello_ray_incidence_identity g\n  exact odd_sum_nine_contradiction\n    (contextSumNat (contexts_X1 0) g)\n    (contextSumNat (contexts_X1 1) g)\n    (contextSumNat (contexts_X1 2) g)\n    (contextSumNat (contexts_X1 3) g)\n    (contextSumNat (contexts_X1 4) g)\n    (contextSumNat (contexts_X1 5) g)\n    (contextSumNat (contexts_X1 6) g)"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.332,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10576. The core-Rat Lean that some notes name is OWE-8032.\n\n- Rust modules: [code/cognitive_warfare/src/bounded_loss.rs](../code/cognitive_warfare/src/bounded_loss.rs), [code/cognitive_warfare"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-6c61kfpue5Vy2qvVaFoiDH",
+          "filename": "omega_codex__dag__derivations__01_pregenesis__der_19__evidence__minimal_chain__12_post_seal_adversary_and_roadmap.md",
+          "store_id": null,
+          "score": 0.331,
+          "attributes": {
+            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "51bed5c207b4a9c7d8c164ed10517096165e17451437ef2b310b368e2f386019",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Every surviving theorem from `19L57G1` (both the 27-file `A/lean4/Derivation/` chain and the 18 post-seal research folders), from `B/wdp` (Chapters 1\u20134, 6, 10), and from `docs/research_map.md` (`N19`\u2013`N25`) reconstructs into **six Lean 4.33.0 slices** in `omega_codex/lean/`:\n\n```mermaid\nflowchart TD\n  PD[\"Root 1: PrimitiveDifference.lean (149 LOC)<br/>WitnessedDifference, DiagonalIndistinguishable"
+        }
+      ]
+    },
+    {
+      "call_index": 1,
+      "output_index": 3,
+      "id": "fs_06a3512b596d4191006affbc92495887d29cbcc231b6f31776",
+      "status": "completed",
+      "queries": [
+        "\"OneClickGluing.lean\" \"one_click_gluing.rs\" archived_ray_parity README.md Lean Rust tests archived relative path",
+        "\"running_intersection_gluing\" \"FiniteSupportGluing.lean\" \"tests/finite_support_gluing.rs\" ../../../code",
+        "\"CapBoundedElimination.lean\" \"elimination.rs\" cap_bounded_elimination README Proof files Rust tests",
+        "\"M22\" der_10568_bulk_registration OWE-8032 core-Rat registry Rust checks cognitive_warfare",
+        "omega_codex strict claim hygiene forbidden words terms claim_hygiene scanner admissions presupposition dag derivation markdown"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.496,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M22) |\n| dag/derivations/bag_decomposed_probabilistic_repair/README.md | bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact repair on a supplied decomposition into bags | copied to dag/derivations/cw_migration/source/bag_decomposed_probabilistic_repair/README.md (M22) |\n| dag/derivations/balanced_erasure_recovery/REA"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-4cn9gPPECVXDFa6gEHXYbi",
+          "filename": "omega_codex__lean4__WitnessedDifference__HarmonicResidualL1.lean.md",
+          "store_id": null,
+          "score": 0.4848,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "/-- Balanced at the four vertices: residual in equals residual out. -/\ndef TwoBalanced (r : R5) : Prop :=\n  r.2.2.1 + r.2.2.2.2 = r.1 \u2227          -- vertex 0\n  r.1 = r.2.1 + r.2.2.2.1 \u2227            -- vertex 1\n  r.2.1 = r.2.2.1 \u2227                    -- vertex 2\n  r.2.2.2.1 = r.2.2.2.2                -- vertex 3\n\ndef twoCost (r : R5) : Nat :=\n  r.1.natAbs + r.2.1.natAbs + r.2.2.1.natAbs + r.2.2.2.1.na"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-2ScLTkKR1bEBj7p25zRAd9",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__archived_ray_parity__README.md",
+          "store_id": null,
+          "score": 0.449,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/archived_ray_parity/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a6be7eb98cea293d9a345e50427f0bbde375569c85a22398d12b323b0a2d4676",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/archived_ray_parity/README.md` | **SHA-256:** `a6be7eb98cea293d9a345e50427f0bbde375569c85a22398d12b323b0a2d4676`\n\n# Parity and exact gluing defect of the archived 18-ray table\n\nTwo archived drafts give the same nine bases in different orders. The [earlier draft](../../../at"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-F9Z9wU5gKdBJcsHADoswe8",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__one_click_matching__README.md",
+          "store_id": null,
+          "score": 0.3352,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/one_click_matching/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "ff30bfd449212aa1f95b28b5e55249598b50649f2263e12239684a9200bcf390",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Counting selected incidences gives\n\\[\nn=2m+x.\n\\]\nThe mutually selected rays form a matching in \\(G_{\\leftrightarrow}\\), since a context selects just one ray. Conversely, choose every ray in any matching at both of its endpoints and fill each uncovered context with any permitted choice. The resulting mutual matching contains the supplied matching. If the supplied matching is maximum, the resulting "
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-CCp63HfMYqnTixckkHHdcq",
+          "filename": "omega_codex__dag__derivations__cw_migration__PROGRESS.md",
+          "store_id": null,
+          "score": 0.3256,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-NNjoUitUWPbqNUSWWCfUGN",
+          "filename": "omega_codex__code__cognitive_warfare__tests__finite_support_gluing.rs.md",
+          "store_id": null,
+          "score": 0.3214,
+          "attributes": {
+            "repo_path": "code/cognitive_warfare/tests/finite_support_gluing.rs",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "code",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "538681360cc1af4f29c0fe403e978f367618e55620a6eb15b77463843b65436d",
+            "orig_ext": ".rs"
+          },
+          "text_preview": "# `code/cognitive_warfare/tests/finite_support_gluing.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/tests/finite_support_gluing.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `538681360cc1af4f29c0fe403e978f367618e55620a6eb15b77463843b65436d`\n\n```rust\nuse inquiry_boundary::archived_born_support::"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-FGeuQi725Pp96UrkAxqsPs",
+          "filename": "omega_codex__code__cognitive_warfare__src__archived_born_support.rs.md",
+          "store_id": null,
+          "score": 0.3164,
+          "attributes": {
+            "repo_path": "code/cognitive_warfare/src/archived_born_support.rs",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "code",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feb5970cb86f3211a749f46edf2d1bdebbf3cc8f951ab66c850e2d22a32225a7",
+            "orig_ext": ".rs"
+          },
+          "text_preview": "# `code/cognitive_warfare/src/archived_born_support.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/archived_born_support.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `feb5970cb86f3211a749f46edf2d1bdebbf3cc8f951ab66c850e2d22a32225a7`\n\n```rust\n//! Positive Born support for the archived 18-ray"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3091,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json](../dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json)\n- Rust modules: [code/rust/checks/checks_g03/src/bqnf_slice.rs](../code/rust/checks/checks_g03/src/bqnf_slice.rs)\n- Rust checks: [code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs](../code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs)\n- Document references: [dag/derivations/10_snf_retireme"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-Cj4uJzue5PokMqHWMWXNYf",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md",
+          "store_id": null,
+          "score": 0.3077,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "95ebd9d481a75b7aae48654fe57babd838398cadda31cf62ff6e1db22bdc8509",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- DER-10571 (M20): action_dependent_query_planning, adaptive_query_depth, certified_guarded_transition_planner, coarsest_intervention_quotient, exact_intervention_quotient, finite_prefix_budget, guarded_update_invariant, intervention_abstraction, intervention_correction_window, intervention_cost_certificate, intervention_enclosure_deadline, intervention_enclosure_threshold, intervention_enclosure_"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3071,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M22) |\n| dag/derivations/biased_cycle_parity_reduction/README.md | d3a4cf813352ee8f0e5c65e75c900ca6a813dc29e447084f6e2a91f03a5be1ab | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Edge-disagreement criterion for binary cycles | copied to dag/derivations/cw_migration/source/biased_cycle_parity_reduction/README.md (M22) |\n| dag/derivations/binary_comparison_parity/README.md | 77d772e90"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-Y6ZgXoySaoUt3uFvr5GGhV",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__and_baker_transcendence_claude-fable-5-1_51839757b9.md",
+          "store_id": null,
+          "score": 0.3056,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004159_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a9a8a4ed1675bd002b096c32b3563930e5cef14a8899379a90adddcd8677f2ec",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004159_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md` | **SHA-256:** `a9a8a4ed1675bd002b096c32b3563930e5cef14a8899379a90adddcd8677f2ec`\n\n# Output: round_2_purity_dissip"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.2969,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Integer simulation kernels keep nonnegativity and row mass, compose, and transfer risk. Scaled weak duality and a zero gap certify replayed linear-program candidates. The module also checks deficiency event, binary erasure, prior-weighted, and least-favourable bounds, report recovery and compression bounds, erasure overlap and refill bounds, priced recovery columns, and recovery segment and pertur"
+        }
+      ]
+    },
+    {
+      "call_index": 2,
+      "output_index": 5,
+      "id": "fs_06a3512b596d4191006affbc987fbc87d287c526f9766350e5",
+      "status": "completed",
+      "queries": [
+        "\"../../../lean4/CapBoundedElimination.lean\" \"elimination.rs\"",
+        "dag/derivations/cw_migration/source/probabilistic_gluing/README.md WeightedProfileDefect links \"code/rust\" running_intersection.rs archived tests",
+        "lean4/CognitiveWarfare/Source/FiniteSupportGluing.lean sep coordinate root running intersection subtree support join",
+        "code/cognitive_warfare/Cargo.toml inquiry-boundary sha2 dev-dependencies autotests Rust digest",
+        "omega_codex claim hygiene forbidden vocabulary blacklist English prose terms instead of presupposition admission allowed terms lint strict claim_hygiene"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-4cn9gPPECVXDFa6gEHXYbi",
+          "filename": "omega_codex__lean4__WitnessedDifference__HarmonicResidualL1.lean.md",
+          "store_id": null,
+          "score": 0.5314,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "/-- Balanced at the four vertices: residual in equals residual out. -/\ndef TwoBalanced (r : R5) : Prop :=\n  r.2.2.1 + r.2.2.2.2 = r.1 \u2227          -- vertex 0\n  r.1 = r.2.1 + r.2.2.2.1 \u2227            -- vertex 1\n  r.2.1 = r.2.2.1 \u2227                    -- vertex 2\n  r.2.2.2.1 = r.2.2.2.2                -- vertex 3\n\ndef twoCost (r : R5) : Nat :=\n  r.1.natAbs + r.2.1.natAbs + r.2.2.1.natAbs + r.2.2.2.1.na"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4794,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M22) |\n| dag/derivations/bag_decomposed_probabilistic_repair/README.md | bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact repair on a supplied decomposition into bags | copied to dag/derivations/cw_migration/source/bag_decomposed_probabilistic_repair/README.md (M22) |\n| dag/derivations/balanced_erasure_recovery/REA"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-4cn9gPPECVXDFa6gEHXYbi",
+          "filename": "omega_codex__lean4__WitnessedDifference__HarmonicResidualL1.lean.md",
+          "store_id": null,
+          "score": 0.4475,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "theorem two_harmonic_balanced (c : Int) : TwoBalanced (2 * c, c, c, c, c) := by\n  refine \u27e8?_, ?_, rfl, rfl\u27e9\n  \u00b7 show c + c = 2 * c\n    omega\n  \u00b7 show 2 * c = c + c\n    omega\n\n/-- A balanced residual of the claim `4c` on the shared edge is `(2c, c, c, c, c)`. -/\ntheorem two_balanced_unique (c u0 u1 u2 u3 : Int)\n    (h : TwoBalanced (twoResidual (4 * c) u0 u1 u2 u3)) :\n    twoResidual (4 * c) u0 u1 "
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-8bpbvCwK9kcGSTQoq2T9VJ",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__componentwise_probabilistic_repair__README.md",
+          "store_id": null,
+          "score": 0.4174,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/componentwise_probabilistic_repair/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "78e0ff1aef6e28283eb660eb0f8ed5a396e162e09178225f802a98d9bf372757",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/componentwise_probabilistic_repair/README.md` | **SHA-256:** `78e0ff1aef6e28283eb660eb0f8ed5a396e162e09178225f802a98d9bf372757`\n\n# Exact probabilistic repair by cover components\n\nThe archived probabilistic defect is the entrywise \\(L_1\\) distance from the observed context t"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-Cj4uJzue5PokMqHWMWXNYf",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md",
+          "store_id": null,
+          "score": 0.3159,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "95ebd9d481a75b7aae48654fe57babd838398cadda31cf62ff6e1db22bdc8509",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- DER-10571 (M20): action_dependent_query_planning, adaptive_query_depth, certified_guarded_transition_planner, coarsest_intervention_quotient, exact_intervention_quotient, finite_prefix_budget, guarded_update_invariant, intervention_abstraction, intervention_correction_window, intervention_cost_certificate, intervention_enclosure_deadline, intervention_enclosure_threshold, intervention_enclosure_"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3088,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | ba9b9eb98c91840ab6c8b49b3e3027011089814c45eeaf81cad6c13625dbebde | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact probabilistic gluing repair on finite covers | copied to dag/derivations/cw_migration/source/probabilistic_gluing/README.md (M22) |\n| dag/derivations/probabilistic_running_intersection/README.md | 65d64cac694183e732017d94cd6d5e96b2af60dd58e03d0c8d04779072321712 | 9b"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3065,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M21) |\n| dag/derivations/priced_recovery_columns/README.md | 269fee288292be07e951a6fa873d988f8a23bd18f500246912b47645f810dd31 | b19ec4ef3b4e750b090395beedecd54bf878e28a | 2026-11-16 | Exact recovery by pricing omitted kernel columns | copied to dag/derivations/cw_migration/source/priced_recovery_columns/README.md (M21) |\n| dag/derivations/prior_erasure_marginals/README.md | ef7d2be18ab9c5eceb5"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2984,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "lean\", | copied to dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json (M18) |\n| dag/derivations/bell_neg_mass_next20/replay_next20.py | 95e4cac20ca728ce7bb3aef55b18f4cae4a6f82c16dce9e4b04a1d3fa7078d26 | 29b4405cbd9bff239b43602a1753760fa9d9114a | 2026-11-16 | Replay twenty archived BellNegMass declarations with the repo Lean toolchain. | none: Python, not carried (no Python in om"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2968,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M18) |\n| dag/derivations/odd_cycle_repair/README.md | 7de91c3341d26b05c2f02e95a6d943c8c9f562b890bb37c8ab4617a731d67fe2 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact priced repair on an odd-parity binary cycle | copied to dag/derivations/cw_migration/source/odd_cycle_repair/README.md (M22) |\n| dag/derivations/one_click_matching/README.md | ff30bfd449212aa1f95b28b5e55249598b5"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-SUL9UfA7QynUf8ztun5VPk",
+          "filename": "omega_codex__dag__derivations__08_succession__der_93_regime4_admission_acyclicity.md",
+          "store_id": null,
+          "score": 0.296,
+          "attributes": {
+            "repo_path": "dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "f4023c67c2d33ff9e8595af0566018b4d9fb140c5672a1c2125a13eb9bfcb32b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md` | **SHA-256:** `f4023c67c2d33ff9e8595af0566018b4d9fb140c5672a1c2125a13eb9bfcb32b`\n\n---\nid: \"DER-93\"\ncode: \"OMEGA-REGIME4-ADMISSION-ACYCLICITY\"\ntitle: \"Regime4 Admission Acyclicity, Instance Retention, and No Encoded Two-Cycle\"\nstage: \"08_su"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2958,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.2938,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))\n\n<a id=\"der-10584\"></a>\n\n## DER-10584 \u00b7 Situated-practice replay fixtures copied, no check binds them yet\n\n**OWED** \u00b7 `OPEN_PROOF_OBLIGATION`\n\nThe situated-practice replay attempts N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_con"
+        }
+      ]
+    },
+    {
+      "call_index": 3,
+      "output_index": 7,
+      "id": "fs_06a3512b596d4191006affbca0f7b087d29675a2b2350bc912",
+      "status": "completed",
+      "queries": [
+        "\"Pairwise satisfiability and global obstruction\" \"constraint_triangle.rs\" \"Lean\" readme Rust proof links",
+        "\"Exact elimination subject to a bag-size cap\" \"CapBoundedElimination.lean\" Rust tests links README.md",
+        "\"ContextGraphBoundary.lean\" \"../../../code/rust\" context graph boundary",
+        "\"running-intersection\" \"../../../lean4/FiniteSupportGluing.lean\" README separator finite support Rust tests",
+        "\"sha2\" \"inquiry_boundary\" \"Cargo.toml\" code/cognitive_warfare dependencies Rust"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-TzHortvqJAEitcCVuE4vud",
+          "filename": "omega_codex__dag__derivations__06_wdp__tfq_0549_wdp_degree_k_torsion_balance.md",
+          "store_id": null,
+          "score": 0.4305,
+          "attributes": {
+            "repo_path": "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8cd884e074cff340e7bf68231280f59a4beef2a6d01568d43490a850c7a58511",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md` | **SHA-256:** `8cd884e074cff340e7bf68231280f59a4beef2a6d01568d43490a850c7a58511`\n\n---\nid: \"TFQ-0549\"\ncode: \"PGW-WDP-DEGREE-K-TORSION-BALANCE\"\ntitle: \"wdp-degree-k-torsion-balance\"\nstage: \"06_wdp\"\nstatus: \"SOURCE_RECORD\"\nuuid: \"efae4646-2dbd-5c7"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-SKWX8vKAdVAXjdqzyv8QfC",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__elimination_bags_probabilistic_repair__README.md",
+          "store_id": null,
+          "score": 0.3379,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/elimination_bags_probabilistic_repair/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "48a6ed6599cc8f470c28338191a766057b6b764e1fbf434e9c0caaf72a7fa3ea",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/elimination_bags_probabilistic_repair/README.md` | **SHA-256:** `48a6ed6599cc8f470c28338191a766057b6b764e1fbf434e9c0caaf72a7fa3ea`\n\n# Constructing probabilistic repair bags by elimination\n\nThe archived probabilistic repair objective can be evaluated exactly on a running-int"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1LH4vAe2Jvp5Th5fJyCB9N",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__running_intersection_local_repair__README.md",
+          "store_id": null,
+          "score": 0.318,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/running_intersection_local_repair/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "30626b1d2799ce50cfad08db8025245f9ae439067ad018a0c22ff2fa445a172b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/running_intersection_local_repair/README.md` | **SHA-256:** `30626b1d2799ce50cfad08db8025245f9ae439067ad018a0c22ff2fa445a172b`\n\n# Exact running-intersection repair with local tables\n\nThe archived defect is the entrywise \\(L_1\\) distance from the observed context laws to the"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-NUn1S8jXdSLThVZJZXShNC",
+          "filename": "omega_codex__dag__derivations__06_wdp__tfq_0558_wdp_handoff_to_l1.md",
+          "store_id": null,
+          "score": 0.3177,
+          "attributes": {
+            "repo_path": "dag/derivations/06_wdp/tfq_0558_wdp_handoff_to_l1.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "2adda3b77e1146fffbff28fb58b8bfc9668fc482dab142ae08669ada59180d7a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/06_wdp/tfq_0558_wdp_handoff_to_l1.md` | **SHA-256:** `2adda3b77e1146fffbff28fb58b8bfc9668fc482dab142ae08669ada59180d7a`\n\n---\nid: \"TFQ-0558\"\ncode: \"PGW-WDP-HANDOFF-TO-L1\"\ntitle: \"wdp-handoff-to-l1\"\nstage: \"06_wdp\"\nstatus: \"OPEN_OBLIGATION\"\nuuid: \"315f5352-fe40-5e3f-89d1-0633412de97d\"\nparents:\n "
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-HVTjTFopLWoxTxx6HHBGy1",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__context_graph_boundary__README.md",
+          "store_id": null,
+          "score": 0.3154,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/context_graph_boundary/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "37692d890f125ea0e75949d91a69c117556e24eaa8be46fe0945236cfc168548",
+            "orig_ext": ".md"
+          },
+          "text_preview": "## Nearest boundary and archived obstruction\n\nAny boundary differs from an odd target on at least one vertex in each component with odd target mass. The walk construction differs precisely at those roots. Thus the minimum Hamming distance to the boundary image is the number of odd components. Rust constructs the same residual using a breadth-first spanning forest. In reverse discovery order it sel"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3088,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "## DER-10577 \u00b7 Three pairwise-satisfiable constraints with no common point\n\n**DERIVED** \u00b7 `LEAN4_AND_RUST_VERIFIED`\n\nIn CognitiveWarfare.Source.PairwiseGlobalObstruction, 3 theorems check the following. On points with three Bool coordinates and the constraints a = b, b = c, and c different from a, each pair of constraints has a common point, each constraint has points with every single-coordinate "
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-M9sa6i3B5HkDriGCXVetPd",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0684_evaluator_authorization_boundary_factorization_obstruction.md",
+          "store_id": null,
+          "score": 0.3041,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0684_evaluator_authorization_boundary_factorization_obstruction.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "31aa2ccc8df1d5c5e449506ddc4d7fd4e164ca05c166c74d0e1a0ed5e588204c",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0684_evaluator_authorization_boundary_factorization_obstruction.md` | **SHA-256:** `31aa2ccc8df1d5c5e449506ddc4d7fd4e164ca05c166c74d0e1a0ed5e588204c`\n\n---\r\nid: \"TFQ-0684\"\r\ncode: \"PO-FACTORIZATION-EVAL-AUTH-FACTOR\"\r\ntitle: \"evaluator-authorization-boundary-factorizatio"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3028,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "`rp2_cell_h1`, `klein_cell_h1`, `torus_cell_h1`, `moore3_h1`, `moore3_invisible_mod2`, `cell_torsion_witnesses`, `rp2_snf_cert`, `rp2_invariant_factors`, `rp2_inverses_two_sided`, `rp2_h2_criterion`, `rp2_h2_two_classes`, `rp2_d2_cert`, `rp2_h1_torsion_witness`, `rp2_bockstein_nonzero`, `cell_bockstein_values`, `moore4_bockstein_zero`, `flat_class_counts`, `rank_cert_instance`\n- Verification recei"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-AsVbV9NBuFmbbvmt6hfwdE",
+          "filename": "omega_codex__lean4__WitnessedDifference__F2WitnessTrichotomy.lean.md",
+          "store_id": null,
+          "score": 0.3005,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/F2WitnessTrichotomy.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "31804958d4f02035ef4ff57fb1d7864a444748e607c23c4bc32edc55e4a63006",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "# `lean4/WitnessedDifference/F2WitnessTrichotomy.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `lean4/WitnessedDifference/F2WitnessTrichotomy.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `31804958d4f02035ef4ff57fb1d7864a444748e607c23c4bc32edc55e4a63006`\n\n```lean\nimport WitnessedDifference.FiniteWindowObstructio"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-LvrTmZtjyCm6AyxfCWN8vh",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__bag_decomposed_probabilistic_repair__README.md",
+          "store_id": null,
+          "score": 0.299,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/bag_decomposed_probabilistic_repair/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05",
+            "orig_ext": ".md"
+          },
+          "text_preview": "\\]\nThe two directions show that every rational budget is feasible for joint repair exactly when it is feasible for the bag LP. Observations can repeat or overlap, and a bag may host several observations or none. The running-intersection condition belongs to the bags.\n\nThe solver uses a variable for every bag word and two absolute-deviation rows for every observed context cell. Each prediction is t"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-LreR7uoXNZpz4BXtT5szNy",
+          "filename": "omega_codex__dag__derivations__architecture_review__2026-11-13__architecture_foundations_review_2026-11-13.md",
+          "store_id": null,
+          "score": 0.2967,
+          "attributes": {
+            "repo_path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "685fce2befa7608f586e856a7828d7d7f58386ef8a5eb11dec6af9d3f87e6dc7",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Nonnegativity of those two cells gives False. The three Codex marginal predicates supply all seven statistics used by the bridge. Codex also gives a signed table satisfying all three marginal predicates. The two source obstruction declarations and the three arithmetic probe declarations use propext and Quot.sound. The signed-table declaration uses no axioms. [LGGR identity](https://github.com/dbcc"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-M9sa6i3B5HkDriGCXVetPd",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0684_evaluator_authorization_boundary_factorization_obstruction.md",
+          "store_id": null,
+          "score": 0.2966,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0684_evaluator_authorization_boundary_factorization_obstruction.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "31aa2ccc8df1d5c5e449506ddc4d7fd4e164ca05c166c74d0e1a0ed5e588204c",
+            "orig_ext": ".md"
+          },
+          "text_preview": "rs\"\r\n  integration: \"code/rust/tests/port/po/integration.rs\"\r\n  e2e: \"code/rust/tests/port/po/e2e.rs\"\r\n  mutation: \"code/rust/tests/port/po/mutation.rs\"\r\nclaim_hygiene: \"STRICT_COMPLIANT\"\r\n---\r\n\r\n# TFQ-0684: Evaluator Authorization Boundary Factorization Obstruction\r\n\r\n## \u00a71. Mathematical Statement\r\n\r\n### 1.1 Context & Scope\r\nThis derivation manuscript specifies the formal mathematical structure, "
+        }
+      ]
+    },
+    {
+      "call_index": 4,
+      "output_index": 9,
+      "id": "fs_06a3512b596d4191006affbca8986887d2905cebb520e6d492",
+      "status": "completed",
+      "queries": [
+        "\"DER-10593\" \"FiniteSupportGluing\" local global sections forest Lean theorem source atlas claim ledger",
+        "\"Exact elimination subject to a bag-size cap\" \"Rust\" \"[\" Cap-bound search cap_bounded_elimination README files",
+        "\"Pairwise satisfiability and global obstruction\" three Boolean constraints Lean proof ../../.. Rust module triangle M22 README",
+        "LIB-014695_extremal_simplicial_distr cycle scenarios arbitrary outcomes gluing simplicial distributions contextual vertices",
+        "code/cognitive_warfare/Cargo.toml inquiry-boundary sha2 = digest Sha256 rust verify_repository tests dependencies sha2"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-PAA2iquuaQrdj3z5xsJXiP",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__icial_coboundary_defect_claude-fable-5-1_cfc6555573.md",
+          "store_id": null,
+          "score": 0.3252,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004952_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "6e46c678e134109f6815a169ecbfb5fab97c024ef36c60b32c43eaf37b21ef31",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Coboundary Defect, Latency Gluing, No-Self-Tomography\r\n\r\n**Campaign:** `FABLE_5_1_QUANTUM_RELATIONAL_RSI_DERIVATION` \u00b7 **Round 3/4**\r\n**Execution note:** No Lean, Cargo, or solver ran. All vector, parity, and rational arithmetic below is hand-computed and not machine-checked. Rounds 1\u20132 (Theorem Q.1, Lemma Q.2 descent, Lemma Q.3 purity, Theorem Q.2 lift exhaustion) are referenced, not re-derived, "
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-RthjeHRQXLxwnjoygGpNcM",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__0__tive_extensions_and_projection_residuals_c0d7042da8.md",
+          "store_id": null,
+          "score": 0.3174,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "63266b6c5b0462bf0936f00c41199fb84acdb42d29d15d785dd47da26d53e63a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/036_bell_positive_extensions_and_projection_residuals.md` | **SHA-256:** `63266b6c5b0462bf0936f00c41199fb84acdb42d29d15d785dd47da26d53e63a`\n\n<div align=\"center\">\n\n# Bell's Theorem as a Positive-Extension Obstruction\n\n###"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-RE7kgUtxnPvX2x8MGpvRwf",
+          "filename": "omega_codex__atlas__lggr__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3151,
+          "attributes": {
+            "repo_path": "atlas/lggr/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "f74e9f969952ff96be183af2d808e0f2697710f132d0ddb0d7f1f32132fe76ce",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Hence \\(\\Delta_E=-1\\).<br><br>Lean evidence: claim-ledger row **M3**.<br><br>Define *product sufficiency* by requiring the recovered global coordinate to<br>equal the local product. Under weak sufficiency this is exactly evaluator<br>factorization:<br><br>\\[<br>R_3=E_1E_2 \\quad\\Longleftrightarrow\\quad E_G=E_1E_2.<br>\\]<br><br>The Python census evaluates this equivalence on every 8-bit Boolean boun"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-PAA2iquuaQrdj3z5xsJXiP",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__icial_coboundary_defect_claude-fable-5-1_cfc6555573.md",
+          "store_id": null,
+          "score": 0.3147,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004952_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "6e46c678e134109f6815a169ecbfb5fab97c024ef36c60b32c43eaf37b21ef31",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### 1.2 Correction: the prompt's $\\Phi_1$ vanishes identically\r\n\r\nThe prompt defines $\\delta(u,v)=s_v|_{uv}-s_u|_{uv}$ from a family of local sections $(s_u)$, i.e. $\\delta=d^0s$, and then sets $\\Phi_1([\\delta])=\\sum_\\sigma|(d^1\\delta)(\\sigma)|$. Since $d^1d^0=0$ in any \u010cech complex, $d^1\\delta=0$ on every 2-face for every choice of $(s_u)$, so this $\\Phi_1$ is $0$ for every empirical model, conte"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-3jmDaADyPw8mVH5WiSCBof",
+          "filename": "LIB-014695_extremal_simplicial_distr.md",
+          "store_id": null,
+          "score": 0.3147,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-014695_extremal_simplicial_distr.md",
+            "section": "markdown",
+            "sha256": "9cd9b2724fbd085d3604614a54d2ab526eb2823adc84dfb33f4b3058122d3e99",
+            "orig_ext": ".md"
+          },
+          "text_preview": "---\nid: LIB-014695\nindex: 014695\ntitle: Extremal simplicial distributions on cycle scenarios with arbitrary outcomes\nauthors:\n- Unspecified\ndomain: sheaf_theory_and_cohomology\nsubdomain: cohomology_and_sheaves\nkey_concepts:\n- sheaf_theory\n- cohomology\n- quantum_foundations\nsummary: Extremal simplicial distributions on cycle scenarios with arbitrary outcomes\n  ======================================"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-YVP6GBHbvh3zicP4qKZVt2",
+          "filename": "tfqm__atlas__archive__finite_quantum_mechanics__finite_quantum_mechanics.md",
+          "store_id": null,
+          "score": 0.3115,
+          "attributes": {
+            "repo_path": "atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "85ca7b22b1c1e360a4c17ad8a9e0bddae03433592585b01d23a74cd09c82929e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Identity control passes the same\nsufficiency test. Reporting the pulled-back future effect also restores\nsufficiency on this family. This is the finite protected-question\ncriterion and the phase-blind descent obstruction on an exact\nfixture. A pass on these two states does not prove sufficiency for every\npreparation or every future control.\n\n**Test 2: positive Bell gluing.** Supply the four binary"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-3jmDaADyPw8mVH5WiSCBof",
+          "filename": "LIB-014695_extremal_simplicial_distr.md",
+          "store_id": null,
+          "score": 0.3115,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-014695_extremal_simplicial_distr.md",
+            "section": "markdown",
+            "sha256": "9cd9b2724fbd085d3604614a54d2ab526eb2823adc84dfb33f4b3058122d3e99",
+            "orig_ext": ".md"
+          },
+          "text_preview": "While binary outcome measurements\nin these scenarios are well understood, the generalization to arbitrary outcomes remains less ex-\nplored, except in specific cases. In this work, we employ homotopical methods in the framework\nof simplicial distributions to characterize all contextual vertices of the non-signaling polytope\ncorresponding to cycle scenarios with arbitrary outcomes. Additionally, our"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-SKWX8vKAdVAXjdqzyv8QfC",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__elimination_bags_probabilistic_repair__README.md",
+          "store_id": null,
+          "score": 0.307,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/elimination_bags_probabilistic_repair/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "48a6ed6599cc8f470c28338191a766057b6b764e1fbf434e9c0caaf72a7fa3ea",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/elimination_bags_probabilistic_repair/README.md` | **SHA-256:** `48a6ed6599cc8f470c28338191a766057b6b764e1fbf434e9c0caaf72a7fa3ea`\n\n# Constructing probabilistic repair bags by elimination\n\nThe archived probabilistic repair objective can be evaluated exactly on a running-int"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-Am8CuFozbxZRch1xdV5rzu",
+          "filename": "omega_codex__atlas__archive__140_speculative_source_packet_2026_11_10__grothendieck_construction.md",
+          "store_id": null,
+          "score": 0.3067,
+          "attributes": {
+            "repo_path": "atlas/archive/140_speculative_source_packet_2026_11_10/grothendieck_construction.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "9823ccd6647b60703e971b7f5946db0c2c0d78a599f9aac76e31c97acef44821",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/140_speculative_source_packet_2026_11_10/grothendieck_construction.md` | **SHA-256:** `9823ccd6647b60703e971b7f5946db0c2c0d78a599f9aac76e31c97acef44821`\n\n--- yaml\ntitle: 002_grothendieck_construction\nfile_name: 002_grothendieck_construction.md\nfile_location: ~/anomalon_kernel/docs/research/fsp/p"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-3jmDaADyPw8mVH5WiSCBof",
+          "filename": "LIB-014695_extremal_simplicial_distr.md",
+          "store_id": null,
+          "score": 0.3054,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-014695_extremal_simplicial_distr.md",
+            "section": "markdown",
+            "sha256": "9cd9b2724fbd085d3604614a54d2ab526eb2823adc84dfb33f4b3058122d3e99",
+            "orig_ext": ".md"
+          },
+          "text_preview": "(17)\nSetting the middle two equations equal implies that \u03b12 = \u03b14 that in turn implies that \u03b21 = \u03b22 =\n\u03b23/2, from which normalization gives \u03b21 = \u03b22 = 1/4 and \u03b23 = 1/2. We substitute these into\n19\n\n<!-- Page 20 -->\nEquation (17) to obtain that\n\u03b12\n2 + \u03b13\n3 = \u03b13\n3 + \u03b14\n2 = \u03b13\n3 + \u03b14\n2 = 1/4.\nTogether with the normalization we obtain that \u03c1A|\u03c31 = P and \u03c1A|\u03c32 = Q. The uniqueness of the\nsolution implies t"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-LreR7uoXNZpz4BXtT5szNy",
+          "filename": "omega_codex__dag__derivations__architecture_review__2026-11-13__architecture_foundations_review_2026-11-13.md",
+          "store_id": null,
+          "score": 0.3001,
+          "attributes": {
+            "repo_path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "685fce2befa7608f586e856a7828d7d7f58386ef8a5eb11dec6af9d3f87e6dc7",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Nonnegativity of those two cells gives False. The three Codex marginal predicates supply all seven statistics used by the bridge. Codex also gives a signed table satisfying all three marginal predicates. The two source obstruction declarations and the three arithmetic probe declarations use propext and Quot.sound. The signed-table declaration uses no axioms. [LGGR identity](https://github.com/dbcc"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-3jmDaADyPw8mVH5WiSCBof",
+          "filename": "LIB-014695_extremal_simplicial_distr.md",
+          "store_id": null,
+          "score": 0.2991,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-014695_extremal_simplicial_distr.md",
+            "section": "markdown",
+            "sha256": "9cd9b2724fbd085d3604614a54d2ab526eb2823adc84dfb33f4b3058122d3e99",
+            "orig_ext": ".md"
+          },
+          "text_preview": ". . . . . . . . . . .\n16\n5.3\n(2, 3, 3) Bell scenario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n17\n\u2217Author to whom any correspondence should be addressed. Email: <cihan.okay@bilkent.edu.tr>\n1\narXiv:2406.19961v2  [quant-ph]  5 Jan 2026\n\n<!-- Page 2 -->\n6\nConclusion\n20\n1\nIntroduction\nSimplicial distributions [1] are a recent framework for studying contextuality that exte"
+        }
+      ]
+    },
+    {
+      "call_index": 5,
+      "output_index": 12,
+      "id": "fs_06a3512b596d4191006affbcc2768887d2871924ecc3ebfd97",
+      "status": "completed",
+      "queries": [
+        "code/cognitive_warfare/tests/probabilistic_gluing.rs mod common_separator #[test] include! componentwise tests 32 probabilistic_gluing",
+        "code/cognitive_warfare/tests/cochain_exactness.rs tests code/cognitive_warfare/tests/binary_cycle_feasibility.rs #[test] mod",
+        "omega_codex__dag__derivations__cw_migration__source__pairwise_global_obstruction__README.md grid triangle implementation links",
+        "omega_codex__lean4__CognitiveWarfare__Source__FiniteSupportGluing.lean.md agreement join forest separator",
+        "\"four-part\" claim hygiene what it supports what it does not support narrowest defensible claim next test needed omega_codex terms"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-EFjiQkVTnTSCA9tiqHuwUs",
+          "filename": "tfqm__dag__derivations__independent__tfq-0027.md",
+          "store_id": null,
+          "score": 0.4369,
+          "attributes": {
+            "repo_path": "dag/derivations/independent/tfq-0027.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "4720e3b14a8cbd794a1fd2499e639b953468959631d3ad3953d53aa1b8f0b1c9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "## 4. Claim Hygiene\n1. **What it supports**: Exact rational `wilson_species_count` shell selection (`1, 4, 6, 4, 1`), non-anticommutation of scalar Wilson terms with `\u03b3\u2081, \u03b3\u2082, \u03b3\u2085`, `zero_mode_count = s*N^d - rank`, zero corner species for even-`N` antiperiodic twists, and non-equivalence between `IntegralRefinementC3C6.lean` and the lattice Dirac doubling obstruction.\n2. **What it does not support*"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-4TznoLC1uNZFQ2Uxm13AsC",
+          "filename": "tfqm__dag__derivations__overclaim__reviews__2026-10-24_campaign-tfq-0039-precommit.md",
+          "store_id": null,
+          "score": 0.4187,
+          "attributes": {
+            "repo_path": "dag/derivations/overclaim/reviews/2026-10-24_campaign-tfq-0039-precommit.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "e3891c4060e44ea554a388833ab781c24d7c30a136f13178ae292436b7906f8d",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `theory_of_finite_quantum_mechanics` (`f80d98a507de34edfb3e77527ffd59ffc73ae73b`) | **Path:** `dag/derivations/overclaim/reviews/2026-10-24_campaign-tfq-0039-precommit.md` | **SHA-256:** `e3891c4060e44ea554a388833ab781c24d7c30a136f13178ae292436b7906f8d`\n\n# Pre-Commit Claim Hygiene Review: `TFQ-0039` (`FINITE_QCD`)\n\n- **Date**: 2026-10-24\n- **Branch**: `campaign/tfq-0039`\n- **Node"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-BwhiMmpqanJiJPHK8Cu2XZ",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__vation_controls__gen_wdp_o03__derivation_aa2af54832.md",
+          "store_id": null,
+          "score": 0.4141,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/gen_wdp_o03/derivation.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "b0a7f14952b6027af6ec099b2e506df2ba8fe145c0faa8d95d1b692c3183c914",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/gen_wdp_o03/derivation.md` | **SHA-256:** `b0a7f14952b6027af6ec099b2e506df2ba8fe145c0faa8d95d1b692c3183c914`\n\n# GEN-WDP-O03: Dynamic carrier transport, context restriction, composition, higher fillers\n\n**"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-8bpbvCwK9kcGSTQoq2T9VJ",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__componentwise_probabilistic_repair__README.md",
+          "store_id": null,
+          "score": 0.3832,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/componentwise_probabilistic_repair/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "78e0ff1aef6e28283eb660eb0f8ed5a396e162e09178225f802a98d9bf372757",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/componentwise_probabilistic_repair/README.md` | **SHA-256:** `78e0ff1aef6e28283eb660eb0f8ed5a396e162e09178225f802a98d9bf372757`\n\n# Exact probabilistic repair by cover components\n\nThe archived probabilistic defect is the entrywise \\(L_1\\) distance from the observed context t"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-HaoSiDs6NueoXZHYBf5CFj",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md",
+          "store_id": null,
+          "score": 0.3624,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "41853bac55ced43f5f0bf170de3674d15736ff48949e9748de805f140301f2bf",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md` | **SHA-256:** `41853bac55ced43f5f0bf170de3674d15736ff48949e9748de805f140301f2bf`\n\n---\nid: \"TFQ-0610\"\ncode: \"PGW-PO-000-TDVP-DUHAMEL\"\ntitle: \"po000-tdvp-duhamel-lieb-robinson-bound\"\nstage: \"03_finite_obstruction\"\nstatus:"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-NSv5nLDkeNQ55FbiCKWgqc",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
+          "store_id": null,
+          "score": 0.3589,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "629eb75c4c6519be520ab94462fb2808b86535e3b14f92894083a0ddf082c8f5",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md` | **SHA-256:** `629eb75c4c6519be520ab94462fb2808b86535e3b14f92894083a0ddf082c8f5`\n\n---\nid: \"TFQ-0324\"\ncode: \"PGW-FO-FIBER-PRESERVING-MAP\"\ntitle: \"fiber-preserving-descended-map-vs-selected-representati"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-7VLHkaFriZqoYwtFSH7HHd",
+          "filename": "omega_codex__dag__derivations__01_pregenesis__der_19__evidence__minimal_chain__10_post_seal_inventory.md",
+          "store_id": null,
+          "score": 0.358,
+          "attributes": {
+            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+            "orig_ext": ".md"
+          },
+          "text_preview": "=== [5] Five Post-Seal Research Folders vs Unfreezing Mechanisms (M1, M2, M3) ===\n    EndogenousDemand: non-impose events=['admit(2)', 'assert(F,0)', 'rule(F)'] -> reqs=[]; impose(0,1) -> reqs=[(0, 1)] [Re-encodes M1]\n    InstanceDemand: passive instance set stays frozen without host round loop; host step grows 1 -> 2 [Re-encodes M1 + M2]\n    Ignition: idle_trace=[1, 1, 1] vs active_trace=[1, 2, 3"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-NspKb1qw1XmYFvvT3rJta3",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-OBS-04__manuscript.md",
+          "store_id": null,
+          "score": 0.3438,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-04/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "bda373a5b4d5e1f88e9eec9ff53914e7c140d60ad13bdd188599d445f780ccd1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-04/manuscript.md` | **SHA-256:** `bda373a5b4d5e1f88e9eec9ff53914e7c140d60ad13bdd188599d445f780ccd1`\n\nClaim: a finite sheaf-style test can tell whether local qualia reports extend to one global experience assignment. Adm"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3372,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "lean\", | copied to dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json (M18) |\n| dag/derivations/bell_neg_mass_next20/replay_next20.py | 95e4cac20ca728ce7bb3aef55b18f4cae4a6f82c16dce9e4b04a1d3fa7078d26 | 29b4405cbd9bff239b43602a1753760fa9d9114a | 2026-11-16 | Replay twenty archived BellNegMass declarations with the repo Lean toolchain. | none: Python, not carried (no Python in om"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-GgdJo3iHSUCoGpUc76vDdp",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tally_ladder__der_11101_four_run_gluing.md",
+          "store_id": null,
+          "score": 0.3342,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tally_ladder/der_11101_four_run_gluing.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "ca38c6ff710baf3db7723fdc3b303d44b7b6bea33d4e02dc3f3e5ec043de6848",
+            "orig_ext": ".md"
+          },
+          "text_preview": "2. **Decisive negative on reaching `1/sqrt(2)`**:\n   - Every finite tally ladder cap `c_N` is rational (`Q`), and no rational `c = p / q` satisfies `c^2 = 1/2` (`two_mul_sq_ne_sq`, `no_rational_sq_eq_half`). Therefore no finite step of the rational tally ladder reaches `1/sqrt(2)` (`(1/sqrt(2))^2 = 1/2`); `1/sqrt(2)` is only quadratic (`c^2 = 1/2`) or requires `Z[sqrt(2)]` scalar extension terms ("
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-Ua3sjFUJtsyWs2xMEZ44oR",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__prior_support_erasure__README.md",
+          "store_id": null,
+          "score": 0.3315,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/prior_support_erasure/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "d5da30e40862191826c5b708462484356698e8bd6a0ce3f64c083f8c4f87db76",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/prior_support_erasure/README.md` | **SHA-256:** `d5da30e40862191826c5b708462484356698e8bd6a0ce3f64c083f8c4f87db76`\n\n# Fixed-prior recovery for uniform supports under complete erasure\n\nEach fine row is uniform on a \\(k\\)-point support \\(S_t\\) of an \\(n\\)-point alphabet with "
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-8fUC7XtgmSa4mFjCwjs2WT",
+          "filename": "tfqm__dag__derivations__overclaim__reviews__2026-10-24_campaign-tfq-0032-precommit.md",
+          "store_id": null,
+          "score": 0.3305,
+          "attributes": {
+            "repo_path": "dag/derivations/overclaim/reviews/2026-10-24_campaign-tfq-0032-precommit.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "1c1df1ceab33a295fd5f5396c49577b8f102fcbae6615dd70d34ae0cc873274c",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `theory_of_finite_quantum_mechanics` (`f80d98a507de34edfb3e77527ffd59ffc73ae73b`) | **Path:** `dag/derivations/overclaim/reviews/2026-10-24_campaign-tfq-0032-precommit.md` | **SHA-256:** `1c1df1ceab33a295fd5f5396c49577b8f102fcbae6615dd70d34ae0cc873274c`\n\n# Pre-Commit Claim Hygiene Review: `TFQ-0032` (`FINITE_QCD`)\n\n- **Date**: 2026-10-24\n- **Branch**: `campaign/tfq-0032`\n- **Node"
+        }
+      ]
+    },
+    {
+      "call_index": 6,
+      "output_index": 14,
+      "id": "fs_06a3512b596d4191006affbcc97de487d2abba3349abc0b7b0",
+      "status": "completed",
+      "queries": [
+        "\"dag/derivations/cw_migration/source/pairwise_global_obstruction/README.md\" \"PairwiseGlobalObstruction.lean\" \"constraint_triangle.rs\""
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4823,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M22) |\n| dag/derivations/bag_decomposed_probabilistic_repair/README.md | bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact repair on a supplied decomposition into bags | copied to dag/derivations/cw_migration/source/bag_decomposed_probabilistic_repair/README.md (M22) |\n| dag/derivations/balanced_erasure_recovery/REA"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-Cj4uJzue5PokMqHWMWXNYf",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md",
+          "store_id": null,
+          "score": 0.3128,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "95ebd9d481a75b7aae48654fe57babd838398cadda31cf62ff6e1db22bdc8509",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- DER-10571 (M20): action_dependent_query_planning, adaptive_query_depth, certified_guarded_transition_planner, coarsest_intervention_quotient, exact_intervention_quotient, finite_prefix_budget, guarded_update_invariant, intervention_abstraction, intervention_correction_window, intervention_cost_certificate, intervention_enclosure_deadline, intervention_enclosure_threshold, intervention_enclosure_"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3102,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M18) |\n| dag/derivations/odd_cycle_repair/README.md | 7de91c3341d26b05c2f02e95a6d943c8c9f562b890bb37c8ab4617a731d67fe2 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact priced repair on an odd-parity binary cycle | copied to dag/derivations/cw_migration/source/odd_cycle_repair/README.md (M22) |\n| dag/derivations/one_click_matching/README.md | ff30bfd449212aa1f95b28b5e55249598b5"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3031,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M18) |\n| dag/derivations/observer_context_2026_11_15/tickets/N-OBS-10.json | ecb6d9b603794b2dcc9b309a50a9ae4e5bee42b403f528f0d55eade1db4c26cd | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | id: N-OBS-10 | copied to dag/derivations/cw_migration/source/observer_context_2026_11_15/tickets/N-OBS-10.json (M18) |\n| dag/derivations/observer_context_2026_11_15/tickets/U-DEC-01.json | b7031"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2956,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "lean\", | copied to dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json (M18) |\n| dag/derivations/bell_neg_mass_next20/replay_next20.py | 95e4cac20ca728ce7bb3aef55b18f4cae4a6f82c16dce9e4b04a1d3fa7078d26 | 29b4405cbd9bff239b43602a1753760fa9d9114a | 2026-11-16 | Replay twenty archived BellNegMass declarations with the repo Lean toolchain. | none: Python, not carried (no Python in om"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-7fd5jcpfSmMQr7Rk4NZavr",
+          "filename": "omega_codex__code__rust__checks__checks_g07__tests__test_observer_census.rs.md",
+          "store_id": null,
+          "score": 0.2949,
+          "attributes": {
+            "repo_path": "code/rust/checks/checks_g07/tests/test_observer_census.rs",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "code",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1da8d555c54a647e0d8abeba227e8517570a6d9ecf6a9ed2c2c27e5e5f122982",
+            "orig_ext": ".rs"
+          },
+          "text_preview": "# `code/rust/checks/checks_g07/tests/test_observer_census.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g07/tests/test_observer_census.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `1da8d555c54a647e0d8abeba227e8517570a6d9ecf6a9ed2c2c27e5e5f122982`\n\n```rust\n//! Checks for DER-11021: the observe"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-GENcMF3kvM7RSCo4iwBsnf",
+          "filename": "tfqm__dag__derivations__29_computation__tfq_1315_qcv_self_obstruction_model.md",
+          "store_id": null,
+          "score": 0.2929,
+          "attributes": {
+            "repo_path": "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "99ff0b69ceff20054e158fae421bab39e88fa6a604479bee010270149500c3d7",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### Governing Obligation\nlam, g, kappa and r are declared inputs; no value is derived or measured for any code, and Phi_1 of a residual is not computed here.\n\n### Witness Audit\nbacklog and drift are recursive definitions over the rationals; pairCount a = a*(a-1)/2; no theorem is claimed by this record. Axioms of the cited declarations: propext, Classical.choice, Quot.sound only.\n\n---\n\n## 2. Deriva"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2923,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M21) |\n| dag/derivations/memory_update_correspondence/README.md | c3e9ef6299f15cab165fd446ef8797337bb83236b61fb0bb94c75c7ae3ee19a8 | 617b21fa5f5bc12efe708853612edead493bc89a | 2026-11-16 | Memory-update correspondence | copied to dag/derivations/cw_migration/source/memory_update_correspondence/README.md (M19) |\n| dag/derivations/minimax_erasure_layers/README.md | f86e215587b9e27a8438b54b33f79d"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-PVgRPwFTgSkREecG4buaUy",
+          "filename": "LIB-016749_modeling_human_beliefs_ab.md",
+          "store_id": null,
+          "score": 0.2907,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "03_multi_agent_debate/LIB-016749_modeling_human_beliefs_ab.md",
+            "section": "03_multi_agent_debate",
+            "sha256": "d6fda64a8276957bc0b7b6426c4e8c85a9d767d38fcabec347f7e58f4634d05c",
+            "orig_ext": ".md"
+          },
+          "text_preview": "<!-- Page 49 -->\nPublished in Transactions on Machine Learning Research (08/2025)\nMS\u00d7A\u00d7S\nF\n:=\n\\u0000S \u00d7 A \u00d7 S, \u0393, B \u25e6\u0393, im(h\u2217)\n\\u0001\nMFT\nFT :=\n\\u0000FT , hT \u2217, B \u25e6hT \u2217, RFT \\u0001\nMFT\nF\n:=\n\\u0000FT , hT \u2217, B \u25e6hT \u2217, im(\u0393F)\n\\u0001\nM\u039e\n\u039e :=\n\\u0000\u039e, idR\u039e, B, R\u039e\\u0001\nM\u039e\nS\u00d7A\u00d7S :=\n\\u0000\u039e, idR\u039e, B, im(\u0393)\n\\u0001\nM\u039e\nFT :=\n\\u0000\u039e, idR\u039e, B, im(hT \u2217)\n\\u0001\nM\u039e\nF :=\n\\u0000\u039e, idR\u039e, B, im(\u0393 \u25e6h\u2217)\n\\u0001\nFor ex"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-BhfX7NHi964aiA1Uat6LXZ",
+          "filename": "omega_codex__code__cognitive_warfare__src__bin__replay_bell_neg_mass_next20.rs.md",
+          "store_id": null,
+          "score": 0.2893,
+          "attributes": {
+            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "code",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95",
+            "orig_ext": ".rs"
+          },
+          "text_preview": "# `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2842,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.2842,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M19) |\n| dag/derivations/coarsest_intervention_quotient/README.md | 01acfde7f7e5bec436b84a3015a94b46b3d13d8148dca733587ce143286c7fea | 78d33315f1788f75a60f4d02518065167bc8cad4 | 2026-11-16 | Computing the coarsest exact intervention quotient | copied to dag/derivations/cw_migration/source/coarsest_intervention_quotient/README.md (M20) |\n| dag/derivations/cochain_exactness/README.md | 5b4644ef5"
+        }
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md",
+      "file_id": "file-Cj4uJzue5PokMqHWMWXNYf",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+      "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+      "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__archived_ray_parity__README.md",
+      "file_id": "file-2ScLTkKR1bEBj7p25zRAd9",
+      "store_id": null
+    },
+    {
+      "filename": "tfqm__atlas__archive__finite_quantum_mechanics__finite_quantum_mechanics.md",
+      "file_id": "file-YVP6GBHbvh3zicP4qKZVt2",
+      "store_id": null
+    },
+    {
+      "filename": "LIB-014695_extremal_simplicial_distr.md",
+      "file_id": "file-3jmDaADyPw8mVH5WiSCBof",
+      "store_id": null
+    }
+  ],
+  "turn_file_markers": [],
+  "output_text": "**DER-10573 should stay `OWED` pending a run of the new checks.** `omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md` (`file-Cj4uJzue5PokMqHWMWXNYf`) identifies the 28 directories and the five modules at `OWE-8032`.  `omega_codex__atlas__atlas_claim_ledger.md` (`file-RuFRCgPM5xSJwqBmrAAsDw`) records which suites passed on 2026-11-17 and explicitly says they did not read the notes.  The byte pins below use the supplied host inventory; `omega_codex__dag__derivations__cw_migration__source_receipts.md` (`file-1qakCXfcH3nFwye6uTH4vS`) provides copy records against which to compare them. \n\nThe Rust check compares **archived link text** before looking up **current paths**. This matters, for example, in `omega_codex__dag__derivations__cw_migration__source__archived_ray_parity__README.md` (`file-2ScLTkKR1bEBj7p25zRAd9`): the archived link names `OneClickGluing.lean`, but a passing inventory check requires that file to be **absent** from the port directory. \n\nThe proposed mathematics concerns Boolean sections and signed integer differences, not probability extensions. `tfqm__atlas__archive__finite_quantum_mechanics__finite_quantum_mechanics.md` (`file-YVP6GBHbvh3zicP4qKZVt2`) gives a concrete reason for that limit: every deterministic assignment can pass a support test while the specified marginals have no positive joint extension.  The contextual-vertex classification in `LIB-014695_extremal_simplicial_distr.md` (`file-3jmDaADyPw8mVH5WiSCBof`) is likewise a different result.  I have not run Lean or Cargo here; the four blocks are proposed file contents, not execution receipts.\n\n### 1. `lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean`\n\n```lean4\nnamespace GluingCycleRepairNotes\n\nset_option maxRecDepth 8192\nset_option maxHeartbeats 2000000\n\n-- Constructors denote directory names, Lean filename stems, or Rust filename\n-- stems. srcInfo gives the full source suffix wherever a basename is not enough.\ninductive Note where\n  | archived_born_support | archived_ray_parity | bag_decomposed_probabilistic_repair\n  | biased_cycle_feasibility | biased_cycle_parity_reduction | binary_cycle_feasibility\n  | cap_bounded_elimination | cochain_exactness | cochain_rewiring\n  | common_separator_probabilistic_repair | complete_cycle_repair\n  | componentwise_probabilistic_repair | context_graph_boundary | cycle_contextual_fraction\n  | delayed_cochain_defect | elimination_bags_probabilistic_repair | fill_free_elimination\n  | finite_support_gluing | fractional_separator_packing | odd_cycle_repair\n  | one_click_matching | pairwise_global_obstruction | probabilistic_gluing\n  | probabilistic_running_intersection | rational_chsh_gluing | running_intersection_gluing\n  | running_intersection_local_repair | two_context_probabilistic_repair\n  deriving BEq\n\ninductive LFile where\n  | WeightedProfileDefect | OneClickGluing | BinaryCycleFeasibility\n  | CochainExactness | RationalChshGluing | FiniteSupportGluing\n  | CapBoundedElimination | ContextGraphBoundary | PairwiseGlobalObstruction\n  deriving BEq\n\ninductive SFile where\n  | archived_born_support | one_click_gluing | forest_repair | biased_cycle\n  | binary_cycle_feasibility | elimination | cochain_exactness | common_separator\n  | componentwise | context_graph_boundary | finite_support_gluing | separator_packing\n  | odd_cycle_repair | constraint_triangle | probabilistic_gluing | running_intersection\n  | rational_chsh_gluing\n  deriving BEq\n\ninductive TFile where\n  | archived_born_support | biased_cycle | binary_cycle_feasibility | cochain_exactness\n  | constraint_triangle | context_graph_boundary | finite_support_gluing | odd_cycle_repair\n  | one_click_gluing | probabilistic_gluing | rational_chsh_gluing\n  deriving BEq\n\ninductive Home where\n  | der (id : Nat)\n  | owe (id : Nat)\n  deriving BEq\n\ndef home : LFile \u2192 Home\n  | .FiniteSupportGluing        => .der 10593\n  | .CapBoundedElimination      => .der 10587\n  | .ContextGraphBoundary       => .der 10578\n  | .PairwiseGlobalObstruction  => .der 10577\n  | _                           => .owe 8032\n\ndef carried (l : LFile) : Bool :=\n  match home l with\n  | .der _ => true\n  | .owe _ => false\n\ndef lkeys : List LFile :=\n  [.WeightedProfileDefect, .OneClickGluing, .BinaryCycleFeasibility,\n   .CochainExactness, .RationalChshGluing, .FiniteSupportGluing,\n   .CapBoundedElimination, .ContextGraphBoundary, .PairwiseGlobalObstruction]\n\ndef skeys : List SFile :=\n  [.archived_born_support, .one_click_gluing, .forest_repair, .biased_cycle,\n   .binary_cycle_feasibility, .elimination, .cochain_exactness, .common_separator,\n   .componentwise, .context_graph_boundary, .finite_support_gluing, .separator_packing,\n   .odd_cycle_repair, .constraint_triangle, .probabilistic_gluing,\n   .running_intersection, .rational_chsh_gluing]\n\ndef pg : String := \"deficiency_lp/probabilistic_gluing/\"\n\ndef srcInfo : SFile \u2192 String \u00d7 TFile\n  | .archived_born_support     => (\"archived_born_support.rs\", .archived_born_support)\n  | .one_click_gluing          => (\"one_click_gluing.rs\", .one_click_gluing)\n  | .forest_repair             => (pg ++ \"forest_repair.rs\", .probabilistic_gluing)\n  | .biased_cycle              => (pg ++ \"biased_cycle.rs\", .biased_cycle)\n  | .binary_cycle_feasibility  => (\"binary_cycle_feasibility.rs\", .binary_cycle_feasibility)\n  | .elimination               => (pg ++ \"elimination.rs\", .probabilistic_gluing)\n  | .cochain_exactness         => (\"cochain_exactness.rs\", .cochain_exactness)\n  | .common_separator          => (pg ++ \"common_separator.rs\", .probabilistic_gluing)\n  | .componentwise             => (pg ++ \"componentwise.rs\", .probabilistic_gluing)\n  | .context_graph_boundary    => (\"context_graph_boundary.rs\", .context_graph_boundary)\n  | .finite_support_gluing     => (\"finite_support_gluing.rs\", .finite_support_gluing)\n  | .separator_packing         => (pg ++ \"separator_packing.rs\", .probabilistic_gluing)\n  | .odd_cycle_repair          => (\"odd_cycle_repair.rs\", .odd_cycle_repair)\n  | .constraint_triangle       => (\"constraint_triangle.rs\", .constraint_triangle)\n  | .probabilistic_gluing      => (\"deficiency_lp/probabilistic_gluing.rs\", .probabilistic_gluing)\n  | .running_intersection      => (pg ++ \"running_intersection.rs\", .probabilistic_gluing)\n  | .rational_chsh_gluing      => (\"rational_chsh_gluing.rs\", .rational_chsh_gluing)\n\n-- One entry per historical suite, not one entry per note citing the suite.\ndef history : List (TFile \u00d7 Nat) :=\n  [(.archived_born_support, 3), (.biased_cycle, 4), (.binary_cycle_feasibility, 8),\n   (.cochain_exactness, 9), (.constraint_triangle, 2), (.context_graph_boundary, 5),\n   (.finite_support_gluing, 9), (.odd_cycle_repair, 5), (.one_click_gluing, 7),\n   (.probabilistic_gluing, 32), (.rational_chsh_gluing, 4)]\n\ndef tkeys : List TFile := history.map Prod.fst\n\nstructure Row where\n  dir : Note\n  lf : LFile\n  sf : SFile\n\ndef rows : List Row :=\n  [\u27e8.archived_born_support, .OneClickGluing, .archived_born_support\u27e9,\n   \u27e8.archived_ray_parity, .OneClickGluing, .one_click_gluing\u27e9,\n   \u27e8.bag_decomposed_probabilistic_repair, .WeightedProfileDefect, .forest_repair\u27e9,\n   \u27e8.biased_cycle_feasibility, .WeightedProfileDefect, .biased_cycle\u27e9,\n   \u27e8.biased_cycle_parity_reduction, .WeightedProfileDefect, .biased_cycle\u27e9,\n   \u27e8.binary_cycle_feasibility, .BinaryCycleFeasibility, .binary_cycle_feasibility\u27e9,\n   \u27e8.cap_bounded_elimination, .CapBoundedElimination, .elimination\u27e9,\n   \u27e8.cochain_exactness, .CochainExactness, .cochain_exactness\u27e9,\n   \u27e8.cochain_rewiring, .CochainExactness, .cochain_exactness\u27e9,\n   \u27e8.common_separator_probabilistic_repair, .WeightedProfileDefect, .common_separator\u27e9,\n   \u27e8.complete_cycle_repair, .BinaryCycleFeasibility, .binary_cycle_feasibility\u27e9,\n   \u27e8.componentwise_probabilistic_repair, .WeightedProfileDefect, .componentwise\u27e9,\n   \u27e8.context_graph_boundary, .ContextGraphBoundary, .context_graph_boundary\u27e9,\n   \u27e8.cycle_contextual_fraction, .BinaryCycleFeasibility, .binary_cycle_feasibility\u27e9,\n   \u27e8.delayed_cochain_defect, .CochainExactness, .cochain_exactness\u27e9,\n   \u27e8.elimination_bags_probabilistic_repair, .WeightedProfileDefect, .elimination\u27e9,\n   \u27e8.fill_free_elimination, .WeightedProfileDefect, .elimination\u27e9,\n   \u27e8.finite_support_gluing, .FiniteSupportGluing, .finite_support_gluing\u27e9,\n   \u27e8.fractional_separator_packing, .WeightedProfileDefect, .separator_packing\u27e9,\n   \u27e8.odd_cycle_repair, .RationalChshGluing, .odd_cycle_repair\u27e9,\n   \u27e8.one_click_matching, .OneClickGluing, .one_click_gluing\u27e9,\n   \u27e8.pairwise_global_obstruction, .PairwiseGlobalObstruction, .constraint_triangle\u27e9,\n   \u27e8.probabilistic_gluing, .WeightedProfileDefect, .probabilistic_gluing\u27e9,\n   \u27e8.probabilistic_running_intersection, .WeightedProfileDefect, .running_intersection\u27e9,\n   \u27e8.rational_chsh_gluing, .RationalChshGluing, .rational_chsh_gluing\u27e9,\n   \u27e8.running_intersection_gluing, .FiniteSupportGluing, .finite_support_gluing\u27e9,\n   \u27e8.running_intersection_local_repair, .WeightedProfileDefect, .forest_repair\u27e9,\n   \u27e8.two_context_probabilistic_repair, .WeightedProfileDefect, .running_intersection\u27e9]\n\ndef freq {\u03b1 : Type} [BEq \u03b1] (xs : List \u03b1) (a : \u03b1) : Nat :=\n  (xs.filter (fun x => x == a)).length\n\ndef hist {\u03b1 : Type} [BEq \u03b1] (keys xs : List \u03b1) : List Nat :=\n  keys.map (freq xs)\n\ndef refs : List LFile := rows.map Row.lf\ndef owedFiles : List LFile := lkeys.filter (fun l => home l == Home.owe 8032)\n\ntheorem note_partition :\n    rows.length = 28 \u2227 \u2200 n : Note, freq (rows.map Row.dir) n = 1 := by\n  refine \u27e8rfl, ?_\u27e9\n  intro n\n  cases n <;> rfl\n\ntheorem keys_exactly_once :\n    (\u2200 l : LFile, freq lkeys l = 1) \u2227\n    (\u2200 s : SFile, freq skeys s = 1) \u2227\n    (\u2200 t : TFile, freq tkeys t = 1) := by\n  refine \u27e8?_, ?_, ?_\u27e9\n  \u00b7 intro l; cases l <;> rfl\n  \u00b7 intro s; cases s <;> rfl\n  \u00b7 intro t; cases t <;> rfl\n\ntheorem lean_partition :\n    lkeys.length = 9 \u2227 hist lkeys refs = [12,3,3,3,2,2,1,1,1] :=\n  \u27e8rfl, rfl\u27e9\n\ntheorem ported_owed_partition :\n    lkeys.filter carried =\n      [.FiniteSupportGluing, .CapBoundedElimination, .ContextGraphBoundary,\n       .PairwiseGlobalObstruction] \u2227\n    owedFiles = [.WeightedProfileDefect, .OneClickGluing, .BinaryCycleFeasibility,\n                 .CochainExactness, .RationalChshGluing] \u2227\n    (refs.filter carried).length = 5 \u2227\n    (refs.filter (fun l => home l == Home.owe 8032)).length = 23 :=\n  \u27e8rfl, rfl, rfl, rfl\u27e9\n\ntheorem rust_source_partition :\n    skeys.length = 17 \u2227\n    hist skeys (rows.map Row.sf) = [1,2,2,2,3,3,3,1,1,1,2,1,1,1,1,2,1] :=\n  \u27e8rfl, rfl\u27e9\n\ntheorem rust_test_partition :\n    tkeys.length = 11 \u2227\n    hist tkeys (rows.map (fun r => (srcInfo r.sf).2)) = [1,2,3,3,1,1,2,1,2,11,1] \u2227\n    (history.map Prod.snd).foldl Nat.add 0 = 88 :=\n  \u27e8rfl, rfl, rfl\u27e9\n\n-- A frustrated triangle: the witnesses for different pairs need not coincide.\ntheorem triangle_pairs :\n    (\u2203 a b c : Bool, a = b \u2227 b = c) \u2227\n    (\u2203 a b c : Bool, a = b \u2227 c \u2260 a) \u2227\n    (\u2203 a b c : Bool, b = c \u2227 c \u2260 a) :=\n  \u27e8\u27e8false, false, false, rfl, rfl\u27e9,\n   \u27e8false, false, true, rfl, by decide\u27e9,\n   \u27e8false, true, true, rfl, by decide\u27e9\u27e9\n\ntheorem triangle_obstruction :\n    \u00ac (\u2203 a b c : Bool, a = b \u2227 b = c \u2227 c \u2260 a) := by\n  intro h\n  obtain \u27e8a, b, c, hab, hbc, hca\u27e9 := h\n  exact hca (hab.trans hbc).symm\n\ndef flipSteps : Nat \u2192 Bool \u2192 Bool\n  | 0, b => b\n  | n + 1, b => Bool.not (flipSteps n b)\n\ntheorem even_flips (n : Nat) (b : Bool) : flipSteps (2*n) b = b := by\n  induction n with\n  | zero => rfl\n  | succ n ih =>\n    have e : 2 * (n + 1) = (2*n + 1) + 1 := by omega\n    rw [e]\n    change Bool.not (Bool.not (flipSteps (2*n) b)) = b\n    rw [ih] <;> cases b <;> rfl\n\ntheorem odd_cycle_no_return (n : Nat) (b : Bool) :\n    flipSteps (2*n + 1) b \u2260 b := by\n  change Bool.not (flipSteps (2*n) b) \u2260 b\n  rw [even_flips n b]\n  cases b <;> decide\n\n-- A path is its starting vertex followed by its successive destinations.\ndef d {V : Type} (f : V \u2192 Int) (u v : V) : Int := f v - f u\n\ndef pathEnd {V : Type} : V \u2192 List V \u2192 V\n  | a, [] => a\n  | _, b :: bs => pathEnd b bs\n\ndef pathSum {V : Type} (f : V \u2192 Int) : V \u2192 List V \u2192 Int\n  | _, [] => 0\n  | a, b :: bs => d f a b + pathSum f b bs\n\ntheorem reverse_edge {V : Type} (f : V \u2192 Int) (u v : V) :\n    d f v u = -(d f u v) := by\n  unfold d\n  omega\n\ntheorem path_telescopes {V : Type} (f : V \u2192 Int) (a : V) (bs : List V) :\n    pathSum f a bs = f (pathEnd a bs) - f a := by\n  induction bs generalizing a with\n  | nil =>\n    change 0 = f a - f a\n    omega\n  | cons b bs ih =>\n    change (f b - f a) + pathSum f b bs = f (pathEnd b bs) - f a\n    rw [ih b] <;> omega\n\ntheorem closed_cycle_sum {V : Type} (f : V \u2192 Int) (a : V) (bs : List V)\n    (closed : pathEnd a bs = a) : pathSum f a bs = 0 := by\n  rw [path_telescopes, closed] <;> omega\n\n-- Values outside a bag's mask do not constrain the global section.\nabbrev Word (K : Type) := K \u2192 Bool\n\ndef OnScope {K : Type} (mask g v : Word K) : Prop :=\n  \u2200 x, mask x = true \u2192 g x = v x\n\ndef splice {K : Type} (mask l r : Word K) : Word K :=\n  fun x => if mask x = true then l x else r x\n\nstructure Bag (K : Type) where\n  mask : Word K\n  value : Word K\n\ndef Agree {K : Type} (b p : Bag K) : Prop :=\n  \u2200 x, b.mask x = true \u2192 p.mask x = true \u2192 b.value x = p.value x\n\ndef FitsAll {K : Type} (g : Word K) (bs : List (Bag K)) : Prop :=\n  \u2200 b \u2208 bs, OnScope b.mask g b.value\n\ndef assemble {K : Type} : List (Bag K) \u2192 Word K\n  | [] => fun _ => false\n  | b :: bs => splice b.mask b.value (assemble bs)\n\n-- The tail consists of older bags. A new root must be disjoint from them.\n-- For a child, only its parent separator carries an agreement condition.\ninductive Junction {K : Type} : List (Bag K) \u2192 Prop where\n  | empty : Junction ([] : List (Bag K))\n  | root {b : Bag K} {bs : List (Bag K)} (tail : Junction bs)\n      (fresh : \u2200 c \u2208 bs, \u2200 x, b.mask x = true \u2192 c.mask x = true \u2192 False) :\n      Junction (b :: bs)\n  | child {b p : Bag K} {bs : List (Bag K)} (tail : Junction bs) (parentIn : p \u2208 bs)\n      (running : \u2200 c \u2208 bs, \u2200 x, b.mask x = true \u2192 c.mask x = true \u2192 p.mask x = true)\n      (separator : Agree b p) : Junction (b :: bs)\n\ntheorem add_agreeing_bag {K : Type} {b : Bag K} {bs : List (Bag K)}\n    (old : FitsAll (assemble bs) bs) (agree : \u2200 c \u2208 bs, Agree b c) :\n    FitsAll (assemble (b :: bs)) (b :: bs) := by\n  intro c hc x hx\n  rcases List.mem_cons.mp hc with eq | hc\n  \u00b7 subst c\n    simp [assemble, splice, hx]\n  \u00b7 cases hb : b.mask x with\n    | false => simpa [assemble, splice, hb] using old c hc x hx\n    | true  => simpa [assemble, splice, hb] using agree c hc x hb hx\n\ntheorem junction_sufficient {K : Type} {bs : List (Bag K)} (h : Junction bs) :\n    FitsAll (assemble bs) bs := by\n  induction h with\n  | empty =>\n    intro c hc\n    cases hc\n  | root tail fresh ih =>\n    apply add_agreeing_bag ih\n    intro c hc x hb hx\n    exact False.elim (fresh c hc x hb hx)\n  | child tail hp running sep ih =>\n    apply add_agreeing_bag ih\n    intro c hc x hb hx\n    have hpX := running c hc x hb hx\n    exact (sep x hb hpX).trans ((ih _ hp x hpX).symm.trans (ih c hc x hx))\n\ndef SupportedOn {K : Type} (m : Word K) (support : Word K \u2192 Prop) (g : Word K) : Prop :=\n  \u2203 v, support v \u2227 OnScope m g v\n\n-- Nonemptiness of the natural join is equivalent to intersecting separator\n-- projections. The right-hand side asks for rows in the actual two supports.\ntheorem support_gluing_decomposition {K : Type} (m n : Word K)\n    (L R : Word K \u2192 Prop) :\n    (\u2203 g, SupportedOn m L g \u2227 SupportedOn n R g) \u2194\n    (\u2203 l r, L l \u2227 R r \u2227 \u2200 x, m x = true \u2192 n x = true \u2192 l x = r x) := by\n  constructor\n  \u00b7 intro h\n    obtain \u27e8g, \u27e8l, hl, gl\u27e9, \u27e8r, hr, gr\u27e9\u27e9 := h\n    exact \u27e8l, r, hl, hr, fun x hx hy => (gl x hx).symm.trans (gr x hy)\u27e9\n  \u00b7 intro h\n    obtain \u27e8l, r, hl, hr, eq\u27e9 := h\n    refine \u27e8splice m l r, \u27e8l, hl, ?_\u27e9, \u27e8r, hr, ?_\u27e9\u27e9\n    \u00b7 intro x hx\n      simp [splice, hx]\n    \u00b7 intro x hx\n      cases hm : m x with\n      | false => simp [splice, hm]\n      | true  => simpa [splice, hm] using eq x hm hx\n\n-- An evidence record is data. matchedReads denotes successful comparisons\n-- with the pinned bytes and links; it is not populated by a citation.\nstructure Evidence where\n  citations : List LFile\n  suites : List (TFile \u00d7 Nat)\n  missingPorts : List LFile\n  matchedReads : List Note\n\ndef ReferenceRecord (e : Evidence) : Prop :=\n  e.citations = refs \u2227 e.suites = history \u2227 e.missingPorts = owedFiles\n\ndef NoteReadingCheck (e : Evidence) : Prop :=\n  \u2200 n : Note, n \u2208 e.matchedReads\n\ntheorem note_reference_not_check :\n    \u00ac (\u2200 e : Evidence, ReferenceRecord e \u2192 NoteReadingCheck e) := by\n  intro claim\n  let e : Evidence := \u27e8refs, history, owedFiles, []\u27e9\n  have bad : Note.archived_born_support \u2208 ([] : List Note) :=\n    claim e \u27e8rfl, rfl, rfl\u27e9 .archived_born_support\n  cases bad\n\n#print axioms note_partition\n#print axioms keys_exactly_once\n#print axioms lean_partition\n#print axioms ported_owed_partition\n#print axioms rust_source_partition\n#print axioms rust_test_partition\n#print axioms triangle_pairs\n#print axioms triangle_obstruction\n#print axioms even_flips\n#print axioms odd_cycle_no_return\n#print axioms reverse_edge\n#print axioms path_telescopes\n#print axioms closed_cycle_sum\n#print axioms add_agreeing_bag\n#print axioms junction_sufficient\n#print axioms support_gluing_decomposition\n#print axioms note_reference_not_check\n\nend GluingCycleRepairNotes\n```\n\n### 2. `code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs`\n\n```rust\n#![forbid(unsafe_code)]\n\nuse sha2::{Digest, Sha256};\nuse std::collections::{BTreeMap, BTreeSet};\nuse std::ffi::OsStr;\nuse std::fs;\nuse std::io::ErrorKind;\nuse std::path::{Path, PathBuf};\nuse std::str;\n\nconst BASE: &str = \"dag/derivations/cw_migration\";\nconst PREFIX: [&str; 3] = [\n    \"../../../lean4/\",\n    \"../../../code/rust/src/\",\n    \"../../../code/rust/tests/\",\n];\n\n// None means OWE-8032, not \"skip the existence check\".\nconst LEAN: [(&str, Option<u32>); 9] = [\n    (\"WeightedProfileDefect.lean\", None),\n    (\"OneClickGluing.lean\", None),\n    (\"BinaryCycleFeasibility.lean\", None),\n    (\"CochainExactness.lean\", None),\n    (\"RationalChshGluing.lean\", None),\n    (\"FiniteSupportGluing.lean\", Some(10593)),\n    (\"CapBoundedElimination.lean\", Some(10587)),\n    (\"ContextGraphBoundary.lean\", Some(10578)),\n    (\"PairwiseGlobalObstruction.lean\", Some(10577)),\n];\n\nconst TEST: [(&str, usize); 11] = [\n    (\"archived_born_support.rs\", 3),\n    (\"biased_cycle.rs\", 4),\n    (\"binary_cycle_feasibility.rs\", 8),\n    (\"cochain_exactness.rs\", 9),\n    (\"constraint_triangle.rs\", 2),\n    (\"context_graph_boundary.rs\", 5),\n    (\"finite_support_gluing.rs\", 9),\n    (\"odd_cycle_repair.rs\", 5),\n    (\"one_click_gluing.rs\", 7),\n    (\"probabilistic_gluing.rs\", 32),\n    (\"rational_chsh_gluing.rs\", 4),\n];\n\n// (Exact src suffix, index of the cited suite.)\nconst SRC: [(&str, usize); 17] = [\n    (\"archived_born_support.rs\", 0),\n    (\"one_click_gluing.rs\", 8),\n    (\"deficiency_lp/probabilistic_gluing/forest_repair.rs\", 9),\n    (\"deficiency_lp/probabilistic_gluing/biased_cycle.rs\", 1),\n    (\"binary_cycle_feasibility.rs\", 2),\n    (\"deficiency_lp/probabilistic_gluing/elimination.rs\", 9),\n    (\"cochain_exactness.rs\", 3),\n    (\"deficiency_lp/probabilistic_gluing/common_separator.rs\", 9),\n    (\"deficiency_lp/probabilistic_gluing/componentwise.rs\", 9),\n    (\"context_graph_boundary.rs\", 5),\n    (\"finite_support_gluing.rs\", 6),\n    (\"deficiency_lp/probabilistic_gluing/separator_packing.rs\", 9),\n    (\"odd_cycle_repair.rs\", 7),\n    (\"constraint_triangle.rs\", 4),\n    (\"deficiency_lp/probabilistic_gluing.rs\", 9),\n    (\"deficiency_lp/probabilistic_gluing/running_intersection.rs\", 9),\n    (\"rational_chsh_gluing.rs\", 10),\n];\n\nstruct Row {\n    dir: &'static str,\n    bytes: usize,\n    sha: &'static str,\n    l: usize,\n    s: usize,\n}\nconst fn row(dir: &'static str, bytes: usize, sha: &'static str, l: usize, s: usize) -> Row {\n    Row { dir, bytes, sha, l, s }\n}\nconst ROWS: [Row; 28] = [\n    row(\"archived_born_support\", 3904, \"3cf1c3afadd43340cc61710790bfdac68a1b70ccb3823233aa40ac7584819900\", 1, 0),\n    row(\"archived_ray_parity\", 3078, \"a6be7eb98cea293d9a345e50427f0bbde375569c85a22398d12b323b0a2d4676\", 1, 1),\n    row(\"bag_decomposed_probabilistic_repair\", 3066, \"bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05\", 0, 2),\n    row(\"biased_cycle_feasibility\", 3805, \"cdccc374316cf03bacb353587b9a29d8f8eac5cca1376fd836c7374c3817c352\", 0, 3),\n    row(\"biased_cycle_parity_reduction\", 3314, \"d3a4cf813352ee8f0e5c65e75c900ca6a813dc29e447084f6e2a91f03a5be1ab\", 0, 3),\n    row(\"binary_cycle_feasibility\", 3744, \"25ce0138e6cbe1d2b2dc41cccb615bde73a641b6ff4d5cbd1d1d9c662843b811\", 2, 4),\n    row(\"cap_bounded_elimination\", 2206, \"f6c5a25b6ef254986c5d10ccb8ca1822e31894f36da8ee905a81cb978a63d2eb\", 6, 5),\n    row(\"cochain_exactness\", 3042, \"5b4644ef5175f47108f26bd0ba29b5205b8f038e18193eb8ef3ef892ef29b729\", 3, 6),\n    row(\"cochain_rewiring\", 2929, \"7f27161a3ea3af2be575e68f4979ff49195cbab267caa7bd95dd77b910ac2840\", 3, 6),\n    row(\"common_separator_probabilistic_repair\", 3459, \"3d9f0ecf4b98e9b34ba929b5d887c0bca47f447103f4d49c19410ccb4b8f61f3\", 0, 7),\n    row(\"complete_cycle_repair\", 3665, \"59f1dfd88e244022215638ccba233f81499eb4133e22a1fe6cb32984bfe452f2\", 2, 4),\n    row(\"componentwise_probabilistic_repair\", 3209, \"78e0ff1aef6e28283eb660eb0f8ed5a396e162e09178225f802a98d9bf372757\", 0, 8),\n    row(\"context_graph_boundary\", 4822, \"37692d890f125ea0e75949d91a69c117556e24eaa8be46fe0945236cfc168548\", 7, 9),\n    row(\"cycle_contextual_fraction\", 3532, \"580c32689f5d109f8eb4cb21aa7a0ff3af2cf0ca0eaf04e22099c5935fcaac37\", 2, 4),\n    row(\"delayed_cochain_defect\", 2825, \"4c74eb946f95596b1426dfd14b0d84129f5dbca07fe90b6f0ce56b8d6a8cdfb8\", 3, 6),\n    row(\"elimination_bags_probabilistic_repair\", 3244, \"48a6ed6599cc8f470c28338191a766057b6b764e1fbf434e9c0caaf72a7fa3ea\", 0, 5),\n    row(\"fill_free_elimination\", 1613, \"c7acfab62d79444db72463faff7f92420e3397beb8e05ce9bf7bf66185365705\", 0, 5),\n    row(\"finite_support_gluing\", 4331, \"84c36ec8e000307299a890633749b671bf0b4d1235a9d79c5c9ccb3188e1edcc\", 5, 10),\n    row(\"fractional_separator_packing\", 3245, \"076658a2a2bc5ceb5e2840fc986895e979a3f87d743985b8fb90b9be4133bb26\", 0, 11),\n    row(\"odd_cycle_repair\", 3775, \"7de91c3341d26b05c2f02e95a6d943c8c9f562b890bb37c8ab4617a731d67fe2\", 4, 12),\n    row(\"one_click_matching\", 4141, \"ff30bfd449212aa1f95b28b5e55249598b50649f2263e12239684a9200bcf390\", 1, 1),\n    row(\"pairwise_global_obstruction\", 1576, \"abc2ff481334c5b244db85dbdb2d6355ce5b1e4a39e90dab031cdbddb88fbfda\", 8, 13),\n    row(\"probabilistic_gluing\", 4168, \"ba9b9eb98c91840ab6c8b49b3e3027011089814c45eeaf81cad6c13625dbebde\", 0, 14),\n    row(\"probabilistic_running_intersection\", 3740, \"65d64cac694183e732017d94cd6d5e96b2af60dd58e03d0c8d04779072321712\", 0, 15),\n    row(\"rational_chsh_gluing\", 4864, \"3078afd03fffd9e8f9e3c8120f34c4bbfab8278ff3dcf6aa3bccd6884b8b8e53\", 4, 16),\n    row(\"running_intersection_gluing\", 3265, \"4fb561bf75766d1159138de9b2a0b79dee5e5b5cee8b001e0438db1bc5556e21\", 5, 10),\n    row(\"running_intersection_local_repair\", 3619, \"30626b1d2799ce50cfad08db8025245f9ae439067ad018a0c22ff2fa445a172b\", 0, 2),\n    row(\"two_context_probabilistic_repair\", 3092, \"c0dcb791260ce8d72a8e13c437ed4b1caa8c09aab5caf3f4b2469a6bf50e291e\", 0, 15),\n];\n\nfn krate() -> &'static Path {\n    Path::new(env!(\"CARGO_MANIFEST_DIR\"))\n}\nfn repo() -> &'static Path {\n    krate().parent().unwrap().parent().unwrap()\n}\nfn directory(r: &Row) -> PathBuf {\n    repo().join(BASE).join(\"source\").join(r.dir)\n}\nfn targets(r: &Row) -> [&'static str; 3] {\n    [LEAN[r.l].0, SRC[r.s].0, TEST[SRC[r.s].1].0]\n}\n\n#[derive(Debug, PartialEq, Eq)]\nenum Fault { Length, Encoding, Heading, Links, Fence, Digest }\n\n// Reader for the archive's ATX headings and plain inline destinations. This\n// is intentionally not a general Markdown renderer. Repeated identical\n// destinations denote the same target; their multiplicity is byte-pinned.\nfn without_digest<'a>(r: &Row, raw: &'a [u8]) -> Result<[&'a str; 3], Fault> {\n    if raw.len() != r.bytes { return Err(Fault::Length); }\n    let text = str::from_utf8(raw).map_err(|_| Fault::Encoding)?;\n    let want = targets(r);\n    let mut got = [None; 3];\n    let mut h1 = false;\n    let mut fence: Option<(u8, usize)> = None;\n\n    for line in text.trim_start_matches('\\u{feff}').lines().map(str::trim) {\n        let b = line.as_bytes();\n        if let Some(&ch) = b.first() {\n            if ch == b'~' || ch == b'`' {\n                let k = b.iter().take_while(|&&v| v == ch).count();\n                if k >= 3 {\n                    match fence {\n                        None => fence = Some((ch, k)),\n                        Some((fc, n)) if fc == ch && k >= n && line[k..].trim().is_empty() =>\n                            fence = None,\n                        _ => {}\n                    }\n                    continue;\n                }\n            }\n        }\n        if fence.is_some() { continue; }\n\n        let k = b.iter().take_while(|&&x| x == b'#').count();\n        if (1..=6).contains(&k) &&\n            (k == b.len() || b[k] == b' ' || b[k] == b'\\t') {\n            if line[k..].trim().trim_end_matches('#').trim().is_empty() {\n                return Err(Fault::Heading);\n            }\n            h1 |= k == 1;\n        }\n\n        let mut rest = line;\n        while let Some((label_part, after)) = rest.split_once(\"](\") {\n            let (dest, next) = after.split_once(')').ok_or(Fault::Links)?;\n            rest = next;\n            if !label_part.contains('[') { continue; }\n            let mut in_family = false;\n            for i in 0..3 {\n                if let Some(suffix) = dest.strip_prefix(PREFIX[i]) {\n                    if suffix != want[i] { return Err(Fault::Links); }\n                    got[i] = Some(suffix);\n                    in_family = true;\n                    break;\n                }\n            }\n            let file = dest.split(['#', '?']).next().unwrap_or(dest);\n            if !in_family && (file.ends_with(\".rs\") || file.ends_with(\".lean\")) {\n                return Err(Fault::Links);\n            }\n        }\n    }\n    if fence.is_some() { return Err(Fault::Fence); }\n    if !h1 { return Err(Fault::Heading); }\n    match got {\n        [Some(l), Some(s), Some(t)] => Ok([l, s, t]),\n        _ => Err(Fault::Links),\n    }\n}\n\nfn pinned<'a>(r: &Row, raw: &'a [u8]) -> Result<[&'a str; 3], Fault> {\n    let links = without_digest(r, raw)?;\n    if format!(\"{:x}\", Sha256::digest(raw)) != r.sha { return Err(Fault::Digest); }\n    Ok(links)\n}\n\nfn regular(p: &Path) {\n    let m = fs::symlink_metadata(p).unwrap_or_else(|e| panic!(\"{}: {e}\", p.display()));\n    assert!(m.file_type().is_file(), \"not a regular file: {}\", p.display());\n}\nfn note_bytes(r: &Row) -> Vec<u8> {\n    let d = directory(r);\n    assert!(fs::symlink_metadata(&d).unwrap().file_type().is_dir(), \"{}\", d.display());\n    let mut entries = fs::read_dir(&d).unwrap();\n    let entry = entries.next().expect(\"empty note directory\").unwrap();\n    assert_eq!(entry.file_name().as_os_str(), OsStr::new(\"README.md\"), \"{}\", r.dir);\n    assert!(entries.next().is_none(), \"extra entry in {}\", d.display());\n    let p = entry.path();\n    regular(&p);\n    fs::read(&p).unwrap_or_else(|e| panic!(\"{}: {e}\", p.display()))\n}\n\n#[test]\nfn reads_registered_notes_and_checks_migrated_targets() {\n    let dirs: Vec<_> = ROWS.iter().map(|r| r.dir).collect();\n    assert_eq!(dirs.iter().copied().collect::<BTreeSet<_>>().len(), 28);\n\n    // source/ also contains other milestones. Compare to the M22 row rather\n    // than imposing a count on the whole source/ directory.\n    let reg = fs::read_to_string(repo().join(BASE).join(\"der_10568_bulk_registration.md\")).unwrap();\n    let mut lines = reg.lines().filter_map(|s| s.strip_prefix(\"- DER-10573 (M22): \"));\n    let list = lines.next().unwrap().trim_end().strip_suffix('.').unwrap();\n    assert!(lines.next().is_none());\n    assert_eq!(list.split(\", \").collect::<Vec<_>>(), dirs);\n\n    let mut lc = BTreeMap::<String, usize>::new();\n    let mut sc = BTreeMap::<String, usize>::new();\n    let mut tc = BTreeMap::<String, usize>::new();\n    let mut ported_notes = 0;\n    let mut owed_notes = 0;\n    for r in &ROWS {\n        let raw = note_bytes(r);\n        let [l, s, t] = pinned(r, &raw).unwrap_or_else(|e| panic!(\"{}: {e:?}\", r.dir));\n        let lp = repo().join(\"lean4/CognitiveWarfare/Source\").join(l);\n        let ported = LEAN[r.l].1.is_some();\n        assert_eq!(lp.try_exists().unwrap(), ported, \"{}\", lp.display());\n        if ported {\n            regular(&lp);\n            ported_notes += 1;\n        } else {\n            // Distinguish absence from permission errors and dangling links.\n            assert_eq!(fs::symlink_metadata(&lp).unwrap_err().kind(), ErrorKind::NotFound);\n            owed_notes += 1;\n        }\n        regular(&krate().join(\"src\").join(s));\n        regular(&krate().join(\"tests\").join(t));\n        *lc.entry(l.to_owned()).or_default() += 1;\n        *sc.entry(s.to_owned()).or_default() += 1;\n        *tc.entry(t.to_owned()).or_default() += 1;\n    }\n    assert_eq!((lc.len(), sc.len(), tc.len()), (9, 17, 11));\n    assert_eq!(LEAN.iter().filter(|v| v.1.is_some()).count(), 4);\n    assert_eq!(LEAN.iter().filter(|v| v.1.is_none()).count(), 5);\n    assert_eq!((ported_notes, owed_notes), (5, 23));\n    assert_eq!(LEAN.map(|(k, _)| lc[k]), [12,3,3,3,2,2,1,1,1]);\n    assert_eq!(SRC.map(|(k, _)| sc[k]), [1,2,2,2,3,3,3,1,1,1,2,1,1,1,1,2,1]);\n    assert_eq!(TEST.map(|(k, _)| tc[k]), [1,2,3,3,1,1,2,1,2,11,1]);\n}\n\n#[test]\nfn historical_count_is_per_suite_not_per_note() {\n    // Read the dated statement, scoped to this node. Counting present-day\n    // #[test] strings would neither identify that run nor establish a pass.\n    let book = fs::read_to_string(repo().join(\"atlas/atlas_claim_ledger.md\")).unwrap();\n    let block = book.split_once(\"<a id=\\\"der-10573\\\"></a>\").unwrap().1\n        .split(\"<a id=\\\"\").next().unwrap();\n    let list = block.split_once(\"The crate tests \").unwrap().1\n        .split_once(\" passed on 2026-11-17\").unwrap().0;\n    let observed: Vec<(&str, usize)> = list.split(\"code/cognitive_warfare/tests/\")\n        .skip(1).map(|s| {\n            let (file, tail) = s.split_once(\" (\").unwrap();\n            let (n, _) = tail.split_once(\" tests)\").unwrap();\n            (file, n.parse().unwrap())\n        }).collect();\n    assert_eq!(observed.as_slice(), &TEST[..]);\n    assert_eq!(observed.iter().map(|v| v.1).sum::<usize>(), 88);\n}\n\n#[test]\nfn independent_negative_controls() {\n    let r = &ROWS[1]; // archived_ray_parity\n    let raw = note_bytes(r);\n    assert!(pinned(r, &raw).is_ok());\n\n    assert_eq!(without_digest(r, &raw[..raw.len()-1]), Err(Fault::Length));\n    let mut corrupt = raw.clone();\n    corrupt[0] = 0xff;\n    assert_eq!(without_digest(r, &corrupt), Err(Fault::Encoding));\n\n    let heading = raw.windows(b\"# Parity\".len()).position(|w| w == b\"# Parity\").unwrap();\n    let mut no_heading = raw.clone();\n    no_heading[heading] = b' ';\n    assert_eq!(without_digest(r, &no_heading), Err(Fault::Heading));\n\n    // Same size, valid heading and identical links: only the byte pin rejects it.\n    let mut body_edit = raw.clone();\n    body_edit[heading + 2] = b'R';\n    assert!(without_digest(r, &body_edit).is_ok());\n    assert_eq!(pinned(r, &body_edit), Err(Fault::Digest));\n\n    // Same size, same prefix, same extension, wrong filename. Exercise all\n    // three link slots with the digest comparison completely out of the path.\n    let text = str::from_utf8(&raw).unwrap();\n    for (pre, rel) in PREFIX.iter().zip(targets(r)) {\n        let good = format!(\"{pre}{rel}\");\n        let (parent, file) = good.rsplit_once('/').unwrap();\n        let bad = format!(\"{parent}/Z{}\", &file[1..]);\n        let changed = text.replace(good.as_str(), bad.as_str());\n        assert_ne!(changed.as_str(), text);\n        assert_eq!(changed.len(), raw.len());\n        assert_eq!(without_digest(r, changed.as_bytes()), Err(Fault::Links));\n    }\n}\n```\n\n### 3. `dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md`\n\n```markdown\n# DER-10573 \u2014 Gluing, cycle, and cochain repair: note bindings and their limits\n\nCode: `CW-M22-READMES`. Layer: `3_POST_SEAL_SEPARATION_AND_RETENTION`.\nResearch map: `N15`. Host terms: `S0_lean_core_host`.\nStatus: `OWED` / `OPEN_PROOF_OBLIGATION`. The proposed files have no run receipt here.\n\n## What is being compared\n\nThe unit of the inventory is one `source/<directory>/README.md` under\n`dag/derivations/cw_migration/`. The M22 list in `der_10568_bulk_registration.md`\n(file_id `file-Cj4uJzue5PokMqHWMWXNYf`) selects the directories. The copy\nledger `source_receipts.md` (file_id `file-1qakCXfcH3nFwye6uTH4vS`) records\nsource digests and destinations. Byte lengths and bindings below are from the\nsupplied host inventory. The target of the new reader is the raw repository\nfile, not a search excerpt or a Markdown rendering.\n\nA binding has three keys. `L` follows `../../../lean4/` in the note,\n`S` follows `../../../code/rust/src/`, and `T` follows\n`../../../code/rust/tests/`. The three key tables below give the full suffixes.\nArchived paths are compared as text; only then is the suffix looked up under\nthe corresponding current root. The inventory reports one regular README\nand no sibling entries in each listed directory.\n\n## Note bindings\n\n|Row|Directory|Bytes|SHA-256|L|S|T|\n|---:|---|---:|---|---:|---:|---:|\n|1|archived_born_support|3904|3cf1c3afadd43340cc61710790bfdac68a1b70ccb3823233aa40ac7584819900|1|0|0|\n|2|archived_ray_parity|3078|a6be7eb98cea293d9a345e50427f0bbde375569c85a22398d12b323b0a2d4676|1|1|8|\n|3|bag_decomposed_probabilistic_repair|3066|bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05|0|2|9|\n|4|biased_cycle_feasibility|3805|cdccc374316cf03bacb353587b9a29d8f8eac5cca1376fd836c7374c3817c352|0|3|1|\n|5|biased_cycle_parity_reduction|3314|d3a4cf813352ee8f0e5c65e75c900ca6a813dc29e447084f6e2a91f03a5be1ab|0|3|1|\n|6|binary_cycle_feasibility|3744|25ce0138e6cbe1d2b2dc41cccb615bde73a641b6ff4d5cbd1d1d9c662843b811|2|4|2|\n|7|cap_bounded_elimination|2206|f6c5a25b6ef254986c5d10ccb8ca1822e31894f36da8ee905a81cb978a63d2eb|6|5|9|\n|8|cochain_exactness|3042|5b4644ef5175f47108f26bd0ba29b5205b8f038e18193eb8ef3ef892ef29b729|3|6|3|\n|9|cochain_rewiring|2929|7f27161a3ea3af2be575e68f4979ff49195cbab267caa7bd95dd77b910ac2840|3|6|3|\n|10|common_separator_probabilistic_repair|3459|3d9f0ecf4b98e9b34ba929b5d887c0bca47f447103f4d49c19410ccb4b8f61f3|0|7|9|\n|11|complete_cycle_repair|3665|59f1dfd88e244022215638ccba233f81499eb4133e22a1fe6cb32984bfe452f2|2|4|2|\n|12|componentwise_probabilistic_repair|3209|78e0ff1aef6e28283eb660eb0f8ed5a396e162e09178225f802a98d9bf372757|0|8|9|\n|13|context_graph_boundary|4822|37692d890f125ea0e75949d91a69c117556e24eaa8be46fe0945236cfc168548|7|9|5|\n|14|cycle_contextual_fraction|3532|580c32689f5d109f8eb4cb21aa7a0ff3af2cf0ca0eaf04e22099c5935fcaac37|2|4|2|\n|15|delayed_cochain_defect|2825|4c74eb946f95596b1426dfd14b0d84129f5dbca07fe90b6f0ce56b8d6a8cdfb8|3|6|3|\n|16|elimination_bags_probabilistic_repair|3244|48a6ed6599cc8f470c28338191a766057b6b764e1fbf434e9c0caaf72a7fa3ea|0|5|9|\n|17|fill_free_elimination|1613|c7acfab62d79444db72463faff7f92420e3397beb8e05ce9bf7bf66185365705|0|5|9|\n|18|finite_support_gluing|4331|84c36ec8e000307299a890633749b671bf0b4d1235a9d79c5c9ccb3188e1edcc|5|10|6|\n|19|fractional_separator_packing|3245|076658a2a2bc5ceb5e2840fc986895e979a3f87d743985b8fb90b9be4133bb26|0|11|9|\n|20|odd_cycle_repair|3775|7de91c3341d26b05c2f02e95a6d943c8c9f562b890bb37c8ab4617a731d67fe2|4|12|7|\n|21|one_click_matching|4141|ff30bfd449212aa1f95b28b5e55249598b50649f2263e12239684a9200bcf390|1|1|8|\n|22|pairwise_global_obstruction|1576|abc2ff481334c5b244db85dbdb2d6355ce5b1e4a39e90dab031cdbddb88fbfda|8|13|4|\n|23|probabilistic_gluing|4168|ba9b9eb98c91840ab6c8b49b3e3027011089814c45eeaf81cad6c13625dbebde|0|14|9|\n|24|probabilistic_running_intersection|3740|65d64cac694183e732017d94cd6d5e96b2af60dd58e03d0c8d04779072321712|0|15|9|\n|25|rational_chsh_gluing|4864|3078afd03fffd9e8f9e3c8120f34c4bbfab8278ff3dcf6aa3bccd6884b8b8e53|4|16|10|\n|26|running_intersection_gluing|3265|4fb561bf75766d1159138de9b2a0b79dee5e5b5cee8b001e0438db1bc5556e21|5|10|6|\n|27|running_intersection_local_repair|3619|30626b1d2799ce50cfad08db8025245f9ae439067ad018a0c22ff2fa445a172b|0|2|9|\n|28|two_context_probabilistic_repair|3092|c0dcb791260ce8d72a8e13c437ed4b1caa8c09aab5caf3f4b2469a6bf50e291e|0|15|9|\n\n## Lean partition\n\nPresence is relative to `lean4/CognitiveWarfare/Source/`, not to an archive\nor to a search index. A later port would change this inventory and should\ncause the present test to fail until the record is revised.\n\n|L|Filename|Host inventory|Node|Rows|Count|\n|---:|---|---|---|---|---:|\n|0|WeightedProfileDefect.lean|absent|OWE-8032|3,4,5,10,12,16,17,19,23,24,27,28|12|\n|1|OneClickGluing.lean|absent|OWE-8032|1,2,21|3|\n|2|BinaryCycleFeasibility.lean|absent|OWE-8032|6,11,14|3|\n|3|CochainExactness.lean|absent|OWE-8032|8,9,15|3|\n|4|RationalChshGluing.lean|absent|OWE-8032|20,25|2|\n|5|FiniteSupportGluing.lean|present|DER-10593|18,26|2|\n|6|CapBoundedElimination.lean|present|DER-10587|7|1|\n|7|ContextGraphBoundary.lean|present|DER-10578|13|1|\n|8|PairwiseGlobalObstruction.lean|present|DER-10577|22|1|\n\nFour ported names account for five notes. Five core-`Rat` names account\nfor the other 23. The proposed inventory module is not a tenth cited name.\n\n## Rust source partition\n\nRoot: `code/cognitive_warfare/src/`. All 17 paths are present in the supplied\ninventory. The nested file `biased_cycle.rs` has its own suite; the other\nnested sources in this table cite the shared probabilistic suite.\n\n|S|Source suffix|Rows|Bindings|\n|---:|---|---|---:|\n|0|archived_born_support.rs|1|1|\n|1|one_click_gluing.rs|2,21|2|\n|2|deficiency_lp/probabilistic_gluing/forest_repair.rs|3,27|2|\n|3|deficiency_lp/probabilistic_gluing/biased_cycle.rs|4,5|2|\n|4|binary_cycle_feasibility.rs|6,11,14|3|\n|5|deficiency_lp/probabilistic_gluing/elimination.rs|7,16,17|3|\n|6|cochain_exactness.rs|8,9,15|3|\n|7|deficiency_lp/probabilistic_gluing/common_separator.rs|10|1|\n|8|deficiency_lp/probabilistic_gluing/componentwise.rs|12|1|\n|9|context_graph_boundary.rs|13|1|\n|10|finite_support_gluing.rs|18,26|2|\n|11|deficiency_lp/probabilistic_gluing/separator_packing.rs|19|1|\n|12|odd_cycle_repair.rs|20|1|\n|13|constraint_triangle.rs|22|1|\n|14|deficiency_lp/probabilistic_gluing.rs|23|1|\n|15|deficiency_lp/probabilistic_gluing/running_intersection.rs|24,28|2|\n|16|rational_chsh_gluing.rs|25|1|\n| |Total| |28|\n\n## Rust test partition\n\nRoot: `code/cognitive_warfare/tests/`. All 11 cited files are present in the\nsupplied inventory. `atlas/atlas_claim_ledger.md`\n(file_id `file-RuFRCgPM5xSJwqBmrAAsDw`, DER-10573) reports that these\nsuites passed on 2026-11-17. The count in the last column is added once per\nfile. It is not multiplied by the number of notes.\n\n|T|Test suffix|Rows|Bindings|Historical cases|\n|---:|---|---|---:|---:|\n|0|archived_born_support.rs|1|1|3|\n|1|biased_cycle.rs|4,5|2|4|\n|2|binary_cycle_feasibility.rs|6,11,14|3|8|\n|3|cochain_exactness.rs|8,9,15|3|9|\n|4|constraint_triangle.rs|22|1|2|\n|5|context_graph_boundary.rs|13|1|5|\n|6|finite_support_gluing.rs|18,26|2|9|\n|7|odd_cycle_repair.rs|20|1|5|\n|8|one_click_gluing.rs|2,21|2|7|\n|9|probabilistic_gluing.rs|3,7,10,12,16,17,19,23,24,27,28|11|32|\n|10|rational_chsh_gluing.rs|25|1|4|\n| |Total| |28|88|\n\n## Formal statements and file checks\n\nThe proposed module `CognitiveWarfare.Source.GluingCycleRepairNotes` uses\nthe namespace `GluingCycleRepairNotes`. Its inventory is finite data.\nThe mathematical statements do not use file digests:\n\n- For `a = b`, `b = c`, `c \u2260 a`, each pair has a Boolean witness and the\n  triple has none. More generally, an odd number of bit flips cannot return\n  the initial bit.\n- For an integer potential, the oriented edge value is the destination\n  value minus the source value. Its sum on a path is the end value minus\n  the start value, so its closed-path sum is zero.\n- For a child bag, every variable it shares with older bags must occur in\n  its parent. Agreement with that parent then preserves every older row\n  when the child is added. A new root must be disjoint from older bags.\n  For two supports, a joint section exists exactly when two supported rows\n  agree on their shared variables.\n- `note_reference_not_check` uses a counterexample record: all references,\n  all historical counts and the entire missing-port list are present, but\n  the list of successful note reads is empty.\n\nThe proposed Rust target is `m22_gluing_cycle_repair_notes`. Its reader\ncompares raw bytes, headings, archived destinations, and current paths.\nIts separate ledger test compares the dated per-suite counts. Its controls\nchange length, encoding, heading, ordinary text and each of the three code\nlinks in memory. A valid text edit can pass the structural checks and still\nfail the digest; a same-length link edit fails even with no digest comparison.\n\n## Claim Hygiene\n\n1. **What it supports:** A per-note comparison to this inventory, plus the\n   stated Boolean and integer results on their named terms.\n2. **What it does not support:** A proof of each README's prose, a probability\n   extension from support agreement, a new run of the 88 cases, or any of the\n   five missing ports.\n3. **Narrowest defensible claim:** The supplied host observation has 28\n   bindings. Lean describes the finite table and the section results. A\n   successful run of the new reader would bind that table to the checkout\n   used for the run.\n4. **Next test needed:** Run Lean 4.33.0 on\n   `lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean` and retain\n   its output for every `#print axioms`; require each list to be contained\n   in `{propext, Quot.sound}`. From the repository root run\n   `cargo test --locked --manifest-path code/cognitive_warfare/Cargo.toml --test m22_gluing_cycle_repair_notes`.\n   Record the revision and both results before changing the node status.\n   `OWE-8032` remains separate.\n```\n\n### 4. `dag/derivation_dag.json` \u2014 DER-10573\n\n```json\n{\n  \"id\": \"DER-10573\",\n  \"code\": \"CW-M22-READMES\",\n  \"bucket\": \"OWED\",\n  \"status_detail\": \"OPEN_PROOF_OBLIGATION\",\n  \"layer\": \"3_POST_SEAL_SEPARATION_AND_RETENTION\",\n  \"title\": \"Gluing, cycle, and cochain repair: 28 note bindings and a proposed note-reading check\",\n  \"statement\": \"The M22 inventory binds 28 README files under dag/derivations/cw_migration/source/ to 9 archived Lean names, 17 Rust source files and 11 Rust test files. Five notes cite four ports: PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578, CapBoundedElimination at DER-10587 and FiniteSupportGluing at DER-10593. The other 23 cite five core-Rat names absent from lean4/CognitiveWarfare/Source/ and owed at OWE-8032. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical cases did not read the notes. The proposed Lean module GluingCycleRepairNotes separates the reference record from note-reading evidence and gives Boolean cycle, integer coboundary and support-gluing statements. The proposed Rust target m22_gluing_cycle_repair_notes compares the README bytes and links with the inventory and checks both present and absent targets. No run of these new artifacts is recorded here; DER-10573 stays owed.\",\n  \"research_map_refs\": [\"N15\"],\n  \"holds_on\": [\"S0_lean_core_host\"]\n}\n```"
+}

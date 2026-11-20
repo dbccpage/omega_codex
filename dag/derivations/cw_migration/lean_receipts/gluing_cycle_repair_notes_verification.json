@@ -1,0 +1,61 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean",
+  "source_sha256": "b06d29f3939402e9c31302bb47306e709c0accfc4f7c40db1babfa0e42cba752",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 17,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "note_partition": [],
+    "keys_exactly_once": [],
+    "lean_partition": [],
+    "ported_owed_partition": [
+      "propext"
+    ],
+    "rust_source_partition": [],
+    "rust_test_partition": [
+      "propext"
+    ],
+    "triangle_pairs": [],
+    "triangle_obstruction": [],
+    "even_flips": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_cycle_no_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reverse_edge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path_telescopes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_cycle_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_agreeing_bag": [
+      "propext"
+    ],
+    "junction_sufficient": [
+      "propext"
+    ],
+    "support_gluing_decomposition": [
+      "propext"
+    ],
+    "note_reference_not_check": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

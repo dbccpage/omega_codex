@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3636 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 755 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2858 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3640 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 755 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2862 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 755 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 420 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 755 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 421 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2596 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3636,
+    "total_nodes": 3640,
     "perfected_count": 755,
     "conditionally_perfected_count": 23,
-    "non_perfected_count": 2858,
+    "non_perfected_count": 2862,
     "bucket_counts": {
-      "DERIVED": 923,
-      "OWED": 2703,
+      "DERIVED": 926,
+      "OWED": 2704,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 874,
+      "lean_verified": 876,
       "lean_partial": 3,
-      "lean_missing": 2759,
-      "checks_present": 951,
-      "checks_missing": 2685,
+      "lean_missing": 2761,
+      "checks_present": 952,
+      "checks_missing": 2688,
       "gated_nodes": 330,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 420,
-      "prose_documented": 3636,
+      "rust_mechanized": 421,
+      "prose_documented": 3640,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 936
+      "nodes_with_ungated_checks": 937
     },
-    "lean_formalized_total_theorems": 19118,
-    "lean_formalized_total_modules": 672,
-    "unique_rust_checks": 637,
-    "nodes_with_rust_checks_count": 951,
+    "lean_formalized_total_theorems": 19132,
+    "lean_formalized_total_modules": 674,
+    "unique_rust_checks": 638,
+    "nodes_with_rust_checks_count": 952,
     "rust_verified": true,
     "rust_files_present": 1354,
-    "rust_mechanized_nodes_count": 420
+    "rust_mechanized_nodes_count": 421
   },
   "perfected_nodes": [
     "DER-52",
@@ -3692,7 +3692,11 @@
     "OWE-8129",
     "OWE-8130",
     "OWE-8131",
-    "OWE-8132"
+    "OWE-8132",
+    "DER-10605",
+    "DER-10606",
+    "DER-10607",
+    "OWE-8040"
   ],
   "nodes": [
     {
@@ -281903,6 +281907,296 @@
           "S0_lean_core_host"
         ],
         "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10605",
+      "code": "CW-AST03-CAPABILITY-ADEQUACY",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Finite observation adequacy for a declared capability profile",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.CapabilityAdequacy",
+          "source_file": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+          "receipt_file": "dag/derivations/cw_migration/capability_adequacy_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "adequate_iff_decoder",
+            "adequate_iff_separates",
+            "clone_preserves_adequacy",
+            "same_public_different_capability_no_decoder",
+            "omitted_transfer_task",
+            "shifted_scope_restores_separation",
+            "threshold_can_collapse_the_comparison",
+            "missing_source_no_public_decoder",
+            "accessible_source_reveals_the_declared_capability",
+            "missing_source_distinct_from_negative_answer"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10606",
+      "code": "CW-AST06-PAIRED-SOURCE-CONTROL",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Source-checking policies tie on the 27-case shared-schedule replay",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-10606); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/blind_source_strong_control.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/blind_source_strong_control.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/cognitive_warfare/src/blind_source.rs",
+              "code/cognitive_warfare/src/blind_source/strong_control.rs",
+              "code/cognitive_warfare/src/bin/replay_ast06.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+            "experiments/institutional_dark_age/receipts/ast06_strong_comparison.json"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host",
+          "ast06_shared_probe_fixture_terms"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-10607",
+      "code": "CW-DISTINCT-VOICE-SUPPRESSION",
+      "bucket": "DERIVED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "The distinct-voice suppression classifier refuses self-blocking",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.SuppressionCorrection",
+          "source_file": "lean4/CognitiveWarfare/SuppressionCorrection.lean",
+          "receipt_file": "dag/derivations/cw_migration/suppression_correction_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "self_block_refused",
+            "distinct_voice_preserves_classification",
+            "logged_block_retains_payload",
+            "dropped_and_no_access_keep_distinct_outcomes"
+          ],
+          "allowed_axioms": [
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+            "experiments/institutional_dark_age/lean4/SourceAudit.lean"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "OWE-8040",
+      "code": "CW-AST06-FIXTURE-TERMS",
+      "bucket": "OWED",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "title": "Supplied synthetic corpus and paired probe terms for AST-06",
+      "status_detail": "SUPPLIED_HOST_TERMS",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Supplied host substrate admission (OWE-8040). Functions as an admitted foundation rather than a derived theorem.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+          ],
+          "research_map_refs": [
+            "RT-07"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "ast06_shared_probe_fixture_terms"
+        ],
+        "defines_terms": [
+          "ast06_shared_probe_fixture_terms"
+        ],
         "open_bridge_dependencies": []
       }
     }

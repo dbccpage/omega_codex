@@ -1,0 +1,157 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean",
+  "source_sha256": "f2b3d8228b6f144beba09db21eec3dc1bf4aef147fbb2e0fb376b6c103defff3",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 39,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "lean_partition": [],
+    "source_partition": [],
+    "test_partition": [
+      "propext"
+    ],
+    "note_reference_not_check": [
+      "propext"
+    ],
+    "sCongr": [],
+    "sMono": [
+      "propext"
+    ],
+    "sZero": [
+      "propext"
+    ],
+    "sNonneg": [
+      "propext"
+    ],
+    "sAdd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sSub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sR": [
+      "propext"
+    ],
+    "sL": [
+      "propext"
+    ],
+    "sSwap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sPos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sZeroIff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "split_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "balanced_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loss_upper": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_loss": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loss_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "primal_slack_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "adjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dot_scale": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dual_slack_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scaled_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scaled_weak_duality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_gap_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cross_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_gap_optimal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mass_lattice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mass_add_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "push_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "push_contract": [
+      "propext",
+      "Quot.sound"
+    ],
+    "push_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kernel_composition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_unit_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_indicator_pos": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

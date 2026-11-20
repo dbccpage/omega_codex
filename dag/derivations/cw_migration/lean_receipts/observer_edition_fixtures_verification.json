@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+  "source_sha256": "6a3c82b1f062d839a48da267f7a8e577ca72cf4db4752ca2ae942070006d033f",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "bell_partition": [],
+    "mismatch_append": [],
+    "omitted_mismatch": [
+      "propext"
+    ],
+    "finalist_total": [],
+    "edition_boundary": [],
+    "tally_denominators": [],
+    "tally_scores": [],
+    "reserve_collision": [],
+    "reserve_nonempty": [],
+    "restoration_fields": [],
+    "custody_does_not_entail_rerun": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

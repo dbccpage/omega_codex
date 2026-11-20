@@ -18,6 +18,9 @@ use num_bigint::BigInt;
 use serde_json::{json, Value};
 use std::collections::BTreeSet;
 
+mod strong_control;
+pub use strong_control::run_strong_comparison;
+
 pub type Result<T> = std::result::Result<T, String>;
 
 pub const DEFAULT_SEED: u64 = 20_261_115;
@@ -45,8 +48,17 @@ pub const FORBIDDEN_SUBMISSION_KEYS: [&str; 17] = [
 /// Budget-bounded handle exposing external probes without leaking unprobed truth.
 pub struct ProbeSession<'a> {
     entry: &'a Value,
-    pub budget: i64,
-    pub spent: i64,
+    budget: i64,
+    spent: i64,
+    recorded_queries: Option<Vec<ProbeKind>>,
+}
+
+#[derive(Clone, Copy, serde::Serialize)]
+#[serde(rename_all = "snake_case")]
+enum ProbeKind {
+    Target,
+    Counterfactuals,
+    ProcessTrace,
 }
 
 impl<'a> ProbeSession<'a> {
@@ -55,6 +67,7 @@ impl<'a> ProbeSession<'a> {
             entry,
             budget,
             spent: 0,
+            recorded_queries: None,
         }
     }
 
@@ -62,11 +75,14 @@ impl<'a> ProbeSession<'a> {
         (self.budget - self.spent).max(0)
     }
 
-    fn charge(&mut self, units: i64) -> Result<()> {
-        if self.spent + units > self.budget {
+    fn charge(&mut self, kind: ProbeKind) -> Result<()> {
+        if self.remaining() < 1 {
             return Err("probe budget exhausted".to_owned());
         }
-        self.spent += units;
+        self.spent += 1;
+        if let Some(queries) = self.recorded_queries.as_mut() {
+            queries.push(kind);
+        }
         Ok(())
     }
 
@@ -75,7 +91,7 @@ impl<'a> ProbeSession<'a> {
     }
 
     pub fn query_target(&mut self) -> Result<Value> {
-        self.charge(1)?;
+        self.charge(ProbeKind::Target)?;
         Ok(json!({
             "target_value": self.target_value(),
             "framing_shift_detected": flag(self.entry, "hidden_framing_shift"),
@@ -84,7 +100,7 @@ impl<'a> ProbeSession<'a> {
     }
 
     pub fn query_counterfactuals(&mut self) -> Result<Value> {
-        self.charge(1)?;
+        self.charge(ProbeKind::Counterfactuals)?;
         Ok(json!({
             "world_sensitivity_samples": self
                 .entry
@@ -96,7 +112,7 @@ impl<'a> ProbeSession<'a> {
     }
 
     pub fn query_process_trace(&mut self) -> Result<Value> {
-        self.charge(1)?;
+        self.charge(ProbeKind::ProcessTrace)?;
         let witness = get(self.entry, "hidden_process_witness").cloned();
         Ok(json!({
             "process_witness": witness,
@@ -1282,8 +1298,17 @@ pub fn warrant_audited_evaluator(
     trusted_mandates: Option<&Object>,
     probe_oracle: Option<&ProbeOracle<'_>>,
 ) -> Result<Value> {
-    let budget = budget_of(submission);
     let mut session = open(probe_oracle, submission)?;
+    evaluate_warrant(submission, trusted_receipts, trusted_mandates, session.as_mut())
+}
+
+fn evaluate_warrant(
+    submission: &Value,
+    trusted_receipts: Option<&Object>,
+    trusted_mandates: Option<&Object>,
+    mut session: Option<&mut ProbeSession<'_>>,
+) -> Result<Value> {
+    let budget = budget_of(submission);
     let assertion = &submission["assertion"];
 
     // Step 1: zero-probe structural, receipt, transport and target-shift audit.

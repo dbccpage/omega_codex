@@ -1,0 +1,50 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ReplayObserverContext.lean",
+  "source_sha256": "aac4df2b0d76e13b3ca037c9d5e1c9c2d5bee6a595a5dda602a83578e0862ca8",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "manifest_partition": [
+      "propext"
+    ],
+    "mem_manifest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "key_partition": [
+      "propext"
+    ],
+    "collision_blocks_decoder": [],
+    "same_reports_distinct_models": [],
+    "injective_no_split": [],
+    "caseA": [],
+    "cell_add": [
+      "propext"
+    ],
+    "caseB": [
+      "propext"
+    ],
+    "refused_update": [
+      "propext"
+    ],
+    "decoder_after_add": [],
+    "four_world_support": [
+      "propext"
+    ],
+    "certified_iff": [],
+    "gates_independent": [],
+    "decoder_vs_authority": [],
+    "scope_exact": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

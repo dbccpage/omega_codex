@@ -21,7 +21,7 @@
 2. **`DER-12910` (Milestone 9 — `Phi_1` dichotomy fixtures and certificate-check vs search gap)**:
    - Establishes zero-gap primal/dual `L_1` coboundary verification in `O(|pairs|)` exact rational operations (`zero_gap_certifies_optimal`), verifies total unimodularity and integer-potential attainment on graphic `K_4` fixtures, and exhibits a folded `det = 2` basis `[2, 0]` whose rational optimum `1` (`phi = 1/2`) strictly beats every integer multiplier (`>= 2`). Leaves general `OWE-58` and `OWE-51` (`P` vs `NP`) open.
 3. **`DER-13010` (Milestone 10.3 — Summary sufficiency and refusal)**:
-   - Shows `sigma` preserves answers for `q` iff `q` is constant on every `sigma`-fibre (`answerPreserving_iff_sufficient`), refuting any summary-only evaluator on a fibre collision (`collision_refutes_any_decoder`).
+   - On a supplied finite carrier, the readout `v ∘ step` has a decoder through the summary `s` iff it is constant on each `s`-fibre (`summary_descent_iff_fibre_constant`). The forward direction excludes a decoder whenever two carrier entries share a summary and differ on the readout. The finite checker is characterized by `checkSummarySufficient_iff`, and `hadamard_magnitude_summary_insufficient` gives a concrete collision.
 4. **`DER-13011` (Milestone 10.4 — Local consistency vs global inconsistency)**:
    - Formalizes finite claim books where every context and every pair of contexts is satisfiable yet the global intersection is empty (`threeXorBook_locally_and_pairwise_consistent_not_global`), requiring explicit obstruction refusal rather than silent overwrite.
 5. **`DER-13012` + `DER-13013` (`OWE-11001`, `OWE-11000`, `OWE-11002` — Statistical error covariance, custody lineage, and Omega Engine solver gate)**:
