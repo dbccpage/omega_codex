@@ -74,6 +74,7 @@ path = "tests/spine/supply.rs"
 [workspace]
 members = [
     ".",
+    "src/cognitive_warfare",
     "src/engine_combinatorics",
     "src/engine_category_theory",
     "src/linear_algebra",

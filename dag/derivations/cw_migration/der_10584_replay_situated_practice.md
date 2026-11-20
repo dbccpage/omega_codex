@@ -61,14 +61,14 @@ Module: `lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean`. Namespace: 
 
 ## Host check
 
-`code/cognitive_warfare/tests/m33_replay_situated_practice.rs` checks the directory and leaf sets, raw pins, three manuscript markers, role labels, mechanism entries, and the specified failure-field locations. Five pairs have additional data checks: a matrix versus the identity, a missing citation, a split observation, nonzero versus zero forcing, and one versus two distinct roles. The other pairs receive the inventory and format checks only. The source check on the edition reader tests named roots and path text, not runtime effects of arbitrary code.
+`code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs` checks the directory and leaf sets, raw pins, three manuscript markers, role labels, mechanism entries, and the specified failure-field locations. Five pairs have additional data checks: a matrix versus the identity, a missing citation, a split observation, nonzero versus zero forcing, and one versus two distinct roles. The other pairs receive the inventory and format checks only. The source check on the edition reader tests named roots and path text, not runtime effects of arbitrary code.
 
 ## Replay from the repository root
 
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplaySituatedPractice --verify-receipt dag/derivations/cw_migration/lean_receipts/replay_situated_practice_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
-cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m33_replay_situated_practice
+cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m33_replay_situated_practice
 ```
 
 ## Claim Hygiene Summary

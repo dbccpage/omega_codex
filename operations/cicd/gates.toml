@@ -94,18 +94,18 @@ why = "Execute the imported LGGR checks as a member of the shared Rust workspace
 [[gate]]
 id = "cw_witness_independence"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/cognitive_warfare/Cargo.toml", "--test", "witness_independence"]
-paths = ["code/cognitive_warfare/src/witness_independence.rs", "code/cognitive_warfare/tests/witness_independence.rs", "code/cognitive_warfare/src/lib.rs", "code/cognitive_warfare/Cargo.toml", "code/cognitive_warfare/Cargo.lock", "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean", "dag/derivations/test_civ/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "inquiry-boundary", "--test", "witness_independence"]
+paths = ["code/rust/src/cognitive_warfare/src/witness_independence.rs", "code/rust/src/cognitive_warfare/tests/witness_independence.rs", "code/rust/src/cognitive_warfare/src/lib.rs", "code/rust/src/cognitive_warfare/Cargo.toml", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean", "dag/derivations/test_civ/**"]
 timeout = 600
-why = "DER-10603's Rust checks (test civ witness independence). code/cognitive_warfare is outside the code/rust workspace, so rust_build does not reach it; this keeps the crate test under regression when its sources change."
+why = "DER-10603's Rust checks (test civ witness independence)."
 
 [[gate]]
 id = "cw_identity_across_presentations"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/cognitive_warfare/Cargo.toml", "--test", "identity_across_presentations"]
-paths = ["code/cognitive_warfare/src/identity_across_presentations.rs", "code/cognitive_warfare/tests/identity_across_presentations.rs", "code/cognitive_warfare/src/lib.rs", "code/cognitive_warfare/Cargo.toml", "code/cognitive_warfare/Cargo.lock", "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean", "dag/derivations/test_civ/**"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "inquiry-boundary", "--test", "identity_across_presentations"]
+paths = ["code/rust/src/cognitive_warfare/src/identity_across_presentations.rs", "code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs", "code/rust/src/cognitive_warfare/src/lib.rs", "code/rust/src/cognitive_warfare/Cargo.toml", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "lean4/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean", "dag/derivations/test_civ/**"]
 timeout = 600
-why = "DER-10604's Rust checks (test civ identity across presentations). code/cognitive_warfare is outside the code/rust workspace, so rust_build does not reach it."
+why = "DER-10604's Rust checks (test civ identity across presentations)."
 
 [[gate]]
 id = "tfqm_ravera_dfm"
@@ -118,7 +118,7 @@ why = "Replay the imported exact dossier against its byte-pinned fixture with JS
 [[gate]]
 id = "cw_migration_sources"
 disposition = "REQUIRED"
-run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/cognitive_warfare/Cargo.toml", "--test", "unit_catalogue", "--test", "observer_edition_fixtures", "--test", "m19_report_memory_notes", "--test", "m20_query_intervention_notes", "--test", "m21_deficiency_recovery_notes", "--test", "m22_gluing_cycle_repair_notes", "--test", "m23_programme_protocols", "--test", "m30_replay_observer_context", "--test", "m31_replay_institution", "--test", "m32_replay_deception_correction", "--test", "m33_replay_situated_practice", "--test", "m34_replay_finite_cover", "--test", "m35_archive_owed_census"]
-paths = ["code/cognitive_warfare/**", "dag/derivations/cw_migration/**", "lean4/CognitiveWarfare/Source/**", "operations/cicd/gates.toml"]
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "inquiry-boundary", "--test", "unit_catalogue", "--test", "observer_edition_fixtures", "--test", "m19_report_memory_notes", "--test", "m20_query_intervention_notes", "--test", "m21_deficiency_recovery_notes", "--test", "m22_gluing_cycle_repair_notes", "--test", "m23_programme_protocols", "--test", "m30_replay_observer_context", "--test", "m31_replay_institution", "--test", "m32_replay_deception_correction", "--test", "m33_replay_situated_practice", "--test", "m34_replay_finite_cover", "--test", "m35_archive_owed_census"]
+paths = ["code/rust/src/cognitive_warfare/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/cw_migration/**", "lean4/CognitiveWarfare/Source/**", "operations/cicd/gates.toml"]
 timeout = 900
-why = "DER-10568..10574 and DER-10581..10586 Rust checks under code/cognitive_warfare (outside the code/rust workspace)."
+why = "DER-10568..10574 and DER-10581..10586 Rust checks under code/rust/src/cognitive_warfare."

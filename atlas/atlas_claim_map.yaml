@@ -97286,7 +97286,7 @@ claims:
 
   - claim_id: DER-10568
     claim_name: 'Pinned unit catalogue: 8526 groups partition 27073 listed member IDs'
-    claim_text: code/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json
+    claim_text: code/rust/src/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json
       and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone
       ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks
       the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof
@@ -97312,7 +97312,7 @@ claims:
     claim_text: CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows
       and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist
       total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody
-      from rerun evidence. code/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte
+      from rerun evidence. code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte
       length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt
       digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced
       Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion
@@ -97334,7 +97334,7 @@ claims:
 
   - claim_id: DER-10570
     claim_name: 'M19 report-memory notes: 26 copy bindings and a finite comparison horizon'
-    claim_text: code/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/
+    claim_text: code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/
       and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct
       Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes
       checks the three row partitions, the strict grounded comparison bound with failure at a source tick k<N for N+1 covered
@@ -97359,7 +97359,7 @@ claims:
 
   - claim_id: DER-10571
     claim_name: 'M20 query and intervention notes: 18 file bindings and finite planning bounds'
-    claim_text: code/cognitive_warfare/tests/m20_query_intervention_notes.rs reads all 18 copied M20 READMEs under dag/derivations/cw_migration/source/
+    claim_text: code/rust/src/cognitive_warfare/tests/m20_query_intervention_notes.rs reads all 18 copied M20 READMEs under dag/derivations/cw_migration/source/
       and checks their byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across six Lean
       modules, six Rust source files, and six Rust test targets (11, 2, 2, 1, 1, and 1 note bindings), ported target existence,
       and the planner results.json sibling, with byte-corruption, truncation, and per-role link controls. CognitiveWarfare.Source.QueryInterventionNotes
@@ -97385,7 +97385,7 @@ claims:
 
   - claim_id: DER-10572
     claim_name: 'M21 deficiency and recovery notes: 35 file bindings and finite integer certificates'
-    claim_text: code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs reads all 35 copied M21 README files under
+    claim_text: code/rust/src/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs reads all 35 copied M21 README files under
       dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact link multisets
       (34 references to BoundedLoss.lean ported at DER-10576, 1 reference to WeightedProfileDefect.lean absent from the
       port directory and owed at OWE-8032, 36 Rust source link occurrences across 8 files because prior_weighted_deficiency
@@ -97412,7 +97412,7 @@ claims:
 
   - claim_id: DER-10573
     claim_name: 'M22 gluing, cycle, and cochain repair notes: 28 file bindings and section obstructions'
-    claim_text: code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under
+    claim_text: code/rust/src/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under
       dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact archived
       destination links across nine Lean names (PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578,
       CapBoundedElimination at DER-10587, and FiniteSupportGluing at DER-10593 ported across 5 notes, plus 5 core-Rat names
@@ -97420,12 +97420,12 @@ claims:
       test files, alongside ledger case counts and independent corruption, truncation, heading, and link controls. CognitiveWarfare.Source.GluingCycleRepairNotes
       checks the manifest partition, note-reading separation, triangle and odd-cycle Boolean obstructions, integer coboundary
       path telescoping and closed-cycle sums, junction-tree running-intersection gluing, and two-support gluing decomposition
-      across 17 theorems. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs
-      (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs
-      (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs
-      (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs
-      (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs
-      (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical
+      across 17 theorems. The crate tests code/rust/src/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/rust/src/cognitive_warfare/tests/biased_cycle.rs
+      (4 tests), code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/rust/src/cognitive_warfare/tests/cochain_exactness.rs
+      (9 tests), code/rust/src/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs
+      (5 tests), code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/rust/src/cognitive_warfare/tests/odd_cycle_repair.rs
+      (5 tests), code/rust/src/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs
+      (32 tests), and code/rust/src/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical
       cases did not read the notes. Existing Lean modules stay at DER-10577, DER-10578, DER-10587, and DER-10593, and missing
       core-Rat ports stay at OWE-8032.
     ledger_kind: node_entry
@@ -97445,7 +97445,7 @@ claims:
 
   - claim_id: DER-10574
     claim_name: 'M23 programme and protocol custody: 12 documents, 4 archive input paths, and semantic boundary'
-    claim_text: code/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/
+    claim_text: code/rust/src/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/
       and checks their byte lengths, SHA-256 digests, first H1 headings, crosswalk and unit-taxonomy row keys, and literal
       path bindings in economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs (4 distinct
       native archive inputs vs 8 documents outside those archive lists), with corruption, truncation, heading, and missing-reference
@@ -97477,9 +97477,9 @@ claims:
       the budget leaves both answer branches feasible with the remaining budget. For positive growth and an initial value
       below the margin, initial + growth * tick < margin holds exactly when tick is at most (margin - initial - 1) / growth.
       A permitted plan gives equal answers on states that the allowed queries do not separate, so such a pair with a value
-      gap above the tolerance blocks every budget. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/adaptive_queries.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests) and
-      code/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests are this
+      gap above the tolerance blocks every budget. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/adaptive_queries.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/adaptive_queries.rs (8 tests) and
+      code/rust/src/cognitive_warfare/tests/intervention_planning.rs (19 tests) passed on 2026-11-17. These crate tests are this
       node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 42814-42818
@@ -97505,14 +97505,14 @@ claims:
       zero gap certify replayed linear-program candidates. The module also checks deficiency event, binary erasure, prior-weighted,
       and least-favourable bounds, report recovery and compression bounds, erasure overlap and refill bounds, priced recovery
       columns, and recovery segment and perturbation bounds, under the names in the receipt. Axioms used are within propext
-      and Quot.sound. The Rust port code/cognitive_warfare/src/bounded_loss.rs, code/cognitive_warfare/src/deficiency_lp.rs,
-      code/cognitive_warfare/src/deficiency_lp/compression.rs, code/cognitive_warfare/src/deficiency_lp/decision.rs, code/cognitive_warfare/src/deficiency_lp/least_favorable.rs,
-      code/cognitive_warfare/src/deficiency_lp/simplex.rs, and code/cognitive_warfare/src/deficiency_lp/support_erasure.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/cognitive_warfare/tests/deficiency.rs
-      (3 tests), code/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/cognitive_warfare/tests/primal_slacks.rs
-      (3 tests), code/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/cognitive_warfare/tests/deficiency_lp.rs
-      (3 tests), code/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/cognitive_warfare/tests/least_favorable.rs
-      (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs
+      and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/bounded_loss.rs, code/rust/src/cognitive_warfare/src/deficiency_lp.rs,
+      code/rust/src/cognitive_warfare/src/deficiency_lp/compression.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/decision.rs, code/rust/src/cognitive_warfare/src/deficiency_lp/least_favorable.rs,
+      code/rust/src/cognitive_warfare/src/deficiency_lp/simplex.rs, and code/rust/src/cognitive_warfare/src/deficiency_lp/support_erasure.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/rust/src/cognitive_warfare/tests/deficiency.rs
+      (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/rust/src/cognitive_warfare/tests/primal_slacks.rs
+      (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_lp.rs
+      (3 tests), code/rust/src/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/rust/src/cognitive_warfare/tests/least_favorable.rs
+      (3 tests), code/rust/src/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/rust/src/cognitive_warfare/tests/task_compression.rs
       (39 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The weighted profile defect Lean
       of the same milestone is OWE-8032.
     ledger_kind: node_entry
@@ -97535,8 +97535,8 @@ claims:
     claim_text: In CognitiveWarfare.Source.PairwiseGlobalObstruction, 3 theorems check the following. On points with three
       Bool coordinates and the constraints a = b, b = c, and c different from a, each pair of constraints has a common
       point, each constraint has points with every single-coordinate value, and no point meets all three. No theorem uses
-      an axiom. The Rust port code/cognitive_warfare/src/constraint_triangle.rs is listed under rust_modules, and its crate
-      tests code/cognitive_warfare/tests/constraint_triangle.rs (2 tests) passed on 2026-11-17. These crate tests are this
+      an axiom. The Rust port code/rust/src/cognitive_warfare/src/constraint_triangle.rs is listed under rust_modules, and its crate
+      tests code/rust/src/cognitive_warfare/tests/constraint_triangle.rs (2 tests) passed on 2026-11-17. These crate tests are this
       node's Rust checks. The binary cycle, CHSH gluing, and one-click Lean of the same milestone is OWE-8032.
     ledger_kind: node_entry
     ledger_lines: 42842-42846
@@ -97562,8 +97562,8 @@ claims:
       graph of nine vertices, every vertex is reached from 0, a target is a boundary exactly when its parity is even, the
       all-ones target is not a boundary, differs from every boundary in at least one vertex and from some boundary in exactly
       one, and on a loopless graph a choice with one click at every vertex has the all-ones boundary, while the four-vertex
-      star admits no such choice. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/context_graph_boundary.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests)
+      star admits no such choice. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/context_graph_boundary.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs (5 tests)
       passed on 2026-11-17. These crate tests are this node's Rust checks. The cochain exactness Lean of the same milestone
       is OWE-8032.
     ledger_kind: node_entry
@@ -97587,8 +97587,8 @@ claims:
       stays in a finite carrier repeats within the carrier length. The joint carrier of two lists has the product length,
       so a joint report repeats within left length times right length. With a decidable refusal, a first trigger exists
       at or below that bound, no observed-trigger stop lies past it, and the mixed-radix report attains the bound for positive
-      width and height. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/joint_report_stopping.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/joint_report_stopping.rs (3 tests)
+      width and height. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/joint_report_stopping.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs (3 tests)
       passed on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 42870-42874
@@ -97635,7 +97635,7 @@ claims:
   - claim_id: DER-10581
     claim_name: 'Observer-context replay: 90 pinned copies, report fibers, evidence changes, and authority gates'
     claim_text: The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 from the 2026-11-15
-      run, each with manuscript.md, positive.json and negative.json. code/cognitive_warfare/tests/m30_replay_observer_context.rs
+      run, each with manuscript.md, positive.json and negative.json. code/rust/src/cognitive_warfare/tests/m30_replay_observer_context.rs
       reads these 90 destination files, checks exact directory membership, byte lengths, SHA-256 pins, manuscript fields
       and record roles, and singles out the mutation key in N-OBS-07/negative.json. Its semantic checks cover the N-OBS-01
       collision and injective control and the U-OBS-01 fixed versus enlarged evidence sets. CognitiveWarfare.Source.ReplayObserverContext
@@ -97664,7 +97664,7 @@ claims:
       through U-INS-15 under dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/: 30
       directories, each with manuscript.md, positive.json and negative.json. CognitiveWarfare.Source.ReplayInstitution
       specifies the exact manifest and the finite warrant, dilution, composition, correction-path and event-time results
-      across 20 theorems. code/cognitive_warfare/tests/m31_replay_institution.rs checks directory and leaf sets, destination
+      across 20 theorems. code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs checks directory and leaf sets, destination
       byte lengths and SHA-256 pins, manuscript markers, JSON roles and mechanisms, selected finite rules, and independent
       negative controls. The test is separate from replay_observer_context.rs, which reads edition fixtures. This is not
       a semantic replay of every record pair. Paper 009 to 014 warrant numerals remain at DER-10525.'
@@ -97688,7 +97688,7 @@ claims:
     claim_text: For the 2026-11-15 observer-context run, CognitiveWarfare.Source.ReplayDeceptionCorrection specifies the
       exact N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 manifest (90 files) and formalizes partial-mask separation,
       ordered checkpoint retention versus overwrite, fresh-receipt promotion, state-time obligations, rule-indexed validity,
-      and storage without new mandate authority across 24 theorems. code/cognitive_warfare/tests/m32_replay_deception_correction.rs
+      and storage without new mandate authority across 24 theorems. code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs
       reads the 90 copies, checks directory and leaf sets, byte lengths, SHA-256 digests, manuscript markers, JSON roles
       and mechanisms, and selected positive and negative witnesses. The edition binary replay_observer_context.rs has a
       separate target; this test neither runs it nor replaces DER-10525. The paper 009 to 014 warrant numerals stay at
@@ -97713,7 +97713,7 @@ claims:
     claim_text: 'For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01
       through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths
       and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt
-      models. code/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact
+      models. code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact
       names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This
       is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The
       paper 009 to 014 warrant numerals stay at DER-10525.'
@@ -97737,7 +97737,7 @@ claims:
     claim_text: For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplayFiniteCover specifies the 15
       N-MAT and 15 U-MAT attempt directories (25 policy and 5 Bell attempts, 90 files total) and checks salience gating,
       overlap restriction and product laws, finite-mixture 16-atom duality, non-joint PR and Hardy-type finite tables,
-      white-noise correlators, visibility-scaled CHSH bounds, and input separation from DER-10525 across 27 theorems. code/cognitive_warfare/tests/m34_replay_finite_cover.rs
+      white-noise correlators, visibility-scaled CHSH bounds, and input separation from DER-10525 across 27 theorems. code/rust/src/cognitive_warfare/tests/m34_replay_finite_cover.rs
       checks directory and leaf partitions, exact raw byte lengths and SHA-256 digests, manuscript markers, JSON roles
       and mechanisms, selected positive/negative semantic contrasts, and structural byte controls. The edition binary replay_observer_context.rs
       is checked for path separation only and not executed on these fixtures; papers 009-014 warrant numerals remain at
@@ -97763,7 +97763,7 @@ claims:
       census manifest and checks file-bucket conservation (841 + 121 + 5 + 208 = 1175), 1622 ledger rows with 447 member
       rows, the 999 <= 1175 distinct-digest bound, empty gap reconciliation, paper-by-paper open-obligation sums (745 +
       247 + 665 + 806 = 2463), historical DAG fields (41002 nodes, papers_009_012_in_dag = false), and separation from
-      live DAG counts across 9 theorems. code/cognitive_warfare/tests/m35_archive_owed_census.rs verifies raw byte lengths
+      live DAG counts across 9 theorems. code/rust/src/cognitive_warfare/tests/m35_archive_owed_census.rs verifies raw byte lengths
       and SHA-256 digests of the five JSON/JSONL snapshot files, recounts every bucket and subtotal, and tests corruption
       and subtotal-mutation controls. These checks reconcile the copied snapshot only, do not re-read another machine's
       archive or discharge listed obligations, and leave archive index numerals at DER-10531.
@@ -97786,8 +97786,8 @@ claims:
     claim_name: Cap-bounded elimination search over permutations
     claim_text: In CognitiveWarfare.Source.CapBoundedElimination, 3 theorems check the following. The candidate orders
       of a vertex list are exactly its permutations. A found order is a permutation that fits, and the cap search returns
-      none exactly when no permutation fits. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests)
+      none exactly when no permutation fits. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/elimination.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests)
       passed on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 42963-42967
@@ -97810,8 +97810,8 @@ claims:
       run from a safe state stays safe. A budgeted word spends at most its budget. An accepted certificate records the
       initial state, a safe final state, the goal, and the budget. A refusal returns the initial state. Bellman rows with
       strictly positive charges reach the goal under guarded execution. Axioms used are within propext and Quot.sound.
-      The Rust port code/cognitive_warfare/src/certified_guarded_transition_planner.rs is listed under rust_modules, and
-      its crate tests code/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests) passed on 2026-11-17.
+      The Rust port code/rust/src/cognitive_warfare/src/certified_guarded_transition_planner.rs is listed under rust_modules, and
+      its crate tests code/rust/src/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests) passed on 2026-11-17.
       These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 42977-42981
@@ -97833,7 +97833,7 @@ claims:
     claim_text: In CognitiveWarfare.Source.CheckedArchive, 2 theorems check the following. The checked append returns next
       exactly when next is the old rows followed by the fresh rows and is compatible. The checked recall returns a value
       exactly when the value is the candidate and the rows support recalling it at the label. The only axiom used is propext.
-      The Rust port code/cognitive_warfare/src/checked_archive.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/checked_archive.rs
+      The Rust port code/rust/src/cognitive_warfare/src/checked_archive.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/checked_archive.rs
       (4 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 42991-42995
@@ -97855,8 +97855,8 @@ claims:
     claim_text: In CognitiveWarfare.Source.FinitePrefixBudget, 2 theorems check the following. If each charge fits the
       budget drop up to a horizon, the spent charge plus the remaining budget stays at most the initial budget at every
       tick up to the horizon. With a non-increasing budget that drops strictly at each lift, the lift count plus the final
-      budget is at most the initial budget. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/prefix_budget.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed
+      budget is at most the initial budget. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/prefix_budget.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed
       on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43005-43009
@@ -97882,8 +97882,8 @@ claims:
       and a value or outcome difference excludes an exact merge. The intervention window is equivalent to a deadline. Enclosure
       feasibility is equivalent to an enclosed plan and is monotone in time. For a monotone acceptance test accepted at
       the upper end and refused below the lower end, the bisection returns a first deadline no later than the upper end.
-      Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/intervention_planning.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/intervention_planning.rs (19 tests)
+      Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/intervention_planning.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/intervention_planning.rs (19 tests)
       passed on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43019-43023
@@ -97905,8 +97905,8 @@ claims:
     claim_text: In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is a list of tap and delete
       instructions, and program n is n taps followed by delete. Program n on any input returns the input with its first
       tap removed, at cost n + 1, so all programs give the same output. One step turns program n + 1 into program n at
-      strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/cognitive_warfare/src/minimum_rsi.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on
+      strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/rust/src/cognitive_warfare/src/minimum_rsi.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on
       2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43033-43037
@@ -97932,8 +97932,8 @@ claims:
       support, and otherwise attains the minimum defect, which is zero exactly when a global supported function exists.
       Two overlapping pair contexts with full support have a zero-defect solution and also a selection of positive defect.
       On a running-intersection order, a row appended to supported earlier contexts keeps support, and join-ready contexts
-      have a global support and a zero minimum. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/finite_support_gluing.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests)
+      have a global support and a zero minimum. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/finite_support_gluing.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs (9 tests)
       passed on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43047-43051
@@ -97964,7 +97964,7 @@ claims:
       budget on the required pairs exists exactly when waiving at most that many required pairs leaves the rest satisfiable
       as agreements. On the required pairs 0, 1 and 1, 2, each pair alone can agree under a Bool report with different
       values at 0 and 2, and every such report has exactly one mismatch. Axioms used are within propext and Quot.sound.
-      The Rust port code/cognitive_warfare/src/latency_endpoints.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/latency_endpoints.rs
+      The Rust port code/rust/src/cognitive_warfare/src/latency_endpoints.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/latency_endpoints.rs
       (28 tests) passed on 2026-11-17. These crate tests are this node''s Rust checks.'
     ledger_kind: node_entry
     ledger_lines: 43061-43065
@@ -97993,11 +97993,11 @@ claims:
       commutes with the pair step, the first bit alone fails after a swap, a commuting memory with c values needs c at
       least the number of states that some future word separates pairwise, and an encoding with a section whose fibres
       carry equal reports and are kept by every update decodes the report through its representatives. Axioms used are
-      within propext and Quot.sound. The Rust port code/cognitive_warfare/src/report_fibers.rs, code/cognitive_warfare/src/memory_updates.rs,
-      and code/cognitive_warfare/src/guarded_updates.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/report_fibers.rs
-      (2 tests), code/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/cognitive_warfare/tests/future_equivalence_partition.rs
-      (4 tests), code/cognitive_warfare/tests/future_memory.rs (3 tests), code/cognitive_warfare/tests/memory_updates.rs
-      (3 tests), and code/cognitive_warfare/tests/guarded_updates.rs (3 tests) passed on 2026-11-17. These crate tests
+      within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/report_fibers.rs, code/rust/src/cognitive_warfare/src/memory_updates.rs,
+      and code/rust/src/cognitive_warfare/src/guarded_updates.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/report_fibers.rs
+      (2 tests), code/rust/src/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/rust/src/cognitive_warfare/tests/future_equivalence_partition.rs
+      (4 tests), code/rust/src/cognitive_warfare/tests/future_memory.rs (3 tests), code/rust/src/cognitive_warfare/tests/memory_updates.rs
+      (3 tests), and code/rust/src/cognitive_warfare/tests/guarded_updates.rs (3 tests) passed on 2026-11-17. These crate tests
       are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43075-43079
@@ -98024,8 +98024,8 @@ claims:
       and carrier holds and is attained. Decision ticks with a stride stay within (n + 1) times the stride. Hold-sync and
       uniform-sync refusals occur within their stated bounds, which are attained, and the refusal routes, a fresh hold-sync
       refusal, and a uniform-sync order that fails before the lag are recorded. Axioms used are within propext and Quot.sound.
-      The Rust port code/cognitive_warfare/src/report_grounded_ranking.rs is listed under rust_modules, and its crate tests
-      code/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests) passed on 2026-11-17. These crate tests are this
+      The Rust port code/rust/src/cognitive_warfare/src/report_grounded_ranking.rs is listed under rust_modules, and its crate tests
+      code/rust/src/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests) passed on 2026-11-17. These crate tests are this
       node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43089-43093
@@ -98048,8 +98048,8 @@ claims:
       an acyclic chain has distinct entries, and an acyclic relation on a finite covering carrier has a rank bounded by
       the carrier length, so a shared rank exists exactly when the relation is acyclic, also for the relation of a finite
       family of traces. On three reports, the three relations 0 to 1 with 1 to 2, 1 to 2 with 2 to 0, and 2 to 0 with 0
-      to 1 each have a rank, and their union has none. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/shared_report_ranking.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/shared_report_ranking.rs (3 tests)
+      to 1 each have a rank, and their union has none. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/shared_report_ranking.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs (3 tests)
       passed on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43103-43107
@@ -98070,8 +98070,8 @@ claims:
     claim_name: Whole-fibre acceptance is the greatest sound report-only acceptor
     claim_text: In CognitiveWarfare.Source.WholeFiberAcceptance, 3 theorems check the following. Accepting a report when
       every state with that report is correct is sound, every sound report-only acceptor accepts only such reports, and
-      a report that no state has is accepted. No theorem uses an axiom. The Rust port code/cognitive_warfare/src/whole_fiber.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/whole_fiber.rs (2 tests) passed on
+      a report that no state has is accepted. No theorem uses an axiom. The Rust port code/rust/src/cognitive_warfare/src/whole_fiber.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/whole_fiber.rs (2 tests) passed on
       2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43117-43121
@@ -98094,8 +98094,8 @@ claims:
       an error allowance, a value between lo and hi is within hi - lo of the centre lo + hi, two endpoints within a radius
       force hi - lo at most the radius, and when every fibre has width at most the radius and one fibre attains it, the
       midpoint decoder meets the radius and every decoder needs an allowance of at least the radius. Axioms used are within
-      propext and Quot.sound. The Rust port code/cognitive_warfare/src/fiber_minimax.rs is listed under rust_modules, and
-      its crate tests code/cognitive_warfare/tests/fiber_minimax.rs (3 tests) passed on 2026-11-17. These crate tests are
+      propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/fiber_minimax.rs is listed under rust_modules, and
+      its crate tests code/rust/src/cognitive_warfare/tests/fiber_minimax.rs (3 tests) passed on 2026-11-17. These crate tests are
       this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43131-43135
@@ -98119,7 +98119,7 @@ claims:
       grammar reads it. The first bit recovers the current question and not the future one, and no deterministic postprocessing
       repairs a supplied collision. Calibration on one context does not force transfer to the other. Without a mandate
       there is no authorization, and a present field can hold invalid evidence. Axioms used are within propext and Quot.sound.
-      The Rust port code/cognitive_warfare/src/lib.rs is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/inquiry_boundary.rs
+      The Rust port code/rust/src/cognitive_warfare/src/lib.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/inquiry_boundary.rs
       (15 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43145-43149
@@ -98166,8 +98166,8 @@ claims:
       0 through 120 is compatible with observations of b when each observed b equals 100 - a, and the target asks 0 at
       most a and 0 at most 100 - a. An empty compatible set is never supported, the observation 20 supports the target,
       the observation -20 leaves compatible values that all miss the target, the observations 20 and -20 together leave
-      none, and release without a mandate is refused. Axioms used are within propext and Quot.sound. The Rust port code/cognitive_warfare/src/proof_obligations.rs
-      is listed under rust_modules, and its crate tests code/cognitive_warfare/tests/proof_obligations.rs (2 tests) passed
+      none, and release without a mandate is refused. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/proof_obligations.rs
+      is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/proof_obligations.rs (2 tests) passed
       on 2026-11-17. These crate tests are this node's Rust checks.
     ledger_kind: node_entry
     ledger_lines: 43172-43176
@@ -98199,9 +98199,9 @@ claims:
       at budget 3 and the outlet k at budget 2, for every k and n; the instance k = 6, n = 1000 has 1007 actors and 6 origins.
       No function of the number of voices returns the count. That budget size always suffices is owed as OWE-8035. The
       count is provenance deduplication; it does not by itself make two signals independent. Axioms used are within propext
-      and Quot.sound. The Rust twin code/cognitive_warfare/src/witness_independence.rs is listed under rust_modules: its
+      and Quot.sound. The Rust twin code/rust/src/cognitive_warfare/src/witness_independence.rs is listed under rust_modules: its
       checked constructor refuses unequal tables and dangling hearing endpoints, and queries for unknown actors are refused.
-      Its crate tests code/cognitive_warfare/tests/witness_independence.rs (9 tests, including all 1,048,576 civs on 4
+      Its crate tests code/rust/src/cognitive_warfare/tests/witness_independence.rs (9 tests, including all 1,048,576 civs on 4
       actors with self-links, where a cycle-safe graph search, the Lean mirror at budget 4 and transitive closure agree,
       and counterexamples showing that the size of a union of origin sets is not a two-signal criterion) passed on 2026-11-17
       and are this node''s Rust checks; the local gate cw_witness_independence runs them.'
@@ -98222,7 +98222,7 @@ claims:
     claim_name: 'Test civ: a step budget of size always suffices'
     claim_text: 'On a civ of size n in CognitiveWarfare.TestCiv.WitnessIndependence, every observer that reach finds at
       some budget is found at budget n: every reachable origin has a path within n steps of this evaluator. DER-10603 states
-      each count at the budget it uses (2 or 3); no Lean theorem checks this bound. The Rust crate test code/cognitive_warfare/tests/witness_independence.rs
+      each count at the budget it uses (2 or 3); no Lean theorem checks this bound. The Rust crate test code/rust/src/cognitive_warfare/tests/witness_independence.rs
       checks it on all civs of 4 actors only, which leaves larger civs open.'
     ledger_kind: node_entry
     ledger_lines: 43201-43205
@@ -98259,9 +98259,9 @@ claims:
   - claim_id: OWE-8033
     claim_name: Rust port of three Python replays of the source, checked by crate tests
     claim_text: 'The source replays bell_neg_mass_next20/replay_next20.py and papers_009_011/replay_papers_009_011.py,
-      with its test test_papers_009_011.py, are ported to Rust in code/cognitive_warfare: src/archived_lean.rs, src/papers_009_011.rs
+      with its test test_papers_009_011.py, are ported to Rust in code/rust/src/cognitive_warfare: src/archived_lean.rs, src/papers_009_011.rs
       with its seven submodules, and the bins replay_bell_neg_mass_next20 and replay_papers_009_011; the bin replay_observer_context
-      was changed to share src/archived_lean.rs. On 2026-11-17 the crate test code/cognitive_warfare/tests/papers_009_011.rs
+      was changed to share src/archived_lean.rs. On 2026-11-17 the crate test code/rust/src/cognitive_warfare/tests/papers_009_011.rs
       passed its 23 tests and both bins exited 0. The Bell bin elaborates the archived BellNegMass.lean with Lean 4.35.0,
       and its fresh receipt equalled dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json. The papers
       bin''s fresh Lean axiom output equalled the three committed axiom receipts, and its four suites equalled their committed
@@ -98287,7 +98287,7 @@ claims:
   - claim_id: OWE-8034
     claim_name: Institution Lean module builds but has no receipt
     claim_text: CognitiveWarfare.Source.Institution builds in the CognitiveWarfareSource library, but it imports Std.Tactic,
-      whose source the receipt checker cannot hash, and its bytes are pinned by code/cognitive_warfare/src/proof_obligations.rs,
+      whose source the receipt checker cannot hash, and its bytes are pinned by code/rust/src/cognitive_warfare/src/proof_obligations.rs,
       so the import is not dropped here. It has no receipt, and its 8 theorems are not in the Lean inventory. They stay
       owed. The proof-knowledge theorems are DER-10602.
     ledger_kind: node_entry
@@ -101154,8 +101154,8 @@ claims:
       partner relation (reunion_terms_hold); one common tally of 2 refuses the astronaut''s forty-year account (false_account_refused)
       while per-participant tallies 2 and 40 accept both continuations (honest_account_accepted); when two later participants
       share the astronaut''s key, two different key-preserving identifications exist (mistaken_identity). The Rust twin
-      code/cognitive_warfare/src/identity_across_presentations.rs returns the first broken term as a typed refusal and
-      lists key candidates; its crate tests code/cognitive_warfare/tests/identity_across_presentations.rs (6 tests, including
+      code/rust/src/cognitive_warfare/src/identity_across_presentations.rs returns the first broken term as a typed refusal and
+      lists key candidates; its crate tests code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs (6 tests, including
       all 243 key tables on 2 and 3 participants with keys in 0..3, and tables that break the shared carriers, refused
       as ShapeMismatch before any indexing; the mapping has one entry per earlier participant, None for one left unmapped)
       are this node''s Rust checks. Which keys and update relations a civ adopts, and how clock records and witnesses support
@@ -113543,7 +113543,7 @@ atlas_passages:
       the parts not checked. M17 to M35 are DER-10568 through DER-10586, one node each. Source Lean modules that no milestone
       node carries are DER-10587 through DER-10602. Each node has host admission from OWE-01. Milestones with no Lean
       receipt and no admitted Rust check stay owed. OWE-8032 keeps the five core-Rat Lean files, OWE-8033 the Rust port
-      of the three replays (done in code/cognitive_warfare and checked by its crate test, with no Lean node to discharge
+      of the three replays (done in code/rust/src/cognitive_warfare and checked by its crate test, with no Lean node to discharge
       it), and OWE-8034 the Institution module. The note is [der_10568_bulk_registration.md](../dag/derivations/cw_migration/der_10568_bulk_registration.md).
   89:
     section: Test civilization

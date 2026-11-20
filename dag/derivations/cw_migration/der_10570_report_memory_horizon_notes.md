@@ -72,7 +72,7 @@ Ten files: `8 + 6 + 5 + 7*1 = 26`.
 
 ### Rust sources
 
-Root: `code/cognitive_warfare/src/`.
+Root: `code/rust/src/cognitive_warfare/src/`.
 
 | Key | File | Notes |
 |---|---|---:|
@@ -92,7 +92,7 @@ Eleven files: `9 + 5 + 3 + 2 + 7*1 = 26`.
 
 ### Rust targets cited by the notes
 
-Root: `code/cognitive_warfare/tests/`. The last column is the historical
+Root: `code/rust/src/cognitive_warfare/tests/`. The last column is the historical
 pass count recorded for 2026-11-17 in `omega_codex__atlas__atlas_claim_ledger.md`
 (`file-RuFRCgPM5xSJwqBmrAAsDw`). Those cases did not read the notes.
 
@@ -155,5 +155,5 @@ registered directly on `DER-10570`.
 $env:OMEGA_CODEX_ROOT = "c:\Users\a343o\source\repos\omega_codex"
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReportMemoryHorizonNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/report_memory_horizon_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
-cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m19_report_memory_notes
+cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m19_report_memory_notes
 ```

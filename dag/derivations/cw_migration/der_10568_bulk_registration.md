@@ -2,7 +2,7 @@
 
 Side branch for the milestones M17 to M35 of the cognitive warfare migration, bulk-copied on 2026-11-17. One node per milestone, DER-10568 for M17 through DER-10586 for M35, in milestone order. The DAG binds one Lean module to a node, so the further modules of M24, M27, M28, and M29 have their own nodes, DER-10587 through DER-10602. M16 is DER-10563 through DER-10567 with OWE-8031, see der_10563_synthetic_trials.md.
 
-A node is derived only when a check that the DAG validator admits binds it: a Lean receipt, or a Rust check under code/rust or code/cognitive_warfare/tests (the second directory admitted on 2026-11-17, on the owner's decision). The crate tests that exercise the Rust twin of a registered Lean module are that node's Rust checks, so those nodes are LEAN4_AND_RUST_VERIFIED; DER-10601 (InstitutionsCore) has no such test and stays LEAN4_VERIFIED. Milestones with only prose, or fixtures that no test reads, are owed.
+A node is derived only when a check that the DAG validator admits binds it: a Lean receipt, or a Rust check under code/rust, including the inquiry-boundary integration tests registered on 2026-11-17. The crate tests that exercise the Rust twin of a registered Lean module are that node's Rust checks, so those nodes are LEAN4_AND_RUST_VERIFIED; DER-10601 (InstitutionsCore) has no such test and stays LEAN4_VERIFIED. Milestones with only prose, or fixtures that no test reads, are owed.
 
 | node | milestone | bucket | status | what binds it |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ A node is derived only when a check that the DAG validator admits binds it: a Le
 ## Not carried
 
 - OWE-8032: WeightedProfileDefect, RationalChshGluing, BinaryCycleFeasibility, OneClickGluing, and CochainExactness use core Rat and grind, which bring in Classical.choice.
-- OWE-8033: the Python replays of the Bell next-20 receipt and of papers 009 to 011. They are ported to Rust in code/cognitive_warfare (2026-11-17); tests/papers_009_011.rs is its Rust check, but the validator records a discharge only through a DERIVED node with Lean theorems and none checks the port, so the node stays open.
+- OWE-8033: the Python replays of the Bell next-20 receipt and of papers 009 to 011. They are ported to Rust in code/rust/src/cognitive_warfare (2026-11-17); tests/papers_009_011.rs is its Rust check, but the validator records a discharge only through a DERIVED node with Lean theorems and none checks the port, so the node stays open.
 - OWE-8034: CognitiveWarfare.Source.Institution builds, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by the crate. The import was dropped from MinimumRSI, PairwiseGlobalObstruction, and ProofKnowledgeObligations, which build without it.
 
 No new axiom is declared. Lean receipts are in dag/derivations/cw_migration/lean_receipts/.

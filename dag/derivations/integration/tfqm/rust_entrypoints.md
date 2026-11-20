@@ -88,7 +88,7 @@ The locked Omega and TFQM manifests both resolve offline. All 171 destination bl
 
 For a future MUB split, start with [`transition_scaling_holds`](../../../../code/rust/src/tfqm_import/mub/native/mub6_normalized_triples.rs). It checks that both six-column matrices are orthonormal and that every squared overlap equals (1/6) in the 24th cyclotomic field. Its [existing tests](../../../../code/rust/tests/mub/test_target_3_normalized_triples.rs) include the standard and Fourier bases, a basis paired with itself, and a rotation that preserves only some of the required overlaps. Those inputs give a way to check an extraction while retaining the current public function.
 
-After the pure math moves, relocate [`inquiry-boundary`](../../../../code/cognitive_warfare/Cargo.toml) as a package under `code/rust/src/cognitive_warfare`. First capture the existing Cargo target list and locked dependency versions. Move the tracked source, fixtures, and tests together, reconcile the two lockfiles, and register the package in the workspace. Update the [CI commands and path filters](../../../../operations/cicd/gates.toml) and the [CW derivation records](../../cw_migration/). Compare the target lists and run the existing Rust gates from their new paths before revising the mathematics or tests.
+The [inquiry-boundary package](../../../../code/rust/src/cognitive_warfare/Cargo.toml) now belongs to the Omega Rust workspace. Its [relocation record](../../cw_migration/PROGRESS.md#rust-workspace-relocation) covers target and lockfile comparisons, CI gates, and historical evidence.
 
 ## Reproduce
 

@@ -77,7 +77,7 @@ not a tenth cited name.
 
 ## Rust source partition
 
-Root: `code/cognitive_warfare/src/`. All 17 paths are present in the checkout.
+Root: `code/rust/src/cognitive_warfare/src/`. All 17 paths are present in the checkout.
 The nested file `biased_cycle.rs` has its own suite; the other nested sources
 in this table cite the shared probabilistic suite.
 
@@ -104,7 +104,7 @@ in this table cite the shared probabilistic suite.
 
 ## Rust test partition
 
-Root: `code/cognitive_warfare/tests/`. All 11 cited files are present.
+Root: `code/rust/src/cognitive_warfare/tests/`. All 11 cited files are present.
 `atlas/atlas_claim_ledger.md` (DER-10573) reports that these suites passed on
 2026-11-17. The count in the last column is added once per file, not multiplied
 by the number of notes.
@@ -157,7 +157,7 @@ link edit fails even with no digest comparison.
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.GluingCycleRepairNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
-cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m22_gluing_cycle_repair_notes
+cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m22_gluing_cycle_repair_notes
 ```
 
 ## Claim Hygiene

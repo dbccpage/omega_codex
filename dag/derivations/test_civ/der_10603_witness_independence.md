@@ -4,7 +4,7 @@ Requested by Jeremy, 2026-11-17. This page is the design note for building the c
 
 ## What already exists
 
-- Cognitive warfare (CW) papers are in `atlas/archive/002_cognitive_warfare` (PR #272), the Rust crate is `code/cognitive_warfare`, and M16 to M35 are DER-10563 to DER-10602.
+- Cognitive warfare (CW) papers are in `atlas/archive/002_cognitive_warfare` (PR #272), the Rust crate is `code/rust/src/cognitive_warfare`, and M16 to M35 are DER-10563 to DER-10602.
 - Institutions in Lean: `CognitiveWarfare.Source.Institution` (transmission and revision never promote a statement to authorized: `transmission_no_promotion`), `CognitiveWarfare.Source.InstitutionsCore` (DER-10601, recovery from summaries), `CognitiveWarfare.Paper002Institutions`.
 - Paper 002 already says the point in prose: "Repeated paraphrases of one source do not create additional witnesses", and a summary that drops whether two experts used one witness or two loses the corroboration question.
 - Paper 009's audit, ported to Rust in `papers_009_011/assertion_audit.rs`, deduplicates sources by a declared `lineage_root`. Each source names its own root; nobody walks the chain.
@@ -39,7 +39,7 @@ What the slice establishes is narrow: it counts distinct declared observing acto
 - `no_observer_no_origin`, `ring_voices_without_witness`: if nobody observed, every belief has zero origins however the actors cite each other; a ring of `n+1` citing voices has none.
 - `no_witness_count_from_voices`: no rule reading only the number of voices returns the count.
 
-Rust twin `code/cognitive_warfare/src/witness_independence.rs`. `Civ::new` refuses unequal table lengths and dangling hearing endpoints, the fields are private, and a query for an actor outside the civ returns `CivError::UnknownActor`. Its crate tests `code/cognitive_warfare/tests/witness_independence.rs` (9 tests) cover the refusals, the 1007-actor case, `fan` for all `k < 8`, `n < 40`, duplicate hearing edges and extra repeaters, rings to 25 actors, and all 1,048,576 civs on 4 actors (any hearing subset including self-links, any observers), where a cycle-safe graph search, the Lean mirror at budget `size`, and transitive closure agree. The local gate `cw_witness_independence` in `operations/cicd/gates.toml` runs them when the crate's files change.
+Rust twin `code/rust/src/cognitive_warfare/src/witness_independence.rs`. `Civ::new` refuses unequal table lengths and dangling hearing endpoints, the fields are private, and a query for an actor outside the civ returns `CivError::UnknownActor`. Its crate tests `code/rust/src/cognitive_warfare/tests/witness_independence.rs` (9 tests) cover the refusals, the 1007-actor case, `fan` for all `k < 8`, `n < 40`, duplicate hearing edges and extra repeaters, rings to 25 actors, and all 1,048,576 civs on 4 actors (any hearing subset including self-links, any observers), where a cycle-safe graph search, the Lean mirror at budget `size`, and transitive closure agree. The local gate `cw_witness_independence` in `operations/cicd/gates.toml` runs them when the crate's files change.
 
 Terms of the slice: the parties share the list of actors, who observed, and who heard from whom. `reach` carries an explicit step budget; each theorem states the budget it uses (2 for a star repeater, 3 for a fan repeater). That budget `size` always suffices (every reachable origin has a path within `size` steps of this evaluator) is owed as OWE-8035; the Rust exhaustive test checks it on 4 actors only.
 

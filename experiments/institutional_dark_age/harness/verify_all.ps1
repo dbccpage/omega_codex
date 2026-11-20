@@ -96,10 +96,10 @@ $runsDir = Join-Path $ExperimentRoot "runs"
 if (-not (Test-Path $runsDir)) { New-Item -ItemType Directory -Force -Path $runsDir | Out-Null }
 $checks = [ordered]@{}
 
-# 1. code/cognitive_warfare offline Rust tests (institutional_dark_age + papers_009_011)
+# 1. code/rust/src/cognitive_warfare offline Rust tests (institutional_dark_age + papers_009_011)
 $env:CARGO_INCREMENTAL = "0"
 $env:CARGO_PROFILE_DEV_DEBUG = "0"
-$cwDir = Join-Path $OmegaRepoRoot "code\cognitive_warfare"
+$cwDir = Join-Path $OmegaRepoRoot "code\rust\src\cognitive_warfare"
 Push-Location $cwDir
 $cwTestOut = (cargo test --offline --test institutional_dark_age --test papers_009_011 2>&1 | Out-String)
 $cwTestExit = $LASTEXITCODE
@@ -214,7 +214,7 @@ $checks["lean4_experiment_modules"] = [ordered]@{
 # 3. Cross-artifact conformance check (CAND-01 <-> Lean tabOfBand <-> Rust Band::tab)
 $cand01Text = Get-Content -Raw -Path (Join-Path $ExperimentRoot "derivations\CAND-01_institutional_issuance_and_carried_retry.md")
 $leanInstText = Get-Content -Raw -Path (Join-Path $ExperimentRoot "lean4\InstitutionalCorrectionModel.lean")
-$rustLibText = Get-Content -Raw -Path (Join-Path $OmegaRepoRoot "code\cognitive_warfare\src\institutional_dark_age.rs")
+$rustLibText = Get-Content -Raw -Path (Join-Path $OmegaRepoRoot "code\rust\src\cognitive_warfare\src\institutional_dark_age.rs")
 
 $cand01MatchesTab = ($cand01Text -match 'tabOfBand L = true.*tabOfBand M = true.*tabOfBand R = false') -and
     ($cand01Text -notmatch 'tabOf M = tab0')

@@ -537,10 +537,13 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
 
         let checks = str_list(artifacts.g("rust_checks")).unwrap_or_default();
         for check_rel in &checks {
-            if !((check_rel.starts_with("code/rust/") || is_cw_crate_test(check_rel)) && check_rel.ends_with(".rs")) {
+            if !(check_rel.starts_with("code/rust/") && check_rel.ends_with(".rs")) {
                 return Err(format!(
-                    "Node {nid} lists a rust_check that is not a Rust source under code/rust or code/cognitive_warfare/tests: {check_rel}"
+                    "Node {nid} lists a rust_check that is not a Rust source under code/rust: {check_rel}"
                 ));
+            }
+            if check_rel.starts_with("code/rust/src/cognitive_warfare/") && !is_cw_crate_test(check_rel) {
+                return Err(format!("Node {nid} must name a top-level inquiry-boundary integration test: {check_rel}"));
             }
             if !memo.is_file(check_rel) {
                 return Err(format!("Node {nid} references missing rust_check: {check_rel}"));
@@ -935,19 +938,15 @@ pub enum Runner {
     Bin { package: String, name: String },
     /// `cargo test --offline -p <package> --test <name> -- --nocapture` in `code/rust`.
     Test { package: String, name: String },
-    /// `cargo test --offline --test <name> -- --nocapture` in the standalone crate `code/cognitive_warfare`.
-    CwCrateTest { name: String },
 }
 
-/// The one directory outside `code/rust` whose files count as rust_checks: the test files
-/// `code/cognitive_warfare/tests/<name>.rs` of the standalone cognitive-warfare crate
-/// (no subdirectories).
-pub const CW_CRATE_TESTS: &str = "code/cognitive_warfare/tests/";
+/// The integration tests of the inquiry-boundary workspace member.
+pub const CW_CRATE_TESTS: &str = "code/rust/src/cognitive_warfare/tests/";
 
 /// The integration tests of the LGGR workspace member.
 pub const LGGR_CRATE_TESTS: &str = "code/rust/tests/lggr/";
 
-/// Whether `check_rel` is a test file directly under `code/cognitive_warfare/tests/`.
+/// Whether `check_rel` is a test file directly under `code/rust/src/cognitive_warfare/tests/`.
 pub fn is_cw_crate_test(check_rel: &str) -> bool {
     check_rel
         .strip_prefix(CW_CRATE_TESTS)
@@ -975,7 +974,7 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
         return None;
     }
     if is_cw_crate_test(check_rel) {
-        return Some(Runner::CwCrateTest { name: stem(parts[parts.len() - 1]) });
+        return Some(Runner::Test { package: "inquiry-boundary".into(), name: stem(parts[parts.len() - 1]) });
     }
     if is_lggr_crate_test(check_rel) {
         return Some(Runner::Test { package: "lggr_derivations".into(), name: stem(parts[parts.len() - 1]) });
@@ -1077,21 +1076,16 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
         Runner::Test { package, name } => {
             cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
         }
-        Runner::CwCrateTest { name } => cmd.args(["test", "--offline", "--test", name, "--", "--nocapture"]),
-    };
-    let dir = match runner {
-        Runner::CwCrateTest { .. } => "code/cognitive_warfare",
-        _ => "code/rust",
     };
     let out = cmd
-        .current_dir(root.join(dir))
+        .current_dir(root.join("code/rust"))
         .env("OMEGA_CODEX_ROOT", root)
         .output()
         .map_err(|e| format!("Check {check_rel}: cannot start cargo: {e}"))?;
     let stdout = String::from_utf8_lossy(&out.stdout).into_owned();
     let stderr = String::from_utf8_lossy(&out.stderr).into_owned();
     let skipped = match runner {
-        Runner::Test { .. } | Runner::CwCrateTest { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
+        Runner::Test { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
         Runner::Bin { .. } => 0,
     };
     Ok(CheckRun { exit_code: out.status.code().unwrap_or(-1), stdout, stderr, skipped })
@@ -1121,11 +1115,11 @@ mod tests {
         );
         assert_eq!(resolve_runner(root, "audit/x.py"), None);
         assert_eq!(
-            resolve_runner(root, "code/cognitive_warfare/tests/bounded_loss.rs"),
-            Some(Runner::CwCrateTest { name: "bounded_loss".into() })
+            resolve_runner(root, "code/rust/src/cognitive_warfare/tests/bounded_loss.rs"),
+            Some(Runner::Test { package: "inquiry-boundary".into(), name: "bounded_loss".into() })
         );
-        assert_eq!(resolve_runner(root, "code/cognitive_warfare/tests/sub/x.rs"), None);
-        assert_eq!(resolve_runner(root, "code/cognitive_warfare/src/lib.rs"), None);
+        assert_eq!(resolve_runner(root, "code/rust/src/cognitive_warfare/tests/sub/x.rs"), None);
+        assert_eq!(resolve_runner(root, "code/rust/src/cognitive_warfare/src/lib.rs"), None);
         assert_eq!(
             resolve_runner(root, "code/rust/tests/lggr/archive_review.rs"),
             Some(Runner::Test { package: "lggr_derivations".into(), name: "archive_review".into() })
