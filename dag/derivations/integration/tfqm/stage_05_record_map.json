@@ -1,0 +1,1255 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "comparison_main": "13b2038047214bbb70fc225136fd3caa6ead497a",
+  "first_three_record_revision": "23463931c66f5e8fb1817b9ab1547b85ca68013c",
+  "source_stage": "MSSN_SN",
+  "records": [
+    {
+      "id": "TFQ-0333",
+      "path": "dag/derivations/05_mssn_sn/tfq_0333_account_finite_demand_by_s_next_s_d_b_only.md",
+      "source_blob": "153b411a65fd0972a705d35176dd9e9ed5682ca5",
+      "source_uuid": "32ccdfc8-c78e-5204-8be8-ac24b2463d05",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "25ce5c9798d6b5fb17dd9ab84c35c16a1e113b37"
+    },
+    {
+      "id": "TFQ-0334",
+      "path": "dag/derivations/05_mssn_sn/tfq_0334_let_one_supplied_binary_tag_separate_one_collapsed_pair_and_keep_the.md",
+      "source_blob": "8c02bafa19d28de6ad7034fec5ce639497f6f49a",
+      "source_uuid": "77a1f49d-0908-5bc6-a9e2-32824362fd30",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "c1f8bc162a1550eac76ba07536ed7003cfc737bb"
+    },
+    {
+      "id": "TFQ-0335",
+      "path": "dag/derivations/05_mssn_sn/tfq_0335_from_typed_old_image_recovery_record_injectivity_of_the_lift_only_and_refuse.md",
+      "source_blob": "bf1b9f74c5691fc96dce37bee49dbc70094bdd45",
+      "source_uuid": "e5f79f78-4df5-5d3d-9750-460ba2d2e7d9",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "a4b7194643780081fffa94986a86a261166182e4"
+    },
+    {
+      "id": "TFQ-0336",
+      "path": "dag/derivations/05_mssn_sn/tfq_0336_keep_unequal_finite_alphabets_from_a_free_monoid_isomorphism_and_keep_language_restriction.md",
+      "source_blob": "f665d7338c48b195496b3145d2e941d55d097ac9",
+      "source_uuid": "3deab1ba-5279-5d87-b278-5c762367033a",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "8819372017e178c570d8b48cfbc4f2b4fb6e7b25"
+    },
+    {
+      "id": "TFQ-0337",
+      "path": "dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md",
+      "source_blob": "9e44cdec1ed57c179ae6fcd0a9852f0d1a407bec",
+      "source_uuid": "3b76c446-671f-5473-9007-07bfd137f75f",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "cd2989780ce62c83feacef50344c5b2113f3f314"
+    },
+    {
+      "id": "TFQ-0338",
+      "path": "dag/derivations/05_mssn_sn/tfq_0338_descend_a_question_to_the_realized_report_image_exactly_when_it_is.md",
+      "source_blob": "87a837eeae932679f22ea810a8e47afaee15b069",
+      "source_uuid": "5028c224-fc55-531b-a75b-ea5ae16cb472",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "5f02f442b9e9aac0710797fc91d1fda4adf23f8f"
+    },
+    {
+      "id": "TFQ-0341",
+      "path": "dag/derivations/05_mssn_sn/tfq_0341_refuse_unrestricted_old_image_recovery_and_the_advertised_sncarrier_cardinalities_until_a.md",
+      "source_blob": "5cffe128614582e5c90bd0397de8d020b1c78d10",
+      "source_uuid": "c9187b59-bdf9-5513-961b-7ef37d149674",
+      "source_status": "OPEN_OBLIGATION",
+      "destination_blob": "4d1c71961910e8d7aaebb61c9aca6af816594c16"
+    },
+    {
+      "id": "TFQ-0342",
+      "path": "dag/derivations/05_mssn_sn/tfq_0342_do_not_treat_genesis_events_or_s_n_maps_as_obligation_monoid_morphisms_until.md",
+      "source_blob": "0e46ccb107b0e407691e1ba19ea704ecc55e5986",
+      "source_uuid": "3bacec47-5461-5c31-ba47-95841ac1503a",
+      "source_status": "GAP",
+      "destination_blob": "c5d2dc32ccb65cd19669fc6f1388f0e3ee5099d5"
+    },
+    {
+      "id": "TFQ-0510",
+      "path": "dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md",
+      "source_blob": "9a150b05f23316a4e128b1cc1f9dfde39a755373",
+      "source_uuid": "2a10993f-18e8-59bb-a20e-db74c2093f2f",
+      "source_status": "DEFINITION",
+      "destination_blob": "cb3eb7a18ea39ef0e0e227bcebb1b89ac1fd68b1"
+    },
+    {
+      "id": "TFQ-0511",
+      "path": "dag/derivations/05_mssn_sn/tfq_0511_sn0_ground_inertia.md",
+      "source_blob": "17429f6dda2e84a0ebc7cd53710f23393a6f69de",
+      "source_uuid": "59269d06-9e1f-5766-aa4a-9f8e5c5c9024",
+      "source_status": "PROVED_LEAN",
+      "destination_blob": "c32037d6c67e4710e6caec0a1d3d4af280903fa3"
+    },
+    {
+      "id": "TFQ-0512",
+      "path": "dag/derivations/05_mssn_sn/tfq_0512_sn1_supply_not_admission.md",
+      "source_blob": "708cd3eb2aeb165ff4d0fcd806983da4abdbfeb9",
+      "source_uuid": "ff418654-f39d-58f2-819c-4d5c6fff27e7",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "bbc58af6e0d0dcfe5790a9317ce9f45138c24028"
+    },
+    {
+      "id": "TFQ-0513",
+      "path": "dag/derivations/05_mssn_sn/tfq_0513_sn2_opaque_collapse.md",
+      "source_blob": "444d475816e69d5ff8e16bd770011c2369507143",
+      "source_uuid": "2e1dd528-952c-56b1-99b1-3789752e105b",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "9cdebfb82bc176dd241157571077174073fe3a13"
+    },
+    {
+      "id": "TFQ-0514",
+      "path": "dag/derivations/05_mssn_sn/tfq_0514_sn3_cost_two_unary_mark.md",
+      "source_blob": "3fd552bf080daca454e44120a0713da369b2ead6",
+      "source_uuid": "b6c3cbd8-ff69-500b-933a-29bcc3cbf6a1",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "86e49f2c186561d844528ed428184b44e27b178a"
+    },
+    {
+      "id": "TFQ-0515",
+      "path": "dag/derivations/05_mssn_sn/tfq_0515_sn_endpoint_lemma.md",
+      "source_blob": "120ba9bc924d0e7e3745d5bbe4c1bb64a34a761f",
+      "source_uuid": "73f17d1a-9cbe-5e41-aeb2-52d91dcce353",
+      "source_status": "PROVED_LEAN",
+      "destination_blob": "4e25d34b7c5dc25631ce804f3c4e49d9148b6c1e"
+    },
+    {
+      "id": "TFQ-0516",
+      "path": "dag/derivations/05_mssn_sn/tfq_0516_sn4_policy_closure_cycle_space.md",
+      "source_blob": "9461fddd6c9cbf3806a6f08ec7ae4e54695f8584",
+      "source_uuid": "d59a360a-630d-51f0-984b-8cd671f1f702",
+      "source_status": "PROVED_LEAN",
+      "destination_blob": "235bd995d0ffa266e78b41c844a6da09c5b2b8e3"
+    },
+    {
+      "id": "TFQ-0517",
+      "path": "dag/derivations/05_mssn_sn/tfq_0517_sn5_continuation_recorded_request.md",
+      "source_blob": "1c9ae6555903b2ae042c4bb9b5fe202e12d05539",
+      "source_uuid": "33de54ce-e3c1-504a-a210-7e615c2185f4",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "6b538d0fd0db42873577a3d1171672453bc983a6"
+    },
+    {
+      "id": "TFQ-0518",
+      "path": "dag/derivations/05_mssn_sn/tfq_0518_sn_off_image_refusal_proposal.md",
+      "source_blob": "8c5be14aa66926294331c0a0d4d93a82b57ab8ac",
+      "source_uuid": "732546f5-4026-55ca-9ede-9bf086bd82ba",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "0b47e29a93db225058f1107eff2eced39f0eaf73"
+    },
+    {
+      "id": "TFQ-0519",
+      "path": "dag/derivations/05_mssn_sn/tfq_0519_sn_protected_answer_transport.md",
+      "source_blob": "174198d6fd1f8a1de4d4bc6954ddc0670c75c4fa",
+      "source_uuid": "26db6fbc-6946-5835-975b-48f71515ff5a",
+      "source_status": "OPEN_OBLIGATION",
+      "destination_blob": "12c172051dd54fb146dd7d0c5a997d9affba572e"
+    },
+    {
+      "id": "TFQ-0520",
+      "path": "dag/derivations/05_mssn_sn/tfq_0520_sn_postnikov_refusal.md",
+      "source_blob": "57d37b5efa3de5d2f0d326a8f7d952cfb6b5cbd7",
+      "source_uuid": "e3ff16d7-f5d8-5b58-983b-34d9b2631e2b",
+      "source_status": "PROVED_LEAN",
+      "destination_blob": "a9efa74549621a1013283f328a00028448dd5b92"
+    },
+    {
+      "id": "TFQ-0521",
+      "path": "dag/derivations/05_mssn_sn/tfq_0521_sn_representation_quotient.md",
+      "source_blob": "68409cbeca5c23226d8eddae0003e98c626e8c11",
+      "source_uuid": "86d3e34c-bb92-59da-91da-f8cdebd6d204",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "8101ebb69aeb7871c05ea095a04088bc7ea371ae"
+    },
+    {
+      "id": "TFQ-0522",
+      "path": "dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md",
+      "source_blob": "385071a2eb74d80b50b0d993ee73d2d5d63d8025",
+      "source_uuid": "a8ebe4a6-bb20-5e89-af1f-5335d1c5dc93",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "3c63c6fae4c81f57ec33228b75868d117ef2c343"
+    },
+    {
+      "id": "TFQ-0523",
+      "path": "dag/derivations/05_mssn_sn/tfq_0523_sn_e12_circulation_functional.md",
+      "source_blob": "48c8f9668b0b5582edb1f3c35940e72a520eb588",
+      "source_uuid": "e7d71799-b168-52a6-a3e9-d8865af6de80",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "d5062b17858209ba7c2b8a62119360b6d0262b45"
+    },
+    {
+      "id": "TFQ-0524",
+      "path": "dag/derivations/05_mssn_sn/tfq_0524_sn_e18_l1_ties_l2_center.md",
+      "source_blob": "6d98062ca95e7889e73d7eaa04e31f962492f59a",
+      "source_uuid": "386f3ff7-c062-531d-a8b7-b046efd3b1ff",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "b5c7177893874fb797864ec615cdb703482f5260"
+    },
+    {
+      "id": "TFQ-0525",
+      "path": "dag/derivations/05_mssn_sn/tfq_0525_sn_e19_torsion_erased_over_q.md",
+      "source_blob": "21a31824dec2f302c511243380cd7346ed8aa501",
+      "source_uuid": "c1ea3d31-3a25-517e-b67e-35a7b1c35330",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "426a36dc1f1df3cfc40ebbb712dbe659d0e2c243"
+    },
+    {
+      "id": "TFQ-0526",
+      "path": "dag/derivations/05_mssn_sn/tfq_0526_sn_e20_observer_completion.md",
+      "source_blob": "eb37bb854108099a99844e145269610fdded1052",
+      "source_uuid": "058bc393-6817-54a9-8e76-5b769169e252",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "8f03a3f45e84136a7036fc732d2b7329b9199d12"
+    },
+    {
+      "id": "TFQ-0527",
+      "path": "dag/derivations/05_mssn_sn/tfq_0527_sn_e21_repair_rank.md",
+      "source_blob": "8adc20a55309de3cb33e019703a71400571a8f13",
+      "source_uuid": "a43a422b-80f0-55ee-a4fc-724f91777783",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "ee63b5e184d21fa55f838cf7432b6940666f8948"
+    },
+    {
+      "id": "TFQ-0528",
+      "path": "dag/derivations/05_mssn_sn/tfq_0528_mssn_atlas_not_derivation.md",
+      "source_blob": "25a5c2a3dda22009ae538b32f3d162dab5568f8f",
+      "source_uuid": "c279eb7a-6e70-50e5-a95b-badbb9237425",
+      "source_status": "DEFINITION",
+      "destination_blob": "045c851ac35ffc58d11fef7152f5dba201e081e8"
+    },
+    {
+      "id": "TFQ-0529",
+      "path": "dag/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md",
+      "source_blob": "cf955b827761cdf0b0f997b69a02ba9e1b26a2a2",
+      "source_uuid": "55982e66-1ae2-5efc-b96e-a260555bef51",
+      "source_status": "DEFINITION",
+      "destination_blob": "65371bd34691fdf30db2860a834fad3c989702a3"
+    },
+    {
+      "id": "TFQ-0530",
+      "path": "dag/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md",
+      "source_blob": "877510934a843aac426252ed76dd3768e0afc0a2",
+      "source_uuid": "78654ef3-111a-5519-9b8d-75184e9037be",
+      "source_status": "DEFINITION",
+      "destination_blob": "8b54b089daf418fc8c5a4ed02eeeeb56bcb00b4c"
+    },
+    {
+      "id": "TFQ-0531",
+      "path": "dag/derivations/05_mssn_sn/tfq_0531_mssn_many_readings.md",
+      "source_blob": "4e137b753228f5e996498980eaed3539f5c6446d",
+      "source_uuid": "22a059ff-1017-590f-b429-bfae14aa7982",
+      "source_status": "DEFINITION",
+      "destination_blob": "bdb959e3652c82efb199228edc15e0c08e57d518"
+    },
+    {
+      "id": "TFQ-0532",
+      "path": "dag/derivations/05_mssn_sn/tfq_0532_mssn_syntax_not_decoding.md",
+      "source_blob": "26b490319abb4267a4997e2ac3230d69d0aec2ef",
+      "source_uuid": "022495d0-6a1f-53e9-a002-8b27719488c3",
+      "source_status": "DEFINITION",
+      "destination_blob": "e9803bf956dd48ebb373a156637330a08a0c0312"
+    },
+    {
+      "id": "TFQ-0533",
+      "path": "dag/derivations/05_mssn_sn/tfq_0533_mssn_rows_1_to_6_specified.md",
+      "source_blob": "5e1d84732c032ba1b2192970d7760eb788fae3aa",
+      "source_uuid": "9310dc27-3279-55f3-b0dc-baf703ad5681",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "e369d8044d619ca6b81b0f3eea8cb57d30484591"
+    },
+    {
+      "id": "TFQ-0534",
+      "path": "dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md",
+      "source_blob": "30858a50554ffbe2d26c96759e000bc5b552edb0",
+      "source_uuid": "075e9e55-a165-5d67-a1da-04817bdfde7f",
+      "source_status": "PROVED_LEAN",
+      "destination_blob": "641bc5915ec5eb63d7e5654e05226b554dd7bab0"
+    },
+    {
+      "id": "TFQ-0535",
+      "path": "dag/derivations/05_mssn_sn/tfq_0535_mssn_l1_cuts_hodge_rows.md",
+      "source_blob": "925e9ef87517740281902e826c6ee87d01f41474",
+      "source_uuid": "19e9ef05-615d-5fa9-8aba-3ec3bd0d3c65",
+      "source_status": "SOURCE_RECORD",
+      "destination_blob": "68801de6f417cf1ceb689f9523ae0ae1cc481281"
+    }
+  ],
+  "rewritten_record_link_counts": {
+    "local_dag_link": 62,
+    "tfqm_evidence_link": 34,
+    "omega_evidence_link": 31,
+    "external_digest_reference": 23,
+    "pinned_dag_link": 2,
+    "inherited_pinned_link": 7,
+    "omega_original_evidence_link": 32
+  },
+  "evidence_targets_for_remaining_records": [
+    {
+      "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+      "symbol": "QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition",
+      "location": "tfqm",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "declaration_line": 1257,
+      "blob": "b5f92cab287081de20296363deccf49df65ad61e",
+      "source_ids": [
+        "TFQ-0336",
+        "TFQ-0337",
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "location": "omega",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "blob": "202b1a1758cf67806699183de7bb8ad5e9f9a1d0",
+      "source_ids": [
+        "TFQ-0336"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "symbol": "unequal_finite_alphabets_not_iso",
+      "location": "omega",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "declaration_line": 279,
+      "blob": "202b1a1758cf67806699183de7bb8ad5e9f9a1d0",
+      "source_ids": [
+        "TFQ-0336"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "location": "omega",
+      "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "blob": "b683cc6f4701f18bef13e9d074b0c3bdd06fec62",
+      "source_ids": [
+        "TFQ-0336",
+        "TFQ-0337",
+        "TFQ-0338"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "symbol": "no_discrete_equivalence",
+      "location": "omega",
+      "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "declaration_line": 379,
+      "blob": "b683cc6f4701f18bef13e9d074b0c3bdd06fec62",
+      "source_ids": [
+        "TFQ-0336"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "symbol": "no_free_monoid_iso",
+      "location": "omega",
+      "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "declaration_line": 353,
+      "blob": "b683cc6f4701f18bef13e9d074b0c3bdd06fec62",
+      "source_ids": [
+        "TFQ-0336"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Homology.lean",
+      "symbol": "induced_homology_injective",
+      "location": "omega",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Homology.lean",
+      "declaration_line": 210,
+      "blob": "37fb724474c3840fb0e327ad436bbf56849b17bb",
+      "source_ids": [
+        "TFQ-0337"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "symbol": "chain_retraction_cannot_kill",
+      "location": "omega",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "declaration_line": 147,
+      "blob": "202b1a1758cf67806699183de7bb8ad5e9f9a1d0",
+      "source_ids": [
+        "TFQ-0337"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "symbol": "homology_injective_of_chain_retraction",
+      "location": "omega",
+      "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "declaration_line": 468,
+      "blob": "b683cc6f4701f18bef13e9d074b0c3bdd06fec62",
+      "source_ids": [
+        "TFQ-0337"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "symbol": "triangle_retraction_impossible",
+      "location": "omega",
+      "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "declaration_line": 491,
+      "blob": "b683cc6f4701f18bef13e9d074b0c3bdd06fec62",
+      "source_ids": [
+        "TFQ-0337"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "symbol": "two_point_retraction_impossible",
+      "location": "omega",
+      "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+      "declaration_line": 477,
+      "blob": "b683cc6f4701f18bef13e9d074b0c3bdd06fec62",
+      "source_ids": [
+        "TFQ-0337"
+      ]
+    },
+    {
+      "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+      "symbol": "QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation",
+      "location": "tfqm",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "declaration_line": 1320,
+      "blob": "b5f92cab287081de20296363deccf49df65ad61e",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+      "symbol": "QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure",
+      "location": "tfqm",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "declaration_line": 1327,
+      "blob": "b5f92cab287081de20296363deccf49df65ad61e",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "symbol": "BasePresentation",
+      "location": "omega",
+      "path": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "declaration_line": 58,
+      "blob": "8db21c5b51302347e35c4595de4813211e1ed990",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "symbol": "RetractOutcome",
+      "location": "omega",
+      "path": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "declaration_line": 84,
+      "blob": "8db21c5b51302347e35c4595de4813211e1ed990",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "symbol": "retractionDownMap",
+      "location": "omega",
+      "path": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "declaration_line": 90,
+      "blob": "8db21c5b51302347e35c4595de4813211e1ed990",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "symbol": "sectionLift",
+      "location": "omega",
+      "path": "education/2_symmetric_group_presentations/lean4/SnCarrier.lean",
+      "declaration_line": 70,
+      "blob": "8db21c5b51302347e35c4595de4813211e1ed990",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "education/2_symmetric_group_presentations/lean4/SnTheorems.lean",
+      "symbol": "ground_carrier_empty",
+      "location": "omega",
+      "path": "education/2_symmetric_group_presentations/lean4/SnTheorems.lean",
+      "declaration_line": 88,
+      "blob": "3341670e59345f10c8fa1e87566023550e92c906",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "education/2_symmetric_group_presentations/lean4/SnTheorems.lean",
+      "symbol": "old_image_base",
+      "location": "omega",
+      "path": "education/2_symmetric_group_presentations/lean4/SnTheorems.lean",
+      "declaration_line": 91,
+      "blob": "3341670e59345f10c8fa1e87566023550e92c906",
+      "source_ids": [
+        "TFQ-0341",
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/symmetric_groups_and_minimal_symbol_systems/lean4/SnCarrierDischarge.lean",
+      "location": "omega",
+      "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/SnCarrierDischarge.lean",
+      "blob": "b44536598ccfd5999dbe8cf641e3ad12c668d173",
+      "source_ids": [
+        "TFQ-0341"
+      ]
+    },
+    {
+      "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+      "symbol": "QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor",
+      "location": "tfqm",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "declaration_line": 52,
+      "blob": "b5f92cab287081de20296363deccf49df65ad61e",
+      "source_ids": [
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+      "symbol": "QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation",
+      "location": "tfqm",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "declaration_line": 1111,
+      "blob": "b5f92cab287081de20296363deccf49df65ad61e",
+      "source_ids": [
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+      "symbol": "QuantumMechanics.DerivationDagQMClosure.traceObligation_append",
+      "location": "tfqm",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "declaration_line": 39,
+      "blob": "b5f92cab287081de20296363deccf49df65ad61e",
+      "source_ids": [
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/genesis/lean4/Derivation/Inertia.lean",
+      "symbol": "supply_no_op",
+      "location": "omega",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Inertia.lean",
+      "declaration_line": 17,
+      "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "source_ids": [
+        "TFQ-0342"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Inertia.lean",
+      "symbol": "genesis_underivable",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Inertia.lean",
+      "declaration_line": 21,
+      "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "source_ids": [
+        "TFQ-0511"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Inertia.lean",
+      "symbol": "supply_no_op",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Inertia.lean",
+      "declaration_line": 17,
+      "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "source_ids": [
+        "TFQ-0511",
+        "TFQ-0512"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean",
+      "symbol": "ground_carrier_empty",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean",
+      "declaration_line": 88,
+      "blob": "3341670e59345f10c8fa1e87566023550e92c906",
+      "source_ids": [
+        "TFQ-0511"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean",
+      "symbol": "ground_presentation_vs_carrier",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean",
+      "declaration_line": 24,
+      "blob": "3341670e59345f10c8fa1e87566023550e92c906",
+      "source_ids": [
+        "TFQ-0511"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Inertia.lean",
+      "symbol": "collapsed_of_no_insts",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Inertia.lean",
+      "declaration_line": 40,
+      "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "source_ids": [
+        "TFQ-0512"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Inertia.lean",
+      "symbol": "R2F_collapsed",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Inertia.lean",
+      "declaration_line": 54,
+      "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "source_ids": [
+        "TFQ-0513"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Inertia.lean",
+      "symbol": "R2L_collapsed",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Inertia.lean",
+      "declaration_line": 50,
+      "blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "source_ids": [
+        "TFQ-0513"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Minimality.lean",
+      "symbol": "cost1_insufficient_general",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Minimality.lean",
+      "declaration_line": 102,
+      "blob": "6cf6c4aafa95d8d3c151f45f37579afcab4d3786",
+      "source_ids": [
+        "TFQ-0514"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Minimality.lean",
+      "symbol": "mu2_unique",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Minimality.lean",
+      "declaration_line": 371,
+      "blob": "6cf6c4aafa95d8d3c151f45f37579afcab4d3786",
+      "source_ids": [
+        "TFQ-0514"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/MinimalityF.lean",
+      "symbol": "mu2_unique_F",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/MinimalityF.lean",
+      "declaration_line": 86,
+      "blob": "7b780c1aa25fcea574450ac67284f5fedd9c3a21",
+      "source_ids": [
+        "TFQ-0514"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/genesis/code/rust/src/minima.rs",
+      "symbol": "min_responses",
+      "location": "omega",
+      "path": "atlas/archive/030_genesis/code/rust/src/minima.rs",
+      "declaration_line": 73,
+      "blob": "4c3fcc6807f4fc027a3df1d56327ab1b2627122b",
+      "source_ids": [
+        "TFQ-0514"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean",
+      "symbol": "D2_initial_pointed",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean",
+      "declaration_line": 123,
+      "blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a",
+      "source_ids": [
+        "TFQ-0515"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean",
+      "symbol": "irrefl_witness_ne",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean",
+      "declaration_line": 42,
+      "blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a",
+      "source_ids": [
+        "TFQ-0515"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/PrimDiff.lean",
+      "symbol": "single_oriented_witness_consistent",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean",
+      "declaration_line": 433,
+      "blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a",
+      "source_ids": [
+        "TFQ-0515"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean",
+      "symbol": "irrefl_witness_distinct",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean",
+      "declaration_line": 81,
+      "blob": "3341670e59345f10c8fa1e87566023550e92c906",
+      "source_ids": [
+        "TFQ-0515"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "symbol": "WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity",
+      "location": "omega",
+      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "declaration_line": 202,
+      "blob": "6d24403a0c8d1be97ead12b2f450836dfdff0beb",
+      "source_ids": [
+        "TFQ-0516"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "symbol": "WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history",
+      "location": "omega",
+      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "declaration_line": 189,
+      "blob": "6d24403a0c8d1be97ead12b2f450836dfdff0beb",
+      "source_ids": [
+        "TFQ-0516"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/GenesisDerivation/Derivation/Rounds.lean",
+      "symbol": "closedRun_round_bound_from_empty",
+      "location": "omega_original",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Rounds.lean",
+      "declaration_line": 472,
+      "blob": "1770be200c444b34b4ef2245e62cc186cea66c3b",
+      "source_ids": [
+        "TFQ-0516"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean",
+      "symbol": "dual_ledger_independence_at_stage_4",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/SnTheorems.lean",
+      "declaration_line": 31,
+      "blob": "3341670e59345f10c8fa1e87566023550e92c906",
+      "source_ids": [
+        "TFQ-0516"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean",
+      "symbol": "accepted_only_from_section",
+      "location": "omega_original",
+      "path": "education/2_symmetric_group_presentations/lean4/SnOffImage.lean",
+      "declaration_line": 75,
+      "blob": "711e8cb7bb3eb454e9667ebccd1830a901c0ed57",
+      "source_ids": [
+        "TFQ-0518"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean",
+      "symbol": "inImage_iff",
+      "location": "omega_original",
+      "path": "education/2_symmetric_group_presentations/lean4/SnOffImage.lean",
+      "declaration_line": 191,
+      "blob": "711e8cb7bb3eb454e9667ebccd1830a901c0ed57",
+      "source_ids": [
+        "TFQ-0518"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean",
+      "symbol": "nonDescent_iff_off_image",
+      "location": "omega_original",
+      "path": "education/2_symmetric_group_presentations/lean4/SnOffImage.lean",
+      "declaration_line": 127,
+      "blob": "711e8cb7bb3eb454e9667ebccd1830a901c0ed57",
+      "source_ids": [
+        "TFQ-0518"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean",
+      "symbol": "retraction_stage_strict",
+      "location": "omega_original",
+      "path": "education/2_symmetric_group_presentations/lean4/SnOffImage.lean",
+      "declaration_line": 174,
+      "blob": "711e8cb7bb3eb454e9667ebccd1830a901c0ed57",
+      "source_ids": [
+        "TFQ-0518"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/SymmetricGroupPresentations/SnOffImage.lean",
+      "symbol": "sectionLift_injective",
+      "location": "omega_original",
+      "path": "education/2_symmetric_group_presentations/lean4/SnOffImage.lean",
+      "declaration_line": 151,
+      "blob": "711e8cb7bb3eb454e9667ebccd1830a901c0ed57",
+      "source_ids": [
+        "TFQ-0518"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.canonical_transition_lift_commutes",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 240,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.commuting_square_iff_boolean_answers_preserved_on_image",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 250,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.commuting_square_preserves_transported_answer",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 222,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.not_conservative_extension_off_image",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 479,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.old_image_not_left_galois_adjunction",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 514,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.retraction_transport_law",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 101,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.s6Descent_answer_transport",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 444,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.s6Descent_transition_counterexample",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 456,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.snCarrier_answer_transport",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 342,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.snCarrier_canonical_transition_square",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 348,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.snCarrier_transition_counterexample",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 400,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.transport_counterpart_card",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 163,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.transport_off_image_underdetermined",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 138,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "lean4/ProtectedAnswerTransport.lean",
+      "symbol": "ProtectedAnswerTransport.unrelated_demand_not_resolved_by_lift",
+      "location": "tfqm",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "declaration_line": 527,
+      "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5",
+      "source_ids": [
+        "TFQ-0519"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "symbol": "WitnessedDifference.WdpBatch8.postnikov_preserves_pi0_refutes_sn_tower",
+      "location": "omega",
+      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "declaration_line": 40,
+      "blob": "bc40ef72283556ad01ff9c47c3adafda2e4d4cd8",
+      "source_ids": [
+        "TFQ-0520"
+      ]
+    },
+    {
+      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "symbol": "WitnessedDifference.WdpBatch8.sn_stage_and_postnikov_depth_independent",
+      "location": "omega",
+      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "declaration_line": 56,
+      "blob": "bc40ef72283556ad01ff9c47c3adafda2e4d4cd8",
+      "source_ids": [
+        "TFQ-0520"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean",
+      "symbol": "balance_kernel_iff",
+      "location": "omega_original",
+      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "declaration_line": 52,
+      "blob": "b4fc469506baca254774f29d4a4990ef939a5960",
+      "source_ids": [
+        "TFQ-0521"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean",
+      "symbol": "balance_section",
+      "location": "omega_original",
+      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "declaration_line": 41,
+      "blob": "b4fc469506baca254774f29d4a4990ef939a5960",
+      "source_ids": [
+        "TFQ-0521"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean",
+      "symbol": "twice_project_square",
+      "location": "omega_original",
+      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "declaration_line": 46,
+      "blob": "b4fc469506baca254774f29d4a4990ef939a5960",
+      "source_ids": [
+        "TFQ-0521"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "adjunctionCochain_not_cycD_transpose",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 1031,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "certificate_optimal",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 109,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "cyc_harmonic",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 971,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "cyc_optimum",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 942,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "cyc_residuals_differ",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 963,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "e08_rational",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 889,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "farkas",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 216,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "lp_strong_duality",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 522,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/WeightedL1Duality.lean",
+      "symbol": "weighted_l1_strong_duality",
+      "location": "tfqm",
+      "path": "lean4/WeightedL1Duality.lean",
+      "declaration_line": 769,
+      "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b",
+      "source_ids": [
+        "TFQ-0522"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/PreGenesisToMssn/Cochain.lean",
+      "symbol": "triangle_repair_exact_iff",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Cochain.lean",
+      "declaration_line": 155,
+      "blob": "78cc93e66c13fe1d6b824e84ad36f3b45341731f",
+      "source_ids": [
+        "TFQ-0523"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/PreGenesisToMssn/Cochain.lean",
+      "symbol": "triangle_repair_invariant",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Cochain.lean",
+      "declaration_line": 149,
+      "blob": "78cc93e66c13fe1d6b824e84ad36f3b45341731f",
+      "source_ids": [
+        "TFQ-0523"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean",
+      "symbol": "circulation_flux_obstruction",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/MssnObstructionDetector.lean",
+      "declaration_line": 107,
+      "blob": "1a52292b064652280cafe8c523cb49177f534400",
+      "source_ids": [
+        "TFQ-0534"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean",
+      "symbol": "cycle_circulation_coboundary_vanishes",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/MssnObstructionDetector.lean",
+      "declaration_line": 96,
+      "blob": "1a52292b064652280cafe8c523cb49177f534400",
+      "source_ids": [
+        "TFQ-0534"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean",
+      "symbol": "no_scalar_potential_for_unit_flux",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/MssnObstructionDetector.lean",
+      "declaration_line": 111,
+      "blob": "1a52292b064652280cafe8c523cb49177f534400",
+      "source_ids": [
+        "TFQ-0534"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean",
+      "symbol": "obstP_factors",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/MssnObstructionDetector.lean",
+      "declaration_line": 56,
+      "blob": "1a52292b064652280cafe8c523cb49177f534400",
+      "source_ids": [
+        "TFQ-0534"
+      ]
+    },
+    {
+      "source_reference": "lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean",
+      "symbol": "obst_of_gates",
+      "location": "omega_original",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/MssnObstructionDetector.lean",
+      "declaration_line": 64,
+      "blob": "1a52292b064652280cafe8c523cb49177f534400",
+      "source_ids": [
+        "TFQ-0534"
+      ]
+    }
+  ],
+  "existing_omega_nodes": [
+    {
+      "id": "TFQ-0516",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "omega_statement": "The cycle space rank of complete graphs governs the dimension of closed difference constraints in S(n) closure. The cycle rank of complete graph $K_n$ is $(n-1)(n-2)/2$, equaling 3 for $K_4$.",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch7_verification.json",
+      "receipt_blob": "43446612adc46254780a2ba3cc31f0780189d531",
+      "source_sha256": "325cb7b3dd05bf6b4c4f5081935af36bbddc9493b7404f2bb3cce46bc0e32fc5",
+      "import_closure_sha256": {
+        "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+      },
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "previously_reported_axioms": {
+        "closure_round_bound_allPairs": [],
+        "sn4_terminal_demand_empty_with_retained_history": [],
+        "complete_graph_cycle_rank_identity": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "id": "TFQ-0520",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "omega_statement": "The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space. Postnikov towers preserve $\\pi_0$; differing $\\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.",
+      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch8_verification.json",
+      "receipt_blob": "08c8e342eda97368e3e0bdb3b7d09034fbdb7243",
+      "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
+      "import_closure_sha256": {
+        "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+      },
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "previously_reported_axioms": {
+        "postnikov_preserves_pi0_refutes_sn_tower": [],
+        "sn_stage_and_postnikov_depth_independent": []
+      }
+    }
+  ]
+}
