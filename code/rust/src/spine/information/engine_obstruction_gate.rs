@@ -1,6 +1,6 @@
 //! DER-15050: Wave 2 Test 4 (`H_transfer`) Lean adapter mirror, exact `F_2` parity
 //! solution/dual-mask certifier, and pinned cross-repository provenance record linking
-//! `anomalon` PR `#1715` (`781fe0ac7d693f6854cce24b542c845b5f070d94`) back to
+//! `anomalon` PR `#1715` (`bf2add110785df7065f454e35776774e0c5346c9`) back to
 //! `omega_codex` derivations `DER-14502` and `DER-13002..13004`.
 //!
 //! Lean module mirrored:
@@ -21,7 +21,7 @@ pub const MAX_PARITY_COLS: usize = 64;
 /// Pinned `anomalon` PR URL implementing the live Woland + Hella gate (`H_transfer`).
 pub const ANOMALON_DRAFT_PR_URL: &str = "https://github.com/dbccpage/anomalon/pull/1715";
 /// Pinned `anomalon` commit SHA audited PASS on `feat/test4-descent-obstruction-gate`.
-pub const ANOMALON_COMMIT_SHA: &str = "781fe0ac7d693f6854cce24b542c845b5f070d94";
+pub const ANOMALON_COMMIT_SHA: &str = "bf2add110785df7065f454e35776774e0c5346c9";
 /// Pinned pre-link `omega_codex@17dab78b` `dag/derivation_dag.json` SHA-256 digest.
 pub const PINNED_DERIVATION_DAG_SHA256: &str =
     "ad9b0b08a0c6b45d9cd47a03ab0bfe4577712a1827e242fbb05373707484a640";
@@ -29,9 +29,9 @@ pub const PINNED_DERIVATION_DAG_SHA256: &str =
 pub const FROZEN_BENCHMARK_MANIFEST_SHA256: &str =
     "984ead269fb5079c8a9cf7d0fb97592c8a5e11de8512239185ab28f308f222a8";
 /// Pinned minimum passing Rust test count recorded on `anomalon#1715`.
-pub const PINNED_MIN_RUST_TESTS: usize = 287;
+pub const PINNED_MIN_RUST_TESTS: usize = 544;
 /// Pinned minimum passing Python test count recorded on `anomalon#1715`.
-pub const PINNED_MIN_PYTHON_TESTS: usize = 68;
+pub const PINNED_MIN_PYTHON_TESTS: usize = 72;
 
 /// Enum-enforced `AuthorityEffect: None` marker.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

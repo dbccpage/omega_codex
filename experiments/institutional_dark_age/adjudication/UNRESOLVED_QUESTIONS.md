@@ -1,0 +1,16 @@
+# Genuinely Unresolved Questions & Queued Follow-Ups
+
+Per Prompt 1 §5, Prompt 2 §3, and `prompts_and_outputs/ROUND2_FOLLOWUP_STATUS.json`, these questions remain **open** and are explicitly kept separate from established finite results.
+
+1. **`AST-03` (`NOT_RUN` as standalone call) — Metric Adequacy Beyond Precommitment:**
+   - Precommitting `(K, Q)` prevents after-the-fact gaming (`REJ-03`) and yields consistent comparisons on the committed family (`scopedWarrant_weakening`), yet does not show whether `(K, Q)` adequately separates a separately declared institutional capability class. Formal adequacy conditions relative to an independent capability specification remain open.
+2. **`AST-04` (partially addressed; full institutional custody protocol remains open) — Multi-Party Archive Custody, Mutable Amendments & Key Recovery:**
+   - The 3-way finite separation between missing data, broken key correspondence (unkeyed or swapped keys), and denied port access is checked and formalized on `Fin 3` (`InstitutionalCorrectionModel`, `code/cognitive_warfare` (`institutional_dark_age`)), alongside `CheckedArchive`. Modeling cryptographic source signatures, non-monotone archive deletion/re-indexing policies, and multi-terminal heterogeneous access lattices (`OWE-121` item 2 & 3) remains open.
+3. **`AST-05` (`NOT_RUN`) — Recursive Self-Improvement vs Evaluator Adequacy:**
+   - Whether and under what exact typed terms self-modification of an evaluator faces an analogous obstruction (benchmark score improving while evaluation adequacy degrades or stays unidentifiable from self-generated traces) was intentionally queued pending stabilization of the finite institutional correction/observer models.
+4. **`AST-06` (`NOT_RUN` for live stronger-comparator run; `40baab7b` snapshots & core theorems inspected) — Independent Replay of the 27-Case Blind-Source Benchmark Against Strong Source-Aware Baselines:**
+   - `omega_codex@40baab7b` pins were resolved and upstream Lean baselines compiled (`14/14` jobs, `4.33.0`), and source-audit drift was caught (`der_13010_nonlying_engine_and_m8_m9.md` naming older symbols than `SummarySufficiency.lean`, plus `SuppressionEdition.classify` not checking distinctness of `corrector` and `blockingVoice`). Running the full `code/cognitive_warfare` 27-case blind-source corpus (`blind_source.rs`) against a coverage-matched, cost-matched, source-checking competitor with full confusion/abstention matrices remains open (`CL-12`).
+5. **`AST-07` (`NOT_RUN`) — Empirical Public News-Corpus Pilot Identifiability:**
+   - Pre-registered 100-article study design, source-lineage annotation reliability, missingness/URL drift, negative controls, and empirical bounds on public-only observability (`CL-13`) remain completely untested here.
+6. **Runtime Engine Integration (`OWE-11002`, `OWE-121`) — Operational Binding Beyond Toy Fixtures:**
+   - Binding checked finite-state retry/refusal ledgers (`CAND-01`, `CAND-02`) into `omega_codex`'s live Rust check pipeline (`omega_solvers::cert_claim_terms_gate` or `code/cognitive_warfare/src/`) with real digest/clock/stale-evidence policies (`OWE-121`) requires its own repository integration slice after human review.

@@ -11,7 +11,7 @@
 //! command. They are compared as recorded.
 
 use inquiry_boundary::archived_lean::{execute, repository_root, split_lines, Scratch, PROCESS_TIMEOUT};
-use inquiry_boundary::papers_009_011::py::py_eq;
+use inquiry_boundary::py::py_eq;
 use regex::Regex;
 use serde_json::Value;
 use sha2::{Digest, Sha256};

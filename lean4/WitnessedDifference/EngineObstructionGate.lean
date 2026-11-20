@@ -7,7 +7,7 @@ import WitnessedDifference.LocalGlobalObstructionSchema
 
 Layer: formal constructive decision adapter and structural soundness link connecting the
 authoritative Stage A / Stage B engine gate in `anomalon` PR `#1715`
-(`781fe0ac7d693f6854cce24b542c845b5f070d94`) back to `omega_codex` derivations `DER-14502`
+(`bf2add110785df7065f454e35776774e0c5346c9`) back to `omega_codex` derivations `DER-14502`
 (`WitnessedDifference.LocalGlobalObstructionSchema`) and `DER-13002..13004`
 (`Reasoning.ReportDescent`, `Reasoning.ReportClosure`) over Lean 4.33.0 core
 (`S0_lean_core_host`, dependencies strictly within `{propext, Quot.sound}`).

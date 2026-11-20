@@ -119736,13 +119736,13 @@
           "code/cognitive_warfare/src/finite_decisions/oracle.rs",
           "code/cognitive_warfare/src/finite_decisions/replay.rs",
           "code/cognitive_warfare/src/papers_009_011.rs",
-          "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
-          "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
-          "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
-          "code/cognitive_warfare/src/papers_009_011/institution.rs",
-          "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
-          "code/cognitive_warfare/src/papers_009_011/py.rs",
-          "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
+          "code/cognitive_warfare/src/assertion_audit.rs",
+          "code/cognitive_warfare/src/blind_source.rs",
+          "code/cognitive_warfare/src/epistemic_witnesses.rs",
+          "code/cognitive_warfare/src/institution.rs",
+          "code/cognitive_warfare/src/institutional_correction.rs",
+          "code/cognitive_warfare/src/py.rs",
+          "code/cognitive_warfare/src/situated_inquiry.rs"
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json",
@@ -121522,13 +121522,14 @@
           "code/cognitive_warfare/src/bin/replay_observer_context.rs",
           "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
           "code/cognitive_warfare/src/papers_009_011.rs",
-          "code/cognitive_warfare/src/papers_009_011/assertion_audit.rs",
-          "code/cognitive_warfare/src/papers_009_011/blind_source.rs",
-          "code/cognitive_warfare/src/papers_009_011/epistemic_witnesses.rs",
-          "code/cognitive_warfare/src/papers_009_011/institution.rs",
-          "code/cognitive_warfare/src/papers_009_011/institutional_correction.rs",
-          "code/cognitive_warfare/src/papers_009_011/py.rs",
-          "code/cognitive_warfare/src/papers_009_011/situated_inquiry.rs"
+          "code/cognitive_warfare/src/assertion_audit.rs",
+          "code/cognitive_warfare/src/blind_source.rs",
+          "code/cognitive_warfare/src/epistemic_witnesses.rs",
+          "code/cognitive_warfare/src/institution.rs",
+          "code/cognitive_warfare/src/institutional_correction.rs",
+          "code/cognitive_warfare/src/institutional_dark_age.rs",
+          "code/cognitive_warfare/src/py.rs",
+          "code/cognitive_warfare/src/situated_inquiry.rs"
         ],
         "doc_refs": [
           "dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json",
@@ -131229,7 +131230,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Wave 2 Test 4 Lean adapter and anomalon#1715 provenance link: image-scoped Factor/MinResidue decision, Stage A/B separation, and F_2 dual-mask soundness (H_transfer; OWE-11000 stays open)",
-      "statement": "In lean4/WitnessedDifference/EngineObstructionGate.lean (Wave 2 Test 4, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, and WitnessedDifference.LocalGlobalObstructionSchema; dependencies within propext and Quot.sound): formalizes the finite obstruction gate bridging omega_codex DER-14502 / DER-13002..13004 to the live Woland + Hella gate implemented in anomalon PR #1715 (commit 781fe0ac7d693f6854cce24b542c845b5f070d94; held-out frozen 60-case benchmark Total=60, TP=21, TN=39, FP=0, FN=0; 287 Rust + 68 pytest passed across 23 files) while keeping OWE-11000 explicitly open pending merge and deployment onto anomalon main. Defines image-scoped deduplicated Factor q a returning none on unseen reports and valid over Empty at n = 0 (factor_empty_over_empty_carrier, factor_unseen_none), lex-first MinResidue q a with mutual exclusion and pair uniqueness (factor_minResidue_exclusive, minResidue_unique_pair), and total constructive Stage B decision decideTable with exact fibre-constancy equivalences (nonempty_factor_iff_fibre_constant, nonempty_minResidue_iff_not_fibre_constant); establishes 3-way Stage A / Stage B separation ensuring Stage A refusals never emit or fabricate Stage B witnesses (stageA_refusal_never_emits_stageB, stageB_total_when_stageA_ok); constructs explicit adapters to ReportClosure.Recoverable, ReportDescent.Descends, and LocalGlobalObstructionSchema.reasoningClosureInstance verified on r12 vs a3 (factor_iff_recoverable_and_descends, adapter_to_localGlobalObstructionSchema, adapter_r12_decideTable); and establishes F_2 parity dual-mask soundness, exclusivity, C_3 and 6x9 Mermin-Peres witnesses, and declared conjunction soundness (dotF2_transpose, parity_dual_mask_sound, parity_solution_dual_mask_exclusive, cycle3_parity_dual_mask_witness, mermin_peres_parity_separation, conjunction_witness_obstruction_exclusive, conjunction_requires_both_positive). Replayed in exact checked Rust verifying pinned git blob 17dab78b:dag/derivation_dag.json SHA-256 and anomalon#1715 provenance with 6/6 killed Lean mutations M01..M06.",
+      "statement": "In lean4/WitnessedDifference/EngineObstructionGate.lean (Wave 2 Test 4, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, and WitnessedDifference.LocalGlobalObstructionSchema; dependencies within propext and Quot.sound): formalizes the finite obstruction gate bridging omega_codex DER-14502 / DER-13002..13004 to the live Woland + Hella gate implemented in anomalon PR #1715 (commit bf2add110785df7065f454e35776774e0c5346c9; held-out frozen 60-case benchmark Total=60, TP=21, TN=39, FP=0, FN=0; 544 Rust + 72 pytest passed across 23 files) while keeping OWE-11000 explicitly open pending merge and deployment onto anomalon main. Defines image-scoped deduplicated Factor q a returning none on unseen reports and valid over Empty at n = 0 (factor_empty_over_empty_carrier, factor_unseen_none), lex-first MinResidue q a with mutual exclusion and pair uniqueness (factor_minResidue_exclusive, minResidue_unique_pair), and total constructive Stage B decision decideTable with exact fibre-constancy equivalences (nonempty_factor_iff_fibre_constant, nonempty_minResidue_iff_not_fibre_constant); establishes 3-way Stage A / Stage B separation ensuring Stage A refusals never emit or fabricate Stage B witnesses (stageA_refusal_never_emits_stageB, stageB_total_when_stageA_ok); constructs explicit adapters to ReportClosure.Recoverable, ReportDescent.Descends, and LocalGlobalObstructionSchema.reasoningClosureInstance verified on r12 vs a3 (factor_iff_recoverable_and_descends, adapter_to_localGlobalObstructionSchema, adapter_r12_decideTable); and establishes F_2 parity dual-mask soundness, exclusivity, C_3 and 6x9 Mermin-Peres witnesses, and declared conjunction soundness (dotF2_transpose, parity_dual_mask_sound, parity_solution_dual_mask_exclusive, cycle3_parity_dual_mask_witness, mermin_peres_parity_separation, conjunction_witness_obstruction_exclusive, conjunction_requires_both_positive). Replayed in exact checked Rust verifying pinned git blob 17dab78b:dag/derivation_dag.json SHA-256 and anomalon#1715 provenance with 6/6 killed Lean mutations M01..M06.",
       "research_map_refs": [
         "N18",
         "N28"
@@ -179670,7 +179671,7 @@
       "from": "DER-15050",
       "to": "OWE-11000",
       "kind": "motivates_bridge",
-      "note": "Binds the constructive obstruction gate adapter to anomalon PR #1715 (781fe0ac7d6) and narrows OWE-11000 to merge and deployment onto anomalon main while keeping OWE-11000 open."
+      "note": "Binds the constructive obstruction gate adapter to anomalon PR #1715 (bf2add1107) and narrows OWE-11000 to merge and deployment onto anomalon main while keeping OWE-11000 open."
     }
   ],
   "terms_catalog": {

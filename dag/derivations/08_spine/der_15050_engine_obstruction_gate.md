@@ -26,7 +26,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 Wave 2 Test 4 (`H_transfer`) adapter and provenance link on pinned post-#337 base `17dab78b`,
 connecting the live Woland + Hella obstruction gate implemented in `anomalon` PR
-`https://github.com/dbccpage/anomalon/pull/1715` (`781fe0ac7d693f6854cce24b542c845b5f070d94`)
+`https://github.com/dbccpage/anomalon/pull/1715` (`bf2add110785df7065f454e35776774e0c5346c9`)
 back to `omega_codex` derivations `DER-14502` (`WitnessedDifference.LocalGlobalObstructionSchema`)
 and `DER-13002..13004` (`Reasoning.ReportDescent`, `Reasoning.ReportClosure`) with zero new terms
 (`S0_lean_core_host` only).
@@ -97,11 +97,11 @@ zero `native_decide`).
 | Provenance Field | Pinned Value |
 |---|---|
 | `anomalon` PR | `https://github.com/dbccpage/anomalon/pull/1715` (`state: OPEN`, `isDraft: false`, NOT merged) |
-| `anomalon` Commit SHA | `781fe0ac7d693f6854cce24b542c845b5f070d94` (base `5e01c2df11`, `23` files: `21` Test 4 incl. embedded `pinned_derivation_dag_17dab78b.json` + `2` Stage 8 `omega_solvers`) |
+| `anomalon` Commit SHA | `bf2add110785df7065f454e35776774e0c5346c9` (merged against `origin/main` `2d332c0b21`, `23` files: `21` Test 4 incl. embedded `pinned_derivation_dag_17dab78b.json` + `2` Stage 8 `omega_solvers`) |
 | Pinned `omega_codex@17dab78b` `dag/derivation_dag.json` SHA-256 | `ad9b0b08a0c6b45d9cd47a03ab0bfe4577712a1827e242fbb05373707484a640` (re-verified against pinned git blob `17dab78b:dag/derivation_dag.json` in `test_engine_obstruction_gate.rs`) |
 | Frozen 60-case benchmark manifest (`benchmark_inputs.json`) SHA-256 | `984ead269fb5079c8a9cf7d0fb97592c8a5e11de8512239185ab28f308f222a8` |
 | Frozen held-out benchmark confusion matrix | `Total = 60`, `TP = 21`, `TN = 39`, `FP = 0`, `FN = 0` (exact `(outcome_bit, reason_variant, exact_certificate)` in Rust memory+disk and Python `hella.py` -> `omega_symbol_game`) |
-| `anomalon` verified test suites on `781fe0ac7d6` | Rust: `287 passed; 0 failed`; Python `pytest`: `68 passed; 0 failed`; `AuthorityEffect: None`; zero floats/panics/unchecked indexing in production gate modules |
+| `anomalon` verified test suites on `bf2add1107` | Rust: `544 passed; 0 failed` (across 14 targets incl. `bout_claim_terms_gate`, `swarm_learning_stage9`, `claim_terms_gate_conformance`); Python `pytest`: `72 passed; 0 failed`; `AuthorityEffect: None`; zero floats/panics/unchecked indexing in production gate modules |
 
 Local `omega_codex` Rust verification:
 - Kernel mirror: `code/rust/src/spine/information/engine_obstruction_gate.rs` (zero floats, zero
@@ -129,8 +129,8 @@ In `dag/derivations/12_reasoning/der_13000_claim_terms.md` and `dag/derivation_d
 **Status of `OWE-11000`: STAYS OPEN (narrowed to merge and main-branch deployment of
 `anomalon#1715`).**
 All three technical obligations (plus Stage B report-descent and `F_2` parity obstruction gating)
-are implemented and independently audited PASS in `anomalon` PR `#1715` (`781fe0ac7d6`,
-`Total = 60, TP = 21, TN = 39, FP = 0, FN = 0`, `287/287` Rust, `68/68` Python pytest). However,
+are implemented and independently audited PASS in `anomalon` PR `#1715` (`bf2add1107`,
+`Total = 60, TP = 21, TN = 39, FP = 0, FN = 0`, `544/544` Rust, `72/72` Python pytest). However,
 because `anomalon#1715` is currently an **unmerged open PR** rather than merged and deployed on
 `anomalon` `main`, `OWE-11000` is NOT marked discharged here; discharging `OWE-11000` awaits merge
 of `anomalon#1715` onto `anomalon` `main` and a subsequent ledger pin commit.
@@ -144,14 +144,14 @@ Terms: `S0_lean_core_host` only (`0` new terms; `$0.00` external API spend).
    unique lex-first `MinResidue q a`, connects both directly to `DER-14502` and `DER-13002..13004`,
    keeps Stage A refusals strictly separated from Stage B residues, establishes `F_2` dual-mask and
    conjunction soundness, and binds the pinned `omega_codex@17dab78b` DAG blob SHA-256 to audited
-   `anomalon` PR `#1715` (`781fe0ac7d6`, `FP = 0`, `FN = 0` on 60 frozen held-out cases).
+   `anomalon` PR `#1715` (`bf2add1107`, `FP = 0`, `FN = 0` on 60 frozen held-out cases).
 2. **What it does not support:** It does not establish that `anomalon#1715` is already merged or
    deployed on `anomalon` `main`, does not discharge `OWE-11000` prior to merge, does not verify
    the truth of arbitrary natural-language statements outside declared finite tables/parity systems,
    and does not grant operational authority (`AuthorityEffect: None`).
 3. **Narrowest defensible claim:** Under `S0_lean_core_host` with zero new terms, the formal
    obstruction-gate contract of `DER-14502` / `DER-13002..13004` and `F_2` dual-mask soundness
-   transfers without semantic weakening to `anomalon` PR `#1715` (`781fe0ac7d6`), achieving
+   transfers without semantic weakening to `anomalon` PR `#1715` (`bf2add1107`), achieving
    `TP = 21, TN = 39, FP = 0, FN = 0` on the frozen 60-case benchmark.
 4. **Next test needed:** Review and merge `anomalon#1715` onto `anomalon` `main` (per user
    authorization), run the live post-merge CI/regression suite on `anomalon` `main`, and pin the

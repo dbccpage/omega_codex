@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/EngineObstructionGate.lean",
-  "source_sha256": "51b433aeb5264f56ba6b3ce045e46c8e8ada02a7230d494ff7903392699df9f0",
+  "source_sha256": "7ba6d32ea1f77bf257a32f17a892f692f446e40e9367f335795f5437e635df6d",
   "direct_imports": {
     "lean4/Reasoning/ReportClosure.lean": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
     "lean4/Reasoning/ReportDescent.lean": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
