@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/ErasingReach.lean",
+  "source_sha256": "eeb83f6ca279d4c6002351d3cc0a4417ff1bfc118c6fc9cdaf53542b31a01f1e",
+  "direct_imports": {
+    "lean4/Computation/CertificateVerifier.lean": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2"
+  },
+  "import_closure": {
+    "lean4/Computation/CertificateVerifier.lean": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2",
+    "lean4/Computation/CheckSearchCost.lean": "0bc9be25d3496d6e5984692ab1a006ec83ddcfe5c363aa2552df468e2cb4aedc",
+    "lean4/Computation/PolyTimeClasses.lean": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
+    "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 4,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pairs_append": [
+      "propext"
+    ],
+    "trace_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "short_certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reachable_has_short_witness": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

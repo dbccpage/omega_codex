@@ -553,3 +553,7 @@ required-features = ["grp_c"]
 name = "test_engine_obstruction_gate"
 path = "tests/test_engine_obstruction_gate.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_obligation_derivations"
+path = "tests/test_obligation_derivations.rs"

@@ -1,0 +1,43 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/RefinedMarkPairs.lean",
+  "source_sha256": "9e5d1b6154e05e494ae65762be57531c3a72192f8caf30d0636f6fbc6bb231a4",
+  "direct_imports": {
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "copy_compatible": [
+      "propext"
+    ],
+    "split_join": [
+      "propext"
+    ],
+    "join_split": [
+      "propext"
+    ],
+    "split_natural": [
+      "propext"
+    ],
+    "cross_cancels": [
+      "propext"
+    ],
+    "same_source_survives": [
+      "propext"
+    ],
+    "chart_size": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

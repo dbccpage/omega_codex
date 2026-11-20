@@ -1,0 +1,92 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/KleeneArithmetic.lean",
+  "source_sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
+  "direct_imports": {
+    "lean4/Computation/KleeneDeciders.lean": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3"
+  },
+  "import_closure": {
+    "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
+    "lean4/Computation/KleeneDeciders.lean": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "next_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_unpair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unpair_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replace": [
+      "Quot.sound"
+    ],
+    "zeroR": [],
+    "succR": [],
+    "compose": [],
+    "pairR": [],
+    "leftR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rightR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "idR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "constR": [],
+    "precGraph": [
+      "propext",
+      "Quot.sound"
+    ],
+    "precR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "loop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "addR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "branch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "halfRec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "halfR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parityR": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

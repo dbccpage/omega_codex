@@ -9,35 +9,24 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
+Open obligations: 2511. Ready now: 2153. Second wave: 1. Still blocked: 357.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
 | R2 | 1 | 0 |
-| R5 | 2 | 0 |
 | R6 | 2 | 0 |
-| R7 | 11 | 0 |
-| B-PHYS | 15 | 2 |
-| B-GEO | 6 | 0 |
+| R7 | 2 | 0 |
 | B-GOV | 5 | 0 |
 | B-AUDIT | 1 | 0 |
-| B-EXT | 2 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 63 | 0 |
-| B-INTAKE | 2083 | 13 |
+| NONE | 62 | 0 |
+| B-INTAKE | 2079 | 1 |
 
 ## R2
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-200 | 0 | 5 | Host status of the pricing principles: whether excluded middle, Boolean comprehension, unique choice and uniqu… |
-
-## R5
-
-| Node | Unblocks | Inputs | Title |
-|---|---:|---:|---|
-| OWE-49 | 2 | 4 | A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n |
-| OWE-10200 | 0 | 2 | Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower |
 
 ## R6
 
@@ -51,47 +40,7 @@ Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-51 | 0 | 4 | P versus NP relative to a Turing cost model: open |
-| OWE-52 | 0 | 2 | Cook-Levin: SAT is NP-complete under the Turing cost model (imported) |
 | OWE-119 | 0 | 2 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
-| OWE-24 | 0 | 1 | Behavioural simulation between engine declarations and whether the 144-member class has an initial member |
-| OWE-53 | 0 | 1 | q-colouring (q at least 3) and MAX-CUT are NP-complete (imported) |
-| OWE-54 | 0 | 1 | Turing step counts satisfy the declared cost-model laws with polynomial overhead |
-| OWE-55 | 0 | 1 | A fixed interpreter machine in the rewriting model (host import) |
-| OWE-57 | 0 | 1 | Output decoding of the fixed interpreter at the TM0 level: open |
-| OWE-62 | 0 | 1 | InP and NP over the Turing cost model coincide with the standard classes P and NP |
-| OWE-63 | 0 | 1 | Halting obstruction for computable deciders: the allowed class is the class of computable predicates |
-| OWE-10900 | 0 | 1 | A polynomial bound on certificate bit length for every reachable target |
-
-## B-PHYS
-
-| Node | Unblocks | Inputs | Title |
-|---|---:|---:|---|
-| OWE-61 | 5 | 1 | Noisy-history trace-distance contraction and qubit Bloch decay need complex matrices |
-| OWE-10302 | 5 | 1 | Which reversible integer-linear recodings take disjoint partitions to disjoint partitions, and a pair-carrier … |
-| OWE-10301 | 4 | 3 | Quarter-turn invariance of the sector readout, the term that selects the square of the modulus among the forms… |
-| OWE-10304 | 4 | 2 | Inner separability: the inner pair is read by the same additive rule as the outer pair |
-| OWE-10305 | 4 | 2 | Reading the weight w of the square readout as a probability |
-| OWE-10306 | 4 | 1 | Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but… |
-| OWE-10307 | 4 | 1 | Atomic shared unit: one atom reads the same under the square readout and the mark count |
-| OWE-10308 | 4 | 1 | Ratio-only observation: only ratios of square readouts are observed |
-| OWE-10309 | 4 | 1 | Identifying the readout unit with a physical unit, a probability scale or hbar |
-| OWE-10310 | 4 | 1 | Inner-slot independence on two-slot sector records: any of five equivalent non-complex operational terms suppl… |
-| OWE-60 | 2 | 1 | Uniform quantum circuits and BQP as a conditional branch |
-| OWE-9502 | 0 | 2 | Place-dependent kernels that keep mass and self-compose, beyond p = 5, with the equivalence fixed |
-| OWE-9000 | 0 | 1 | Candidate count for peeling: trial points, contraction rank, and a row in the annihilator |
-| OWE-9500 | 0 | 1 | Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500) |
-| OWE-10303 | 0 | 1 | The general sign-matrix theorem in Lean: a nonzero separable readout kept by a square sign matrix exists iff i… |
-
-## B-GEO
-
-| Node | Unblocks | Inputs | Title |
-|---|---:|---:|---|
-| OWE-09 | 5 | 5 | Cross-Orbit Positive Cochain Weight Ratio Selection on Non-Transitive Quotients (OQ-07 / RT-11) |
-| OWE-10706 | 1 | 1 | Any limit: refinement of box or simplicial complexes toward a smooth geometry |
-| OWE-10701 | 0 | 3 | Simplicial Regge step with length-dependent angles, and a boundary term |
-| OWE-58 | 0 | 2 | Phi1 coefficient dichotomy: linear programme over Q, conjectured NP-hard over Z/p on 2-complexes |
-| OWE-9030 | 0 | 1 | On every finite graph: the counting rule for linear pieces, the cycle-disjointness criterion for the balanced … |
-| OWE-9301 | 0 | 1 | Least shift sum against Phi_1 for tables that are not antisymmetric |
 
 ## B-GOV
 
@@ -108,13 +57,6 @@ Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-12 | 0 | 4 | Source-Level Bridge Between Prose WDP-CH01-D03 and Pinned Legacy Represented/Horizon (OQ-08) |
-
-## B-EXT
-
-| Node | Unblocks | Inputs | Title |
-|---|---:|---:|---|
-| OWE-204 | 2 | 3 | LGGR F3: real-host and mean-value existence obligation |
-| OWE-50 | 0 | 2 | Declared Regularity Constants: a Bound on the Defect or Remainder of an Observable |
 
 ## B-BRANCH
 
@@ -149,7 +91,6 @@ Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
 | OWE-5007 | 0 | 2 | Unrestated helpers of the eighth seed |
 | OWE-5019 | 0 | 2 | Unrestated helpers of the twentysecond seed |
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
-| OWE-8109 | 0 | 2 | LGGR General weak duality and multi-point minimax in Lean |
 | OWE-8111 | 0 | 2 | LGGR LP certificates for CF and N_min in Rust |
 | OWE-8000 | 0 | 1 | Contextual fraction against half an L1 distance stays unreconstructed |
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
@@ -166,16 +107,14 @@ Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
 | OWE-8012 | 0 | 1 | Campaign, dating, and institutional prose stay unformalized |
 | OWE-8013 | 0 | 1 | Host logs and the remaining search tables stay observations |
 | OWE-8014 | 0 | 1 | The choice-bearing transport direction stays unported |
+| OWE-8015 | 0 | 1 | Repair prose and pedagogy stay unformalized |
 
-23 more ready in NONE.
+22 more ready in NONE.
 
 ## B-INTAKE
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-4378 | 1 | 1 | A dependency list passing the BCNF checker (all determinants superkeys) passes the 3NF checker … |
-| OWE-7109 | 0 | 2 | Open PDNF obligation on irreflexivity and distinctness |
-| OWE-7115 | 0 | 2 | Open RPNF obligation on deterministic replay |
 | OWE-7325 | 0 | 2 | Open BQNF obligation on boundary exactness |
 | OWE-7326 | 0 | 2 | Open BQNF obligation on boundary repair soundness |
 | OWE-3001 | 0 | 1 | In C^3 with entries in Z[omega] (omega^2 = -1-omega), the computational basis together with the three … |
@@ -188,7 +127,6 @@ Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
 | OWE-3009 | 0 | 1 | Discrete path interpolation: any multi-hole separating context yields a single-hole separating context … |
 | OWE-3019 | 0 | 1 | Upstream (R): norm conservation on three sectors forces an additive (quadratic) readout … |
 | OWE-3021 | 0 | 1 | Upstream (R): Q(sqrt2) Hadamard quadratic readout family and monotonicity squeeze selecting the quadratic … |
-| OWE-3022 | 0 | 1 | Graph-only forest exactness: for an edge list that is Acyclic (removing any edge occurrence leaves no … |
 | OWE-3023 | 0 | 1 | Tsirelson bound (legacy CW form) |
 | OWE-3024 | 0 | 1 | CF <= (160/17) N_min for n >= 64 |
 | OWE-3025 | 0 | 1 | 48 LGGR rows shown at stated type in lean4/WitnessedDifference/LggrRecovery/Batch01/*.lean; no DAG node … |
@@ -198,5 +136,9 @@ Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
 | OWE-3029 | 0 | 1 | The selected hint rewrite is a concrete DPO step: both squares commute and are pushouts (selected_hint_dpo). |
 | OWE-3030 | 0 | 1 | Disjoint graft interchange: grafting at two distinct slots commutes, with the later slot shifted to k+m-1 … |
 | OWE-3031 | 0 | 1 | Graft of explicit trees satisfies left and right unit laws with the identity tree (graft_left_unit, … |
+| OWE-3032 | 0 | 1 | Nested graft associativity at slot i+j: (f ∘_i g) ∘_{i+j} h = f ∘_i (g ∘_j h) for explicit trees … |
+| OWE-3033 | 0 | 1 | Disjoint splice interchange: splicing at two distinct slots in either order agrees (splice_disjoint). |
+| OWE-3034 | 0 | 1 | Nested splice associativity: splicing into a spliced slot equals splicing the composite (splice_nested), … |
+| OWE-3035 | 0 | 1 | Graft is equivariant: acting on the outer or inner tree commutes with graft up to the induced block … |
 
-2058 more ready in B-INTAKE.
+2054 more ready in B-INTAKE.

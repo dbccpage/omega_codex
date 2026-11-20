@@ -1,0 +1,102 @@
+{
+  "verified": true,
+  "source": "lean4/FiniteToContinuum/CyclotomicCharts.lean",
+  "source_sha256": "d556d92230fdb966dffd36c7576ca18f0721e17a31b28b1c569e54c7fc7a8524",
+  "direct_imports": {
+    "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d",
+    "lean4/WitnessedDifference/FaithfulRepresentation.lean": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf"
+  },
+  "import_closure": {
+    "lean4/OmegaCodex/Presentation.lean": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/Descent.lean": "f5c7aa9f0a3776096ec3e86a6fc79a9fb5d9390ae541fb7fd4792c804490c4ac",
+    "lean4/WitnessedDifference/FaithfulRepresentation.lean": "a977fc152a6f39580f59249096d4e3e011189829453f142d6f8da2dfeb5b0fdf",
+    "lean4/WitnessedDifference/FiniteDistinction.lean": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LocalToGlobalConfluence.lean": "20a7c0fa0927c83f950618637668a2029c60700026ceaa6e1d3c950dbf68e96e",
+    "lean4/WitnessedDifference/UniversalImageDescent.lean": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 19,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "eval_sub": [
+      "propext"
+    ],
+    "eval_power": [
+      "propext"
+    ],
+    "eqChart": [
+      "Quot.sound"
+    ],
+    "pull_ring": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pull_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "powMul": [
+      "propext"
+    ],
+    "inclusion_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inverseRoot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "galois_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "galois_inclusion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "integerChart_injective": [],
+    "atRoot_ring": [
+      "propext"
+    ],
+    "minusOneOfSquare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fourth_of_eighth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqrtTwo_relation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rational_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rational_maps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_readouts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "galois_readouts": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

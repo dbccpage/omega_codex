@@ -7914,6 +7914,492 @@
         "WitnessedDifference.RungIso"
       ],
       "receipt": "dag/derivations/06_wdp/lean_receipts/marked_graph_bounds_verification.json"
+    },
+    {
+      "module": "Computation.LocalTableau",
+      "namespace": "OmegaCodex.Computation.LocalTableau.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/LocalTableau.json"
+    },
+    {
+      "module": "Computation.ErasingReach",
+      "namespace": "OmegaCodex.Computation.ErasingReach.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.CertificateVerifier"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/ErasingReach.json"
+    },
+    {
+      "module": "WitnessedDifference.ContractCorrespondence",
+      "namespace": "WitnessedDifference.ContractCorrespondence.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.PrimitivePassage",
+        "WitnessedDifference.UnitCalibration",
+        "FiniteToContinuum.EnclosureAlgebra"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/ContractCorrespondence.json"
+    },
+    {
+      "module": "WitnessedDifference.BoxSubdivision",
+      "namespace": "WitnessedDifference.BoxSubdivision.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/BoxSubdivision.json"
+    },
+    {
+      "module": "WitnessedDifference.FibreRadius",
+      "namespace": "WitnessedDifference.FibreRadius.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.F2.DyadicSchedules",
+        "Computation.PhiOneDichotomyFixtures"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/FibreRadius.json"
+    },
+    {
+      "module": "WitnessedDifference.ShiftMinimumBounds",
+      "namespace": "WitnessedDifference.ShiftMinimumBounds.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ShiftSumPhiOne"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/ShiftMinimumBounds.json"
+    },
+    {
+      "module": "WitnessedDifference.EnginePrefixSimulation",
+      "namespace": "WitnessedDifference.EnginePrefixSimulation.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.WdpBatch12"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/EnginePrefixSimulation.json"
+    },
+    {
+      "module": "WitnessedDifference.BlochDecay",
+      "namespace": "WitnessedDifference.BlochDecay.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.F2.DyadicSchedules"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/BlochDecay.json"
+    },
+    {
+      "module": "Computation.ModularDigons",
+      "namespace": "OmegaCodex.Computation.ModularDigons.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.PhiOneDichotomyFixtures",
+        "Computation.TagColouring"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/ModularDigons.json"
+    },
+    {
+      "module": "WitnessedDifference.ForestCutPotential",
+      "namespace": "WitnessedDifference.ForestCutPotential.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/ForestCutPotential.json"
+    },
+    {
+      "module": "Computation.RationalCircuitError",
+      "namespace": "OmegaCodex.Computation.RationalCircuitError.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.QiMatrixCayley",
+        "WitnessedDifference.F2.DyadicSchedules"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/RationalCircuitError.json"
+    },
+    {
+      "module": "Computation.SATGraphGadgets",
+      "namespace": "OmegaCodex.Computation.SATGraphGadgets.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.LocalTableau"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/SATGraphGadgets.json"
+    },
+    {
+      "module": "Computation.BinaryTMClock",
+      "namespace": "OmegaCodex.Computation.BinaryTMClock.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.TuringRewriting"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/BinaryTMClock.json"
+    },
+    {
+      "module": "WitnessedDifference.DisjointMatrix",
+      "namespace": "WitnessedDifference.DisjointMatrix.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/DisjointMatrix.json"
+    },
+    {
+      "module": "Computation.PeelCandidateBounds",
+      "namespace": "Computation.PeelCandidateBounds.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "LocalStrategyCapacity",
+        "Computation.PeelOneForm"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/PeelCandidateBounds.json"
+    },
+    {
+      "module": "WitnessedDifference.OrbitCalibration",
+      "namespace": "WitnessedDifference.OrbitCalibration.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.DisjointMatrix"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/OrbitCalibration.json"
+    },
+    {
+      "module": "FiniteToContinuum.DyadicTower",
+      "namespace": "FiniteToContinuum.DyadicTower.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "FiniteToContinuum.DyadicCharacterStabilization",
+        "Init.Grind"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/DyadicTower.json"
+    },
+    {
+      "module": "PhaseKernels.PlaceCensus",
+      "namespace": "PhaseKernels.PlaceCensus.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.PlaceCostP5"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/PlaceCensus.json"
+    },
+    {
+      "module": "WitnessedDifference.SignMatrixClassification",
+      "namespace": "WitnessedDifference.SignMatrixClassification.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.MixingClassification"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/SignMatrixClassification.json"
+    },
+    {
+      "module": "Computation.TerminalTrack",
+      "namespace": "OmegaCodex.Computation.TerminalTrack.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/TerminalTrack.json"
+    },
+    {
+      "module": "FiniteToContinuum.CyclotomicCharts",
+      "namespace": "FiniteToContinuum.CyclotomicCharts.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Init.Grind",
+        "OmegaCodex.Presentation",
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.UniversalImageDescent",
+        "WitnessedDifference.FaithfulRepresentation"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/CyclotomicCharts.json"
+    },
+    {
+      "module": "WitnessedDifference.RefinedMarkPairs",
+      "namespace": "WitnessedDifference.RefinedMarkPairs.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.MixingClassification"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/RefinedMarkPairs.json"
+    },
+    {
+      "module": "Computation.TMProjection",
+      "namespace": "OmegaCodex.Computation.TMProjection.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.BinaryTMClock",
+        "Computation.PolyTimeClasses"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/TMProjection.json"
+    },
+    {
+      "module": "Computation.TMSequencing",
+      "namespace": "OmegaCodex.Computation.TMSequencing.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.TMProjection"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/TMSequencing.json"
+    },
+    {
+      "module": "Computation.KleeneDeciders",
+      "namespace": "OmegaCodex.Computation.KleeneDeciders.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.DiagonalHalting"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/KleeneDeciders.json"
+    },
+    {
+      "module": "Computation.KleeneArithmetic",
+      "namespace": "OmegaCodex.Computation.KleeneArithmetic.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.KleeneDeciders"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/KleeneArithmetic.json"
+    },
+    {
+      "module": "Computation.CanonicalStartWord",
+      "namespace": "OmegaCodex.Computation.CanonicalStartWord.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.KleeneArithmetic",
+        "Computation.TuringRewriting"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/CanonicalStartWord.json"
+    },
+    {
+      "module": "Computation.TMClassCorrespondence",
+      "namespace": "OmegaCodex.Computation.TMClassCorrespondence.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.TMSequencing"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/TMClassCorrespondence.json"
+    },
+    {
+      "module": "WitnessedDifference.OrbitEditClock",
+      "namespace": "WitnessedDifference.OrbitEditClock.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.OrbitCalibration"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/OrbitEditClock.json"
+    },
+    {
+      "module": "Computation.CleanProjection",
+      "namespace": "OmegaCodex.Computation.CleanProjection.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.TMClassCorrespondence"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/CleanProjection.json"
+    },
+    {
+      "module": "Computation.BinaryStackTape",
+      "namespace": "OmegaCodex.Computation.BinaryStackTape.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.CleanProjection"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/BinaryStackTape.json"
+    },
+    {
+      "module": "Computation.StackRoutines",
+      "namespace": "OmegaCodex.Computation.StackRoutines.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.BinaryStackTape"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/StackRoutines.json"
+    },
+    {
+      "module": "Computation.StackMachineSimulation",
+      "namespace": "OmegaCodex.Computation.StackMachineSimulation.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.StackRoutines"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/StackMachineSimulation.json"
+    },
+    {
+      "module": "Computation.StandardTapeClasses",
+      "namespace": "OmegaCodex.Computation.StandardTapeClasses.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.StackMachineSimulation"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/StandardTapeClasses.json"
+    },
+    {
+      "module": "Computation.StackTransfers",
+      "namespace": "OmegaCodex.Computation.StackTransfers.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.StackMachineSimulation"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/StackTransfers.json"
+    },
+    {
+      "module": "Computation.StackSubroutine",
+      "namespace": "OmegaCodex.Computation.StackSubroutine.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.StackTransfers"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/StackSubroutine.json"
+    },
+    {
+      "module": "Computation.TapePairMap",
+      "namespace": "OmegaCodex.Computation.TapePairMap.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.StackSubroutine"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/TapePairMap.json"
+    },
+    {
+      "module": "Computation.StackCounting",
+      "namespace": "OmegaCodex.Computation.StackCounting.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.StackTransfers"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/StackCounting.json"
+    },
+    {
+      "module": "Computation.UnaryWitnessBudget",
+      "namespace": "OmegaCodex.Computation.UnaryWitnessBudget.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.StackCounting",
+        "Computation.TapePairMap"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/UnaryWitnessBudget.json"
+    },
+    {
+      "module": "Computation.TapeWitnessGuard",
+      "namespace": "OmegaCodex.Computation.TapeWitnessGuard.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Computation.UnaryWitnessBudget"
+      ],
+      "receipt": "dag/derivations/08_spine/obligation_derivations/TapeWitnessGuard.json"
     }
   ]
 }

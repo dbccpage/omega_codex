@@ -1,0 +1,178 @@
+{
+  "verified": true,
+  "source": "lean4/FiniteToContinuum/DyadicTower.lean",
+  "source_sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0",
+  "direct_imports": {
+    "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
+  },
+  "import_closure": {
+    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
+    "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 47,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "same": [
+      "propext"
+    ],
+    "add_a": [],
+    "add_b": [],
+    "mul_a": [],
+    "mul_b": [],
+    "neg_a": [],
+    "neg_b": [],
+    "scalar_a": [],
+    "scalar_b": [],
+    "shuffle": [],
+    "embed_inj": [],
+    "embed_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embed_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embed_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embed_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embed_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "root_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conj_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm_prod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm_root": [
+      "propext"
+    ],
+    "norm_detects": [
+      "propext",
+      "Quot.sound"
+    ],
+    "domain_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "anis_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "up_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "up_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "up_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "up_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "up_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "up_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eq_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "persist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_zero_divisors": [
+      "propext",
+      "Quot.sound"
+    ],
+    "entry_at": [
+      "propext",
+      "Quot.sound"
+    ],
+    "entry_after": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inc_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inc_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inc_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inc_up": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compatible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "double_order": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_root": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minus_root": [
+      "propext",
+      "Quot.sound"
+    ],
+    "primitive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exact_tower": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
