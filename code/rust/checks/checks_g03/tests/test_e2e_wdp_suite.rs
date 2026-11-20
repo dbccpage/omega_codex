@@ -1072,7 +1072,7 @@ fn tier1_f12_owed_nodes_exact_enumeration() {
         .chain(7100..=7122)
         .chain(7300..=7326)
         .chain(7600..=7608)
-        .chain([7999])
+        .chain([7999, 8040])
         .chain(11000..=11004)
         .chain(8101..=8132)
         .map(|k| format!("OWE-{k:02}"))
