@@ -3,6 +3,8 @@
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
+- [The fermion sign on finite graphs](../dag/derivations/integration/tfqm/fermion_sign_archive.md) archives the seven-file TFQM paper and its 26-check Rust replay.
+
 - [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
   carries the two-complex signature, the two-mark receipt witness, and the
   projection-fiber proofs. The crosswalk accounts for the source and destination
