@@ -1,8 +1,8 @@
 """Refresh the embedded snapshot in atlas/reconstruction_map.html from the working tree.
 Run from the repository root with Python 3 and PyYAML:
     python ops/atlas/build_reconstruction_map.py
-Then open the page and save Seven-rung SVG and Pictured steps TSV alongside it.
-The HTML, SVG and TSV are views of the same snapshot and pictured route.
+Then open the page and save Seven-rung SVG, Pictured steps TSV and
+R1 steps and prices TSV alongside it. These exports use the same snapshot.
 """
 import argparse
 import base64
