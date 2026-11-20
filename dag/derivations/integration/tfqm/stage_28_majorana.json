@@ -3915,7 +3915,8 @@
     {
       "source": "code/rust/tests/majorana_syndrome_readout.rs",
       "source_blob": "d74494c0d8160c89c959f0b29b75b4000e3bec34",
-      "omega_byte_match": null
+      "omega_byte_match": null,
+      "transferred_path": "code/rust/tests/tfqm_majorana/majorana_syndrome_readout.rs"
     },
     {
       "source": "code/rust/src/engine/engine_majorana/src/majorana_fock_algebra.rs",
@@ -3986,5 +3987,17 @@
     "atlas/archive/papers/core/majorana/claim_ledger.yaml": "cc78f6c8ddfd25c7a3ae5cdeb1fe69c1d782b4b9",
     "atlas/archive/papers/core/majorana/lean4/axiom_report.txt": "bd6081623cddfcbd35ee74480f235d37767c5eff",
     "atlas/archive/papers/core/majorana/the_majorana_problem_change_log.md": "dd1310c6878ed7e2bd1b8818d6e01d5c4adf3cca"
+  },
+  "rust_replay": {
+    "manifest": "code/rust/tests/tfqm_majorana/Cargo.toml",
+    "tfqm_test": "code/rust/tests/tfqm_majorana/majorana_syndrome_readout.rs",
+    "anomalon_source_revision": "f5c0b4c52e1c809aa97f8998efbc88df8fbebab2",
+    "anomalon_source_path": "omega_engine/crates_rs/tests/omega_majorana/majorana_parity_algebra.rs",
+    "anomalon_source_blob": "a001858324838699c0e2daa630edbe6da13b5830",
+    "ported_test": "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs",
+    "results": {
+      "majorana_syndrome_readout": 1,
+      "majorana_parity_algebra": 15
+    }
   }
 }
