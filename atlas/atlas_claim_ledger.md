@@ -1164,7 +1164,7 @@ The [DAG checkpoint registration](../dag/derivation_dag.json) binds the seven so
 
 ## PO000-V6.9.26-ARCHIVE-SYNC
 
-Current Rust reproduction instructions: [corrected source digest and library-path resolution](archive/060_projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
+Archived Rust reproduction instructions: [corrected source digest and library-path resolution](https://github.com/dbccpage/omega_codex/blob/28b3667b930e5d54dcd5db99d4267d4670886d52/atlas/archive/080_projection_obstruction/REPRODUCTION.md). The archived release bytes and historical verification receipts are unchanged.
 
 **PO000-V6.9.26-ARCHIVE-SYNC** · Reconstructed in archive · AuthorityEffect: None
 
@@ -45832,7 +45832,7 @@ Preserved byte-locked archive package for Paper VIII (080_lggr_viii_online_strea
 
 Preserved byte-locked archive package for Paper 003 (090_representation_abundance_is_not_physical_authority), containing 46 files and 20 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/090_representation_abundance_is_not_physical_authority/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8123"></a>
@@ -45843,7 +45843,7 @@ Preserved byte-locked archive package for Paper 003 (090_representation_abundanc
 
 Preserved byte-locked archive package for Paper 004 (100_role_non_impersonation_and_authority_preservation), containing 62 files and 17 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/100_role_non_impersonation_and_authority_preservation/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8124"></a>
@@ -45854,7 +45854,7 @@ Preserved byte-locked archive package for Paper 004 (100_role_non_impersonation_
 
 Preserved byte-locked archive package for Paper 009 (110_conditional_density_lift_and_dual_witness_xi_functional), containing 79 files and 15 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/110_conditional_density_lift_and_dual_witness_xi_functional/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8125"></a>
@@ -45865,7 +45865,7 @@ Preserved byte-locked archive package for Paper 009 (110_conditional_density_lif
 
 Preserved byte-locked archive package for Paper 013 (120_operator_lifts_trace_metrics_and_representation_limits), containing 45 files and 17 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/120_operator_lifts_trace_metrics_and_representation_limits/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8126"></a>
@@ -45876,7 +45876,7 @@ Preserved byte-locked archive package for Paper 013 (120_operator_lifts_trace_me
 
 Preserved byte-locked archive package for Paper 018 (130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics), containing 49 files and 11 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8127"></a>
@@ -45887,7 +45887,7 @@ Preserved byte-locked archive package for Paper 018 (130_constraint_level_regula
 
 Preserved byte-locked archive package for Paper 019 (140_observer_robust_control_of_obstruction_diagnostics), containing 78 files and 13 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/140_observer_robust_control_of_obstruction_diagnostics/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8128"></a>
@@ -45898,7 +45898,7 @@ Preserved byte-locked archive package for Paper 019 (140_observer_robust_control
 
 Preserved byte-locked archive package for Paper 026 (150_operator_proposal_layer_for_finite_l1_obstruction_systems), containing 78 files and 17 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8129"></a>
@@ -45909,7 +45909,7 @@ Preserved byte-locked archive package for Paper 026 (150_operator_proposal_layer
 
 Preserved byte-locked archive package for Paper 027 (160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems), containing 36 files and 43 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8130"></a>
@@ -45920,7 +45920,7 @@ Preserved byte-locked archive package for Paper 027 (160_the_authority_firewall_
 
 Preserved byte-locked archive package for Paper 028 (170_finite_authority_and_non_terminal_computation), containing 36 files and 57 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/170_finite_authority_and_non_terminal_computation/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8131"></a>
@@ -45931,7 +45931,7 @@ Preserved byte-locked archive package for Paper 028 (170_finite_authority_and_no
 
 Preserved byte-locked archive package for Paper 029 (180_the_anomalon_boundary), containing 37 files and 27 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/180_the_anomalon_boundary/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/180_the_anomalon_boundary/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8132"></a>
@@ -45942,7 +45942,7 @@ Preserved byte-locked archive package for Paper 029 (180_the_anomalon_boundary),
 
 Preserved byte-locked archive package for Paper 030 (190_authority_firewall_and_verification_limits), containing 26 files and 16 source claims retained as unverified historical source records.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/190_authority_firewall_and_verification_limits/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/070_pea/190_authority_firewall_and_verification_limits/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-10605"></a>

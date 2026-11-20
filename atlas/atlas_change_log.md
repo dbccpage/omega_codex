@@ -1091,7 +1091,7 @@ Reconstructed [projection_obstruction/projection_obstruction_paper](archive/060_
 
 ## PR #245 reproduction repair — 2026-11-15
 
-Added [corrected Rust reproduction instructions](archive/060_projection_obstruction/REPRODUCTION.md) for the truncated entropy-source SHA-256 and quoted library wildcard. The paper payload, manifests, ZIP and historical receipts remain byte-identical. Local review passed 299 scoped tests, package integrity, Atlas reference checks and DAG validation. See [the checkpoint](atlas_claim_ledger.md#po000-v6926-archive-sync).
+Added [corrected Rust reproduction instructions](https://github.com/dbccpage/omega_codex/blob/28b3667b930e5d54dcd5db99d4267d4670886d52/atlas/archive/080_projection_obstruction/REPRODUCTION.md) for the truncated entropy-source SHA-256 and quoted library wildcard. The paper payload, manifests, ZIP and historical receipts remain byte-identical. Local review passed 299 scoped tests, package integrity, Atlas reference checks and DAG validation. See [the checkpoint](atlas_claim_ledger.md#po000-v6926-archive-sync).
 
 ## 2026-11-15 · Genesis-Ongoing archive gate
 
