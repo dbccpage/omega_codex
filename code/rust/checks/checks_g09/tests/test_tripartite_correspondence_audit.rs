@@ -52,15 +52,15 @@ fn schema_and_summary_totals() {
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
     assert_eq!(summary["total_nodes"], 3637);
-    assert_eq!(summary["perfected_count"], 756);
+    assert_eq!(summary["perfected_count"], 755);
     assert_eq!(summary["conditionally_perfected_count"], 23);
-    assert_eq!(summary["non_perfected_count"], 2858);
+    assert_eq!(summary["non_perfected_count"], 2859);
     assert_eq!(summary["bucket_counts"], json!({"DERIVED": 924, "OWED": 2703, "IMAGINED": 10}));
     assert_eq!(summary["lean_formalized_total_theorems"], 19127);
     assert_eq!(summary["lean_formalized_total_modules"], 673);
     assert_eq!(summary["unique_rust_checks"], 638);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
-    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 193);
+    assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
     // presence only: every .rs file under code/rust outside target/ (the kernel and the check crates)
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 756);
+    assert_eq!(perfected.len(), 755);
     assert_eq!(cond_perfected.len(), 23);
-    assert_eq!(non_perfected.len(), 2858);
+    assert_eq!(non_perfected.len(), 2859);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -144,7 +144,9 @@ fn non_perfected_derived_baseline() {
     // DER-14100, DER-14101, DER-14102, DER-14200, DER-14201 and DER-14202 keep
     // historical mutation receipts bound to the previous FormerTwonessBoundary.lean
     // bytes. The regenerated audit records GATED_RECEIPT_STALE, so those six stay
-    // non-perfected. That leaves the 104 non-perfected DERIVED nodes below.
+    // non-perfected. DER-9127's historical-manifest check now reads the pinned
+    // Git bytes after archive relocation; its older execution receipt is stale
+    // for the changed Rust check. Its Lean source and theorem receipt are unchanged.
     assert_eq!(
         derived_non_perfected,
         [
@@ -154,7 +156,7 @@ fn non_perfected_derived_baseline() {
             "DER-9107", "DER-9108", "DER-9109", "DER-9110", "DER-9111", "DER-9112", "DER-9113",
             "DER-9114", "DER-9115", "DER-9116", "DER-9117", "DER-9118", "DER-9119", "DER-9120",
             "DER-9121", "DER-9122", "DER-800", "DER-801", "DER-802", "DER-803", "DER-804", "DER-805",
-            "DER-806", "DER-807", "DER-808", "DER-809", "DER-810", "DER-811", "DER-812", "DER-9130",
+            "DER-806", "DER-807", "DER-808", "DER-809", "DER-810", "DER-811", "DER-812", "DER-9127", "DER-9130",
             "DER-9131", "DER-9141", "DER-9142", "DER-9143", "DER-9702", "DER-9703", "DER-9704",
             "DER-9705", "DER-9706", "DER-9719", "DER-9720", "DER-9327", "DER-9328", "DER-9329",
             "DER-9330", "DER-9331", "DER-9332", "DER-9333", "DER-9334", "DER-9335", "DER-9336",

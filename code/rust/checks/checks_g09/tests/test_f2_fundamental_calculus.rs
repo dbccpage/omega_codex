@@ -124,7 +124,7 @@ fn compile(text: &str) -> Compiled {
 #[test]
 fn source_custody_and_anchors() {
     H.assert_table_well_formed(MUTANTS);
-    let m: serde_json::Value = serde_json::from_str(&read("sources.json")).unwrap();
+    let m: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(repo_root().join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_fundamental_calculus_sources.json")).unwrap()).unwrap();
     let mut expected: std::collections::BTreeSet<String> = [
         "lean-toolchain",
         "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",

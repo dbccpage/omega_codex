@@ -1,0 +1,271 @@
+{
+  "schema": "omega_codex.lggr_e17_source_custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "ebe4d9d5aab1e299f72753921dfb80a0da710e3d",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "bytes": 24781
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+      "bytes": 3951
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+      "bytes": 5729
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+      "bytes": 1872
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+      "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
+      "bytes": 2746
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+      "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
+      "bytes": 2488
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+      "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
+      "bytes": 3891
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+      "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
+      "bytes": 2333
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+      "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
+      "bytes": 2782
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+      "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
+      "bytes": 5141
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+      "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
+      "bytes": 4176
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+      "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
+      "bytes": 38627
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+      "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
+      "bytes": 2596
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+      "sha256": "236c5158835239fac4305be79be705577182a80c9c823e04c5085981e8cdf74d",
+      "bytes": 5059
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+      "sha256": "8f8a34fbbdc404a8e51d247aeba8ac6466bb8ca1840ad36ca928482594790bc3",
+      "bytes": 5632
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+      "sha256": "4b740cfdeccd91913f9cda2789c930b15902c5f196276340562fa79840adeca9",
+      "bytes": 3151
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "sha256": "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e",
+      "bytes": 29616
+    }
+  ],
+  "earlier_omega_root": {
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "reused_source_blocks": [
+    {
+      "role": "exact_carrier_definitions_and_two_source_proofs",
+      "text_lf": "def carrierKernelPD {Ω : Type u} {P : Type v} (π : Ω → P) :\n    OmegaCore.PrimitiveDifference Ω Prop where\n  δ := fun a b => π a = π b\n  Zero := fun h => h\n  zero_refl := fun _ => rfl\n  zero_symm := fun _ _ h => h.symm\n  zero_trans := fun _ _ _ hxy hyz => hxy.trans hyz\n\ntheorem carrierKernelPD_zeroRel {Ω : Type u} {P : Type v} (π : Ω → P) (a b : Ω) :\n    (carrierKernelPD π).ZeroRel a b ↔ π a = π b :=\n  Iff.rfl\n\n/-- The evaluator induced by a bounded observer carrier: `E_{C_K} = e_K ∘ π_K`. -/\ndef inducedEvaluator {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool) : Ω → Bool :=\n  fun γ => e (π γ)\n\n/-- An evaluator `E` is `C_K`-bounded when it factors through the carrier as\n`e ∘ π_K` for some verdict map `e`. -/\ndef CarrierBounded {Ω : Type u} {P : Type v} (π : Ω → P) (E : Ω → Bool) : Prop :=\n  ∃ e : P → Bool, E = inducedEvaluator π e\n\n/- ---- §11.6.2 Kernel constancy and the finite verdict ceiling ---- -/\n\n/-- Proposition 11.6.4 (Kernel constancy), pointwise: a carrier-bounded evaluator\ntakes equal values on carrier-kernel-related traces. -/\ntheorem kernel_constancy {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool)\n    {γ γ' : Ω} (h : π γ = π γ') :\n    inducedEvaluator π e γ = inducedEvaluator π e γ' := by\n  unfold inducedEvaluator\n  rw [h]",
+      "source_destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+      "sha256_lf": "c77ecfdc1d41945aa228fecee21d2af87f79415e24d06b8a7a2048659e96e7a9"
+    },
+    {
+      "role": "published_root",
+      "text_lf": "theorem E17_carrier_collision_induces_zero_relation {Ω P : Type} (π : Ω → P) (x y : Ω) (hFiber : π x = π y) :\n    (carrierKernelPD π).ZeroRel x y :=\n  (carrierKernelPD_zeroRel π x y).mpr hFiber",
+      "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256_lf": "52417cd3107e2e67aa576a98a4ba218ee8c42e3c79c08bb4a837ec8e83aeaf7a"
+    },
+    {
+      "role": "published_compatibility_alias",
+      "text_lf": "theorem E17_carrier_cannot_separate_witness {Ω P : Type} (π : Ω → P) (x y : Ω) (hFiber : π x = π y) :\n    (carrierKernelPD π).ZeroRel x y :=\n  E17_carrier_collision_induces_zero_relation π x y hFiber",
+      "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256_lf": "4f22cc86d57fb143946da14383df185797f47e6b5301ea17a23c30d62161708a"
+    }
+  ],
+  "adapted_source_declarations": [],
+  "omega_proof_reuse": [
+    "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel",
+    "OmegaCodex.ZeroEquivalence.unaryFactor",
+    "OmegaCodex.ZeroEquivalence.unaryFactor_unique",
+    "OmegaCodex.ZeroEquivalence.quotient_subsingleton_iff"
+  ],
+  "remote_source_matches": [
+    {
+      "path": "lean4/ZeroEquivalence.lean",
+      "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    }
+  ],
+  "bridge_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/LggrILocalQuotient.lean",
+      "sha256_lf": "711e93d765365600fb8cf50c9bf2c3cb20add9343b22d93f5cf952a6864c3da5",
+      "remote_commit": "ebe4d9d5aab1e299f72753921dfb80a0da710e3d"
+    },
+    {
+      "path": "code/rust/src/spine/distinction.rs",
+      "sha256_lf": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "remote_commit": "ebe4d9d5aab1e299f72753921dfb80a0da710e3d"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrICarrierKernel.lean",
+      "sha256_lf": "a77fbd7ea70f1c2eecd96ff67e174ef49411581725ab350629c88ef13ef8da87"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_carrier_kernel.rs",
+      "sha256_lf": "134b9b19defb58dd197e9f1f6b0568dcd21dcfd98ff9f09e1ae14965e63050f7"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+      "sha256_lf": "8a6c9717fae3e25550d7b0fb7e7983a2de93da64238cac30229f2b34290912a5"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9121/evidence/E17Oracle.lean",
+      "sha256_lf": "7cf2580328023776170073e21454c335c104bac15d9d97e7527ea851af228b7e"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9121/evidence/theorem_types.txt",
+      "sha256_lf": "00c56fe4f69722f8276a994288a87b33dcb482ae03f576a7e452ba38d1de1d9d"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9121/evidence/LegacyProofAudit.lean",
+      "sha256_lf": "12dbbb51ba542064d7751498efce3f85d1b8661c444a0770a5f10f4a01f7f0f2"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
+      "sha256_lf": "e6be672a9395155be64a6070e967a5972967b3cec0a8a1b5e9009da0edfff692"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json",
+      "sha256_lf": "0d42d71e5106a33044308f31380895530f48f5b7a53fa582ffba735aa30b2a73"
+    }
+  ],
+  "comparison_fixtures": [
+    {
+      "path": "dag/derivations/09_information/der_9121/evidence/comparison.tsv",
+      "sha256_raw": "6add53f6154f879754c605043c809b8a0961cbf5d2c45d50ee5bd8c1f15702e5",
+      "rows": 13752,
+      "projection_maps": 499,
+      "ordered_pairs": 6694,
+      "evaluator_maps": 6559,
+      "empty_carrier_projections": 5,
+      "singleton_carrier_projections": 10,
+      "scope": "Every map Fin n -> Fin m for n,m=0..4, every ordered input pair and every Bool evaluator on Fin m. Actual Lean executes source/Omega quotient maps, proof-backed quotient equality decisions, faithful keys and readout factors."
+    }
+  ],
+  "archived_source_audit": {
+    "source_slice_text_lf": "def carrierKernelPD {Ω : Type u} {P : Type v} (π : Ω → P) :\n    OmegaCore.PrimitiveDifference Ω Prop where\n  δ := fun a b => π a = π b\n  Zero := fun h => h\n  zero_refl := fun _ => rfl\n  zero_symm := fun _ _ h => h.symm\n  zero_trans := fun _ _ _ hxy hyz => hxy.trans hyz\n\ntheorem carrierKernelPD_zeroRel {Ω : Type u} {P : Type v} (π : Ω → P) (a b : Ω) :\n    (carrierKernelPD π).ZeroRel a b ↔ π a = π b :=\n  Iff.rfl\n\n/-- The evaluator induced by a bounded observer carrier: `E_{C_K} = e_K ∘ π_K`. -/\ndef inducedEvaluator {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool) : Ω → Bool :=\n  fun γ => e (π γ)\n\n/-- An evaluator `E` is `C_K`-bounded when it factors through the carrier as\n`e ∘ π_K` for some verdict map `e`. -/\ndef CarrierBounded {Ω : Type u} {P : Type v} (π : Ω → P) (E : Ω → Bool) : Prop :=\n  ∃ e : P → Bool, E = inducedEvaluator π e\n\n/- ---- §11.6.2 Kernel constancy and the finite verdict ceiling ---- -/\n\n/-- Proposition 11.6.4 (Kernel constancy), pointwise: a carrier-bounded evaluator\ntakes equal values on carrier-kernel-related traces. -/\ntheorem kernel_constancy {Ω : Type u} {P : Type v} (π : Ω → P) (e : P → Bool)\n    {γ γ' : Ω} (h : π γ = π γ') :\n    inducedEvaluator π e γ = inducedEvaluator π e γ' := by\n  unfold inducedEvaluator\n  rw [h]",
+    "source_slice_sha256_lf": "c77ecfdc1d41945aa228fecee21d2af87f79415e24d06b8a7a2048659e96e7a9",
+    "source_destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+    "replay_source": "dag/derivations/09_information/der_9121/evidence/LegacyProofAudit.lean",
+    "log": "dag/derivations/09_information/der_9121/evidence/legacy_proof_audit.txt",
+    "theorems": 4,
+    "leaf_theorems": 2,
+    "root_delegation_and_compatibility_alias_included": true,
+    "axiom_free": 4,
+    "axioms": [],
+    "scope": "Exact carrierKernelPD-through-kernel_constancy source slice and both E17 root declarations. The full 21_carrier_kernel_quotient source file is preserved; its additional I1-I7 claims are not asserted as completed by E17."
+  },
+  "lggr_deletion_eligible": false,
+  "scope": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
+  "legacy_checker_reference": "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json",
+  "current_source_review": {
+    "integration_base": "176ac73aaa1d14a0c18083ca6b1b29a96efa88a1",
+    "previous_manifest": "dag/derivations/09_information/der_9121/evidence/source_custody.json",
+    "previous_manifest_sha256": "4ff745d527c73a1339a878c69b4c956ee2fd890839a8364b6fe668169afb930f",
+    "changes": [
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
+        "previous_sha256_lf": "7d27747a042b912a10eb70fa14c5fed86b41a3a8320ac99de4a62cad42ddf04c",
+        "current_sha256_lf": "8a6c9717fae3e25550d7b0fb7e7983a2de93da64238cac30229f2b34290912a5"
+      }
+    ],
+    "preserved_sources": [
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+        "source_commit": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+        "bytes": 24769
+      }
+    ],
+    "scope": "Current input bindings after archive relocation. Original manifests, source statements, theorem receipts, completion flags and earlier execution fields remain historical. Current checks retain exact source/certificate/fixture comparisons. No foreign runtime is executed by creating this record."
+  }
+}

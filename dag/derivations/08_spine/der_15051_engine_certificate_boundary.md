@@ -61,6 +61,15 @@ runtime was built or executed in this review. The local provenance comparator
 still compares recorded metadata; it does not authenticate the foreign test
 counts, re-read foreign artifacts, or establish current PR/deployment status.
 
+The clean execution receipt is
+`dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json`.
+It records three passed tests and zero skips/failures at source commit
+`479fea01b95e5edde722f5d11f9255056ebd9a01`. Its Git binding matches the check,
+Lean receipt, module and import sources. The broader tested Rust kernel and
+workspace source hashes are recorded in the review's publication verification.
+The audit's `PERFECTED` label records its scoped policy criteria; it is not a
+general Rust/Lean refinement or foreign-runtime certificate.
+
 Commands, from the H worktree:
 
 ```powershell

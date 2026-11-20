@@ -1,0 +1,161 @@
+{
+  "schema": "omega_codex.lggr_e5_source_custody/1",
+  "source_repository": "https://github.com/dbccpage/local_green_global_red_lggr",
+  "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
+  "omega_remote_main_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc",
+  "omega_parent_pr_commit": "a7909714c7f4923d80c69d254a3aac405ace1d63",
+  "preserved_files": [
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "lean4/WitnessedDifference/LggrIFiveTraceSource.lean",
+      "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+      "bytes": 2223
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+      "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
+      "bytes": 3314
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
+      "bytes": 15921
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
+      "bytes": 14519
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "bytes": 24781
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+      "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
+      "bytes": 3951
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+      "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
+      "bytes": 5729
+    },
+    {
+      "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
+      "bytes": 1872
+    }
+  ],
+  "earlier_omega_root": {
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+    "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+    "unchanged": true
+  },
+  "reused_source_blocks": [
+    {
+      "id": "complete_source_e5_leaf",
+      "source_destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+      "text_lf": "theorem ngd_iff_local_green_global_red (e1 e2 eg : Bool) :\n    isNGD e1 e2 eg = true ↔ localProduct e1 e2 = 1 ∧ b2i eg = 0 := by\n  cases e1 <;> cases e2 <;> cases eg <;> decide\n\ntheorem pgd_iff_local_red_global_green (e1 e2 eg : Bool) :\n    isPGD e1 e2 eg = true ↔ localProduct e1 e2 = 0 ∧ b2i eg = 1 := by\n  cases e1 <;> cases e2 <;> cases eg <;> decide\n\ntheorem zdr_iff_global_equals_local_product (e1 e2 eg : Bool) :\n    isZDR e1 e2 eg = true ↔ b2i eg = localProduct e1 e2 := by\n  cases e1 <;> cases e2 <;> cases eg <;> decide\n\ntheorem local_green_global_red_iff_ngd (e1 e2 eg : Bool) :\n    localProduct e1 e2 = 1 ∧ b2i eg = 0 ↔ isNGD e1 e2 eg = true := by\n  exact (ngd_iff_local_green_global_red e1 e2 eg).symm\n\ntheorem defect_class_semantic_normal_forms (e1 e2 eg : Bool) :\n    (isNGD e1 e2 eg = true ↔ localProduct e1 e2 = 1 ∧ b2i eg = 0) ∧\n      (isPGD e1 e2 eg = true ↔ localProduct e1 e2 = 0 ∧ b2i eg = 1) ∧\n      (isZDR e1 e2 eg = true ↔ b2i eg = localProduct e1 e2) := by\n  exact\n    ⟨ngd_iff_local_green_global_red e1 e2 eg,\n      pgd_iff_local_red_global_green e1 e2 eg,\n      zdr_iff_global_equals_local_product e1 e2 eg⟩",
+      "sha256_lf": "9f3501af873af5925e0c5e3ab1d5433196c2a39b300877a6733c40a44e5cfe40"
+    },
+    {
+      "id": "complete_source_e5_root",
+      "source_destination": "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+      "text_lf": "theorem E5_defect_class_semantic_normal_forms (e1 e2 eg : Bool) :\n    (isNGD e1 e2 eg = true ↔ localProduct e1 e2 = 1 ∧ b2i eg = 0) ∧\n    (isPGD e1 e2 eg = true ↔ localProduct e1 e2 = 0 ∧ b2i eg = 1) ∧\n    (isZDR e1 e2 eg = true ↔ b2i eg = localProduct e1 e2) :=\n  defect_class_semantic_normal_forms e1 e2 eg",
+      "sha256_lf": "ef9bb8f78543acbaf0d5dd8790c01500f95da70f08a742b6e591add390b31248"
+    }
+  ],
+  "omega_proof_reuse": [
+    "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class",
+    "WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr",
+    "WitnessedDifference.LggrIMetricDefinitions.source_ngd",
+    "WitnessedDifference.LggrIMetricDefinitions.source_pgd",
+    "WitnessedDifference.LggrIMetricDefinitions.source_zdr",
+    "WitnessedDifference.LggrICountGap.source_delta"
+  ],
+  "remote_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+      "sha256_lf": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+      "remote_commit": "0fe1da579f0bb67baf650fe6ee79447f995c61bc"
+    }
+  ],
+  "bridge_source_matches": [
+    {
+      "path": "lean4/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "sha256_lf": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+      "remote_commit": "a7909714c7f4923d80c69d254a3aac405ace1d63",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/142"
+    },
+    {
+      "path": "lean4/WitnessedDifference/LggrICountGap.lean",
+      "sha256_lf": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+      "remote_commit": "a7909714c7f4923d80c69d254a3aac405ace1d63",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/142"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "sha256_lf": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
+      "remote_commit": "a7909714c7f4923d80c69d254a3aac405ace1d63",
+      "pr": "https://github.com/dbccpage/omega_codex/pull/142"
+    }
+  ],
+  "checked_inputs": [
+    {
+      "path": "lean4/WitnessedDifference/LggrINormalForms.lean",
+      "sha256_lf": "b00a00340bb4e7412e97bfb11df2cc4c564f7e85c50386206d705449b867844f"
+    },
+    {
+      "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+      "sha256_lf": "db1483dd737ea42ec484783d07aadd89e5c64b2d508b8d096fc4563a3ae6d813"
+    },
+    {
+      "path": "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
+      "sha256_lf": "97e96816adc408273d6f562a5bfe6421f671246ee5d18889464e80dc23b2c2a4"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9109/evidence/E5Oracle.lean",
+      "sha256_lf": "71a585691b49be66050768e1e54428c5ba35098d1cc8c78430874cb68abc6ede"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9109/evidence/comparison.tsv",
+      "sha256_lf": "02f193973a3c741f1f1bbd3a74aef425702642c99a872147c7474b1346f4fb24"
+    },
+    {
+      "path": "dag/derivations/09_information/der_9109/evidence/theorem_types.txt",
+      "sha256_lf": "b1ea7083b6f74909c5c30b4f735c2c077e657e8674059bd466fed669a3ba253e"
+    }
+  ],
+  "lggr_deletion_eligible": false,
+  "scope": "Complete source E5 arithmetic iff statements and all five leaf proof terms retained, with a second derivation through current Omega Boolean definitions and existing predicate adapters. Current Omega partition/zero-defect proofs supply signed-class correspondence. Only Boolean verdicts; no empirical evaluator claim or complete publication migration.",
+  "current_source_review": {
+    "integration_base": "176ac73aaa1d14a0c18083ca6b1b29a96efa88a1",
+    "previous_manifest": "dag/derivations/09_information/der_9109/evidence/source_custody.json",
+    "previous_manifest_sha256": "5e0049cfd91ae125ef063a41aa06734834a6433c253612777d01d59d2a8a6b08",
+    "changes": [
+      {
+        "path": "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
+        "previous_sha256_lf": "0b67c586c540fb44eae1d6ac10d1dbfea59851b0b0779e9c7d801f30aef237e3",
+        "current_sha256_lf": "97e96816adc408273d6f562a5bfe6421f671246ee5d18889464e80dc23b2c2a4"
+      }
+    ],
+    "preserved_sources": [
+      {
+        "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+        "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+        "source_commit": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+        "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+        "bytes": 24769
+      }
+    ],
+    "scope": "Current input bindings after archive relocation. Original manifests, source statements, theorem receipts, completion flags and earlier execution fields remain historical. Current checks retain exact source/certificate/fixture comparisons. No foreign runtime is executed by creating this record."
+  }
+}

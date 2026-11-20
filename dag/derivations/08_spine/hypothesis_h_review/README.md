@@ -23,9 +23,10 @@ not merged, at `bf2add110785df7065f454e35776774e0c5346c9` when checked.
 These are observations at review time, not permanent status guarantees.
 
 The user's active root checkout is an older, extensively modified branch. The
-review operates in the existing H worktree rather than modifying or merging
-that unrelated work. No commit, push, PR merge, foreign build, or deployment is
-part of this repair. The Anomalon inventory is reviewed here as a source claim
+review uses the existing H worktree and preserves the unrelated root changes.
+The publication follow-up of 2026-11-20 includes disposable-output cleanup,
+full Rust workspace verification, commits, a push and a pull request.
+The Anomalon inventory is reviewed here as a source claim
 and integration contract; its reported 544 Rust / 72 Python test results and
 60-case benchmark were not independently re-executed here.
 
@@ -156,6 +157,42 @@ logs, exact source/artifact hashes and the disposable-output cleanup record.
 The earlier disk-limited record remains unchanged. The archive relocation in
 main PR #350 is a later integration step; this checkpoint does not certify that
 different source tree.
+
+The archive integration is pinned to `176ac73aaa1d14a0c18083ca6b1b29a96efa88a1`.
+Its current custody records and byte-exact retained notebook variants are in
+[`lggr_relocation`](../../../../operations/cicd/receipts/hypothesis_h_review/lggr_relocation/README.md).
+The clean H execution receipt records three passed tests, zero skips and zero
+failures against source commit `479fea01b95e5edde722f5d11f9255056ebd9a01`.
+It includes the 341-table comparison and all three semantic mutations.
+The failed registration replay remains separate historical evidence.
+
+The regenerated audit records DER-15051 as `PERFECTED` under the repository's
+audit policy, with a matching Git source binding. That policy label is scoped
+to the stated certificate contracts and recorded checks. The H execution
+receipt binds its Rust check, Lean module/receipt and imports; the broader Rust
+kernel, DAG and workspace belong to the separate
+[`publication_verification.json`](publication_verification.json) record.
+The integrated verification results and preservation checks are recorded
+there. Main continued changing in parallel; later commits are outside this
+pinned verification snapshot. No OWE is closed and no term is retired.
+
+The first integrated full workspace audit completed all 755 targets with
+5,222 passed, 44 failed and 67 ignored. Its log and source hashes are retained.
+The remaining repairs address exact graph counts, LF/CRLF atlas headings,
+current custody bindings and the byte-exact earlier LGGR root variant removed
+by the upstream consolidation. Original manifests and theorem receipts remain
+unchanged. The final publication record distinguishes this failed audit from
+the subsequent verification results.
+
+The user then stopped further Lean execution and deferred Lean checks for the
+upcoming refactoring. The unrestricted rerun is recorded as interrupted, with
+no fabricated successful exit. Rust-only completion retains 198 completed test
+targets and serially runs the remaining 540 Cargo-built test executables, with
+140 Lean-related checks explicitly deferred and Lean unavailable on the child
+PATH. Rust documentation tests also pass. The exact deferred list, commands,
+executable digests and outcomes are retained in the publication evidence.
+The earlier Lean build and clean H replay remain records of work completed
+before this deferral.
 
 ## Proposed extensions, not implemented
 

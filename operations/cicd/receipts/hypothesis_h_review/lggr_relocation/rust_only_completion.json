@@ -1,0 +1,606 @@
+{
+  "schema": "omega_codex.rust_only_workspace_completion/1",
+  "status": "RUST_ONLY_CHECKS_COMPLETE_LEAN_DEFERRED",
+  "recorded_at": "2026-11-20T08:31:54.813Z",
+  "authority_effect": "None",
+  "scope": "Current source coverage combines completed targets from the interrupted workspace run with a serial continuation of the remaining Cargo-built test executables. The listed Lean-related checks are filtered, optional proof gates remain disabled, and Lean/Elan are removed from the continuation PATH. This is not a successful unrestricted full workspace rerun.",
+  "compiled_test_executable_targets": 738,
+  "retained_completed_targets": 198,
+  "resumed_completed_targets": 540,
+  "deferred_tests": [
+    {
+      "target": "lean",
+      "test": "real_lean_circuit_census_and_source_bound_theorems"
+    },
+    {
+      "target": "s3_conformance",
+      "test": "lean_core_conformance_and_boundary_corpus"
+    },
+    {
+      "target": "s1",
+      "test": "lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices"
+    },
+    {
+      "target": "test_local_ci",
+      "test": "a_failed_lake_build_marks_later_lean_items_not_run"
+    },
+    {
+      "target": "test_local_ci",
+      "test": "lean_items_run_with_strict_artifact_env"
+    },
+    {
+      "target": "test_local_ci",
+      "test": "lean_tarball_digest_is_pinned"
+    },
+    {
+      "target": "test_gated_receipts_v1",
+      "test": "stale_lean_bytes_or_a_changed_python_suite_are_stale"
+    },
+    {
+      "target": "test_receipt_partner_incidence",
+      "test": "receipt_partners_reindex_links_without_changing_completion"
+    },
+    {
+      "target": "test_f2_score_bounds",
+      "test": "lean_oracle_replay_and_corruptions"
+    },
+    {
+      "target": "test_f2_score_bounds",
+      "test": "proof_receipt"
+    },
+    {
+      "target": "test_f2_minimum_polynomial",
+      "test": "proofs_and_ordered_rational_replay"
+    },
+    {
+      "target": "test_left_tail_stage1",
+      "test": "candidate5_lean_and_rust_bill_tables_match_row_for_row"
+    },
+    {
+      "target": "test_maps_test",
+      "test": "histogram_lean_bindings_name_declarations"
+    },
+    {
+      "target": "test_maps_test",
+      "test": "lean_bindings_name_declarations_in_the_module"
+    },
+    {
+      "target": "test_receipt_admission",
+      "test": "scoped_reports_agree_with_lean_and_fiber_counting"
+    },
+    {
+      "target": "test_site_cost",
+      "test": "lean_fixtures_and_controls"
+    },
+    {
+      "target": "test_repair_pieces",
+      "test": "lean_fixture_counts"
+    },
+    {
+      "target": "test_lggr_collision_recovery",
+      "test": "exact_lean_recovery_and_oracle"
+    },
+    {
+      "target": "test_five_input_circuit_counting",
+      "test": "circuit_counting_lean_anchors_present_and_clean"
+    },
+    {
+      "target": "test_check_search_cost",
+      "test": "lean_fixtures_exact"
+    },
+    {
+      "target": "test_check_reach_certificate",
+      "test": "lean_fixtures"
+    },
+    {
+      "target": "test_observer_readout",
+      "test": "lean_matches_rust_on_every_observer_row"
+    },
+    {
+      "target": "test_local_strategy_capacity_mutations",
+      "test": "helpers_read_lean_output"
+    },
+    {
+      "target": "test_smith_certificate_mutations",
+      "test": "helpers_read_lean_output"
+    },
+    {
+      "target": "test_tm0_cost_model",
+      "test": "tm0_cost_model_lean_anchors_present_and_clean"
+    },
+    {
+      "target": "test_editable_chord_square",
+      "test": "lean_classifier_matches_direct_baseline"
+    },
+    {
+      "target": "test_editable_chord_square",
+      "test": "lean_hidden_chord_minima_match_direct_baseline"
+    },
+    {
+      "target": "test_editable_chord_square",
+      "test": "lean_priced_hidden_chord_matches_adaptive_search"
+    },
+    {
+      "target": "test_f2_dyadic_schedules",
+      "test": "proof_receipt"
+    },
+    {
+      "target": "test_single_crossing",
+      "test": "actual_lean_comparison_and_corruptions"
+    },
+    {
+      "target": "test_single_crossing",
+      "test": "proof_statements_reject_sixteen_false_variants"
+    },
+    {
+      "target": "test_engine_certificate_boundary",
+      "test": "real_lean_capacity_mutations_and_finite_rust_comparison"
+    },
+    {
+      "target": "test_f2_fundamental_calculus",
+      "test": "proof_receipt"
+    },
+    {
+      "target": "test_lggr_semantic_recovery",
+      "test": "boolean_claims_are_recovered_by_actual_lean_and_independent_rust"
+    },
+    {
+      "target": "test_expert_aggregation",
+      "test": "exact_census_matches_actual_lean_and_rejects_corruption"
+    },
+    {
+      "target": "test_expert_aggregation",
+      "test": "false_lean_variants_rejected_after_successful_control"
+    },
+    {
+      "target": "test_f2_interval_domain",
+      "test": "proof_receipt"
+    },
+    {
+      "target": "test_activation_density",
+      "test": "lean_software_arithmetic_and_corruption_controls"
+    },
+    {
+      "target": "test_product_of_experts",
+      "test": "exact_rational_census_and_actual_lean"
+    },
+    {
+      "target": "test_product_of_experts",
+      "test": "false_lean_variants_rejected_after_successful_control"
+    },
+    {
+      "target": "test_lggr_synthetic_figures",
+      "test": "actual_lean_reuse_and_count_comparison"
+    },
+    {
+      "target": "test_woland_seat_cover_proposal",
+      "test": "proved_rows_name_lean_theorems_that_exist"
+    },
+    {
+      "target": "test_woland_seat_cover_proposal",
+      "test": "the_seat_cover_module_is_a_lean_root_and_carries_no_escape"
+    },
+    {
+      "target": "test_lggr_detector_recovery",
+      "test": "exact_detector_source_recovery"
+    },
+    {
+      "target": "test_f2_calculus",
+      "test": "compiling_originals_and_false_variants"
+    },
+    {
+      "target": "test_f2_calculus",
+      "test": "executable_lean_agreement_and_corruptions"
+    },
+    {
+      "target": "test_activation_foc",
+      "test": "actual_lean_software_model_and_table_corruptions"
+    },
+    {
+      "target": "test_lggr_epk",
+      "test": "actual_lean_proofs_and_full_ordered_count_census"
+    },
+    {
+      "target": "test_lggr_proposal_recovery",
+      "test": "exact_proposal_source_and_independent_corpus"
+    },
+    {
+      "target": "test_single_crossing_registered",
+      "test": "actual_lean_comparison_and_corruptions"
+    },
+    {
+      "target": "test_single_crossing_registered",
+      "test": "proof_statements_reject_sixteen_false_variants"
+    },
+    {
+      "target": "test_lggr_carrier_recovery",
+      "test": "source_carrier_family_recovers_with_actual_lean"
+    },
+    {
+      "target": "checks_g09",
+      "test": "lean_mutation::tests::captured_run_reports_code_and_output"
+    },
+    {
+      "target": "checks_g09",
+      "test": "lean_mutation::tests::declaration_lookup"
+    },
+    {
+      "target": "checks_g09",
+      "test": "lean_mutation::tests::temporary_directory_is_removed"
+    },
+    {
+      "target": "cw_divergence",
+      "test": "perception_divergence_axioms_and_node_ids"
+    },
+    {
+      "target": "port_standalone_calculi",
+      "test": "evidence_ill_typed_proof_is_integrity_only_and_refused_by_lean"
+    },
+    {
+      "target": "port_standalone_calculi",
+      "test": "evidence_lean_checked_and_toolchain"
+    },
+    {
+      "target": "port_standalone_calculi",
+      "test": "lean_m5_module_axioms_parity"
+    },
+    {
+      "target": "port_standalone_calculi",
+      "test": "lean_text_scans"
+    },
+    {
+      "target": "port_quantum_supplements",
+      "test": "pythagorean_rotation_maps_5_0_to_3_4_and_lean_correspondence"
+    },
+    {
+      "target": "port_quantum_supplements",
+      "test": "trotter_lean_receipt_lists_checked_theorems"
+    },
+    {
+      "target": "cw_deficiency_lp",
+      "test": "deficiency_lp_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_guarded_query",
+      "test": "guarded_query_axioms_and_node_ids"
+    },
+    {
+      "target": "presentation_observers",
+      "test": "der_600::der_600_instrumented_counts_match_lean_expressions"
+    },
+    {
+      "target": "cw_papers009",
+      "test": "papers009_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_code_arena",
+      "test": "code_arena_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_papers004",
+      "test": "papers004_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_paper001",
+      "test": "paper001_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_cochain_boundary",
+      "test": "cochain_boundary_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_atlas_spine",
+      "test": "atlas_spine_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_report_fibers",
+      "test": "report_fiber_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_paper003",
+      "test": "paper003_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_paper000",
+      "test": "paper000_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_research_dossiers",
+      "test": "research_dossiers_axioms_and_node_ids"
+    },
+    {
+      "target": "m1_starting_point_audit",
+      "test": "group_c_der384_lean_and_rust_receipt_custody_audit"
+    },
+    {
+      "target": "m1_starting_point_audit",
+      "test": "group_d_live_lean_axiom_and_type_audit_matches_receipt"
+    },
+    {
+      "target": "m1_starting_point_audit",
+      "test": "group_d_upstream_chain_lean_receipts_and_curvature_controls"
+    },
+    {
+      "target": "cw_probabilistic_gluing",
+      "test": "probabilistic_gluing_axioms_and_node_ids"
+    },
+    {
+      "target": "cw_paper002",
+      "test": "paper002_axioms_and_node_ids"
+    },
+    {
+      "target": "presentation_completions",
+      "test": "tfq_0666_raw_pair_and_quotient_row_on_the_lean_example"
+    },
+    {
+      "target": "port_po",
+      "test": "unit::po_receipts_verify_lean_receipt_file"
+    },
+    {
+      "target": "cw_synthetic_trials",
+      "test": "synthetic_trial_axioms_and_node_ids"
+    },
+    {
+      "target": "spine_information",
+      "test": "information::lggr_five_trace::tests::b2_exact_lean_rust_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_bool_key::tests::e16_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_cancellation::tests::d4_actual_lean_rust_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_carrier_kernel::tests::e17_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_count_gap::tests::e2_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_decomposition::tests::e7_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_defect_kind::tests::e15_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_defect_moments::tests::e10_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_diagnostic_quotient::tests::e12_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_evaluator_residual::tests::d2_actual_lean_rust_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_full_residual::tests::d3_actual_lean_rust_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_full_residual::tests::d3_actual_signed_lean_rust_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_global_failure::tests::e18_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_kernel_composition::tests::c1_actual_lean_rust_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_local_dashboard::tests::e3_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_local_quotient::tests::e4_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_metric_definitions::tests::e1_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_ngd_exposure::tests::e11_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_normal_forms::tests::e5_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_one_bit_reconstruction::tests::e14_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_packet_insufficiency::tests::e13_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_signed_balance::tests::e8_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_two_rate_dashboard::tests::e9_actual_lean_comparison"
+    },
+    {
+      "target": "spine_information",
+      "test": "lggr_zero_gate::tests::e6_actual_lean_comparison"
+    },
+    {
+      "target": "checks_g08",
+      "test": "lean_mutation::tests::declaration_at_takes_the_last_header_at_or_before_the_line"
+    },
+    {
+      "target": "checks_g08",
+      "test": "lean_mutation::tests::located_reads_line_column_and_message"
+    },
+    {
+      "target": "checks_g08",
+      "test": "lean_mutation::tests::mutate_requires_one_site_and_parallel_map_keeps_order"
+    },
+    {
+      "target": "checks_g08",
+      "test": "lean_mutation::tests::overlay_merges_and_respects_the_clash_rule"
+    },
+    {
+      "target": "checks_g08",
+      "test": "lean_mutation::tests::word_helpers"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::check_search_cost::tests::lean_fixtures"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_bool_key::tests::e16_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_cancellation::tests::d4_actual_lean_rust_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_carrier_kernel::tests::e17_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_count_gap::tests::e2_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_decomposition::tests::e7_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_defect_kind::tests::e15_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_defect_moments::tests::e10_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_diagnostic_quotient::tests::e12_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_evaluator_residual::tests::d2_actual_lean_rust_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_five_trace::tests::b2_exact_lean_rust_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_full_residual::tests::d3_actual_lean_rust_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_full_residual::tests::d3_actual_signed_lean_rust_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_global_failure::tests::e18_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_kernel_composition::tests::c1_actual_lean_rust_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_local_dashboard::tests::e3_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_local_quotient::tests::e4_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_metric_definitions::tests::e1_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_ngd_exposure::tests::e11_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_normal_forms::tests::e5_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_one_bit_reconstruction::tests::e14_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_packet_insufficiency::tests::e13_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_signed_balance::tests::e8_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_two_rate_dashboard::tests::e9_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::information::lggr_zero_gate::tests::e6_actual_lean_comparison"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::own_language::tests::refusals_match_lean_fixtures"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::own_language::tests::swap_input_word_matches_lean"
+    },
+    {
+      "target": "omega_codex_kernels",
+      "test": "spine::sign_cancellation::tests::lean_fixtures"
+    }
+  ],
+  "blocked_attempts": [
+    {
+      "target": "test_receipt_partner_incidence",
+      "exit_code": 101,
+      "qualification": "Blocked attempt retained; see subsequent deferred-filter run and raw log."
+    },
+    {
+      "target": "cw_divergence",
+      "exit_code": 101,
+      "qualification": "Blocked attempt retained; see subsequent deferred-filter run and raw log."
+    },
+    {
+      "target": "cw_deficiency_lp",
+      "exit_code": 101,
+      "qualification": "Blocked attempt retained; see subsequent deferred-filter run and raw log."
+    }
+  ],
+  "interrupted_workspace": {
+    "command": "cargo test --offline --locked --workspace --no-fail-fast --manifest-path code/rust/Cargo.toml -j 1 -- --test-threads=4",
+    "exit_code": null,
+    "status": "INTERRUPTED_AT_USER_REQUEST",
+    "sha256": "5f4dbb168c6d83851b4ea3e13221cdfff290e47f6a4d0463c3c4b56a3f833ef1"
+  },
+  "documentation_tests": {
+    "command": "cargo test --offline --locked --workspace --doc --manifest-path code/rust/Cargo.toml -j 1 -- --test-threads=1",
+    "exit_code": 0,
+    "sha256": "05b0ac7a21b30b647fc447d151d3bebde3362b26e678ea250dc08ba39e97ccd4"
+  },
+  "resumption": {
+    "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/rust_only_resumption.json.gz",
+    "sha256": "8dd2de5997f34dbefd4c35b9b995943cc39e3459d36b5b1796ac26892305cd0b",
+    "gzip_sha256": "47cdaba0f03e5cae1c91b5f277aef7d4675bfca0ed2b7f8feed758657bf655ce",
+    "contents": "Complete per-target commands, executable digests, test names, deferred filters and outcomes."
+  }
+}

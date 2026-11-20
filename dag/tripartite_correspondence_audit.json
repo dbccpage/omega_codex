@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3636 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 755 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2858 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3637 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 755 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2859 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 755 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 420 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 755 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 421 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2596 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3636,
+    "total_nodes": 3637,
     "perfected_count": 755,
     "conditionally_perfected_count": 23,
-    "non_perfected_count": 2858,
+    "non_perfected_count": 2859,
     "bucket_counts": {
-      "DERIVED": 923,
+      "DERIVED": 924,
       "OWED": 2703,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 874,
+      "lean_verified": 875,
       "lean_partial": 3,
       "lean_missing": 2759,
-      "checks_present": 951,
+      "checks_present": 952,
       "checks_missing": 2685,
-      "gated_nodes": 330,
+      "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 420,
-      "prose_documented": 3636,
+      "rust_mechanized": 421,
+      "prose_documented": 3637,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 936
+      "nodes_with_ungated_checks": 937
     },
-    "lean_formalized_total_theorems": 19118,
-    "lean_formalized_total_modules": 672,
-    "unique_rust_checks": 637,
-    "nodes_with_rust_checks_count": 951,
+    "lean_formalized_total_theorems": 19127,
+    "lean_formalized_total_modules": 673,
+    "unique_rust_checks": 638,
+    "nodes_with_rust_checks_count": 952,
     "rust_verified": true,
-    "rust_files_present": 1354,
-    "rust_mechanized_nodes_count": 420
+    "rust_files_present": 1355,
+    "rust_mechanized_nodes_count": 421
   },
   "perfected_nodes": [
     "DER-52",
@@ -490,7 +490,6 @@
     "DER-380",
     "DER-381",
     "DER-382",
-    "DER-9127",
     "DER-383",
     "DER-384",
     "DER-9129",
@@ -807,7 +806,8 @@
     "DER-15040",
     "DER-15041",
     "DER-15042",
-    "DER-15050"
+    "DER-15050",
+    "DER-15051"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -983,6 +983,7 @@
     "DER-811",
     "DER-812",
     "OWE-203",
+    "DER-9127",
     "OWE-204",
     "OWE-205",
     "DER-9130",
@@ -39547,7 +39548,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs (GATED_RECEIPT_RECORDED_UNDER_PYTHON), code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs (GATED_RECEIPT_RECORDED_UNDER_PYTHON), code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs (GATED_RECEIPT_STALE), code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
       ],
       "facets": {
         "lean_4": {
@@ -39648,19 +39649,12 @@
               "status": "GATED_RECEIPT_STALE"
             },
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
-              "commit": "ad0eb3246c86bf70d9bd5b94cb22dca9060cc359",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/v2/test_lggr_collision_recovery.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [
@@ -44469,7 +44463,7 @@
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "4742b59118a7aee2786db861969cb136ec207d3b327964f9689944e475d8434d",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/terms_ledger.rs": "82b0b58fd9d650680f9b345dd5d96379e444bf0ff53632074a3f72eafad4d84d",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
@@ -44600,7 +44594,7 @@
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "4742b59118a7aee2786db861969cb136ec207d3b327964f9689944e475d8434d",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/terms_ledger.rs": "82b0b58fd9d650680f9b345dd5d96379e444bf0ff53632074a3f72eafad4d84d",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
@@ -44631,7 +44625,7 @@
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "4742b59118a7aee2786db861969cb136ec207d3b327964f9689944e475d8434d",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/terms_ledger.rs": "82b0b58fd9d650680f9b345dd5d96379e444bf0ff53632074a3f72eafad4d84d",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
@@ -44794,7 +44788,7 @@
             "code/rust/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/checks/checks_g03/src/snf_retirement.rs": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
+            "code/rust/checks/checks_g03/src/snf_retirement.rs": "4742b59118a7aee2786db861969cb136ec207d3b327964f9689944e475d8434d",
             "code/rust/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/checks/checks_g03/src/terms_ledger.rs": "82b0b58fd9d650680f9b345dd5d96379e444bf0ff53632074a3f72eafad4d84d",
             "code/rust/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
@@ -64279,10 +64273,12 @@
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "title": "LGGR F2: interval curves and extension-independent interior derivatives",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "classification": "PERFECTED",
-      "is_perfected": true,
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [],
+      "non_perfection_reasons": [
+        "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: code/rust/checks/checks_g09/tests/test_f2_registration.rs (GATED_RECEIPT_STALE). An ungated run skips them and exits 0, so presence is not execution evidence."
+      ],
       "facets": {
         "lean_4": {
           "status": "VERIFIED",
@@ -64337,8 +64333,8 @@
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
           "execution_status": "NOT_EXECUTED_BY_AUDIT",
-          "verification_status": "GATED_RECEIPTS_VALIDATED",
-          "gated_execution_status": "VERIFIED",
+          "verification_status": "GATED_RECEIPTS_NOT_VALIDATED",
+          "gated_execution_status": "UNVERIFIED",
           "gated_checks": [
             {
               "attestation": "SELF_REPORTED_RECEIPT",
@@ -64356,19 +64352,12 @@
               "tests_run": 5
             },
             {
-              "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
-              "commit": "88fe0070b26a95c87649c964bc3db821fc008c82",
-              "commit_binding": "MATCH",
-              "errors": 0,
-              "failures": 0,
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
               "receipt": "dag/derivations/integration/verification/gated_execution_receipts/test_f2_registration.json",
-              "skipped": 0,
-              "status": "MUTATION_EXECUTION_VERIFIED",
-              "tests_run": 2
+              "status": "GATED_RECEIPT_STALE"
             }
           ],
           "ungated_checks": [],
@@ -277136,9 +277125,111 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md"
+            "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md",
+            "dag/derivations/08_spine/hypothesis_h_review/README.md"
+          ],
+          "research_map_refs": [
+            "N18",
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-15051",
+      "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "WitnessedDifference.EngineCertificateBoundary",
+          "source_file": "lean4/WitnessedDifference/EngineCertificateBoundary.lean",
+          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_engine_certificate_boundary_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "rowsValid_to_factor",
+            "factor_to_rowsValid",
+            "checkFactorRows_iff",
+            "checkFactorRows_over_capacity",
+            "checkFactorRows_certificate_over_capacity",
+            "checkMinResidue_sound",
+            "checkMinResidue_complete",
+            "checkMinResidue_over_capacity",
+            "accepted_certificates_exclusive"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+            "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "GATED_RECEIPTS_VALIDATED",
+          "gated_execution_status": "VERIFIED",
+          "gated_checks": [
+            {
+              "attestation": "SELF_REPORTED_RECEIPT",
+              "check": "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
+              "commit": "479fea01b95e5edde722f5d11f9255056ebd9a01",
+              "commit_binding": "MATCH",
+              "errors": 0,
+              "failures": 0,
+              "gate_env": [
+                "OMEGA_TEST_LEAN_MUTATIONS"
+              ],
+              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json",
+              "skipped": 0,
+              "status": "MUTATION_EXECUTION_VERIFIED",
+              "tests_run": 3
+            }
+          ],
+          "ungated_checks": [
+            "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/spine/information/engine_obstruction_gate.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/08_spine/der_15051_engine_certificate_boundary.md",
+            "dag/derivations/08_spine/hypothesis_h_review/README.md"
           ],
           "research_map_refs": [
             "N18",

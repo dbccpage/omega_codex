@@ -176,11 +176,14 @@ pub fn ledger_section<'a>(ledger: &'a str, id: &str) -> &'a str {
     &rest[..end]
 }
 
-/// The atlas.md passage under `### {heading}`, up to the next heading.
+/// The atlas.md passage under an exact LF or CRLF `### {heading}` line.
 pub fn atlas_section<'a>(atlas: &'a str, heading: &str) -> &'a str {
-    let marker = format!("\n### {heading}\n");
-    let start = atlas.find(&marker).unwrap_or_else(|| panic!("atlas has no heading {heading}"));
-    let rest = &atlas[start + marker.len()..];
+    let markers = [format!("\n### {heading}\n"), format!("\n### {heading}\r\n")];
+    let start = markers.iter()
+        .filter_map(|marker| atlas.find(marker).map(|i| i + marker.len()))
+        .min()
+        .unwrap_or_else(|| panic!("atlas has no heading {heading}"));
+    let rest = &atlas[start..];
     let end = [rest.find("\n### "), rest.find("\n## ")].into_iter().flatten().min().unwrap_or(rest.len());
     &rest[..end]
 }
@@ -391,6 +394,16 @@ pub fn obligation_fields(yaml: &str, id: &str) -> Vec<(String, String)> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn atlas_section_accepts_both_line_endings_and_stops_at_the_next_heading() {
+        for eol in ["\n", "\r\n"] {
+            for next in ["## Next", "### Next"] {
+                let atlas = ["# Atlas", "### Target extra", "decoy", "### Target", "kept", next, "excluded"].join(eol);
+                assert_eq!(atlas_section(&atlas, "Target").trim(), "kept");
+            }
+        }
+    }
 
     #[test]
     fn banned_words_match_whole_words_only() {

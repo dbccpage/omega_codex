@@ -1,0 +1,37 @@
+{
+  "integration_base": "176ac73aaa1d14a0c18083ca6b1b29a96efa88a1",
+  "preserved_sources": [
+    {
+      "previous_path": "atlas/archive/050_lggr_local_green_global_red/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean",
+      "path": "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/preserved_sources/lggr_earlier_omega_root.lean.txt",
+      "source_commit": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+      "sha256": "841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778",
+      "bytes": 24769
+    }
+  ],
+  "generated_manifests": [
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_cancellation_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_metric_definitions_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_count_gap_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_local_dashboard_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_local_quotient_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_normal_forms_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_zero_gate_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_decomposition_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_signed_balance_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_two_rate_dashboard_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_defect_moments_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_ngd_exposure_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_diagnostic_quotient_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_packet_insufficiency_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_one_bit_reconstruction_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_defect_kind_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_bool_key_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_kernel_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_global_failure_source_custody.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_fundamental_calculus_sources.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/f2_dyadic_schedules_sources.json",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_recovery.json"
+  ],
+  "scope": "Original manifests are unchanged; this list identifies separately reviewed current input bindings."
+}

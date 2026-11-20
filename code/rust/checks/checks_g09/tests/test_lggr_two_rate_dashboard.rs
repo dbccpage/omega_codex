@@ -45,7 +45,7 @@ fn e9_exact_source_and_fixture_custody() {
     let root = repo_root();
     let m: serde_json::Value = serde_json::from_slice(
         &std::fs::read(
-            root.join("dag/derivations/09_information/der_9113/evidence/source_custody.json"),
+            root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_two_rate_dashboard_source_custody.json"),
         )
         .unwrap(),
     )
