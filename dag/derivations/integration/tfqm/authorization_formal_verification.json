@@ -1,0 +1,1232 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "toolchains": {
+    "tfqm": "4.35.0",
+    "omega": "4.33.0"
+  },
+  "dependency_revisions": {
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+  },
+  "source_blobs": {
+    "lean4/AuthIncompleteness.contract.score.yaml": "9e9152a8928b22abd748dd14db85879f9f697fbf",
+    "lean4/AuthIncompleteness.lean": "7c7ffac52d51b329b117beebfdbdb95a94703279",
+    "lean4/AuthIncompleteness.lean.doc.yaml": "c9cef63120490ffe2d93e67d18ceada80c4b9aa9",
+    "lean4/AuthIncompleteness/Core.contract.score.yaml": "22bf25d953d368b72a8c05778051b7b46bca8990",
+    "lean4/AuthIncompleteness/Core.lean": "40c615bf138f614228c137a86c9dcaea8185b5f5",
+    "lean4/AuthIncompleteness/Core.lean.doc.yaml": "32a396fa5a65c552abd8328069dbe2844dd4c16f",
+    "lean4/AuthIncompleteness/DirectTM.contract.score.yaml": "f95456a78d85cebd3ecc5334e247bc2ddcbe5b15",
+    "lean4/AuthIncompleteness/DirectTM.lean": "d4c5362a7ca74fa0b4ed8a89067a88e911efd3b2",
+    "lean4/AuthIncompleteness/DirectTM.lean.doc.yaml": "8e0fdf31623cea7e124dd2c0a5a857e7c2e230e7",
+    "lean4/AuthIncompleteness/Externality.contract.score.yaml": "02d45e11ee0b326b17273a57eb1110d84a7dee22",
+    "lean4/AuthIncompleteness/Externality.lean": "ce3496b011e05da8c717b61de15499150805e7c2",
+    "lean4/AuthIncompleteness/Externality.lean.doc.yaml": "c90fca8415b9f3e927cc82ac8770eee3fdf2f074",
+    "lean4/AuthIncompleteness/GlobalLift.contract.score.yaml": "d11fe9fdb50a8049be82201f09a4588bcb7d7eb5",
+    "lean4/AuthIncompleteness/GlobalLift.lean": "834b55d8eff0a71271cc2c15f2277a27572fd995",
+    "lean4/AuthIncompleteness/GlobalLift.lean.doc.yaml": "a7bc9923b973fbb4d4a47b3d74fb79af395e04d1",
+    "lean4/AuthIncompleteness/MathlibBridge.contract.score.yaml": "d683aac96238ea806d6817e4f99116a772296a1d",
+    "lean4/AuthIncompleteness/MathlibBridge.lean": "dbc6f56219a1915e9a662c41c7cbbc162c8a1500",
+    "lean4/AuthIncompleteness/MathlibBridge.lean.doc.yaml": "86473aacf8a215cbe71304bf2743e61be7ca0bc9",
+    "lean4/AuthIncompleteness/PDBridge.contract.score.yaml": "5c85d1fab618a13cb658d090cf66d150e0946893",
+    "lean4/AuthIncompleteness/PDBridge.lean": "83a80b621f9648a0f1ed3f3f07320effff384c6b",
+    "lean4/AuthIncompleteness/PDBridge.lean.doc.yaml": "96fcd1c4f3bee3924aa9635e70bdc469c75ca94f",
+    "lean4/AuthIncompleteness/PDModels.contract.score.yaml": "73c575ba70eb5de1709c8b0762959c047f8ef93d",
+    "lean4/AuthIncompleteness/PDModels.lean": "cadffb3d91b26264bc24729c07aa78b9db04c676",
+    "lean4/AuthIncompleteness/PDModels.lean.doc.yaml": "3f47ca2d15bcd2c0a851d287b72ae1810a26baed",
+    "lean4/AuthIncompleteness/Replay.contract.score.yaml": "ead4cc2a98fdb6682e680f9a267eeff77a05b926",
+    "lean4/AuthIncompleteness/Replay.lean": "c0cf0dce419af9e9110d48f3f0953bad120c3eec",
+    "lean4/AuthIncompleteness/Replay.lean.doc.yaml": "1d994ff6a2fc8d2054ad44a586c85396a5eeda4c",
+    "lean4/AuthIncompleteness/TapeControl.contract.score.yaml": "15a173bc32b19e93d0941b06a7e4da3831e73d85",
+    "lean4/AuthIncompleteness/TapeControl.lean": "7542c675e5c3de6ed3f5a0b41f06fe9108990182",
+    "lean4/AuthIncompleteness/TapeControl.lean.doc.yaml": "18ba18093bdd70ab318f67916517d7017cf037c5",
+    "lean4/AuthIncompleteness/TapeTransition.contract.score.yaml": "97a1799ab2f5b2d5dd28682682a1c039b9e975ab",
+    "lean4/AuthIncompleteness/TapeTransition.lean": "9d5cc252dd4fa696ab0f7c38659c00c018e07807",
+    "lean4/AuthIncompleteness/TapeTransition.lean.doc.yaml": "4e0080bb72e5f7df74400df61befb0e965f08190",
+    "lean4/AuthIncompleteness/Terminal.contract.score.yaml": "48578e4e36ef3bdb602de90387f2c18d1be0748f",
+    "lean4/AuthIncompleteness/Terminal.lean": "800a6c5a4ab508d2f8f39a63331ec182ba0a9e7a",
+    "lean4/AuthIncompleteness/Terminal.lean.doc.yaml": "3c5172075b15625591dfdb68726c0f6ab7af93fa",
+    "lean4/AuthIncompleteness/TokenCode.contract.score.yaml": "99642b42804b47585fca65b37e93aa0de49387b6",
+    "lean4/AuthIncompleteness/TokenCode.lean": "92f4e255e85dd500c267da5d6ddf9e7234ca3099",
+    "lean4/AuthIncompleteness/TokenCode.lean.doc.yaml": "d7e628b00db28cd7acdc434ff8e47e7885ca8347",
+    "lean4/Core.contract.score.yaml": "53fd269068e265d48f813134aad5ff5d2ea35596",
+    "lean4/Core.lean": "d30611b2638812b9ccc35d9c4343ffeb6d63b3ac"
+  },
+  "doc_companion_sha256_checks": {
+    "lean4/AuthIncompleteness.lean": "upstream mismatch",
+    "lean4/AuthIncompleteness/Core.lean": "matches",
+    "lean4/AuthIncompleteness/DirectTM.lean": "matches",
+    "lean4/AuthIncompleteness/Externality.lean": "matches",
+    "lean4/AuthIncompleteness/GlobalLift.lean": "matches",
+    "lean4/AuthIncompleteness/MathlibBridge.lean": "matches",
+    "lean4/AuthIncompleteness/PDBridge.lean": "matches",
+    "lean4/AuthIncompleteness/PDModels.lean": "matches",
+    "lean4/AuthIncompleteness/Replay.lean": "matches",
+    "lean4/AuthIncompleteness/TapeControl.lean": "matches",
+    "lean4/AuthIncompleteness/TapeTransition.lean": "matches",
+    "lean4/AuthIncompleteness/Terminal.lean": "matches",
+    "lean4/AuthIncompleteness/TokenCode.lean": "matches"
+  },
+  "source_theorems": [
+    {
+      "module": "AuthIncompleteness.Core",
+      "name": "AuthorizationIncompleteness.total_authorization_requires_adequacy",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.total_authorization_requires_adequacy",
+      "signature": "AuthorizationIncompleteness.total_authorization_requires_adequacy {Proposal Report : Type} (report : Proposal → Report) (valid : Proposal → Bool) (authorize : Report → Bool) (h : AuthorizationIncompleteness.FactorsThrough report valid authorize) : AuthorizationIncompleteness.Adequate report valid",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Core",
+      "name": "AuthorizationIncompleteness.split_fiber_blocks_total_authorization",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization",
+      "signature": "AuthorizationIncompleteness.split_fiber_blocks_total_authorization {Proposal Report : Type} (report : Proposal → Report) (valid : Proposal → Bool) (split : ∃ left right, report left = report right ∧ valid left ≠ valid right) : ¬∃ authorize, AuthorizationIncompleteness.FactorsThrough report valid authorize",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Core",
+      "name": "AuthorizationIncompleteness.self_receipt_splits_validity",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.self_receipt_splits_validity",
+      "signature": "AuthorizationIncompleteness.self_receipt_splits_validity : ∃ left right, AuthorizationIncompleteness.selfReceipt left = AuthorizationIncompleteness.selfReceipt right ∧ AuthorizationIncompleteness.toyValid left ≠ AuthorizationIncompleteness.toyValid right",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Core",
+      "name": "AuthorizationIncompleteness.self_receipt_blocks_authorization",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.self_receipt_blocks_authorization",
+      "signature": "AuthorizationIncompleteness.self_receipt_blocks_authorization : ¬∃ authorize, AuthorizationIncompleteness.FactorsThrough AuthorizationIncompleteness.selfReceipt AuthorizationIncompleteness.toyValid authorize",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Core",
+      "name": "AuthorizationIncompleteness.complete_receipt_decides_toy_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.complete_receipt_decides_toy_contract",
+      "signature": "AuthorizationIncompleteness.complete_receipt_decides_toy_contract : AuthorizationIncompleteness.FactorsThrough AuthorizationIncompleteness.completeReceipt AuthorizationIncompleteness.toyValid id",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.blank_symbol_is_not_option_absence",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.blank_symbol_is_not_option_absence",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.blank_symbol_is_not_option_absence : some AuthorizationIncompleteness.DirectTuringMachineModels.TapeSymbol.blank ≠ none",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.step_halted_iff_declared_halt",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt (machine : AuthorizationIncompleteness.DirectTuringMachineModels.Machine) (configuration : AuthorizationIncompleteness.DirectTuringMachineModels.Configuration) : AuthorizationIncompleteness.DirectTuringMachineModels.step machine configuration = AuthorizationIncompleteness.DirectTuringMachineModels.StepResult.halted ↔ AuthorizationIncompleteness.DirectTuringMachineModels.DeclaredHalt machine configuration",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.execute_halted_of_declared_halt",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt (machine : AuthorizationIncompleteness.DirectTuringMachineModels.Machine) (fuel : ℕ) (configuration : AuthorizationIncompleteness.DirectTuringMachineModels.Configuration) (halted : AuthorizationIncompleteness.DirectTuringMachineModels.DeclaredHalt machine configuration) : AuthorizationIncompleteness.DirectTuringMachineModels.execute machine fuel configuration = AuthorizationIncompleteness.DirectTuringMachineModels.StepResult.halted",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_transition_writes_mark",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_writes_mark : (AuthorizationIncompleteness.DirectTuringMachineModels.applyRule AuthorizationIncompleteness.DirectTuringMachineModels.writeAndHaltRule AuthorizationIncompleteness.DirectTuringMachineModels.initialConfiguration).tape 0 = AuthorizationIncompleteness.DirectTuringMachineModels.TapeSymbol.marked",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_transition_reaches_declared_halt",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_transition_reaches_declared_halt : AuthorizationIncompleteness.DirectTuringMachineModels.DeclaredHalt AuthorizationIncompleteness.DirectTuringMachineModels.writeAndHaltMachine (AuthorizationIncompleteness.DirectTuringMachineModels.applyRule AuthorizationIncompleteness.DirectTuringMachineModels.writeAndHaltRule AuthorizationIncompleteness.DirectTuringMachineModels.initialConfiguration)",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.empty_rule_fixture_is_stuck",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck : AuthorizationIncompleteness.DirectTuringMachineModels.step AuthorizationIncompleteness.DirectTuringMachineModels.stuckMachine AuthorizationIncompleteness.DirectTuringMachineModels.initialConfiguration = AuthorizationIncompleteness.DirectTuringMachineModels.StepResult.stuck",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.looping_fixture_exhausts_bounded_fuel",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel : AuthorizationIncompleteness.DirectTuringMachineModels.execute AuthorizationIncompleteness.DirectTuringMachineModels.loopingMachine 1 AuthorizationIncompleteness.DirectTuringMachineModels.initialConfiguration = AuthorizationIncompleteness.DirectTuringMachineModels.StepResult.fuelExhausted (AuthorizationIncompleteness.DirectTuringMachineModels.applyRule AuthorizationIncompleteness.DirectTuringMachineModels.loopingRule AuthorizationIncompleteness.DirectTuringMachineModels.initialConfiguration)",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_executes_to_syntactic_halt",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt : AuthorizationIncompleteness.DirectTuringMachineModels.execute AuthorizationIncompleteness.DirectTuringMachineModels.writeAndHaltMachine 1 AuthorizationIncompleteness.DirectTuringMachineModels.initialConfiguration = AuthorizationIncompleteness.DirectTuringMachineModels.StepResult.halted",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.DirectTM",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.syntactic_halt_does_not_select_direct_machine_policy",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineModels.syntactic_halt_does_not_select_direct_machine_policy : AuthorizationIncompleteness.DirectTuringMachineModels.acceptHalted.decide AuthorizationIncompleteness.DirectTuringMachineModels.StepResult.halted = true ∧ AuthorizationIncompleteness.DirectTuringMachineModels.leaveAllOpen.decide AuthorizationIncompleteness.DirectTuringMachineModels.StepResult.halted = false",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Externality",
+      "name": "AuthorizationIncompleteness.LogicalExternalityModels.can_authorize_requires_adequacy",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Externality.can_authorize_requires_adequacy",
+      "signature": "AuthorizationIncompleteness.LogicalExternalityModels.can_authorize_requires_adequacy {Proposal Report Site : Type} (presentation : AuthorizationIncompleteness.LogicalExternalityModels.Presentation Proposal Report Site) (h : AuthorizationIncompleteness.LogicalExternalityModels.CanAuthorize presentation) : AuthorizationIncompleteness.Adequate presentation.report presentation.valid",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Externality",
+      "name": "AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_same_site",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete_same_site",
+      "signature": "AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_same_site : AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete.sourceSite = AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete.evaluatorSite",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Externality",
+      "name": "AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete_can_authorize",
+      "signature": "AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete_can_authorize : AuthorizationIncompleteness.LogicalExternalityModels.CanAuthorize AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Externality",
+      "name": "AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_distinct_sites",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_distinct_sites",
+      "signature": "AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_distinct_sites : AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.sourceSite ≠ AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.evaluatorSite",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Externality",
+      "name": "AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_split_fiber",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_split_fiber",
+      "signature": "AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_split_fiber : ∃ left right, AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.report left = AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.report right ∧ AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.valid left ≠ AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.valid right",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Externality",
+      "name": "AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_cannot_authorize",
+      "signature": "AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed_cannot_authorize : ¬AuthorizationIncompleteness.LogicalExternalityModels.CanAuthorize AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Externality",
+      "name": "AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Externality.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
+      "signature": "AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization : (AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete.sourceSite = AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete.evaluatorSite ∧ AuthorizationIncompleteness.LogicalExternalityModels.CanAuthorize AuthorizationIncompleteness.LogicalExternalityModels.coLocatedComplete) ∧ AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.sourceSite ≠ AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed.evaluatorSite ∧ ¬AuthorizationIncompleteness.LogicalExternalityModels.CanAuthorize AuthorizationIncompleteness.LogicalExternalityModels.separatedCollapsed",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.GlobalLift",
+      "name": "AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider",
+      "omega_declaration": "OmegaCodex.Computation.DiagonalHalting.total_decider_pullback",
+      "signature": "AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider {HardInput Proposal : Type} {hard : HardInput → Prop} {valid : Proposal → Prop} {allowedHard : (HardInput → Bool) → Prop} {allowedProposal : (Proposal → Bool) → Prop} (reduction : AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction hard valid) (closure : AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction allowedHard allowedProposal reduction) (hasAuthorizer : ∃ authorize, allowedProposal authorize ∧ AuthorizationIncompleteness.GlobalComputabilityLift.Decides valid authorize) : ∃ decide, allowedHard decide ∧ AuthorizationIncompleteness.GlobalComputabilityLift.Decides hard decide",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.GlobalLift",
+      "name": "AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer",
+      "omega_declaration": "OmegaCodex.Computation.DiagonalHalting.no_decider_transport",
+      "signature": "AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer {HardInput Proposal : Type} {hard : HardInput → Prop} {valid : Proposal → Prop} {allowedHard : (HardInput → Bool) → Prop} {allowedProposal : (Proposal → Bool) → Prop} (reduction : AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction hard valid) (closure : AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction allowedHard allowedProposal reduction) (noSourceDecider : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider allowedHard hard) : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider allowedProposal valid",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.MathlibBridge",
+      "name": "AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider",
+      "signature": "AuthorizationIncompleteness.MathlibBridge.halting_has_no_computable_decider (n : ℕ) : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider (fun d => Computable d) fun c => (c.eval n).Dom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.MathlibBridge",
+      "name": "AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction",
+      "signature": "AuthorizationIncompleteness.MathlibBridge.computable_closed_under_computable_reduction {H P : Type} [Primcodable H] [Primcodable P] {hard : H → Prop} {valid : P → Prop} (reduction : AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction hard valid) (hmap : Computable reduction.map) : AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction (fun d => Computable d) (fun a => Computable a) reduction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.MathlibBridge",
+      "name": "AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction",
+      "signature": "AuthorizationIncompleteness.MathlibBridge.no_computable_authorizer_of_computable_reduction {H P : Type} [Primcodable H] [Primcodable P] {hard : H → Prop} {valid : P → Prop} (reduction : AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction hard valid) (hmap : Computable reduction.map) (noSourceDecider : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider (fun d => Computable d) hard) : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider (fun a => Computable a) valid",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.MathlibBridge",
+      "name": "AuthorizationIncompleteness.MathlibBridge.halting_transport_instance",
+      "signature": "AuthorizationIncompleteness.MathlibBridge.halting_transport_instance (n : ℕ) : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider (fun d => Computable d) fun c => (c.eval n).Dom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.PDBridge",
+      "name": "ProjectionFiber.J011.pdProj_eq_iff_zeroRel",
+      "omega_declaration": "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel",
+      "signature": "ProjectionFiber.J011.pdProj_eq_iff_zeroRel {α β : Type} (P : ProjectionFiber.Core.PrimitiveDifference α β) (left right : α) : ProjectionFiber.J011.pdProj P left = ProjectionFiber.J011.pdProj P right ↔ ProjectionFiber.Core.ZeroRel P left right",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.PDBridge",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_total_decision_requires_zeroRel_constancy",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy {α β : Type} (P : ProjectionFiber.Core.PrimitiveDifference α β) (valid : α → Bool) (authorize : ProjectionFiber.Core.ResidualQuotient (ProjectionFiber.J011.pdSetoid P) → Bool) (hAuthorize : AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.FactorsThrough (ProjectionFiber.J011.pdProj P) valid authorize) (left right : α) : ProjectionFiber.Core.ZeroRel P left right → valid left = valid right",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.PDBridge",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_split_blocks_report_only_authorization",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_split_blocks_report_only_authorization {α β : Type} (P : ProjectionFiber.Core.PrimitiveDifference α β) (valid : α → Bool) (split : ∃ left right, ProjectionFiber.Core.ZeroRel P left right ∧ valid left ≠ valid right) : ¬∃ authorize, AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.FactorsThrough (ProjectionFiber.J011.pdProj P) valid authorize",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.PDBridge",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_decision_if_zeroRel_constant",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_decision_if_zeroRel_constant {α β : Type} (P : ProjectionFiber.Core.PrimitiveDifference α β) (valid : α → Bool) (hconst : ∀ (left right : α), ProjectionFiber.Core.ZeroRel P left right → valid left = valid right) : AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.FactorsThrough (ProjectionFiber.J011.pdProj P) valid (AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pdQuotientDecision P valid hconst)",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.PDBridge",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_zeroRel_splits_validity",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapse_pd_zeroRel_splits_validity",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_zeroRel_splits_validity : ∃ left right, ProjectionFiber.Core.ZeroRel ProjectionFiber.J011.collapsePD left right ∧ AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapseValidity left ≠ AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapseValidity right",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.PDBridge",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapse_pd_blocks_report_only_authorization",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapse_pd_blocks_report_only_authorization : ¬∃ authorize, AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.FactorsThrough (ProjectionFiber.J011.pdProj ProjectionFiber.J011.collapsePD) AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.collapseValidity authorize",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.PDModels",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive_has_two_marks",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive_has_two_marks",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive_has_two_marks : (true != false) = true",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.PDModels",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive_marks_the_pair",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive_marks_the_pair",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive_marks_the_pair : AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive.mark true false = true",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.PDModels",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.same_primitive_extensions_split_validity",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_validity : AuthorizationIncompleteness.PrimitiveDifferenceModels.identityExtension.valid true = true ∧ AuthorizationIncompleteness.PrimitiveDifferenceModels.rejectingExtension.valid true = false",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.PDModels",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.same_primitive_extensions_split_policy",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceModels.same_primitive_extensions_split_policy : AuthorizationIncompleteness.PrimitiveDifferenceModels.identityExtension.terminal true = true ∧ AuthorizationIncompleteness.PrimitiveDifferenceModels.rejectingExtension.terminal true = false",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.PDModels",
+      "name": "AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.primitive_interface_has_distinct_authorization_extensions",
+      "signature": "AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions : (true != false) = true ∧ AuthorizationIncompleteness.PrimitiveDifferenceModels.boolPrimitive.mark true false = true ∧ AuthorizationIncompleteness.PrimitiveDifferenceModels.identityExtension.valid true = true ∧ AuthorizationIncompleteness.PrimitiveDifferenceModels.rejectingExtension.valid true = false ∧ AuthorizationIncompleteness.PrimitiveDifferenceModels.identityExtension.terminal true = true ∧ AuthorizationIncompleteness.PrimitiveDifferenceModels.rejectingExtension.terminal true = false",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.trusted_checker_matches_true_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.trusted_checker_matches_true_contract",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.trusted_checker_matches_true_contract (payload : Bool) : AuthorizationIncompleteness.ReplayPacketBindingModels.checkerResult AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot.checkerTag payload = AuthorizationIncompleteness.ReplayPacketBindingModels.contractValid AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot.contractTag payload",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.self_pass_cannot_authorize_invalid_content",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.self_pass_cannot_authorize_invalid_content : AuthorizationIncompleteness.ReplayPacketBindingModels.verify AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot AuthorizationIncompleteness.ReplayPacketBindingModels.invalidSelfPassingSubmission = AuthorizationIncompleteness.ReplayPacketBindingModels.Verification.contractRejected",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.checker_substitution_is_binding_rejected",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.checker_substitution_is_binding_rejected : AuthorizationIncompleteness.ReplayPacketBindingModels.verify AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot AuthorizationIncompleteness.ReplayPacketBindingModels.checkerTamperedSubmission = AuthorizationIncompleteness.ReplayPacketBindingModels.Verification.bindingRejected",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.contract_version_substitution_is_binding_rejected",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.contract_version_substitution_is_binding_rejected : AuthorizationIncompleteness.ReplayPacketBindingModels.verify AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot AuthorizationIncompleteness.ReplayPacketBindingModels.contractVersionTamperedSubmission = AuthorizationIncompleteness.ReplayPacketBindingModels.Verification.bindingRejected",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.schema_version_substitution_is_binding_rejected",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.schema_version_substitution_is_binding_rejected : AuthorizationIncompleteness.ReplayPacketBindingModels.verify AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot AuthorizationIncompleteness.ReplayPacketBindingModels.schemaVersionTamperedSubmission = AuthorizationIncompleteness.ReplayPacketBindingModels.Verification.bindingRejected",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.issued_receipt_replays_exact_submission",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.issued_receipt_replays_exact_submission : AuthorizationIncompleteness.ReplayPacketBindingModels.replay (AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot AuthorizationIncompleteness.ReplayPacketBindingModels.validSubmission) AuthorizationIncompleteness.ReplayPacketBindingModels.validSubmission = AuthorizationIncompleteness.ReplayPacketBindingModels.ReplayStatus.replayed AuthorizationIncompleteness.ReplayPacketBindingModels.Verification.verified",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.replay_rejects_payload_substitution",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.replay_rejects_payload_substitution : AuthorizationIncompleteness.ReplayPacketBindingModels.replay (AuthorizationIncompleteness.ReplayPacketBindingModels.issueReceipt AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot AuthorizationIncompleteness.ReplayPacketBindingModels.validSubmission) AuthorizationIncompleteness.ReplayPacketBindingModels.invalidSelfPassingSubmission = AuthorizationIncompleteness.ReplayPacketBindingModels.ReplayStatus.bindingRejected",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.replayed_status_requires_bound_submission",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission (receipt : AuthorizationIncompleteness.ReplayPacketBindingModels.ReplayReceipt) (observed : AuthorizationIncompleteness.ReplayPacketBindingModels.Submission) (outcome : AuthorizationIncompleteness.ReplayPacketBindingModels.Verification) : AuthorizationIncompleteness.ReplayPacketBindingModels.replay receipt observed = AuthorizationIncompleteness.ReplayPacketBindingModels.ReplayStatus.replayed outcome → observed = receipt.boundSubmission",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Replay",
+      "name": "AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.Replay.terminal_policy_is_not_selected_by_verification",
+      "signature": "AuthorizationIncompleteness.ReplayPacketBindingModels.terminal_policy_is_not_selected_by_verification : AuthorizationIncompleteness.ReplayPacketBindingModels.terminalize AuthorizationIncompleteness.ReplayPacketBindingModels.authorizeTrueRoot.policy AuthorizationIncompleteness.ReplayPacketBindingModels.Verification.verified = AuthorizationIncompleteness.ReplayPacketBindingModels.Terminal.authorized ∧ AuthorizationIncompleteness.ReplayPacketBindingModels.terminalize AuthorizationIncompleteness.ReplayPacketBindingModels.openTrueRoot.policy AuthorizationIncompleteness.ReplayPacketBindingModels.Verification.verified = AuthorizationIncompleteness.ReplayPacketBindingModels.Terminal.open",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.blank_is_a_declared_tape_cell",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.blank_is_a_declared_tape_cell",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.blank_is_a_declared_tape_cell : AuthorizationIncompleteness.TapeControlModels.haltingBlankPresentation.scanned = AuthorizationIncompleteness.TapeControlModels.TapeCell.blank",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.halting_presentations_share_control_report",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.halting_presentations_share_control_report",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.halting_presentations_share_control_report : AuthorizationIncompleteness.TapeControlModels.controlReport AuthorizationIncompleteness.TapeControlModels.haltingBlankPresentation = AuthorizationIncompleteness.TapeControlModels.controlReport AuthorizationIncompleteness.TapeControlModels.haltingMarkedPresentation",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.read_is_syntactic_selection",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.read_is_syntactic_selection",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.read_is_syntactic_selection : AuthorizationIncompleteness.TapeControlModels.readCell AuthorizationIncompleteness.TapeControlModels.haltingBlankPresentation = AuthorizationIncompleteness.TapeControlModels.TapeCell.blank",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.unread_report_forgets_scanned_cell",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.unread_report_forgets_scanned_cell",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.unread_report_forgets_scanned_cell : AuthorizationIncompleteness.TapeControlModels.readReport AuthorizationIncompleteness.TapeControlModels.ReadControl.unread AuthorizationIncompleteness.TapeControlModels.haltingBlankPresentation = AuthorizationIncompleteness.TapeControlModels.readReport AuthorizationIncompleteness.TapeControlModels.ReadControl.unread AuthorizationIncompleteness.TapeControlModels.haltingMarkedPresentation",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.same_read_token_allows_distinct_semantic_adapters",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters : AuthorizationIncompleteness.TapeControlModels.blankAcceptingAdapter.decide (AuthorizationIncompleteness.TapeControlModels.readCell AuthorizationIncompleteness.TapeControlModels.haltingBlankPresentation) = true ∧ AuthorizationIncompleteness.TapeControlModels.blankRejectingAdapter.decide (AuthorizationIncompleteness.TapeControlModels.readCell AuthorizationIncompleteness.TapeControlModels.haltingBlankPresentation) = false",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.shared_halt_control_splits_content_contract",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.shared_halt_control_splits_content_contract : AuthorizationIncompleteness.TapeControlModels.contentContract AuthorizationIncompleteness.TapeControlModels.haltingBlankPresentation = true ∧ AuthorizationIncompleteness.TapeControlModels.contentContract AuthorizationIncompleteness.TapeControlModels.haltingMarkedPresentation = false",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.syntactic_halt_does_not_select_terminal_policy",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy : AuthorizationIncompleteness.TapeControlModels.acceptHalt.decide AuthorizationIncompleteness.TapeControlModels.ControlOutcome.halt = true ∧ AuthorizationIncompleteness.TapeControlModels.rejectAll.decide AuthorizationIncompleteness.TapeControlModels.ControlOutcome.halt = false",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.same_halt_control_blocks_control_only_decider",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider : ¬∃ decide, ∀ (presentation : AuthorizationIncompleteness.TapeControlModels.TapeControlPresentation), decide (AuthorizationIncompleteness.TapeControlModels.controlReport presentation) = AuthorizationIncompleteness.TapeControlModels.contentContract presentation",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeControl",
+      "name": "AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.unread_report_blocks_content_decider",
+      "signature": "AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider : ¬∃ decide, ∀ (presentation : AuthorizationIncompleteness.TapeControlModels.TapeControlPresentation), decide (AuthorizationIncompleteness.TapeControlModels.readReport AuthorizationIncompleteness.TapeControlModels.ReadControl.unread presentation) = AuthorizationIncompleteness.TapeControlModels.contentContract presentation",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_exposes_advance_stay_and_halt",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_exposes_advance_stay_and_halt",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_exposes_advance_stay_and_halt : AuthorizationIncompleteness.TapeTransitionInvariantModels.transitionControl AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.runningMarked = AuthorizationIncompleteness.TapeControlModels.ControlOutcome.advance ∧ AuthorizationIncompleteness.TapeTransitionInvariantModels.transitionControl AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.haltedBlank = AuthorizationIncompleteness.TapeControlModels.ControlOutcome.stay ∧ AuthorizationIncompleteness.TapeTransitionInvariantModels.transitionControl AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.runningBlank = AuthorizationIncompleteness.TapeControlModels.ControlOutcome.halt",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_output_satisfies_clean_terminal_contract",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_output_satisfies_clean_terminal_contract (configuration : AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration) : AuthorizationIncompleteness.TapeTransitionInvariantModels.cleanTerminalContract.accepts (AuthorizationIncompleteness.TapeTransitionInvariantModels.nextConfiguration configuration) = true",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_preserves_clean_terminal_contract",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract : AuthorizationIncompleteness.TapeTransitionInvariantModels.Preserves AuthorizationIncompleteness.TapeTransitionInvariantModels.cleanTerminalContract",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.marked_contract_countertrace",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace : AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract.accepts AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.runningMarked = true ∧ AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract.accepts (AuthorizationIncompleteness.TapeTransitionInvariantModels.nextConfiguration AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.runningMarked) = false",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_does_not_preserve_marked_cell_contract",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract : ¬AuthorizationIncompleteness.TapeTransitionInvariantModels.Preserves AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_splits_marked_cell_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.shared_stay_control_splits_marked_cell_contract",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_splits_marked_cell_contract : AuthorizationIncompleteness.TapeTransitionInvariantModels.transitionControl AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.haltedBlank = AuthorizationIncompleteness.TapeTransitionInvariantModels.transitionControl AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.haltedMarked ∧ AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract.accepts AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.haltedBlank = false ∧ AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract.accepts AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration.haltedMarked = true",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.shared_stay_control_blocks_control_only_contract_decider",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider : ¬∃ decide, ∀ (configuration : AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration), decide (AuthorizationIncompleteness.TapeTransitionInvariantModels.transitionControl configuration) = AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract.accepts configuration",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.full_configuration_report_adequate_for_marked_cell_contract",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract : AuthorizationIncompleteness.TapeTransitionInvariantModels.AdequateFor AuthorizationIncompleteness.TapeTransitionInvariantModels.fullConfigurationReport AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.full_configuration_report_admits_marked_cell_decider",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_admits_marked_cell_decider : ∃ decide, ∀ (configuration : AuthorizationIncompleteness.TapeTransitionInvariantModels.Configuration), decide configuration = AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract.accepts configuration",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TapeTransition",
+      "name": "AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.control_report_not_adequate_for_marked_cell_contract",
+      "signature": "AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract : ¬AuthorizationIncompleteness.TapeTransitionInvariantModels.AdequateFor AuthorizationIncompleteness.TapeTransitionInvariantModels.transitionControl AuthorizationIncompleteness.TapeTransitionInvariantModels.markedCellContract",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_true_iff",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_true_iff {Proposal : Type} (terminalize : Proposal → AuthorizationIncompleteness.TerminalAuthorizationBoundary.AuthorizationTerminal) (proposal : Proposal) : AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptanceBit terminalize proposal = true ↔ terminalize proposal = AuthorizationIncompleteness.TerminalAuthorizationBoundary.AuthorizationTerminal.authorized",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_decides_of_sound_complete",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete {Proposal : Type} {valid : Proposal → Prop} (terminalize : Proposal → AuthorizationIncompleteness.TerminalAuthorizationBoundary.AuthorizationTerminal) (sound : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceSound valid terminalize) (complete : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceComplete valid terminalize) : AuthorizationIncompleteness.GlobalComputabilityLift.Decides valid (AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptanceBit terminalize)",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.no_total_decider_blocks_sound_complete_authorization",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization {Proposal : Type} {valid : Proposal → Prop} {allowed : (Proposal → Bool) → Prop} (terminalize : Proposal → AuthorizationIncompleteness.TerminalAuthorizationBoundary.AuthorizationTerminal) (noTotalDecider : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider allowed valid) (allowedAcceptanceBit : allowed (AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptanceBit terminalize)) (sound : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceSound valid terminalize) (complete : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceComplete valid terminalize) : False",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.closed_two_sided_terminalization_is_acceptance_complete",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete {Proposal : Type} {valid : Proposal → Prop} (terminalize : Proposal → AuthorizationIncompleteness.TerminalAuthorizationBoundary.AuthorizationTerminal) (rejectionSound : AuthorizationIncompleteness.TerminalAuthorizationBoundary.RejectionSound valid terminalize) (closed : AuthorizationIncompleteness.TerminalAuthorizationBoundary.TerminalClosed terminalize) : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceComplete valid terminalize",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.no_total_decider_blocks_closed_two_sided_terminalization",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization {Proposal : Type} {valid : Proposal → Prop} {allowed : (Proposal → Bool) → Prop} (terminalize : Proposal → AuthorizationIncompleteness.TerminalAuthorizationBoundary.AuthorizationTerminal) (noTotalDecider : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider allowed valid) (allowedAcceptanceBit : allowed (AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptanceBit terminalize)) (acceptanceSound : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceSound valid terminalize) (rejectionSound : AuthorizationIncompleteness.TerminalAuthorizationBoundary.RejectionSound valid terminalize) (closed : AuthorizationIncompleteness.TerminalAuthorizationBoundary.TerminalClosed terminalize) : False",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_acceptance_sound",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_acceptance_sound",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_acceptance_sound : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceSound AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_acceptance_complete",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_acceptance_complete",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_acceptance_complete : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceComplete AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_rejection_sound",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_rejection_sound",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_rejection_sound : AuthorizationIncompleteness.TerminalAuthorizationBoundary.RejectionSound AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_closed",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_closed",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.bool_terminalization_closed : AuthorizationIncompleteness.TerminalAuthorizationBoundary.TerminalClosed AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.Terminal",
+      "name": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.finite_closed_terminalizer_remains_possible",
+      "signature": "AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible : AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceSound AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize ∧ AuthorizationIncompleteness.TerminalAuthorizationBoundary.AcceptanceComplete AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize ∧ AuthorizationIncompleteness.TerminalAuthorizationBoundary.RejectionSound AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolValidity AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize ∧ AuthorizationIncompleteness.TerminalAuthorizationBoundary.TerminalClosed AuthorizationIncompleteness.TerminalAuthorizationBoundary.boolTerminalize",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeTapeSymbol_encodeTapeSymbol",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol_encodeTapeSymbol (symbol : AuthorizationIncompleteness.DirectTuringMachineModels.TapeSymbol) : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeTapeSymbol (AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeTapeSymbol symbol) = some symbol",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMove_encodeMove",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove_encodeMove (move : AuthorizationIncompleteness.DirectTuringMachineModels.Move) : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMove (AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMove move) = some move",
+      "axioms": []
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeRules_encodeRules",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules (rules : List AuthorizationIncompleteness.DirectTuringMachineModels.Rule) : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules (AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeRules rules) = some rules",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine_encodeMachine",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine (machine : AuthorizationIncompleteness.DirectTuringMachineModels.Machine) : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine (AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.encodeMachine machine) = some machine",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.empty_machine_code_is_rejected",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine [] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.truncated_rule_code_is_rejected",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine [0, 0, 0, 1] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.invalid_symbol_tag_is_rejected",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine [0, 0, 2, 1, 0, 0] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "AuthIncompleteness.TokenCode",
+      "name": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected",
+      "omega_declaration": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.invalid_move_tag_is_rejected",
+      "signature": "AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected : AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine [0, 0, 0, 1, 0, 3] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "Core",
+      "name": "ProjectionFiber.Core.classOf_eq_iff",
+      "signature": "ProjectionFiber.Core.classOf_eq_iff {X : Type} (S : Setoid X) (x y : X) : ProjectionFiber.Core.classOf S x = ProjectionFiber.Core.classOf S y ↔ S x y",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "omega_declarations": {
+    "OmegaCodex.Computation.AuthorizationBoundary.total_authorization_requires_adequacy": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.total_authorization_requires_adequacy {Proposal Report : Type} (report : Proposal → Report) (valid : Proposal → Bool) (authorize : Report → Bool) (h : OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough report valid authorize) : OmegaCodex.Computation.AuthorizationBoundary.Adequate report valid",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.split_fiber_blocks_total_authorization {Proposal Report : Type} (report : Proposal → Report) (valid : Proposal → Bool) (split : ∃ left right, report left = report right ∧ valid left ≠ valid right) : ¬∃ authorize, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough report valid authorize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.self_receipt_splits_validity": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.self_receipt_splits_validity : ∃ left right, OmegaCodex.Computation.AuthorizationBoundary.selfReceipt left = OmegaCodex.Computation.AuthorizationBoundary.selfReceipt right ∧ OmegaCodex.Computation.AuthorizationBoundary.toyValid left ≠ OmegaCodex.Computation.AuthorizationBoundary.toyValid right",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.self_receipt_blocks_authorization": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.self_receipt_blocks_authorization : ¬∃ authorize, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough OmegaCodex.Computation.AuthorizationBoundary.selfReceipt OmegaCodex.Computation.AuthorizationBoundary.toyValid authorize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.complete_receipt_decides_toy_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.complete_receipt_decides_toy_contract : OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough OmegaCodex.Computation.AuthorizationBoundary.completeReceipt OmegaCodex.Computation.AuthorizationBoundary.toyValid fun bit => bit",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.blank_symbol_is_not_option_absence": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.blank_symbol_is_not_option_absence : some OmegaCodex.Computation.AuthorizationMachines.DirectTM.TapeSymbol.blank ≠ none",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.step_halted_iff_declared_halt": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.step_halted_iff_declared_halt (machine : OmegaCodex.Computation.AuthorizationMachines.DirectTM.Machine) (configuration : OmegaCodex.Computation.AuthorizationMachines.DirectTM.Configuration) : OmegaCodex.Computation.AuthorizationMachines.DirectTM.step machine configuration = OmegaCodex.Computation.AuthorizationMachines.DirectTM.StepResult.halted ↔ OmegaCodex.Computation.AuthorizationMachines.DirectTM.DeclaredHalt machine configuration",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.execute_halted_of_declared_halt": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.execute_halted_of_declared_halt (machine : OmegaCodex.Computation.AuthorizationMachines.DirectTM.Machine) (fuel : Nat) (configuration : OmegaCodex.Computation.AuthorizationMachines.DirectTM.Configuration) (halted : OmegaCodex.Computation.AuthorizationMachines.DirectTM.DeclaredHalt machine configuration) : OmegaCodex.Computation.AuthorizationMachines.DirectTM.execute machine fuel configuration = OmegaCodex.Computation.AuthorizationMachines.DirectTM.StepResult.halted",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_transition_writes_mark": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_transition_writes_mark : (OmegaCodex.Computation.AuthorizationMachines.DirectTM.applyRule OmegaCodex.Computation.AuthorizationMachines.DirectTM.writeAndHaltRule OmegaCodex.Computation.AuthorizationMachines.DirectTM.initialConfiguration).tape 0 = OmegaCodex.Computation.AuthorizationMachines.DirectTM.TapeSymbol.marked",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_transition_reaches_declared_halt": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_transition_reaches_declared_halt : OmegaCodex.Computation.AuthorizationMachines.DirectTM.DeclaredHalt OmegaCodex.Computation.AuthorizationMachines.DirectTM.writeAndHaltMachine (OmegaCodex.Computation.AuthorizationMachines.DirectTM.applyRule OmegaCodex.Computation.AuthorizationMachines.DirectTM.writeAndHaltRule OmegaCodex.Computation.AuthorizationMachines.DirectTM.initialConfiguration)",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.empty_rule_fixture_is_stuck": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.empty_rule_fixture_is_stuck : OmegaCodex.Computation.AuthorizationMachines.DirectTM.step OmegaCodex.Computation.AuthorizationMachines.DirectTM.stuckMachine OmegaCodex.Computation.AuthorizationMachines.DirectTM.initialConfiguration = OmegaCodex.Computation.AuthorizationMachines.DirectTM.StepResult.stuck",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.looping_fixture_exhausts_bounded_fuel": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.looping_fixture_exhausts_bounded_fuel : OmegaCodex.Computation.AuthorizationMachines.DirectTM.execute OmegaCodex.Computation.AuthorizationMachines.DirectTM.loopingMachine 1 OmegaCodex.Computation.AuthorizationMachines.DirectTM.initialConfiguration = OmegaCodex.Computation.AuthorizationMachines.DirectTM.StepResult.fuelExhausted (OmegaCodex.Computation.AuthorizationMachines.DirectTM.applyRule OmegaCodex.Computation.AuthorizationMachines.DirectTM.loopingRule OmegaCodex.Computation.AuthorizationMachines.DirectTM.initialConfiguration)",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_executes_to_syntactic_halt": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.write_and_halt_executes_to_syntactic_halt : OmegaCodex.Computation.AuthorizationMachines.DirectTM.execute OmegaCodex.Computation.AuthorizationMachines.DirectTM.writeAndHaltMachine 1 OmegaCodex.Computation.AuthorizationMachines.DirectTM.initialConfiguration = OmegaCodex.Computation.AuthorizationMachines.DirectTM.StepResult.halted",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.DirectTM.syntactic_halt_does_not_select_direct_machine_policy": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.DirectTM.syntactic_halt_does_not_select_direct_machine_policy : OmegaCodex.Computation.AuthorizationMachines.DirectTM.acceptHalted.decide OmegaCodex.Computation.AuthorizationMachines.DirectTM.StepResult.halted = true ∧ OmegaCodex.Computation.AuthorizationMachines.DirectTM.leaveAllOpen.decide OmegaCodex.Computation.AuthorizationMachines.DirectTM.StepResult.halted = false",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Externality.can_authorize_requires_adequacy": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Externality.can_authorize_requires_adequacy {Proposal Report Site : Type} (presentation : OmegaCodex.Computation.AuthorizationBoundary.Externality.Presentation Proposal Report Site) (h : OmegaCodex.Computation.AuthorizationBoundary.Externality.CanAuthorize presentation) : OmegaCodex.Computation.AuthorizationBoundary.Adequate presentation.report presentation.valid",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete_same_site": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete_same_site : OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete.sourceSite = OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete.evaluatorSite",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete_can_authorize": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete_can_authorize : OmegaCodex.Computation.AuthorizationBoundary.Externality.CanAuthorize OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_distinct_sites": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_distinct_sites : OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.sourceSite ≠ OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.evaluatorSite",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_split_fiber": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_split_fiber : ∃ left right, OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.report left = OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.report right ∧ OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.valid left ≠ OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.valid right",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_cannot_authorize": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed_cannot_authorize : ¬OmegaCodex.Computation.AuthorizationBoundary.Externality.CanAuthorize OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Externality.physical_separation_neither_needed_nor_sufficient_for_toy_authorization": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Externality.physical_separation_neither_needed_nor_sufficient_for_toy_authorization : (OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete.sourceSite = OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete.evaluatorSite ∧ OmegaCodex.Computation.AuthorizationBoundary.Externality.CanAuthorize OmegaCodex.Computation.AuthorizationBoundary.Externality.coLocatedComplete) ∧ OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.sourceSite ≠ OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed.evaluatorSite ∧ ¬OmegaCodex.Computation.AuthorizationBoundary.Externality.CanAuthorize OmegaCodex.Computation.AuthorizationBoundary.Externality.separatedCollapsed",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.DiagonalHalting.total_decider_pullback": {
+      "signature": "OmegaCodex.Computation.DiagonalHalting.total_decider_pullback.{u, v} {H : Type u} {X : Type v} (h : H → Prop) (valid : X → Prop) (m : H → X) (hm : ∀ (x : H), h x ↔ valid (m x)) (allowedH : (H → Bool) → Prop) (allowedX : (X → Bool) → Prop) (hclos : ∀ (a : X → Bool), allowedX a → allowedH fun x => a (m x)) (a : X → Bool) (ha : allowedX a) (hdec : OmegaCodex.Computation.DiagonalHalting.Decides valid a) : (allowedH fun x => a (m x)) ∧ OmegaCodex.Computation.DiagonalHalting.Decides h fun x => a (m x)",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.DiagonalHalting.no_decider_transport": {
+      "signature": "OmegaCodex.Computation.DiagonalHalting.no_decider_transport.{u, v} {H : Type u} {X : Type v} (h : H → Prop) (valid : X → Prop) (m : H → X) (hm : ∀ (x : H), h x ↔ valid (m x)) (allowedH : (H → Bool) → Prop) (allowedX : (X → Bool) → Prop) (hclos : ∀ (a : X → Bool), allowedX a → allowedH fun x => a (m x)) (hno : OmegaCodex.Computation.DiagonalHalting.NoTotalDecider allowedH h) : OmegaCodex.Computation.DiagonalHalting.NoTotalDecider allowedX valid",
+      "axioms": []
+    },
+    "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel": {
+      "signature": "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel.{u, v} {α : Type u} {β : Type v} (K : OmegaCodex.ZeroEquivalence.Kernel α β) (x y : α) : OmegaCodex.ZeroEquivalence.classOf K x = OmegaCodex.ZeroEquivalence.classOf K y ↔ OmegaCodex.ZeroEquivalence.ZeroRel K x y",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_total_decision_requires_zeroRel_constancy": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_total_decision_requires_zeroRel_constancy {α β : Type} (K : OmegaCodex.ZeroEquivalence.Kernel α β) (valid : α → Bool) (authorize : OmegaCodex.ZeroEquivalence.ResidualQuotient K → Bool) (hAuthorize : OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough (OmegaCodex.ZeroEquivalence.classOf K) valid authorize) (left right : α) : OmegaCodex.ZeroEquivalence.ZeroRel K left right → valid left = valid right",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_split_blocks_report_only_authorization": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_split_blocks_report_only_authorization {α β : Type} (K : OmegaCodex.ZeroEquivalence.Kernel α β) (valid : α → Bool) (split : ∃ left right, OmegaCodex.ZeroEquivalence.ZeroRel K left right ∧ valid left ≠ valid right) : ¬∃ authorize, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough (OmegaCodex.ZeroEquivalence.classOf K) valid authorize",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_decision_if_zeroRel_constant": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pd_quotient_decision_if_zeroRel_constant {α β : Type} (K : OmegaCodex.ZeroEquivalence.Kernel α β) (valid : α → Bool) (hconst : ∀ (left right : α), OmegaCodex.ZeroEquivalence.ZeroRel K left right → valid left = valid right) : OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough (OmegaCodex.ZeroEquivalence.classOf K) valid (OmegaCodex.Computation.AuthorizationBoundary.PDBridge.pdQuotientDecision K valid hconst)",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapse_pd_zeroRel_splits_validity": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapse_pd_zeroRel_splits_validity : ∃ left right, OmegaCodex.ZeroEquivalence.ZeroRel OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapsePD left right ∧ OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapseValidity left ≠ OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapseValidity right",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapse_pd_blocks_report_only_authorization": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapse_pd_blocks_report_only_authorization : ¬∃ authorize, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough (OmegaCodex.ZeroEquivalence.classOf OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapsePD) OmegaCodex.Computation.AuthorizationBoundary.PDBridge.collapseValidity authorize",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive_has_two_marks": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive_has_two_marks : true ≠ false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive_marks_the_pair": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive_marks_the_pair : OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive.mark true false = true",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDModels.same_primitive_extensions_split_validity": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.same_primitive_extensions_split_validity : OmegaCodex.Computation.AuthorizationBoundary.PDModels.identityExtension.valid true = true ∧ OmegaCodex.Computation.AuthorizationBoundary.PDModels.rejectingExtension.valid true = false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDModels.same_primitive_extensions_split_policy": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.same_primitive_extensions_split_policy : OmegaCodex.Computation.AuthorizationBoundary.PDModels.identityExtension.terminal true = true ∧ OmegaCodex.Computation.AuthorizationBoundary.PDModels.rejectingExtension.terminal true = false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.PDModels.primitive_interface_has_distinct_authorization_extensions": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.PDModels.primitive_interface_has_distinct_authorization_extensions : true ≠ false ∧ OmegaCodex.Computation.AuthorizationBoundary.PDModels.boolPrimitive.mark true false = true ∧ OmegaCodex.Computation.AuthorizationBoundary.PDModels.identityExtension.valid true = true ∧ OmegaCodex.Computation.AuthorizationBoundary.PDModels.rejectingExtension.valid true = false ∧ OmegaCodex.Computation.AuthorizationBoundary.PDModels.identityExtension.terminal true = true ∧ OmegaCodex.Computation.AuthorizationBoundary.PDModels.rejectingExtension.terminal true = false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.trusted_checker_matches_true_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.trusted_checker_matches_true_contract (payload : Bool) : OmegaCodex.Computation.AuthorizationMachines.Replay.checkerResult OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot.checkerTag payload = OmegaCodex.Computation.AuthorizationMachines.Replay.contractValid OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot.contractTag payload",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.self_pass_cannot_authorize_invalid_content": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.self_pass_cannot_authorize_invalid_content : OmegaCodex.Computation.AuthorizationMachines.Replay.verify OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot OmegaCodex.Computation.AuthorizationMachines.Replay.invalidSelfPassingSubmission = OmegaCodex.Computation.AuthorizationMachines.Replay.Verification.contractRejected",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.checker_substitution_is_binding_rejected": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.checker_substitution_is_binding_rejected : OmegaCodex.Computation.AuthorizationMachines.Replay.verify OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot OmegaCodex.Computation.AuthorizationMachines.Replay.checkerTamperedSubmission = OmegaCodex.Computation.AuthorizationMachines.Replay.Verification.bindingRejected",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.contract_version_substitution_is_binding_rejected": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.contract_version_substitution_is_binding_rejected : OmegaCodex.Computation.AuthorizationMachines.Replay.verify OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot OmegaCodex.Computation.AuthorizationMachines.Replay.contractVersionTamperedSubmission = OmegaCodex.Computation.AuthorizationMachines.Replay.Verification.bindingRejected",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.schema_version_substitution_is_binding_rejected": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.schema_version_substitution_is_binding_rejected : OmegaCodex.Computation.AuthorizationMachines.Replay.verify OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot OmegaCodex.Computation.AuthorizationMachines.Replay.schemaVersionTamperedSubmission = OmegaCodex.Computation.AuthorizationMachines.Replay.Verification.bindingRejected",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.issued_receipt_replays_exact_submission": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.issued_receipt_replays_exact_submission : OmegaCodex.Computation.AuthorizationMachines.Replay.replay (OmegaCodex.Computation.AuthorizationMachines.Replay.issueReceipt OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot OmegaCodex.Computation.AuthorizationMachines.Replay.validSubmission) OmegaCodex.Computation.AuthorizationMachines.Replay.validSubmission = OmegaCodex.Computation.AuthorizationMachines.Replay.ReplayStatus.replayed OmegaCodex.Computation.AuthorizationMachines.Replay.Verification.verified",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.replay_rejects_payload_substitution": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.replay_rejects_payload_substitution : OmegaCodex.Computation.AuthorizationMachines.Replay.replay (OmegaCodex.Computation.AuthorizationMachines.Replay.issueReceipt OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot OmegaCodex.Computation.AuthorizationMachines.Replay.validSubmission) OmegaCodex.Computation.AuthorizationMachines.Replay.invalidSelfPassingSubmission = OmegaCodex.Computation.AuthorizationMachines.Replay.ReplayStatus.bindingRejected",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.replayed_status_requires_bound_submission": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.replayed_status_requires_bound_submission (receipt : OmegaCodex.Computation.AuthorizationMachines.Replay.ReplayReceipt) (observed : OmegaCodex.Computation.AuthorizationMachines.Replay.Submission) (outcome : OmegaCodex.Computation.AuthorizationMachines.Replay.Verification) : OmegaCodex.Computation.AuthorizationMachines.Replay.replay receipt observed = OmegaCodex.Computation.AuthorizationMachines.Replay.ReplayStatus.replayed outcome → observed = receipt.boundSubmission",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.Replay.terminal_policy_is_not_selected_by_verification": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.Replay.terminal_policy_is_not_selected_by_verification : OmegaCodex.Computation.AuthorizationMachines.Replay.terminalize OmegaCodex.Computation.AuthorizationMachines.Replay.authorizeTrueRoot.policy OmegaCodex.Computation.AuthorizationMachines.Replay.Verification.verified = OmegaCodex.Computation.AuthorizationMachines.Replay.Terminal.authorized ∧ OmegaCodex.Computation.AuthorizationMachines.Replay.terminalize OmegaCodex.Computation.AuthorizationMachines.Replay.openTrueRoot.policy OmegaCodex.Computation.AuthorizationMachines.Replay.Verification.verified = OmegaCodex.Computation.AuthorizationMachines.Replay.Terminal.open",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.blank_is_a_declared_tape_cell": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.blank_is_a_declared_tape_cell : OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingBlankPresentation.scanned = OmegaCodex.Computation.AuthorizationMachines.TapeControl.TapeCell.blank",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.halting_presentations_share_control_report": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.halting_presentations_share_control_report : OmegaCodex.Computation.AuthorizationMachines.TapeControl.controlReport OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingBlankPresentation = OmegaCodex.Computation.AuthorizationMachines.TapeControl.controlReport OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingMarkedPresentation",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.read_is_syntactic_selection": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.read_is_syntactic_selection : OmegaCodex.Computation.AuthorizationMachines.TapeControl.readCell OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingBlankPresentation = OmegaCodex.Computation.AuthorizationMachines.TapeControl.TapeCell.blank",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.unread_report_forgets_scanned_cell": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.unread_report_forgets_scanned_cell : OmegaCodex.Computation.AuthorizationMachines.TapeControl.readReport OmegaCodex.Computation.AuthorizationMachines.TapeControl.ReadControl.unread OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingBlankPresentation = OmegaCodex.Computation.AuthorizationMachines.TapeControl.readReport OmegaCodex.Computation.AuthorizationMachines.TapeControl.ReadControl.unread OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingMarkedPresentation",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.same_read_token_allows_distinct_semantic_adapters": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.same_read_token_allows_distinct_semantic_adapters : OmegaCodex.Computation.AuthorizationMachines.TapeControl.blankAcceptingAdapter.decide (OmegaCodex.Computation.AuthorizationMachines.TapeControl.readCell OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingBlankPresentation) = true ∧ OmegaCodex.Computation.AuthorizationMachines.TapeControl.blankRejectingAdapter.decide (OmegaCodex.Computation.AuthorizationMachines.TapeControl.readCell OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingBlankPresentation) = false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.shared_halt_control_splits_content_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.shared_halt_control_splits_content_contract : OmegaCodex.Computation.AuthorizationMachines.TapeControl.contentContract OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingBlankPresentation = true ∧ OmegaCodex.Computation.AuthorizationMachines.TapeControl.contentContract OmegaCodex.Computation.AuthorizationMachines.TapeControl.haltingMarkedPresentation = false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.syntactic_halt_does_not_select_terminal_policy": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.syntactic_halt_does_not_select_terminal_policy : OmegaCodex.Computation.AuthorizationMachines.TapeControl.acceptHalt.decide OmegaCodex.Computation.AuthorizationMachines.TapeControl.ControlOutcome.halt = true ∧ OmegaCodex.Computation.AuthorizationMachines.TapeControl.rejectAll.decide OmegaCodex.Computation.AuthorizationMachines.TapeControl.ControlOutcome.halt = false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.same_halt_control_blocks_control_only_decider": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.same_halt_control_blocks_control_only_decider : ¬∃ decide, ∀ (presentation : OmegaCodex.Computation.AuthorizationMachines.TapeControl.TapeControlPresentation), decide (OmegaCodex.Computation.AuthorizationMachines.TapeControl.controlReport presentation) = OmegaCodex.Computation.AuthorizationMachines.TapeControl.contentContract presentation",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeControl.unread_report_blocks_content_decider": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeControl.unread_report_blocks_content_decider : ¬∃ decide, ∀ (presentation : OmegaCodex.Computation.AuthorizationMachines.TapeControl.TapeControlPresentation), decide (OmegaCodex.Computation.AuthorizationMachines.TapeControl.readReport OmegaCodex.Computation.AuthorizationMachines.TapeControl.ReadControl.unread presentation) = OmegaCodex.Computation.AuthorizationMachines.TapeControl.contentContract presentation",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_exposes_advance_stay_and_halt": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_exposes_advance_stay_and_halt : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transitionControl OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.runningMarked = OmegaCodex.Computation.AuthorizationMachines.TapeControl.ControlOutcome.advance ∧ OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transitionControl OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.haltedBlank = OmegaCodex.Computation.AuthorizationMachines.TapeControl.ControlOutcome.stay ∧ OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transitionControl OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.runningBlank = OmegaCodex.Computation.AuthorizationMachines.TapeControl.ControlOutcome.halt",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_output_satisfies_clean_terminal_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_output_satisfies_clean_terminal_contract (configuration : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration) : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.cleanTerminalContract.accepts (OmegaCodex.Computation.AuthorizationMachines.TapeTransition.nextConfiguration configuration) = true",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_preserves_clean_terminal_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_preserves_clean_terminal_contract : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Preserves OmegaCodex.Computation.AuthorizationMachines.TapeTransition.cleanTerminalContract",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.marked_contract_countertrace": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.marked_contract_countertrace : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract.accepts OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.runningMarked = true ∧ OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract.accepts (OmegaCodex.Computation.AuthorizationMachines.TapeTransition.nextConfiguration OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.runningMarked) = false",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_does_not_preserve_marked_cell_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transition_does_not_preserve_marked_cell_contract : ¬OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Preserves OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.shared_stay_control_splits_marked_cell_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.shared_stay_control_splits_marked_cell_contract : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transitionControl OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.haltedBlank = OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transitionControl OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.haltedMarked ∧ OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract.accepts OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.haltedBlank = false ∧ OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract.accepts OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration.haltedMarked = true",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.shared_stay_control_blocks_control_only_contract_decider": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.shared_stay_control_blocks_control_only_contract_decider : ¬∃ decide, ∀ (configuration : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration), decide (OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transitionControl configuration) = OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract.accepts configuration",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.full_configuration_report_adequate_for_marked_cell_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.full_configuration_report_adequate_for_marked_cell_contract : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.AdequateFor OmegaCodex.Computation.AuthorizationMachines.TapeTransition.fullConfigurationReport OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.full_configuration_report_admits_marked_cell_decider": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.full_configuration_report_admits_marked_cell_decider : ∃ decide, ∀ (configuration : OmegaCodex.Computation.AuthorizationMachines.TapeTransition.Configuration), decide (OmegaCodex.Computation.AuthorizationMachines.TapeTransition.fullConfigurationReport configuration) = OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract.accepts configuration",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.control_report_not_adequate_for_marked_cell_contract": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TapeTransition.control_report_not_adequate_for_marked_cell_contract : ¬OmegaCodex.Computation.AuthorizationMachines.TapeTransition.AdequateFor OmegaCodex.Computation.AuthorizationMachines.TapeTransition.transitionControl OmegaCodex.Computation.AuthorizationMachines.TapeTransition.markedCellContract",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_true_iff": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_true_iff {Proposal : Type} (terminalize : Proposal → OmegaCodex.Computation.AuthorizationBoundary.Terminal.AuthorizationTerminal) (proposal : Proposal) : OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptanceBit terminalize proposal = true ↔ terminalize proposal = OmegaCodex.Computation.AuthorizationBoundary.Terminal.AuthorizationTerminal.authorized",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_decides_of_sound_complete": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptance_bit_decides_of_sound_complete {Proposal : Type} {valid : Proposal → Prop} (terminalize : Proposal → OmegaCodex.Computation.AuthorizationBoundary.Terminal.AuthorizationTerminal) (sound : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceSound valid terminalize) (complete : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceComplete valid terminalize) : OmegaCodex.Computation.AuthorizationBoundary.Terminal.Decides valid (OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptanceBit terminalize)",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.no_total_decider_blocks_sound_complete_authorization": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.no_total_decider_blocks_sound_complete_authorization {Proposal : Type} {valid : Proposal → Prop} {allowed : (Proposal → Bool) → Prop} (terminalize : Proposal → OmegaCodex.Computation.AuthorizationBoundary.Terminal.AuthorizationTerminal) (noTotalDecider : OmegaCodex.Computation.AuthorizationBoundary.Terminal.NoTotalDecider allowed valid) (allowedAcceptanceBit : allowed (OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptanceBit terminalize)) (sound : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceSound valid terminalize) (complete : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceComplete valid terminalize) : False",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.closed_two_sided_terminalization_is_acceptance_complete": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.closed_two_sided_terminalization_is_acceptance_complete {Proposal : Type} {valid : Proposal → Prop} (terminalize : Proposal → OmegaCodex.Computation.AuthorizationBoundary.Terminal.AuthorizationTerminal) (rejectionSound : OmegaCodex.Computation.AuthorizationBoundary.Terminal.RejectionSound valid terminalize) (closed : OmegaCodex.Computation.AuthorizationBoundary.Terminal.TerminalClosed terminalize) : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceComplete valid terminalize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.no_total_decider_blocks_closed_two_sided_terminalization": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.no_total_decider_blocks_closed_two_sided_terminalization {Proposal : Type} {valid : Proposal → Prop} {allowed : (Proposal → Bool) → Prop} (terminalize : Proposal → OmegaCodex.Computation.AuthorizationBoundary.Terminal.AuthorizationTerminal) (noTotalDecider : OmegaCodex.Computation.AuthorizationBoundary.Terminal.NoTotalDecider allowed valid) (allowedAcceptanceBit : allowed (OmegaCodex.Computation.AuthorizationBoundary.Terminal.acceptanceBit terminalize)) (acceptanceSound : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceSound valid terminalize) (rejectionSound : OmegaCodex.Computation.AuthorizationBoundary.Terminal.RejectionSound valid terminalize) (closed : OmegaCodex.Computation.AuthorizationBoundary.Terminal.TerminalClosed terminalize) : False",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_acceptance_sound": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_acceptance_sound : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceSound OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolValidity OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_acceptance_complete": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_acceptance_complete : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceComplete OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolValidity OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_rejection_sound": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_rejection_sound : OmegaCodex.Computation.AuthorizationBoundary.Terminal.RejectionSound OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolValidity OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_closed": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.bool_terminalization_closed : OmegaCodex.Computation.AuthorizationBoundary.Terminal.TerminalClosed OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationBoundary.Terminal.finite_closed_terminalizer_remains_possible": {
+      "signature": "OmegaCodex.Computation.AuthorizationBoundary.Terminal.finite_closed_terminalizer_remains_possible : OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceSound OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolValidity OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize ∧ OmegaCodex.Computation.AuthorizationBoundary.Terminal.AcceptanceComplete OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolValidity OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize ∧ OmegaCodex.Computation.AuthorizationBoundary.Terminal.RejectionSound OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolValidity OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize ∧ OmegaCodex.Computation.AuthorizationBoundary.Terminal.TerminalClosed OmegaCodex.Computation.AuthorizationBoundary.Terminal.boolTerminalize",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeTapeSymbol_encodeTapeSymbol": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeTapeSymbol_encodeTapeSymbol (symbol : OmegaCodex.Computation.AuthorizationMachines.DirectTM.TapeSymbol) : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeTapeSymbol (OmegaCodex.Computation.AuthorizationMachines.TokenCode.encodeTapeSymbol symbol) = some symbol",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMove_encodeMove": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMove_encodeMove (move : OmegaCodex.Computation.AuthorizationMachines.DirectTM.Move) : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMove (OmegaCodex.Computation.AuthorizationMachines.TokenCode.encodeMove move) = some move",
+      "axioms": []
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeRules_encodeRules": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeRules_encodeRules (rules : List OmegaCodex.Computation.AuthorizationMachines.DirectTM.Rule) : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeRules (OmegaCodex.Computation.AuthorizationMachines.TokenCode.encodeRules rules) = some rules",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine_encodeMachine": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine_encodeMachine (machine : OmegaCodex.Computation.AuthorizationMachines.DirectTM.Machine) : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine (OmegaCodex.Computation.AuthorizationMachines.TokenCode.encodeMachine machine) = some machine",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.empty_machine_code_is_rejected": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.empty_machine_code_is_rejected : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine [] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.truncated_rule_code_is_rejected": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.truncated_rule_code_is_rejected : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine [0, 0, 0, 1] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.invalid_symbol_tag_is_rejected": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.invalid_symbol_tag_is_rejected : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine [0, 0, 2, 1, 0, 0] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.Computation.AuthorizationMachines.TokenCode.invalid_move_tag_is_rejected": {
+      "signature": "OmegaCodex.Computation.AuthorizationMachines.TokenCode.invalid_move_tag_is_rejected : OmegaCodex.Computation.AuthorizationMachines.TokenCode.decodeMachine [0, 0, 0, 1, 0, 3] = none",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.same_factorization": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.same_factorization {P R : Type} (report : P → R) (valid : P → Bool) (authorize : R → Bool) : AuthorizationIncompleteness.FactorsThrough report valid authorize ↔ OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough report valid authorize",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.same_adequacy": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.same_adequacy {P R : Type} (report : P → R) (valid : P → Bool) : AuthorizationIncompleteness.Adequate report valid ↔ OmegaCodex.Computation.AuthorizationBoundary.Adequate report valid",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.source_split_blocks_omega_authorizer": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.source_split_blocks_omega_authorizer {P R : Type} (report : P → R) (valid : P → Bool) (split : ∃ x y, report x = report y ∧ valid x ≠ valid y) : ¬∃ d, OmegaCodex.Computation.AuthorizationBoundary.FactorsThrough report valid d",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.primitive_round_trip": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.primitive_round_trip {X D : Type} (p : ProjectionFiber.Core.PrimitiveDifference X D) : OmegaCodex.TFQM.AuthorizationComparison.toPrimitive (OmegaCodex.TFQM.AuthorizationComparison.toKernel p) = p",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.kernel_round_trip": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.kernel_round_trip {X D : Type} (k : OmegaCodex.ZeroEquivalence.Kernel X D) : OmegaCodex.TFQM.AuthorizationComparison.toKernel (OmegaCodex.TFQM.AuthorizationComparison.toPrimitive k) = k",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.same_projected_class": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.same_projected_class {X D : Type} (p : ProjectionFiber.Core.PrimitiveDifference X D) (x : X) : ProjectionFiber.J011.pdProj p x = OmegaCodex.ZeroEquivalence.classOf (OmegaCodex.TFQM.AuthorizationComparison.toKernel p) x",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.source_class_equality_on_omega_terms": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.source_class_equality_on_omega_terms {X D : Type} (p : ProjectionFiber.Core.PrimitiveDifference X D) (x y : X) : OmegaCodex.ZeroEquivalence.classOf (OmegaCodex.TFQM.AuthorizationComparison.toKernel p) x = OmegaCodex.ZeroEquivalence.classOf (OmegaCodex.TFQM.AuthorizationComparison.toKernel p) y ↔ OmegaCodex.ZeroEquivalence.ZeroRel (OmegaCodex.TFQM.AuthorizationComparison.toKernel p) x y",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.same_no_decider": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.same_no_decider {H : Type} {hard : H → Prop} {sourceClass : (H → Bool) → Prop} : AuthorizationIncompleteness.GlobalComputabilityLift.NoTotalDecider sourceClass hard ↔ OmegaCodex.Computation.DiagonalHalting.NoTotalDecider sourceClass hard",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.omega_pullback_on_source_terms": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.omega_pullback_on_source_terms {H P : Type} {hard : H → Prop} {valid : P → Prop} {sourceClass : (H → Bool) → Prop} {targetClass : (P → Bool) → Prop} (r : AuthorizationIncompleteness.GlobalComputabilityLift.ValidityReduction hard valid) (closed : AuthorizationIncompleteness.GlobalComputabilityLift.ClosedUnderReduction sourceClass targetClass r) (hasDecider : ∃ d, targetClass d ∧ AuthorizationIncompleteness.GlobalComputabilityLift.Decides valid d) : ∃ d, sourceClass d ∧ AuthorizationIncompleteness.GlobalComputabilityLift.Decides hard d",
+      "axioms": []
+    },
+    "OmegaCodex.TFQM.AuthorizationComparison.source_transport_on_omega_terms": {
+      "signature": "OmegaCodex.TFQM.AuthorizationComparison.source_transport_on_omega_terms {H P : Type} {hard : H → Prop} {valid : P → Prop} {sourceClass : (H → Bool) → Prop} {targetClass : (P → Bool) → Prop} (map : H → P) (agrees : ∀ (x : H), hard x ↔ valid (map x)) (closed : ∀ (d : P → Bool), targetClass d → sourceClass fun x => d (map x)) (none : OmegaCodex.Computation.DiagonalHalting.NoTotalDecider sourceClass hard) : OmegaCodex.Computation.DiagonalHalting.NoTotalDecider targetClass valid",
+      "axioms": []
+    }
+  },
+  "root_doc_companion": {
+    "declared_sha256": "0f8fc82d66a079778b67d2ff68bdde285fee1e5c2428eedf8e22cd0f3efcecc2",
+    "current_sha256": "6cb590a7295366a0974953d5be9706fe4976ddf9a6c03caa9d3b0db92f1de957",
+    "current_imports": [
+      "AuthIncompleteness.Core",
+      "AuthIncompleteness.DirectTM",
+      "AuthIncompleteness.TokenCode",
+      "AuthIncompleteness.GlobalLift",
+      "AuthIncompleteness.Terminal",
+      "AuthIncompleteness.PDModels",
+      "AuthIncompleteness.PDBridge",
+      "AuthIncompleteness.Externality",
+      "AuthIncompleteness.Replay",
+      "AuthIncompleteness.TapeControl",
+      "AuthIncompleteness.TapeTransition"
+    ],
+    "historical_match_revision": "01033518fe26f83c8298be8b1d4b353186d600c3"
+  },
+  "contract_source_bindings": {
+    "lean4/AuthIncompleteness.lean": {
+      "recorded": "6cb590a7295366a0974953d5be9706fe4976ddf9a6c03caa9d3b0db92f1de957",
+      "actual": "6cb590a7295366a0974953d5be9706fe4976ddf9a6c03caa9d3b0db92f1de957",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/Core.lean": {
+      "recorded": "28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce",
+      "actual": "28aba23d3c11dfe5847c72fe8fac86f4041ee5e979776f5ce0e6b3d81fdc29ce",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/DirectTM.lean": {
+      "recorded": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
+      "actual": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/Externality.lean": {
+      "recorded": "dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f",
+      "actual": "dbd4af95185200d0b103354ef2282b29bf78ba4f3548a8bfcd76417f4328c90f",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/GlobalLift.lean": {
+      "recorded": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
+      "actual": "9b488fac5fdf6cdf084af17a0dfe773bdd18f1e95803a27bfaf118da82d1a49b",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/MathlibBridge.lean": {
+      "recorded": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
+      "actual": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/PDBridge.lean": {
+      "recorded": "e37492d48fdbf1714b145d0c9face992934b84a7d0fbf1a799994f2450e1f8e7",
+      "actual": "e37492d48fdbf1714b145d0c9face992934b84a7d0fbf1a799994f2450e1f8e7",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/PDModels.lean": {
+      "recorded": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
+      "actual": "6ae7afc020db9edcfcb842f7953ad85abb4838263e56a6078b2b91881c26a33d",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/Replay.lean": {
+      "recorded": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
+      "actual": "5d1411fd9a1b692f18bbe037dc42532911d7468415ea5ae0bcd91d64f7463362",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/TapeControl.lean": {
+      "recorded": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8",
+      "actual": "88462fe7ef09d03d0250de9aaf91c0f43a86a17166a07e0bf3639981f3a584a8",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/TapeTransition.lean": {
+      "recorded": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
+      "actual": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/Terminal.lean": {
+      "recorded": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99",
+      "actual": "f1e83667ed1ece4713d348bcdf1e3b77f3b9a092b0ac766cbe9204d3cf9e2b99",
+      "match": true
+    },
+    "lean4/AuthIncompleteness/TokenCode.lean": {
+      "recorded": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
+      "actual": "462875c362c83b192c5e491df86655258c973a13ea740d4e1cee06360f88240a",
+      "match": true
+    },
+    "lean4/Core.lean": {
+      "recorded": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
+      "actual": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
+      "match": true
+    }
+  }
+}
