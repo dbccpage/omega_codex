@@ -1,0 +1,77 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/CyclicFisher.lean",
+  "source_sha256": "70c356375e53b9e6552d966ba0e4d0e7245a5fa5024767fe06f514bc5336ea39",
+  "direct_imports": {
+    "lean4/WitnessedDifference/DiscreteFisher.lean": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/DiscreteFisher.lean": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "chain_snoc": [
+      "propext"
+    ],
+    "ring_rotate": [
+      "propext"
+    ],
+    "ring_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "slope_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positive_site_slope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_site_ambiguous": [],
+    "row_moments": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_list_moments": [
+      "propext",
+      "Quot.sound"
+    ],
+    "particle_variance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_neighbour_column": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gap_walk_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_neighbour_ring": [
+      "propext",
+      "Quot.sound"
+    ],
+    "column_permutation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "outside_horizon_correction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "annulus_restriction_exact_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_visible_one_outside": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

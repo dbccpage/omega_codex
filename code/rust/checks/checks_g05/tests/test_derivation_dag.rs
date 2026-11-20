@@ -54,13 +54,13 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 3646);
-    assert_eq!(summary.total_edges, 8222);
-    assert_eq!(summary.supplies_terms_edges, 3798);
+    assert_eq!(summary.total_nodes, 3667);
+    assert_eq!(summary.total_edges, 8317);
+    assert_eq!(summary.supplies_terms_edges, 3837);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 945), ("IMAGINED", 10), ("OWED", 2691)]);
-    assert_eq!(summary.lean_modules_verified, 693);
-    assert_eq!(summary.total_lean_theorems, 19485);
+    assert_eq!(counts, vec![("DERIVED", 966), ("IMAGINED", 10), ("OWED", 2691)]);
+    assert_eq!(summary.lean_modules_verified, 714);
+    assert_eq!(summary.total_lean_theorems, 19678);
 }
 
 #[test]
@@ -213,6 +213,17 @@ fn derived_conditionally_without_bridge_provider_fails_closed() {
                 .retain(|e| !(is_edge(e, "OWE-12", "DER-12") && e.g("kind").as_str() == Some("supplies_terms")));
         },
         "DERIVED_CONDITIONALLY node DER-12 must depend on at least one OWED OPEN_PROOF_OBLIGATION",
+    );
+}
+
+#[test]
+fn price_requires_a_verified_theorem_of_the_named_derivation() {
+    refused(
+        |d| {
+            node(d, "OWE-44").get_mut("price_evidence").unwrap()
+                .set("lean_theorems", J::strs(&["unverified_locatedness"]));
+        },
+        "Priced obligation OWE-44 must be OWED and cite verified Lean theorems",
     );
 }
 

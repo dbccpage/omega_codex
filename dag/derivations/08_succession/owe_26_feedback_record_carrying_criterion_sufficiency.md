@@ -5,7 +5,7 @@ title: "Sufficiency of the carrying criterion for reachability between feedback 
 stage: "08_succession"
 spine_rung: 3
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "DISCHARGED_PROOF_OBLIGATION"
 dag_layer: "6_OWED_BRIDGES"
 parents:
   - "DER-145"
@@ -18,6 +18,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-26: Sufficiency of the carrying criterion for reachability between feedback record states
+
+**Checked result at DER-16109.** For well-formed feedback-record states g and h, g reaches the exact target h if g has no terms, or if some bounded map of its terms sends to each pair at most its multiplicity in h. The proof realizes the map by additions and identifications, then reconstructs both ordered lists. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

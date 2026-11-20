@@ -5,7 +5,7 @@ title: "Totality of the Three-Outcome Leftover Classification After an Identific
 stage: "08_succession"
 spine_rung: 3
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "DISCHARGED_PROOF_OBLIGATION"
 dag_layer: "6_OWED_BRIDGES"
 parents:
   - "DER-146"
@@ -17,6 +17,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-36: Totality of the Three-Outcome Leftover Classification After an Identification or Removal
+
+**Checked result at DER-16102.** Every step has exactly one of the three leftover outcomes, including removals from ill-formed states. A removed assertion is restored up to renaming in one step exactly when both its endpoints were in range. The identification case decides the two bareness tests on endpoint lists. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

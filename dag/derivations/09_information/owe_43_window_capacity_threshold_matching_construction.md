@@ -5,7 +5,7 @@ title: "Matching construction one below the colour-window capacity threshold at 
 stage: "09_information"
 spine_rung: 4
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "DISCHARGED_PROOF_OBLIGATION"
 parents:
   - "DER-100"
 children:
@@ -14,6 +14,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-43: Matching construction one below the colour-window capacity threshold at every alphabet size and radius
+
+**Checked result at DER-16115.** An executable finite walk constructs a k-symbol word with all length-(2d+1) windows distinct, for every k positive and every natural radius d. At n=k^(2d+1)+2d+1 its induced colouring separates the deep indices. Together with the carried collision above that point this gives the exact threshold. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

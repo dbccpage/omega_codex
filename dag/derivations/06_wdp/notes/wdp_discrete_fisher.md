@@ -5,7 +5,7 @@ Receipt: `dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verif
 `propext`, 25 use `propext` and `Quot.sound`).
 Finite check: `code/rust/checks/checks_g07/src/check_discrete_fisher.rs` (binary
 `check_discrete_fisher`), label FINITE_COMPUTATION.
-Owed: OWE-116.
+OWE-116 records a checked price at DER-16113. The finite comparison includes mixed visible and invisible pairs. Recovering a continuum correction also requires specifying the particle quadrature and its normalisation.
 
 This is the fourth slice of the study "Three action principles, one witness?" (2026-11-12).
 It takes one term of one equation of Smolin's 2015 paper and asks what it says on a finite
@@ -17,6 +17,113 @@ Nothing here is about a physical system or an experiment. The module states no i
 derivative, no limit and no equation of motion.
 
 ## Source, and what is Supplied
+
+### Verification against Smolin v1
+
+The supplied 24-page PDF identifies itself as arXiv:1506.02938v1 [quant-ph], 9 June 2015. Its SHA-256 is `58c2fb1bd736763d430c1499a5eb19917bd56243e455925075d4c2316ce5c03a`, matching the upload ledger entry for `file-TNCAYbsohNUiqugsAH7seh`. The following transcriptions were checked against the rendered PDF pages. [Versioned source](https://arxiv.org/pdf/1506.02938v1)
+
+On p. 10 equation (31) reads
+
+$$
+\mathcal U^{\mathcal V}=-\frac{\hbar^2}{8m}\mathcal V
+=\frac{\hbar^2}{8m}\int d^dz\,\rho
+  \left(\frac{1}{\rho}\partial_a\rho\right)^2
++O\!\left(\frac{1}{N^{2/d}}\right).
+$$
+
+The line immediately after the display reads “which we recognize as the term whose variation gives the Bohmian quantum potential.” On p. 12 the source writes “where the quantum potential $U^Q$ is given by” and equation (52) reads
+
+$$ U^Q=-\frac{\hbar^2}{2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}. $$
+
+Equations (6) and (7) on p. 6 define the view for $k\ne i$ by $V_i^{ka}=(x_i^a-x_k^a)/D(i,k)^2$, with reciprocal squared distance equal to $\Theta(R-|x_i-x_k|)/|x_i-x_k|^2$. Equation (8) gives $\mathcal I_{ij}=N^{-1}\sum_k(V_i^{ka}-V_j^{ka})^2$. Equation (9) sums this over ordered $i\ne j$, giving $\mathcal V=A N^{-3}\sum_{i\ne j,k}|V_i^k-V_j^k|^2$. The self-view in the triple sum needs a convention since (6) defines only $k\ne i$. Taking zero self-view or omitting self-indices gives the same leading comparison below. The particle construction specifies a sum of view differences. The three nearest-neighbour density denominators examined in this note do not appear in that definition. The midpoint version exactly reproduces the Fisher energy on a ring. This is an identity for the chosen stencil.
+
+**Particle average and the reported correction.** For a fixed $k$, expanding the squared norm gives $\sum_{i,j}|v_i-v_j|^2=2M\sum_i|v_i|^2-2|\sum_i v_i|^2$ for $M$ view entries. The same expansion of the two integrals in (27), over the annulus $a(z)<|x|<R$ with weight $\rho(z+x)$ and $K(x)=x/|x|^2$, gives $2(I_0 I_2-|I_1|^2)$, where $I_0=\int\rho$, $I_1=\int K\rho$, $I_2=\int |K|^2\rho$ on that annulus. For smooth density the constant part of $I_1$ integrates to zero. Isotropy gives its linear part as the annulus volume times $\nabla\rho/d$. This is the negative squared-gradient contribution in the variety and gives a positive contribution to the energy in (10). The remaining normalization, density-dependent inner cutoff $a(z)=(N\rho(z))^{-1/d}$, and outer cutoff $R=N^{-1/d}r'$ enter the particle-to-integral step (22)–(29).
+
+At fixed $r'$, equation (30) prints the correction inside the variety integrand as $N^{-2/d}\,[d/(d+2)]\,r'^2(\nabla^2\rho)^2/\rho^2$. Equation (32) prints the corresponding energy correction as $-N^{-2/d}\hbar^2 r'^2/(8m)\int d^dz\,\rho(\nabla^2\rho/\rho)^2$. The displayed coefficients differ by $d/(d+2)$ after multiplication by $-\hbar^2/(8m)$. Both the order and the discrepancy can be read directly on page 10. Equation (31) alone specifies only the order.
+
+**Why a finite-particle estimate requires a sampling condition.** In one dimension compare an evenly spaced sample with spacings alternating between $(1-c)/N$ and $(1+c)/N$, $0<c<1/2$, on a unit interval with even $N$. Both empirical measures converge weakly to the uniform law and have spacing comparable to $N^{-1}$. Take $R=3/(2N)$. Every interior site sees just its two neighbours. The two nonzero signed view entries at a site are $N/(1-c)$ and $-N/(1+c)$ in either orientation. The exact expansion above gives
+$$
+\lim_{N\to\infty}\frac{\mathcal V}{A N}
+=2\left((1-c)^{-2}+(1+c)^{-2}\right).
+$$
+The two end sites change the normalized result by $O(N^{-1})$. For $c=0$ the limit is 4. The difference is $4c^2(3-c^2)/(1-c^2)^2>0$. The same separation persists at arbitrarily large fixed cutoffs. For $r'=L+1/2$ with integer $L\ge1$, every interior column has $L$ neighbours on each side. At offset $j$ the two distances are $(j-\gamma_j)/N$ and $(j+\gamma_j)/N$, where $\gamma_j=c$ for odd $j$ and zero for even $j$. The limiting normalized variety is twice the sum of $(j-\gamma_j)^{-2}+(j+\gamma_j)^{-2}$ for $1\le j\le L$. Strict convexity increases each odd summand. Even with $c=c_N=N^{-1/4}$, so that every gap divided by $1/N$ tends to one, the $L=1$ normalized excess is of order $N^{-1/2}$ above the $O(N^{-1})$ endpoint contribution. A common renormalization and a one-point density do not identify even the fixed-$c$ leading coefficients. A rigorous remainder of order $N^{-2/d}$ needs assumptions on the local particle distribution and quantitative control of the replacements in (23) and (27). The deterministic ring estimates concern spatial sampling of a smooth density and do not make that replacement. For the variation in any dimension, positive $C^2$ density and a compactly supported smooth density perturbation give $\delta\int|\nabla\rho|^2/\rho=-4\int(\Delta\sqrt\rho/\sqrt\rho)\delta\rho$ by writing $\rho=a^2$ and integrating by parts. Multiplication by $\hbar^2/(8m)$ yields the coefficient in (52).
+
+### The horizon restriction changes the particle sum
+
+Fix the source index $k$. Let $B_k$ contain the $m_k$ visible entries in its view column, and take zero self-view. Equation (9) sums over all ordered pairs in the column. Equation (27) integrates both entries over the annulus. Even if its inner cutoff retains every nonzero view, restricting both finite indices to that visible set loses the following amount. A nonzero view below the chosen inner cutoff would require a further comparison.
+
+$$
+\sum_{i,j=1}^N |v_i-v_j|^2-\sum_{i,j\in B_k}|v_i-v_j|^2
+=2(N-m_k)\sum_{i\in B_k}|v_i|^2 .
+$$
+
+Each visible entry pairs with every outside zero in both orders. Every pair of outside entries contributes zero. The unrestricted and restricted columns agree exactly when there are no outside entries or every visible entry vanishes. The same argument applies componentwise in any dimension, and with $N-1$ entries if the self-index is omitted. The smallest column distinguishing the sums is $(1,0)$, with values 2 and 0. Lean checks the formula, the equality criterion and invariance under reordering the column. For the particle variety multiply these missing column terms by $A/N^3$ and sum over $k$. Their values depend on the neighbourhood counts and the squared view lengths. [Finite column proof](../../../../lean4/WitnessedDifference/CyclicFisher.lean)
+
+### Expanding the printed continuum integral in any dimension
+
+Work on the flat unit $d$-torus to remove boundary terms, with positive $C^6$ probability density $\rho$, $d\ge1$. The following calculation is local on Euclidean balls and applies on interior patches as well. Put $\epsilon=N^{-1/d}$ and $L=r'$, fixed. Assume $L>\max_z\rho(z)^{-1/d}$ so every annulus has positive width. At a centre $z$ write $u=\rho(z)$, let $D=\{\xi:u^{-1/d}<|\xi|<L\}$ and put $m_j=\int_D|\xi|^j\,d^d\xi$. The physical annulus is $\epsilon D$. Retain the **first equality** in (29) and write $Z_V=\epsilon^d K(u)$ with $K(u)=d^2/[\Omega^2(L^d u-1)^2]$, using $r=L u^{1/d}$. The following coefficients use the unnormalised Lebesgue integrals printed in (27).
+
+Under $x=\epsilon\xi$, the three moments $I_0,I_2,I_1$ above acquire respective prefactors $\epsilon^d,\epsilon^{d-2},\epsilon^d$, the last after its odd constant part cancels. Their remaining factors are
+
+$$
+\begin{aligned}
+I_0/\epsilon^d &= u m_0+\epsilon^2 m_2\Delta u/(2d)
+                 +\epsilon^4 m_4\Delta^2u/[8d(d+2)]+O(\epsilon^6),\\
+I_2/\epsilon^{d-2} &=u m_{-2}+\epsilon^2m_0\Delta u/(2d)
+                 +\epsilon^4m_2\Delta^2u/[8d(d+2)]+O(\epsilon^6),\\
+I_1/\epsilon^d &=m_0\nabla u/d
+              +\epsilon^2m_2\nabla\Delta u/[2d(d+2)]+O(\epsilon^4).
+\end{aligned}
+$$
+
+Taylor-expand $\rho(z+\epsilon\xi)$ at the fixed centre. Odd scalar moments vanish. The second angular moment is the identity tensor divided by $d$, and the fourth is the sum of the three pairings of Kronecker deltas divided by $d(d+2)$, with averages over unit directions. These identities follow from rotational invariance and contraction of two indices. All Taylor remainders are uniform because the annuli stay bounded and away from zero and the first six derivatives are bounded. Here $\Delta^2u$ denotes the iterated Laplacian.
+
+Multiplying the moments in $2(I_0I_2-|I_1|^2)$ gives equation (27), with (29) inserted, as
+
+$$
+2\epsilon^{3d-2}\int d^dz\,uK(u)
+  [T_0+\epsilon^2T_2+\epsilon^4 T_4+O(\epsilon^6)],
+$$
+
+where
+
+$$
+\begin{aligned}
+T_0 &=u^2m_0m_{-2},\\
+T_2 &= \frac{u(m_0^2+m_2m_{-2})}{2d}\Delta u
+       -\frac{m_0^2}{d^2}|\nabla u|^2,\\
+T_4 &=\frac{u(m_0m_2+m_4m_{-2})}{8d(d+2)}\Delta^2 u
+       +\frac{m_0m_2}{4d^2}(\Delta u)^2
+       -\frac{m_0m_2}{d^2(d+2)}\,\nabla u\cdot\nabla\Delta u .
+\end{aligned}
+$$
+
+The powers are already distinguishable at constant density. For $u=1$, (27) with (29) gives a positive constant times $N^{-3+2/d}$, whereas (30) starts with $R^{-2}=N^{2/d}/L^2$. There is also a discrepancy after allowing removal of a density-independent constant. In $d=1$, $m_0=2(L-1/u)$ and $m_{-2}=2(u-1/L)$, so the leading term is $8\int\rho^2\,dz/(N\Omega^2L)$. Densities $1$ and $1+\delta\cos(2\pi z)$ at the same admissible $L$ have integrals of their squares equal to $1$ and $1+\delta^2/2$. Periodic total derivatives integrate to zero and cannot account for this difference. Thus the displayed normalisation and replacing both indices by annulus integrals do not derive (30) as printed. Amending the particle comparison would require specifying the treatment of mixed pairs, a normalisation, and particle quadrature accurate to the claimed order. The calculation below gives a direct particle result on one specified sampling law.
+
+### A controlled particle expansion on a smooth one-dimensional sample
+
+Use periodic boundary conditions on the unit line and choose a smooth, strictly increasing lift $q(t+1)=q(t)+1$. Its quantile grid has sites $q(i/N)$ and density $\rho(q(t))=1/q'(t)$. Write $v=q'$, $h=1/N$ and suppose $\max v<r'<2\min v$. The choice $R=r'h$ makes exactly one neighbour on the left and one on the right visible for every sufficiently large $N$. This follows by integrating $v$ over one or two grid cells. It is an explicit microscopic sampling law and horizon.
+
+Put $b_i=h/[q((i+1)h)-q(ih)]$, using cyclic indices. The column at site $i$ has the two nonzero entries $-b_{i-1}/h$ and $b_i/h$, in either overall sign convention, and $N-2$ zero entries. Summing the exact column variance gives
+$$
+\frac{\mathcal V}{AN}=4h\sum_i b_i^2-2h^2\sum_i (b_i-b_{i-1})^2 .
+$$
+This formula uses zero self-views in the $N$-entry column. Omitting the self-index changes the column length to $N-1$ and multiplies the first summand by $1-h$, leaving the second unchanged. Thus the convention matters for subleading terms. Lean checks the variance and the cyclic identity after clearing common denominators. Polynomial expansion gives the same identity for real entries. [Finite particle identities](../../../../lean4/WitnessedDifference/CyclicFisher.lean)
+
+At the midpoint $t_i=(i+1/2)h$, the inverse of $b_i$ is the cell mean of $v$. Taylor expansion gives $b_i^{-1}=v+h^2v''/24+h^4v^{(4)}/1920+O(h^6)$ there. The positive minimum of $v$ bounds the reciprocal remainders uniformly. Expanding its inverse square gives the first sum to order $h^4$. For the second sum, the two midpoints around $ih$ give $b_i-b_{i-1}=h(1/v)'(ih)+O(h^3)$, since the $h^2$ correction is a smooth function of the midpoint. Periodic midpoint and rectangular quadratures for these smooth functions have errors of order $O(h^6)$ by Euler–Maclaurin, as all endpoint derivative differences vanish. Thus
+$$
+\begin{aligned}
+\frac{\mathcal V}{AN}
+ &=4\int_0^1\rho(x)^3\,dx-h^2 I-2h^3 I+h^4 J_q+O(h^5),\\
+ I&=\int_0^1\frac{\rho'(x)^2}{\rho(x)}\,dx,\qquad
+ J_q=\int_0^1\left(\frac{(v'')^2}{48v^4}-\frac{v^{(4)}}{240v^3}\right)dt .
+\end{aligned}
+$$
+Indeed, the $h^2$ term of $4b_i^2$ is $-v''/(3v^3)$. Periodic integration by parts gives $\int v''/v^3=3\int(v')^2/v^4$. The substitution $x=q(t)$ identifies $\int(v')^2/v^4$ with $I$ and $\int v^{-2}\,dt$ with $\int\rho^3\,dx$. The column-mean square contributes the displayed $-2h^3I$. In this normalization the extracted quantity $(4\int\rho^3-\mathcal V/(AN))/(h^2(1+2h))$ equals $I-h^2J_q+O(h^3)$. This gives a particle derivation of a Fisher term and an explicit order-$N^{-2}$ correction for this sampling model. The leading subtraction is density-dependent. Identifying this correction with (30) or (32) would also require a derivation for the paper's sampling and normalization in dimension $d$.
+
+The closed-ring identity, positive-site density slope, and explicit stencil error bounds appear in the [queue derivation](../../08_spine/ready_obligations_2026_11_20.md#owe-116--cyclic-fisher-variation-and-discretization-error).
+
+### Original reconstruction from text extraction
 
 L. Smolin, "Quantum mechanics and the principle of maximal variety", arXiv:1506.02938,
 version 1 (9 June 2015). The equations below were read from a text extraction of that

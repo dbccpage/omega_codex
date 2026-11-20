@@ -299,13 +299,19 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             }
         }
     }
-    let open_bridge_ids: Vec<&str> = nodes.iter().filter(|n| n.at("status_detail").as_str() == Some("OPEN_PROOF_OBLIGATION")).filter_map(|n| n.at("id").as_str()).collect();
+    let provider_status: BTreeMap<&str, &str> = nodes.iter()
+        .filter_map(|n| Some((n.at("id").as_str()?, n.at("status_detail").as_str()?)))
+        .collect();
     let mut bridge_deps: BTreeMap<&str, Vec<String>> = BTreeMap::new();
-    for e in edges {
+    let mut priced_deps: BTreeMap<&str, Vec<String>> = BTreeMap::new();
+    for e in edges.iter().filter(|e| e.at("kind").as_str() == Some("supplies_terms")) {
         if let (Some(from), Some(to)) = (e.at("from").as_str(), e.at("to").as_str()) {
-            if open_bridge_ids.contains(&from) && e.at("kind").as_str() == Some("supplies_terms") {
-                bridge_deps.entry(to).or_default().push(from.to_string());
-            }
+            let dependencies = match provider_status.get(from) {
+                Some(&"OPEN_PROOF_OBLIGATION") => &mut bridge_deps,
+                Some(&"PRICED_PROOF_OBLIGATION") => &mut priced_deps,
+                _ => continue,
+            };
+            dependencies.entry(to).or_default().push(from.to_string());
         }
     }
 
@@ -491,6 +497,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         };
 
         let open_deps = bridge_deps.get(nid.as_str()).cloned().unwrap_or_default();
+        let prices = priced_deps.get(nid.as_str()).cloned().unwrap_or_default();
 
         // Classification
         let mut reasons: Vec<String> = Vec::new();
@@ -501,15 +508,16 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         let stale = alignment_status == "STALE";
         let facets_pass = bucket == "DERIVED" && lean_status == "VERIFIED" && mech_status == "PRESENT" && prose_status == "DOCUMENTED" && gated_status != "UNVERIFIED";
         let facets_pass = facets_pass && !mismatch && !stale;
-        let classification = if facets_pass && status_detail == "LEAN4_AND_RUST_VERIFIED" && open_deps.is_empty() {
+        let classification = if facets_pass && status_detail == "LEAN4_AND_RUST_VERIFIED" && open_deps.is_empty() && prices.is_empty() {
             perfected.push(nid.clone());
             "PERFECTED"
         } else if facets_pass && status_detail == "DERIVED_CONDITIONALLY" {
             cond_perfected.push(nid.clone());
             let mut sorted = open_deps.clone();
+            sorted.extend(prices.iter().cloned());
             sorted.sort();
             let deps_str = sorted.join(", ");
-            reasons.push(format!("Conditional on open bridge obligation(s): {deps_str}. Formalization covers simplified or stepped models rather than unconditional source discharge."));
+            reasons.push(format!("Conditional on terms supplied by {deps_str}."));
             reasons.push(format!("Maintains incoming supplies_terms edge(s) from OWED provider(s): {deps_str}."));
             "CONDITIONALLY_PERFECTED"
         } else {
@@ -548,6 +556,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                     "RUST_VERIFIED" => Some((format!("Rust-only evidence ({nid}); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose."), false)),
                     "UNFREEZING_CHOICE" => Some((format!("Post-seal unfreezing mechanism choice ({nid}). Represents an extrinsic operational selection rather than a derived theorem."), false)),
                     "OPEN_PROOF_OBLIGATION" => Some((format!("Open bridge proof obligation ({nid}). Awaiting constructive discharge or minimal-premise reduction."), true)),
+                    "PRICED_PROOF_OBLIGATION" => Some((format!("Checked price in {} for the term supplied by {nid}.", text(n.at("price_evidence").at("derivation"))), false)),
                     "PLANNED_STAGE" => Some((
                         format!("Planned downstream Cosmos extension ({nid}). Documented in prospective roadmap prose only; lacks Lean 4 formalization and code mechanization."),
                         true,
@@ -560,7 +569,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                 };
                 if let Some((first, also_mechanization)) = lead {
                     reasons.push(first);
-                    if lean_missing && status_detail != "DISCHARGED_PROOF_OBLIGATION" {
+                    if lean_missing && !matches!(status_detail, "DISCHARGED_PROOF_OBLIGATION" | "PRICED_PROOF_OBLIGATION") {
                         reasons.push("Lacks Lean 4 formalization.".into());
                     }
                     if also_mechanization && mech_missing {
@@ -597,6 +606,14 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             None
         };
 
+        let mut admissions = vec![
+            ("holds_on", n.get("holds_on").cloned().unwrap_or(J::Arr(vec![]))),
+            ("defines_terms", n.get("defines_terms").cloned().unwrap_or(J::Arr(vec![]))),
+            ("open_bridge_dependencies", J::Arr(open_deps.iter().map(|d| s(d.as_str())).collect())),
+        ];
+        if !prices.is_empty() {
+            admissions.push(("priced_bridge_dependencies", J::Arr(prices.iter().map(|d| s(d.as_str())).collect())));
+        }
         let mut node = vec![
             ("id", s(nid.as_str())),
             ("code", code),
@@ -609,15 +626,11 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
             ("is_conditionally_perfected", J::Bool(classification == "CONDITIONALLY_PERFECTED")),
             ("non_perfection_reasons", J::Arr(reasons.iter().map(|r| s(r.as_str())).collect())),
             ("facets", obj(vec![("lean_4", lean_facet), ("mechanization", obj(mech_items)), ("prose", prose_facet)])),
-            (
-                "admissions_and_bridges",
-                obj(vec![
-                    ("holds_on", n.get("holds_on").cloned().unwrap_or(J::Arr(vec![]))),
-                    ("defines_terms", n.get("defines_terms").cloned().unwrap_or(J::Arr(vec![]))),
-                    ("open_bridge_dependencies", J::Arr(open_deps.iter().map(|d| s(d.as_str())).collect())),
-                ]),
-            ),
+            ("admissions_and_bridges", obj(admissions)),
         ];
+        if let Some(price) = n.get("price_evidence") {
+            node.push(("price_evidence", price.clone()));
+        }
         if let Some(a) = alignment {
             node.push(("claim_alignment", a));
         }
@@ -645,7 +658,8 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     let imagined_total = audited.iter().filter(|n| bucket_is(n, "IMAGINED")).count();
     let open_bridges_total = audited.iter().filter(|n| bucket_is(n, "OWED") && status_is(n, "OPEN_PROOF_OBLIGATION")).count();
     let discharged_total = audited.iter().filter(|n| status_is(n, "DISCHARGED_PROOF_OBLIGATION")).count();
-    let supplied_total = owed_total - discharged_total - open_bridges_total;
+    let priced_total = audited.iter().filter(|n| status_is(n, "PRICED_PROOF_OBLIGATION")).count();
+    let supplied_total = owed_total - discharged_total - open_bridges_total - priced_total;
     let owed_with_checks = audited.iter().filter(|n| bucket_is(n, "OWED") && mech(n).at("status").as_str() == Some("PRESENT")).count();
     let derived_with_checks = audited.iter().filter(|n| bucket_is(n, "DERIVED") && mech(n).at("status").as_str() == Some("PRESENT")).count();
     fc.nodes_with_ungated_checks = audited.iter().filter(|n| mech(n).at("ungated_checks").truthy()).count();
@@ -757,7 +771,9 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     blocks.insert("@BLOCK4".into(), rows);
     let mut rows = Vec::new();
     for n in audited.iter().filter(|n| class_is(n, "CONDITIONALLY_PERFECTED")) {
-        let bridges = n.at("admissions_and_bridges").at("open_bridge_dependencies").str_list();
+        let admissions = n.at("admissions_and_bridges");
+        let mut bridges = admissions.at("open_bridge_dependencies").str_list();
+        bridges.extend(admissions.at("priced_bridge_dependencies").str_list());
         rows.push(format!("| `{}` | `{}` | `{}` ({} thms) | {} | {} | {} |", f(n, "id"), f(n, "code"), module(n), thm_count(n), ticked(&scripts(n)), ticked(&bridges), first_reason(n)?));
     }
     blocks.insert("@BLOCK5".into(), rows);
@@ -782,6 +798,12 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
         rows.push(format!("| `{}` | {} | {} |", f(n, "id"), first_reason(n)?, ticked(&docs(n))));
     }
     blocks.insert("@DISCHARGED".into(), rows);
+    let rows = audited.iter().filter(|n| status_is(n, "PRICED_PROOF_OBLIGATION"))
+        .map(|n| {
+            let price = n.at("price_evidence");
+            format!("| `{}` | `{}` | {} |", f(n, "id"), text(price.at("derivation")), ticked(&price.at("lean_theorems").str_list()))
+        }).collect();
+    blocks.insert("@PRICED".into(), rows);
     let rows = audited
         .iter()
         .filter(|n| bucket_is(n, "IMAGINED"))
@@ -838,6 +860,8 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
     v.insert("owed_total", owed_total.to_string());
     v.insert("imagined_total", imagined_total.to_string());
     v.insert("open_bridges_total", open_bridges_total.to_string());
+    v.insert("priced_total", priced_total.to_string());
+    v.insert("pct_priced", pct(priced_total, total));
     v.insert("owed_with_checks", owed_with_checks.to_string());
     v.insert("unique_checks_count", unique_checks.len().to_string());
     v.insert("chs_supports", chs_supports);

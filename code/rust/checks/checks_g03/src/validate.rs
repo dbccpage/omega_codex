@@ -662,6 +662,33 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         }
     }
 
+    // A priced obligation continues to supply terms. Its record must point to
+    // specific theorems already verified on a DERIVED node. A catalog label
+    // alone cannot turn an unresolved price into a conditional bridge.
+    for nid in &node_order {
+        let node = node_by_id[nid];
+        if node.g("status_detail").as_str() != Some("PRICED_PROOF_OBLIGATION") {
+            continue;
+        }
+        let price = node.g("price_evidence");
+        let source = price.g("derivation").as_str().and_then(|id| node_by_id.get(id));
+        let names = price.g("lean_theorems");
+        let bound = source
+            .filter(|s| s.g("bucket").as_str() == Some("DERIVED"))
+            .map(|s| s.g("artifacts"))
+            .filter(|a| a.g("lean_file").truthy() && a.g("receipt_json").truthy())
+            .and_then(|a| a.g("lean_theorems").as_arr());
+        let has_evidence = bound.zip(names.as_arr()).is_some_and(|(verified, cited)| {
+            !cited.is_empty() && unique_nonblank_strings(names)
+                && cited.iter().all(|name| verified.contains(name))
+        });
+        if bucket_of(nid) != "OWED" || !has_evidence {
+            return Err(format!(
+                "Priced obligation {nid} must be OWED and cite verified Lean theorems from its price derivation"
+            ));
+        }
+    }
+
     // Required upstream OWED admission providers of every node
     let mut required_providers: HashMap<&str, BTreeSet<String>> = HashMap::new();
     for nid in &node_order {
@@ -689,10 +716,11 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         if node.g("status_detail").as_str() == Some("DERIVED_CONDITIONALLY") {
             let has_bridge = required
                 .iter()
-                .any(|pid| node_by_id[pid].g("status_detail").as_str() == Some("OPEN_PROOF_OBLIGATION"));
+                .any(|pid| matches!(node_by_id[pid].g("status_detail").as_str(),
+                    Some("OPEN_PROOF_OBLIGATION" | "PRICED_PROOF_OBLIGATION")));
             if !has_bridge {
                 return Err(format!(
-                    "DERIVED_CONDITIONALLY node {nid} must depend on at least one OWED OPEN_PROOF_OBLIGATION bridge node"
+                    "DERIVED_CONDITIONALLY node {nid} must depend on at least one OWED OPEN_PROOF_OBLIGATION bridge node or a verified priced obligation"
                 ));
             }
         }

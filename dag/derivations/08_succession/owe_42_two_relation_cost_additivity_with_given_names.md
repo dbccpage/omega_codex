@@ -5,7 +5,7 @@ title: "Additivity of change cost per relation on states with two given names, a
 stage: "08_succession"
 spine_rung: 3
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "DISCHARGED_PROOF_OBLIGATION"
 dag_layer: "6_OWED_BRIDGES"
 parents:
   - "DER-99"
@@ -17,6 +17,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-42: Additivity of change cost per relation on states with two given names, and reachability by the r part
+
+**Checked result at DER-16108.** The two named terms follow the same identification as the assertion endpoints. The total potential is the DER-95 named cost of the r listing plus the number of s atoms. A run exists exactly when one exists on the r parts using r assertions only, for well-formed targets. The proof rebuilds the exact ordered lists with multiplicity. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

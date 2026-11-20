@@ -1297,6 +1297,8 @@ pub fn render(ledger: &Ledger) -> String {
     out.push_str("Each row records one key of `terms_catalog`, the node that `supplies_terms` for it,\n");
     out.push_str("the supplier `status_detail`, how many nodes list the key in `holds_on`, which main-line\n");
     out.push_str("spine rungs (`R1`..`R7`) and non-main-line bands hold on it, and its retirement receipt fate.\n\n");
+    out.push_str("A supplier can have a checked price or a discharged obligation while its term still has\n");
+    out.push_str("an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.\n\n");
     out.push_str("## Summary\n\n");
     out.push_str(&format!("- Main-line `R1..R7` nodes: {}\n", s.main_line_nodes));
     out.push_str(&format!(

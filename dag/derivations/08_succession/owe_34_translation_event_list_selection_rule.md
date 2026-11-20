@@ -5,7 +5,7 @@ title: "Selection Rule or Canonicity for the Target Event Lists of a Commuting T
 stage: "08_succession"
 spine_rung: 3
 status: "OWED"
-status_detail: "OPEN_PROOF_OBLIGATION"
+status_detail: "PRICED_PROOF_OBLIGATION"
 dag_layer: "6_OWED_BRIDGES"
 parents:
   - "DER-127"
@@ -17,6 +17,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 ---
 
 # OWE-34: Selection Rule or Canonicity for the Target Event Lists of a Commuting Translation Between Step Systems
+
+**Checked price at DER-14202.** Event-list selection is needed on the unrestricted class. Endpoints agree for a fixed encoding, and run-injectivity suffices for uniqueness. [Derivation report](../08_spine/ready_obligations_2026_11_20.md)
+
+The original obligation and its earlier evidence follow.
 
 ## §1. What Is Owed
 

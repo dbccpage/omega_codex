@@ -75,17 +75,86 @@ cardinality in the model's closure arguments. The global choice-function
 clause of the interpretation is dropped with its axiom.
 [Carneiro, *The Type Theory of Lean*, §6](https://github.com/digama0/lean-type-theory/blob/v1.0/soundness.tex).
 
-## Scope of the pinned replay
+## The historical kernel and the corrected replay
 
-The countermodel separates the two statements in the interpreted
-choice-free theory. The thesis specifies a formal theory of Lean 3.
-The Lean 4 rules for nested inductive types and structure eta require
-further soundness cases. The Lean 4.33.0 replay checks the two
-declarations above and their axiom dependencies. An end-to-end
-soundness transfer to Lean 4 remains open here. The official 4.33.1
-release records soundness fixes for the 4.33.0 line.
-[Lean4Lean, §1](https://arxiv.org/abs/2403.14064) and
-[Lean 4.33.1 release notes](https://lean-lang.org/doc/reference/latest/releases/v4.33.1/).
+**OWE-200 remains open for the intended choice-free calculus.** For the
+Lean 4.33.0 executable, blanket soundness under the repository's
+`{propext, Quot.sound}` policy is false. The 4.33.1 release documents a
+kernel defect that allowed a closed proof of `False`. The official
+regression checks that every reported axiom of that proof is `propext`.
+This places the counterexample within the policy even when
+`Classical.choice` is excluded. The historical receipts record which
+Omega declarations that executable accepted and the dependencies it
+reported. [Lean 4.33.1 release notes](https://lean-lang.org/doc/reference/latest/releases/v4.33.1/)
+
+On the corrected Lean 4.33.1 kernel, a clean build compiled the ten
+project modules needed by DER-90, DER-400, DER-402, DER-800, DER-16120
+and `Owe200.ChoiceComparison`. A fresh-environment kernel replay passed.
+All 86 theorem dependency lists matched their historical records. Of
+those declarations, 65 use no axioms, 10 use only `propext`, six use only
+`Quot.sound`, and four use both. The remaining theorem is the classical
+control above and uses only `Classical.choice`. The supplement identifies
+the checked sources and earlier receipts by SHA-256.
+[Corrected replay record](replay_4_33_1.json)
+
+`lean4export`, built with 4.33.1, exported the named theorems and their
+dependencies. Both streams contained every requested theorem by name.
+ConLeche independently accepted both streams in verified mode. Its counts
+include declarations needed by the targets.
+
+| Export | Target theorems | Explicit axioms in the stream | Declarations ConLeche accepted |
+|---|---:|---|---:|
+| Choice-free targets | 85 | `propext`, `Quot.sound` | 761 |
+| Classical control | 1 | `Classical.choice` | 20 |
+
+To reproduce the exports, compile the sources in the record's
+`source_build_order` using Lean 4.33.1. Put each module's output at its
+module-relative path below an empty object directory. Use that directory
+as `LEAN_PATH`. Generate `HostReplay.lean` with one import per
+`replay_imports` entry in order, followed by `#print axioms` for each
+entry in `declarations`. Compile it in the same environment, compare
+the printed dependencies, and run `leanchecker --fresh --verbose HostReplay`.
+For each export, pass the target names in record order to
+`lean4export HostReplay --`. The classical control is the one target with
+`Classical.choice` in its recorded axioms. Check the stream's SHA-256
+and run ConLeche at the recorded revision with the listed `checker_args`.
+[Revisions, commands and SHA-256 digests](replay_4_33_1.json)
+
+## What would settle the open question
+
+Carneiro's thesis supplies a set interpretation for the formal theory
+of Lean 3. The intended Lean 4 calculus needs explicit rules for
+universes, proof irrelevance, quotients and inductive elimination,
+including nested inductives and structure η. The transfer requires an
+interpretation of those rules with `propext` and `Quot.sound` in the
+model used for the claim. Choice in an external semantic argument is
+compatible with a choice-free object calculus. The interpretation must
+still preserve the absence of a selector inside the separating model.
+[Carneiro, *The Type Theory of Lean*](https://github.com/digama0/lean-type-theory/releases/download/v1.0/main.pdf) ·
+[Carneiro, *Lean4Lean: Verifying a Typechecker for Lean, in Lean*, TYPES 2025](https://doi.org/10.4230/LIPIcs.TYPES.2025.2)
+
+ConLeche's `model_exists` concludes that a declaration environment accepted
+by `checkDecls .verified` has a model in any supplied `V` satisfying its
+`SetTheory` interface. The theorem refers to the declarations passed to
+that checker. Its classical set interpretation validates principles,
+including excluded middle, that OWE-200 also tests in other models.
+The main theorem is stated on parsed declarations. The checker separately
+specifies what its byte-level frontend reads.
+[ConLeche, main theorem at the inspected revision](https://github.com/leanprover/con-leche/blob/cd2eceab2e9b10404c663b468639c8aa99d0d1f2/ConLeche/MainTheorem.lean#L102-L107)
+
+Each unrestricted principle needs either a derivation on its stated
+terms or a model of those rules where it fails to establish
+unprovability. Independence also requires showing that its negation
+cannot be proved. For the proposed converse from unique choice to
+binary selection, the specific transfer still needed is to the model
+above where unique choice holds and a countable family of pairs has
+no selector. Park's *Global Choice without Excluded Middle in Dependent
+Type Theory* studies a model that, according to the supplied literature
+report, retains global choice and omits propositional extensionality. The
+intended Omega fragment retains propositional extensionality.
+[Park, arXiv:2610.37498](https://arxiv.org/abs/2610.37498)
+
+## Replaying the historical comparison
 
 Run the scoped check with the pinned toolchain from the repository root.
 
@@ -95,5 +164,22 @@ pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 -ChoiceComparison
 
 The [Lean source](../../../../lean4/Owe200/ChoiceComparison.lean) imports the registered C2 definitions.
 The [axiom census](ChoiceComparison.axioms.txt) is checked after the U0 proof
-and mutation replay. OWE-200 remains open for its other host-strength
-questions and for the checker-specific transfer.
+and mutation replay.
+
+DER-16120 adds finite-domain selection, a propositional fork for EM and WLEM, and the diagonal obstruction to a Boolean selector with computably tracked data and classical predicates. The precise fragments and their relation to the full host are in the [derivation report](../../08_spine/ready_obligations_2026_11_20.md#owe-200--logic-of-finite-observations-and-the-host-model-question).
+
+## All five schemata on diagrams over the fork
+
+Take a root with two incomparable leaves. A data type assigns sets to all three worlds and a function along each root-to-leaf arrow. A map of types commutes with those functions. Predicates on $X$ are subdiagrams of $X$, and term contexts use the same construction over a given base diagram. Conjunction and disjunction use componentwise intersection and union. Implication at a world tests every extension of that world. Existential quantification takes the componentwise image of the witness relation. These operations interpret the intuitionistic predicate fragment. One may fix a set-theoretic universe of small sets when specifying which diagrams the external schemata range over.
+
+Both unique-choice schemata hold for arbitrary such data types. Given a total single-valued subdiagram $R\subseteq X\times Y$, at each world $w$ its component $R_w$ is already the graph of a function $f_w:X_w\to Y_w$. For an arrow $u:w\to v$, stability of $R$ sends $(x,f_w(x))$ to $(X(u)x,Y(u)f_w(x))$ in $R_v$. Uniqueness there gives $f_v(X(u)x)=Y(u)f_w(x)$. Thus the graphs fit together into a map. The identical argument works over any base context, and taking $Y$ to be the constant Boolean diagram gives unique choice into Bool. This proof uses single-valued graphs and covers arbitrarily large small domains.
+
+Let $P$ be the subdiagram of the terminal singleton that is inhabited only at the left leaf. At the root neither $P$ nor $\neg P$ holds. The left leaf rules out $\neg P$ and the right leaf forces $\neg P$, ruling out $\neg\neg P$ at the root. This refutes EM and WLEM. A map from the terminal singleton to constant Bool must give the same Boolean at both leaves, so it cannot classify $P$. This refutes Boolean comprehension on a singleton. DER-16120's fork checks implement the truth tests for this instance. The diagram argument establishes the two positive schemata on every indicated object.
+
+| Logical host | EM | WLEM | BoolComp | UniqueChoiceBool | UniqueChoice |
+|---|---|---|---|---|---|
+| Classical set interpretation above | Holds | Holds | Holds | Holds | Holds |
+| Set diagrams over the fork, with subdiagram predicates | Fails | Fails | Fails | Holds | Holds |
+| Classical predicate fragment with computably tracked data maps | Holds | Holds | Fails on Nat | Fails on Nat to Bool | Fails on Nat to Bool |
+
+Lean4Lean revision `67f63b0c818920dfaed2ad07ccff187a6a8fe1e3` pins Lean `v4.33.0-rc2`. Its theorem `checkType.WF` translates successful type checking to the project's syntactic typing judgment under its well-formedness premises. Applying the fork or symmetric model would require an interpretation of that judgment in the chosen model and an account of how the intended Omega fragment maps to it. [Toolchain at the inspected revision](https://github.com/digama0/lean4lean/blob/67f63b0c818920dfaed2ad07ccff187a6a8fe1e3/lean-toolchain) · [Statement of checkType.WF](https://github.com/digama0/lean4lean/blob/67f63b0c818920dfaed2ad07ccff187a6a8fe1e3/Lean4Lean/Verify/TypeChecker.lean#L215-L216)
