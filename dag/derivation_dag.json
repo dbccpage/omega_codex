@@ -7115,6 +7115,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.ResidueRefinement",
+      "source": "lean4/WitnessedDifference/ResidueRefinement.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "theorems_checked": 134,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BlackHoles.HappyThreeReadings",
+      "source": "lean4/BlackHoles/HappyThreeReadings.lean",
+      "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "theorems_checked": 308,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.EngineObstructionGate",
+      "source": "lean4/WitnessedDifference/EngineObstructionGate.lean",
+      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json",
+      "theorems_checked": 35,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -130538,6 +130568,730 @@
           "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
         ]
       }
+    },
+    {
+      "id": "DER-15020",
+      "code": "HYPOTHESIS-H-T1C-RESIDUE-REFINEMENT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Regime A reasoning refinement: residue monotonicity, separating-step progress, sharp n-1 worst case, and decreasing-multiplicity optimal binary coding (H_refinement reasoning leg)",
+      "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, Reasoning.SummarySufficiency, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): defines ordered conflicting-pair count residueCount F a, constructive inhabited-class count classCount F, maximum fibre readout cardinality maxFibreValues F a, and binary transcript bound minBits d; establishes zero-residue equivalence and boundary cases (residueCount_eq_zero_iff_recoverable, boundary_cases_residue_and_class), monotone non-increase and strict separating-step drop R' + 2 <= R with class increment c + 1 <= c' <= n (residueCount_append_le, classCount_append_ge, separatingStep_progress, firstConflictIndicator_separating), continuation-policy termination in at most n - classCount F_0 steps matched sharply at t = n - 1 by singletonPrefix (continuation_policy_terminates_le_n_sub_classCount, singletonPrefix_residueCount, singletonPrefix_sharp_n_sub_one), and the exact binary transcript lower bound minBits(maxFibreValues F a) <= b (transcript_lower_bound); constructs decreasing-multiplicity alternatingBit achieving simultaneous pair-halving 2*R' <= R and fibre-cardinality halving 2*D' <= D + 1 (alternatingBit_simultaneous_halving), exponential decay 2^t * R_t <= R_0, normalized rational rate R_t / n^2 <= 1 / 2^t <= 1 / t (iterAlternating_residue_exp_decay, iterAlternating_normalized_rate_q), and exact optimal termination at t = minBits D (iterAlternating_exact_optimal_termination); and certifies the n = 20 multiplicity-imbalance countercheck (4,4,4,4,1,1,1,1) where naive heavy/light splitting yields 204 > 166 while alternatingBit yields 132 <= 166 (mult20_countercheck_certified). Scoped explicitly as labelled-table coding on fixed Fin n rather than unseen-label statistical learning. Replayed in exact Rust integer and BigRational arithmetic with killed Lean mutations M01..M03.",
+      "research_map_refs": [
+        "N16",
+        "N28",
+        "N32"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+        "lean_module": "WitnessedDifference.ResidueRefinement",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+        "lean_theorems": [
+          "perm_sum_map",
+          "sum_map_le_sum_map",
+          "sum_map_eq_sum_map",
+          "sum_map_add",
+          "sum_map_const",
+          "sum_map_mul_left",
+          "sum_map_eq_zero_iff",
+          "sum_map_strict_drop_one",
+          "sum_map_strict_drop_two",
+          "filter_length_le_of_imp",
+          "filter_length_lt_of_imp",
+          "filter_length_add_not",
+          "filter_eq_of_pred_eq",
+          "filter_length_eq_zero_iff",
+          "foldl_max_ge_init",
+          "foldl_max_ge_mem",
+          "foldl_max_le",
+          "nodup_get_inj",
+          "perm_cons_eraseFirst",
+          "perm_of_nodup_mem_iff",
+          "nodup_length_le_of_subset",
+          "nodup_flatMap_of_disjoint",
+          "find?_some_spec",
+          "find?_none_spec",
+          "nat_le_two_pow",
+          "same_appendReport_iff",
+          "sameBool_eq_true_iff",
+          "same_refl",
+          "same_symm",
+          "same_trans",
+          "mem_fibreOf_iff",
+          "fibreOf_eq_of_same",
+          "isClassRep_eq_true_iff",
+          "residueCount_eq_zero_iff_recoverable",
+          "boundary_cases_residue_and_class",
+          "residueCount_append_le",
+          "classCount_le_n",
+          "classCount_append_ge",
+          "findLeastFrom_spec",
+          "leastInPred_spec",
+          "separatingStep_progress",
+          "firstConflictPair_some_of_pos",
+          "firstConflictIndicator_separating",
+          "continuation_policy_terminates_le_n_sub_classCount",
+          "singletonPrefix_same_iff",
+          "finRange_ge_count",
+          "singletonPrefix_residueCount",
+          "singletonPrefix_sharp_n_sub_one",
+          "distinctValsIn_aux_spec",
+          "distinctValsIn_nodup",
+          "mem_distinctValsIn_iff",
+          "find_range'_spec",
+          "le_two_pow_minBits",
+          "minBits_le_of_le_two_pow",
+          "minBits_small_values",
+          "bitsToFin_injective",
+          "findRecordWithVal_spec",
+          "transcript_lower_bound",
+          "insertByDesc_perm",
+          "sortByDesc_perm",
+          "insertByDesc_sorted",
+          "sortByDesc_sorted",
+          "evenSub_nil",
+          "oddSub_nil",
+          "evenSub_singleton",
+          "oddSub_singleton",
+          "evenSub_cons_cons",
+          "oddSub_cons_cons",
+          "list_two_step_ind",
+          "evenSub_map",
+          "oddSub_map",
+          "evenSub_oddSub_lengths",
+          "evenSub_oddSub_perm",
+          "alternating_sum_bounds",
+          "headD_sq_le_sum_sq",
+          "nat_parallelogram_sq",
+          "indexIn_even_iff_mem_evenSub",
+          "valWeight_cons",
+          "sum_valWeight_eq_length",
+          "listResidue_add_sumSq_eq_len_sq",
+          "single_fibre_alternating_halving",
+          "residueCount_eq_sum_classReps",
+          "alternatingBit_simultaneous_halving",
+          "iterAlternating_residue_exp_decay",
+          "iterAlternating_maxFibreValues_le_one",
+          "recoverable_of_maxFibreValues_le_one",
+          "iterAlternating_exact_optimal_termination",
+          "mult20_countercheck_certified",
+          "q_le_refl",
+          "q_le_trans",
+          "q_add_le_add",
+          "q_mul_le_mul_of_nonneg_left",
+          "q_mul_le_mul_of_nonneg_right",
+          "natToQ_nonneg",
+          "natToQ_pos",
+          "natToQ_add",
+          "natToQ_mul",
+          "natToQ_le",
+          "residueCount_le_sq",
+          "iterAlternating_normalized_rate_q"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+          "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_15020_residue_refinement.md"
+        ],
+        "rust_correspondence": "Replays Regime A monotonicity, strict separating progress, sharp n-1 singleton prefix, decreasing-multiplicity alternatingBit schedule, and the n = 20 multiplicity-imbalance countercheck (R0=332, naive=204, alternating=132, R3=0) using checked integer and BigRational arithmetic with zero floats and typed Refused paths.",
+        "rust_modules": [
+          "code/rust/src/spine/information/residue_refinement.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-15021",
+      "code": "HYPOTHESIS-H-T1C-SAMPLE-VS-DRIFT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Regime B fixed-population sample coverage bounds vs Regime C row-preserving record-growth drift stalls (H_refinement reasoning leg)",
+      "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, Reasoning.SummarySufficiency, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): separates fixed-population sampling under a fibre-constant report (Regime B) from row-preserving record growth under fixed channels (Regime C). For Regime B, constructs Option Int sampleDecode with soundness, visited exactness, unvisitedCount monotonicity, and sharp n - w_min + 1 distinct-draw coverage (sampleDecode_sound, sampleDecode_visited_exact, unvisitedCount_mono, distinct_draws_cover_all_fibres, distinct_draws_worst_case_sharp); establishes the division-free Bernoulli core (v - u)^N (v + N u) <= v^(N + 1) (nat_bernoulli_inv_bound) and exact rational bound (1 - p)^N <= 1 / (1 + N p) (q_one_sub_pow_le_inv) across three explicitly separated miss measures -- named-fibre miss, expected missing mass, and c-scaled all-fibre union miss (named_fibre_miss_bound, expected_missing_mass_bound, all_fibre_union_miss_bound) -- with the c = 2 equiprobable countercheck refuting the unscaled 1 / (1 + N p_min) all-fibre claim (two_equiprobable_fibres_refutes_unscaled_all_fibre_bound), plus without-replacement binomial domination C(n - w, N) * n^N <= C(n, N) * (n - w)^N (without_replacement_binomial_le_iid). For Regime C, establishes the exact one-record residue accounting law R_{N+1} = R_N + 2 * conflictsWithLast (record_append_residue_law), duplicate-channel stall R_t = 2 (duplicate_channel_stall), quadratic drift return family R_N = N(N - 1) refuting every C / N^k (k >= 1) polynomial decay bound (drift_return_family_quadratic_residue, drift_return_refutes_every_polynomial_decay), and fixed-capacity b-bit modulo collision for n > 2^b (fixed_capacity_modulo_collision). Replayed in exact BigInt/BigRational Rust across 818 without-replacement grid points with killed Lean mutations M04..M05.",
+      "research_map_refs": [
+        "N16",
+        "N28",
+        "N32"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+        "lean_module": "WitnessedDifference.ResidueRefinement",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+        "lean_theorems": [
+          "qPow_succ",
+          "qPow_nonneg",
+          "qPow_mono",
+          "sampleDecode_sound",
+          "sampleDecode_visited_exact",
+          "unvisitedCount_mono",
+          "distinct_draws_cover_all_fibres",
+          "distinct_draws_sharp_of_min_fibre",
+          "distinct_draws_worst_case_sharp",
+          "list_filter_true",
+          "distinct_draws_single_fibre_sharp",
+          "nat_bernoulli_inv_bound",
+          "q_one_sub_pow_mul_le_one",
+          "q_one_sub_pow_le_inv",
+          "named_fibre_miss_bound",
+          "expected_missing_mass_bound",
+          "all_fibre_union_miss_bound",
+          "two_equiprobable_fibres_refutes_unscaled_all_fibre_bound",
+          "fact_pos",
+          "fallFact_eq_zero_of_lt",
+          "fallFact_succ_recurrence",
+          "choose_mul_fact_eq_fallFact",
+          "without_replacement_binomial_le_iid",
+          "record_append_residue_law",
+          "duplicate_channel_stall",
+          "drift_return_family_quadratic_residue",
+          "drift_return_refutes_every_polynomial_decay",
+          "fixed_capacity_modulo_collision"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+          "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_15021_sample_vs_drift.md"
+        ],
+        "rust_correspondence": "Replays Option<i128> sample decoding, n - w_min + 1 sharpness, exact rational Bernoulli/coverage bounds across three separated miss measures, 818 without-replacement binomial grid points, duplicate-channel stalls, quadratic drift non-decay, and modulo collisions with zero floats.",
+        "rust_modules": [
+          "code/rust/src/spine/information/residue_refinement.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-15022",
+      "code": "HYPOTHESIS-H-T1C-CONTINUATION-RECOVERY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Exploratory finite operational continuation recovery and minimal supplementary channel cardinality (H_participation operational slice; OWE-11004 stays open)",
+      "statement": "In lean4/WitnessedDifference/ResidueRefinement.lean (Wave 2 Test 1c exploratory operational slice, claim_version v1; imports Reasoning.ReportClosure and Reasoning.ReportDescent; dependencies within propext and Quot.sound): isolates a strictly finite operational report-descent question with zero interpretive or experiential claims, leaving OWE-11004 completely open. Given transmitted : Fin n -> K and allowed : Fin n -> (Fin k -> Bool), defines ContinuationEquiv, ContinuationDescends, and RecoversContinuation; establishes constructive descent equivalence via bounded lookup findContinuation (findContinuation_spec, continuation_descends_iff_fibre_constant) and joint supplementary recovery equivalence (recoversContinuation_iff_joint_fibre_constant); establishes the exact pigeonhole cardinality lower bound j <= m for any supplementary channel supp : Fin n -> Fin m separating j distinct continuation profiles inside one transmitted fibre (continuation_channel_lower_bound); and exhibits concrete minimal-cardinality witnesses at n = 2 (m_min = 2) and n = 3 (m_min = 3) (twoState_continuation_recovery_exact_min, threeState_continuation_recovery_exact_min). Replayed in exact Rust with exhaustive falsification of all 2^3 = 8 binary channels at n = 3 and killed Lean mutation M06.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ResidueRefinement.lean",
+        "lean_module": "WitnessedDifference.ResidueRefinement",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+        "lean_theorems": [
+          "findContinuation_spec",
+          "continuation_descends_iff_fibre_constant",
+          "recoversContinuation_iff_joint_fibre_constant",
+          "continuation_channel_lower_bound",
+          "twoState_continuation_recovery_exact_min",
+          "threeState_continuation_recovery_exact_min"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
+          "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_15022_continuation_recovery.md"
+        ],
+        "rust_correspondence": "Replays finite operational continuation recovery on n = 2 (m_min = 2), n = 3 (m_min = 3 with exhaustive 8-channel binary falsification), and multi-fibre n = 5 (max fibre profile count 3) tables with zero floats and typed Refused paths.",
+        "rust_modules": [
+          "code/rust/src/spine/information/residue_refinement.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-15040",
+      "code": "HYPOTHESIS-H-T3-HAPPY-SIGNED-REFERENCE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Signed 20-qubit HaPPY stabilizer reference, Bell contraction Y^T = -Y, frozen PartnerCert ReportDescent bounds, and three discriminating controls (H_bridge slice 1/3)",
+      "statement": "In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 1/3, claim_version v1; imports BlackHoles.HappyMincut, Reasoning.ReportDescent, Reasoning.ReportClosure, WitnessedDifference.LocalGlobalObstructionSchema, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): constructs the phase-carrying Z/4 signed Pauli group checked against explicit 2 x 2 Gaussian-integer matrices (pauli_mul_matches_2x2_matrices); establishes canonicalSignedGens20 consistency with unsigned boundaryGens20 (canonicalSignedGens20_eq_lit, canonicalSignedGens20_matches_boundaryGens20, canonicalBasisFast20_eq_lit), zero-contraction Bell refusal (zero_contraction_refused_example), 6-pentagon incremental sewing (sew_full_happy_patch_matches_canonical), and the Y^T = -Y Bell transpose requirement on Y-carrying contractions (resew_canonical_and_y_transpose_required); establishes constructive ReportDescent upper and 2^M_partner <= K lower memory bounds and rank-deficit identities for frozen Z-probe partner correction (partnerCert_sound_answers, partnerCert_sound_lower_bound, rank_add_memory); and verifies three discriminating controls -- Control 1 unfiltered Bell wires c = 1..4 with (c_grav, S_QM, M_partner) = (c, c, c) (control1_unfiltered_bell_1_to_4), Control 2 two-wire symplectic loss separating M_partner = 0 from S_QM = 1 at t = 1 (control2_symplectic_loss_separates_m_partner_from_s_qm, control2_symplectic_loss_report_descent), and Control 3 literal complement-report parity obstruction disagreeing with S_QM on all 200 odd intervals (complement_report_parity_obstruction, control3_complement_report_disagrees_200_odd_intervals). Replayed in exact checked Rust integer arithmetic with killed Lean mutations M01..M02.",
+      "research_map_refs": [
+        "N28",
+        "N31"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+        "lean_module": "BlackHoles.HappyThreeReadings",
+        "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+        "lean_theorems": [
+          "xorB_length",
+          "bool_xor_4",
+          "dotB_xor_left",
+          "dotB_xor_right",
+          "dotB_rep_false_left",
+          "dotB_rep_false_right",
+          "natToBools_length",
+          "boolsToNat_lt",
+          "bit_add_two_div",
+          "natToBools_boolsToNat",
+          "boolsToNat_inj",
+          "pauli_mul_matches_2x2_matrices",
+          "canonicalSignedGens20_eq_lit",
+          "canonicalSignedGens20_matches_boundaryGens20",
+          "firstBit40Fast_ok",
+          "nzPop24_eq",
+          "nzPop20_eq",
+          "nat_div2_lt",
+          "natToBools_zero",
+          "testBit_zero_eq",
+          "bit0_shiftRight_eq",
+          "mod2_beq1_xor",
+          "natToBools_xor",
+          "and_mod_two_pow",
+          "and_div_two_pow",
+          "testBit_15",
+          "mod16_eq_and15",
+          "natToBools_4_split",
+          "xor_mod2_eq_add_mod2",
+          "popBoolList_cons",
+          "popBoolList_append",
+          "popBoolList_4_mod16",
+          "popBoolList_4_eq",
+          "popBoolList_natToBools_20",
+          "pop24_lt_2_20",
+          "and_beq1_eq",
+          "sp_step_dph_cases",
+          "spMulAuxFast_natToBools",
+          "spMulFast_unpack",
+          "boolAt_natToBools",
+          "spFirstXZ_replicate_false",
+          "spnFirstXZ_go_eq",
+          "spnFirstXZ_lt",
+          "natToBools_any_true",
+          "reduceFold_unpack",
+          "spnBuildBasis20_unpack",
+          "spContainsFast_unpack",
+          "canBasisNat20_bounds",
+          "spnBuildBasis20_eq_nat",
+          "unpackBasis20_eq_lit",
+          "canGensNat20_matches_lit",
+          "canonicalBasisFast20_eq_lit",
+          "zero_contraction_refused_example",
+          "sew_full_happy_patch_matches_canonical",
+          "bulk_f0_ok",
+          "bulk_t0_ok",
+          "bulk_f2_ok",
+          "bulk_t2_ok",
+          "bulk_f6_ok",
+          "bulk_t15_ok",
+          "bulkSideCached_eq",
+          "buildCutSidesCached_eq",
+          "resew_canonical_and_y_transpose_required",
+          "pent5Nat_matches_pentagonSigned5",
+          "evalRowsB_lt",
+          "xorComboB_length",
+          "dotB_xorComboB",
+          "dotB_xor_listZeroB",
+          "nat_beq_self",
+          "dotB_xor_unitB",
+          "list_all_enum_at",
+          "list_all_range_at",
+          "listGetD_mem",
+          "listGetD_map",
+          "natToBools_evalRowsB",
+          "natToBools_evalRowsB_map",
+          "partnerCert_sound_answers",
+          "boolsToNat_natToBools",
+          "xorB_cancel_right",
+          "eq_of_boolAt_eq",
+          "partnerCert_sound_lower_bound",
+          "reduceNat_cons",
+          "reduceStep_eq",
+          "testBit_two_pow_eq",
+          "land_two_pow_bne_zero",
+          "land_two_pow_eq_zero_iff",
+          "xor_land_two_pow_eq_zero",
+          "reduceStep_xor_pow2",
+          "lowestBit_is_pow2",
+          "reduceNat_zero",
+          "reduceNat_xor",
+          "reduceNat_clears_pivots",
+          "reduceNat_eq_self_of_clear",
+          "reduceNat_mem_zero",
+          "validBasis_insertPivotNat",
+          "reduceNat_insertPivotNat_zero",
+          "reduceNat_insertPivotNat_self",
+          "inSpanNat_mono",
+          "reduceNat_xor_inSpan",
+          "foldl_insertPivotNat_spec",
+          "inSpanNat_iff_reduceNat_zero",
+          "coordsBasis_lt",
+          "reduceNat_evalBasis_zero",
+          "evalBasis_inj",
+          "evalBasis_coordsBasis",
+          "two_pow_le_imp_le",
+          "validBasis_length_le_of_kernel_imp",
+          "gf2RankNat_eq_of_span_eq",
+          "packBoolRow_eq_boolsToNat",
+          "mod_two_beq_one_eq_testBit_zero",
+          "natToBools_xor_eq",
+          "xor_lt_two_pow",
+          "packBoolRow_xorB",
+          "packBoolRow_replicate_false",
+          "inSpanNat_pack_xorComboB",
+          "dotB_natToBools_inSpan_false",
+          "unitDotSpecB_at",
+          "foldl_insertPivotNat_append_indep",
+          "mem_exists_listGetD",
+          "partnerCert_gf2RankB_additivity",
+          "rank_add_memory",
+          "control1_unfiltered_bell_1_to_4",
+          "control2_symplectic_loss_separates_m_partner_from_s_qm",
+          "control2_symplectic_loss_report_descent",
+          "complement_report_parity_obstruction",
+          "control3_complement_report_disagrees_200_odd_intervals"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+          "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_15040_happy_signed_reference.md"
+        ],
+        "rust_correspondence": "Replays 16 single-qubit signed Pauli matrix products, 6-pentagon Bell sewing with Y^T = -Y verification at (0, 10, 6), zero-contraction CutRefused refusal, unfiltered Bell Controls c = 1..5, Control 2 symplectic separation (S_QM = 1 vs M_partner = 0), and Control 3 200/200 odd-interval disagreement with zero floats.",
+        "rust_modules": [
+          "code/rust/src/spine/information/happy_three_readings.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-15041",
+      "code": "HYPOTHESIS-H-T3-HAPPY-JOINT-AUDIT",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "Complete 380-interval and 410-minimizer-pair HaPPY joint audit, 16 kernel-verified PartnerCert witnesses, and tie-sensitivity analysis (H_bridge slice 2/3)",
+      "statement": "In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 2/3, claim_version v1; imports BlackHoles.HappyMincut, Reasoning.ReportDescent, and Reasoning.ReportClosure; dependencies within propext and Quot.sound): reconciles all 380 contiguous proper boundary intervals (340 equalities S_QM = c_grav, 40 unit deficits S_QM + 1 = c_grav, cut histogram [50, 90, 110, 100, 30], deficit lengths [5, 10, 10, 10, 5], first mismatch (0, 10) in start-major order and (2, 8) in length-major order) with all 410 minimizing (start, len, mask) pairs across 64 bulk masks per interval, including 30 tied intervals and 70 minimizer pairs inside the 40 deficit intervals (happy_baseline_380_410_and_d5_orbits_exact, happy_baseline_380_410_exact, happy_allIntervals380_mincut_matches_minMasksNoMod); certifies 16 compact PartnerCert witness pairs (8 deficit orbit representatives, 6 equality representatives, and 2 D_5-mapped images) bound to minMasksNoMod and buildCutSidesCached with constructive ReportDescent 2^M_partner <= K lower bounds over Fin (2^20) (witnessCerts16_full_happy_binding_and_specs_ok, happy_witness_audit_exact, happy_witness_pairs_report_descent_bounds); and certifies tie invariance of M_partner and (dim E, dim ker f) vs tie asymmetry of (u, v) and side-B probe defect d_0_b on (0, 10, 6) vs (0, 10, 15). Exhaustive Rust replay checks all 410/410 minimizer pairs (M_partner = S_QM, dim_ker_f = 0, z_x0_feasible = true, tie_m_partner = 0/30, tie_uv = 30/30, tie_b_cl = 30/30) with killed Lean mutations M03 and M06.",
+      "research_map_refs": [
+        "N28",
+        "N31"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+        "lean_module": "BlackHoles.HappyThreeReadings",
+        "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+        "lean_theorems": [
+          "upd_lt",
+          "upd_eq",
+          "upd_gt",
+          "updList_updList",
+          "bfStep0_step_eq",
+          "bfStep0_eq_bestFor5",
+          "bfStep0_combine",
+          "bfStep0_shift",
+          "bfStep0_cost_le",
+          "fbStep0_eq",
+          "fbStep1_eq",
+          "fbStep2_eq",
+          "fbStep3_eq",
+          "foldBest32_eq_bestFor5",
+          "allMinMasks64OfCounts_eq_minMasksOfCounts",
+          "bool_eq_of_iff",
+          "sub_lt_iff_of_le",
+          "inIntFast_eq_inContiguousInterval",
+          "mod20_ge",
+          "inContiguousInterval_shift4",
+          "boundaryGens20Lit_eq_can",
+          "boundaryGens20Lit_eq_boundaryGens20",
+          "xorComboNat_go_nil",
+          "xorComboNat_go_acc",
+          "xorB_rep_false_left",
+          "xorComboB_eq_natToBools",
+          "listGetD_map_nat",
+          "dotB_append",
+          "dotB_4_mod16",
+          "dotB_4_mod16_eq",
+          "dotB_natToBools_20",
+          "unitDotSpecB_eq_enum",
+          "listEnumAux_map",
+          "verifyPartnerCertNat_sound",
+          "bdryColMasks40Lit_eq",
+          "and_xor_distrib_nat",
+          "xorComboNat_go_map_and",
+          "xorComboNat_map_and",
+          "xorComboNat_step",
+          "testBit_colMask_step",
+          "xorComboNat_testBit_eq_dotB",
+          "xorComboNat_bdry_testBit",
+          "xorComboNat_go_lt_pow2",
+          "xorComboNat_lt_pow2",
+          "bdry_lt_2_40",
+          "listEnumAux_append",
+          "listEnum_range_map",
+          "active_cols_iff_rowsA_zero",
+          "mincut76_masks_s_of",
+          "mincut76_masks_s0_ok",
+          "mincut76_masks_s1_ok",
+          "mincut76_masks_s2_ok",
+          "mincut76_masks_s3_ok",
+          "range20_eq_chunks",
+          "allIntervals380_eq_chunks",
+          "bestStep_fst",
+          "bestStep_base",
+          "minMasksOfCounts_fst_eq",
+          "intervalMincut_of_counts_eq",
+          "mincutChunk_eq_fast",
+          "pair_beq_same_snd",
+          "foldl_map_pair_len",
+          "d5Orbit_len_eq",
+          "d5SizesChunk_of_fast",
+          "filter_range4_ext",
+          "min_sub_max_add4",
+          "max_add4",
+          "blockOverlap20_lt16_fast",
+          "blockOverlap20_16_fast",
+          "aCountsFast_shift4",
+          "happyCounts_shift4",
+          "happyCounts_chunk_step",
+          "happyCounts_eq_fast",
+          "happyCountsFast_c0_ok",
+          "happyCounts_c0_ok",
+          "happyCounts_c1_ok",
+          "happyCounts_c2_ok",
+          "happyCounts_c3_ok",
+          "happyCounts_c4_ok",
+          "bestFor5Step_props",
+          "bestFor5_eq_steps",
+          "bestFor5_summary",
+          "insertSortedUnique_mem",
+          "insertSortedUnique_len_of_not_mem",
+          "mergeSortedNats_mem",
+          "mergeSortedNats_len_disj",
+          "minMasksOfCounts_summary",
+          "minMasksOfCounts_rot",
+          "list_foldl_ext_map",
+          "list_filter_len_ext_map",
+          "mincutChunkFast_of_shift",
+          "allIntervalsChunk_shift",
+          "mincutChunkFast_step",
+          "mincutFast_c0_ok",
+          "mincutFast_c1_ok",
+          "mincutFast_c2_ok",
+          "mincutFast_c3_ok",
+          "mincutFast_c4_ok",
+          "mincut_c0_ok",
+          "mincut_c1_ok",
+          "mincut_c2_ok",
+          "mincut_c3_ok",
+          "mincut_c4_ok",
+          "baseline_part1_ok",
+          "repDef5_ok",
+          "repEq6_ok",
+          "baseline_part4_ok",
+          "happy_baseline_380_410_and_d5_orbits_exact",
+          "witnessCert01_ok",
+          "witnessCert02_ok",
+          "witnessCert03_ok",
+          "witnessCert04_ok",
+          "witnessCert05_ok",
+          "witnessCert06_ok",
+          "witnessCert07_ok",
+          "witnessCert08_ok",
+          "witnessCert09_ok",
+          "witnessCert10_ok",
+          "witnessCert11_ok",
+          "witnessCert12_ok",
+          "witnessCert13_ok",
+          "witnessCert14_ok",
+          "witnessCert15_ok",
+          "witnessCert16_ok",
+          "witnessCerts16_specs_ok",
+          "witnessCerts16_all_valid",
+          "witnessCerts16_full_happy_binding_and_specs_ok",
+          "partnerCert_of_compact",
+          "witnessCerts16_all_partner_ok",
+          "list_take_map",
+          "list_drop_map",
+          "summarizeWitnessAuditsCore_meta",
+          "witnessCerts16_summary_core_ok",
+          "happy_witness_summary_eq",
+          "happy_witness_audit_exact",
+          "happy_baseline_380_410_exact",
+          "happy_allIntervals380_mincut_matches_minMasksNoMod",
+          "happy_witness_pairs_report_descent_bounds"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+          "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_15041_happy_joint_audit.md"
+        ],
+        "rust_correspondence": "Exhaustively audits all 380 boundary intervals and all 410/410 minimizing surface masks, re-sewing every pair to canonicalSignedGens20 and verifying c_grav = m_partner + (c_grav - dim_e) + dim_ker_f, c_grav = s_qm + u + v - h - t, z_x0_feasible = true, and all 30 tied intervals with zero floats.",
+        "rust_modules": [
+          "code/rust/src/spine/information/happy_three_readings.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-15042",
+      "code": "HYPOTHESIS-H-T3-HAPPY-MECHANISMS-ORBITS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "title": "HaPPY deficit mechanism classification, strict F_2 cohomology gate on star_6 vs C_3, |D_5| = 10 orbit partition, and TFQM / Gate 0 Regge-to-cut scope (H_bridge slice 3/3)",
+      "statement": "In lean4/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 3/3, claim_version v1; imports BlackHoles.HappyMincut, WitnessedDifference.LocalGlobalObstructionSchema, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): classifies strict S_QM < c_grav deficits across four mechanisms showing Mechanism A (missing Z-probe domain c_grav - dim E = 1) paired with Mechanism C (feasible cut-assignment E-probe collision d_0_e = 1) while Mechanism B (dim ker f = 0), Mechanism D (symplectic t = 0), and global collision d_0_all = 0 vanish across all 8 Lean orbit representatives and all 70/70 Rust deficit pairs (happy_witness_identities_ties_and_mechanisms); enforces the strict F_2 cohomology gate verifying H^1(star_6; F_2) = 0 (d0 surjects onto all 32 1-cochains, zero valid (z, w) witnesses) contrasted with positive C_3 and twoLoopOneFace witnesses (cohomology_gate_star6_trivial_vs_c3_witness); certifies |D_5| = 10 stabilizer invariance, orbit sizes in {5, 10}, 5 deficit orbits [10, 10, 5, 10, 5], covariance on orbit images, and the reflection off-by-one negative control (happy_d5_orbits_and_covariance_reps, bad_reflection_off_by_one_breaks_deficit); and ports the core-compatible Renyi defect algebra ((n - 1)/(2n)) S_1, orthogonal code codimensions, and disconnected mutual-information witnesses from TFQM@8938928218 over Q together with Gate 0 W_6 Regge-to-cut squared-area separation 9/8 vs 3/2 (tfqm_renyi_defect_formula, tfqm_renyi_defect_pos_of_gt_one, tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths, tfqm_code_orthogonal_codimensions, happy_disconnected_mutual_information_witnesses, gate0_regge_to_cut_scope_separation). Replayed in exact Rust with killed Lean mutations M04..M05.",
+      "research_map_refs": [
+        "N18",
+        "N28",
+        "N31"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/BlackHoles/HappyThreeReadings.lean",
+        "lean_module": "BlackHoles.HappyThreeReadings",
+        "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+        "lean_theorems": [
+          "allIntervalsChunk_s_lt_20",
+          "mem_of_contains_true",
+          "foldl_dedup_nodup_len",
+          "orb10_elt_inj",
+          "list_nodup_map_on",
+          "d5RawLen_ne_mod4",
+          "d5RawLen_eq_mod4_ok",
+          "d5RawLen_all_5_or_10",
+          "d5SizesChunk_of_raw",
+          "d5_c0_ok",
+          "d5_c1_ok",
+          "d5_c2_ok",
+          "d5_c3_ok",
+          "d5_c4_ok",
+          "baseline_part2_ok",
+          "d5GroupGenMap_ok",
+          "d5GroupStabRotMap_eq",
+          "d5GroupStabReflMap_eq",
+          "d5GroupStabNat_bounds",
+          "d5GroupStabRotNat_ok",
+          "d5GroupStabReflNat_ok",
+          "list_all_comp_fun",
+          "d5GroupStabRot_ok",
+          "d5GroupStabRefl_ok",
+          "baseline_part3_ok",
+          "happy_d5_orbits_and_covariance_reps",
+          "happy_witness_identities_ties_and_mechanisms",
+          "allBoolVecs_length",
+          "dotB_false5",
+          "star6_d0_section",
+          "star6_no_witness",
+          "checkCohomologyWitness_shapes_sound",
+          "malformed_cohomology_dim_rejected",
+          "cohomology_gate_star6_trivial_vs_c3_witness",
+          "bad_reflection_off_by_one_breaks_deficit",
+          "q_lit_lt",
+          "tfqm_renyi_defect_formula",
+          "q_sub_pos",
+          "q_pos_of_gt_one",
+          "tfqm_renyi_defect_pos_of_gt_one",
+          "tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths",
+          "tfqm_code_orthogonal_codimensions",
+          "happy_disconnected_mutual_information_witnesses",
+          "gate0_regge_to_cut_scope_separation"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
+          "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md"
+        ],
+        "rust_correspondence": "Replays 70/70 deficit mechanism classification with explicit feasible collision vectors, star_6 vs C_3 / twoLoopOneFace cohomology gate, 410-pair D_5 covariance and D_5 x Z_2 orbits [10, 20, 10], and CheckedRat Renyi defect / W_6 Heron area checks with zero floats.",
+        "rust_modules": [
+          "code/rust/src/spine/information/happy_three_readings.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-15050",
+      "code": "HYPOTHESIS-H-T4-ENGINE-OBSTRUCTION-GATE",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Wave 2 Test 4 Lean adapter and anomalon#1715 provenance link: image-scoped Factor/MinResidue decision, Stage A/B separation, and F_2 dual-mask soundness (H_transfer; OWE-11000 stays open)",
+      "statement": "In lean4/WitnessedDifference/EngineObstructionGate.lean (Wave 2 Test 4, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, and WitnessedDifference.LocalGlobalObstructionSchema; dependencies within propext and Quot.sound): formalizes the finite obstruction gate bridging omega_codex DER-14502 / DER-13002..13004 to the live Woland + Hella gate implemented in anomalon PR #1715 (commit bf2add110785df7065f454e35776774e0c5346c9; held-out frozen 60-case benchmark Total=60, TP=21, TN=39, FP=0, FN=0; 544 Rust + 72 pytest passed across 23 files) while keeping OWE-11000 explicitly open pending merge and deployment onto anomalon main. Defines image-scoped deduplicated Factor q a returning none on unseen reports and valid over Empty at n = 0 (factor_empty_over_empty_carrier, factor_unseen_none), lex-first MinResidue q a with mutual exclusion and pair uniqueness (factor_minResidue_exclusive, minResidue_unique_pair), and total constructive Stage B decision decideTable with exact fibre-constancy equivalences (nonempty_factor_iff_fibre_constant, nonempty_minResidue_iff_not_fibre_constant); establishes 3-way Stage A / Stage B separation ensuring Stage A refusals never emit or fabricate Stage B witnesses (stageA_refusal_never_emits_stageB, stageB_total_when_stageA_ok); constructs explicit adapters to ReportClosure.Recoverable, ReportDescent.Descends, and LocalGlobalObstructionSchema.reasoningClosureInstance verified on r12 vs a3 (factor_iff_recoverable_and_descends, adapter_to_localGlobalObstructionSchema, adapter_r12_decideTable); and establishes F_2 parity dual-mask soundness, exclusivity, C_3 and 6x9 Mermin-Peres witnesses, and declared conjunction soundness (dotF2_transpose, parity_dual_mask_sound, parity_solution_dual_mask_exclusive, cycle3_parity_dual_mask_witness, mermin_peres_parity_separation, conjunction_witness_obstruction_exclusive, conjunction_requires_both_positive). Replayed in exact checked Rust verifying pinned git blob 17dab78b:dag/derivation_dag.json SHA-256 and anomalon#1715 provenance with 6/6 killed Lean mutations M01..M06.",
+      "research_map_refs": [
+        "N18",
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EngineObstructionGate.lean",
+        "lean_module": "WitnessedDifference.EngineObstructionGate",
+        "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json",
+        "lean_theorems": [
+          "lookupRow_nil",
+          "mem_of_lookupRow_eq_some",
+          "lookupRow_eq_none_iff_not_mem_keys",
+          "lookupRow_append_of_some",
+          "lookupRow_append_of_none",
+          "factor_empty_over_empty_carrier",
+          "factor_unseen_none",
+          "factor_implies_fibre_constant",
+          "factor_minResidue_exclusive",
+          "minResidue_unique_pair",
+          "findCollisionJ_some",
+          "findCollisionJ_none",
+          "findMinCollisionFrom_some",
+          "findMinCollisionFrom_none",
+          "buildFactorRowsAux_spec",
+          "nonempty_factor_iff_fibre_constant",
+          "nonempty_minResidue_iff_not_fibre_constant",
+          "stageA_refusal_never_emits_stageB",
+          "stageB_total_when_stageA_ok",
+          "factor_iff_recoverable_and_descends",
+          "adapter_to_localGlobalObstructionSchema",
+          "adapter_r12_decideTable",
+          "xorList_map_xor",
+          "xorList_map_false",
+          "xorList_map_and_left",
+          "xorList_map_and_right",
+          "xorList_swap",
+          "dotF2_zero_left",
+          "dotF2_transpose",
+          "parity_dual_mask_sound",
+          "parity_solution_dual_mask_exclusive",
+          "cycle3_parity_dual_mask_witness",
+          "mermin_peres_parity_separation",
+          "conjunction_witness_obstruction_exclusive",
+          "conjunction_requires_both_positive"
+        ],
+        "rust_checks": [
+          "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+          "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md"
+        ],
+        "rust_correspondence": "Replays image-scoped Factor/MinResidue decision, Stage A/B precedence, F_2 parity dual-mask and conjunction soundness, pinned 17dab78b:dag/derivation_dag.json git blob SHA-256 verification, and anomalon#1715 provenance binding with zero floats and typed Refused paths.",
+        "rust_modules": [
+          "code/rust/src/spine/information/engine_obstruction_gate.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -178684,6 +179438,240 @@
       "to": "OWE-10701",
       "kind": "motivates_bridge",
       "note": "Certifies the radical-free rational algebraic core of d = 3 and d = 4 Schlafli and narrows OWE-10701 part (a) to an analytic differentiable-angle realization while keeping OWE-10701 open."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15020",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core host types, arithmetic, propext, and Quot.sound for Regime A reasoning refinement and optimal binary coding."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15021",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core host types, rational/combinatorial arithmetic, propext, and Quot.sound for Regime B sample coverage vs Regime C drift stalls."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15022",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core host types, finite lookup, propext, and Quot.sound for finite operational continuation recovery."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15040",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core host types, bit/phase arithmetic, propext, and Quot.sound for signed HaPPY reference, PartnerCert bounds, and Controls 1..3."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15041",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core host types, finite enumeration, propext, and Quot.sound for the 380-interval and 410-minimizer-pair HaPPY joint audit."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15042",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core host types, F_2/Q arithmetic, propext, and Quot.sound for HaPPY deficit mechanisms, cohomology gate, D_5 orbits, and Regge scope."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-15050",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean 4.33.0 core host types, decidable equality, propext, and Quot.sound for the engine obstruction gate adapter and F_2 dual-mask soundness."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-15020",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportClosure for Fam, Same, Recoverable, and joint report closure."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-15020",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportDescent for finite fibre-constancy and pigeonhole memory lower bounds."
+    },
+    {
+      "from": "DER-13010",
+      "to": "DER-15020",
+      "kind": "derives",
+      "note": "Imports Reasoning.SummarySufficiency for quotient sufficiency context."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-15020",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.FiniteHermitianization for exact rational field Q normalized rate bounds."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-15021",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportClosure for row-preserving record growth and duplicate-channel stalls."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-15021",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportDescent for FibreConstant sample decoding."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-15021",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.FiniteHermitianization for exact rational Q coverage and drift non-decay inequalities."
+    },
+    {
+      "from": "DER-15020",
+      "to": "DER-15021",
+      "kind": "derives",
+      "note": "Uses residueCount and Q order lemmas from DER-15020 to contrast Regime B coverage decay with Regime C record-growth stalls."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-15022",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportClosure alongside Reasoning.ReportDescent in WitnessedDifference.ResidueRefinement."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-15022",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportDescent.fin_injective_le for exact continuation supplementary channel lower bounds."
+    },
+    {
+      "from": "DER-15020",
+      "to": "DER-15022",
+      "kind": "derives",
+      "note": "Resides in WitnessedDifference.ResidueRefinement building on constructive finite lookup discipline from DER-15020."
+    },
+    {
+      "from": "DER-12801",
+      "to": "DER-15040",
+      "kind": "derives",
+      "note": "Imports BlackHoles.HappyMincut for boundaryGens20, intervalEntropy, intervalMincut, and allIntervals380."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-15040",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportDescent for Answers and fin_injective_le in PartnerCert memory lower bounds."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-15040",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportClosure for report-closure comparison context."
+    },
+    {
+      "from": "DER-14502",
+      "to": "DER-15040",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.LocalGlobalObstructionSchema for shared obstruction-schema alignment."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-15040",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.FiniteHermitianization alongside BlackHoles.HappyThreeReadings."
+    },
+    {
+      "from": "DER-12801",
+      "to": "DER-15041",
+      "kind": "derives",
+      "note": "Reconciles the 380-interval baseline of BlackHoles.HappyMincut with all 410 minimizing bulk cut masks."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-15041",
+      "kind": "derives",
+      "note": "Applies ReportDescent Answers and 2^M_partner <= K bounds across all 16 kernel-verified PartnerCert witness pairs."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-15041",
+      "kind": "derives",
+      "note": "Applies report-closure comparison across cut-open boundary families."
+    },
+    {
+      "from": "DER-15040",
+      "to": "DER-15041",
+      "kind": "derives",
+      "note": "Uses the signed HaPPY reference, Bell sewing, and PartnerCert soundness theorems from DER-15040."
+    },
+    {
+      "from": "DER-12801",
+      "to": "DER-15042",
+      "kind": "derives",
+      "note": "Classifies the 40 unit-deficit intervals of BlackHoles.HappyMincut under D_5 orbits and deficit mechanisms."
+    },
+    {
+      "from": "DER-14502",
+      "to": "DER-15042",
+      "kind": "derives",
+      "note": "Aligns the strict F_2 cohomology gate on star_6 vs C_3 with WitnessedDifference.LocalGlobalObstructionSchema."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-15042",
+      "kind": "derives",
+      "note": "Uses WitnessedDifference.FiniteHermitianization.Q for constructive TFQM Renyi defect and W_6 Regge squared-area checks."
+    },
+    {
+      "from": "DER-15009",
+      "to": "DER-15042",
+      "kind": "derives",
+      "note": "Connects HaPPY cut-vs-entropy deficit classification to the Gate 0 W_6 Regge-to-cut correspondence separation in DER-15009."
+    },
+    {
+      "from": "DER-15040",
+      "to": "DER-15042",
+      "kind": "derives",
+      "note": "Uses canonicalSignedGens20 and Controls 1..3 from DER-15040 for D_5 covariance and mechanism separation."
+    },
+    {
+      "from": "DER-15041",
+      "to": "DER-15042",
+      "kind": "derives",
+      "note": "Classifies mechanisms, orbits, and tie patterns across the 380 intervals and 410 minimizer pairs audited in DER-15041."
+    },
+    {
+      "from": "DER-13000",
+      "to": "DER-15050",
+      "kind": "derives",
+      "note": "Connects the claim-terms and receipt contract of DER-13000 to the constructive engine obstruction gate adapter."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-15050",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportDescent for Descends equivalence with Factor q a."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-15050",
+      "kind": "derives",
+      "note": "Imports Reasoning.ReportClosure for Recoverable equivalence and concrete r12 vs a3 witness."
+    },
+    {
+      "from": "DER-14502",
+      "to": "DER-15050",
+      "kind": "derives",
+      "note": "Imports WitnessedDifference.LocalGlobalObstructionSchema for explicit Factor/MinResidue adapters to reasoningClosureInstance."
+    },
+    {
+      "from": "DER-15022",
+      "to": "OWE-11004",
+      "kind": "motivates_bridge",
+      "note": "Isolates finite operational continuation recovery and minimal supplementary channel cardinality while keeping all interpretive readings inside OWE-11004 strictly open."
+    },
+    {
+      "from": "DER-15050",
+      "to": "OWE-11000",
+      "kind": "motivates_bridge",
+      "note": "Binds the constructive obstruction gate adapter to anomalon PR #1715 (bf2add1107) and narrows OWE-11000 to merge and deployment onto anomalon main while keeping OWE-11000 open."
     }
   ],
   "terms_catalog": {
@@ -178804,7 +179792,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 878,
+      "count": 885,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -178817,9 +179805,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 878 derived results (checked by 18641 constructive Lean 4.33.0 theorems across 669 modules with 100% theorem coverage and Rust check programs), 2671 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 885 derived results (checked by 19118 constructive Lean 4.33.0 theorems across 672 modules with 100% theorem coverage and Rust check programs), 2671 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2591 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3559-node derivation DAG is explicitly typed as DERIVED (878), OWED (2671), or IMAGINED (10), all 18641 theorems across 669 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3566-node derivation DAG is explicitly typed as DERIVED (885), OWED (2671), or IMAGINED (10), all 19118 theorems across 672 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

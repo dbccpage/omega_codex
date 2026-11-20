@@ -605,6 +605,8 @@ roots = [
   "WitnessedDifference.DyadicThreadTopologyPrices",
   "WitnessedDifference.FiniteCorrespondenceGate",
   "WitnessedDifference.DiscreteSchrodingerRefinement",
+  "WitnessedDifference.ResidueRefinement",
+  "WitnessedDifference.EngineObstructionGate",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",
@@ -1007,7 +1009,7 @@ roots = [
 [[lean_lib]]
 name = "BlackHoles"
 srcDir = "lean4"
-roots = ["BlackHoles.ReportFibre", "BlackHoles.FibreSizeInvariance", "BlackHoles.HappyMincut"]
+roots = ["BlackHoles.ReportFibre", "BlackHoles.FibreSizeInvariance", "BlackHoles.HappyMincut", "BlackHoles.HappyThreeReadings"]
 
 [[lean_lib]]
 name = "BornObserver"
