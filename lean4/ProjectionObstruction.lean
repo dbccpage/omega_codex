@@ -13,6 +13,7 @@ import ProjectionObstruction.HigherCell.AxiomAudit
 import ProjectionObstruction.DualWitness.DiscreteLinearSystem
 import ProjectionObstruction.DualWitness.WeakDuality
 import ProjectionObstruction.DualWitness.ZeroGap
+import ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes
 
 import ProjectionObstruction.Curvature.CurvedDerivation
 import ProjectionObstruction.Curvature.ReggeBianchi

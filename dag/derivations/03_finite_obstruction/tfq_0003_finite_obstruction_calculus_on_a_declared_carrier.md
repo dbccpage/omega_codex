@@ -30,6 +30,11 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # [TFQ-0003] finite-obstruction-calculus-on-a-declared-carrier
 
+The [TFQM two-complex crosswalk](../integration/tfqm/stage_03_finite_obstruction.md)
+identifies the Lean proof and executable Rust cases for the unit-weight triangle
+of mass 2 and unfilled four-cycle of mass 1. The original `ZeroGap` module
+below uses a cyclic triangle with unit circulation.
+
 > **Stage**: `03_finite_obstruction` | **Status**: `OPEN_OBLIGATION`  
 > **UUID**: `da17a26b-624d-5a88-9183-1ef5a3ddf622`  
 > **Parent Derivation(s)**: TFQ-0002  

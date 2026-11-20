@@ -3,6 +3,9 @@
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
+- [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
+  carries the two-complex proof and its Rust signature. The crosswalk accounts
+  for all nine Stage 03 identifiers shared by the two graphs.
 - [Tensor composition](../dag/derivations/integration/tfqm/tensor_composition.md)
   carries the Rust witness crate and reconstructs the controlled shift on
   finite indices in Lean.
@@ -18,6 +21,31 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
   matrix triangle proof in DER-15102.
 
 ## Source inventory
+
+The November 20 inventory pins TFQM at `be848a5c3858ec1babe9201464bfc3cb66a2413a`.
+The following refresh uses Omega `c9665e6c62639af8194830772e49c2aa2526c7df`,
+before adding the two-complex proof. Each row counts source paths. The last
+column counts source paths absent at that location in Omega whose blob exists
+elsewhere in the destination. A byte match alone gives no claim correspondence.
+
+| Source tree | Tracked paths | Same path and bytes | Same path, different bytes | Matching bytes elsewhere with no same path |
+|---|---:|---:|---:|---:|
+| Atlas | 1,025 | 0 | 3 | 29 |
+| DAG | 4,347 | 24 | 49 | 134 |
+| Lean | 3,110 | 0 | 3 | 4 |
+| Rust | 5,657 | 12 | 9 | 8 |
+
+All 188 previously recorded file transfers still match their source and
+destination blobs. The 163 Genesis records use their historical source pin
+`f80d98a5`. The 21 scoped transfers and four classical-action archive
+documents also match TFQM at `be848a5c`. For the remaining slices, start
+with the nine Stage 03 claims above, compare the authorization obligations
+before their consumers, then take Rust and Lean together where they check
+the same statement. Review the 1,020 archive paths with their referrers
+before relocating each collection. Identify Anomalon dependencies per crate
+from manifests, features, build scripts and actual callers.
+
+### Earlier comparison
 
 TFQM is pinned at [`f80d98a507de34edfb3e77527ffd59ffc73ae73b`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/f80d98a507de34edfb3e77527ffd59ffc73ae73b).
 The comparison uses Omega Codex baseline `daa9cec2eb58801d859bf38ee8b737960dd1c066`.

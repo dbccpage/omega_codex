@@ -4,6 +4,8 @@
 
 #[path = "po/e2e.rs"]
 mod e2e;
+#[path = "po/finite_signature.rs"]
+mod finite_signature;
 #[path = "po/integration.rs"]
 mod integration;
 #[path = "po/mutation.rs"]
