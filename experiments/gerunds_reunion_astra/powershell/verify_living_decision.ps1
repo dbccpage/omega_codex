@@ -47,6 +47,13 @@ $tests = [ordered]@{
         'input_dependent_arrival_and_amended_same_basis_control',
         'transverse_common_boost_fits_all_directed_clock_transfers_numerically',
         'local_acceleration_margin_has_an_exact_conservative_readout_certificate')
+    lamp_and_reserve = @('agreement_and_individual_accuracy_use_different_comparisons',
+        'fixed_spectrum_control_pairs_only_matched_targets_and_changed_surrounds',
+        'twenty_fair_independent_guesses_have_one_perfect_sequence',
+        'ordinary_and_inverted_wiring_preserve_the_same_reserve_predicate',
+        'disconnected_balanced_lamp_leaves_both_energy_states_at_each_color',
+        'only_a_current_authenticated_correction_ready_by_the_latch_changes_the_action',
+        'aggregate_usable_energy_decides_even_at_the_reserve_boundary')
 }
 $inputs = @($modules.Keys | ForEach-Object { "lean4/$_.lean" }) +
           @($tests.Keys | ForEach-Object { "code/rust/tests/$_.rs" })
@@ -76,7 +83,7 @@ function Assert-CheckNames([string]$suite, [string[]]$required, [string[]]$actua
 
 $base = Invoke-Checked 'git' @('-C',$repo,'rev-parse','--verify','--end-of-options',"$PinnedCommit^{commit}")
 $receipt = [ordered]@{
-    scope = 'Existing Lean declarations, all-issued-trial controls, exact audit arithmetic and numerical spacetime checks'
+    scope = 'Existing Lean declarations, all-issued-trial controls, audit arithmetic, numerical spacetime checks and finite lamp and reserve controls'
     core_revision = $base
     gate_sha256 = Get-Digest $PSCommandPath
     inputs = [ordered]@{}

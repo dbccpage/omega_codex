@@ -67,3 +67,7 @@ Derived the crew-clock separation for the two ideal schedules and the timing mar
 ## Living Decision integration and audit
 
 Combined the crew-clock error and authentication bounds with the cue-conditional policy and acceleration results. The [full derivation](derivations/living_decision_full.md), [six-prompt audit](docs/living_decision_reasoning_and_timing_audit.md), and [historical review bundle](docs/living_decision_integration_review.zip) are available with the [claim ledger](paper_claim_ledger.md) and [scoped replay](derivations/living_decision_audit_receipt.json).
+
+## Consolidated Living Decision and reserve experiment
+
+Moved the standalone derivation and its audited source under [living_decisions](living_decisions/README.md). The earlier full-reading path points to the maintained text. Added the color, wiring, reserve and correction-timing case to the paper and ledger. The [extended replay](living_decisions/lamp_replay.json) retains the original 18 Rust checks and adds seven finite controls.
