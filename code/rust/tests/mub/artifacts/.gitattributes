@@ -1,0 +1,8 @@
+# Preserve the byte digests in the TFQM fixture registers.
+mub6_frontier_report.json -text
+mub6_path_b_gate_candidates_20260725.json -text
+mub6_second_basepoint_campaign_20260725.json -text
+mub_continuous_manifold_residue_cover.json -text
+mub_karlsson_volume_cover.json -text
+mub_szollosi_deltoid_cover.json -text
+omega_mub_verify_all_receipt.json -text
