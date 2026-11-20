@@ -19,7 +19,7 @@ ROOT = OUTPUT.parents[1]
 SOURCE = OUTPUT / "lean4/PartialSender.lean"
 DARK = Path("experiments/institutional_dark_age")
 PROMOTION = DARK / "receipts/promotion"
-ARCHIVE = Path("atlas/archive/100_cognitive_warfare")
+ARCHIVE = Path("atlas/sources/cognitive_warfare")
 INST = ARCHIVE / "030_institutions_that_can_know"
 BELL = ARCHIVE / "040_bell_positive_extensions_and_projection_residuals"
 DAG = Path("dag/derivations")
@@ -109,7 +109,7 @@ def run_record(args, env, stdin=None):
 
 
 sys.path.insert(0, str(OUTPUT / "python"))
-from editions import BASE, git_file
+from editions import BASE, edition_path, git_file
 from replay_receipts import execution_context, record_replay
 
 
@@ -238,7 +238,7 @@ def replay(args, directory):
     claims = read(FORMAL / "claims.json")
     for claim in claims:
         loc = claim["source_locations"][0]
-        actual_line = lines(ROOT / loc["path"])[loc["line"] - 1]
+        actual_line = lines(ROOT / edition_path(loc["path"]))[loc["line"] - 1]
         demand(claim["source_statement"] in actual_line.strip(), f"Source excerpt drift in {claim['claim_id']}")
     decls = {d["name"]: d["path"] for c in claims if c["receipt_ids"] == ["IK-RCT-FORMAL-02"]
              for d in c["lean_declarations"]}

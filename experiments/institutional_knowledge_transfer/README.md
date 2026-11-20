@@ -64,3 +64,5 @@ python -B "$study/python/validate.py" --record
 ```
 
 The experiment uses local-order finite fixtures. None of the receipts is a human-subject outcome, a general intelligence score or a formal derivation of experience. All investigation files are local to this folder.
+
+The [handoff studies](../../atlas/archive/100_cognitive_warfare/README.md) extend the named encounter model. [Teaching after loss](../../atlas/archive/100_cognitive_warfare/teaching_after_record_loss.md) prices missing worked examples. [Establishing referents](../../atlas/archive/100_cognitive_warfare/how_many_referents_must_be_shared.md) prices aligned meanings. [Coding for a writer](../../atlas/archive/100_cognitive_warfare/coding_for_a_writer.md) changes the receiver’s target to an authorized disposition.

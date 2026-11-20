@@ -2,6 +2,7 @@
 import json
 import re
 from corpus import OUT,ROOT,write,digest
+from editions import edition_path
 from provenance import declaration
 
 def main():
@@ -11,10 +12,11 @@ def main():
         for d in c["lean_declarations"]:
             key=d["path"]+"#"+d["name"]
             if key in rows:continue
-            source=ROOT/d["path"]; name=d["name"]
+            source=ROOT/edition_path(d["path"])
+            name=d["name"]
             row=declaration(d); row["historical_reports"]=[]
             if "atlas/" in d["path"]:
-                package=ROOT/("/".join(d["path"].split("/")[:4]))
+                package=ROOT/edition_path("/".join(d["path"].split("/")[:4]))
                 for p in sorted([*package.glob("lean4/axiom_report.txt"),*package.glob("receipts/*axioms.txt")]):
                     for i,line in enumerate(p.read_text("utf-8-sig",errors="replace").splitlines(),1):
                         if not re.search(r"(?<![\w.'])'?"+re.escape(name)+r"'?(?![\w.])",line):continue

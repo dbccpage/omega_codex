@@ -411,7 +411,7 @@ fn receipt(root: &PathBuf) -> Value {
     })
 }
 
-const PAPERS: &str = "atlas/archive/100_cognitive_warfare";
+const PAPERS: &str = "atlas/sources/cognitive_warfare";
 
 /// On-disk paper folder. `edition.paper` stays the historical name used by the migration copies.
 fn live_paper(paper: &str) -> &str {
