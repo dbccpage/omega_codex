@@ -1,0 +1,61 @@
+# TFQM migration
+
+Omega Codex is the intended home for the Rust derivations and formal proofs.
+Anomalon owns the Omega Engine runtime and the applications that consume it.
+
+- [Tensor composition](../dag/derivations/integration/tfqm/tensor_composition.md)
+  carries the Rust witness crate and reconstructs the controlled shift on
+  finite indices in Lean.
+- [Graph variety](../dag/derivations/integration/tfqm/variety_graph.md) brings
+  over the labelled-graph census and registers the small-graph proofs in
+  DER-15100. The Lean port checks that TFQM and DER-332 use equivalent
+  marked-neighbourhood isomorphism predicates.
+- [Classical-action waves](../dag/derivations/integration/tfqm/classical_action_wave.md)
+  brings over the exact Laurent-polynomial engine and registers its accompanying
+  Lean finite branch-sum identities in DER-15101.
+- [Ravera dressing field](../dag/derivations/integration/tfqm/ravera_dfm_tree.md)
+  brings over the exact Rust dossier and registers the rooted rational
+  matrix triangle proof in DER-15102.
+
+## Source inventory
+
+TFQM is pinned at [`f80d98a507de34edfb3e77527ffd59ffc73ae73b`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/f80d98a507de34edfb3e77527ffd59ffc73ae73b).
+The comparison uses Omega Codex baseline `daa9cec2eb58801d859bf38ee8b737960dd1c066`.
+Counts are tracked Git blobs in the four requested directories. Shared paths
+use Windows case-insensitive matching. Each of the 49 shared paths has different bytes.
+
+| TFQM path | Source tree | Tracked files | Shared paths | First slice |
+| --- | --- | ---: | ---: | --- |
+| `atlas` | `5680c3b33d3d7ef5880ae4d0b76caaf868e4c132` | 1,032 | 3 | Crosswalk from the source tensor-composition Atlas and ledger entries |
+| `code/rust` | `998f891c85b8bb99c807f865ad202630b0b1881c` | 5,657 | 6 | `tfqm_tensor_composition` library and retained test suite |
+| `lean4` | `d2e4181866fd91606ba94e55da1aae02786d05f2` | 3,110 | 1 | Core reconstruction of the controlled shift on basis indices |
+| `dag` | `4fe61da5ba1df962cb73a97b77f0dc747d015b61` | 4,504 | 39 | Tensor source crosswalk attached to existing Codex nodes |
+
+TFQM has 1,026 DAG nodes and the Codex baseline has 3,566. Nine IDs occur
+in both graphs: `TFQ-0003` and `TFQ-0319` through `TFQ-0326`. ID matching
+finds literal overlaps. The tensor slice also demonstrates overlap under
+different IDs, so compare the statement, terms, layer, and supporting artifacts
+before deciding whether two records can share evidence.
+
+## Build and ownership boundaries
+
+- **TFQM Rust.** Move crates with their tests and trace any build hooks, fixture
+  paths and sibling dependencies before adapting them. The first crate uses
+  only three numeric dependencies already in the Codex lockfile. Larger TFQM
+  crates can depend on the TFQM engine tree and governance policies.
+- **TFQM Lean.** TFQM uses Lean 4.35.0 and Mathlib. The Codex uses Lean 4.33.0
+  and core libraries. Keep the source statements and receipts together when
+  evaluating a port. A proof of a restricted statement has its own scope and
+  dependency record.
+- **Atlas and DAG.** Preserve source statuses and IDs at the pinned revision.
+  Use the destination links to record how each result is carried locally.
+  Check fixtures, cross-references and consumers before any source retirement.
+- **Anomalon.** The reviewed source pin is
+  [`df5dacccb5290cf636686ef58484dcc72fbd69d1`](https://github.com/dbccpage/anomalon/tree/df5dacccb5290cf636686ef58484dcc72fbd69d1).
+  `omega_quantum_physics` already contains composition, tomography, and MUB
+  code that uses Engine types. Its consumer surface needs an API comparison
+  before a dependency switch. The Lean retirement map records earlier transfers
+  from Anomalon to TFQM, including native-history modules, and is a source for
+  checking ownership before importing overlapping Lean files.
+  [Engine quantum crate](https://github.com/dbccpage/anomalon/tree/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine/crates_rs/omega_quantum_physics/src)
+  · [Lean retirement map](https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/lean4/retired_to_home_repos.json)

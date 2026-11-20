@@ -289,3 +289,8 @@ dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md -te
 # LGGR import: keep source bytes (mixed line endings) and hashed evidence exact.
 lean4/LGGR/** -text
 dag/derivations/lggr/** -text
+
+# Keep TFQM graph-census fixtures and its historical mutation receipt byte-exact.
+dag/derivations/evidence/least_action/variety_graph_engine/** -text
+dag/derivations/evidence/least_action/classical_action_wave_engine/** -text
+dag/derivations/evidence/ravera_dfm/dossier.json -text

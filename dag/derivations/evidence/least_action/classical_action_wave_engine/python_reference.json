@@ -1,0 +1,141 @@
+{
+ "authority_effect": "None",
+ "passed": true,
+ "checks": [
+  {
+   "check": "identity_1d",
+   "passed": true,
+   "detail": "a*S - E*(i h C - a^2 H + h^2/m a Lap a) = 0"
+  },
+  {
+   "check": "identity_3d",
+   "passed": true,
+   "detail": "a*S - E*(i h C - a^2 H + h^2/m a Lap a) = 0"
+  },
+  {
+   "check": "point_source_1d",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=True expected_schrodinger=True residual*a/E=0"
+  },
+  {
+   "check": "point_hole_3d",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=True expected_schrodinger=True residual*a/E=0"
+  },
+  {
+   "check": "constant_amplitude_1d",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=True expected_schrodinger=True residual*a/E=0"
+  },
+  {
+   "check": "oscillator_point_source_1d",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=True expected_schrodinger=True residual*a/E=0"
+  },
+  {
+   "check": "gaussian_ensemble_at_rest",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=False expected_schrodinger=False residual*a/E=hbar**2*(-2*sigma**2 + x**2)*exp(-x**2/(2*sigma**2))/(4*m*sigma**4)"
+  },
+  {
+   "check": "gaussian_ensemble_fixed_momentum",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=False expected_schrodinger=False residual*a/E=hbar**2*(-2*m**2*sigma**2 + m**2*x**2 - 2*m*p*t*x + p**2*t**2)*exp((-x**2/2 + p*t*x/m - p**2*t**2/(2*m**2))/sigma**2)/(4*m**3*sigma**4)"
+  },
+  {
+   "check": "stationary_outgoing_radial_2d",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=False expected_schrodinger=False residual*a/E=hbar**2*sqrt(x**2 + y**2)/(4*m*(x**4 + 2*x**2*y**2 + y**4))"
+  },
+  {
+   "check": "free_kernel_2d",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=True expected_schrodinger=True residual*a/E=0"
+  },
+  {
+   "check": "cubic_potential_exact_branch_2d",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=True expected_schrodinger=True residual*a/E=0"
+  },
+  {
+   "check": "constant_start_classical_evolution",
+   "passed": true,
+   "detail": "HJ=True continuity=True schrodinger=False expected_schrodinger=False residual*a/E=72*hbar**2*lambda**2*m*t**4/(81*lambda**4*t**8*x**4 + 216*lambda**3*m*t**6*x**3 + 216*lambda**2*m**2*t**4*x**2 + 96*lambda*m**3*t**2*x + 16*m**4)"
+  },
+  {
+   "check": "constant_start_residual_closed_form",
+   "passed": true,
+   "detail": "R/E = hbar^2 c^2 t^4 / (m (1 + c x t^2)^3); at x = t = m = hbar = lambda = 1 it is 18/125; a(x,0) = 1, phi(x,0) = 0; valid where 1 + c x t^2 > 0"
+  },
+  {
+   "check": "gaussian_density_is_path_integral_2_6",
+   "passed": true,
+   "detail": "paths x(t) = x_s + p t/m solve m dx/dt = d phi/dx; (2.6) gives rho = exp(-x_s^2/2 sigma^2) along each path, equal to the field rho at (x(t), t); rho_0 is normalizable; only p_o is defined initially"
+  },
+  {
+   "check": "constant_start_density_is_path_integral_2_6",
+   "passed": true,
+   "detail": "path x(t) = x_s/(1 - c x_s t^2) solves m dx/dt = d phi/dx; (2.6) gives (3*lambda*t**2*x_s - 2*m)**2/(4*m**2) = a^2 along the path, from rho_0 = 1; rho_0 = 1 is normalizable only on a bounded interval"
+  },
+  {
+   "check": "composed_time_chain_rule",
+   "passed": true,
+   "detail": "Lap R(T) - (R''(T)|grad T|^2 + R'(T) Lap T) = 0 for arbitrary R, T; with R = exp(-u), T = x^2 + y^2 + t the Laplacian is nonzero"
+  },
+  {
+   "check": "branch_residuals_cancel",
+   "passed": true,
+   "detail": "S[2 + cos x] = -hbar**2*cos(x)/m, S[2 - cos x] = hbar**2*cos(x)/m, S[4] = 0 (S is twice the residual)"
+  },
+  {
+   "check": "spreading_gaussian_solves_schrodinger",
+   "passed": true,
+   "detail": "exact free solution"
+  },
+  {
+   "check": "spreading_gaussian_peak_decays",
+   "passed": true,
+   "detail": "|psi(0,t)|^2 = 2*m*sigma**2/sqrt(hbar**2*t**2 + 4*m**2*sigma**4); the construction gives |psi(0,t)|^2 = 1 for all t"
+  },
+  {
+   "check": "step_printed_system_has_no_solution",
+   "passed": true,
+   "detail": "printed system solved for (rhoT, rhoR): []; first two equations alone: [{rhoR: 0, rhoT: rho0}]"
+  },
+  {
+   "check": "step_corrected_flux_still_no_solution",
+   "passed": true,
+   "detail": "with the first equation replaced by the flux balance p0 rho0 = pT rhoT + p0 rhoR: []"
+  },
+  {
+   "check": "step_textbook_coefficients",
+   "passed": true,
+   "detail": "textbook rhoR/rho0 = ((p0-pT)/(p0+pT))^2, rhoT/rho0 = (2p0/(p0+pT))^2 satisfy p0 rho0 = p0 rhoR + pT rhoT; printed first equation at p0=2, pT=1: 2 vs 11/3"
+  },
+  {
+   "check": "step_evanescent_real_amplitudes_fail",
+   "passed": true,
+   "detail": "continuity of psi and psi' with real nonnegative sqrt(rho) and pT = i kappa: [{s0: 0, sR: 0, sT: 0}]"
+  },
+  {
+   "check": "box_equal_amplitudes_give_cos_cos",
+   "passed": true,
+   "detail": "sum of exp(i pi k d/L) over the four paths = 4 cos(pi x/L) cos(pi x0/L) (k = 1); nonzero at the wall x = x0 = 0"
+  },
+  {
+   "check": "box_reflection_sign_gives_sin_sin",
+   "passed": true,
+   "detail": "with a factor -1 per wall reflection the sum is 4 sin(pi x/L) sin(pi x0/L), which vanishes at the walls"
+  },
+  {
+   "check": "quaternion_exp_closed_form",
+   "passed": true,
+   "detail": "A*A = -(pi/2)^2, so exp(A) = cos(pi/2) + A/(pi/2) sin(pi/2)"
+  },
+  {
+   "check": "quaternion_chain_rule_fails",
+   "passed": true,
+   "detail": "d/ds exp(A) = 0 + (-sin(s))*i + cos(s)*j + 0*k; A' exp(A) = 0 + -pi/2 k; exp(A) A' = 0 + pi/2 k"
+  }
+ ]
+}
