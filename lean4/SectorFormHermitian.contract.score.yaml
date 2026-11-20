@@ -1,0 +1,447 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/SectorFormHermitian.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/SectorFormHermitian.lean",
+      "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "lean4/SectorFormHermitian.lean",
+        "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+    "subject": "lean4/SectorFormHermitian.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 1692,
+      "original_paths": [
+        "lean4/SectorFormHermitian.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/SectorFormHermitian.lean\nsource_sha256: 78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:inner-product-uniqueness:78ea0b521e573c51d4a1\nsymbols:\n- DisjointSupport\n- Invariant\n- SectorAdditive\n- TransitiveOn\n- cross_single\n- diag_eq_of_hermitian_transitive\n- diag_re_const_of_transitive\n- diag_re_eq_of_invariant\n- disjoint_single_single\n- eq_one_of_normalized\n- eq_smul_one\n- eq_smul_one_generated\n- hf_eq_scale_vnorm\n- hf_single_add_single\n- hf_single_one\n- imagLeak12\n- imagLeak12_apply_00\n- imagLeak12_apply_01\n- imagLeak12_apply_10\n- imagLeak12_apply_11\n- imagLeak12_hermitian\n- imagLeak12_imag_direction_not_additive\n- imagLeak12_not_sectorAdditive\n- imagLeak12_real_direction_additive\n- invariant_inv\n- invariant_mul\n- invariant_of_generated\n- invariant_one\n- normSq_add_of_disjoint\n- offdiag_eq_zero\n- offdiag_im_sub_im\n- offdiag_re_add_re\n- one_invariant\n- one_posdef\n- one_sectorAdditive\n- permute\n- permute_inv_left\n- permute_inv_right\n- permute_mul\n- permute_one\n- permute_single\n- scale_pos\n- single_ne_zero\n- unique_of_normalized\n- vnorm_add_of_disjoint\n- vnorm_permute\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The Hermitian matrix algebra and its readout are supplied by BornHermitianCarrier.\n- The scalar field Q(i) is a choice of carrier, not a result.\nevidence:\n- dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "The Hermitian matrix algebra and its readout are supplied by BornHermitianCarrier.",
+          "The scalar field Q(i) is a choice of carrier, not a result."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:inner-product-uniqueness:78ea0b521e573c51d4a1",
+        "evidence": [
+          "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+        "subject": "lean4/SectorFormHermitian.lean",
+        "symbols": [
+          "DisjointSupport",
+          "Invariant",
+          "SectorAdditive",
+          "TransitiveOn",
+          "cross_single",
+          "diag_eq_of_hermitian_transitive",
+          "diag_re_const_of_transitive",
+          "diag_re_eq_of_invariant",
+          "disjoint_single_single",
+          "eq_one_of_normalized",
+          "eq_smul_one",
+          "eq_smul_one_generated",
+          "hf_eq_scale_vnorm",
+          "hf_single_add_single",
+          "hf_single_one",
+          "imagLeak12",
+          "imagLeak12_apply_00",
+          "imagLeak12_apply_01",
+          "imagLeak12_apply_10",
+          "imagLeak12_apply_11",
+          "imagLeak12_hermitian",
+          "imagLeak12_imag_direction_not_additive",
+          "imagLeak12_not_sectorAdditive",
+          "imagLeak12_real_direction_additive",
+          "invariant_inv",
+          "invariant_mul",
+          "invariant_of_generated",
+          "invariant_one",
+          "normSq_add_of_disjoint",
+          "offdiag_eq_zero",
+          "offdiag_im_sub_im",
+          "offdiag_re_add_re",
+          "one_invariant",
+          "one_posdef",
+          "one_sectorAdditive",
+          "permute",
+          "permute_inv_left",
+          "permute_inv_right",
+          "permute_mul",
+          "permute_one",
+          "permute_single",
+          "scale_pos",
+          "single_ne_zero",
+          "unique_of_normalized",
+          "vnorm_add_of_disjoint",
+          "vnorm_permute"
+        ]
+      },
+      "sha256": "4a650eb68d2b38b809b2505107c165c4176a3e967a85517dcd3cdb5c5e91ec39"
+    },
+    {
+      "bytes": 1704,
+      "original_paths": [
+        "lean4/SectorFormHermitian.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/SectorFormHermitian.lean\nsource_sha256: 78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:inner-product-uniqueness:78ea0b521e573c51d4a1\nsymbols:\n- DisjointSupport\n- Generated\n- Invariant\n- SectorAdditive\n- TransitiveOn\n- cross_single\n- diag_eq_of_hermitian_transitive\n- diag_re_const_of_transitive\n- diag_re_eq_of_invariant\n- disjoint_single_single\n- eq_one_of_normalized\n- eq_smul_one\n- eq_smul_one_generated\n- hf_eq_scale_vnorm\n- hf_single_add_single\n- hf_single_one\n- imagLeak12\n- imagLeak12_apply_00\n- imagLeak12_apply_01\n- imagLeak12_apply_10\n- imagLeak12_apply_11\n- imagLeak12_hermitian\n- imagLeak12_imag_direction_not_additive\n- imagLeak12_not_sectorAdditive\n- imagLeak12_real_direction_additive\n- invariant_inv\n- invariant_mul\n- invariant_of_generated\n- invariant_one\n- normSq_add_of_disjoint\n- offdiag_eq_zero\n- offdiag_im_sub_im\n- offdiag_re_add_re\n- one_invariant\n- one_posdef\n- one_sectorAdditive\n- permute\n- permute_inv_left\n- permute_inv_right\n- permute_mul\n- permute_one\n- permute_single\n- scale_pos\n- single_ne_zero\n- unique_of_normalized\n- vnorm_add_of_disjoint\n- vnorm_permute\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The Hermitian matrix algebra and its readout are supplied by BornHermitianCarrier.\n- The scalar field Q(i) is a choice of carrier, not a result.\nevidence:\n- dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "The Hermitian matrix algebra and its readout are supplied by BornHermitianCarrier.",
+          "The scalar field Q(i) is a choice of carrier, not a result."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:inner-product-uniqueness:78ea0b521e573c51d4a1",
+        "evidence": [
+          "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+        "subject": "lean4/SectorFormHermitian.lean",
+        "symbols": [
+          "DisjointSupport",
+          "Generated",
+          "Invariant",
+          "SectorAdditive",
+          "TransitiveOn",
+          "cross_single",
+          "diag_eq_of_hermitian_transitive",
+          "diag_re_const_of_transitive",
+          "diag_re_eq_of_invariant",
+          "disjoint_single_single",
+          "eq_one_of_normalized",
+          "eq_smul_one",
+          "eq_smul_one_generated",
+          "hf_eq_scale_vnorm",
+          "hf_single_add_single",
+          "hf_single_one",
+          "imagLeak12",
+          "imagLeak12_apply_00",
+          "imagLeak12_apply_01",
+          "imagLeak12_apply_10",
+          "imagLeak12_apply_11",
+          "imagLeak12_hermitian",
+          "imagLeak12_imag_direction_not_additive",
+          "imagLeak12_not_sectorAdditive",
+          "imagLeak12_real_direction_additive",
+          "invariant_inv",
+          "invariant_mul",
+          "invariant_of_generated",
+          "invariant_one",
+          "normSq_add_of_disjoint",
+          "offdiag_eq_zero",
+          "offdiag_im_sub_im",
+          "offdiag_re_add_re",
+          "one_invariant",
+          "one_posdef",
+          "one_sectorAdditive",
+          "permute",
+          "permute_inv_left",
+          "permute_inv_right",
+          "permute_mul",
+          "permute_one",
+          "permute_single",
+          "scale_pos",
+          "single_ne_zero",
+          "unique_of_normalized",
+          "vnorm_add_of_disjoint",
+          "vnorm_permute"
+        ]
+      },
+      "sha256": "519d8b21b149b0634991efc73785d704d10399c503c7e0997e7086cc8c0b7c6b"
+    },
+    {
+      "bytes": 1585,
+      "original_paths": [
+        "lean4/SectorFormHermitian.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormHermitian.lean\",\n    \"sha256\": \"78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormHermitian.lean\",\n      \"sha256\": \"78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\",\n  \"subject\": \"lean4/SectorFormHermitian.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormHermitian.lean",
+          "sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormHermitian.lean",
+            "sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+        "subject": "lean4/SectorFormHermitian.lean"
+      },
+      "sha256": "3990f0028b4bd0672433869219ec01ee178ed264d22c2914d575bebedd46bd42"
+    },
+    {
+      "bytes": 1585,
+      "original_paths": [
+        "lean4/SectorFormHermitian.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormHermitian.lean\",\n    \"sha256\": \"0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormHermitian.lean\",\n      \"sha256\": \"0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\",\n  \"subject\": \"lean4/SectorFormHermitian.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormHermitian.lean",
+          "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormHermitian.lean",
+            "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+        "subject": "lean4/SectorFormHermitian.lean"
+      },
+      "sha256": "bfa4ad1ea7ac5e9b3f5503e077ab970084af6e08a5c00af89a04fad70671003c"
+    }
+  ],
+  "current_contract": "bfa4ad1ea7ac5e9b3f5503e077ab970084af6e08a5c00af89a04fad70671003c",
+  "current_scoring": "e3571c02e2f39181813f0d024aa81aa45e2f0de09c49fc3309d3842ad94614fd",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/SectorFormHermitian.lean.contract.yaml": "519d8b21b149b0634991efc73785d704d10399c503c7e0997e7086cc8c0b7c6b",
+    "lean4/SectorFormHermitian.lean.score.yaml": "7df2ac2677e3aba96d85e833b9fb63e6145936dfc6791569495ac0c986a09096"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 911,
+      "original_paths": [
+        "lean4/SectorFormHermitian.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/SectorFormHermitian.lean\nsource_sha256: 78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+        "subject": "lean4/SectorFormHermitian.lean"
+      },
+      "sha256": "7df2ac2677e3aba96d85e833b9fb63e6145936dfc6791569495ac0c986a09096"
+    },
+    {
+      "bytes": 1580,
+      "original_paths": [
+        "lean4/SectorFormHermitian.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormHermitian.lean\",\n    \"sha256\": \"78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormHermitian.lean\",\n      \"sha256\": \"78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormHermitian.lean",
+          "sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormHermitian.lean",
+            "sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2a8721bf54065c7dbd0734433f4f4c8a3b80d35d73fda3c1a1e6c032a141b57e"
+    },
+    {
+      "bytes": 2012,
+      "original_paths": [
+        "lean4/SectorFormHermitian.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormHermitian.lean\",\n    \"sha256\": \"0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormHermitian.lean\",\n      \"sha256\": \"0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/SectorFormHermitian.lean\",\n    \"from_sha256\": \"78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormHermitian.lean",
+          "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormHermitian.lean",
+            "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/SectorFormHermitian.lean",
+          "from_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e3571c02e2f39181813f0d024aa81aa45e2f0de09c49fc3309d3842ad94614fd"
+    }
+  ]
+}

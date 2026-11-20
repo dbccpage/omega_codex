@@ -1,0 +1,513 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "source_base": "10be79e94feb20c9926c129afa497525a45d2bbd",
+  "result": "Lean module L1SectorSymmetry compiles cleanly under Lean 4.35.0 with pinned Mathlib v4.35.0, built through lake from the L1SectorSymmetry library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound, with zero sorry, admit, axiom, native_decide, or unsafe.",
+  "proof_boundary": "This receipt records that the formal Lean 4 module type-checks without error and which axioms its #print axioms lines report. The outcome is Narrowed, not Reduced: the module takes sector additivity and invariance under a permutation set as hypotheses, shows that the diagonal of a symmetric sector-additive readout is constant on the orbits of the generated group, and gives countermodels when the set is not transitive. It does not weaken or derive the transitive-symmetry law, and the scalar selection G = c * 1 was already proved in SectorFormUniqueness.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "ac66e79f302095d0af3090d20bf840603ed94030740f9f7c792036d227c2d54f",
+    "library": "L1SectorSymmetry (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build L1SectorSymmetry",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "L1SectorSymmetry",
+        "dag_node": "L1-IMP-SECTOR-SYMMETRY-LAW",
+        "source": "lean4/L1SectorSymmetry.lean",
+        "sha256": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
+        "sha256_after_build": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "L1SectorSymmetry.pair",
+          "L1SectorSymmetry.qf",
+          "L1SectorSymmetry.pair_self",
+          "L1SectorSymmetry.DisjointSupport",
+          "L1SectorSymmetry.SectorAdditive",
+          "L1SectorSymmetry.permute",
+          "L1SectorSymmetry.Invariant",
+          "L1SectorSymmetry.TransitiveOn",
+          "L1SectorSymmetry.Generated",
+          "L1SectorSymmetry.InSameOrbit",
+          "L1SectorSymmetry.permute_one",
+          "L1SectorSymmetry.permute_mul",
+          "L1SectorSymmetry.permute_inv_left",
+          "L1SectorSymmetry.permute_inv_right",
+          "L1SectorSymmetry.invariant_one",
+          "L1SectorSymmetry.invariant_mul",
+          "L1SectorSymmetry.invariant_inv",
+          "L1SectorSymmetry.invariant_of_generated",
+          "L1SectorSymmetry.qf_add_vec",
+          "L1SectorSymmetry.mulVec_single_one'",
+          "L1SectorSymmetry.pair_single_single",
+          "L1SectorSymmetry.qf_single",
+          "L1SectorSymmetry.permute_single",
+          "L1SectorSymmetry.diag_eq_of_invariant",
+          "L1SectorSymmetry.diag_const_on_orbit",
+          "L1SectorSymmetry.inSameOrbit_of_transitive_generated",
+          "L1SectorSymmetry.transitive_generated_of_transitive",
+          "L1SectorSymmetry.diag_const_of_transitive_generated",
+          "L1SectorSymmetry.diag_const_of_transitive",
+          "L1SectorSymmetry.disjoint_single_single",
+          "L1SectorSymmetry.offdiag_pair_sum_eq_zero",
+          "L1SectorSymmetry.transpose_entry",
+          "L1SectorSymmetry.offdiag_eq_zero",
+          "L1SectorSymmetry.eq_smul_one_generated",
+          "L1SectorSymmetry.eq_smul_one",
+          "L1SectorSymmetry.qf_smul",
+          "L1SectorSymmetry.qf_one",
+          "L1SectorSymmetry.qf_eq_scale_dot",
+          "L1SectorSymmetry.pair_smul_one",
+          "L1SectorSymmetry.pair_eq_scale_dot",
+          "L1SectorSymmetry.unique_up_to_scale",
+          "L1SectorSymmetry.qf_diagonal",
+          "L1SectorSymmetry.pair_diagonal_eq_zero_of_disjoint",
+          "L1SectorSymmetry.diagonal_sectorAdditive",
+          "L1SectorSymmetry.diag12",
+          "L1SectorSymmetry.diag12_transpose",
+          "L1SectorSymmetry.diag12_sectorAdditive",
+          "L1SectorSymmetry.S_empty_2",
+          "L1SectorSymmetry.generated_empty",
+          "L1SectorSymmetry.orbit_empty_2",
+          "L1SectorSymmetry.diag12_const_on_orbits",
+          "L1SectorSymmetry.diag12_not_scalar",
+          "L1SectorSymmetry.distinguished_labels_break_uniqueness_2",
+          "L1SectorSymmetry.G_dist3",
+          "L1SectorSymmetry.G_dist3_transpose",
+          "L1SectorSymmetry.G_dist3_sectorAdditive",
+          "L1SectorSymmetry.swap01_3",
+          "L1SectorSymmetry.S_dist3",
+          "L1SectorSymmetry.permute_swap01_3_0",
+          "L1SectorSymmetry.permute_swap01_3_1",
+          "L1SectorSymmetry.permute_swap01_3_2",
+          "L1SectorSymmetry.G_dist3_qf",
+          "L1SectorSymmetry.G_dist3_invariant_swap01",
+          "L1SectorSymmetry.G_dist3_invariant_S",
+          "L1SectorSymmetry.G_dist3_orbit_01",
+          "L1SectorSymmetry.G_dist3_diag_01",
+          "L1SectorSymmetry.G_dist3_diag_02_ne",
+          "L1SectorSymmetry.G_dist3_not_scalar",
+          "L1SectorSymmetry.distinguished_labels_break_uniqueness_3",
+          "L1SectorSymmetry.unif12",
+          "L1SectorSymmetry.unif12_apply",
+          "L1SectorSymmetry.unif12_transpose",
+          "L1SectorSymmetry.permute_swap_zero",
+          "L1SectorSymmetry.permute_swap_one",
+          "L1SectorSymmetry.qf_eq_sum_sum",
+          "L1SectorSymmetry.unif12_qf",
+          "L1SectorSymmetry.S₂",
+          "L1SectorSymmetry.S₂_transitive",
+          "L1SectorSymmetry.unif12_invariant",
+          "L1SectorSymmetry.unif12_not_sectorAdditive",
+          "L1SectorSymmetry.unif12_not_scalar"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "L1SectorSymmetry.pair": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.pair_self": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.DisjointSupport": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.SectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.Invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.TransitiveOn": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.Generated": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.InSameOrbit": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.permute_one": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.permute_mul": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_inv_left": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_inv_right": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.invariant_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.invariant_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.invariant_inv": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.invariant_of_generated": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf_add_vec": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.mulVec_single_one'": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.pair_single_single": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf_single": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_single": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag_eq_of_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag_const_on_orbit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.inSameOrbit_of_transitive_generated": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.transitive_generated_of_transitive": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.diag_const_of_transitive_generated": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag_const_of_transitive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.disjoint_single_single": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.offdiag_pair_sum_eq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.transpose_entry": [
+            "Quot.sound"
+          ],
+          "L1SectorSymmetry.offdiag_eq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.eq_smul_one_generated": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.eq_smul_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf_smul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf_eq_scale_dot": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.pair_smul_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.pair_eq_scale_dot": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unique_up_to_scale": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf_diagonal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.pair_diagonal_eq_zero_of_disjoint": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diagonal_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag12": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag12_transpose": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag12_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.S_empty_2": [],
+          "L1SectorSymmetry.generated_empty": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.orbit_empty_2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag12_const_on_orbits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.diag12_not_scalar": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.distinguished_labels_break_uniqueness_2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_transpose": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.swap01_3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.S_dist3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_swap01_3_0": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_swap01_3_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_swap01_3_2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_qf": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_invariant_swap01": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_invariant_S": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_orbit_01": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_diag_01": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_diag_02_ne": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.G_dist3_not_scalar": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.distinguished_labels_break_uniqueness_3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unif12": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unif12_apply": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unif12_transpose": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_swap_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.permute_swap_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.qf_eq_sum_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unif12_qf": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.S₂": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.S₂_transitive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unif12_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unif12_not_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "L1SectorSymmetry.unif12_not_scalar": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1307/1308] Built L1SectorSymmetry (28s)\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.LinearAlgebra.Matrix.DotProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Logic.Equiv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: L1SectorSymmetry.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: L1SectorSymmetry.lean:499:0: 'L1SectorSymmetry.pair' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:500:0: 'L1SectorSymmetry.qf' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:501:0: 'L1SectorSymmetry.pair_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:502:0: 'L1SectorSymmetry.DisjointSupport' depends on axioms: [propext, Quot.sound]\ninfo: L1SectorSymmetry.lean:503:0: 'L1SectorSymmetry.SectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:504:0: 'L1SectorSymmetry.permute' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:505:0: 'L1SectorSymmetry.Invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:506:0: 'L1SectorSymmetry.TransitiveOn' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:507:0: 'L1SectorSymmetry.Generated' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:508:0: 'L1SectorSymmetry.InSameOrbit' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:509:0: 'L1SectorSymmetry.permute_one' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:510:0: 'L1SectorSymmetry.permute_mul' depends on axioms: [propext, Quot.sound]\ninfo: L1SectorSymmetry.lean:511:0: 'L1SectorSymmetry.permute_inv_left' depends on axioms: [propext, Quot.sound]\ninfo: L1SectorSymmetry.lean:512:0: 'L1SectorSymmetry.permute_inv_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:513:0: 'L1SectorSymmetry.invariant_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:514:0: 'L1SectorSymmetry.invariant_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:515:0: 'L1SectorSymmetry.invariant_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:516:0: 'L1SectorSymmetry.invariant_of_generated' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:517:0: 'L1SectorSymmetry.qf_add_vec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:518:0: 'L1SectorSymmetry.mulVec_single_one'' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:519:0: 'L1SectorSymmetry.pair_single_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:520:0: 'L1SectorSymmetry.qf_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:521:0: 'L1SectorSymmetry.permute_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:522:0: 'L1SectorSymmetry.diag_eq_of_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:523:0: 'L1SectorSymmetry.diag_const_on_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:524:0: 'L1SectorSymmetry.inSameOrbit_of_transitive_generated' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:525:0: 'L1SectorSymmetry.transitive_generated_of_transitive' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:526:0: 'L1SectorSymmetry.diag_const_of_transitive_generated' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:527:0: 'L1SectorSymmetry.diag_const_of_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:528:0: 'L1SectorSymmetry.disjoint_single_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:529:0: 'L1SectorSymmetry.offdiag_pair_sum_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:530:0: 'L1SectorSymmetry.transpose_entry' depends on axioms: [Quot.sound]\ninfo: L1SectorSymmetry.lean:531:0: 'L1SectorSymmetry.offdiag_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:532:0: 'L1SectorSymmetry.eq_smul_one_generated' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:533:0: 'L1SectorSymmetry.eq_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:534:0: 'L1SectorSymmetry.qf_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:535:0: 'L1SectorSymmetry.qf_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:536:0: 'L1SectorSymmetry.qf_eq_scale_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:537:0: 'L1SectorSymmetry.pair_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:538:0: 'L1SectorSymmetry.pair_eq_scale_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:539:0: 'L1SectorSymmetry.unique_up_to_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:540:0: 'L1SectorSymmetry.qf_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:541:0: 'L1SectorSymmetry.pair_diagonal_eq_zero_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:542:0: 'L1SectorSymmetry.diagonal_sectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:543:0: 'L1SectorSymmetry.diag12' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:544:0: 'L1SectorSymmetry.diag12_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:545:0: 'L1SectorSymmetry.diag12_sectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:546:0: 'L1SectorSymmetry.S_empty_2' does not depend on any axioms\ninfo: L1SectorSymmetry.lean:547:0: 'L1SectorSymmetry.generated_empty' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:548:0: 'L1SectorSymmetry.orbit_empty_2' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:549:0: 'L1SectorSymmetry.diag12_const_on_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:550:0: 'L1SectorSymmetry.diag12_not_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:551:0: 'L1SectorSymmetry.distinguished_labels_break_uniqueness_2' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: L1SectorSymmetry.lean:552:0: 'L1SectorSymmetry.G_dist3' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:553:0: 'L1SectorSymmetry.G_dist3_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:554:0: 'L1SectorSymmetry.G_dist3_sectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:555:0: 'L1SectorSymmetry.swap01_3' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:556:0: 'L1SectorSymmetry.S_dist3' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:557:0: 'L1SectorSymmetry.permute_swap01_3_0' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:558:0: 'L1SectorSymmetry.permute_swap01_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:559:0: 'L1SectorSymmetry.permute_swap01_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:560:0: 'L1SectorSymmetry.G_dist3_qf' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:561:0: 'L1SectorSymmetry.G_dist3_invariant_swap01' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:562:0: 'L1SectorSymmetry.G_dist3_invariant_S' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:563:0: 'L1SectorSymmetry.G_dist3_orbit_01' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:564:0: 'L1SectorSymmetry.G_dist3_diag_01' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:565:0: 'L1SectorSymmetry.G_dist3_diag_02_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:566:0: 'L1SectorSymmetry.G_dist3_not_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:567:0: 'L1SectorSymmetry.distinguished_labels_break_uniqueness_3' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: L1SectorSymmetry.lean:568:0: 'L1SectorSymmetry.unif12' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:569:0: 'L1SectorSymmetry.unif12_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:570:0: 'L1SectorSymmetry.unif12_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:571:0: 'L1SectorSymmetry.permute_swap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:572:0: 'L1SectorSymmetry.permute_swap_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:573:0: 'L1SectorSymmetry.qf_eq_sum_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:574:0: 'L1SectorSymmetry.unif12_qf' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:575:0: 'L1SectorSymmetry.S₂' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:576:0: 'L1SectorSymmetry.S₂_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:577:0: 'L1SectorSymmetry.unif12_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:578:0: 'L1SectorSymmetry.unif12_not_sectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: L1SectorSymmetry.lean:579:0: 'L1SectorSymmetry.unif12_not_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1308 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

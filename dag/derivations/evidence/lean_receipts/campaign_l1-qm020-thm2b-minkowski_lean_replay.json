@@ -1,0 +1,219 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T22:14:50.421588+00:00",
+  "reviewed_pr": 388,
+  "reviewed_head": "b7ca2f271c8df89eda69ab16c474772266fe8b2c",
+  "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+  "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit388.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "results": [
+      {
+        "module": "L1MinkowskiSquareExpansion",
+        "dag_node": "L1-QM020-THM2B-MINKOWSKI",
+        "source": "lean4/L1MinkowskiSquareExpansion.lean",
+        "sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
+        "sha256_after_build": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "L1MinkowskiSquareExpansion.square_expansion",
+          "L1MinkowskiSquareExpansion.cross_positive",
+          "L1MinkowskiSquareExpansion.square_strict",
+          "L1MinkowskiSquareExpansion.cross_zero_left",
+          "L1MinkowskiSquareExpansion.cross_zero_right",
+          "L1MinkowskiSquareExpansion.square_eq_left_zero",
+          "L1MinkowskiSquareExpansion.square_eq_right_zero",
+          "L1MinkowskiSquareExpansion.cubic_sum",
+          "L1MinkowskiSquareExpansion.disjoint_pair_squares"
+        ],
+        "axioms": {
+          "L1MinkowskiSquareExpansion.square_expansion": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.cross_positive": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.square_strict": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.cross_zero_left": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.cross_zero_right": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.square_eq_left_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.square_eq_right_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.cubic_sum": [
+            "Quot.sound",
+            "propext"
+          ],
+          "L1MinkowskiSquareExpansion.disjoint_pair_squares": []
+        },
+        "output": "'L1MinkowskiSquareExpansion.square_expansion' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cross_positive' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.square_strict' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cross_zero_left' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cross_zero_right' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.square_eq_left_zero' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.square_eq_right_zero' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cubic_sum' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.disjoint_pair_squares' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "L1MinkowskiSquareExpansion"
+    ],
+    "exit_code": 0,
+    "seconds": 0.439,
+    "output": "ℹ [2/3] Built L1MinkowskiSquareExpansion (334ms)\ninfo: L1MinkowskiSquareExpansion.lean:77:0: 'L1MinkowskiSquareExpansion.square_expansion' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:78:0: 'L1MinkowskiSquareExpansion.cross_positive' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:79:0: 'L1MinkowskiSquareExpansion.square_strict' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:80:0: 'L1MinkowskiSquareExpansion.cross_zero_left' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:81:0: 'L1MinkowskiSquareExpansion.cross_zero_right' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:82:0: 'L1MinkowskiSquareExpansion.square_eq_left_zero' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:83:0: 'L1MinkowskiSquareExpansion.square_eq_right_zero' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:84:0: 'L1MinkowskiSquareExpansion.cubic_sum' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:85:0: 'L1MinkowskiSquareExpansion.disjoint_pair_squares' does not depend on any axioms\nBuild completed successfully (3 jobs).\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/l1-qm020-thm2b-minkowski.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.012,
+    "output": "bound=12 pairs=169 failures=0 witness_square=64 witness_cross=30 witness_masses=34 witness_cubic=512\n"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit388.lean"
+    ],
+    "cwd": "/workspace/review-round2/core-replay",
+    "input_path": "Audit388.lean",
+    "input_contents": "import L1MinkowskiSquareExpansion\n#print axioms L1MinkowskiSquareExpansion.square_expansion\n#print axioms L1MinkowskiSquareExpansion.cross_positive\n#print axioms L1MinkowskiSquareExpansion.square_strict\n#print axioms L1MinkowskiSquareExpansion.cross_zero_left\n#print axioms L1MinkowskiSquareExpansion.cross_zero_right\n#print axioms L1MinkowskiSquareExpansion.square_eq_left_zero\n#print axioms L1MinkowskiSquareExpansion.square_eq_right_zero\n#print axioms L1MinkowskiSquareExpansion.cubic_sum\n#print axioms L1MinkowskiSquareExpansion.disjoint_pair_squares\n",
+    "input_sha256": "263b74562c689579447e1ee945312d1f964ade4f961d84a7d1c629ca6f736f0a",
+    "exit_code": 0,
+    "output": "'L1MinkowskiSquareExpansion.square_expansion' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cross_positive' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.square_strict' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cross_zero_left' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cross_zero_right' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.square_eq_left_zero' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.square_eq_right_zero' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.cubic_sum' depends on axioms: [propext, Quot.sound]\n'L1MinkowskiSquareExpansion.disjoint_pair_squares' does not depend on any axioms\n"
+  },
+  "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+  "scratch_package": {
+    "lakefile": "name = \"review_core\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"ContinuumHilbertLiftIntegerSlice\"\n\n[[lean_lib]]\nname = \"WittenPairing\"\n\n[[lean_lib]]\nname = \"PregenesisWdpPhiWellDefinedL1Duality\"\n\n[[lean_lib]]\nname = \"KitaevSectorBlock\"\n\n[[lean_lib]]\nname = \"LaughlinRootAmbiguity\"\n\n[[lean_lib]]\nname = \"ReportFiberDescent\"\n\n[[lean_lib]]\nname = \"InformationProductBoundary\"\n\n[[lean_lib]]\nname = \"MajoranaLegacyCarrierRetraction\"\n\n[[lean_lib]]\nname = \"ComputationC3NoFixedBound\"\n\n[[lean_lib]]\nname = \"ObserverDeclarationRefusal\"\n\n[[lean_lib]]\nname = \"ObserverPresheafAxis3Relabeling\"\n\n[[lean_lib]]\nname = \"L1MinkowskiSquareExpansion\"\n",
+    "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+  },
+  "superseded_receipt": {
+    "schema_version": "campaign_lean_replay.v1",
+    "authority_effect": "None",
+    "checked_at": "2026-10-25T22:02:33Z",
+    "source_base": "c50dc1b472596d1b5934408b00b9fbb72db91345",
+    "outcome": "Narrowed",
+    "result": "The Nat square expansion, positive cross term, zero-input equality cases, cubic sum, and one disjoint pair compile. The real-p Minkowski import stays outside the standing text.",
+    "proof_boundary": "No real exponent, root, strict-convexity argument, or arbitrary-vector transport. The module has no import. Eight theorems depend on propext and Quot.sound. The disjoint pair depends on no axioms.",
+    "lean_replay": {
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lakefile_sha256": "654aa071371818dfcaf2f76c151017de3c5c24c0ba1e001ebcb2b33b5e24158c",
+      "library": "L1MinkowskiSquareExpansion (non-default lean_lib)",
+      "build_directory": "lean4/b",
+      "dependency_packages": "Read-only use through lean4/.lake/packages junction to C:/lq/l4/.lake/packages; removed after publication.",
+      "build_command": "lake build L1MinkowskiSquareExpansion",
+      "build_exit_code": 0,
+      "build_wall_ms": 4673,
+      "build_output": "info: L1MinkowskiSquareExpansion.lean:77:0: 'L1MinkowskiSquareExpansion.square_expansion' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:78:0: 'L1MinkowskiSquareExpansion.cross_positive' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:79:0: 'L1MinkowskiSquareExpansion.square_strict' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:80:0: 'L1MinkowskiSquareExpansion.cross_zero_left' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:81:0: 'L1MinkowskiSquareExpansion.cross_zero_right' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:82:0: 'L1MinkowskiSquareExpansion.square_eq_left_zero' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:83:0: 'L1MinkowskiSquareExpansion.square_eq_right_zero' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:84:0: 'L1MinkowskiSquareExpansion.cubic_sum' depends on axioms: [propext, Quot.sound]\ninfo: L1MinkowskiSquareExpansion.lean:85:0: 'L1MinkowskiSquareExpansion.disjoint_pair_squares' does not depend on any axioms\nBuild completed successfully (3 jobs).\n",
+      "build_warning_boundary": "The module has no import.",
+      "command": "lake build L1MinkowskiSquareExpansion",
+      "cwd": "C:/gw/derive-l1-minkowski/lean4",
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "results": [
+        {
+          "module": "L1MinkowskiSquareExpansion",
+          "dag_node": "L1-QM020-THM2B-MINKOWSKI",
+          "source": "lean4/L1MinkowskiSquareExpansion.lean",
+          "sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
+          "sha256_after_build": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
+          "source_unchanged_during_build": true,
+          "exit_code": 0,
+          "admission_scan_passed": true,
+          "axiom_audit_passed": true,
+          "anchors": [
+            "L1MinkowskiSquareExpansion.square_expansion",
+            "L1MinkowskiSquareExpansion.cross_positive",
+            "L1MinkowskiSquareExpansion.square_strict",
+            "L1MinkowskiSquareExpansion.cross_zero_left",
+            "L1MinkowskiSquareExpansion.cross_zero_right",
+            "L1MinkowskiSquareExpansion.square_eq_left_zero",
+            "L1MinkowskiSquareExpansion.square_eq_right_zero",
+            "L1MinkowskiSquareExpansion.cubic_sum",
+            "L1MinkowskiSquareExpansion.disjoint_pair_squares"
+          ],
+          "axioms": {
+            "L1MinkowskiSquareExpansion.square_expansion": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.cross_positive": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.square_strict": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.cross_zero_left": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.cross_zero_right": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.square_eq_left_zero": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.square_eq_right_zero": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.cubic_sum": [
+              "propext",
+              "Quot.sound"
+            ],
+            "L1MinkowskiSquareExpansion.disjoint_pair_squares": []
+          }
+        }
+      ]
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 2,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
