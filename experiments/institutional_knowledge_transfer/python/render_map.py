@@ -11,8 +11,6 @@ from functools import lru_cache
 from html import escape
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
-
 from build_graph import scc
 
 
@@ -52,6 +50,7 @@ def json_script(x):
 
 @lru_cache(maxsize=None)
 def font(size, bold=False, mono=False, serif=False):
+    from PIL import ImageFont
     if mono:
         names = ["C:/Windows/Fonts/consola.ttf","DejaVuSansMono.ttf"]
     elif serif:
@@ -66,6 +65,25 @@ def font(size, bold=False, mono=False, serif=False):
         except OSError:
             continue
     return ImageFont.load_default(size=size)
+
+
+def require_reference_renderer():
+    from PIL import __version__, features
+    backend = (__version__, features.version("freetype2"), features.version("zlib"))
+    reference = ("13.0.0", "2.14.3", "1.3.1.zlib-ng")
+    if backend != reference:
+        raise SystemExit(f"Exact renderer requires Pillow/FreeType/zlib {reference}, found {backend}. Use --check for structural validation.")
+    faces = [
+        ("Segoe UI", font(12), "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"),
+        ("Segoe UI Bold", font(12, bold=True), "b169e636719880976a97e94e3b1cb3dbe5f4a38eabc037bf9f2a9165154c3ad2"),
+        ("Consolas", font(12, mono=True), "cf00b507b3286870cc5064ebd0633c303f70b491a4af25eec2d32df413db0179"),
+        ("Georgia", font(12, serif=True), "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f"),
+    ]
+    for name, face, expected in faces:
+        path = getattr(face, "path", None)
+        if (not isinstance(path, (str, Path)) or not Path(path).is_file() or
+                hashlib.sha256(Path(path).read_bytes()).hexdigest() != expected or face.layout_engine != 0):
+            raise SystemExit(f"Exact renderer requires the reference {name} font and BASIC layout. Use --check for structural validation.")
 
 
 def wrap(txt, width, size, bold=False, mono=False, cap=None):
@@ -250,6 +268,7 @@ def connection(a,b,ha,hb,same=False):
 class Draw:
     """The same measured geometry and text lines drive SVG and PNG."""
     def __init__(self,width=0,height=0,raster=False):
+        from PIL import Image, ImageDraw
         self.parts=[]
         self.im=Image.new("RGB",(width,height),BG) if raster else None
         self.pic=ImageDraw.Draw(self.im) if self.im else None
@@ -363,6 +382,7 @@ def static(graph,cards,ranks,ids,mode,sha,raster=False):
 
 
 def render(graph_path,directory):
+    from PIL import PngImagePlugin
     raw=graph_path.read_bytes()
     sha=hashlib.sha256(raw).hexdigest()
     graph=json.loads(raw)
@@ -401,13 +421,29 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--graph",type=Path,default=OUT/"knowledge_graph.json")
     parser.add_argument("--output",type=Path,default=OUT/"visualization")
-    parser.add_argument("--check",action="store_true",help="Rebuild all exports temporarily and compare their bytes.")
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument("--check",action="store_true",help="Check the six exports against the graph without depending on fonts or Pillow.")
+    mode.add_argument("--check-bytes",action="store_true",help="Rebuild and byte-compare all exports using the reference rendering environment.")
     args=parser.parse_args()
     if args.check:
+        from validate import Page, parse, rendered_views
+        raw=args.graph.read_bytes()
+        graph=parse(raw)
+        config=parse(Page((args.output/"map.html").read_text("utf-8")).scripts["map-config"])
+        groups,focus=views(graph)
+        if (config["overview"],config["bridges"],config["default_ancestry"]) != (groups["overview"],groups["bridges"],focus):
+            raise SystemExit("Export selects different graph views")
+        display=rendered_views(graph,args.output,hashlib.sha256(raw).hexdigest())
+        print("PASS structural check of six exports:",dumps(display["views"]))
+    elif args.check_bytes:
+        require_reference_renderer()
         with TemporaryDirectory(prefix="institution-map-replay-") as tmp:
             dest=Path(tmp)
             render(args.graph,dest)
-            for path in dest.iterdir():
+            exports={"map.html","map.svg","map.png","all.svg","ancestry.svg","bridges.svg"}
+            if {p.name for p in dest.iterdir()} != exports:
+                raise SystemExit("Regeneration did not produce all six reference exports")
+            for path in sorted(dest.iterdir()):
                 if path.read_bytes()!=(args.output/path.name).read_bytes():
                     raise SystemExit("Render differs: "+path.name)
         print("All six offline exports match the rendered graph.")

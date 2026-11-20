@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
+from replay_receipts import execution_context, record_replay
 
 OUT = Path(__file__).resolve().parents[1]
 ROOT = OUT.parents[1]
@@ -22,7 +23,7 @@ def run():
         raise ValueError(result)
     return dict(command='rustc --edition=2021 rust/conflict_check.rs -o <temp>/conflicts; <temp>/conflicts',
                 scope='Every subset of the 2 x 2 x 2 ternary relation; alphabets of size 1, 2, 3. Explicit triangle and all binary length-three radius-one codebooks.',
-                revision=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
+                **execution_context([Path(__file__), source]),
                 toolchain=subprocess.check_output(['rustc', '-V'], text=True).strip(),
                 source=source.relative_to(ROOT).as_posix(),
                 sha256=hashlib.sha256(source.read_bytes()).hexdigest(), exit_code=0, result=result)
@@ -34,8 +35,7 @@ if __name__ == '__main__':
     receipt = OUT / 'receipts/bound.json'
     actual = run()
     if args.record:
-        receipt.parent.mkdir(exist_ok=True)
-        receipt.write_text(json.dumps(actual, indent=2) + '\n', encoding='utf-8')
+        record_replay({"bound.json": actual})
     else:
         old = json.loads(receipt.read_text('utf-8'))
         for key in ('scope', 'sha256', 'result', 'exit_code'):

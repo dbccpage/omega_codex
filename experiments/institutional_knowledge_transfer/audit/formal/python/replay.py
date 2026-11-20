@@ -1,4 +1,4 @@
-"""Replay only the institutional transfer audit. Run with --help for cache options."""
+"""Replay the institutional transfer audit against a private build of its pinned source closure."""
 from __future__ import annotations
 
 import argparse
@@ -16,7 +16,6 @@ import zipfile
 FORMAL = Path(__file__).resolve().parents[1]
 OUTPUT = FORMAL.parents[1]
 ROOT = OUTPUT.parents[1]
-RECEIPTS = OUTPUT / "receipts"
 SOURCE = OUTPUT / "lean4/PartialSender.lean"
 DARK = Path("experiments/institutional_dark_age")
 PROMOTION = DARK / "receipts/promotion"
@@ -95,8 +94,8 @@ def parse_axioms(out):
     return reports
 
 
-def cmd(args, env=None, stdin=None):
-    proc = subprocess.run([str(a) for a in args], cwd=ROOT, env=env, input=stdin,
+def cmd(args, env=None, stdin=None, cwd=ROOT):
+    proc = subprocess.run([str(a) for a in args], cwd=cwd, env=env, input=stdin,
                           encoding="utf-8", capture_output=True, timeout=180)
     if proc.returncode:
         raise RuntimeError(f"Command failed {args}\n{proc.stdout}\n{proc.stderr}")
@@ -109,12 +108,70 @@ def run_record(args, env, stdin=None):
             "input_sha256": digest(stdin.encode()) if stdin else None}
 
 
-def git_head(path):
-    return cmd(["git", "-C", path, "rev-parse", "HEAD"])
+sys.path.insert(0, str(OUTPUT / "python"))
+from editions import BASE, git_file
+from replay_receipts import execution_context, record_replay
 
 
 def module_for(source):
     return ".".join(Path(source).relative_to("lean4").with_suffix("").parts)
+
+
+def pinned_lean(executable):
+    demand(executable, "Lean executable unavailable")
+    demand(EXPECTED_PIN == (ROOT / "lean-toolchain").read_text().strip(), "Unexpected repository pin")
+    # Resolve an elan proxy at the repository pin before changing the compiler's working directory.
+    prefix = Path(cmd([executable, "--print-prefix"]))
+    compiler = str(prefix / "bin" / ("lean.exe" if os.name == "nt" else "lean"))
+    version = cmd([compiler, "--version"])
+    demand("version 4.33.0," in version and EXPECTED_COMMIT in version, version)
+    return compiler, version
+
+
+def project_imports(data, root):
+    """These pinned modules have ordinary one-line imports. Lean resolves core imports itself."""
+    result = []
+    for line in data.decode("utf-8-sig").splitlines():
+        match = re.match(r"^\s*(?:(?:public|meta)\s+)*import\s+(.+)", line)
+        if match:
+            for name in match[1].split("--")[0].split():
+                path = "lean4/" + name.replace(".", "/") + ".lean"
+                if (root / path).is_file():
+                    result.append(path)
+    return result
+
+
+def build_library(lean, directory, roots, read_source, mirror=None, root=ROOT):
+    """Elaborate the source closure in a new library with no external project objects on LEAN_PATH."""
+    src, lib = directory / "src", directory / "lib"
+    src.mkdir()
+    lib.mkdir()
+    env = {**os.environ, "LEAN_PATH": str(lib)}
+    artifacts = {}
+
+    def build(path):
+        if path in artifacts:
+            return
+        data = read_source(path)
+        source_hash = digest(data)
+        if mirror is not None:
+            checked_hash(mirror / path, source_hash)
+        imports = project_imports(data, root)
+        for dependency in imports:
+            build(dependency)
+        short = Path(path).relative_to("lean4")
+        source = src / short
+        target = (lib / short).with_suffix(".olean")
+        source.parent.mkdir(parents=True, exist_ok=True)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        source.write_bytes(data)
+        cmd([lean, "-R", ".", "-o", target, short.as_posix()], env, cwd=src)
+        artifacts[path] = {"source_sha256": source_hash, "olean_sha256": file_hash(target),
+                           "project_imports": imports}
+
+    for path in roots:
+        build(path)
+    return env, artifacts
 
 
 def preflight():
@@ -131,8 +188,8 @@ def preflight():
     return {"process_inventory_command": process_command, "active_compilers": [],
             "checked_existing_results": [
                 "Registered source and import manifests listed in formal_canonical.json.",
-                "Shared .lake build traces and dependency sources validated before kernel inspection.",
-                "The untracked PartialSender.lean has no registered historical receipt. No Cargo or Lake build is run."]}
+                "Historical receipts bind the canonical sources. Only their scoped import closure is re-elaborated.",
+                "The adapter and correction fixture are checked with those private imports."]}
 
 
 def proof_info(module_names, decl_names):
@@ -148,7 +205,8 @@ run_cmd do
     let body := value.getUsedConstants.map Name.toString
     let typ := info.type.getUsedConstants.map Name.toString
     let axioms := (← collectAxioms name).map Name.toString
-    logInfo (toJson (name.toString, body, typ, axioms)).compress
+    let signature ← liftTermElabM <| Meta.ppExpr info.type
+    logInfo (toJson (name.toString, signature.pretty, body, typ, axioms)).compress
 """
 
 
@@ -157,29 +215,26 @@ def decode_info(out):
     for ln in out.splitlines():
         if not ln.startswith('["'):
             continue
-        n, (body, (typ, ax)) = json.loads(ln)
-        rows[n] = {"axioms": sorted(ax), "direct_body_constants": sorted(body),
+        n, (signature, (body, (typ, ax))) = json.loads(ln)
+        rows[n] = {"kernel_type": signature, "axioms": sorted(ax), "direct_body_constants": sorted(body),
                    "direct_type_constants": sorted(typ)}
     return rows
 
 
-def write_receipt(filename, data):
-    path = RECEIPTS / filename
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"{filename}: {data['id']}")
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cache-repo", type=Path, default=ROOT,
-                        help="Repo with compiled matching lean4 modules in .lake/build/lib/lean (read only).")
+    parser.add_argument("--cache-repo", type=Path,
+                        help="Optional checkout for comparing source bytes. Its compiled objects are never imported.")
     parser.add_argument("--lean", default=shutil.which("lean"), help="Pinned Lean executable or elan proxy.")
-    parser.add_argument("--record", action="store_true", help="Write/update the three experiment receipts.")
+    parser.add_argument("--record", action="store_true", help="Record the three successful runs and refresh their validation.")
     args = parser.parse_args()
-    cache = args.cache_repo.resolve()
-    lean = args.lean
-    demand(lean, "Lean executable unavailable")
+    with tempfile.TemporaryDirectory(prefix="institution-lean-") as directory:
+        receipts = replay(args, Path(directory))
+    if args.record:
+        record_replay(receipts)
+
+
+def replay(args, directory):
     claims = read(FORMAL / "claims.json")
     for claim in claims:
         loc = claim["source_locations"][0]
@@ -189,36 +244,19 @@ def main():
              for d in c["lean_declarations"]}
     all_claims = {c["claim_id"]: c for c in claims}
     process = preflight()
-    actual_version = cmd([lean, "--version"])
-    demand(EXPECTED_PIN == (ROOT / "lean-toolchain").read_text().strip(), "Unexpected repository pin")
-    demand("version 4.33.0," in actual_version and EXPECTED_COMMIT in actual_version, actual_version)
-    base = {"revision": git_head(ROOT), "toolchain": EXPECTED_PIN, "lean_version": actual_version}
-    env = {**os.environ, "LEAN_PATH": str(cache / ".lake/build/lib/lean")}
-    modules, coverage, artifacts = {}, {}, {}
+    lean, actual_version = pinned_lean(args.lean)
+    base = {**execution_context([Path(__file__), SOURCE]), "toolchain": EXPECTED_PIN, "lean_version": actual_version}
+    modules, coverage, expected = {}, {}, {}
     for mod, path in CENSUS.items():
-        original = read(ROOT / path)
+        raw_receipt = git_file(BASE, path.as_posix())
+        checked_hash(ROOT / path, digest(raw_receipt))
+        original = json.loads(raw_receipt)
         source = original["source"]
         demand(original["verified"] and original["toolchain"] == EXPECTED_PIN, str(path))
         demand(module_for(source) == mod, f"module/source mismatch in {path}")
         files = {source: original["source_sha256"], **original.get("direct_imports", {}), **original["import_closure"]}
         for f, h in files.items():
-            checked_hash(ROOT / f, h)
-            checked_hash(cache / f, h)
-            art = cache / ".lake/build/lib/lean" / Path(f).relative_to("lean4").with_suffix(".olean")
-            trace = art.with_suffix(".trace")
-            demand(art.is_file() and trace.is_file(), f"Missing cached artifact/trace for {f}")
-            # Compare Lake's saved hash key with the trace. SHA-256 below separately
-            # identifies the artifact inspected in this run.
-            t = read(trace)
-            demand(any(isinstance(k, list) and EXPECTED_COMMIT in str(k[0]) for k in t.get("inputs", [])),
-                   f"Wrong toolchain in build trace {trace}")
-            stored_hash_file = Path(str(art) + ".hash")
-            t_hash = t["outputs"]["o"][0].split(".")[0]
-            if stored_hash_file.is_file():
-                demand(stored_hash_file.read_text().strip().lower() == t_hash.lower(), f"Lake hash mismatch {art}")
-            if f not in artifacts:
-                artifacts[f] = {"source_sha256": h, "olean_sha256": file_hash(art), "lake_trace_sha256": file_hash(trace),
-                                "lake_output_key": t_hash}
+            demand(expected.setdefault(f, h) == h, "Conflicting registered source digests: " + f)
         modules[mod] = {"source": source, "source_sha256": original["source_sha256"],
                         "historical_receipt": path.as_posix(), "historical_receipt_sha256": file_hash(ROOT / path),
                         "historical_lean_version": original["lean_version"], "source_and_imports_checked": files,
@@ -231,6 +269,15 @@ def main():
             coverage[full] = {**theorem_header(source_lines, short), "module": mod,
                               "historical_axioms": sorted(original["dependencies"][short])}
     demand(set(coverage) == set(decls), "Unmapped canonical declarations")
+    def pinned_source(path):
+        raw = git_file(BASE, path)
+        h = digest(raw)
+        checked_hash(ROOT / path, h)
+        demand(expected.get(path, h) == h, "Registered digest differs from the source edition: " + path)
+        return raw
+    correction = (DARK / "lean4/InstitutionalCorrectionModel.lean").as_posix()
+    fixture_imports = project_imports(pinned_source(correction), ROOT)
+    env, artifacts = build_library(lean, directory, [*expected, *fixture_imports], pinned_source, args.cache_repo)
     inspect = proof_info(modules, decls)
     kernel = run_record([lean, "--stdin"], env, inspect)
     bodies = decode_info(kernel["output"])
@@ -239,12 +286,12 @@ def main():
         demand(data["axioms"] == coverage[name]["historical_axioms"], "Axioms changed: " + name)
         demand(not any(x not in {"Quot.sound", "propext"} for x in data["axioms"]), "Unexpected axiom: " + name)
         coverage[name].update(data)
-    receipt2 = {**base, "id": "IK-RCT-FORMAL-02", "state": "Fresh inspection of cached proofs plus historical source-bound kernel receipts",
-                "cache_revision": git_head(cache), "cache_artifacts": artifacts, "modules": modules, "declarations": coverage,
+    receipt2 = {**base, "id": "IK-RCT-FORMAL-02", "state": "Fresh elaboration of the pinned project sources and inspection of their kernel declarations",
+                "compiled_sources": artifacts, "modules": modules, "declarations": coverage,
                 "proof_inspection": {"command": kernel["command"], "exit_code": 0, "input_sha256": kernel["input_sha256"],
                                      "method": "Lean Expr.getUsedConstants of value and type separately, and collectAxioms. Core constants and generated helpers are retained.",
-                                     "proof_bodies_reelaborated": False},
-                "scope": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified."}
+                                     "proof_bodies_reelaborated": True},
+                "scope": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition."}
     with tempfile.TemporaryDirectory() as temp:
         local_out = Path(temp) / "PartialSender.olean"
         target = run_record([lean, "-R", rel(SOURCE.parent), "-o", local_out, rel(SOURCE)], env)
@@ -278,7 +325,7 @@ example : ¬ Decodes [false,true] (fun _ : Bool => ((), ())) id :=
         control_run = run_record([lean, "--stdin"], env_here, controls)
         receipt1 = {**base, "id": "IK-RCT-FORMAL-01", "state": "Fresh local elaboration and kernel checks",
                     "source": rel(SOURCE), "source_sha256": file_hash(SOURCE),
-                    "preflight": process, "cache_revision": git_head(cache), "cache_sources_and_binaries": {
+                    "preflight": process, "compiled_imports": {
                         f: artifacts[f] for f in sorted(set(modules["RetentionAndRefusal"]["source_and_imports_checked"]) |
                                                        set(modules["WitnessedDifference.SequentialRetention"]["source_and_imports_checked"]))},
                     "build": {**target, "command": [str(lean), "-R", rel(SOURCE.parent), "-o", "<temp>/PartialSender.olean", rel(SOURCE)]},
@@ -288,15 +335,13 @@ example : ¬ Decodes [false,true] (fun _ : Bool => ((), ())) id :=
                         "Empty case and answer types with None fallback", "One case permits a constant answer",
                         "Opposite Boolean targets are genuinely distinct", "Two constant observations produce an unsolvable loop"]},
                     "scope": "Fixed binary, deterministic, zero-error, paid word only. DER-11010 already supplies the graph, proper-coloring criterion and an optional lookup. This experiment composes DER-11 and DER-11010 in its one-message interface."}
-    receipt3 = audit_editions(base, env, lean, claims)
-    if args.record:
-        for filename, obj in [("formal_new.json", receipt1), ("formal_canonical.json", receipt2), ("formal_editions.json", receipt3)]:
-            write_receipt(filename, obj)
+    receipt3 = audit_editions(base, env, lean, artifacts, fixture_imports)
     print(f"{len(coverage)} existing declaration bodies; {len(info)} current declarations; "
           f"6 semantic controls; {len(all_claims)} source excerpts. All selected checks passed.")
+    return {"formal_new.json": receipt1, "formal_canonical.json": receipt2, "formal_editions.json": receipt3}
 
 
-def audit_editions(base, env, lean, claims):
+def audit_editions(base, env, lean, artifacts, fixture_imports):
     inst_hashes = read(ROOT / INST / "lean4/source_hashes.json")
     for f, h in inst_hashes.items():
         checked_hash(ROOT / INST / f, h)
@@ -343,21 +388,13 @@ def audit_editions(base, env, lean, claims):
     checked_fix = ROOT / queued
     # The original institutional receipt does not bind the current source bytes. A fresh
     # small check of that single file supplies current evidence for IDA-C03.
-    imports = [ln.split()[1] for ln in lines(checked_fix) if ln.startswith("import ")]
-    cache_raw = Path(env["LEAN_PATH"])
-    cache_root = cache_raw.parents[3]
-    def check_import_tree(mod, found):
-        if mod in found: return
-        local = Path("lean4") / (mod.replace(".", "/") + ".lean")
-        if not (ROOT / local).is_file(): return
-        h = file_hash(ROOT / local)
-        checked_hash(cache_root / local, h)
-        binary = (cache_raw / mod.replace(".", "/")).with_suffix(".olean")
-        found[mod] = {"path": local.as_posix(), "sha256": h, "cached_olean_sha256": file_hash(binary)}
-        for imp in (ln.split()[1] for ln in lines(ROOT / local) if ln.startswith("import ")):
-            check_import_tree(imp, found)
     import_scope = {}
-    for mod in imports: check_import_tree(mod, import_scope)
+    pending = list(fixture_imports)
+    while pending:
+        path = pending.pop()
+        if path not in import_scope:
+            import_scope[path] = artifacts[path]
+            pending.extend(artifacts[path]["project_imports"])
     local = run_record([lean, rel(checked_fix)], env)
     current_axioms = parse_axioms(local["output"])
     decl = "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis"

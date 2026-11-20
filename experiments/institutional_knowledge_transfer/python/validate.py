@@ -635,13 +635,42 @@ def pointer(record, pointer_path):
     return current
 
 
+@cache
+def commit_exists(revision):
+    result = subprocess.run(["git", "cat-file", "-t", revision], cwd=ROOT, capture_output=True)
+    return result.returncode == 0 and result.stdout.strip() == b"commit"
+
+
+@cache
+def committed_digest(revision, path):
+    try:
+        return sha(git("cat-file", "blob", revision + ":" + path))
+    except subprocess.CalledProcessError as exc:
+        raise Invalid(f"{path}: input absent from commit {revision}") from exc
+
+
+def replay_revision(document, source_revision, formal):
+    same(document["source_revision"], source_revision, "audited source edition")
+    revision = document["execution_revision"]
+    require(isinstance(revision, str) and re.fullmatch(r"[0-9a-f]{40}", revision) and commit_exists(revision),
+            "execution revision must name an available full Git commit")
+    program = "lean4/PartialSender.lean" if formal else "rust/conflict_check.rs"
+    runner = "audit/formal/python/replay.py" if formal else "python/check_bound.py"
+    paths = {LOCAL + "/" + p for p in (program, runner, "python/replay_receipts.py", "python/editions.py")}
+    inputs = document["execution_inputs"]
+    same(set(inputs), paths, "execution input inventory")
+    for path, h in inputs.items():
+        same(h, committed_digest(revision, path), path + " execution bytes")
+    same(inputs[LOCAL + "/" + program], digest(LOCAL + "/" + program), "executed experiment source")
+
+
 def formal_receipts(g):
     fresh = read(OUT / "receipts/formal_new.json")
     can = read(OUT / "receipts/formal_canonical.json")
     editions = read(OUT / "receipts/formal_editions.json")
     for document, rid in ((fresh, "01"), (can, "02"), (editions, "03")):
         same(document["id"], "IK-RCT-FORMAL-" + rid, "formal receipt identity")
-        same(document["revision"], g["source_revision"], rid + " revision")
+        replay_revision(document, g["source_revision"], formal=True)
         same(document["toolchain"], source("lean-toolchain").read_text().strip(), rid + " toolchain")
     checked = defaultdict(set)
     body = {}
@@ -649,7 +678,8 @@ def formal_receipts(g):
         mod = can["modules"][rec["module"]]
         rel = mod["source"]
         declaration({"name": key, "path": rel, "line": rec["line"]})
-        same(rec["axioms"], rec["historical_axioms"], key + " cached and historical axiom lists")
+        require(bool(rec["kernel_type"].strip()), key + " missing imported kernel type")
+        same(rec["axioms"], rec["historical_axioms"], key + " current and historical axiom lists")
         require("sorryAx" not in rec["axioms"], f"{key}: sorryAx in kernel receipt")
         checked[can["id"]].add((rel, key))
         body[rel, key] = rec
@@ -658,9 +688,23 @@ def formal_receipts(g):
         same(digest(mod["historical_receipt"]), mod["historical_receipt_sha256"], mod["historical_receipt"])
         for rel, h in mod["source_and_imports_checked"].items():
             same(digest(rel), h, rel)
-    for outer in (can["cache_artifacts"], fresh["cache_sources_and_binaries"]):
-        for rel, v in outer.items():
-            same(digest(rel), v["source_sha256"], rel + " cache input")
+    require(can["proof_inspection"]["proof_bodies_reelaborated"] is True, "canonical proofs require source elaboration")
+    library = can["compiled_sources"]
+    fixture = editions["active_correction"]
+    canonical_inputs = {p for m in can["modules"].values() for p in m["source_and_imports_checked"]}
+    same(set(library), canonical_inputs | set(fixture["imports_checked"]), "compiled library coverage")
+    roots = ("RetentionAndRefusal", "WitnessedDifference.SequentialRetention")
+    same(set(fresh["compiled_imports"]), {p for m in roots for p in can["modules"][m]["source_and_imports_checked"]},
+         "adapter import coverage")
+    for rel, artifact in library.items():
+        same(artifact["source_sha256"], committed_digest(g["source_revision"], rel), rel + " pinned Lean input")
+        same(digest(rel), artifact["source_sha256"], rel + " compiled Lean input")
+        require(re.fullmatch(r"[0-9a-f]{64}", artifact["olean_sha256"]) and
+                set(artifact["project_imports"]) <= library.keys(), rel + " compiled artifact or dependency missing")
+    for subset in (fresh["compiled_imports"], fixture["imports_checked"]):
+        for rel, artifact in subset.items():
+            same(artifact, library[rel], rel + " different compiled import")
+    same(fixture["source_sha256"], committed_digest(g["source_revision"], fixture["source"]), "pinned fixture input")
     same(digest(fresh["source"]), fresh["source_sha256"], "new theorem source")
     for run in (fresh["build"], fresh["boundary_control_run"], can["proof_inspection"]):
         require(run["command"] and run["exit_code"] == 0, "formal check missing a successful command")
@@ -668,6 +712,7 @@ def formal_receipts(g):
     same(sha(ctrl["lean_stdin"].encode()), ctrl["input_sha256"], "formal boundary control input")
     for name, rec in fresh["fresh_declarations"].items():
         declaration({"name": name, "path": fresh["source"], "line": rec["line"]})
+        require(bool(rec["kernel_type"].strip()), name + " missing imported kernel type")
         require("'" + name + "'" in fresh["build"]["output"] and "sorryAx" not in rec["axioms"],
                 f"{name}: absent from kernel output or contains placeholder")
         checked[fresh["id"]].add((fresh["source"], name))
@@ -725,7 +770,7 @@ def formal_receipts(g):
             refs.update(rec["direct_type_constants"])
         require(a["declaration"] in refs, f"{e['id']}: source absent from declaration body or type")
         direct_edges += 1
-    return {"fresh_new_declarations": len(fresh["fresh_declarations"]), "cached_declarations_inspected": len(can["declarations"]),
+    return {"fresh_new_declarations": len(fresh["fresh_declarations"]), "canonical_declarations_reelaborated": len(can["declarations"]),
             "declaration_to_declaration_links_checked": direct_edges}
 
 
@@ -768,7 +813,8 @@ def receipts(g):
                 same(original["source_sha256"], previous["registered_source_sha256"], row["name"] + " original bytes")
                 same(original["source_sha256"] == row["source_sha256"], previous["source_hash_matches"], row["name"])
     rust = read(OUT / "receipts/bound.json")
-    require(rust["exit_code"] == 0 and rust["command"] and rust["revision"] == g["source_revision"], "finite Rust receipt scope")
+    replay_revision(rust, g["source_revision"], formal=False)
+    require(rust["exit_code"] == 0 and rust["command"], "finite Rust receipt scope")
     same(digest(rust["source"]), rust["sha256"], "Rust checker source bytes")
     same(rust["result"], {"relations": 256, "decoder_coloring_comparisons": 768, "triangle_alphabet": 3,
                           "full_view_alphabet": 2, "radius_one_binary_triple_centres": 2}, "Rust finite test domain")
@@ -1102,8 +1148,9 @@ def png_samples(image_path, svg, graph_hash, svg_hash):
     return {"width": w, "height": h, "sampled_annotation_bands": len(ink), "sampled_cards": len(groups)}
 
 
-def views(g):
-    folder = OUT / "visualization"
+def rendered_views(g, folder, graph_hash):
+    """Check the six exports against the graph, independent of fonts and rasterizer."""
+    templates = OUT / "visualization"
     html = folder / "map.html"
     page = Page(html.read_text("utf-8"))
     subset = {"search", "claim-filter", "dag-filter", "paper-filter", "status-filter", "participant-filter", "obligation-filter"}
@@ -1112,11 +1159,10 @@ def views(g):
     same(page.views, expected_views, "offline HTML view switches")
     same(parse(page.scripts["graph-data"]), g, "offline HTML embedded graph")
     for key, filename in (("script","viewer.js"), ("style","viewer.css")):
-        same(page.scripts[key].strip(), (folder / filename).read_text("utf-8").strip(), "offline embedded " + filename)
+        same(page.scripts[key].strip(), (templates / filename).read_text("utf-8").strip(), "offline embedded " + filename)
     for href in page.hrefs:
-        verify_href(html, href, page.ids)
+        verify_href(templates / "map.html", href, page.ids)
     config = parse(page.scripts["map-config"])
-    graph_hash = sha((OUT / "knowledge_graph.json").read_bytes())
     same(config["graph_sha256"], graph_hash, "HTML graph digest")
     ranks = depths(g)
     same(config["ranks"], ranks, "HTML supported dependency ranks")
@@ -1135,13 +1181,23 @@ def views(g):
         root, counts[which] = svg_view(g, folder / (basename + ".svg"), which, sets[which], ranks, config, graph_hash)
         if which == "overview":
             png = png_samples(folder / "map.png", root, graph_hash, sha((folder / "map.svg").read_bytes()))
+    return {"views": counts, "raster": png, "all_claim_annotations": len(g["claims"]),
+            "working_local_page_links": len(page.hrefs)}
+
+
+def views(g):
+    folder = OUT / "visualization"
+    html = folder / "map.html"
+    graph_hash = sha((OUT / "knowledge_graph.json").read_bytes())
+    display = rendered_views(g, folder, graph_hash)
     live = read(folder / "browser_receipt.json")
     same((live["result"], live["html_sha256"], live["graph_sha256"]), ("passed", sha(html.read_bytes()), graph_hash),
          "browser receipt and tested page bytes")
     same(live["page_errors"], [], "browser console errors")
     same(live["network_requests"], [], "browser external requests")
-    same(live["view_counts"], counts, "live browser and static displayed counts")
-    same(set(live["tested_filters"]), subset - {"search"}, "six live browser filter results")
+    same(live["view_counts"], display["views"], "live browser and static displayed counts")
+    filters = {"claim-filter", "dag-filter", "paper-filter", "status-filter", "participant-filter", "obligation-filter"}
+    same(set(live["tested_filters"]), filters, "six live browser filter results")
     for key, result in live["tested_filters"].items():
         val = result["value"]
         def matches(c):
@@ -1153,8 +1209,7 @@ def views(g):
         ids = {c["new_graph_node_id"] for c in g["claims"] if matches(c)}
         same(result["nodes"], len(ids), f"browser filter {key}")
         same(result["edges"], sum(e["from"] in ids and e["to"] in ids for e in g["edges"]), f"{key} edges")
-    return {"views": counts, "raster": png, "browser_filters": len(live["tested_filters"]),
-            "all_claim_annotations": len(g["claims"]), "working_local_page_links": len(page.hrefs)}
+    return {**display, "browser_filters": len(live["tested_filters"])}
 
 
 def documents():
@@ -1214,6 +1269,16 @@ def controls(g):
     wrong = dict(d, name="WrongNamespace." + d["name"].split(".")[-1])
     rejects("Right Lean basename in wrong namespace", "no declaration named", lambda: declaration(wrong))
     rejects("Wrong file digest", "SHA-256", lambda: check_file(dict(path=d["path"], sha256="0"*64)))
+    rust = read(OUT / "receipts/bound.json")
+    edition = g["source_revision"]
+    rejects("Execution recorded as the source edition", "audited source edition",
+            lambda: replay_revision(dict(rust, source_revision=rust["execution_revision"]), edition, formal=False))
+    rejects("Unavailable execution commit", "must name an available full Git commit",
+            lambda: replay_revision(dict(rust, execution_revision="0"*40), edition, formal=False))
+    path = LOCAL + "/rust/conflict_check.rs"
+    wrong_inputs = {**rust["execution_inputs"], path: "0"*64}
+    rejects("Rust bytes differ from the recorded execution commit", "execution bytes",
+            lambda: replay_revision(dict(rust, execution_inputs=wrong_inputs), edition, formal=False))
     bad = copy.deepcopy(g)
     claim = next(c for c in bad["claims"] if c["verification_state"] == "fresh_pinned_kernel")
     claim["receipt_ids"] = ["IK-RCT-FORMAL-02"]

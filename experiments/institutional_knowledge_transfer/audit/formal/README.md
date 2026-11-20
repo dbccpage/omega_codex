@@ -18,17 +18,18 @@ The 27 claim rows are in [claims.json](claims.json). The canonical receipt separ
 
 ## Replaying
 
-From the repository root use a compiled matching checkout. A matching existing library is at `.lake/build/lib/lean` in that checkout. The script checks the current and cached source trees against the transitive source digests in the registered receipts, the pinned toolchain commit, the recorded Lake keys and the declaration-specific kernel reports. The archived packages are inspected against their recorded source digests. The script never starts Cargo, Lake or a full proof build.
+From the repository root use the pinned Lean 4.33.0 executable. The replay reads each project source from the audited Git commit, compares its bytes with the checkout and registered input digests, and elaborates the scoped import closure in dependency order. Only the fresh private library and Lean's installed standard library are in the project import search path. The receipt records the source and object digests, project imports, actual kernel types, proof dependencies and axioms. The archived packages retain their recorded evidence standing.
 
 ```powershell
-python experiments/institutional_knowledge_transfer/audit/formal/python/replay.py --cache-repo <matching-checkout> --lean <pinned-lean-executable>
+python -B experiments/institutional_knowledge_transfer/audit/formal/python/replay.py --lean <pinned-lean-executable>
+python -B experiments/institutional_knowledge_transfer/audit/formal/python/test_stale_cache.py --lean <pinned-lean-executable>
 ```
 
-The core ingredients for replay are `RetentionAndRefusal`, `WitnessedDifference.SequentialRetention`, the other modules in the script's `CENSUS` list, and the imports of the institutional source fixture. On a checkout with those own compiled dependencies, omit `--cache-repo`. Use `--record` to write only the three new audit receipts. The checker validates the exact quotation at every primary claim location before invoking Lean.
+The scope includes the thirteen modules in `CENSUS`, their transitive project imports and the imports of the institutional correction fixture. The optional `--cache-repo <checkout>` compares a second checkout's source bytes. The regression compiles two editions of a fixture with the same theorem name and axiom set. It leaves the old module and its dependency in that checkout, restores the new sources and checks the type actually imported through the replay. Use `--record` on the replay command to record the three runs and refresh the [study validation report](../../validation_report.json).
 
 - [Local interface](../../lean4/PartialSender.lean) fixes a prior-first pair input and binary message width. It invokes the actual DER-11010 theorem and the DER-11 decoder. The existing coloring theorem dates from before this experiment.
 - [New proof receipt](../../receipts/formal_new.json) records the direct body/type constants, transitive axioms, command, source hash and positive and negative boundary controls.
-- [Canonical formal receipt](../../receipts/formal_canonical.json) distinguishes recorded prior kernel elaboration from current compiled-environment inspection. It checks sources, transitive imports, toolchain, selected dependency sets and outputs.
+- [Canonical formal receipt](../../receipts/formal_canonical.json) records the freshly compiled source closure and the imported type, body dependencies and axiom set of each selected declaration alongside its historical record.
 - [Edition receipt](../../receipts/formal_editions.json) separates the 4.35 archived institutions and Bell censuses, the active scoring and correction code, and the separately submitted institutional correction machine. The submitted source member contains the retry, append-soundness and longitudinal-transcript declarations named in the later manuscript. The checked-in earlier file has different bytes.
 
 ## Open bridges
