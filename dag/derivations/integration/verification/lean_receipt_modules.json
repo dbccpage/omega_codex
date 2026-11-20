@@ -7093,6 +7093,29 @@
         "WitnessedDifference.LocalGlobalObstructionSchema"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.CapabilityAdequacy",
+      "namespace": "CognitiveWarfare.CapabilityAdequacy.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.SummarySufficiency"
+      ],
+      "receipt": "dag/derivations/cw_migration/capability_adequacy_verification.json"
+    },
+    {
+      "module": "CognitiveWarfare.SuppressionCorrection",
+      "namespace": "CognitiveWarfare.SuppressionCorrection.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "CognitiveWarfare.Papers009to014"
+      ],
+      "receipt": "dag/derivations/cw_migration/suppression_correction_verification.json"
     }
   ]
 }
