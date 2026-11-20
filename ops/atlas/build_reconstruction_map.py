@@ -31,7 +31,7 @@ def read_sources(root):
     if set(nodes) != set(ledger['dag_to_ledger']):
         raise ValueError('Refresh the claim map against the current DAG before rendering.')
     revision = ledger['revision']
-    for name in (files[0], files[3], files[4]):
+    for name in (files[0], files[1], files[3], files[4]):
         at_revision = subprocess.check_output(['git', '-C', str(root), 'show', revision + ':' + name])
         if at_revision.replace(b'\r\n', b'\n') != contents[name].replace(b'\r\n', b'\n'):
             raise ValueError(f'{name} differs from the claim-map revision. Refresh the crosswalk first.')
@@ -39,11 +39,27 @@ def read_sources(root):
         raise ValueError('DAG edge references an unknown node')
     if set(spine['assignments']) - nodes.keys():
         raise ValueError('Spine assigns a missing DAG node')
+    reverse = ledger['dag_to_ledger']
+    forward_pairs = set()
     for key, row in claims.items():
         for link in row['dag']:
             n = nodes[link['dag_id']]
             if (n['title'], n['code']) != (link['title'], link['code']):
                 raise ValueError(f'Stale node metadata at {key}, {n["id"]}')
+            pair = (key, n['id'])
+            if pair in forward_pairs:
+                raise ValueError(f'Duplicate claim-to-node link: {pair}')
+            forward_pairs.add(pair)
+    for node, groups in reverse.items():
+        for strength, ids in groups.items():
+            if strength not in ('primary', 'claim_specific', 'context'):
+                raise ValueError(f'Unknown claim link strength at {node}: {strength}')
+            for claim in ids:
+                if (claim, node) not in forward_pairs:
+                    raise ValueError(f'Unmatched reverse claim link: {claim}, {node}')
+                forward_pairs.remove((claim, node))
+    if forward_pairs:
+        raise ValueError(f'Claim links missing from reverse index: {min(forward_pairs)}')
     evidence = set()
     path_keys = {'lean_file', 'lean_files', 'receipt_json', 'rust_checks', 'rust_modules',
                  'rust_receipt_json', 'rust_diagnostics', 'rust_adapters', 'agda_files',
@@ -60,7 +76,9 @@ def read_sources(root):
         candidate = (root / path).resolve()
         available[path] = candidate.is_relative_to(root) and candidate.is_file()
     return dict(revision=revision, hashes=digest, nodes=nodes, claims=claims,
-                reverse=ledger['dag_to_ledger'], passages=ledger['atlas_passages'],
+                reverse=reverse, passages=ledger['atlas_passages'],
+                node_prose={row['dag_id']: row['atlas_prose']
+                            for row in ledger['dag_nodes_without_ledger_entries'] if row.get('atlas_prose')},
                 terms=dag['terms_catalog'], edges=dag['edges'], spine=spine,
                 paths=available)
 
