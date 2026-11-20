@@ -102,3 +102,15 @@ Reorganized the paper around the film, report recovery, two coordination schedul
 Separated each participant’s local input deadline from the final interlock’s record deadline. Added the rate-changing clock pair and two-pulse repair, the collision between complete integrated films, all four cue-to-branch maps, and the separate refusal-permitting lamp agreement. The [paper](paper.md) identifies the comparison class and terms for each benchmark. The [claim ledger](paper_claim_ledger.md#gr-live-causal-input) and [focused replay](docs/evidence/decision_review_replay.json) record the new scope.
 
 Moved the reader replay to [code/python](code/python/replay.py) and recorded the three verbatim filename changes in the [Lean guide](lean4/README.md#verbatim-controls). The control bytes and public theorem names are preserved. The two baseline receipts remain the records of their own runs. The [review command](scripts/README.md#decision-review-controls) passed five Python controls, 15 Living Decision tests and eight lamp tests. This run compiled the two Rust suites directly, once each. The historical Lean inputs were checked by digest.
+
+## 2026-11-20 — Laboratory and space research programme
+
+Added the [standalone appendix](docs/laboratory_and_space_tests.md) and linked it to the camera thought experiments and the paper’s discussion of lived decisions. L1–L8 give procedures, measurements, controls and outcomes that would challenge each proposed human model. P1 calls for apparatus calibration before the human task. S1 records the open flight-design requirements. B1 retains the separate hovering benchmark.
+
+The [claim ledger](paper_claim_ledger.md#gr-lab-l1) tracks the proposals, the conditional decision law, the finite record minima, and the static optical calculation. All six [Python controls](code/python/test_laboratory_benchmarks.py) passed. They check the decision and dephasing models, 48 missing-bit policies, the setting-wise average, the 2/4/8 retention counts, and B1. The appendix reports model calculations. Human and apparatus measurements remain prospective.
+
+## 2026-11-20 — SAME/DIFFERENT colour-pad experiment
+
+Added one proposed study from the supplied *SCENARIOS* packet, the Astra colour-pad comparison. The [L9 protocol](docs/laboratory_and_space_tests.md#l9) gives identical movies with opposite responses to a new push, a locked private report on each side and a scored joint ballot. Its two [ledger entries](paper_claim_ledger.md#gr-lab-l9) distinguish the proposed study from its computed predictions. Source packet SHA-256 `96fef0cdf356c0ef972b1d166da7be8d72dc6e42c937d8c41ee312bf43b23a3b`.
+
+The [Python replay](code/python/switched_pad.py) enumerated the finite record law and scored 40,000 synthetic ballots. The full-model contrast was 2.351246 in expectation and 2.363045 in the seeded sample. These runs use illustrative channel coefficients. The [regressions](code/python/test_switched_pad.py) cover the matched stimuli, clock comparisons, setting-by-setting predictions and scoring of issued verdicts.
