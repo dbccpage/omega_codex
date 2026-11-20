@@ -261,8 +261,8 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "netlist_matches":{"statement":netlist_statement,"axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
         "source_hashes_lf_sha256":hashes,"census_rows":512,"mutations":mutants,"physical_measurements":0});
     let path = root.join(concat!(
-        "dag/derivations/integration/omega_products_2026-11-13/s4/review/observer_replay_integration/",
-        "circuit_lean_receipt.json",
+        "operations/cicd/receipts/rust_source_layout/",
+        "s4_circuit_lean_receipt.json",
     ));
     fs::write(
         dir.join("receipt.json"),

@@ -16,7 +16,7 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 |---|---------|-------------|-----------|--------|
 | F01 | Lean Directory Renaming | Rename `lean/` to `lean4/` across the repository | M1 | R1, Survey 1 |
 | F02 | Lake Build Configuration | Update `lakefile.toml` with 11 `srcDir = "lean4"` entries; verify `lake build` passes | M1 | R1, Survey 1 |
-| F03 | Build/Validation Script Sync | Update hardcoded `lean/` references in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs`, `code/rust/checks/checks_g07/src/bin/check_admission_replay.rs`, `code/rust/checks/checks_g05/src/bin/generate_test_gap_catalog.rs`, `dag/derivation_dag.json`, `dag/tripartite_correspondence_audit.json`, and `docs/*_verification.json` | M1 | R1, Survey 1 |
+| F03 | Build/Validation Script Sync | Update hardcoded `lean/` references in `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/src/checks/checks_g03/src/bin/validate_derivation_dag.rs`, `code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs`, `code/rust/src/checks/checks_g05/src/bin/generate_test_gap_catalog.rs`, `dag/derivation_dag.json`, `dag/tripartite_correspondence_audit.json`, and `docs/*_verification.json` | M1 | R1, Survey 1 |
 | F04 | Derivations Directory Hierarchy | Create `dag/derivations/` with stage subdirectories (`01_pregenesis/`, `03_finite_obstruction/`, `06_wdp/`) matching reference conventions | M1 | R1, Survey 1, Survey 3 |
 | F05 | Code & 4-Tier Test Scaffolding | Create `code/python/`, `code/rust/`, and test tiers `e2e/`, `unit/`, `integration/`, `mutation/` for both Python and Rust | M1 | R1, Survey 1, Survey 3 |
 | F06 | WDP Wave 1 Prerequisite Zero | Port `WitnessedDifference.Core` and `WitnessedDifference.Difference` into `lean4/WitnessedDifference/` | M2 | R3, Survey 2 |
@@ -50,12 +50,12 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 - Logical imports inside `.lean` files (e.g. `import WitnessedDifference.Core`, `import PrimitiveDifference`) remain purely namespace-qualified and do not contain filesystem directory prefixes.
 
 ### Verification Scripts ↔ Repository Structure
-- `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`:
+- `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs`:
   - `source_path` must resolve to `ROOT / "lean4" / "PrimitiveDifference.lean"`.
-- `code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs`:
+- `code/rust/src/checks/checks_g03/src/bin/validate_derivation_dag.rs`:
   - `expected_src_rel` must resolve to `lean4/{mod.replace('.', '/')}.lean`.
   - Node metadata in `dag/derivation_dag.json` must record `"lean4/..."`.
-- `code/rust/checks/checks_g07/src/bin/check_admission_replay.rs`:
+- `code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs`:
   - Source path references must resolve under `lean4/`.
 
 ### Derivations Prose ↔ DAG Ledger & Code
@@ -64,7 +64,7 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 - Strict Claim Hygiene: barred words (`proves`, `guarantees`, `mathematically verifies`, `fundamentally`, `true intelligence`, `impossible`, `universal`, `flawless`, `perfectly`, `clearly`, `obviously`, `simply`, `merely`, `weaponized`).
 
 ### Mechanized Code ↔ Four-Tier Test Harnesses
-- Rust kernel code resides in `code/rust/src/`; the repository checks are the crates in `code/rust/checks/` (one Cargo workspace).
+- Rust kernel code resides in `code/rust/src/`; the repository checks are the crates in `code/rust/src/checks/` (one Cargo workspace).
 - Test suites reside in `code/rust/tests/` (and `code/rust/tests/port/` for the port of the former Python suites):
   - `unit/`: Invariant testing, isolated algorithms, zero I/O.
   - `integration/`: Multi-module pipelines, Lean JSON receipt verification.
@@ -75,5 +75,5 @@ Every mathematical derivation admitted into the codex is governed by a **Tri-Mod
 - `lean4/`: Root Lean 4 formalization directory (`AdmissionReplay.lean`, `PrimitiveDifference.lean`, `WitnessedDifference/`, etc.).
 - `dag/derivations/`: Structured prose derivation papers categorized by stage directories (`01_pregenesis/`, `03_finite_obstruction/`, `06_wdp/`, etc.).
 - `code/rust/`: the Rust workspace: the kernel crate (`src/`, `tests/{e2e,unit,integration,mutation,port}/`) and the check crates (`checks/`).
-- `ci/`: the local gate catalog and retired container runner (`operations/cicd/local_ci/`); the verification and audit automation is in `code/rust/checks/`.
+- `ci/`: the local gate catalog and retired container runner (`operations/cicd/local_ci/`); the verification and audit automation is in `code/rust/src/checks/`.
 - `atlas/`: Source deposits (`finite_obstruction_calculus/`, `projection_obstruction/`).

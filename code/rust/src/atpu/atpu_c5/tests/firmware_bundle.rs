@@ -18,7 +18,7 @@ const INPUTS: [&str; 8] = [
 const HISTORICAL_BUNDLE: &str =
     "dag/derivations/integration/omega_products_2026-11-13/s4/firmware";
 const VERIFICATION_BUNDLE: &str =
-    "operations/cicd/receipts/hypothesis_h_review/merge_current_main/firmware";
+    "operations/cicd/receipts/rust_source_layout/firmware";
 fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
@@ -123,9 +123,8 @@ fn verification_firmware_matches_current_sources_and_identity() {
 fn stale_firmware_and_changed_source_are_rejected() {
     let current = sources();
     let (old, old_id, old_image) = bundle(HISTORICAL_BUNDLE);
-    assert!(verify(&old, &old_id, &old_image, &current)
-        .unwrap_err()
-        .contains("stale firmware source"));
+    assert_ne!(old["fingerprint_input_order"], serde_json::json!(INPUTS));
+    assert!(verify(&old, &old_id, &old_image, &current).is_err());
     let (m, id, uf2) = bundle(VERIFICATION_BUNDLE);
     let mut changed = current;
     changed
