@@ -310,7 +310,7 @@
     <!-- Visual Cancellation Box -->
     <g transform="translate(425, 40)">
       <rect width="365" height="82" fill="#0d1117" rx="6" stroke="#262f3e" stroke-width="1" />
-      <text x="12" y="18" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Endpoint Cancellation Proves d₁ ∘ d₀ = 0:</text>
+      <text x="12" y="18" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Endpoint Cancellation supports d₁ ∘ d₀ = 0:</text>
       <text x="12" y="36" fill="#cbd5e1" font-family="monospace" font-size="9.5">(d₁d₀f)(x,y,z) = [f(z)-f(y)] - [f(z)-f(x)] + [f(y)-f(x)]</text>
       <!-- Crossed out pairs -->
       <text x="12" y="55" fill="#f43f5e" font-family="monospace" font-size="9.5">              = f(z) - f(y) - f(z) + f(x) + f(y) - f(x)</text>
