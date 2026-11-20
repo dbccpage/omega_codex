@@ -3,9 +3,7 @@
 //! The first 20 tests port the 20 test functions of the Python suite of the audit it replaces
 //! (`scripts/test_gleason_lean_audit.py`, deleted). The rest are new: the expectation file, the
 //! command line and its exit codes, parity cases whose expected text was recorded from the
-//! Python audit (Python 3.13), and the checks this port adds on purpose. One of them, the
-//! byte-for-byte check of the committed expectation against the current sources, is ignored in
-//! the default run because it fails after any edit to a pinned file until `update` is rerun.
+//! Python audit (Python 3.13), and the checks this port adds on purpose. The historical byte comparison is selected explicitly with --ignored.
 
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
@@ -112,11 +110,16 @@ fn set_module(d: &mut Decls, module: &str, names: Vec<&str>) {
 
 static N: AtomicUsize = AtomicUsize::new(0);
 
-fn make_root(sources: &[(&str, &str)]) -> PathBuf {
+fn empty_root() -> PathBuf {
     let root = std::env::temp_dir().join(format!("gleason_lean_audit_{}_{}", std::process::id(), N.fetch_add(1, Ordering::SeqCst)));
     let _ = std::fs::remove_dir_all(&root);
     std::fs::create_dir_all(root.join("lean4")).unwrap();
     std::fs::create_dir_all(root.join(EXPECTATION).parent().unwrap()).unwrap();
+    root
+}
+
+fn make_root(sources: &[(&str, &str)]) -> PathBuf {
+    let root = empty_root();
     for (name, text) in sources {
         write(&root, name, text);
     }
@@ -445,16 +448,38 @@ fn committed_expectation_is_in_the_update_format() {
     assert_eq!(tfqm_gleason_checks::json::Json::Obj(fields).dump_unicode(), want);
 }
 
-/// The whole committed file, byte for byte, against what `update` would write from the current
-/// sources. It fails after any edit to one of the pinned files until a maintainer reruns
-/// `update` with real Lean output, so it is not part of the default run:
-/// `cargo test -p tfqm_gleason_checks --test lean_audit -- --ignored`.
+/// Reconstruct the TFQM project layout that produced the historical expectation.
 #[test]
-#[ignore = "fails after any edit to a pinned Lean or Lake file until `update` is rerun with real Lean output"]
+#[ignore = "historical TFQM source and project byte comparison"]
 fn committed_expectation_pins_the_current_sources() {
     let root = tfqm_gleason_checks::receipt::find_repo_root(Path::new(env!("CARGO_MANIFEST_DIR"))).unwrap();
     let want = std::fs::read_to_string(root.join(EXPECTATION)).unwrap();
-    assert_eq!(tfqm_gleason_checks::lean_audit::expectation(&root).unwrap().dump_unicode(), want);
+    let replay = empty_root();
+    for module in MODULES.into_iter().chain(DEPENDENCIES) {
+        let rel = format!("lean4/{module}.lean");
+        std::fs::copy(root.join(&rel), replay.join(rel)).unwrap();
+    }
+    let archived = root.join("dag/derivations/integration/tfqm/gleason_build_inputs");
+    for name in ["lean-toolchain", "lake-manifest.json", "lakefile.lean"] {
+        std::fs::copy(archived.join(name), replay.join("lean4").join(name)).unwrap();
+    }
+    assert_eq!(tfqm_gleason_checks::lean_audit::expectation(&replay).unwrap().dump_unicode(), want);
+}
+
+#[test]
+fn omega_audit_detects_active_project_drift_with_an_archive_present() {
+    let root = make_root(&MODULE_SOURCE);
+    let archived = root.join("dag/derivations/integration/tfqm/gleason_build_inputs");
+    std::fs::create_dir_all(&archived).unwrap();
+    for (original, active) in [("lean-toolchain", "lean-toolchain"), ("lake-manifest.json", "lake-manifest.json"), ("lakefile.lean", "lakefile.toml")] {
+        let nested = root.join("lean4").join(original);
+        std::fs::copy(&nested, archived.join(original)).unwrap();
+        std::fs::rename(nested, root.join(active)).unwrap();
+    }
+    let expected = expectation(&root);
+    assert!(expected["pins"]["lakefile.toml"].is_string());
+    std::fs::write(root.join("lakefile.toml"), "name = \"changed\"\n").unwrap();
+    assert!(has(&verify(&root, &good_output(), &expected).unwrap(), "stale source pin: lakefile.toml"));
 }
 
 #[test]

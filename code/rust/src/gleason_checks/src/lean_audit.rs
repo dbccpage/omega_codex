@@ -110,7 +110,6 @@ pub const DEPENDENCIES: [&str; 10] = [
 ];
 const EXTERNAL_PACKAGES: [&str; 13] =
     ["Mathlib", "Init", "Std", "Lean", "Batteries", "Qq", "Aesop", "ProofWidgets", "ImportGraph", "LeanSearchClient", "Plausible", "Cli", "Lake"];
-const PINS: [&str; 3] = ["lean4/lean-toolchain", "lean4/lake-manifest.json", "lean4/lakefile.lean"];
 pub const ALLOWED_AXIOMS: [&str; 3] = ["propext", "Classical.choice", "Quot.sound"];
 const FORBIDDEN_TOKENS: [&str; 10] =
     ["sorry", "sorryAx", "admit", "native_decide", "unsafe", "partial", "implemented_by", "extern", "opaque", "axiom"];
@@ -572,21 +571,18 @@ fn module_path(name: &str) -> String {
     format!("lean4/{name}.lean")
 }
 
-/// Omega keeps the TFQM build configuration beside the evidence it identifies.
-/// Module sources are always read from the supplied checkout's Lean tree.
-fn audit_input(root: &Path, rel: &str) -> PathBuf {
-    if PINS.contains(&rel) {
-        let archived = root.join("dag/derivations/integration/tfqm/gleason_build_inputs");
-        if archived.is_dir() {
-            return archived.join(rel.trim_start_matches("lean4/"));
-        }
+/// TFQM owns a Lake project in lean4/. Omega builds its lean4/ sources from the root.
+fn build_inputs(root: &Path) -> [&'static str; 3] {
+    if !root.join("lean4/lakefile.lean").is_file() && root.join("lakefile.toml").is_file() {
+        ["lean-toolchain", "lake-manifest.json", "lakefile.toml"]
+    } else {
+        ["lean4/lean-toolchain", "lean4/lake-manifest.json", "lean4/lakefile.lean"]
     }
-    root.join(rel)
 }
 
 /// A source file as text, with universal newlines.
 fn read(root: &Path, rel: &str) -> Check<String> {
-    let text = std::fs::read_to_string(audit_input(root, rel)).map_err(|e| CheckError(format!("cannot read {rel}: {e}")))?;
+    let text = std::fs::read_to_string(root.join(rel)).map_err(|e| CheckError(format!("cannot read {rel}: {e}")))?;
     Ok(universal_newlines(&text))
 }
 
@@ -648,11 +644,11 @@ pub fn unpinned_imports(root: &Path) -> Check<Vec<String>> {
 }
 
 pub fn pins(root: &Path) -> Check<Vec<(String, String)>> {
-    let paths: Vec<String> = all_modules().map(module_path).chain(PINS.iter().map(|p| p.to_string())).collect();
+    let paths: Vec<String> = all_modules().map(module_path).chain(build_inputs(root).into_iter().map(str::to_owned)).collect();
     paths
         .into_iter()
         .map(|p| {
-            let bytes = std::fs::read(audit_input(root, &p)).map_err(|e| CheckError(format!("cannot read {p}: {e}")))?;
+            let bytes = std::fs::read(root.join(&p)).map_err(|e| CheckError(format!("cannot read {p}: {e}")))?;
             Ok((p, hex::encode(Sha256::digest(&bytes))))
         })
         .collect()
@@ -937,7 +933,7 @@ fn check_reports(
 /// The expectation file `update` writes, from the current sources.
 pub fn expectation(root: &Path) -> Check<Json> {
     let pins = pins(root)?;
-    let toolchain = read(root, "lean4/lean-toolchain")?;
+    let toolchain = read(root, build_inputs(root)[0])?;
     Ok(Json::Obj(vec![
         ("schema_version".into(), SCHEMA.into()),
         ("authority_effect".into(), "None".into()),
