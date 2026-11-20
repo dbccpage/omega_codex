@@ -21,3 +21,7 @@ The [recovered-source package](recovered_sources/README.md) contains 375 files p
 To resolve a package file named in a historical record, replace the leading `research/recovered_sources/` with `dag/derivations/integration/recovered_sources/`. Resolve relative manifest entries from the directory containing the manifest. The same mapping applies to source comments in the live Lean tree, whose bytes are bound by verification receipts. The [pre-move tree](https://github.com/dbccpage/omega_codex/tree/4729e960e2baed7fcc4e2c09bcdaf746ed9af5e4/research/recovered_sources) preserves the original paths for historical references.
 
 The move was verified against all 375 Git blobs and 731 manifest and inventory hash entries. These checks establish custody of the recovered bytes.
+
+## Speculative programme routing
+
+[The 2026-11-10 speculative source-packet research programme](speculative_source_packet_research_program_2026_11_10.md) retains only topic-level routing for possible future work. It is not evidence, a result, or a claim ledger.
