@@ -1,0 +1,17 @@
+evidence/least_action/variety_graph_lean/mutations/m5.lean:203:17: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+case mp
+n : Nat
+g : Graph n
+hc : Connected g
+hl : Leibnizian g
+σ τ : Fin n
+⊢ ∃ σ_1 τ_1, IsAut g σ_1 τ_1 ∧ σ_1 σ = τ
+evidence/least_action/variety_graph_lean/mutations/m5.lean:214:19: error: Application type mismatch: The argument
+  σ
+has type
+  Fin n → Fin n
+but is expected to have type
+  Fin n
+in the application
+  ht σ

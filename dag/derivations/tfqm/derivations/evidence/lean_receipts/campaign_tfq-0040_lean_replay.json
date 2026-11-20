@@ -1,0 +1,70 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0040",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/ColorTwinCoverage.lean",
+        "module": "ColorTwinCoverage",
+        "sha256": "4caae95af1215156dc89c91a1b77f12748390070ed351baa96f0399c56fe7f04",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ColorTwinCoverage.qm221_casimir_fierz_scalar_and_81_entry_dimension_identities",
+          "ColorTwinCoverage.qm213_borel_punctured_diamond_artificial_vs_substantial_holonomy",
+          "ColorTwinCoverage.levi_civita_three_quark_color_singlet_contraction",
+          "ColorTwinCoverage.abj_and_gmo_color_octet_decuplet_identities",
+          "ColorTwinCoverage.gribov_diamond_klein_four_and_lattice_dirac_doubling_controls",
+          "ColorTwinCoverage.tri_language_coverage_gate_requires_all_three_twins_fence",
+          "ColorTwinCoverage.absent_hopf_su3_level_and_baryon_contraction_recorded_fence",
+          "ColorTwinCoverage.f002_s001_remains_open_bridge_fence",
+          "ColorTwinCoverage.float_print_cannot_authorize_exact_identity_fence",
+          "ColorTwinCoverage.tfq0040_tri_language_audit_and_f002_s001_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ColorTwinCoverage.qm221_casimir_fierz_scalar_and_81_entry_dimension_identities": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ColorTwinCoverage.qm213_borel_punctured_diamond_artificial_vs_substantial_holonomy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ColorTwinCoverage.levi_civita_three_quark_color_singlet_contraction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ColorTwinCoverage.abj_and_gmo_color_octet_decuplet_identities": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "ColorTwinCoverage.gribov_diamond_klein_four_and_lattice_dirac_doubling_controls": [
+            "propext"
+          ],
+          "ColorTwinCoverage.tri_language_coverage_gate_requires_all_three_twins_fence": [],
+          "ColorTwinCoverage.absent_hopf_su3_level_and_baryon_contraction_recorded_fence": [],
+          "ColorTwinCoverage.f002_s001_remains_open_bridge_fence": [],
+          "ColorTwinCoverage.float_print_cannot_authorize_exact_identity_fence": [],
+          "ColorTwinCoverage.tfq0040_tri_language_audit_and_f002_s001_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

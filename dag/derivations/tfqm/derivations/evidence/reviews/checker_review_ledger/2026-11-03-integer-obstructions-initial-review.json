@@ -1,0 +1,235 @@
+{
+  "AuthorityEffect": "None",
+  "files": [
+    {
+      "path": "dag/derivations/independent/checks/fq-gap-continuum-hilbert-lift.py",
+      "sha256": "be8a80956d91bbabee7c04f640e5cc9afb338d255acf59353d06bbf176411cad",
+      "archives": [
+        {
+          "path": "dag/derivations/independent/checks/fq-gap-continuum-hilbert-lift.py",
+          "sha256": "be8a80956d91bbabee7c04f640e5cc9afb338d255acf59353d06bbf176411cad",
+          "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-continuum-hilbert-lift.py.txt"
+        },
+        {
+          "path": "dag/derivations/independent/checks/fq-gap-continuum-hilbert-lift.contract.score.yaml",
+          "sha256": "a10bd03a42bb346e3e159ddf2c2a43e047a17926fbb0f26cc57deb6b226d9a20",
+          "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-continuum-hilbert-lift.contract.score.yaml.txt"
+        }
+      ],
+      "current_companion_validation": "L2D",
+      "history_entries": [
+        {
+          "kind": "contract_history",
+          "sha256": "aba3916fce5acd465fe55af1114d343abe507bebd50eeaf7aab52816599054b2",
+          "error": null
+        },
+        {
+          "kind": "scoring_history",
+          "sha256": "dd166ea406d625fdc7aab1bb9ec40a5c8fb41d604bfaa4c31649f0d1765eafdd",
+          "error": null
+        }
+      ],
+      "import_stdout": "",
+      "import_exit": null,
+      "probes": [
+        {
+          "name": "main retains prior-run failure count",
+          "value_repr": "1"
+        }
+      ],
+      "runs": [
+        {
+          "optimized": false,
+          "returncode": 0,
+          "stdout": "failures=0\nfinite window is an audit, not the general argument\n",
+          "stderr": ""
+        },
+        {
+          "optimized": true,
+          "returncode": 0,
+          "stdout": "failures=0\nfinite window is an audit, not the general argument\n",
+          "stderr": ""
+        }
+      ],
+      "consumers": [
+        {
+          "path": "dag/research/pr_round2_combined_validation.json",
+          "sha256": "d553d1f3b2d63799205fb8f870dec0a5b8baad4d348d3808bfc80a0c708b1e13"
+        },
+        {
+          "path": "dag/research/pr_374_round2_replay.json",
+          "sha256": "0df5556b60274a27a6fa67f2a5d1579df5f2f58637db63d01452e2073cbfd738"
+        },
+        {
+          "path": "dag/research/pr_374_current_scope_review.json",
+          "sha256": "71ada0d10416c50fe61ce424883106e3f06b35e4e2f3f6faf76d05c6b546fda7"
+        },
+        {
+          "path": "dag/research/campaign_fq-gap-continuum-hilbert-lift_lean_replay.json",
+          "sha256": "d789211a784e8b3de11b4428d113e9af379d7624c036173de15c59077502b8ac"
+        },
+        {
+          "path": "docs/overclaim/reviews/2026-10-25_campaign-fq-gap-continuum-hilbert-lift-precommit.md",
+          "sha256": "73fe91122cf2dd96be46187cdd37c62cc173d61b9b27d44c0fa088d75f5f6278"
+        }
+      ]
+    },
+    {
+      "path": "checks/independent/fq-gap-stone-continuous-time.py",
+      "sha256": "2b49b9776fbb92c59475e62eec8dba31a27e5439f9de78e80ff66d3761abff9c",
+      "archives": [
+        {
+          "path": "checks/independent/fq-gap-stone-continuous-time.py",
+          "sha256": "2b49b9776fbb92c59475e62eec8dba31a27e5439f9de78e80ff66d3761abff9c",
+          "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-stone-continuous-time.py.txt"
+        },
+        {
+          "path": "checks/independent/fq-gap-stone-continuous-time.contract.score.yaml",
+          "sha256": "7920c9a78543a44ee51b984742e3aeb347b417b37e99a20fe43ce312e3a76aa8",
+          "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-stone-continuous-time.contract.score.yaml.txt"
+        }
+      ],
+      "current_companion_validation": "L2D",
+      "history_entries": [
+        {
+          "kind": "contract_history",
+          "sha256": "8cd5eb17e99ed9e1e43c4ebb1cf04d0282dabbbc5321e185c3f49383b020d739",
+          "error": null
+        },
+        {
+          "kind": "scoring_history",
+          "sha256": "a40d4e0e7965215e172d76f0fb2912648686caadbb4bb07bd6b3ef37cabef324",
+          "error": null
+        }
+      ],
+      "import_stdout": "",
+      "import_exit": null,
+      "probes": [
+        {
+          "name": "floating zero solution",
+          "value_repr": "(0.0, 0.0)"
+        },
+        {
+          "name": "boolean zero solution",
+          "value_repr": "(False, False)"
+        },
+        {
+          "name": "invalid equation exits process",
+          "exception": "SystemExit",
+          "message": "equation fails at (1, 1)"
+        }
+      ],
+      "runs": [
+        {
+          "optimized": false,
+          "returncode": 0,
+          "stdout": "checked 3*3 + 4*4 = 25 = 5*5\nchecked squares mod 5 on residues 0, 1, 2, 3, 4 are 0, 1, 4, 4, 1\nchecked a square is 0 mod 5 only for residue 0\nchecked 4 times a square is 0 mod 5 only for residue 0\nchecked descent on (0, 0) returns (0, 0)\nchecked 5*(5*s)*(5*s) = 125*s*s and 4*(5*s)*(5*s) = 100*s*s for s = 0, 1, 2, 3, 4, 5\nchecked the equation on a = 0..30 and b = 0..30 holds only at (0, 0), by the same descent\nfailures=0\n",
+          "stderr": ""
+        },
+        {
+          "optimized": true,
+          "returncode": 0,
+          "stdout": "checked 3*3 + 4*4 = 25 = 5*5\nchecked squares mod 5 on residues 0, 1, 2, 3, 4 are 0, 1, 4, 4, 1\nchecked a square is 0 mod 5 only for residue 0\nchecked 4 times a square is 0 mod 5 only for residue 0\nchecked descent on (0, 0) returns (0, 0)\nchecked 5*(5*s)*(5*s) = 125*s*s and 4*(5*s)*(5*s) = 100*s*s for s = 0, 1, 2, 3, 4, 5\nchecked the equation on a = 0..30 and b = 0..30 holds only at (0, 0), by the same descent\nfailures=0\n",
+          "stderr": ""
+        }
+      ],
+      "consumers": [
+        {
+          "path": "docs/overclaim/reviews/2026-10-25_pr-373-repair.md",
+          "sha256": "eea9b2dd8955f37d5cf119bf4ad65312d8832ba11c9a21206d67bbf22e884c34"
+        },
+        {
+          "path": "docs/overclaim/reviews/2026-10-25_campaign-fq-gap-stone-continuous-time-precommit.md",
+          "sha256": "4b5bff36ed6362c476cc06e7eaa69ba1deab0de3516905a7802c8aa0b79920eb"
+        },
+        {
+          "path": "dag/research/pr_373_review_replay.json",
+          "sha256": "0d54c144c71e9b46c66700e46994cd06257bf462b283b1956473e32d3162fb0b"
+        },
+        {
+          "path": "dag/research/campaign_fq-gap-stone-continuous-time_lean_replay.json",
+          "sha256": "abe4a1dedf79c32633732eb041158ba5ad30e1bc7bdb2f8de0aa641a29083af1"
+        }
+      ]
+    },
+    {
+      "path": "checks/independent/fq-gap-u1-circle.py",
+      "sha256": "3cadf9cad009a4e36b375a1119114491f2524be1d839f6546bbbccfd719c2ba7",
+      "archives": [
+        {
+          "path": "checks/independent/fq-gap-u1-circle.py",
+          "sha256": "3cadf9cad009a4e36b375a1119114491f2524be1d839f6546bbbccfd719c2ba7",
+          "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-u1-circle.py.txt"
+        },
+        {
+          "path": "checks/independent/fq-gap-u1-circle.contract.score.yaml",
+          "sha256": "27d10bb10578b3eb23a4e9ae451df163dff8787a5e20789d6577fc180ab47a1a",
+          "archive": "reviews/repository_file_review/2026-11-03-integer-obstructions-original-fq-gap-u1-circle.contract.score.yaml.txt"
+        }
+      ],
+      "current_companion_validation": "ValueError: current contract does not bind current source bytes",
+      "history_entries": [
+        {
+          "kind": "contract_history",
+          "sha256": "215963861342b3f5bc63df14700510087bdb1cd920891d0010fe4fe858d43a19",
+          "error": null
+        },
+        {
+          "kind": "scoring_history",
+          "sha256": "83315a1b5aced06173bf4ef91da08a088da3de8cf906ff54163e97cc469045dd",
+          "error": null
+        }
+      ],
+      "import_stdout": "checked 3*3+4*4=5*5; squares mod 5 = {0,1,4}; 4*square residue is 0 mod 5 only at residue 0; no natural b in 1..2000 has 5*a*a = 4*b*b; integers a,b,d in -12..12 solve both cleared equations only at 0,0,0\nfailures=0\n",
+      "import_exit": 0,
+      "probes": [
+        {
+          "name": "floating square input",
+          "value_repr": "True"
+        },
+        {
+          "name": "boolean square input",
+          "value_repr": "True"
+        },
+        {
+          "name": "truthy condition",
+          "value_repr": "None"
+        }
+      ],
+      "runs": [
+        {
+          "optimized": false,
+          "returncode": 0,
+          "stdout": "checked 3*3+4*4=5*5; squares mod 5 = {0,1,4}; 4*square residue is 0 mod 5 only at residue 0; no natural b in 1..2000 has 5*a*a = 4*b*b; integers a,b,d in -12..12 solve both cleared equations only at 0,0,0\nfailures=0\n",
+          "stderr": ""
+        },
+        {
+          "optimized": true,
+          "returncode": 0,
+          "stdout": "checked 3*3+4*4=5*5; squares mod 5 = {0,1,4}; 4*square residue is 0 mod 5 only at residue 0; no natural b in 1..2000 has 5*a*a = 4*b*b; integers a,b,d in -12..12 solve both cleared equations only at 0,0,0\nfailures=0\n",
+          "stderr": ""
+        }
+      ],
+      "consumers": [
+        {
+          "path": "docs/overclaim/reviews/2026-10-25_pr-366-repair.md",
+          "sha256": "74274516d299bf5341528e1d32bd7452dcf06c40428e6b70282bfba8501aac1d"
+        },
+        {
+          "path": "docs/overclaim/reviews/2026-10-25_campaign-fq-gap-u1-circle-precommit.md",
+          "sha256": "16b8c5c01184f3c97271ac41659fde9a881a86ac3c4429ef2c74ce0704b1ebec"
+        },
+        {
+          "path": "dag/research/pr_batch_source_validation.json",
+          "sha256": "e45bfda9bf85ccd098c2a2686f3e33663c8c7a9d15d8940c58f882e71df764dd"
+        },
+        {
+          "path": "dag/research/pr_366_review_replay.json",
+          "sha256": "f92eb8621122f13bd16748056b2664ed56b685d1bc1b3234d351bff9337ccb37"
+        }
+      ]
+    }
+  ],
+  "planned_composition": "Retain the Hilbert-lift filename as a composed exact integer-obstruction application. Share bounded integer quadratic equations for linear/quadratic roots and the four-fifths homogeneous obstruction, retain all old finite populations, archive/retire duplicate Stone/U1applications and their exact companion histories after caller audit. No continuum completion, Stone theorem or circle-group classification is implied.",
+  "implicit_consumer": "overclaim_scan.py optionally reads checker paths derived from nodeids; there is no execution requirement. Explicit Stone/U1references are historical receipts/reviews and must not be rewritten. Existing cited Lean sources remain unchanged."
+}

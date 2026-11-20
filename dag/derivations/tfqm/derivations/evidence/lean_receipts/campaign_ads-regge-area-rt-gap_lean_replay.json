@@ -1,0 +1,114 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "045d6bd13",
+  "result": "Lean module AdsReggeAreaRtGap compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the AdsReggeAreaRtGap library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/AdsReggeAreaRtGap.lean type-checks and which axioms its #print axioms lines report. It establishes the simplicial vs. HaPPY carrier and 380-interval mincut value-distribution census, squared-area subdivision collapse vs. linear-area subdivision invariance, and holonomy-defect decoupling fences.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "5c19c509b3a0e3a1f687109d34cc62d5f50ba1bba1b082c341452da06fbf490a",
+    "library": "AdsReggeAreaRtGap (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build AdsReggeAreaRtGap",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "AdsReggeAreaRtGap",
+        "dag_node": "ADS-REGGE-AREA-RT-GAP",
+        "source": "lean4/AdsReggeAreaRtGap.lean",
+        "sha256": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3",
+        "sha256_after_build": "378777ffedad3a7fa58ad034b1ee51c55cb0551bb1b3bdde5de9b684328dd4d3",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "AdsReggeAreaRtGap.simplicial_regge_vs_happy_network_carrier_counts",
+          "AdsReggeAreaRtGap.happy_mincut_value_distribution_380",
+          "AdsReggeAreaRtGap.no_uniform_hinge_to_bond_unit_dictionary",
+          "AdsReggeAreaRtGap.linear_area_subdivision_invariant",
+          "AdsReggeAreaRtGap.sq_area_subdivision_scales_inv_m",
+          "AdsReggeAreaRtGap.sq_area_subdivision_defect_formula",
+          "AdsReggeAreaRtGap.sq_area_subdivision_defect_pos",
+          "AdsReggeAreaRtGap.midpoint_and_barycentric_subdivision_witnesses",
+          "AdsReggeAreaRtGap.regge_wdw_flat_vs_curved_dichotomy",
+          "AdsReggeAreaRtGap.regge_action_linear_in_holonomy_defect",
+          "AdsReggeAreaRtGap.regge_curvature_variation_vs_happy_subregion_variation",
+          "AdsReggeAreaRtGap.no_fixed_background_regge_function_matches_all_subregion_cuts"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "AdsReggeAreaRtGap.simplicial_regge_vs_happy_network_carrier_counts": [],
+          "AdsReggeAreaRtGap.happy_mincut_value_distribution_380": [
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.no_uniform_hinge_to_bond_unit_dictionary": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.linear_area_subdivision_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.sq_area_subdivision_scales_inv_m": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.sq_area_subdivision_defect_formula": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.sq_area_subdivision_defect_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.midpoint_and_barycentric_subdivision_witnesses": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.regge_wdw_flat_vs_curved_dichotomy": [
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.regge_action_linear_in_holonomy_defect": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.regge_curvature_variation_vs_happy_subregion_variation": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "AdsReggeAreaRtGap.no_fixed_background_regge_function_matches_all_subregion_cuts": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

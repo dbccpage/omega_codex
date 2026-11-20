@@ -1,0 +1,785 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "IMPLEMENTATION_SIBLING",
+  "result": "7 Lean module(s) cited by DAG nodes of stage IMPLEMENTATION_SIBLING; 7 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "CoboundaryHolonomy",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM063-HOLONOMY-COHERENT-INTENSITY",
+          "TFQ-0172",
+          "TFQ-0175"
+        ],
+        "dag_node_statuses": {
+          "DS-QM063-HOLONOMY-COHERENT-INTENSITY": "PROVED_LEAN",
+          "TFQ-0172": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0175": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/CoboundaryHolonomy.lean",
+        "sha256": "79c60e8ecd695f4e19de55b0502d2a0236c79d8b4d2ce6079a7516bc89e640fe",
+        "sha256_after_build": "79c60e8ecd695f4e19de55b0502d2a0236c79d8b4d2ce6079a7516bc89e640fe",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 10.04,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "coboundary_closed_cycle_zero",
+          "flux_obstructs_coboundary"
+        ],
+        "cited_resolution": {
+          "coboundary_closed_cycle_zero": [
+            "InterferenceNonL1Resource.coboundary_closed_cycle_zero"
+          ],
+          "flux_obstructs_coboundary": [
+            "InterferenceNonL1Resource.flux_obstructs_coboundary"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "InterferenceNonL1Resource.coboundary_closed_cycle_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "InterferenceNonL1Resource.flux_obstructs_coboundary": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [2/2] Built CoboundaryHolonomy (2.1s)\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tcoboundary_closed_cycle_zero\tInterferenceNonL1Resource.coboundary_closed_cycle_zero\t[propext, Quot.sound]\nAX\tflux_obstructs_coboundary\tInterferenceNonL1Resource.flux_obstructs_coboundary\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build CoboundaryHolonomy",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:33:25Z"
+      },
+      {
+        "module": "FiniteCochain",
+        "standalone_file": false,
+        "dag_nodes": [
+          "PG-CHAIN-RETRACTION",
+          "TFQ-0175"
+        ],
+        "dag_node_statuses": {
+          "PG-CHAIN-RETRACTION": "PROVED_LEAN",
+          "TFQ-0175": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/FiniteCochain.lean",
+        "sha256": "344749ef8c272d08ff04702031ce24e3cc5b41709f6c47d5f95afb2c3bf6d9f8",
+        "sha256_after_build": "344749ef8c272d08ff04702031ce24e3cc5b41709f6c47d5f95afb2c3bf6d9f8",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 7.07,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {},
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "FiniteCochain.Cochain0.mk.sizeOf_spec": [],
+          "FiniteCochain.coboundary_sum_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteCochain.Cochain2.mk.inj": [],
+          "FiniteCochain.coboundary_is_cocycle": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteCochain.Cochain2.mk.sizeOf_spec": [],
+          "FiniteCochain.Cochain0.mk.inj": [],
+          "FiniteCochain.triangle_cocycle_is_coboundary": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteCochain.Cochain0.mk.injEq": [
+            "propext"
+          ],
+          "FiniteCochain.Cochain1.mk.sizeOf_spec": [],
+          "FiniteCochain.cochain1_ext": [],
+          "FiniteCochain.d1_add_coboundary": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteCochain.d1_d0_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteCochain.non_trivial_circulation_not_coboundary": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteCochain.Cochain1.mk.inj": [],
+          "FiniteCochain.Cochain1.mk.injEq": [
+            "propext"
+          ],
+          "FiniteCochain.Cochain2.mk.injEq": [
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built FiniteCochain (1.2s)\ninfo: FiniteCochain.lean:82:0: 'FiniteCochain.d1_d0_zero' depends on axioms: [propext, Quot.sound]\ninfo: FiniteCochain.lean:83:0: 'FiniteCochain.coboundary_is_cocycle' depends on axioms: [propext, Quot.sound]\ninfo: FiniteCochain.lean:84:0: 'FiniteCochain.d1_add_coboundary' depends on axioms: [propext, Quot.sound]\ninfo: FiniteCochain.lean:85:0: 'FiniteCochain.coboundary_sum_zero' depends on axioms: [propext, Quot.sound]\ninfo: FiniteCochain.lean:86:0: 'FiniteCochain.non_trivial_circulation_not_coboundary' depends on axioms: [propext, Quot.sound]\ninfo: FiniteCochain.lean:87:0: 'FiniteCochain.triangle_cocycle_is_coboundary' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\t*\tFiniteCochain.Cochain0.mk.sizeOf_spec\t[]\nAX\t*\tFiniteCochain.coboundary_sum_zero\t[propext, Quot.sound]\nAX\t*\tFiniteCochain.Cochain2.mk.inj\t[]\nAX\t*\tFiniteCochain.coboundary_is_cocycle\t[propext, Quot.sound]\nAX\t*\tFiniteCochain.Cochain2.mk.sizeOf_spec\t[]\nAX\t*\tFiniteCochain.Cochain0.mk.inj\t[]\nAX\t*\tFiniteCochain.triangle_cocycle_is_coboundary\t[propext, Quot.sound]\nAX\t*\tFiniteCochain.Cochain0.mk.injEq\t[propext]\nAX\t*\tFiniteCochain.Cochain1.mk.sizeOf_spec\t[]\nAX\t*\tFiniteCochain.cochain1_ext\t[]\nAX\t*\tFiniteCochain.d1_add_coboundary\t[propext, Quot.sound]\nAX\t*\tFiniteCochain.d1_d0_zero\t[propext, Quot.sound]\nAX\t*\tFiniteCochain.non_trivial_circulation_not_coboundary\t[propext, Quot.sound]\nAX\t*\tFiniteCochain.Cochain1.mk.inj\t[]\nAX\t*\tFiniteCochain.Cochain1.mk.injEq\t[propext]\nAX\t*\tFiniteCochain.Cochain2.mk.injEq\t[propext]\n",
+        "build_command": "cd lean4 && lake build FiniteCochain",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-23T01:18:49Z"
+      },
+      {
+        "module": "RationalLieSpan",
+        "standalone_file": false,
+        "dag_nodes": [
+          "TFQ-0193",
+          "TFQ-0194"
+        ],
+        "dag_node_statuses": {
+          "TFQ-0193": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0194": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/RationalLieSpan.lean",
+        "sha256": "09c25a96d71b952d1d44482127a50e05672eaf91b70845a0b44653557c9270a9",
+        "sha256_after_build": "09c25a96d71b952d1d44482127a50e05672eaf91b70845a0b44653557c9270a9",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.RationalLieSpan.cayley_isometry_matrix2x2_rat": [
+            "HilbertWalk.RationalLieSpan.cayley_isometry_matrix2x2_rat"
+          ],
+          "HilbertWalk.RationalLieSpan.Mat2Int.mk.sizeOf_spec": [
+            "HilbertWalk.RationalLieSpan.Mat2Int.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mul_assoc": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.mul_assoc"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mk.inj": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.mk.inj"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_mat2_off_diagonal_zero": [
+            "HilbertWalk.RationalLieSpan.cayley_mat2_off_diagonal_zero"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_isometry_so8_rat": [
+            "HilbertWalk.RationalLieSpan.cayley_isometry_so8_rat"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mul_one": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.mul_one"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mk.sizeOf_spec": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mk.injEq": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.mk.injEq"
+          ],
+          "HilbertWalk.RationalLieSpan.basisGen8_diag_zero": [
+            "HilbertWalk.RationalLieSpan.basisGen8_diag_zero"
+          ],
+          "HilbertWalk.RationalLieSpan.basisGen8_eval_pos": [
+            "HilbertWalk.RationalLieSpan.basisGen8_eval_pos"
+          ],
+          "HilbertWalk.RationalLieSpan.Mat2Int.mk.inj": [
+            "HilbertWalk.RationalLieSpan.Mat2Int.mk.inj"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.one_mul": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.one_mul"
+          ],
+          "HilbertWalk.RationalLieSpan.bracket_skew_algebraic": [
+            "HilbertWalk.RationalLieSpan.bracket_skew_algebraic"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_isometry_general": [
+            "HilbertWalk.RationalLieSpan.cayley_isometry_general"
+          ],
+          "HilbertWalk.RationalLieSpan.Mat2Int.mk.injEq": [
+            "HilbertWalk.RationalLieSpan.Mat2Int.mk.injEq"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_mat8_repeated_index_is_identity": [
+            "HilbertWalk.RationalLieSpan.cayley_mat8_repeated_index_is_identity"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_isometry_so8": [
+            "HilbertWalk.RationalLieSpan.cayley_isometry_so8"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.star_star": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.star_star"
+          ],
+          "HilbertWalk.RationalLieSpan.strictlyUpperPairs8_nodup": [
+            "HilbertWalk.RationalLieSpan.strictlyUpperPairs8_nodup"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.star_one": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.star_one"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.star_mul": [
+            "HilbertWalk.RationalLieSpan.StarAlgebra.star_mul"
+          ],
+          "HilbertWalk.RationalLieSpan.basisGen8_is_skew": [
+            "HilbertWalk.RationalLieSpan.basisGen8_is_skew"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_mat8_zero_zero_non_singular": [
+            "HilbertWalk.RationalLieSpan.cayley_mat8_zero_zero_non_singular"
+          ],
+          "HilbertWalk.RationalLieSpan.so8_dimension_count": [
+            "HilbertWalk.RationalLieSpan.so8_dimension_count"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.RationalLieSpan.cayley_isometry_matrix2x2_rat": [],
+          "HilbertWalk.RationalLieSpan.Mat2Int.mk.sizeOf_spec": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mul_assoc": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mk.inj": [],
+          "HilbertWalk.RationalLieSpan.cayley_mat2_off_diagonal_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_isometry_so8_rat": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mul_one": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mk.sizeOf_spec": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.basisGen8_diag_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.basisGen8_eval_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.Mat2Int.mk.inj": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.one_mul": [],
+          "HilbertWalk.RationalLieSpan.bracket_skew_algebraic": [],
+          "HilbertWalk.RationalLieSpan.cayley_isometry_general": [],
+          "HilbertWalk.RationalLieSpan.Mat2Int.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_mat8_repeated_index_is_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_isometry_so8": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.star_star": [],
+          "HilbertWalk.RationalLieSpan.strictlyUpperPairs8_nodup": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.star_one": [],
+          "HilbertWalk.RationalLieSpan.StarAlgebra.star_mul": [],
+          "HilbertWalk.RationalLieSpan.basisGen8_is_skew": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.cayley_mat8_zero_zero_non_singular": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.RationalLieSpan.so8_dimension_count": []
+        },
+        "output": "ℹ [2/2] Built RationalLieSpan (2.1s)\ninfo: RationalLieSpan.lean:217:0: 'HilbertWalk.RationalLieSpan.so8_dimension_count' does not depend on any axioms\ninfo: RationalLieSpan.lean:218:0: 'HilbertWalk.RationalLieSpan.strictlyUpperPairs8_nodup' does not depend on any axioms\ninfo: RationalLieSpan.lean:219:0: 'HilbertWalk.RationalLieSpan.basisGen8_is_skew' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RationalLieSpan.lean:220:0: 'HilbertWalk.RationalLieSpan.basisGen8_diag_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RationalLieSpan.lean:221:0: 'HilbertWalk.RationalLieSpan.basisGen8_eval_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RationalLieSpan.lean:222:0: 'HilbertWalk.RationalLieSpan.bracket_skew_algebraic' does not depend on any axioms\ninfo: RationalLieSpan.lean:223:0: 'HilbertWalk.RationalLieSpan.cayley_isometry_general' does not depend on any axioms\ninfo: RationalLieSpan.lean:224:0: 'HilbertWalk.RationalLieSpan.cayley_isometry_so8' does not depend on any axioms\ninfo: RationalLieSpan.lean:225:0: 'HilbertWalk.RationalLieSpan.cayley_mat2_off_diagonal_zero' depends on axioms: [propext, Quot.sound]\ninfo: RationalLieSpan.lean:226:0: 'HilbertWalk.RationalLieSpan.cayley_isometry_matrix2x2_rat' does not depend on any axioms\ninfo: RationalLieSpan.lean:227:0: 'HilbertWalk.RationalLieSpan.cayley_isometry_so8_rat' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RationalLieSpan.lean:228:0: 'HilbertWalk.RationalLieSpan.cayley_mat8_repeated_index_is_identity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: RationalLieSpan.lean:229:0: 'HilbertWalk.RationalLieSpan.cayley_mat8_zero_zero_non_singular' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.RationalLieSpan.Mat2Int.mk.inj\tHilbertWalk.RationalLieSpan.Mat2Int.mk.inj\t[]\nAX\tHilbertWalk.RationalLieSpan.Mat2Int.mk.injEq\tHilbertWalk.RationalLieSpan.Mat2Int.mk.injEq\t[propext]\nAX\tHilbertWalk.RationalLieSpan.Mat2Int.mk.sizeOf_spec\tHilbertWalk.RationalLieSpan.Mat2Int.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.mk.inj\tHilbertWalk.RationalLieSpan.StarAlgebra.mk.inj\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.mk.injEq\tHilbertWalk.RationalLieSpan.StarAlgebra.mk.injEq\t[propext]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.mk.sizeOf_spec\tHilbertWalk.RationalLieSpan.StarAlgebra.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.mul_assoc\tHilbertWalk.RationalLieSpan.StarAlgebra.mul_assoc\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.mul_one\tHilbertWalk.RationalLieSpan.StarAlgebra.mul_one\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.one_mul\tHilbertWalk.RationalLieSpan.StarAlgebra.one_mul\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.star_mul\tHilbertWalk.RationalLieSpan.StarAlgebra.star_mul\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.star_one\tHilbertWalk.RationalLieSpan.StarAlgebra.star_one\t[]\nAX\tHilbertWalk.RationalLieSpan.StarAlgebra.star_star\tHilbertWalk.RationalLieSpan.StarAlgebra.star_star\t[]\nAX\tHilbertWalk.RationalLieSpan.basisGen8_diag_zero\tHilbertWalk.RationalLieSpan.basisGen8_diag_zero\t[propext, Classical.choice, Quot.sound]\nAX\tHilbertWalk.RationalLieSpan.basisGen8_eval_pos\tHilbertWalk.RationalLieSpan.basisGen8_eval_pos\t[propext, Classical.choice, Quot.sound]\nAX\tHilbertWalk.RationalLieSpan.basisGen8_is_skew\tHilbertWalk.RationalLieSpan.basisGen8_is_skew\t[propext, Classical.choice, Quot.sound]\nAX\tHilbertWalk.RationalLieSpan.bracket_skew_algebraic\tHilbertWalk.RationalLieSpan.bracket_skew_algebraic\t[]\nAX\tHilbertWalk.RationalLieSpan.cayley_isometry_general\tHilbertWalk.RationalLieSpan.cayley_isometry_general\t[]\nAX\tHilbertWalk.RationalLieSpan.cayley_isometry_matrix2x2_rat\tHilbertWalk.RationalLieSpan.cayley_isometry_matrix2x2_rat\t[]\nAX\tHilbertWalk.RationalLieSpan.cayley_isometry_so8\tHilbertWalk.RationalLieSpan.cayley_isometry_so8\t[]\nAX\tHilbertWalk.RationalLieSpan.cayley_isometry_so8_rat\tHilbertWalk.RationalLieSpan.cayley_isometry_so8_rat\t[propext, Classical.choice, Quot.sound]\nAX\tHilbertWalk.RationalLieSpan.cayley_mat2_off_diagonal_zero\tHilbertWalk.RationalLieSpan.cayley_mat2_off_diagonal_zero\t[propext, Quot.sound]\nAX\tHilbertWalk.RationalLieSpan.cayley_mat8_repeated_index_is_identity\tHilbertWalk.RationalLieSpan.cayley_mat8_repeated_index_is_identity\t[propext, Classical.choice, Quot.sound]\nAX\tHilbertWalk.RationalLieSpan.cayley_mat8_zero_zero_non_singular\tHilbertWalk.RationalLieSpan.cayley_mat8_zero_zero_non_singular\t[propext, Classical.choice, Quot.sound]\nAX\tHilbertWalk.RationalLieSpan.so8_dimension_count\tHilbertWalk.RationalLieSpan.so8_dimension_count\t[]\nAX\tHilbertWalk.RationalLieSpan.strictlyUpperPairs8_nodup\tHilbertWalk.RationalLieSpan.strictlyUpperPairs8_nodup\t[]\n",
+        "build_command": "cd lean4 && lake build RationalLieSpan",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "FourSimplexSpinfoamS4",
+        "standalone_file": false,
+        "dag_nodes": [
+          "LQG-TV-LEVEL2-PENTAGON-TARGET",
+          "TFQ-0198"
+        ],
+        "dag_node_statuses": {
+          "LQG-TV-LEVEL2-PENTAGON-TARGET": "PROVED_LEAN",
+          "TFQ-0198": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/FourSimplexSpinfoamS4.lean",
+        "sha256": "e06939b3eb2914c80c0d62ccd771b0121231d65a3323481cc9edc59554722695",
+        "sha256_after_build": "e06939b3eb2914c80c0d62ccd771b0121231d65a3323481cc9edc59554722695",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_truncation_bound": [
+            "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_truncation_bound"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_vacuum": [
+            "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_vacuum"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_orientation_conjugation": [
+            "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_orientation_conjugation"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_inadmissible_sector_vanishes": [
+            "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_inadmissible_sector_vanishes"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_inadmissible_vanishes": [
+            "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_inadmissible_vanishes"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_inadmissible_witness": [
+            "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_inadmissible_witness"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_a5_cyclic_invariant": [
+            "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_a5_cyclic_invariant"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_one": [
+            "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_one"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_vacuum_admissible": [
+            "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_vacuum_admissible"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.falsification_degenerate_carrier": [
+            "HilbertWalk.FourSimplexSpinfoamS4.falsification_degenerate_carrier"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.sizeOf_spec": [
+            "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.orient_reverse_vacuum4": [
+            "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.orient_reverse_vacuum4"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_vacuum": [
+            "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_vacuum"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.inj": [
+            "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.inj"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_vacuum_sector_is_one": [
+            "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_vacuum_sector_is_one"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.doubled_face_half_turn_pair": [
+            "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.doubled_face_half_turn_pair"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.MinimalFourSphere.euler_characteristic_s4": [
+            "HilbertWalk.FourSimplexSpinfoamS4.MinimalFourSphere.euler_characteristic_s4"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.cyclic_perm_vacuum4": [
+            "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.cyclic_perm_vacuum4"
+          ],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.injEq": [
+            "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.injEq"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_truncation_bound": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_vacuum": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_orientation_conjugation": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_inadmissible_sector_vanishes": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_inadmissible_vanishes": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_inadmissible_witness": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_a5_cyclic_invariant": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_one": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_vacuum_admissible": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.falsification_degenerate_carrier": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.sizeOf_spec": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.orient_reverse_vacuum4": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_vacuum": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.inj": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_vacuum_sector_is_one": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.doubled_face_half_turn_pair": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.MinimalFourSphere.euler_characteristic_s4": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.cyclic_perm_vacuum4": [],
+          "HilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.injEq": [
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/4] Replayed TriangleNetworkComplexCarrier\ninfo: TriangleNetworkComplexCarrier.lean:401:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.i_unit_squared' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:402:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.zeta3_cubed' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:403:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.zeta12_minimal_poly' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:404:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.composite_generator_zeta12' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:405:0: 'HilbertWalk.TriangleNetworkComplexCarrier.CyclotomicRing12.declared_holonomy_generator_identities' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:406:0: 'HilbertWalk.TriangleNetworkComplexCarrier.SimplicialDiamondComplex.stokes_diamond_boundary_cancellation' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:407:0: 'HilbertWalk.TriangleNetworkComplexCarrier.SimplicialDiamondComplex.J_squared_is_neg_I' does not depend on any axioms\ninfo: TriangleNetworkComplexCarrier.lean:408:0: 'HilbertWalk.TriangleNetworkComplexCarrier.SimplicialDiamondComplex.tau_cubed_is_I' depends on axioms: [propext, Quot.sound]\ninfo: TriangleNetworkComplexCarrier.lean:409:0: 'HilbertWalk.TriangleNetworkComplexCarrier.EvaluationAndSorkin.sorkin_third_order_identically_zero' depends on axioms: [propext,\n Quot.sound]\n\n...[truncated 3519 chars]...\nn:157:0: 'HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_vacuum' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:158:0: 'HilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_inadmissible_vanishes' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:159:0: 'HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_orientation_conjugation' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:160:0: 'HilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_a5_cyclic_invariant' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:161:0: 'HilbertWalk.FourSimplexSpinfoamS4.MinimalFourSphere.euler_characteristic_s4' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:162:0: 'HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_vacuum' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:163:0: 'HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_one' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:164:0: 'HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_vacuum_sector_is_one' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:165:0: 'HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_inadmissible_sector_vanishes' does not depend on any axioms\ninfo: FourSimplexSpinfoamS4.lean:166:0: 'HilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_truncation_bound' does not depend on any axioms\nBuild completed successfully (4 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.inj\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.inj\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.injEq\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.injEq\t[propext]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.sizeOf_spec\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.Simplex4Spins.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_inadmissible_witness\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_inadmissible_witness\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_vacuum_admissible\tHilbertWalk.FourSimplexSpinfoamS4.FourSimplexGeometry.simplex4_vacuum_admissible\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.MinimalFourSphere.euler_characteristic_s4\tHilbertWalk.FourSimplexSpinfoamS4.MinimalFourSphere.euler_characteristic_s4\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_one\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_one\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_vacuum\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.dim_q_vacuum\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_inadmissible_sector_vanishes\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_inadmissible_sector_vanishes\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_truncation_bound\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_truncation_bound\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_vacuum_sector_is_one\tHilbertWalk.FourSimplexSpinfoamS4.S4PartitionFunction.s4_vacuum_sector_is_one\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_a5_cyclic_invariant\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_a5_cyclic_invariant\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_orientation_conjugation\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.amplitude10j_orientation_conjugation\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.cyclic_perm_vacuum4\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.cyclic_perm_vacuum4\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.orient_reverse_vacuum4\tHilbertWalk.FourSimplexSpinfoamS4.SimplicialSymmetries.orient_reverse_vacuum4\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_inadmissible_vanishes\tHilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_inadmissible_vanishes\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_vacuum\tHilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.amplitude10j_vacuum\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.doubled_face_half_turn_pair\tHilbertWalk.FourSimplexSpinfoamS4.TenJAmplitude.doubled_face_half_turn_pair\t[]\nAX\tHilbertWalk.FourSimplexSpinfoamS4.falsification_degenerate_carrier\tHilbertWalk.FourSimplexSpinfoamS4.falsification_degenerate_carrier\t[]\n",
+        "build_command": "cd lean4 && lake build FourSimplexSpinfoamS4",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "OctahedralMubCliftonKent",
+        "standalone_file": false,
+        "dag_nodes": [
+          "TFQ-0180"
+        ],
+        "dag_node_statuses": {
+          "TFQ-0180": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/OctahedralMubCliftonKent.lean",
+        "sha256": "7ec06723cf20fd8cb603aa9b32e80c3e482629459636e79d6c5e351028e7211b",
+        "sha256_after_build": "7ec06723cf20fd8cb603aa9b32e80c3e482629459636e79d6c5e351028e7211b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hy": [
+            "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hy"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.all_eight_vertices_eval": [
+            "HilbertWalk.OctahedralMubCliftonKent.all_eight_vertices_eval"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.sizeOf_spec": [
+            "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hx": [
+            "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hx"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.clifton_kent_non_psd_obstruction": [
+            "HilbertWalk.OctahedralMubCliftonKent.clifton_kent_non_psd_obstruction"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.injEq": [
+            "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.injEq"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.octahedral_non_psd_reconstruction_obstruction": [
+            "HilbertWalk.OctahedralMubCliftonKent.octahedral_non_psd_reconstruction_obstruction"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.octahedral_bloch_radius_sq_is_three": [
+            "HilbertWalk.OctahedralMubCliftonKent.octahedral_bloch_radius_sq_is_three"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hz": [
+            "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hz"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.graph_state_symplectic_commutation": [
+            "HilbertWalk.OctahedralMubCliftonKent.graph_state_symplectic_commutation"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.binary_spin_squared": [
+            "HilbertWalk.OctahedralMubCliftonKent.binary_spin_squared"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.inj": [
+            "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.inj"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hy": [],
+          "HilbertWalk.OctahedralMubCliftonKent.all_eight_vertices_eval": [],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.sizeOf_spec": [],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hx": [],
+          "HilbertWalk.OctahedralMubCliftonKent.clifton_kent_non_psd_obstruction": [],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.octahedral_non_psd_reconstruction_obstruction": [],
+          "HilbertWalk.OctahedralMubCliftonKent.octahedral_bloch_radius_sq_is_three": [],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.hz": [],
+          "HilbertWalk.OctahedralMubCliftonKent.graph_state_symplectic_commutation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.OctahedralMubCliftonKent.binary_spin_squared": [],
+          "HilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.inj": []
+        },
+        "output": "ℹ [2/2] Built OctahedralMubCliftonKent (1.1s)\ninfo: OctahedralMubCliftonKent.lean:68:0: 'HilbertWalk.OctahedralMubCliftonKent.binary_spin_squared' does not depend on any axioms\ninfo: OctahedralMubCliftonKent.lean:69:0: 'HilbertWalk.OctahedralMubCliftonKent.octahedral_bloch_radius_sq_is_three' does not depend on any axioms\ninfo: OctahedralMubCliftonKent.lean:70:0: 'HilbertWalk.OctahedralMubCliftonKent.clifton_kent_non_psd_obstruction' does not depend on any axioms\ninfo: OctahedralMubCliftonKent.lean:71:0: 'HilbertWalk.OctahedralMubCliftonKent.all_eight_vertices_eval' does not depend on any axioms\ninfo: OctahedralMubCliftonKent.lean:72:0: 'HilbertWalk.OctahedralMubCliftonKent.graph_state_symplectic_commutation' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.hx\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.hx\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.hy\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.hy\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.hz\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.hz\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.inj\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.inj\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.injEq\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.injEq\t[propext]\nAX\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.sizeOf_spec\tHilbertWalk.OctahedralMubCliftonKent.MUBVertex.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.all_eight_vertices_eval\tHilbertWalk.OctahedralMubCliftonKent.all_eight_vertices_eval\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.binary_spin_squared\tHilbertWalk.OctahedralMubCliftonKent.binary_spin_squared\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.clifton_kent_non_psd_obstruction\tHilbertWalk.OctahedralMubCliftonKent.clifton_kent_non_psd_obstruction\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.graph_state_symplectic_commutation\tHilbertWalk.OctahedralMubCliftonKent.graph_state_symplectic_commutation\t[propext, Quot.sound]\nAX\tHilbertWalk.OctahedralMubCliftonKent.octahedral_bloch_radius_sq_is_three\tHilbertWalk.OctahedralMubCliftonKent.octahedral_bloch_radius_sq_is_three\t[]\nAX\tHilbertWalk.OctahedralMubCliftonKent.octahedral_non_psd_reconstruction_obstruction\tHilbertWalk.OctahedralMubCliftonKent.octahedral_non_psd_reconstruction_obstruction\t[]\n",
+        "build_command": "cd lean4 && lake build OctahedralMubCliftonKent",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "MubTomographyInversion",
+        "standalone_file": false,
+        "dag_nodes": [
+          "TFQ-0180"
+        ],
+        "dag_node_statuses": {
+          "TFQ-0180": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/MubTomographyInversion.lean",
+        "sha256": "93e19d7f01714d85da8e5a37e7f4dfe669d402ecea7bfcf7eaed9e7fceae8b7b",
+        "sha256_after_build": "93e19d7f01714d85da8e5a37e7f4dfe669d402ecea7bfcf7eaed9e7fceae8b7b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.MubTomographyInversion.mixed_state_inversion_all_bases": [
+            "HilbertWalk.MubTomographyInversion.mixed_state_inversion_all_bases"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.sizeOf_spec": [
+            "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.MubTomographyInversion.mub_orthogonal_01": [
+            "HilbertWalk.MubTomographyInversion.mub_orthogonal_01"
+          ],
+          "HilbertWalk.MubTomographyInversion.pure_state_0_inversion": [
+            "HilbertWalk.MubTomographyInversion.pure_state_0_inversion"
+          ],
+          "HilbertWalk.MubTomographyInversion.mixed_state_inversion_b0": [
+            "HilbertWalk.MubTomographyInversion.mixed_state_inversion_b0"
+          ],
+          "HilbertWalk.MubTomographyInversion.mub_orthogonal_12": [
+            "HilbertWalk.MubTomographyInversion.mub_orthogonal_12"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm3": [
+            "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm3"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm2": [
+            "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm2"
+          ],
+          "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j0": [
+            "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j0"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm0": [
+            "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm0"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.injEq": [
+            "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.injEq"
+          ],
+          "HilbertWalk.MubTomographyInversion.mub_orthogonal_02": [
+            "HilbertWalk.MubTomographyInversion.mub_orthogonal_02"
+          ],
+          "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j2": [
+            "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j2"
+          ],
+          "HilbertWalk.MubTomographyInversion.mub_orthonormal_diag": [
+            "HilbertWalk.MubTomographyInversion.mub_orthonormal_diag"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.inj": [
+            "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.inj"
+          ],
+          "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j1": [
+            "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j1"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm1": [
+            "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm1"
+          ],
+          "HilbertWalk.MubTomographyInversion.mub_cross_overlap": [
+            "HilbertWalk.MubTomographyInversion.mub_cross_overlap"
+          ],
+          "HilbertWalk.MubTomographyInversion.pure_state_1_inversion": [
+            "HilbertWalk.MubTomographyInversion.pure_state_1_inversion"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.MubTomographyInversion.mixed_state_inversion_all_bases": [],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.sizeOf_spec": [],
+          "HilbertWalk.MubTomographyInversion.mub_orthogonal_01": [],
+          "HilbertWalk.MubTomographyInversion.pure_state_0_inversion": [],
+          "HilbertWalk.MubTomographyInversion.mixed_state_inversion_b0": [],
+          "HilbertWalk.MubTomographyInversion.mub_orthogonal_12": [],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm3": [],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm2": [],
+          "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j0": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm0": [],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.MubTomographyInversion.mub_orthogonal_02": [],
+          "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j2": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.MubTomographyInversion.mub_orthonormal_diag": [],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.mk.inj": [],
+          "HilbertWalk.MubTomographyInversion.exact_inversion_b0_j1": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.MubTomographyInversion.MUBProbabilities.norm1": [],
+          "HilbertWalk.MubTomographyInversion.mub_cross_overlap": [],
+          "HilbertWalk.MubTomographyInversion.pure_state_1_inversion": []
+        },
+        "output": "ℹ [2/2] Built MubTomographyInversion (1.0s)\ninfo: MubTomographyInversion.lean:144:0: 'HilbertWalk.MubTomographyInversion.mub_orthonormal_diag' does not depend on any axioms\ninfo: MubTomographyInversion.lean:145:0: 'HilbertWalk.MubTomographyInversion.mub_orthogonal_01' does not depend on any axioms\ninfo: MubTomographyInversion.lean:146:0: 'HilbertWalk.MubTomographyInversion.mub_orthogonal_02' does not depend on any axioms\ninfo: MubTomographyInversion.lean:147:0: 'HilbertWalk.MubTomographyInversion.mub_orthogonal_12' does not depend on any axioms\ninfo: MubTomographyInversion.lean:148:0: 'HilbertWalk.MubTomographyInversion.mub_cross_overlap' does not depend on any axioms\ninfo: MubTomographyInversion.lean:149:0: 'HilbertWalk.MubTomographyInversion.exact_inversion_b0_j0' depends on axioms: [propext, Quot.sound]\ninfo: MubTomographyInversion.lean:150:0: 'HilbertWalk.MubTomographyInversion.exact_inversion_b0_j1' depends on axioms: [propext, Quot.sound]\ninfo: MubTomographyInversion.lean:151:0: 'HilbertWalk.MubTomographyInversion.exact_inversion_b0_j2' depends on axioms: [propext, Quot.sound]\ninfo: MubTomographyInversion.lean:152:0: 'HilbertWalk.MubTomographyInversion.mixed_state_inversion_b0' does not depend on any axioms\ninfo: MubTomographyInversion.lean:153:0: 'HilbertWalk.MubTomographyInversion.mixed_state_inversion_all_bases' does not depend on any axioms\ninfo: MubTomographyInversion.lean:154:0: 'HilbertWalk.MubTomographyInversion.pure_state_0_inversion' does not depend on any axioms\ninfo: MubTomographyInversion.lean:155:0: 'HilbertWalk.MubTomographyInversion.pure_state_1_inversion' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.MubTomographyInversion.MUBProbabilities.mk.inj\tHilbertWalk.MubTomographyInversion.MUBProbabilities.mk.inj\t[]\nAX\tHilbertWalk.MubTomographyInversion.MUBProbabilities.mk.injEq\tHilbertWalk.MubTomographyInversion.MUBProbabilities.mk.injEq\t[propext]\nAX\tHilbertWalk.MubTomographyInversion.MUBProbabilities.mk.sizeOf_spec\tHilbertWalk.MubTomographyInversion.MUBProbabilities.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm0\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm0\t[]\nAX\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm1\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm1\t[]\nAX\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm2\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm2\t[]\nAX\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm3\tHilbertWalk.MubTomographyInversion.MUBProbabilities.norm3\t[]\nAX\tHilbertWalk.MubTomographyInversion.exact_inversion_b0_j0\tHilbertWalk.MubTomographyInversion.exact_inversion_b0_j0\t[propext, Quot.sound]\nAX\tHilbertWalk.MubTomographyInversion.exact_inversion_b0_j1\tHilbertWalk.MubTomographyInversion.exact_inversion_b0_j1\t[propext, Quot.sound]\nAX\tHilbertWalk.MubTomographyInversion.exact_inversion_b0_j2\tHilbertWalk.MubTomographyInversion.exact_inversion_b0_j2\t[propext, Quot.sound]\nAX\tHilbertWalk.MubTomographyInversion.mixed_state_inversion_all_bases\tHilbertWalk.MubTomographyInversion.mixed_state_inversion_all_bases\t[]\nAX\tHilbertWalk.MubTomographyInversion.mixed_state_inversion_b0\tHilbertWalk.MubTomographyInversion.mixed_state_inversion_b0\t[]\nAX\tHilbertWalk.MubTomographyInversion.mub_cross_overlap\tHilbertWalk.MubTomographyInversion.mub_cross_overlap\t[]\nAX\tHilbertWalk.MubTomographyInversion.mub_orthogonal_01\tHilbertWalk.MubTomographyInversion.mub_orthogonal_01\t[]\nAX\tHilbertWalk.MubTomographyInversion.mub_orthogonal_02\tHilbertWalk.MubTomographyInversion.mub_orthogonal_02\t[]\nAX\tHilbertWalk.MubTomographyInversion.mub_orthogonal_12\tHilbertWalk.MubTomographyInversion.mub_orthogonal_12\t[]\nAX\tHilbertWalk.MubTomographyInversion.mub_orthonormal_diag\tHilbertWalk.MubTomographyInversion.mub_orthonormal_diag\t[]\nAX\tHilbertWalk.MubTomographyInversion.pure_state_0_inversion\tHilbertWalk.MubTomographyInversion.pure_state_0_inversion\t[]\nAX\tHilbertWalk.MubTomographyInversion.pure_state_1_inversion\tHilbertWalk.MubTomographyInversion.pure_state_1_inversion\t[]\n",
+        "build_command": "cd lean4 && lake build MubTomographyInversion",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Mub4GaloisFieldContextuality",
+        "standalone_file": false,
+        "dag_nodes": [
+          "TFQ-0180"
+        ],
+        "dag_node_statuses": {
+          "TFQ-0180": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/Mub4GaloisFieldContextuality.lean",
+        "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+        "sha256_after_build": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthonormal_diag": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthonormal_diag"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.inj": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.inj"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line1_is_isotropic": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.line1_is_isotropic"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line_lengths": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.line_lengths"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_obstruction": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_obstruction"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.injEq": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.injEq"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line2_is_isotropic": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.line2_is_isotropic"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_non_psd_reconstruction_obstruction": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_non_psd_reconstruction_obstruction"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_length": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_length"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_purity_deficit": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_purity_deficit"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_23": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_23"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.sizeOf_spec": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.sizeOf_spec"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_nodup": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_nodup"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line0_is_isotropic": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.line0_is_isotropic"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_02": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_02"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.reconstructed_trace_is_one": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.reconstructed_trace_is_one"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_12": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_12"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line3_is_isotropic": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.line3_is_isotropic"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.five_mub_isotropic_lines_partition": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.five_mub_isotropic_lines_partition"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_cross_overlap": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_cross_overlap"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.valuation_purity_eval": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.valuation_purity_eval"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_01": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_01"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.total_projectors_d4": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.total_projectors_d4"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_deficit": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_deficit"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line4_is_isotropic": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.line4_is_isotropic"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_03": [
+            "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_03"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthonormal_diag": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.inj": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line1_is_isotropic": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line_lengths": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_obstruction": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line2_is_isotropic": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_non_psd_reconstruction_obstruction": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_length": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_purity_deficit": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_23": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.sizeOf_spec": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_nodup": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line0_is_isotropic": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_02": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.reconstructed_trace_is_one": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_12": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line3_is_isotropic": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.five_mub_isotropic_lines_partition": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_cross_overlap": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.valuation_purity_eval": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_01": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.total_projectors_d4": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_deficit": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.line4_is_isotropic": [],
+          "HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_03": []
+        },
+        "output": "ℹ [2/2] Built Mub4GaloisFieldContextuality (1.2s)\ninfo: Mub4GaloisFieldContextuality.lean:150:0: 'HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthonormal_diag' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:151:0: 'HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_01' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:152:0: 'HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_02' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:153:0: 'HilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_03' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:154:0: 'HilbertWalk.Mub4GaloisFieldContextuality.mub4_cross_overlap' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:155:0: 'HilbertWalk.Mub4GaloisFieldContextuality.total_projectors_d4' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:156:0: 'HilbertWalk.Mub4GaloisFieldContextuality.reconstructed_trace_is_one' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:157:0: 'HilbertWalk.Mub4GaloisFieldContextuality.valuation_purity_eval' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:158:0: 'HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_obstruction' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:159:0: 'HilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_deficit' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:160:0: 'HilbertWalk.Mub4GaloisFieldContextuality.line_lengths' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:161:0: 'HilbertWalk.Mub4GaloisFieldContextuality.line0_is_isotropic' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:162:0: 'HilbertWalk.Mub4GaloisFieldContextuality.line1_is_isotropic' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:163:0: 'HilbertWalk.Mub4GaloisFieldContextuality.line2_is_isotropic' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:164:0: 'HilbertWalk.Mub4GaloisFieldContextuality.line3_is_isotropic' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:165:0: 'HilbertWalk.Mub4GaloisFieldContextuality.line4_is_isotropic' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:166:0: 'HilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_nodup' does not depend on any axioms\ninfo: Mub4GaloisFieldContextuality.lean:167:0: 'HilbertWalk.Mub4GaloisFieldContextuality.five_mub_isotropic_lines_partition' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.inj\tHilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.inj\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.injEq\tHilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.injEq\t[propext]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.sizeOf_spec\tHilbertWalk.Mub4GaloisFieldContextuality.Pauli2.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_length\tHilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_length\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_nodup\tHilbertWalk.Mub4GaloisFieldContextuality.all15_paulis_nodup\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_deficit\tHilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_deficit\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_obstruction\tHilbertWalk.Mub4GaloisFieldContextuality.clifton_kent_d4_purity_obstruction\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.five_mub_isotropic_lines_partition\tHilbertWalk.Mub4GaloisFieldContextuality.five_mub_isotropic_lines_partition\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.line0_is_isotropic\tHilbertWalk.Mub4GaloisFieldContextuality.line0_is_isotropic\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.line1_is_isotropic\tHilbertWalk.Mub4GaloisFieldContextuality.line1_is_isotropic\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.line2_is_isotropic\tHilbertWalk.Mub4GaloisFieldContextuality.line2_is_isotropic\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.line3_is_isotropic\tHilbertWalk.Mub4GaloisFieldContextuality.line3_is_isotropic\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.line4_is_isotropic\tHilbertWalk.Mub4GaloisFieldContextuality.line4_is_isotropic\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.line_lengths\tHilbertWalk.Mub4GaloisFieldContextuality.line_lengths\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_cross_overlap\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_cross_overlap\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_non_psd_reconstruction_obstruction\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_non_psd_reconstruction_obstruction\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_01\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_01\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_02\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_02\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_03\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_03\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_12\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_12\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_23\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthogonal_23\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthonormal_diag\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_orthonormal_diag\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_purity_deficit\tHilbertWalk.Mub4GaloisFieldContextuality.mub4_purity_deficit\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.reconstructed_trace_is_one\tHilbertWalk.Mub4GaloisFieldContextuality.reconstructed_trace_is_one\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.total_projectors_d4\tHilbertWalk.Mub4GaloisFieldContextuality.total_projectors_d4\t[]\nAX\tHilbertWalk.Mub4GaloisFieldContextuality.valuation_purity_eval\tHilbertWalk.Mub4GaloisFieldContextuality.valuation_purity_eval\t[]\n",
+        "build_command": "cd lean4 && lake build Mub4GaloisFieldContextuality",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 5,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

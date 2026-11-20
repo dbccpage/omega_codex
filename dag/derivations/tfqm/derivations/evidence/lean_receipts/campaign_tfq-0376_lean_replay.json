@@ -1,0 +1,62 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0376",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/PregenesisLiftChecklist.lean",
+        "module": "PregenesisLiftChecklist",
+        "sha256": "6ee7bb7d970ae7213b549603685f753dac2fdf0e05463150054c220a1776a72b",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "PregenesisLiftChecklist.section15_six_check_slots_and_stages_distinct",
+          "PregenesisLiftChecklist.budget_stop_never_licenses_obstruction_or_minimal_lift",
+          "PregenesisLiftChecklist.uninspected_tail_witness_refutes_budget_stop_claims",
+          "PregenesisLiftChecklist.tied_minima_plurality_blocks_unique_minimal_extension",
+          "PregenesisLiftChecklist.omitting_any_single_section15_check_blocks_licensing",
+          "PregenesisLiftChecklist.stage_progression_fence_successor_proposed_licensed",
+          "PregenesisLiftChecklist.pregenesis_collapsed_barrier_and_refine_separates_witness",
+          "PregenesisLiftChecklist.pregenesis_chain_retraction_and_demand_accounting_witness",
+          "PregenesisLiftChecklist.exhaustive_vs_budget_stopped_triangle_obstruction",
+          "PregenesisLiftChecklist.tfq0376_justified_lift_six_check_scope_certificate"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "PregenesisLiftChecklist.section15_six_check_slots_and_stages_distinct": [],
+          "PregenesisLiftChecklist.budget_stop_never_licenses_obstruction_or_minimal_lift": [
+            "propext"
+          ],
+          "PregenesisLiftChecklist.uninspected_tail_witness_refutes_budget_stop_claims": [
+            "propext"
+          ],
+          "PregenesisLiftChecklist.tied_minima_plurality_blocks_unique_minimal_extension": [],
+          "PregenesisLiftChecklist.omitting_any_single_section15_check_blocks_licensing": [],
+          "PregenesisLiftChecklist.stage_progression_fence_successor_proposed_licensed": [],
+          "PregenesisLiftChecklist.pregenesis_collapsed_barrier_and_refine_separates_witness": [],
+          "PregenesisLiftChecklist.pregenesis_chain_retraction_and_demand_accounting_witness": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "PregenesisLiftChecklist.exhaustive_vs_budget_stopped_triangle_obstruction": [],
+          "PregenesisLiftChecklist.tfq0376_justified_lift_six_check_scope_certificate": [
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

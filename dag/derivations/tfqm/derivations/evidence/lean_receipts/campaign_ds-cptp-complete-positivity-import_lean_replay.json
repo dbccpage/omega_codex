@@ -1,0 +1,99 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T07:52:31Z",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "proof_boundary": "A nonnegative integer times a square is at least 0. The pairing 1*(-1)+(-1)*1 equals -2, so t*(-2) is strictly negative when t is greater than 0 and is 0 when t is 0. Complete positivity and Stinespring stay outside this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": "cd lean4 && lake build CptpCompletePositivity",
+    "cwd": "lean4",
+    "results": [
+      {
+        "module": "CptpCompletePositivity",
+        "dag_node": "DS-CPTP-COMPLETE-POSITIVITY-IMPORT",
+        "source": "lean4/CptpCompletePositivity.lean",
+        "sha256": "29ba1bbdb065043a4e45882a4c17bdaa4b6701caa826aa6f2c8c539c401d4cb0",
+        "sha256_after_build": "29ba1bbdb065043a4e45882a4c17bdaa4b6701caa826aa6f2c8c539c401d4cb0",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "CptpCompletePositivity.negMulNeg",
+          "CptpCompletePositivity.squareNonneg",
+          "CptpCompletePositivity.mulOfNat",
+          "CptpCompletePositivity.mulNonneg",
+          "CptpCompletePositivity.bellNonneg",
+          "CptpCompletePositivity.pairing",
+          "CptpCompletePositivity.scaled",
+          "CptpCompletePositivity.scaleTwice",
+          "CptpCompletePositivity.negOut",
+          "CptpCompletePositivity.negT",
+          "CptpCompletePositivity.zeroScale",
+          "CptpCompletePositivity.normSq"
+        ],
+        "axioms": {
+          "CptpCompletePositivity.negMulNeg": [
+            "propext"
+          ],
+          "CptpCompletePositivity.squareNonneg": [
+            "propext"
+          ],
+          "CptpCompletePositivity.mulOfNat": [
+            "propext"
+          ],
+          "CptpCompletePositivity.mulNonneg": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CptpCompletePositivity.bellNonneg": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CptpCompletePositivity.pairing": [],
+          "CptpCompletePositivity.scaled": [
+            "propext"
+          ],
+          "CptpCompletePositivity.scaleTwice": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CptpCompletePositivity.negOut": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CptpCompletePositivity.negT": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CptpCompletePositivity.zeroScale": [],
+          "CptpCompletePositivity.normSq": []
+        },
+        "output": "'CptpCompletePositivity.negMulNeg' depends on axioms: [propext]\n'CptpCompletePositivity.squareNonneg' depends on axioms: [propext]\n'CptpCompletePositivity.mulOfNat' depends on axioms: [propext]\n'CptpCompletePositivity.mulNonneg' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.bellNonneg' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.pairing' does not depend on any axioms\n'CptpCompletePositivity.scaled' depends on axioms: [propext]\n'CptpCompletePositivity.scaleTwice' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.negOut' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.negT' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.zeroScale' does not depend on any axioms\n'CptpCompletePositivity.normSq' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "CptpCompletePositivity"
+    ],
+    "cwd": "lean4",
+    "exit_code": 0,
+    "seconds": 0.74,
+    "output": "Built CptpCompletePositivity (741ms)\n'CptpCompletePositivity.negMulNeg' depends on axioms: [propext]\n'CptpCompletePositivity.squareNonneg' depends on axioms: [propext]\n'CptpCompletePositivity.mulOfNat' depends on axioms: [propext]\n'CptpCompletePositivity.mulNonneg' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.bellNonneg' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.pairing' does not depend on any axioms\n'CptpCompletePositivity.scaled' depends on axioms: [propext]\n'CptpCompletePositivity.scaleTwice' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.negOut' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.negT' depends on axioms: [propext, Quot.sound]\n'CptpCompletePositivity.zeroScale' does not depend on any axioms\n'CptpCompletePositivity.normSq' does not depend on any axioms\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

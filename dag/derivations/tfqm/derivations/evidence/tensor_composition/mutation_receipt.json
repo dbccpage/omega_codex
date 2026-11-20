@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-13",
+  "mutants": [
+    {
+      "name": "conjugate drops the imaginary sign",
+      "killed": true
+    },
+    {
+      "name": "complex product cross-term sign",
+      "killed": true
+    },
+    {
+      "name": "adjoint without conjugation",
+      "killed": true
+    },
+    {
+      "name": "outer product without conjugate",
+      "killed": true
+    },
+    {
+      "name": "fiducial phases omit i",
+      "killed": true
+    },
+    {
+      "name": "fiducial normalization 1 instead of 1/2",
+      "killed": true
+    },
+    {
+      "name": "controlled shift adds b instead of a",
+      "killed": true
+    },
+    {
+      "name": "partial transpose is a full transpose",
+      "killed": true
+    },
+    {
+      "name": "Hermitian coordinates drop the imaginary part",
+      "killed": true
+    },
+    {
+      "name": "Hermitian check skipped",
+      "killed": true
+    },
+    {
+      "name": "rank elimination subtracts with wrong sign",
+      "killed": true
+    },
+    {
+      "name": "rank counts every column",
+      "killed": true
+    },
+    {
+      "name": "bipartite shape check skipped",
+      "killed": true
+    },
+    {
+      "name": "dimension zero accepted",
+      "killed": true
+    },
+    {
+      "name": "Kronecker product in reverse order",
+      "killed": true
+    }
+  ],
+  "killed": 15,
+  "survived": 0,
+  "total": 15,
+  "R": "15/15"
+}

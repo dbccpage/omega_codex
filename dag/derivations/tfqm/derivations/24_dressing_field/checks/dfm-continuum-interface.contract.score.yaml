@@ -1,0 +1,1321 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "checks/independent/dfm-continuum-interface.py",
+  "assurance": "Completed exact-source L4B assessment; all prior histories remain intact.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "checks/independent/dfm-continuum-interface.py",
+      "sha256": "781befaf52b5624891b537efd5d983e14c1ca15942fa74080d19251c984198af"
+    },
+    "audited_consumers": [
+      {
+        "path": "dag/theory_of_finite_qm.jsonl",
+        "sha256": "3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/fragments/application_branches.json",
+        "sha256": "7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/evidence/evidence_map.json",
+        "sha256": "6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "sha256": "7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/pr243_review_integration.json",
+        "sha256": "1d7716d8713ceb7aeda7dc5b4bb325604d0a39cfdf359f0be14ca67e571a22d9",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/pr237_review_validation.json",
+        "sha256": "a644944088de51f9654710014df396a8165f194feee71e5c2dc77844fad31402",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/pr230_repair_integrated_validation.json",
+        "sha256": "24d6a74c37e5ed04ff5613358eb24d10708709eaee5541ec3c759c68bde7861e",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/pr230_repair_campaign_validation.json",
+        "sha256": "81eaf588ac5b541740454f2ca570e6419048c49b2e9e827616fd9ad92282e62e",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/derivations/independent/dfm-continuum-interface.md",
+        "sha256": "ca9575e446a4a0218fc59b6c19eed444ba5206d6a536ece72239f055fb8949a1",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/dfm_continuum_l4_replay.json",
+        "sha256": "76ca2003a443a4ec9f2a0b8c0be3cb4f5b7523162c81ea08de3537ca47c95c58",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/dfm_continuum_l4_mutations.json",
+        "sha256": "24d85df7f377afe9b6bbde4abda061e2cc23af6fe7674683133eb3fe1bb4b042",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/campaign_dfm-continuum-interface_review_validation.json",
+        "sha256": "3647682406c23651dd777455615de8146da2431c83b8d6a0da501e98d6de5855",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/evidence/stages/DRESSING_FIELD.md",
+        "sha256": "83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/derivations/24_dressing_field/tfq_0401_dfm_continuum_interface.md",
+        "sha256": "94dd72fda235d1886d4f57ef6ab30af4a5f042721b759cdbc495b05b7e481f69",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/evidence/nodes/DFM-CONTINUUM-INTERFACE.md",
+        "sha256": "852b3ba0ac6cd036a3e95caf778c7cb21b5eee1f3a2421d70f3a1a3fb0d333a9",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "checks/tests/test_continuum_interface.py",
+        "sha256": "d9e527056824b2ea05c74c32a63675cbd0e14f9a5baf4df28f648d30744d4a28",
+        "state": "current local consumer"
+      },
+      {
+        "path": "checks/tests/test_review_repairs.py",
+        "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+        "state": "current local consumer"
+      },
+      {
+        "path": ".github/workflows/reviewed-checkers.yml",
+        "sha256": "b669acf8e89215701a4b09f5bba5a48daf55e481960b8aeb890d384a33b53281",
+        "state": "current local consumer"
+      }
+    ],
+    "boundaries": [
+      "Signed words here represent loops on a one-vertex graph; the separate forward-walk API uses the declared four-edge graph.",
+      "Rooted paths are supplied, not inferred from a spanning-tree theorem. No topology, smooth field, refinement limit or continuum dynamics is constructed.",
+      "Shared rational arithmetic is a dependency; a separate symbolic reversed right-fold/inverse oracle and shear labels support verification.",
+      "No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection."
+    ],
+    "bounded_context": "Bounded exact SL2 connection transport and supplied rooted-graph dressing; no continuum construction.",
+    "consumer_boundary": "Executable path and all original callable names remain; require is composed from the shared strict-bool boundary. Matrix helpers still return immutable SymPy matrices. Internal arithmetic now has explicit4096-bit conservative bounds; labels and both graph maps are owned/immutable. Footprint now admits full signed-word syntax and additive labels exclude bool/float. New aggregate methods return Outcome. check_path_laws explicitly declares its x/y/outside fixture scope and4095 prefix limit. CLI includes511 actual obligations. No historical scientific receipt or DAG status is promoted; this remains finite nonlocality of supplied rooted paths.",
+    "contract_urn": "urn:tfqm:checker-review:2026-11-03:dfm-continuum-interface",
+    "evidence": [
+      {
+        "path": "reviews/repository_file_review/2026-11-03-continuum-interface-checker.md",
+        "sha256": "2e1aced54d94bab0a4d122dba0227df9dfc16e409331a63218e02511fa0b712b"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-continuum-interface-initial-tests.py.txt",
+        "sha256": "d3ce3dfe896a3f9b3b3520adbc5809373f888257c649e8bd845a6ab433c83df9"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-continuum-interface-mutations-closure.json",
+        "sha256": "9e61576c196fee919b295b748047c03ac0b59ea39d32552217948b1cd4e1751e"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-continuum-interface-mutations.json",
+        "sha256": "16a493d71eecb55b5ce3546e86f21e77107a346a83c5c682784d18c8500bda9e"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-continuum-interface-quality-initial.json",
+        "sha256": "bf89e443351471feff09db51e303ea7ddbefeb24550a4b83b928afe54152352c"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-continuum-interface-quality.json",
+        "sha256": "15a563f380f685301197c854122768667c630064aa08a4f62100be15512a6c89"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-continuum-interface-requirements.json",
+        "sha256": "fecfb57695bdfe544b0ded5eb9b053af2763b860b2ad339adf5dcea26d3d6df4"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-cqft-quality.json",
+        "sha256": "f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json",
+        "sha256": "0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      },
+      {
+        "path": "checks/tests/continuum_interface_mutations.json",
+        "sha256": "266c3120e8a339c3e6eaf27048a42758713cd64cb01bcd8ab0731ed10ca0ab64"
+      }
+    ],
+    "failure_policy": "Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.",
+    "nested_declaration_ownership": {},
+    "operational_cost": "Connection<=4096 named labels, each1..64 characters and exact integer2x2 determinant-one matrix. Signed/fixed-graph paths<=4096 steps. Admission and transport are O(labels+steps) fixed2x2 operations with4096-bit stored entries and product/dot/determinant budgets. Conservative intermediate refusal may reject a mathematically valid large SL2 matrix or product. Fixed-graph dressing uses the supplied paths of length<=2. Additive inputs/outputs<=4096 bits. Default511 executed obligations,85 loop words and255 append cases. Path-law fixture prefixes<=4095 to reserve one suffix step.",
+    "origin": {
+      "path": "lean4/DressingFieldContinuumInterface.lean",
+      "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b"
+    },
+    "owned_invariants": [
+      "Connection owns<=4096 labels with bounded nonempty names and immutable integer2x2 determinant-one matrices.",
+      "Stored entries and matrix products/dot/determinant intermediates have4096-bit budgets; conservative refusal precedes possible cancellation.",
+      "Signed words<=4096 steps admit every orientation and label before multiplication; later factors stand on the left.",
+      "Fixed-graph walks must compose; dressing uses inverse target transport, edge and source transport in that order.",
+      "Graph maps are immutable supplied data. Footprints validate complete signed syntax; additive values exclude bool/float.",
+      "Fixture prefixes<=4095 reserve one suffix step; default511 obligations cover85 loop words and255 append cases."
+    ],
+    "requirements": [
+      {
+        "requirement": "Validate nonempty bounded edge names, fixed-graph membership and exact integer2x2 determinant-one matrices before algebra. Reject bool/float/symbolic/fractional entries, oversized arithmetic and determinant-1 matrices. Export detached immutable SymPy matrices while using the reviewed rational matrix value internally.",
+        "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-1",
+        "symbols": [
+          "_name",
+          "_graph_edge",
+          "_det_one",
+          "_export",
+          "mat",
+          "_sl2",
+          "eye"
+        ],
+        "tests": [
+          "ContinuumInterfaceTests.test_matrix_and_scalar_domains",
+          "ContinuumInterfaceTests.test_label_admission_and_unused_matrices",
+          "ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership",
+          "ContinuumInterfaceTests.test_resource_boundaries_and_conservative_arithmetic"
+        ]
+      },
+      {
+        "requirement": "Own the complete bounded label dict, including unused entries, as a frozen aggregate over a read-only mapping of immutable rational matrices. Legacy validated_labels returns a new dict of immutable exported values.",
+        "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-2",
+        "symbols": [
+          "SL2Connection",
+          "SL2Connection.__init__",
+          "validated_labels"
+        ],
+        "tests": [
+          "ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership",
+          "ContinuumInterfaceTests.test_label_admission_and_unused_matrices",
+          "ContinuumInterfaceTests.test_resource_boundaries_and_conservative_arithmetic"
+        ]
+      },
+      {
+        "requirement": "Snapshot each signed word, require exact integer orientation+1/-1, validate names/step shape/budget and reject any unlabelled step before multiplication. Later factors stand on the left; negative orientation inverts the factor. Footprint is the set of validated names and needs no connection. Public aggregate path returns Outcome; legacy path_transport exports exact matrices.",
+        "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-3",
+        "symbols": [
+          "_signed_path",
+          "footprint",
+          "SL2Connection._path",
+          "SL2Connection.path",
+          "path_transport"
+        ],
+        "tests": [
+          "ContinuumInterfaceTests.test_signed_transport_group_and_footprint_oracle",
+          "ContinuumInterfaceTests.test_signed_path_and_footprint_refusals",
+          "ContinuumInterfaceTests.test_fixed_graph_admission_and_whole_word_preflight",
+          "ContinuumInterfaceTests.test_recorders_railway_and_cancellation"
+        ]
+      },
+      {
+        "requirement": "Admit only composable forward walks on the fixed four-edge graph, allowing any valid start vertex and the empty walk. Require all four labels for dressing. Use inverse target transport times edge label times source transport; keep a separate explicit chord formula. Fixed graph and root paths are immutable supplied data, not a spanning-tree proof.",
+        "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-4",
+        "symbols": [
+          "SL2Connection._tree",
+          "SL2Connection.tree",
+          "SL2Connection._complete_graph",
+          "SL2Connection._dress",
+          "SL2Connection.dress",
+          "transport",
+          "dress",
+          "formula",
+          "incident"
+        ],
+        "tests": [
+          "ContinuumInterfaceTests.test_fixed_graph_dressing_and_tree_walk_oracle",
+          "ContinuumInterfaceTests.test_fixed_graph_admission_and_whole_word_preflight",
+          "ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership",
+          "ContinuumInterfaceTests.test_recorders_railway_and_cancellation"
+        ]
+      },
+      {
+        "requirement": "Admit exact signed integer additive labels and bounded output, preserving the target minus sign and source/edge contributions. This is the abelian specialization only.",
+        "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-5",
+        "symbols": [
+          "_bounded_integer",
+          "additive_dress"
+        ],
+        "tests": [
+          "ContinuumInterfaceTests.test_additive_specialization",
+          "ContinuumInterfaceTests.test_matrix_and_scalar_domains"
+        ]
+      },
+      {
+        "requirement": "Use exact Cases recorders and execute the retained fixed nonlocality witnesses. Path-law fixture helper explicitly admits x/y words with x/y/outside labels and reserves the suffix budget. Verify reverse, outside stability, changed-label certificate and append order on85 words; reject invalid paths. Main reports511 executed obligations and typed nonzero CLI failures; cancellation propagates.",
+        "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-6",
+        "symbols": [
+          "_cases",
+          "check_additive",
+          "check_identity_matrices",
+          "check_noncommutative_order",
+          "check_star_enumeration",
+          "check_path_laws",
+          "check_general_dependencies",
+          "main"
+        ],
+        "tests": [
+          "ContinuumInterfaceTests.test_fixture_scope_and_guard_types",
+          "ContinuumInterfaceTests.test_default_counts_and_fixed_fault_detection",
+          "ContinuumInterfaceTests.test_recorders_railway_and_cancellation"
+        ]
+      }
+    ],
+    "role": "Bounded finite SL2 connection verification application with owned immutable labels, typed signed/fixed-graph transport, rooted dressing and dependency controls",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SL2Connection",
+      "SL2Connection.__init__",
+      "SL2Connection._complete_graph",
+      "SL2Connection._dress",
+      "SL2Connection._path",
+      "SL2Connection._tree",
+      "SL2Connection.dress",
+      "SL2Connection.path",
+      "SL2Connection.tree",
+      "_bounded_integer",
+      "_cases",
+      "_det_one",
+      "_export",
+      "_graph_edge",
+      "_name",
+      "_signed_path",
+      "_sl2",
+      "additive_dress",
+      "check_additive",
+      "check_general_dependencies",
+      "check_identity_matrices",
+      "check_noncommutative_order",
+      "check_path_laws",
+      "check_star_enumeration",
+      "dress",
+      "eye",
+      "footprint",
+      "formula",
+      "incident",
+      "main",
+      "mat",
+      "path_transport",
+      "transport",
+      "validated_labels"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1621,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#independent-review"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"f591792eff405536d567cb4b54ada0dd2f45c182d4a60a82137fc608b9df95b9\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Substantive proof is L3 and therefore below the user acceptance minimum.\",\n    \"No generic graph-locality interface, continuum field, refinement map or convergence theorem.\",\n    \"Targeted checks only; whole integrated campaign pipeline was not certified.\"\n  ],\n  \"contract_id\": \"pr223-independent-review\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-interface_review_validation.json\",\n      \"sha256\": \"04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md\",\n      \"sha256\": \"ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact group operations and supplied path multiplication order.\",\n    \"No admitted theorem or custom axiom.\",\n    \"Finite counterexample does not certify continuum transfer.\",\n    \"AuthorityEffect None.\"\n  ],\n  \"purpose\": \"Exact independent regression witnesses with optimized-mode-safe checks and an SL(2,Z) input boundary.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"f591792eff405536d567cb4b54ada0dd2f45c182d4a60a82137fc608b9df95b9\",\n  \"subject\": \"checks/independent/dfm-continuum-interface.py\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "f591792eff405536d567cb4b54ada0dd2f45c182d4a60a82137fc608b9df95b9"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Substantive proof is L3 and therefore below the user acceptance minimum.",
+          "No generic graph-locality interface, continuum field, refinement map or convergence theorem.",
+          "Targeted checks only; whole integrated campaign pipeline was not certified."
+        ],
+        "contract_id": "pr223-independent-review",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-continuum-interface_review_validation.json",
+            "sha256": "04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md",
+            "sha256": "ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "owned_invariants": [
+          "Exact group operations and supplied path multiplication order.",
+          "No admitted theorem or custom axiom.",
+          "Finite counterexample does not certify continuum transfer.",
+          "AuthorityEffect None."
+        ],
+        "purpose": "Exact independent regression witnesses with optimized-mode-safe checks and an SL(2,Z) input boundary.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "f591792eff405536d567cb4b54ada0dd2f45c182d4a60a82137fc608b9df95b9",
+        "subject": "checks/independent/dfm-continuum-interface.py"
+      },
+      "sha256": "9f4059feb41a8cba892a3ca17583b1751f58151eb8f2011320d64fd3d53d808d"
+    },
+    {
+      "bytes": 1621,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#rebind-merge-pr223"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"478e92d04862f6afc6ce2b9783f3b46688f6fce66e0c8a4da93a5b39eb5041b2\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Substantive proof is L3 and therefore below the user acceptance minimum.\",\n    \"No generic graph-locality interface, continuum field, refinement map or convergence theorem.\",\n    \"Targeted checks only; whole integrated campaign pipeline was not certified.\"\n  ],\n  \"contract_id\": \"pr223-independent-review\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-interface_review_validation.json\",\n      \"sha256\": \"04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md\",\n      \"sha256\": \"ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact group operations and supplied path multiplication order.\",\n    \"No admitted theorem or custom axiom.\",\n    \"Finite counterexample does not certify continuum transfer.\",\n    \"AuthorityEffect None.\"\n  ],\n  \"purpose\": \"Exact independent regression witnesses with optimized-mode-safe checks and an SL(2,Z) input boundary.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"478e92d04862f6afc6ce2b9783f3b46688f6fce66e0c8a4da93a5b39eb5041b2\",\n  \"subject\": \"checks/independent/dfm-continuum-interface.py\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "478e92d04862f6afc6ce2b9783f3b46688f6fce66e0c8a4da93a5b39eb5041b2"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Substantive proof is L3 and therefore below the user acceptance minimum.",
+          "No generic graph-locality interface, continuum field, refinement map or convergence theorem.",
+          "Targeted checks only; whole integrated campaign pipeline was not certified."
+        ],
+        "contract_id": "pr223-independent-review",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-continuum-interface_review_validation.json",
+            "sha256": "04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md",
+            "sha256": "ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "owned_invariants": [
+          "Exact group operations and supplied path multiplication order.",
+          "No admitted theorem or custom axiom.",
+          "Finite counterexample does not certify continuum transfer.",
+          "AuthorityEffect None."
+        ],
+        "purpose": "Exact independent regression witnesses with optimized-mode-safe checks and an SL(2,Z) input boundary.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "478e92d04862f6afc6ce2b9783f3b46688f6fce66e0c8a4da93a5b39eb5041b2",
+        "subject": "checks/independent/dfm-continuum-interface.py"
+      },
+      "sha256": "9c0a4ecff21c3c3faaab93a8d32a90311af3ef6b64d7cbb0af59e197ab96618d"
+    },
+    {
+      "bytes": 1384,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de\"\n  },\n  \"boundaries\": [\n    \"Supplied roots and paths, no spanning-tree existence or minimal-support result.\",\n    \"No smooth field, topology, refinement, continuum patching or dynamics.\",\n    \"Regression is finite; general proof depends only on allowed axioms.\"\n  ],\n  \"contract_id\": \"pr223-l4-repair\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/dfm_continuum_l4_replay.json\",\n      \"sha256\": \"ca208fc27b1258ceba289c1fda80fa53de394f196c35caf478d88ad744067b9b\"\n    },\n    {\n      \"path\": \"dag/research/dfm_continuum_l4_mutations.json\",\n      \"sha256\": \"24d85df7f377afe9b6bbde4abda061e2cc23af6fe7674683133eb3fe1bb4b042\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-interface_lean_replay.json\",\n      \"sha256\": \"8c7db6a4fdfbcdd1f2a494e2cd37e5c7f8bb401c9b30c7161752224f1866b56c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Typed walk endpoints enforce composition.\",\n    \"Equal footprint labels imply equal transport/evaluation.\",\n    \"Different outputs require a changed footprint label.\"\n  ],\n  \"purpose\": \"Independent finite exact regression over noncommuting matrices; user-approved support exception.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de"
+        },
+        "boundaries": [
+          "Supplied roots and paths, no spanning-tree existence or minimal-support result.",
+          "No smooth field, topology, refinement, continuum patching or dynamics.",
+          "Regression is finite; general proof depends only on allowed axioms."
+        ],
+        "contract_id": "pr223-l4-repair",
+        "evidence": [
+          {
+            "path": "dag/research/dfm_continuum_l4_replay.json",
+            "sha256": "ca208fc27b1258ceba289c1fda80fa53de394f196c35caf478d88ad744067b9b"
+          },
+          {
+            "path": "dag/research/dfm_continuum_l4_mutations.json",
+            "sha256": "24d85df7f377afe9b6bbde4abda061e2cc23af6fe7674683133eb3fe1bb4b042"
+          },
+          {
+            "path": "dag/research/campaign_dfm-continuum-interface_lean_replay.json",
+            "sha256": "8c7db6a4fdfbcdd1f2a494e2cd37e5c7f8bb401c9b30c7161752224f1866b56c"
+          }
+        ],
+        "owned_invariants": [
+          "Typed walk endpoints enforce composition.",
+          "Equal footprint labels imply equal transport/evaluation.",
+          "Different outputs require a changed footprint label."
+        ],
+        "purpose": "Independent finite exact regression over noncommuting matrices; user-approved support exception.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "f5e5baa3f8e48156f2ce355903ac63583aa4e49c93aeb8cdc321a8fc33483ffc"
+    },
+    {
+      "bytes": 1821,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#systematic-file-review-dfm-continuum-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de\"\n  },\n  \"boundaries\": [\n    \"The Python signed-path fixture uses loop words on one vertex and does not encode general typed graph endpoints.\",\n    \"No smooth field, continuum refinement, physical dynamics or spanning-tree existence is derived.\",\n    \"This contract records requirements, not proof that every requirement is satisfied.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:file-review:2026-11-02:dfm-continuum-interface\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-dfm-continuum.md\",\n      \"sha256\": \"c52cb94624cf28ecca4bc8b39dac2f26db4a259285e4f2dd896ba3c60466eda8\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Fixed finite checks report failure explicitly in normal and optimized Python.\",\n    \"Loop-word orientations and names must be validated, and matrix labels should be immutable exact SL(2,Z) values at every reusable boundary.\",\n    \"Malformed labels and paths should return explicit typed failures; current gaps are recorded.\"\n  ],\n  \"purpose\": \"Standalone finite exact chord-dressing, loop-word and dependency-footprint examples.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"require\",\n    \"mat\",\n    \"eye\",\n    \"transport\",\n    \"dress\",\n    \"formula\",\n    \"incident\",\n    \"additive_dress\",\n    \"check_additive\",\n    \"check_identity_matrices\",\n    \"check_noncommutative_order\",\n    \"check_star_enumeration\",\n    \"path_transport\",\n    \"footprint\",\n    \"check_path_laws\",\n    \"check_general_dependencies\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de"
+        },
+        "boundaries": [
+          "The Python signed-path fixture uses loop words on one vertex and does not encode general typed graph endpoints.",
+          "No smooth field, continuum refinement, physical dynamics or spanning-tree existence is derived.",
+          "This contract records requirements, not proof that every requirement is satisfied."
+        ],
+        "contract_urn": "urn:tfqm:file-review:2026-11-02:dfm-continuum-interface",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-dfm-continuum.md",
+            "sha256": "c52cb94624cf28ecca4bc8b39dac2f26db4a259285e4f2dd896ba3c60466eda8"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Fixed finite checks report failure explicitly in normal and optimized Python.",
+          "Loop-word orientations and names must be validated, and matrix labels should be immutable exact SL(2,Z) values at every reusable boundary.",
+          "Malformed labels and paths should return explicit typed failures; current gaps are recorded."
+        ],
+        "purpose": "Standalone finite exact chord-dressing, loop-word and dependency-footprint examples.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "require",
+          "mat",
+          "eye",
+          "transport",
+          "dress",
+          "formula",
+          "incident",
+          "additive_dress",
+          "check_additive",
+          "check_identity_matrices",
+          "check_noncommutative_order",
+          "check_star_enumeration",
+          "path_transport",
+          "footprint",
+          "check_path_laws",
+          "check_general_dependencies",
+          "main"
+        ]
+      },
+      "sha256": "5cedf68f67cde991afa35e11d4218da7155d281df09ccc7ec7096f855e14cf79"
+    },
+    {
+      "bytes": 2882,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"2a4290c0bc38694bb2394a7a5dfbb49dc52468171f50aa37ba6ea6e2c0887977\"\n  },\n  \"boundaries\": [\n    \"Finite supplied models do not discharge unimplemented general, continuum or physical statements.\",\n    \"Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.\",\n    \"This contract does not establish the requested L4B acceptance floor or hosted-CI success.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:review-repair:2026-11-02:dfm-continuum-interface\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"imports\": [\n    \"__future__\",\n    \"checker_support.boundary\",\n    \"checker_support.domains\",\n    \"checker_support.violation\",\n    \"collections.abc\",\n    \"itertools\",\n    \"pathlib\",\n    \"sympy\",\n    \"sys\"\n  ],\n  \"owned_invariants\": [\n    \"Current source identity and callable scope are bound by this contract and the exact retest receipt.\",\n    \"Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.\",\n    \"No executable assertions are relied on; regression verifies normal and optimized Python.\",\n    \"Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries.\"\n  ],\n  \"purpose\": \"Independent check for DFM-CONTINUUM-INTERFACE.\\n\\nRecomputes the supplied rooted-tree dressing of one chord without importing\\nproduction code. Group multiplication is later-on-the-left, matching\\nFiniteGraphDressing.transport of an appended walk.\\n\\nExits 0 on success.\",\n  \"role\": \"independent finite checker\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"require\",\n    \"mat\",\n    \"eye\",\n    \"validated_labels\",\n    \"transport\",\n    \"dress\",\n    \"formula\",\n    \"incident\",\n    \"additive_dress\",\n    \"check_additive\",\n    \"check_identity_matrices\",\n    \"check_noncommutative_order\",\n    \"check_star_enumeration\",\n    \"path_transport\",\n    \"footprint\",\n    \"check_path_laws\",\n    \"check_general_dependencies\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "2a4290c0bc38694bb2394a7a5dfbb49dc52468171f50aa37ba6ea6e2c0887977"
+        },
+        "boundaries": [
+          "Finite supplied models do not discharge unimplemented general, continuum or physical statements.",
+          "Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.",
+          "This contract does not establish the requested L4B acceptance floor or hosted-CI success."
+        ],
+        "contract_urn": "urn:tfqm:review-repair:2026-11-02:dfm-continuum-interface",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "imports": [
+          "__future__",
+          "checker_support.boundary",
+          "checker_support.domains",
+          "checker_support.violation",
+          "collections.abc",
+          "itertools",
+          "pathlib",
+          "sympy",
+          "sys"
+        ],
+        "owned_invariants": [
+          "Current source identity and callable scope are bound by this contract and the exact retest receipt.",
+          "Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.",
+          "No executable assertions are relied on; regression verifies normal and optimized Python.",
+          "Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries."
+        ],
+        "purpose": "Independent check for DFM-CONTINUUM-INTERFACE.\n\nRecomputes the supplied rooted-tree dressing of one chord without importing\nproduction code. Group multiplication is later-on-the-left, matching\nFiniteGraphDressing.transport of an appended walk.\n\nExits 0 on success.",
+        "role": "independent finite checker",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "require",
+          "mat",
+          "eye",
+          "validated_labels",
+          "transport",
+          "dress",
+          "formula",
+          "incident",
+          "additive_dress",
+          "check_additive",
+          "check_identity_matrices",
+          "check_noncommutative_order",
+          "check_star_enumeration",
+          "path_transport",
+          "footprint",
+          "check_path_laws",
+          "check_general_dependencies",
+          "main"
+        ]
+      },
+      "sha256": "6b36e7d934a78ac05aeaae816d3d4b2f385cf689c4957df28a685a2b73f166ac"
+    },
+    {
+      "bytes": 15713,
+      "original_paths": [
+        "continuum-interface-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"781befaf52b5624891b537efd5d983e14c1ca15942fa74080d19251c984198af\"\n  },\n  \"audited_consumers\": [\n    {\n      \"path\": \"dag/theory_of_finite_qm.jsonl\",\n      \"sha256\": \"3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/fragments/application_branches.json\",\n      \"sha256\": \"7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/evidence/evidence_map.json\",\n      \"sha256\": \"6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/derivation_dag.json\",\n      \"sha256\": \"7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/pr243_review_integration.json\",\n      \"sha256\": \"1d7716d8713ceb7aeda7dc5b4bb325604d0a39cfdf359f0be14ca67e571a22d9\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/pr237_review_validation.json\",\n      \"sha256\": \"a644944088de51f9654710014df396a8165f194feee71e5c2dc77844fad31402\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/pr230_repair_integrated_validation.json\",\n      \"sha256\": \"24d6a74c37e5ed04ff5613358eb24d10708709eaee5541ec3c759c68bde7861e\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/pr230_repair_campaign_validation.json\",\n      \"sha256\": \"81eaf588ac5b541740454f2ca570e6419048c49b2e9e827616fd9ad92282e62e\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/dfm-continuum-interface.md\",\n      \"sha256\": \"ca9575e446a4a0218fc59b6c19eed444ba5206d6a536ece72239f055fb8949a1\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/dfm_continuum_l4_replay.json\",\n      \"sha256\": \"76ca2003a443a4ec9f2a0b8c0be3cb4f5b7523162c81ea08de3537ca47c95c58\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/dfm_continuum_l4_mutations.json\",\n      \"sha256\": \"24d85df7f377afe9b6bbde4abda061e2cc23af6fe7674683133eb3fe1bb4b042\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-interface_review_validation.json\",\n      \"sha256\": \"3647682406c23651dd777455615de8146da2431c83b8d6a0da501e98d6de5855\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/evidence/stages/DRESSING_FIELD.md\",\n      \"sha256\": \"83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/derivations/24_dressing_field/tfq_0401_dfm_continuum_interface.md\",\n      \"sha256\": \"94dd72fda235d1886d4f57ef6ab30af4a5f042721b759cdbc495b05b7e481f69\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/evidence/nodes/DFM-CONTINUUM-INTERFACE.md\",\n      \"sha256\": \"852b3ba0ac6cd036a3e95caf778c7cb21b5eee1f3a2421d70f3a1a3fb0d333a9\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"checks/tests/test_continuum_interface.py\",\n      \"sha256\": \"d9e527056824b2ea05c74c32a63675cbd0e14f9a5baf4df28f648d30744d4a28\",\n      \"state\": \"current local consumer\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4\",\n      \"state\": \"current local consumer\"\n    },\n    {\n      \"path\": \".github/workflows/reviewed-checkers.yml\",\n      \"sha256\": \"b669acf8e89215701a4b09f5bba5a48daf55e481960b8aeb890d384a33b53281\",\n      \"state\": \"current local consumer\"\n    }\n  ],\n  \"boundaries\": [\n    \"Signed words here represent loops on a one-vertex graph; the separate forward-walk API uses the declared four-edge graph.\",\n    \"Rooted paths are supplied, not inferred from a spanning-tree theorem. No topology, smooth field, refinement limit or continuum dynamics is constructed.\",\n    \"Shared rational arithmetic is a dependency; a separate symbolic reversed right-fold/inverse oracle and shear labels support verification.\",\n    \"No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection.\"\n  ],\n  \"bounded_context\": \"Bounded exact SL2 connection transport and supplied rooted-graph dressing; no continuum construction.\",\n  \"consumer_boundary\": \"Executable path and all original callable names remain; require is composed from the shared strict-bool boundary. Matrix helpers still return immutable SymPy matrices. Internal arithmetic now has explicit4096-bit conservative bounds; labels and both graph maps are owned/immutable. Footprint now admits full signed-word syntax and additive labels exclude bool/float. New aggregate methods return Outcome. check_path_laws explicitly declares its x/y/outside fixture scope and4095 prefix limit. CLI includes511 actual obligations. No historical scientific receipt or DAG status is promoted; this remains finite nonlocality of supplied rooted paths.\",\n  \"contract_urn\": \"urn:tfqm:checker-review:2026-11-03:dfm-continuum-interface\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-checker.md\",\n      \"sha256\": \"2e1aced54d94bab0a4d122dba0227df9dfc16e409331a63218e02511fa0b712b\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-initial-tests.py.txt\",\n      \"sha256\": \"d3ce3dfe896a3f9b3b3520adbc5809373f888257c649e8bd845a6ab433c83df9\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-mutations-closure.json\",\n      \"sha256\": \"9e61576c196fee919b295b748047c03ac0b59ea39d32552217948b1cd4e1751e\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-mutations.json\",\n      \"sha256\": \"16a493d71eecb55b5ce3546e86f21e77107a346a83c5c682784d18c8500bda9e\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-quality-initial.json\",\n      \"sha256\": \"bf89e443351471feff09db51e303ea7ddbefeb24550a4b83b928afe54152352c\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-quality.json\",\n      \"sha256\": \"15a563f380f685301197c854122768667c630064aa08a4f62100be15512a6c89\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-requirements.json\",\n      \"sha256\": \"fecfb57695bdfe544b0ded5eb9b053af2763b860b2ad339adf5dcea26d3d6df4\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-quality.json\",\n      \"sha256\": \"f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json\",\n      \"sha256\": \"0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/continuum_interface_mutations.json\",\n      \"sha256\": \"266c3120e8a339c3e6eaf27048a42758713cd64cb01bcd8ab0731ed10ca0ab64\"\n    }\n  ],\n  \"failure_policy\": \"Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.\",\n  \"nested_declaration_ownership\": {},\n  \"operational_cost\": \"Connection<=4096 named labels, each1..64 characters and exact integer2x2 determinant-one matrix. Signed/fixed-graph paths<=4096 steps. Admission and transport are O(labels+steps) fixed2x2 operations with4096-bit stored entries and product/dot/determinant budgets. Conservative intermediate refusal may reject a mathematically valid large SL2 matrix or product. Fixed-graph dressing uses the supplied paths of length<=2. Additive inputs/outputs<=4096 bits. Default511 executed obligations,85 loop words and255 append cases. Path-law fixture prefixes<=4095 to reserve one suffix step.\",\n  \"origin\": {\n    \"path\": \"lean4/DressingFieldContinuumInterface.lean\",\n    \"sha256\": \"3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b\"\n  },\n  \"owned_invariants\": [\n    \"Connection owns<=4096 labels with bounded nonempty names and immutable integer2x2 determinant-one matrices.\",\n    \"Stored entries and matrix products/dot/determinant intermediates have4096-bit budgets; conservative refusal precedes possible cancellation.\",\n    \"Signed words<=4096 steps admit every orientation and label before multiplication; later factors stand on the left.\",\n    \"Fixed-graph walks must compose; dressing uses inverse target transport, edge and source transport in that order.\",\n    \"Graph maps are immutable supplied data. Footprints validate complete signed syntax; additive values exclude bool/float.\",\n    \"Fixture prefixes<=4095 reserve one suffix step; default511 obligations cover85 loop words and255 append cases.\"\n  ],\n  \"requirements\": [\n    {\n      \"requirement\": \"Validate nonempty bounded edge names, fixed-graph membership and exact integer2x2 determinant-one matrices before algebra. Reject bool/float/symbolic/fractional entries, oversized arithmetic and determinant-1 matrices. Export detached immutable SymPy matrices while using the reviewed rational matrix value internally.\",\n      \"requirement_id\": \"TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-1\",\n      \"symbols\": [\n        \"_name\",\n        \"_graph_edge\",\n        \"_det_one\",\n        \"_export\",\n        \"mat\",\n        \"_sl2\",\n        \"eye\"\n      ],\n      \"tests\": [\n        \"ContinuumInterfaceTests.test_matrix_and_scalar_domains\",\n        \"ContinuumInterfaceTests.test_label_admission_and_unused_matrices\",\n        \"ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership\",\n        \"ContinuumInterfaceTests.test_resource_boundaries_and_conservative_arithmetic\"\n      ]\n    },\n    {\n      \"requirement\": \"Own the complete bounded label dict, including unused entries, as a frozen aggregate over a read-only mapping of immutable rational matrices. Legacy validated_labels returns a new dict of immutable exported values.\",\n      \"requirement_id\": \"TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-2\",\n      \"symbols\": [\n        \"SL2Connection\",\n        \"SL2Connection.__init__\",\n        \"validated_labels\"\n      ],\n      \"tests\": [\n        \"ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership\",\n        \"ContinuumInterfaceTests.test_label_admission_and_unused_matrices\",\n        \"ContinuumInterfaceTests.test_resource_boundaries_and_conservative_arithmetic\"\n      ]\n    },\n    {\n      \"requirement\": \"Snapshot each signed word, require exact integer orientation+1/-1, validate names/step shape/budget and reject any unlabelled step before multiplication. Later factors stand on the left; negative orientation inverts the factor. Footprint is the set of validated names and needs no connection. Public aggregate path returns Outcome; legacy path_transport exports exact matrices.\",\n      \"requirement_id\": \"TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-3\",\n      \"symbols\": [\n        \"_signed_path\",\n        \"footprint\",\n        \"SL2Connection._path\",\n        \"SL2Connection.path\",\n        \"path_transport\"\n      ],\n      \"tests\": [\n        \"ContinuumInterfaceTests.test_signed_transport_group_and_footprint_oracle\",\n        \"ContinuumInterfaceTests.test_signed_path_and_footprint_refusals\",\n        \"ContinuumInterfaceTests.test_fixed_graph_admission_and_whole_word_preflight\",\n        \"ContinuumInterfaceTests.test_recorders_railway_and_cancellation\"\n      ]\n    },\n    {\n      \"requirement\": \"Admit only composable forward walks on the fixed four-edge graph, allowing any valid start vertex and the empty walk. Require all four labels for dressing. Use inverse target transport times edge label times source transport; keep a separate explicit chord formula. Fixed graph and root paths are immutable supplied data, not a spanning-tree proof.\",\n      \"requirement_id\": \"TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-4\",\n      \"symbols\": [\n        \"SL2Connection._tree\",\n        \"SL2Connection.tree\",\n        \"SL2Connection._complete_graph\",\n        \"SL2Connection._dress\",\n        \"SL2Connection.dress\",\n        \"transport\",\n        \"dress\",\n        \"formula\",\n        \"incident\"\n      ],\n      \"tests\": [\n        \"ContinuumInterfaceTests.test_fixed_graph_dressing_and_tree_walk_oracle\",\n        \"ContinuumInterfaceTests.test_fixed_graph_admission_and_whole_word_preflight\",\n        \"ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership\",\n        \"ContinuumInterfaceTests.test_recorders_railway_and_cancellation\"\n      ]\n    },\n    {\n      \"requirement\": \"Admit exact signed integer additive labels and bounded output, preserving the target minus sign and source/edge contributions. This is the abelian specialization only.\",\n      \"requirement_id\": \"TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-5\",\n      \"symbols\": [\n        \"_bounded_integer\",\n        \"additive_dress\"\n      ],\n      \"tests\": [\n        \"ContinuumInterfaceTests.test_additive_specialization\",\n        \"ContinuumInterfaceTests.test_matrix_and_scalar_domains\"\n      ]\n    },\n    {\n      \"requirement\": \"Use exact Cases recorders and execute the retained fixed nonlocality witnesses. Path-law fixture helper explicitly admits x/y words with x/y/outside labels and reserves the suffix budget. Verify reverse, outside stability, changed-label certificate and append order on85 words; reject invalid paths. Main reports511 executed obligations and typed nonzero CLI failures; cancellation propagates.\",\n      \"requirement_id\": \"TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-6\",\n      \"symbols\": [\n        \"_cases\",\n        \"check_additive\",\n        \"check_identity_matrices\",\n        \"check_noncommutative_order\",\n        \"check_star_enumeration\",\n        \"check_path_laws\",\n        \"check_general_dependencies\",\n        \"main\"\n      ],\n      \"tests\": [\n        \"ContinuumInterfaceTests.test_fixture_scope_and_guard_types\",\n        \"ContinuumInterfaceTests.test_default_counts_and_fixed_fault_detection\",\n        \"ContinuumInterfaceTests.test_recorders_railway_and_cancellation\"\n      ]\n    }\n  ],\n  \"role\": \"Bounded finite SL2 connection verification application with owned immutable labels, typed signed/fixed-graph transport, rooted dressing and dependency controls\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SL2Connection\",\n    \"SL2Connection.__init__\",\n    \"SL2Connection._complete_graph\",\n    \"SL2Connection._dress\",\n    \"SL2Connection._path\",\n    \"SL2Connection._tree\",\n    \"SL2Connection.dress\",\n    \"SL2Connection.path\",\n    \"SL2Connection.tree\",\n    \"_bounded_integer\",\n    \"_cases\",\n    \"_det_one\",\n    \"_export\",\n    \"_graph_edge\",\n    \"_name\",\n    \"_signed_path\",\n    \"_sl2\",\n    \"additive_dress\",\n    \"check_additive\",\n    \"check_general_dependencies\",\n    \"check_identity_matrices\",\n    \"check_noncommutative_order\",\n    \"check_path_laws\",\n    \"check_star_enumeration\",\n    \"dress\",\n    \"eye\",\n    \"footprint\",\n    \"formula\",\n    \"incident\",\n    \"main\",\n    \"mat\",\n    \"path_transport\",\n    \"transport\",\n    \"validated_labels\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "781befaf52b5624891b537efd5d983e14c1ca15942fa74080d19251c984198af"
+        },
+        "audited_consumers": [
+          {
+            "path": "dag/theory_of_finite_qm.jsonl",
+            "sha256": "3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/fragments/application_branches.json",
+            "sha256": "7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/evidence/evidence_map.json",
+            "sha256": "6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/derivation_dag.json",
+            "sha256": "7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/pr243_review_integration.json",
+            "sha256": "1d7716d8713ceb7aeda7dc5b4bb325604d0a39cfdf359f0be14ca67e571a22d9",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/pr237_review_validation.json",
+            "sha256": "a644944088de51f9654710014df396a8165f194feee71e5c2dc77844fad31402",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/pr230_repair_integrated_validation.json",
+            "sha256": "24d6a74c37e5ed04ff5613358eb24d10708709eaee5541ec3c759c68bde7861e",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/pr230_repair_campaign_validation.json",
+            "sha256": "81eaf588ac5b541740454f2ca570e6419048c49b2e9e827616fd9ad92282e62e",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/derivations/independent/dfm-continuum-interface.md",
+            "sha256": "ca9575e446a4a0218fc59b6c19eed444ba5206d6a536ece72239f055fb8949a1",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/dfm_continuum_l4_replay.json",
+            "sha256": "76ca2003a443a4ec9f2a0b8c0be3cb4f5b7523162c81ea08de3537ca47c95c58",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/dfm_continuum_l4_mutations.json",
+            "sha256": "24d85df7f377afe9b6bbde4abda061e2cc23af6fe7674683133eb3fe1bb4b042",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/campaign_dfm-continuum-interface_review_validation.json",
+            "sha256": "3647682406c23651dd777455615de8146da2431c83b8d6a0da501e98d6de5855",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/evidence/stages/DRESSING_FIELD.md",
+            "sha256": "83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/derivations/24_dressing_field/tfq_0401_dfm_continuum_interface.md",
+            "sha256": "94dd72fda235d1886d4f57ef6ab30af4a5f042721b759cdbc495b05b7e481f69",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/evidence/nodes/DFM-CONTINUUM-INTERFACE.md",
+            "sha256": "852b3ba0ac6cd036a3e95caf778c7cb21b5eee1f3a2421d70f3a1a3fb0d333a9",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "checks/tests/test_continuum_interface.py",
+            "sha256": "d9e527056824b2ea05c74c32a63675cbd0e14f9a5baf4df28f648d30744d4a28",
+            "state": "current local consumer"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+            "state": "current local consumer"
+          },
+          {
+            "path": ".github/workflows/reviewed-checkers.yml",
+            "sha256": "b669acf8e89215701a4b09f5bba5a48daf55e481960b8aeb890d384a33b53281",
+            "state": "current local consumer"
+          }
+        ],
+        "boundaries": [
+          "Signed words here represent loops on a one-vertex graph; the separate forward-walk API uses the declared four-edge graph.",
+          "Rooted paths are supplied, not inferred from a spanning-tree theorem. No topology, smooth field, refinement limit or continuum dynamics is constructed.",
+          "Shared rational arithmetic is a dependency; a separate symbolic reversed right-fold/inverse oracle and shear labels support verification.",
+          "No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection."
+        ],
+        "bounded_context": "Bounded exact SL2 connection transport and supplied rooted-graph dressing; no continuum construction.",
+        "consumer_boundary": "Executable path and all original callable names remain; require is composed from the shared strict-bool boundary. Matrix helpers still return immutable SymPy matrices. Internal arithmetic now has explicit4096-bit conservative bounds; labels and both graph maps are owned/immutable. Footprint now admits full signed-word syntax and additive labels exclude bool/float. New aggregate methods return Outcome. check_path_laws explicitly declares its x/y/outside fixture scope and4095 prefix limit. CLI includes511 actual obligations. No historical scientific receipt or DAG status is promoted; this remains finite nonlocality of supplied rooted paths.",
+        "contract_urn": "urn:tfqm:checker-review:2026-11-03:dfm-continuum-interface",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-checker.md",
+            "sha256": "2e1aced54d94bab0a4d122dba0227df9dfc16e409331a63218e02511fa0b712b"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-initial-tests.py.txt",
+            "sha256": "d3ce3dfe896a3f9b3b3520adbc5809373f888257c649e8bd845a6ab433c83df9"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-mutations-closure.json",
+            "sha256": "9e61576c196fee919b295b748047c03ac0b59ea39d32552217948b1cd4e1751e"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-mutations.json",
+            "sha256": "16a493d71eecb55b5ce3546e86f21e77107a346a83c5c682784d18c8500bda9e"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-quality-initial.json",
+            "sha256": "bf89e443351471feff09db51e303ea7ddbefeb24550a4b83b928afe54152352c"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-quality.json",
+            "sha256": "15a563f380f685301197c854122768667c630064aa08a4f62100be15512a6c89"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-requirements.json",
+            "sha256": "fecfb57695bdfe544b0ded5eb9b053af2763b860b2ad339adf5dcea26d3d6df4"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-quality.json",
+            "sha256": "f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json",
+            "sha256": "0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/continuum_interface_mutations.json",
+            "sha256": "266c3120e8a339c3e6eaf27048a42758713cd64cb01bcd8ab0731ed10ca0ab64"
+          }
+        ],
+        "failure_policy": "Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.",
+        "nested_declaration_ownership": {},
+        "operational_cost": "Connection<=4096 named labels, each1..64 characters and exact integer2x2 determinant-one matrix. Signed/fixed-graph paths<=4096 steps. Admission and transport are O(labels+steps) fixed2x2 operations with4096-bit stored entries and product/dot/determinant budgets. Conservative intermediate refusal may reject a mathematically valid large SL2 matrix or product. Fixed-graph dressing uses the supplied paths of length<=2. Additive inputs/outputs<=4096 bits. Default511 executed obligations,85 loop words and255 append cases. Path-law fixture prefixes<=4095 to reserve one suffix step.",
+        "origin": {
+          "path": "lean4/DressingFieldContinuumInterface.lean",
+          "sha256": "3f1ecf2586d69c69db693eba7867a68daafea77f6834dfb26b6369f9125d3f9b"
+        },
+        "owned_invariants": [
+          "Connection owns<=4096 labels with bounded nonempty names and immutable integer2x2 determinant-one matrices.",
+          "Stored entries and matrix products/dot/determinant intermediates have4096-bit budgets; conservative refusal precedes possible cancellation.",
+          "Signed words<=4096 steps admit every orientation and label before multiplication; later factors stand on the left.",
+          "Fixed-graph walks must compose; dressing uses inverse target transport, edge and source transport in that order.",
+          "Graph maps are immutable supplied data. Footprints validate complete signed syntax; additive values exclude bool/float.",
+          "Fixture prefixes<=4095 reserve one suffix step; default511 obligations cover85 loop words and255 append cases."
+        ],
+        "requirements": [
+          {
+            "requirement": "Validate nonempty bounded edge names, fixed-graph membership and exact integer2x2 determinant-one matrices before algebra. Reject bool/float/symbolic/fractional entries, oversized arithmetic and determinant-1 matrices. Export detached immutable SymPy matrices while using the reviewed rational matrix value internally.",
+            "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-1",
+            "symbols": [
+              "_name",
+              "_graph_edge",
+              "_det_one",
+              "_export",
+              "mat",
+              "_sl2",
+              "eye"
+            ],
+            "tests": [
+              "ContinuumInterfaceTests.test_matrix_and_scalar_domains",
+              "ContinuumInterfaceTests.test_label_admission_and_unused_matrices",
+              "ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership",
+              "ContinuumInterfaceTests.test_resource_boundaries_and_conservative_arithmetic"
+            ]
+          },
+          {
+            "requirement": "Own the complete bounded label dict, including unused entries, as a frozen aggregate over a read-only mapping of immutable rational matrices. Legacy validated_labels returns a new dict of immutable exported values.",
+            "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-2",
+            "symbols": [
+              "SL2Connection",
+              "SL2Connection.__init__",
+              "validated_labels"
+            ],
+            "tests": [
+              "ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership",
+              "ContinuumInterfaceTests.test_label_admission_and_unused_matrices",
+              "ContinuumInterfaceTests.test_resource_boundaries_and_conservative_arithmetic"
+            ]
+          },
+          {
+            "requirement": "Snapshot each signed word, require exact integer orientation+1/-1, validate names/step shape/budget and reject any unlabelled step before multiplication. Later factors stand on the left; negative orientation inverts the factor. Footprint is the set of validated names and needs no connection. Public aggregate path returns Outcome; legacy path_transport exports exact matrices.",
+            "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-3",
+            "symbols": [
+              "_signed_path",
+              "footprint",
+              "SL2Connection._path",
+              "SL2Connection.path",
+              "path_transport"
+            ],
+            "tests": [
+              "ContinuumInterfaceTests.test_signed_transport_group_and_footprint_oracle",
+              "ContinuumInterfaceTests.test_signed_path_and_footprint_refusals",
+              "ContinuumInterfaceTests.test_fixed_graph_admission_and_whole_word_preflight",
+              "ContinuumInterfaceTests.test_recorders_railway_and_cancellation"
+            ]
+          },
+          {
+            "requirement": "Admit only composable forward walks on the fixed four-edge graph, allowing any valid start vertex and the empty walk. Require all four labels for dressing. Use inverse target transport times edge label times source transport; keep a separate explicit chord formula. Fixed graph and root paths are immutable supplied data, not a spanning-tree proof.",
+            "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-4",
+            "symbols": [
+              "SL2Connection._tree",
+              "SL2Connection.tree",
+              "SL2Connection._complete_graph",
+              "SL2Connection._dress",
+              "SL2Connection.dress",
+              "transport",
+              "dress",
+              "formula",
+              "incident"
+            ],
+            "tests": [
+              "ContinuumInterfaceTests.test_fixed_graph_dressing_and_tree_walk_oracle",
+              "ContinuumInterfaceTests.test_fixed_graph_admission_and_whole_word_preflight",
+              "ContinuumInterfaceTests.test_connection_and_export_snapshot_ownership",
+              "ContinuumInterfaceTests.test_recorders_railway_and_cancellation"
+            ]
+          },
+          {
+            "requirement": "Admit exact signed integer additive labels and bounded output, preserving the target minus sign and source/edge contributions. This is the abelian specialization only.",
+            "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-5",
+            "symbols": [
+              "_bounded_integer",
+              "additive_dress"
+            ],
+            "tests": [
+              "ContinuumInterfaceTests.test_additive_specialization",
+              "ContinuumInterfaceTests.test_matrix_and_scalar_domains"
+            ]
+          },
+          {
+            "requirement": "Use exact Cases recorders and execute the retained fixed nonlocality witnesses. Path-law fixture helper explicitly admits x/y words with x/y/outside labels and reserves the suffix budget. Verify reverse, outside stability, changed-label certificate and append order on85 words; reject invalid paths. Main reports511 executed obligations and typed nonzero CLI failures; cancellation propagates.",
+            "requirement_id": "TFQM-CONTINUUM-REVIEW-DFM-CONTINUUM-INTERFACE-6",
+            "symbols": [
+              "_cases",
+              "check_additive",
+              "check_identity_matrices",
+              "check_noncommutative_order",
+              "check_star_enumeration",
+              "check_path_laws",
+              "check_general_dependencies",
+              "main"
+            ],
+            "tests": [
+              "ContinuumInterfaceTests.test_fixture_scope_and_guard_types",
+              "ContinuumInterfaceTests.test_default_counts_and_fixed_fault_detection",
+              "ContinuumInterfaceTests.test_recorders_railway_and_cancellation"
+            ]
+          }
+        ],
+        "role": "Bounded finite SL2 connection verification application with owned immutable labels, typed signed/fixed-graph transport, rooted dressing and dependency controls",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SL2Connection",
+          "SL2Connection.__init__",
+          "SL2Connection._complete_graph",
+          "SL2Connection._dress",
+          "SL2Connection._path",
+          "SL2Connection._tree",
+          "SL2Connection.dress",
+          "SL2Connection.path",
+          "SL2Connection.tree",
+          "_bounded_integer",
+          "_cases",
+          "_det_one",
+          "_export",
+          "_graph_edge",
+          "_name",
+          "_signed_path",
+          "_sl2",
+          "additive_dress",
+          "check_additive",
+          "check_general_dependencies",
+          "check_identity_matrices",
+          "check_noncommutative_order",
+          "check_path_laws",
+          "check_star_enumeration",
+          "dress",
+          "eye",
+          "footprint",
+          "formula",
+          "incident",
+          "main",
+          "mat",
+          "path_transport",
+          "transport",
+          "validated_labels"
+        ]
+      },
+      "sha256": "6f76075f9a8677aff29209408c8b1a363d497f07cdd21d8a206da5253d5bffbf"
+    }
+  ],
+  "current_contract": "6f76075f9a8677aff29209408c8b1a363d497f07cdd21d8a206da5253d5bffbf",
+  "current_scoring": "e35e68124fccdd6ac902e187ad6b4f30f33f36f195afe7fea0b1355748d87b75",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2284,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#independent-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"f591792eff405536d567cb4b54ada0dd2f45c182d4a60a82137fc608b9df95b9\"\n  },\n  \"assessment_id\": \"pr223-independent-review\",\n  \"assessment_status\": \"complete_scoped_independent_review\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T08:07:45.784713+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-interface_review_validation.json\",\n      \"sha256\": \"04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md\",\n      \"sha256\": \"ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"gate_evidence\": {\n    \"G1\": \"Exact fixed-graph claim map and source reviewed; no status promotion.\",\n    \"G2\": \"Group formula and exact matrix/additive outputs independently verified.\",\n    \"G3\": \"Permitted proof axioms, optimization-safe guards and malformed matrix refusals checked.\",\n    \"G4\": \"Fresh Lean build/audit, strict typing, normal/optimized replay and before/after false-equality mutation.\",\n    \"G5\": \"Fixed-graph bounded construction; checker CCN 8 and cognitive 4; no general performance claim.\"\n  },\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_assessment\": \"Standard exact matrix and finite-path regression checks; approved support-file exception.\",\n  \"limiting_reason\": \"Substantive proof is L3 and therefore below the user acceptance minimum.; No generic graph-locality interface, continuum field, refinement map or convergence theorem.; Targeted checks only; whole integrated campaign pipeline was not certified.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"Reviewed declared profile\",\n  \"required_for_completion\": [],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "f591792eff405536d567cb4b54ada0dd2f45c182d4a60a82137fc608b9df95b9"
+        },
+        "assessment_id": "pr223-independent-review",
+        "assessment_status": "complete_scoped_independent_review",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T08:07:45.784713+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-continuum-interface_review_validation.json",
+            "sha256": "04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md",
+            "sha256": "ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "gate_evidence": {
+          "G1": "Exact fixed-graph claim map and source reviewed; no status promotion.",
+          "G2": "Group formula and exact matrix/additive outputs independently verified.",
+          "G3": "Permitted proof axioms, optimization-safe guards and malformed matrix refusals checked.",
+          "G4": "Fresh Lean build/audit, strict typing, normal/optimized replay and before/after false-equality mutation.",
+          "G5": "Fixed-graph bounded construction; checker CCN 8 and cognitive 4; no general performance claim."
+        },
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_assessment": "Standard exact matrix and finite-path regression checks; approved support-file exception.",
+        "limiting_reason": "Substantive proof is L3 and therefore below the user acceptance minimum.; No generic graph-locality interface, continuum field, refinement map or convergence theorem.; Targeted checks only; whole integrated campaign pipeline was not certified.",
+        "profile": "Exact",
+        "profile_status": "Reviewed declared profile",
+        "required_for_completion": [],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D",
+        "support_exception": true
+      },
+      "sha256": "3c24da17605b20687a05ac75e6dc37b828e8161a791298875bb85128054c5c8c"
+    },
+    {
+      "bytes": 2284,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#rebind-merge-pr223"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"478e92d04862f6afc6ce2b9783f3b46688f6fce66e0c8a4da93a5b39eb5041b2\"\n  },\n  \"assessment_id\": \"pr223-independent-review\",\n  \"assessment_status\": \"complete_scoped_independent_review\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T08:07:45.784713+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-interface_review_validation.json\",\n      \"sha256\": \"04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md\",\n      \"sha256\": \"ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"gate_evidence\": {\n    \"G1\": \"Exact fixed-graph claim map and source reviewed; no status promotion.\",\n    \"G2\": \"Group formula and exact matrix/additive outputs independently verified.\",\n    \"G3\": \"Permitted proof axioms, optimization-safe guards and malformed matrix refusals checked.\",\n    \"G4\": \"Fresh Lean build/audit, strict typing, normal/optimized replay and before/after false-equality mutation.\",\n    \"G5\": \"Fixed-graph bounded construction; checker CCN 8 and cognitive 4; no general performance claim.\"\n  },\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_assessment\": \"Standard exact matrix and finite-path regression checks; approved support-file exception.\",\n  \"limiting_reason\": \"Substantive proof is L3 and therefore below the user acceptance minimum.; No generic graph-locality interface, continuum field, refinement map or convergence theorem.; Targeted checks only; whole integrated campaign pipeline was not certified.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"Reviewed declared profile\",\n  \"required_for_completion\": [],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "478e92d04862f6afc6ce2b9783f3b46688f6fce66e0c8a4da93a5b39eb5041b2"
+        },
+        "assessment_id": "pr223-independent-review",
+        "assessment_status": "complete_scoped_independent_review",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T08:07:45.784713+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-continuum-interface_review_validation.json",
+            "sha256": "04bfed350f7f626db83ba6f56ecf84d71277eaa7b481956ee75346df16fb5d77"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-223-batch-review.md",
+            "sha256": "ca29e2597f00e9cfaf9c95f6a05c89c0f6890591ddb33ca02bfb4b7618b13538"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "gate_evidence": {
+          "G1": "Exact fixed-graph claim map and source reviewed; no status promotion.",
+          "G2": "Group formula and exact matrix/additive outputs independently verified.",
+          "G3": "Permitted proof axioms, optimization-safe guards and malformed matrix refusals checked.",
+          "G4": "Fresh Lean build/audit, strict typing, normal/optimized replay and before/after false-equality mutation.",
+          "G5": "Fixed-graph bounded construction; checker CCN 8 and cognitive 4; no general performance claim."
+        },
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_assessment": "Standard exact matrix and finite-path regression checks; approved support-file exception.",
+        "limiting_reason": "Substantive proof is L3 and therefore below the user acceptance minimum.; No generic graph-locality interface, continuum field, refinement map or convergence theorem.; Targeted checks only; whole integrated campaign pipeline was not certified.",
+        "profile": "Exact",
+        "profile_status": "Reviewed declared profile",
+        "required_for_completion": [],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D",
+        "support_exception": true
+      },
+      "sha256": "0352787fd323391de77e81b1631955444bd681d7aae0d56758a51edf1a6c36fc"
+    },
+    {
+      "bytes": 2329,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de\"\n  },\n  \"assessment_id\": \"pr223-l4-repair\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Independent finite exact regression over noncommuting matrices; user-approved support exception.\",\n    \"G2\": \"General induction and compositional footprint proofs compile; noncommuting exact matrix replay agrees.\",\n    \"G3\": \"Empty/reversed/concatenated walks covered by induction; endpoint indices exclude malformed composition. Fourteen allowed axiom audits; three malformed signed paths rejected.\",\n    \"G4\": \"85 finite paths, 255 append cases, normal/optimized checks, strict typing; three selected faults killed.\",\n    \"G5\": \"Small separated definitions and structural proofs; independent checker max CCN8 and cognitive8.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T17:17:07.080378+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/dfm_continuum_l4_replay.json\",\n      \"sha256\": \"ca208fc27b1258ceba289c1fda80fa53de394f196c35caf478d88ad744067b9b\"\n    },\n    {\n      \"path\": \"dag/research/dfm_continuum_l4_mutations.json\",\n      \"sha256\": \"24d85df7f377afe9b6bbde4abda061e2cc23af6fe7674683133eb3fe1bb4b042\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-interface_lean_replay.json\",\n      \"sha256\": \"8c7db6a4fdfbcdd1f2a494e2cd37e5c7f8bb401c9b30c7161752224f1866b56c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Independent finite exact regression over noncommuting matrices; user-approved support exception.\",\n  \"open_higher_grade_findings\": [\n    \"Supplied roots and paths, no spanning-tree existence or minimal-support result.\",\n    \"No smooth field, topology, refinement, continuum patching or dynamics.\",\n    \"Regression is finite; general proof depends only on allowed axioms.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de"
+        },
+        "assessment_id": "pr223-l4-repair",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Independent finite exact regression over noncommuting matrices; user-approved support exception.",
+          "G2": "General induction and compositional footprint proofs compile; noncommuting exact matrix replay agrees.",
+          "G3": "Empty/reversed/concatenated walks covered by induction; endpoint indices exclude malformed composition. Fourteen allowed axiom audits; three malformed signed paths rejected.",
+          "G4": "85 finite paths, 255 append cases, normal/optimized checks, strict typing; three selected faults killed.",
+          "G5": "Small separated definitions and structural proofs; independent checker max CCN8 and cognitive8."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T17:17:07.080378+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/dfm_continuum_l4_replay.json",
+            "sha256": "ca208fc27b1258ceba289c1fda80fa53de394f196c35caf478d88ad744067b9b"
+          },
+          {
+            "path": "dag/research/dfm_continuum_l4_mutations.json",
+            "sha256": "24d85df7f377afe9b6bbde4abda061e2cc23af6fe7674683133eb3fe1bb4b042"
+          },
+          {
+            "path": "dag/research/campaign_dfm-continuum-interface_lean_replay.json",
+            "sha256": "8c7db6a4fdfbcdd1f2a494e2cd37e5c7f8bb401c9b30c7161752224f1866b56c"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Independent finite exact regression over noncommuting matrices; user-approved support exception.",
+        "open_higher_grade_findings": [
+          "Supplied roots and paths, no spanning-tree existence or minimal-support result.",
+          "No smooth field, topology, refinement, continuum patching or dynamics.",
+          "Regression is finite; general proof depends only on allowed axioms."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D",
+        "support_exception": true
+      },
+      "sha256": "99852465db28c5ac4430ad1ffa25ac77e4cd3c1decec837c1d6a1f27de3d446b"
+    },
+    {
+      "bytes": 1855,
+      "original_paths": [
+        "checks/independent/dfm-continuum-interface.contract.score.yaml#systematic-file-review-dfm-continuum-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de\"\n  },\n  \"assessment_id\": \"systematic-file-review-dfm-continuum-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Prior contract conflates formal typed endpoints with a one-vertex Python loop fixture; two historical replay pins are stale.\",\n    \"G2\": \"Direct transport accepts float-valued, non-unit determinant and singular matrices despite the exact SL(2,Z) constructor.\",\n    \"G3\": \"A singular reverse edge raises a raw SymPy exception and missing labels can raise raw KeyError.\",\n    \"G4\": \"Normal/optimized finite runs and selected invalid-label probes were observed; complete verification and mutation accounting remain unassessed.\",\n    \"G5\": \"Radon maximum CCN 8 was measured; full structural and resource assessment remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T04:00:22.656275+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-dfm-continuum.md\",\n      \"sha256\": \"c52cb94624cf28ecca4bc8b39dac2f26db4a259285e4f2dd896ba3c60466eda8\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded noncommuting finite graph and matrix examples; production-level validation and comprehensive verification are not established.\",\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"At least one gate is unassessed. The requested L4B floor is not established; no completed token is asserted.\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de"
+        },
+        "assessment_id": "systematic-file-review-dfm-continuum-2026-11-02",
+        "basis": {
+          "G1": "Prior contract conflates formal typed endpoints with a one-vertex Python loop fixture; two historical replay pins are stale.",
+          "G2": "Direct transport accepts float-valued, non-unit determinant and singular matrices despite the exact SL(2,Z) constructor.",
+          "G3": "A singular reverse edge raises a raw SymPy exception and missing labels can raise raw KeyError.",
+          "G4": "Normal/optimized finite runs and selected invalid-label probes were observed; complete verification and mutation accounting remain unassessed.",
+          "G5": "Radon maximum CCN 8 was measured; full structural and resource assessment remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T04:00:22.656275+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-dfm-continuum.md",
+            "sha256": "c52cb94624cf28ecca4bc8b39dac2f26db4a259285e4f2dd896ba3c60466eda8"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Bounded noncommuting finite graph and matrix examples; production-level validation and comprehensive verification are not established.",
+        "profile": "Exact",
+        "refusal_reason": "At least one gate is unassessed. The requested L4B floor is not established; no completed token is asserted.",
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "901708a08994b9c83d1c1f322640c55c323d10d3c7a110cda1d7e8f8a169add4"
+    },
+    {
+      "bytes": 2977,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"2a4290c0bc38694bb2394a7a5dfbb49dc52468171f50aa37ba6ea6e2c0887977\"\n  },\n  \"assessment_id\": \"review-repair-retest-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.\",\n    \"G2\": \"Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.\",\n    \"G3\": \"Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.\",\n    \"G4\": \"24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.\",\n    \"G5\": \"Maximum Radon cyclomatic complexity 10; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T04:29:31.879950+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.\",\n  \"open_findings\": [\n    \"Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted.\"\n  ],\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.\",\n  \"resolved_findings\": [\n    \"Every transport validates and freezes all SL(2,Z) labels. Unknown edges, invalid signs, noncomposable tree paths, singular, float and determinant-2 matrices are refused. One-vertex loop words remain distinct from general typed Lean walks.\"\n  ],\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "2a4290c0bc38694bb2394a7a5dfbb49dc52468171f50aa37ba6ea6e2c0887977"
+        },
+        "assessment_id": "review-repair-retest-2026-11-02",
+        "basis": {
+          "G1": "Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.",
+          "G2": "Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.",
+          "G3": "Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.",
+          "G4": "24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.",
+          "G5": "Maximum Radon cyclomatic complexity 10; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T04:29:31.879950+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.",
+        "open_findings": [
+          "Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted."
+        ],
+        "profile": "Exact",
+        "refusal_reason": "The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.",
+        "resolved_findings": [
+          "Every transport validates and freezes all SL(2,Z) labels. Unknown edges, invalid signs, noncomposable tree paths, singular, float and determinant-2 matrices are refused. One-vertex loop words remain distinct from general typed Lean walks."
+        ],
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "1dccb8732f05e340fb715e0e37e03db484ea714ddc2ff3ca9f6c50319fe36b3c"
+    },
+    {
+      "bytes": 4735,
+      "original_paths": [
+        "continuum-interface-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-interface.py\",\n    \"sha256\": \"781befaf52b5624891b537efd5d983e14c1ca15942fa74080d19251c984198af\"\n  },\n  \"assessment_id\": \"continuum-interface-production-review-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Full Lean origin and current consumers audited; every declaration and nested ownership maps bidirectionally to tested requirements, with finite claim ceiling.\",\n    \"G2\": \"Exact admitted integer SL2 labels, orientation and path domains; conservative bounded matrix arithmetic, separate symbolic right-fold/inverse oracle, fixed-graph formula and additive specialization.\",\n    \"G3\": \"Detached immutable connection/graph maps, validated complete words before arithmetic, determinant/orientation/endpoint gates, bounded counts and products, typed domain/resource/check failures and cancellation-safe scoped tests.\",\n    \"G4\": \"Strict pinned typing;13 continuum-interface and24 integration groups pass normal/optimized runs;80 deterministic examples per property. All39 mutation candidates retained:38 detected and1 equivalent within the typed boundary. The original37 detections and two survivors remain; an added preflight challenge detects delayed oversized-prefix refusal. Exact additive-test custody and equivalence with diagnostic-text distinction are recorded.\",\n    \"G5\": \"CCN 8, cognitive 6, nesting 2; at most one class. Connection<=4096 named labels, each1..64 characters and exact integer2x2 determinant-one matrix. Signed/fixed-graph paths<=4096 steps. Admission and transport are O(labels+steps) fixed2x2 operations with4096-bit stored entries and product/dot/determinant budgets. Conservative intermediate refusal may reject a mathematically valid large SL2 matrix or product. Fixed-graph dressing uses the supplied paths of length<=2. Additive inputs/outputs<=4096 bits. Default511 executed obligations,85 loop words and255 append cases. Path-law fixture prefixes<=4095 to reserve one suffix step.\"\n  },\n  \"composite_grade\": \"B\",\n  \"evaluation_timestamp\": \"2026-11-03T09:29:49.795235+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-checker.md\",\n      \"sha256\": \"2e1aced54d94bab0a4d122dba0227df9dfc16e409331a63218e02511fa0b712b\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-initial-tests.py.txt\",\n      \"sha256\": \"d3ce3dfe896a3f9b3b3520adbc5809373f888257c649e8bd845a6ab433c83df9\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-mutations-closure.json\",\n      \"sha256\": \"9e61576c196fee919b295b748047c03ac0b59ea39d32552217948b1cd4e1751e\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-mutations.json\",\n      \"sha256\": \"16a493d71eecb55b5ce3546e86f21e77107a346a83c5c682784d18c8500bda9e\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-quality-initial.json\",\n      \"sha256\": \"bf89e443351471feff09db51e303ea7ddbefeb24550a4b83b928afe54152352c\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-quality.json\",\n      \"sha256\": \"15a563f380f685301197c854122768667c630064aa08a4f62100be15512a6c89\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-continuum-interface-requirements.json\",\n      \"sha256\": \"fecfb57695bdfe544b0ded5eb9b053af2763b860b2ad339adf5dcea26d3d6df4\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-quality.json\",\n      \"sha256\": \"f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json\",\n      \"sha256\": \"0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/continuum_interface_mutations.json\",\n      \"sha256\": \"266c3120e8a339c3e6eaf27048a42758713cd64cb01bcd8ab0731ed10ca0ab64\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"B\",\n    \"G2\": \"B\",\n    \"G3\": \"B\",\n    \"G4\": \"B\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"B\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Bounded finite SL2 connection verification application with owned immutable labels, typed signed/fixed-graph transport, rooted dressing and dependency controls. Explicit bounded API grain, invariant ownership, typed failure paths and independently tested composition supply production craft beyond fixed literal demonstrations.\",\n  \"open_findings\": [],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4B\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-interface.py",
+          "sha256": "781befaf52b5624891b537efd5d983e14c1ca15942fa74080d19251c984198af"
+        },
+        "assessment_id": "continuum-interface-production-review-2026-11-03",
+        "basis": {
+          "G1": "Full Lean origin and current consumers audited; every declaration and nested ownership maps bidirectionally to tested requirements, with finite claim ceiling.",
+          "G2": "Exact admitted integer SL2 labels, orientation and path domains; conservative bounded matrix arithmetic, separate symbolic right-fold/inverse oracle, fixed-graph formula and additive specialization.",
+          "G3": "Detached immutable connection/graph maps, validated complete words before arithmetic, determinant/orientation/endpoint gates, bounded counts and products, typed domain/resource/check failures and cancellation-safe scoped tests.",
+          "G4": "Strict pinned typing;13 continuum-interface and24 integration groups pass normal/optimized runs;80 deterministic examples per property. All39 mutation candidates retained:38 detected and1 equivalent within the typed boundary. The original37 detections and two survivors remain; an added preflight challenge detects delayed oversized-prefix refusal. Exact additive-test custody and equivalence with diagnostic-text distinction are recorded.",
+          "G5": "CCN 8, cognitive 6, nesting 2; at most one class. Connection<=4096 named labels, each1..64 characters and exact integer2x2 determinant-one matrix. Signed/fixed-graph paths<=4096 steps. Admission and transport are O(labels+steps) fixed2x2 operations with4096-bit stored entries and product/dot/determinant budgets. Conservative intermediate refusal may reject a mathematically valid large SL2 matrix or product. Fixed-graph dressing uses the supplied paths of length<=2. Additive inputs/outputs<=4096 bits. Default511 executed obligations,85 loop words and255 append cases. Path-law fixture prefixes<=4095 to reserve one suffix step."
+        },
+        "composite_grade": "B",
+        "evaluation_timestamp": "2026-11-03T09:29:49.795235+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-checker.md",
+            "sha256": "2e1aced54d94bab0a4d122dba0227df9dfc16e409331a63218e02511fa0b712b"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-initial-tests.py.txt",
+            "sha256": "d3ce3dfe896a3f9b3b3520adbc5809373f888257c649e8bd845a6ab433c83df9"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-mutations-closure.json",
+            "sha256": "9e61576c196fee919b295b748047c03ac0b59ea39d32552217948b1cd4e1751e"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-mutations.json",
+            "sha256": "16a493d71eecb55b5ce3546e86f21e77107a346a83c5c682784d18c8500bda9e"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-quality-initial.json",
+            "sha256": "bf89e443351471feff09db51e303ea7ddbefeb24550a4b83b928afe54152352c"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-quality.json",
+            "sha256": "15a563f380f685301197c854122768667c630064aa08a4f62100be15512a6c89"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-continuum-interface-requirements.json",
+            "sha256": "fecfb57695bdfe544b0ded5eb9b053af2763b860b2ad339adf5dcea26d3d6df4"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-quality.json",
+            "sha256": "f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json",
+            "sha256": "0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/continuum_interface_mutations.json",
+            "sha256": "266c3120e8a339c3e6eaf27048a42758713cd64cb01bcd8ab0731ed10ca0ab64"
+          }
+        ],
+        "gates": {
+          "G1": "B",
+          "G2": "B",
+          "G3": "B",
+          "G4": "B",
+          "G5": "B"
+        },
+        "grade_ceiling": "B",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Bounded finite SL2 connection verification application with owned immutable labels, typed signed/fixed-graph transport, rooted dressing and dependency controls. Explicit bounded API grain, invariant ownership, typed failure paths and independently tested composition supply production craft beyond fixed literal demonstrations.",
+        "open_findings": [],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L4B"
+      },
+      "sha256": "e35e68124fccdd6ac902e187ad6b4f30f33f36f195afe7fea0b1355748d87b75"
+    }
+  ]
+}

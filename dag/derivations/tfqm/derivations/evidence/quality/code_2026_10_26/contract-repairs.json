@@ -1,0 +1,989 @@
+[
+  {
+    "path": "code/python/src/qm/auth_incompleteness/__init__.py",
+    "source_sha256": "7c820158131b79d4b8d9808ac09c93972319fdf62bf64863598042233d646e63",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/auth_incompleteness/carrier_candidates.py",
+    "source_sha256": "353a2b52526861d5861dde36fe9fb6cae27ae0a3772ad38c9df1b251e5a347fe",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/auth_incompleteness/finite_models.py",
+    "source_sha256": "ff6008a75c55f6fa8b55fb5889835109ea58f61355d9b09702e701cdf92ced97",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/auth_incompleteness/replay_packet.py",
+    "source_sha256": "3d2bb1abdeeff00a6c3c7c5deb7e26f4fcacf8a7594916273587c759fcbb3196",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/complex_selection.py",
+    "source_sha256": "347139943a66887660528a588212460706f6db1470f1f49754cbd0e121ccc72e",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/finite_wigner.py",
+    "source_sha256": "93980b0be6837e8978c89fb1db675d3ee495889687815b8d32d29b93c475b331",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/genesis_tm.py",
+    "source_sha256": "121faeefcc3cc65024c1b305989ed3bf5bd224a2af7e7217df7465ea4a5c64d5",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/operational_filters.py",
+    "source_sha256": "9d101c43930f8ab7ea06b09e0ff6a239b716daf33a87fbbb9713488ef54f2d1d",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/operational_independence.py",
+    "source_sha256": "ddde5188a0e460a91b3efe2a95faa97f92fa958ff00c795f88325e7fdf35fe1f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/operational_tomography.py",
+    "source_sha256": "cec563b50132fe2fdfb519269e512a43ee8f38592e310cb3847cbcf392a9c970",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_admission_floor.py",
+    "source_sha256": "896ef21c3a93ebafa79bd7d361079b17e138ca8b1d8285cfedcee626ffd761bc",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_chain_retraction.py",
+    "source_sha256": "e5870a39dde11afd45fb1b9b2b66884415b77617451ac28bd39b798caf6aa7d5",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_collapse_barrier.py",
+    "source_sha256": "7c6abdde110c1cb42c4da8a439655debcae712b10b7b4f7df39443df4f79168b",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_demand_accounting.py",
+    "source_sha256": "8a600a516f55ecbefa0a489daf52dde212af37f6f3edaebc3b943e0a4397db4c",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_free_monoid_noniso.py",
+    "source_sha256": "754c99609eb71b8055fc0224a1440ffd3205404ae47102d1197c66bbd58b0af2",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_history_report.py",
+    "source_sha256": "fbd991e85f881680c6ab599b490aba803b67adb17a65eff39ff2761e9fc27cbd",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_inert_diamond.py",
+    "source_sha256": "515b902783257aad7b3c5f0bdafdf59bcec478e09e29b2981f42006dd8482dbd",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_obligation_monoid.py",
+    "source_sha256": "6fcbe58f117f0d8216653ac2ee9f4ad269152f151493cf82ed238be5ac9e55d0",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_old_image_injective.py",
+    "source_sha256": "25f289ee973012ddb154ce0bc6bf1b26c2c753fc5e9f7174e8f1f7d0ee5f76fe",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_phase_blind_fiber.py",
+    "source_sha256": "59884f2e2c14c2e35ecec3ebeed1e951756d3f4729f0160bdce82b55d4e837f3",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_pregen_constructive.py",
+    "source_sha256": "25eb8c683f31533a48e577fb54b9b537bb46e3a5bbe3f0710b3ab8691901ad0e",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_primdiff_axioms.py",
+    "source_sha256": "f3d2f3efe47c1ebe19f8f9d17cb70a909bd6103bf53ea48e9d08ce980dfa99ab",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_realification_j.py",
+    "source_sha256": "6a73d40a44a573fe99a85aa9fef7cc8e5389c7206e2f147189ec4237f1eb2642",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_refine_separates.py",
+    "source_sha256": "b5bb3788d07e98316e7c78ad273e81b79a94c2b5f76cd31abc70061b0b25f26d",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_residual_sector_weights.py",
+    "source_sha256": "32bdd10ff364a2f5dee84a34c9ef30fcdb1bde8a22aaf768afa4be9f3c9d983f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_root_diff_structure.py",
+    "source_sha256": "59138268f467cedcf2561e0b48b6c1a1a44f94e03bb5421da4bec56417608283",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_six_operations.py",
+    "source_sha256": "d0a70c13fd05cb7e7ebcf6426b3e5834b9b7a0b7c0f91860d0df4e5929c95c32",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_sn_carrier.py",
+    "source_sha256": "e4d6e05d29dac5a79c4a9bcd3711d4e83ca715d47ad2b6e7f3eb6f9969e49ea9",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_sn_off_image.py",
+    "source_sha256": "2f1c8faa9dde3a0e1995571dbcbf7595da6cfa4dc3f1f76f2db656378fc17a59",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_u1_selector_segment.py",
+    "source_sha256": "c1e17aa110f53c8dd272f18f1a5918e1161df9df524e342f58e331a1f021173f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_wdp_bridge_obligations.py",
+    "source_sha256": "24effd7e077d0e8b5057b8ac70778ac756e4924396e75c50b8cb171c4e25ddc6",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_wdp_degree1_window.py",
+    "source_sha256": "72886192c8f6af0631e89acc91a564ac47f617307e89516ca88632a3e74b9264",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_wdp_diagnostic_routing.py",
+    "source_sha256": "6e5a44c51e4625b8553a631235f1c5b996521713889c7f36d95835966a071e59",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_wdp_growth_no_repair.py",
+    "source_sha256": "21c39fa7901bab9506ef799f1129e468b14c7ae8745f73c4c5f008c6d8a63209",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_wdp_protected_questions.py",
+    "source_sha256": "7be0179a39b93be4a3f7ea54aefe4578d9c08594db245a6df7efcbef68810ce6",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/pfp_wdp_quotient_sequence.py",
+    "source_sha256": "3ef21071428016b83275b723999f4ec1fff4123d26e2511153e07fcc0dc9d678",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/src/qm/qc_self_obstruction.py",
+    "source_sha256": "bfc41c6def8f655c61bde3475189a299d276bae04e1f8c75f09f1d35a6d89d66",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_auth_incompleteness_candidates.py",
+    "source_sha256": "34d6ab470ae90bad38aedfbb15c9412128372f04fce22c4d75a3c2f3584b3062",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_auth_incompleteness_finite_models.py",
+    "source_sha256": "aaacae53160c7c35d0e874aa162ae7a7cca09a4925914df8dc21da3a2c22cc9a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_auth_incompleteness_replay_packet.py",
+    "source_sha256": "8d881e902654a1e0f9294c8f7df915f1591772f35827af2950f741c1f0330087",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_complex_selection.py",
+    "source_sha256": "44dfa09ab1ea2b5471b6d36667b994e0166e575e902eb122906915f63f44324a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_finite_wigner.py",
+    "source_sha256": "675e9fc4fe0199d03dc05956a5118bcbaa014258bc273ea3ed133ecb5c055f0b",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_genesis_tm.py",
+    "source_sha256": "6aefb990bc7d69e26cf22c1fe85301a5d07e73b85e2da39de613765242f30f60",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_operational_filters.py",
+    "source_sha256": "d0cf977bd4151bfe68130461b6dd47f18422eca41b421bc24567c51b07a7eecb",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_operational_independence.py",
+    "source_sha256": "78798950b0fbba58d34b21318c89ef4aedf7d6a647b42935625abe7b026a760e",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_operational_tomography.py",
+    "source_sha256": "578dd90f0ea41e5ed42be805d8e0566cf636f245f766a39f7df7a7ac0a8d4038",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_admission_floor.py",
+    "source_sha256": "6ce307996f1108f8d0c1fdabf472263ff8a293c9c88bdfe8a7f6874de0ad746d",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_chain_retraction.py",
+    "source_sha256": "c33834088e83b2cf1dc5f42dfcee3415ebe91b57579bd60138cf6f60e7f78e69",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_collapse_barrier.py",
+    "source_sha256": "b03c09bff9331edc73fc5dd10eaecd6235773ee134c6b8cda5136149f8c981e3",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_demand_accounting.py",
+    "source_sha256": "3dda3d4af8042ad7410f77c9f172392f8e3f09a5a3907a3b1f6b527584ac5b20",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_free_monoid_noniso.py",
+    "source_sha256": "ffdd3904203f6c08f4bc5747d6d85c9f728bcbb648aa3706a311cf760ae1ca82",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_history_report.py",
+    "source_sha256": "ec3fd10a78a18b4856de03b15bc991c13c3301cebf142280a32e05008741ad2a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_inert_diamond.py",
+    "source_sha256": "a60e307a53026fb9c8fedbd0bd945fcedf4f884aebf09ba1d21ec18d18f99746",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_obligation_monoid.py",
+    "source_sha256": "e93278b3c1da28edb5530f71e32c271a0341fed8770202b0331484e2c3eec4f5",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_old_image_injective.py",
+    "source_sha256": "87fe460b7466818a4a0205951857905ec5505f02f590f80246f678acdf83d96a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_phase_blind_fiber.py",
+    "source_sha256": "590cbefe5fc22b69598d2f6dc2e20591c1211e204767211a2e53cf14879e033b",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_pregen_constructive.py",
+    "source_sha256": "249495da51abfc526be8b958a729badee6bf59271e37942bfd8cef36d0a113e8",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_primdiff_axioms.py",
+    "source_sha256": "6e0f9e9fe322fdba277f70d9c4d5a8e7861345c2d81e65dcf4842a9dcc427db3",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_realification_j.py",
+    "source_sha256": "e056d57b39334edbddcad89a66b9be88ecc24cc8cf5fa91749a94cf05f1b406b",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_refine_separates.py",
+    "source_sha256": "b242d9226f9d8b8f5b23f9f8eef9b2aa8bf0e13fd4cc7f24c3fc8496be617c78",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_residual_sector_weights.py",
+    "source_sha256": "a187663ab521e16b2775aeca9007be173a559ddeda896bd6851350acd7e4dd40",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_root_diff_structure.py",
+    "source_sha256": "cc454b0f26f708abd9c1fa9be00c24877402af685abf88b3860b2d9d9839c3b0",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_six_operations.py",
+    "source_sha256": "d069418085a79e76a439fe6ce9b023b422fc70c7ce3a7168b7f19504e2776080",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_sn_carrier.py",
+    "source_sha256": "f593124a509e5aa05cb852861af0f946688b6471ef9b9da93f040f8fbb8dfdfc",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_sn_off_image.py",
+    "source_sha256": "034109aec86da6954e6d86813ed2acb95ad00789357a2bf65d687848c2fd0f1f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_u1_selector_segment.py",
+    "source_sha256": "a271cb8fcdbbdc31599625517cd2ba72e58bd5af52aa9b3a7ac0096ea3f85fde",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_wdp_bridge_obligations.py",
+    "source_sha256": "14d1590efa5114dd722fc0410887146a0028117499b6836b31ebc1fb5b268b6f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_wdp_degree1_window.py",
+    "source_sha256": "e5bb7a80495d9c322db9e90bc4e8f4034b29b793fbdbb7fe706d096ab5f4fb6b",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_wdp_diagnostic_routing.py",
+    "source_sha256": "eecbfeb5684bade5a1d641b99daa1b8f04eb0f6e40ad01e117b8daa5ed4de334",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_wdp_growth_no_repair.py",
+    "source_sha256": "eab49493b6947d3a4e24db4897d5d15689342544bfe220a967db8ce85c9a2459",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_wdp_protected_questions.py",
+    "source_sha256": "4edf752bb4708624dc6629e4fe9563b954f09916469b19da79e59fcf1d7be28a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_pfp_wdp_quotient_sequence.py",
+    "source_sha256": "df9e780f1bc350321d1bb204f40704649fba8800517d5c8f5521ae894c3dbf92",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/python/tests/test_qc_self_obstruction.py",
+    "source_sha256": "e8723cb5e542cc36b148a3b162e99cbaeb9779158956c4032aec7763045194b9",
+    "prior_error": "missing companion",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/complex_selection.rs",
+    "source_sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_admission_floor_replay.rs",
+    "source_sha256": "76d25019540dc5a3a4c729ea8b327179acb9c4cca267768fcd1bdcff91c81e31",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_chain_retraction_replay.rs",
+    "source_sha256": "f1e770cd71d7e72426223aff5417e926897224d6a6b57005231fa483389ffa2b",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_collapse_barrier_replay.rs",
+    "source_sha256": "615705a409208aae5085358528bd6ffa27d8cdb0c66753d4b6081b6d1ba03dad",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_demand_accounting_replay.rs",
+    "source_sha256": "73bde9579b7218f0330e8c5ad667115f16e4d73d8942c06dda20f3de9358cc4a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_free_monoid_noniso_replay.rs",
+    "source_sha256": "0b2e3540f96a33c2925c0b105fe2e6b8687971576020c7946c399b96080d381c",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_history_report_replay.rs",
+    "source_sha256": "3aba2ed569585a66f796b70732f3f4fd59899597383bbbb2141ad0839b842ef0",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_inert_diamond_replay.rs",
+    "source_sha256": "fee0c9ff65a1e24f50c065ff2a3fc060a61439d916d13f695c71b53dc4abbfde",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_obligation_monoid_replay.rs",
+    "source_sha256": "cf94ee3c07d95ae8f125264d7536757b4ff16d1858c42abfd9a662082ec38685",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_old_image_injective_replay.rs",
+    "source_sha256": "4cdedde1e5a95e091f3c09a8a7c69477d52e80aaaf326fcc88ad94f5fa3c6ea1",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_phase_blind_fiber_replay.rs",
+    "source_sha256": "f847db93fb894dc7f348ce7c9d7a1a3a30458c5c30a697fb6b4f01461b31294d",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_pregen_constructive_replay.rs",
+    "source_sha256": "17496fee7e6c31afa17590e66c4289fa7c54454124d8f0f489dfdcb2756a3818",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_primdiff_axioms_replay.rs",
+    "source_sha256": "9e86a6786bb557e951b4040a0faea0a7ba742a58226b72e339c91029a7bff346",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_realification_j_replay.rs",
+    "source_sha256": "9320e358b1e7f4cd8d536dae1a8b70ea83298b6b565db53d842bee53494ac75e",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_refine_separates_replay.rs",
+    "source_sha256": "2022cef9e145b0ef4ef26b4d3f97c2f0440508c8609ac392253b2fd5fb864964",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_residual_sector_weights_replay.rs",
+    "source_sha256": "acc5cfc53b9b68393ec18623810fd4a8aa19063b3267ef419e3808aa60f29b6e",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_root_diff_structure_replay.rs",
+    "source_sha256": "2feb4ae93e4ded55d7e0f7a397468ccd960024fd42e1cc825b2355fdcbd98e28",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_six_operations_replay.rs",
+    "source_sha256": "7ec93de573a018fe635e92ff488ebee753cb4553399147fe7abf1b45d232dbf6",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_sn_carrier_replay.rs",
+    "source_sha256": "830a0ee22cbd57fefbc90b5f4e2535604b37f8d45d01aa59ca4d33bbd892b8c9",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_sn_off_image_replay.rs",
+    "source_sha256": "5fead0387027d118d8d4c5ed90166f11d1c80ba52f1336358a67fa361972031d",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_u1_selector_segment_replay.rs",
+    "source_sha256": "12f40618df22cd2444afa09ee2ba1813e20f6f705d7da9520c9d62e23c586e72",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_wdp_bridge_obligations_replay.rs",
+    "source_sha256": "8842209d8965711072b8748fe311d5167b12686c00d76717ce7b73bfd53923f4",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_wdp_degree1_window_replay.rs",
+    "source_sha256": "997a4a0fc5925bf743ac012791b5e6c02f282dadcc3982c45f46595c01cb3fc7",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.rs",
+    "source_sha256": "06f3e4478cf912427085184c477ad6940fa640379eb570bfc2d9f0c678e45f91",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs",
+    "source_sha256": "b7117da7670e5e8c4d14b2e32a3440baa435358ea69df9200f747b61160f662f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_wdp_protected_questions_replay.rs",
+    "source_sha256": "b7ff5d77cd23216c05a85702a2f414511dd9934475830a04a32d3cccc6a480fd",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/examples/pfp_wdp_quotient_sequence_replay.rs",
+    "source_sha256": "6d7e81c26bd9c5e347620c1c3c7296bf5edf8a847ab11c49aedc5aae7803b439",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/lib.rs",
+    "source_sha256": "0459500d419c53d458905f810d0fae37b88e3260b01b5eba74a5297470105cb7",
+    "prior_error": "current contract does not bind current source bytes",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/operational_filters.rs",
+    "source_sha256": "3c1d70ce8391f43e228666b7a59c119e27190111adb2a853a35229efac81d47f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/operational_independence.rs",
+    "source_sha256": "a164380e84203a02aeea67640b78ec6a0383b9aa7e421b7042454d90711504ee",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/operational_tomography.rs",
+    "source_sha256": "dc92ab3fbdd8501ccb89d970a053e780e7c036c5ab3892c127f26cfccf48fbfb",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_admission_floor.rs",
+    "source_sha256": "84c9215f3e8c7f80e969b5bdff817756a01b7e59d5a45cca811345345bb64d1f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_chain_retraction.rs",
+    "source_sha256": "50f78cb443ed6f679e840f76937132906633ed9855134c4c8aeda411c94ff5e1",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_collapse_barrier.rs",
+    "source_sha256": "0da11d9ffa9727326914613633ba7cad568e7f217a5c80fc9110cf147754a840",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_demand_accounting.rs",
+    "source_sha256": "965a3f4799c7b62d6a48967f791215d2349859c95726c714a325bc30fae5955a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_free_monoid_noniso.rs",
+    "source_sha256": "8a07a997dba18017ef1a5b147fb976130b89a28928321421d340c10a0f058350",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_history_report.rs",
+    "source_sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+    "source_sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+    "source_sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_old_image_injective.rs",
+    "source_sha256": "635860b0bec82ccf4ede3e39111f6b54c5e6b585a4333ee0a9b8c4c46aeefb71",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+    "source_sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_pregen_constructive.rs",
+    "source_sha256": "54a3aba79fd3e67328e665582f83394c4aa77b06c20bcb861b447fa5c05f635d",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+    "source_sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_realification_j.rs",
+    "source_sha256": "78cbecc77c0c67eae1ee206cbdf7952c8f6289d5b64ac78e6b1adfdb534d9671",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_refine_separates.rs",
+    "source_sha256": "77962f1c54cd8cbe1f32611f093ed0d1fe3d36a6d64d6229e1899168297df209",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_residual_sector_weights.rs",
+    "source_sha256": "0c5154323eb46629fec0a2dd30b8e80b28d418e726fbcd1a753262dee12f4830",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+    "source_sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_six_operations.rs",
+    "source_sha256": "88844e761693c978bea08f4b660211cfda11fed128fa86b5fa61049129e1afc3",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+    "source_sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+    "source_sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_u1_selector_segment.rs",
+    "source_sha256": "90b58ac8a637458ca139720a2e411936de53378426556f31f8c6a71525e1d2d9",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_wdp_bridge_obligations.rs",
+    "source_sha256": "8bcba323d298d7053feeea14d9d50ed76bd9dd8f14147fab86c48ca365c2d358",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+    "source_sha256": "775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+    "source_sha256": "7b3535231676ebd178d08bc0c375eaf941b9528bc9a1a825566370df6bd2c5ef",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_wdp_growth_no_repair.rs",
+    "source_sha256": "3fa0289594c09bb36caf4b55b013e4bc85cdd2f9bd6795a284258e53613b7829",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+    "source_sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+    "source_sha256": "e7f1c0a37ea8a8a98c6ff868ded539c418d1543b62d5782d0c85868bd9dc3da7",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/mub/native/mub6_cover_run.rs",
+    "source_sha256": "fb12c524df0203399d3269aa80dc00ca60caceb1606b2d06700cdab3abf1c02d",
+    "prior_error": "current contract does not bind current source bytes",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
+    "source_sha256": "ff6d8107a977400be88d28b14d90fdb50fa7edd86a8995323a334f0c5764f463",
+    "prior_error": "current contract does not bind current source bytes",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
+    "source_sha256": "ff6d8107a977400be88d28b14d90fdb50fa7edd86a8995323a334f0c5764f463",
+    "prior_error": "current contract does not bind current source bytes",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/qm/campaigns/mod.rs",
+    "source_sha256": "4d4c20b8732069aed57c526fff312bca8ce6488ae43ba289fea1429d2a25fcc5",
+    "prior_error": "current contract does not bind current source bytes",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/qm/campaigns/qc_self_obstruction.rs",
+    "source_sha256": "7ec8808a14754317eca2df6528a90985a6cbbaaddbf17c611cd236cd45eef4e3",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/qm/finite_wigner.rs",
+    "source_sha256": "4bb3ada0b37f7eb54f994c358eb477c1fd32b5cc57ce801de2f926bc4c33995f",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/qm/mod.rs",
+    "source_sha256": "c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b",
+    "prior_error": "current contract does not bind current source bytes",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/wdp/genesis_tm.rs",
+    "source_sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4",
+    "prior_error": "current score is not a v2 record",
+    "action": "retain current contract; append unassessed v2 schema migration",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/wdp/lib.rs",
+    "source_sha256": "aa868cc58a3c6fdf1eabfcdd46798329bf560389e83367c574259837d2d3ed4c",
+    "prior_error": "current contract does not bind current source bytes",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/wdp/po000_24g2.rs",
+    "source_sha256": "41c74bfe55beab14bc955731edec9430de1a20af8a7157f0a6ab485981570bb7",
+    "prior_error": "missing companion",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  },
+  {
+    "path": "code/rust/src/wdp/po000_exact.rs",
+    "source_sha256": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685",
+    "prior_error": "missing companion",
+    "action": "append current source identity and unassessed v2 score",
+    "history_preserved": true
+  }
+]

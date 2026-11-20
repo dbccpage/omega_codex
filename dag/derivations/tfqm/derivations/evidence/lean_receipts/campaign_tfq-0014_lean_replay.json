@@ -1,0 +1,73 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0014",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "FiniteGroupoidConvolutionAlgebra",
+        "dag_node": "TFQ-0014",
+        "source": "lean4/FiniteGroupoidConvolutionAlgebra.lean",
+        "sha256": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd",
+        "sha256_after_build": "ebcc171672a53ddac8a3b14a2fccc8279fafd7356be6ac0000526737ce15c2fd",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FiniteGroupoidConvolutionAlgebra.pair_groupoid_convolution_associative",
+          "FiniteGroupoidConvolutionAlgebra.pair_groupoid_unit_and_orthogonal_object_idempotents",
+          "FiniteGroupoidConvolutionAlgebra.groupoid_cstar_norm_requires_sqrt_extension_fence",
+          "FiniteGroupoidConvolutionAlgebra.packet_d0_commutator_trace_zero",
+          "FiniteGroupoidConvolutionAlgebra.packet_d0_scalar_kernel_and_leibniz_derivation",
+          "FiniteGroupoidConvolutionAlgebra.packet_d0_jacobi_identity",
+          "FiniteGroupoidConvolutionAlgebra.groupoid_convolution_vs_packet_d0_distinct_objects_fence",
+          "FiniteGroupoidConvolutionAlgebra.m2_packet_vs_su3_color_dimension_and_casimir_fence",
+          "FiniteGroupoidConvolutionAlgebra.neither_module_is_hopf_or_su3_scope_ledger_fence",
+          "FiniteGroupoidConvolutionAlgebra.commutator_derivation_breaks_grouplike_multiplicativity_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FiniteGroupoidConvolutionAlgebra.pair_groupoid_convolution_associative": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FiniteGroupoidConvolutionAlgebra.pair_groupoid_unit_and_orthogonal_object_idempotents": [
+            "propext"
+          ],
+          "FiniteGroupoidConvolutionAlgebra.groupoid_cstar_norm_requires_sqrt_extension_fence": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FiniteGroupoidConvolutionAlgebra.packet_d0_commutator_trace_zero": [
+            "propext"
+          ],
+          "FiniteGroupoidConvolutionAlgebra.packet_d0_scalar_kernel_and_leibniz_derivation": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FiniteGroupoidConvolutionAlgebra.packet_d0_jacobi_identity": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FiniteGroupoidConvolutionAlgebra.groupoid_convolution_vs_packet_d0_distinct_objects_fence": [],
+          "FiniteGroupoidConvolutionAlgebra.m2_packet_vs_su3_color_dimension_and_casimir_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteGroupoidConvolutionAlgebra.neither_module_is_hopf_or_su3_scope_ledger_fence": [],
+          "FiniteGroupoidConvolutionAlgebra.commutator_derivation_breaks_grouplike_multiplicativity_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

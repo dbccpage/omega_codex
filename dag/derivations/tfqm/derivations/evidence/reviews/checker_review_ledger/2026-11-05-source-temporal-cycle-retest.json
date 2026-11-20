@@ -1,0 +1,296 @@
+{
+  "AuthorityEffect": "None",
+  "writes": [
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_expression.py",
+      "before_sha256": null,
+      "after_sha256": "90aae7959a8ef6c30cc177a0322597334a8cae7d6abe0f9e771ce5ef5b19236d"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_expression.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "edf45e9f21edc65f1da95d7db6250ad3bb8af591bc0aab94b436151ed50239ca"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_matrix.py",
+      "before_sha256": null,
+      "after_sha256": "90585266c6392dc3b616dacc23e7a64ad92ab21c8e11e3ffe57ce02c034a3b40"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_matrix.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "ff3b86fd6d5d1e80574274f790b94711c7aaff03e8848b2a417ad5ef171b6374"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/temporal_cycle.py",
+      "before_sha256": null,
+      "after_sha256": "8e4007db92d89c00622229b65a464e61949a55f04ce24702e56dcecb58ef2818"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/temporal_cycle.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "38e24dc01317d3fc2d4b616cf606ff33817d3c05c9cc3bbc5202543c3d5e07ac"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/center_orbit.py",
+      "before_sha256": null,
+      "after_sha256": "636ef93743bf7456fce796d6ad350a4a5da2a5b475640f286d754db98842c678"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/center_orbit.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "96e8b1cac0f51687b4f5f2a054c765ad91c72de57d8d88b7dece59a7def9b619"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py",
+      "before_sha256": "ac19770608212101081358398a29af59f440a541d91f29fe233e5eaf62c2d81d",
+      "after_sha256": "ab094f550383685c6198ab4a2ffc96e707c9ef75d18d704dada8872b4ead374a"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.contract.score.yaml",
+      "before_sha256": "865ab63f7dabff1c9c02efe3c1d45aa84111514ca15c9b3487336a2357cb2670",
+      "after_sha256": "efb45c713ec0046dedb7da86d2aa4edefe631268824d12c5b0d54e27a6d2c57e"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_temporal_cycles.py",
+      "before_sha256": null,
+      "after_sha256": "e9ff41886d14cd38e4a10ef1d14c5332c7c8529b50497de6cf4b4d329a295b11"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_temporal_cycles.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "ebd97e63538739b4413ebe61c651806777c19a1a5d36582620fade097c0cc4cc"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/temporal_cycle_mutations.json",
+      "before_sha256": null,
+      "after_sha256": "2b491b2b30576146868e81b11abc9920b252a7cec13eeafa5f52309f0f7d0571"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-direct-embedding-quality.json",
+      "before_sha256": null,
+      "after_sha256": "fbb9426eca9d00871f56846d29e18b2dac73dab4b4629d6712edd10f36576265"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-direct-embedding.py.txt",
+      "before_sha256": null,
+      "after_sha256": "21133c34552e456d5109d4cf267da2f2e986b3deaed8d089df8fddac58e6acd8"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-fixed-fault-witnesses-quality.json",
+      "before_sha256": null,
+      "after_sha256": "19e3738112b84a8138bb593e79236be4ba3e94fc8f512290a4a88ad4383bce80"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-fixed-fault-witnesses.py.txt",
+      "before_sha256": null,
+      "after_sha256": "f817bb82681f6966ec0efe062e39d543a53ae0dbaf61fdb0d0db8bd182b8c67c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-before-fixed-hopping-test.py.txt",
+      "before_sha256": null,
+      "after_sha256": "f60a44d3753c2de3981303cbe9550daa1f047173efe080f0c946ef9e42bf332b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-center-before-phase-cache.py.txt",
+      "before_sha256": null,
+      "after_sha256": "f0ad3df7d8194ea7ba602f2e532812988b487abffee8dd7c0e9b0386e4c0ca48"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-center-normalization-failure.py.txt",
+      "before_sha256": null,
+      "after_sha256": "732c62dd725386c18a1ae1240e6eb95265d3f6c5d415a9ab3c1e24ba05db3c77"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-direct-embedding-mutation-manifest.json",
+      "before_sha256": null,
+      "after_sha256": "514ca0ffe53070e1d5a5af7c119580ee7ab174e3beb5c06ec31e7fdfc8f09c37"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-direct-embedding-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "9ff1208647b69d7f4bef29feb7b4b9738e4b43bda686520d3aa17233f7f6ad3b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-field-embedding-benchmark.json",
+      "before_sha256": null,
+      "after_sha256": "4dc9c4c908fad6376b03e77017d274a45aa4a5fd44673d89f8baad1f71b1160f"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-full-tests-initial-typing.py.txt",
+      "before_sha256": null,
+      "after_sha256": "d52d608a958cdc25f89e42208561437644fcdb85c06fe2b0b302e700bb1ad3c6"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-gaussian-matrix-structural-oracle-tests.py.txt",
+      "before_sha256": null,
+      "after_sha256": "ea18bab59f18aafd7f70c638750aaafe8134ccb893ec2b5149d867836e678424"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-mutation-manifest.json",
+      "before_sha256": null,
+      "after_sha256": "b55b94bd0d868b314f23373782aec46f328cc28105afa3aa85e034a08ec16b0b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "03450894c51486284324c57c8cdb5fd78b947c15dcb84591bd374b4e85a582e4"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-probe-harness.py.txt",
+      "before_sha256": null,
+      "after_sha256": "cf6c57c0770671735550cb8ef845830025306429c727d28348ce30b755021621"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-review.json",
+      "before_sha256": null,
+      "after_sha256": "3700627b2b8a0285ce2e766d48167742e250c7b21755039f19efa2275b71e70c"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-mutation-runner.py.txt",
+      "before_sha256": null,
+      "after_sha256": "4a0f842d7b37082e6ae2a209b6664e4a75c2da0f6582310f826a9089ea927769"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "8868ca04910a71f3637428ea7dfa0a367e92301ce9a70c666ac6d54414567189"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-original-fsp-imaginary-mu-real-det.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "865ab63f7dabff1c9c02efe3c1d45aa84111514ca15c9b3487336a2357cb2670"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-original-fsp-imaginary-mu-real-det.py.txt",
+      "before_sha256": null,
+      "after_sha256": "ac19770608212101081358398a29af59f440a541d91f29fe233e5eaf62c2d81d"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-pre-controls.py.txt",
+      "before_sha256": null,
+      "after_sha256": "bc5e92628d64f03430bd74a0f2c03b32e1ea76928e4545ec55b0655c2a6d90d3"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-pre-unitarity-quality.json",
+      "before_sha256": null,
+      "after_sha256": "ff98abe6fbf5ca9e7f244e4c6baaae2d47f0c1c21e90cee7c4e9ab40c75828d3"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-quality.json",
+      "before_sha256": null,
+      "after_sha256": "46d3e31cf7c0dce0a8925482c76fef0df51d698eae481d5b17ee285b07e91588"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-requirements.json",
+      "before_sha256": null,
+      "after_sha256": "57e89b87d8f64ce9ea74fd1fe4b4d1960175ba71ee8821cc4df76813d2ed6100"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-review.md",
+      "before_sha256": null,
+      "after_sha256": "6f2f1df9ed250b15b29027f0780b357d31421141079e9a73c3b7823ca66f50c7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-scalar-stage-tests.py.txt",
+      "before_sha256": null,
+      "after_sha256": "082ed7c36750105350dbe94f98c17dd8548bd6e1721c58560bac75171b5f0fe7"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-scalar-stage.json",
+      "before_sha256": null,
+      "after_sha256": "23ad86dff3758eb4d1b2422c56722ca267e5a5b3204e71c510137ced455fc8fe"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-structural-oracle-failure.json",
+      "before_sha256": null,
+      "after_sha256": "587449992fe5867f1c63715c08630f26b2eab4e3e8d3995732ca9db04ee11717"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-tests-before-oracle-cache.py.txt",
+      "before_sha256": null,
+      "after_sha256": "c809ab5994aa1b645813c6fe6285dd4580e332b2be19508791f3576cb18f15e6"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-temporal-cycle-tests-before-unitarity-challenge.py.txt",
+      "before_sha256": null,
+      "after_sha256": "6e2424a69ed2ad94440c87909b7c268204c104f7ceb884b864440bfa96956089"
+    }
+  ],
+  "validated": [
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_expression.py",
+      "sha256": "90aae7959a8ef6c30cc177a0322597334a8cae7d6abe0f9e771ce5ef5b19236d"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_matrix.py",
+      "sha256": "90585266c6392dc3b616dacc23e7a64ad92ab21c8e11e3ffe57ce02c034a3b40"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/temporal_cycle.py",
+      "sha256": "8e4007db92d89c00622229b65a464e61949a55f04ce24702e56dcecb58ef2818"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/center_orbit.py",
+      "sha256": "636ef93743bf7456fce796d6ad350a4a5da2a5b475640f286d754db98842c678"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py",
+      "sha256": "ab094f550383685c6198ab4a2ffc96e707c9ef75d18d704dada8872b4ead374a"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_temporal_cycles.py",
+      "sha256": "e9ff41886d14cd38e4a10ef1d14c5332c7c8529b50497de6cf4b4d329a295b11"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/implementation/checker_support/gaussian_expression.py",
+        "dag/derivations/implementation/checker_support/gaussian_matrix.py",
+        "dag/derivations/implementation/checker_support/temporal_cycle.py",
+        "dag/derivations/implementation/checker_support/center_orbit.py",
+        "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py",
+        "dag/derivations/implementation/checker_tests/test_temporal_cycles.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 6 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_temporal_cycles.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 18.281s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_temporal_cycles.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 19.552s\n\nOK\n"
+    }
+  ]
+}

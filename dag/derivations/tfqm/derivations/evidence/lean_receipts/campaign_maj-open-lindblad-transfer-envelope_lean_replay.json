@@ -1,0 +1,63 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to three positive integers. For f(T) = 4 + T^3 and comparison(T) = 3 T^2, f(1) = 5 is greater than 3, f(2) = 12 equals 12, and f(3) = 31 is greater than 27. The value 12 is positive and 0 lies strictly below it. The 2026-10-25 lake build of MajoranaOpenLindbladTransferEnvelope exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/MajoranaOpenLindbladTransferEnvelope.lean type-checks with no Mathlib import. The proved arithmetic is the three comparisons and the separation of reading 0 from envelope value 12. The Lindblad equation, the four-mode model, the exponential term, the Landau-Zener square, and a positive lower bound on the physical transfer defect are not in the module. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "d3894d8e4bba1821d0e3ed46c287ffeec3c9133a60346ae875582f32c1819554",
+    "library": "MajoranaOpenLindbladTransferEnvelope (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build MajoranaOpenLindbladTransferEnvelope",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 14658,
+    "module_job_ms": 782,
+    "results": [
+      {
+        "module": "MajoranaOpenLindbladTransferEnvelope",
+        "dag_node": "MAJ-OPEN-LINDBLAD-TRANSFER-ENVELOPE",
+        "source": "lean4/MajoranaOpenLindbladTransferEnvelope.lean",
+        "sha256": "155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079",
+        "sha256_after_build": "155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "envelope_at_one",
+          "envelope_at_two",
+          "envelope_at_three",
+          "envelope_positive",
+          "defect_zero_below_envelope"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "envelope_at_one": [],
+          "envelope_at_two": [],
+          "envelope_at_three": [],
+          "envelope_positive": [],
+          "defect_zero_below_envelope": []
+        },
+        "output": "info: MajoranaOpenLindbladTransferEnvelope.lean:27:0: 'envelope_at_one' does not depend on any axioms\ninfo: MajoranaOpenLindbladTransferEnvelope.lean:28:0: 'envelope_at_two' does not depend on any axioms\ninfo: MajoranaOpenLindbladTransferEnvelope.lean:29:0: 'envelope_at_three' does not depend on any axioms\ninfo: MajoranaOpenLindbladTransferEnvelope.lean:30:0: 'envelope_positive' does not depend on any axioms\ninfo: MajoranaOpenLindbladTransferEnvelope.lean:31:0: 'defect_zero_below_envelope' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

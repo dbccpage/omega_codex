@@ -1,0 +1,152 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T17:07:52.468626+00:00",
+  "review_base": "92205d07000aa2dd8c894668367ee6d56961bd75",
+  "source_state": "Working tree including review repairs; source identity is bound by SHA-256.",
+  "proof_boundary": "Campaign: TFQ-0313 — Narrowed: two endomorphisms of (Z/4Z)^2 do not commute; status is not promoted. Standalone Lean replay; no Mathlib dependency is imported by this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "lean lean4/Z4ModuleOperatorAlgebra.lean",
+    "cwd": ".",
+    "results": [
+      {
+        "module": "Z4ModuleOperatorAlgebra",
+        "dag_node": "TFQ-0313",
+        "source": "lean4/Z4ModuleOperatorAlgebra.lean",
+        "sha256": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
+        "sha256_after_build": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "Z4ModuleOperatorAlgebra.A_on",
+          "Z4ModuleOperatorAlgebra.B_on",
+          "Z4ModuleOperatorAlgebra.A_additive",
+          "Z4ModuleOperatorAlgebra.B_additive",
+          "Z4ModuleOperatorAlgebra.A_homogeneous",
+          "Z4ModuleOperatorAlgebra.B_homogeneous",
+          "Z4ModuleOperatorAlgebra.ab_matrix",
+          "Z4ModuleOperatorAlgebra.ba_matrix",
+          "Z4ModuleOperatorAlgebra.commutator_matrix",
+          "Z4ModuleOperatorAlgebra.ab_ne_ba",
+          "Z4ModuleOperatorAlgebra.ab_matches_composition",
+          "Z4ModuleOperatorAlgebra.ba_matches_composition",
+          "Z4ModuleOperatorAlgebra.actions_differ_on_e0",
+          "Z4ModuleOperatorAlgebra.left_action_e0",
+          "Z4ModuleOperatorAlgebra.right_action_e0",
+          "Z4ModuleOperatorAlgebra.commutator_on_e0",
+          "Z4ModuleOperatorAlgebra.diagonals_commute",
+          "Z4ModuleOperatorAlgebra.diagonal_product",
+          "Z4ModuleOperatorAlgebra.A_not_scalar",
+          "Z4ModuleOperatorAlgebra.coeff_char_four",
+          "Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
+          "Z4ModuleOperatorAlgebra.module_lists_every_vector"
+        ],
+        "axioms": {
+          "Z4ModuleOperatorAlgebra.A_on": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_on": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_additive": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_additive": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_homogeneous": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_homogeneous": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ba_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.commutator_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_ne_ba": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_matches_composition": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ba_matches_composition": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.actions_differ_on_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.left_action_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.right_action_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.commutator_on_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.diagonals_commute": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.diagonal_product": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_not_scalar": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.coeff_char_four": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.module_has_sixteen_vectors": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.module_lists_every_vector": [
+            "propext"
+          ]
+        },
+        "output": "'Z4ModuleOperatorAlgebra.A_on' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.B_on' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.A_additive' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.B_additive' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.A_homogeneous' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.B_homogeneous' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.ab_matrix' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.ba_matrix' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.commutator_matrix' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.ab_ne_ba' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.ab_matches_composition' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.ba_matches_composition' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.actions_differ_on_e0' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.left_action_e0' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.right_action_e0' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.commutator_on_e0' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.diagonals_commute' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.diagonal_product' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.A_not_scalar' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.coeff_char_four' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.module_has_sixteen_vectors' depends on axioms: [propext]\n'Z4ModuleOperatorAlgebra.module_lists_every_vector' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/tfq-0313.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.015,
+    "output": "checked 722 conditions, 0 failures\nAB=[[1,0],[0,0]] BA=[[0,0],[0,1]] AB-BA=[[1,0],[0,3]]\ndiag(1,2)*diag(3,1)=diag(3,2) and the two diagonal matrices commute\ncarrier (Z/4Z)^2 has 16 vectors; 1+1+1+1=0 and 1!=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pr-review/346/lakefile-reviewed.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 3.173,
+    "output": ""
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

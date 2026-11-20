@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0008",
+  "lean_file": "lean4/FiniteDynamicsInstrumentsPathSums.lean",
+  "sha256": "f1ef49781b6fdec1f26499f7a02effe1df156162c02d4ca6813675cc2881d236",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_dephasing_channel_keep_off_diagonal",
+        "description": "Mutate dephasingChannel from \u27e8M.a11, 0, 0, M.a22\u27e9 to \u27e8M.a11, M.a12, 0, M.a22\u27e9, falsifying transpose_map_preserves_trace_det_and_diagonal_states.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpueeozro_.lean:158:2: error: unsolved goals\ncase refine_3.a12\nM : Mat2Q\n\u22a2 0 = M.a12\n\ncase refine_3.a21\nM : Mat2Q\n\u22a2 M.a12 = 0\n'FiniteDynamicsInstrumentsPathSums.finite_instrument_trace_preservation_and_idempotence' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'FiniteDynamicsInstrumentsPathSums.diamond_path_sum_interference_identities' depends on axioms: [propext,\n Classical.choice,\n Q"
+      },
+      {
+        "id": "M2_diamond_path_amplitude_sub_instead_of_add",
+        "description": "Mutate diamondPathAmplitude from a1 * a2 + b1 * b2 to a1 * a2 - b1 * b2, falsifying diamond_path_sum_interference_identities.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmpw8tirgfx.lean:103:10: error: unsolved goals\na : \u211a\n\u22a2 a * 2 = 0\nTry this:\n  [apply] ring_nf\n  \n  The"
+      },
+      {
+        "id": "M3_euler_norm_sq_sub_instead_of_add",
+        "description": "Mutate eulerNormSq from 1 + t ^ 2 to 1 - t ^ 2, falsifying euler_first_order_generator_norm_inflation_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmpudfctmah.lean:127:10: error: unsolved goals\nt : \u211a\nht : t \u2260 0\nht2 : 0 < t ^ 2\n\u22a2 -t ^ 2 = t ^ 2\ntmpu"
+      },
+      {
+        "id": "M4_mat2q_det_add_instead_of_sub",
+        "description": "Mutate mat2QDet from M.a11 * M.a22 - M.a12 * M.a21 to M.a11 * M.a22 + M.a12 * M.a21, falsifying stochastic_to_cp_gap_partial_transpose_bell_witness.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpmx75_zdg.lean:175:33: error: unsolved goals\nc00 c11 : \u211a\n\u22a2 False\n'FiniteDynamicsInstrumentsPathSums.finite_instrument_trace_preservation_and_idempotence' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'FiniteDynamicsInstrumentsPathSums.diamond_path_sum_interference_identities' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'FiniteDynamicsInstrumentsPathSums.cayley_unitary_n"
+      },
+      {
+        "id": "M5_within_tolerance_strict_zero",
+        "description": "Mutate withinTolerance from |residual| \u2264 eps to |residual| \u2264 0, falsifying numerical_cptp_tolerance_false_green_trace_drift_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpiq9_94ig.lean:178:21: warning: Variable name `eps` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _eps\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\ntmpiq9_94ig.lean:190:13: error: linarith failed to find a contradiction\ne"
+      },
+      {
+        "id": "M6_bit_flip_conj_drop_a11",
+        "description": "Mutate bitFlipConj from \u27e8M.a22, M.a21, M.a12, M.a11\u27e9 to \u27e8M.a22, M.a21, M.a12, 0\u27e9, falsifying exact_kraus_bit_flip_channel_trace_identity.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ntmpptox__ae.lean:210:78: error: unsolved goals\np : \u211a\nM : Mat2Q\n\u22a2 -(p * M.a11) + M.a11 + M.a22 = M.a11"
+      }
+    ]
+  }
+}

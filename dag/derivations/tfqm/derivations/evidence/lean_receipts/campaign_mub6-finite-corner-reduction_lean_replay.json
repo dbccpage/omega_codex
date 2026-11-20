@@ -1,0 +1,67 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T19:20:00Z",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed to one 3 by 3 integer block identity. B has a two-sided inverse, D equals the forced transpose formula, the cross sum vanishes, and the zero matrix does not. The node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "This receipt records that lean4/Mub6FiniteCornerReduction.lean type-checks with no Mathlib import. The proved arithmetic is one integer inverse, one forced block matrix, one vanishing cross sum, and one nonzero replacement. No complex Hadamard classification, no retained-corner list, and no quartet equivalence is in the module. The node stays IMPORTED_ASSUMPTION.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "29f8f11e5f6bf458a8b1599fdc0829dc2a713905f5780c90b975d377bc72a14f",
+    "library": "Mub6FiniteCornerReduction (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build Mub6FiniteCornerReduction",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 16431,
+    "module_job_ms": 984,
+    "results": [
+      {
+        "module": "Mub6FiniteCornerReduction",
+        "dag_node": "MUB6-FINITE-CORNER-REDUCTION",
+        "source": "lean4/Mub6FiniteCornerReduction.lean",
+        "sha256": "da0dd58b707e3ad0db825db42f1c1ccc92fbe7ee699cd14f74ebe2a800722ad4",
+        "sha256_after_build": "da0dd58b707e3ad0db825db42f1c1ccc92fbe7ee699cd14f74ebe2a800722ad4",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "b_inv_left",
+          "b_inv_right",
+          "d_formula",
+          "cross_zero",
+          "zero_cross_ne"
+        ],
+        "axioms": {
+          "b_inv_left": ["propext", "Quot.sound"],
+          "b_inv_right": ["propext", "Quot.sound"],
+          "d_formula": ["propext", "Quot.sound"],
+          "cross_zero": ["propext", "Quot.sound"],
+          "zero_cross_ne": ["propext"]
+        },
+        "output": "info: Mub6FiniteCornerReduction.lean:119:0: 'Mub6FiniteCornerReduction.b_inv_left' depends on axioms: [propext, Quot.sound]\ninfo: Mub6FiniteCornerReduction.lean:120:0: 'Mub6FiniteCornerReduction.b_inv_right' depends on axioms: [propext, Quot.sound]\ninfo: Mub6FiniteCornerReduction.lean:121:0: 'Mub6FiniteCornerReduction.d_formula' depends on axioms: [propext, Quot.sound]\ninfo: Mub6FiniteCornerReduction.lean:122:0: 'Mub6FiniteCornerReduction.cross_zero' depends on axioms: [propext, Quot.sound]\ninfo: Mub6FiniteCornerReduction.lean:123:0: 'Mub6FiniteCornerReduction.zero_cross_ne' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": ["python", "-I", "-X", "utf8", "checks/independent/mub6-finite-corner-reduction.py"],
+    "exit_code": 0,
+    "output": "mub6-finite-corner-reduction failures=0 rows=3 inverse_sides=2 cross_nonzero_entries=3\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

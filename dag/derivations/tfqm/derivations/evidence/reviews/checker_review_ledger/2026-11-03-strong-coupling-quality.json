@@ -1,0 +1,145 @@
+{
+  "AuthorityEffect": "None",
+  "timestamp": "2026-11-03T07:11:05.519915+00:00",
+  "python": "3.14.7 (main, Aug  7 2026, 02:26:22) [MSC v.1944 64 bit (AMD64)]",
+  "tools": {
+    "mypy": "1.18.2",
+    "hypothesis": "6.170.8",
+    "radon": "6.0.1",
+    "cognitive-complexity": "1.3.0",
+    "sympy": "1.14.0"
+  },
+  "source_sha256": {
+    "dag/derivations/17_finite_qcd/checks/check_tfq_1052_fqcd_strong_coupling_area_law.py": "77618e514855b104a320980f413fbd88e69eec35ce988f53b0ccb675510a4619",
+    "dag/derivations/implementation/checker_tests/test_strong_coupling_checker.py": "24d77bbe62c19f9d4b087f6bd8a4f29623c651ea1f4ff964a5a7e2717b46013e"
+  },
+  "structure": {
+    "dag/derivations/17_finite_qcd/checks/check_tfq_1052_fqcd_strong_coupling_area_law.py": {
+      "max_ccn": 13,
+      "max_cognitive": 6,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/test_strong_coupling_checker.py": {
+      "max_ccn": 9,
+      "max_cognitive": 6,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    }
+  },
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/17_finite_qcd/checks/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+        "dag/derivations/implementation/checker_tests/test_strong_coupling_checker.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 2 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_strong_coupling_checker.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_all_arithmetic_input_boundaries (__main__.StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries) ... ok\ntest_cluster_series_recurrence_and_partial_sums (__main__.StrongCouplingCheckerTests.test_cluster_series_recurrence_and_partial_sums) ... ok\ntest_combined_power_budget_precedes_arithmetic (__main__.StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic) ... ok\ntest_decimation_and_collar_products (__main__.StrongCouplingCheckerTests.test_decimation_and_collar_products) ... ok\ntest_default_receipt_cli_and_direct_oracle_faults (__main__.StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults) ... ok\ntest_geometry_and_thresholds (__main__.StrongCouplingCheckerTests.test_geometry_and_thresholds) ... ok\ntest_invariant_table_refusals (__main__.StrongCouplingCheckerTests.test_invariant_table_refusals) ... ok\ntest_invariant_table_snapshots_and_accessor_separation (__main__.StrongCouplingCheckerTests.test_invariant_table_snapshots_and_accessor_separation) ... ok\ntest_modified_chirality_square_for_nonunit_inputs (__main__.StrongCouplingCheckerTests.test_modified_chirality_square_for_nonunit_inputs) ... ok\ntest_multi_plaquette_bound_from_repeated_factors (__main__.StrongCouplingCheckerTests.test_multi_plaquette_bound_from_repeated_factors) ... ok\ntest_railway_faults_and_recorder_errors_are_not_swallowed (__main__.StrongCouplingCheckerTests.test_railway_faults_and_recorder_errors_are_not_swallowed) ... ok\ntest_receipt_counts_every_generated_case (__main__.StrongCouplingCheckerTests.test_receipt_counts_every_generated_case) ... ok\ntest_refusal_assertion_requires_actual_failure (__main__.StrongCouplingCheckerTests.test_refusal_assertion_requires_actual_failure) ... ok\ntest_supplied_tables_keep_exact_known_values (__main__.StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values) ... ok\ntest_theta_phase_against_linear_complex_products (__main__.StrongCouplingCheckerTests.test_theta_phase_against_linear_complex_products) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 11.403s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 19.102s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_strong_coupling_checker.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_all_arithmetic_input_boundaries (__main__.StrongCouplingCheckerTests.test_all_arithmetic_input_boundaries) ... ok\ntest_cluster_series_recurrence_and_partial_sums (__main__.StrongCouplingCheckerTests.test_cluster_series_recurrence_and_partial_sums) ... ok\ntest_combined_power_budget_precedes_arithmetic (__main__.StrongCouplingCheckerTests.test_combined_power_budget_precedes_arithmetic) ... ok\ntest_decimation_and_collar_products (__main__.StrongCouplingCheckerTests.test_decimation_and_collar_products) ... ok\ntest_default_receipt_cli_and_direct_oracle_faults (__main__.StrongCouplingCheckerTests.test_default_receipt_cli_and_direct_oracle_faults) ... ok\ntest_geometry_and_thresholds (__main__.StrongCouplingCheckerTests.test_geometry_and_thresholds) ... ok\ntest_invariant_table_refusals (__main__.StrongCouplingCheckerTests.test_invariant_table_refusals) ... ok\ntest_invariant_table_snapshots_and_accessor_separation (__main__.StrongCouplingCheckerTests.test_invariant_table_snapshots_and_accessor_separation) ... ok\ntest_modified_chirality_square_for_nonunit_inputs (__main__.StrongCouplingCheckerTests.test_modified_chirality_square_for_nonunit_inputs) ... ok\ntest_multi_plaquette_bound_from_repeated_factors (__main__.StrongCouplingCheckerTests.test_multi_plaquette_bound_from_repeated_factors) ... ok\ntest_railway_faults_and_recorder_errors_are_not_swallowed (__main__.StrongCouplingCheckerTests.test_railway_faults_and_recorder_errors_are_not_swallowed) ... ok\ntest_receipt_counts_every_generated_case (__main__.StrongCouplingCheckerTests.test_receipt_counts_every_generated_case) ... ok\ntest_refusal_assertion_requires_actual_failure (__main__.StrongCouplingCheckerTests.test_refusal_assertion_requires_actual_failure) ... ok\ntest_supplied_tables_keep_exact_known_values (__main__.StrongCouplingCheckerTests.test_supplied_tables_keep_exact_known_values) ... ok\ntest_theta_phase_against_linear_complex_products (__main__.StrongCouplingCheckerTests.test_theta_phase_against_linear_complex_products) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 13.978s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 28.834s\n\nOK\n"
+    }
+  ],
+  "dependency_sha256": {
+    "dag/derivations/implementation/checker_support/boundary.py": "80bc02d14a92fded8dffdecee50e5cafb8eebe5ac34b11c56197950f8442c708",
+    "dag/derivations/implementation/checker_support/cases.py": "0b49d210e9c6a80c4ec3f513a4ec75c5f9df47e407c4e7e150b228b243a3210b",
+    "dag/derivations/implementation/checker_support/domains.py": "eda1a8c3119462269574e2045d1af908061db2df23a9d1dc9e8f25aa17b33c73",
+    "dag/derivations/implementation/checker_support/gaussian_matrix2.py": "df37dd6ab6204096f9bd154340591fc859ded52a5566ad228ec71063e12f5693",
+    "dag/derivations/implementation/checker_support/gaussian_rational.py": "82d19219de482a89cf5ad17b5b5d3a13dde8589705c4e8beacd6eaa083d40b76",
+    "dag/derivations/implementation/checker_support/happy_boundary.py": "5b5d7a13c37cdadc7272e2255c71355b0d58a69b8c94fc7fa8079746b3c7190b",
+    "dag/derivations/implementation/checker_support/mutation_case.py": "b9e2e9e560a42cad70c9d61611d17279e5ceac7bd08d529c79f4363324d59d3a",
+    "dag/derivations/implementation/checker_support/outcome.py": "b9aec1bf9505b6deb48be3bde206c8466b129dc939abe7f430830e43126bc42d",
+    "dag/derivations/implementation/checker_support/wilson_operator.py": "6f0778a64a1fbb68e179005643278b3322d313de98c26659d180cba1fa340015",
+    "dag/derivations/implementation/mypy.ini": "5165f5293fae5f397d99c840184e5a118ce2a0559c178865285082fa91c05bb0",
+    "dag/derivations/implementation/checker_tests/requirements.txt": "d3e1ca5603559ea4d8a3c7bae2002e4c7232673dd81fad7281d3bd6f877946fa",
+    ".github/workflows/reviewed-checkers.yml": "2fab1db102e19565d3fa4d66e4c3e8f63e1ba71eff64d7715a8a484809a05eab",
+    "lean4/FQCD/StrongCouplingAreaLaw.lean": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
+    "dag/derivations/32_ads_cft/checks/ads-cft-duality-import.py": "c67201bdad59b1460be9badf3517fe9f26bdf45f697c18fd96a5ef9422125e16",
+    "dag/derivations/32_ads_cft/checks/ads-happy-toy-not-duality-gap.py": "c183b90bf0c9b9a8e13cbbcd768ed0c658cc3897d54e0c9f8ec63eb9f9cc8e5e",
+    "dag/derivations/32_ads_cft/checks/ads-regge-area-rt-gap.py": "d67f2d9f42c1186bb8e4c89b5b1c1a203f11e8207701a74efa40a41fd14d379a",
+    "dag/derivations/32_ads_cft/checks/ads-rt-formula-import.py": "2576b4dc72018d97d1ad3199dea86b1514f0cdc691b7a5804ffc4bee973365db",
+    "dag/derivations/independent/checks/auth-dtm2-input-request-planned.py": "e648759c992cca6af3dee4c84e7df0d07199348ed0a5784212beae659846b171",
+    "dag/derivations/29_computation/checks/auth-rice-theorem-import.py": "a7ef8368ce4d3c127cc9d149e7c189996e55195d8d4cdc3381aca8482ce3d2e4",
+    "dag/derivations/independent/checks/authf-carrier-admission-gate.py": "35ba535f1d09cf4e1423a595f5ae1e054e42c3acc862241f40ca51196ed1e027",
+    "dag/derivations/17_finite_qcd/checks/check_tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.py": "b5aeeb696fb4f8901e0da3ca4f220fa385ab9c52023dfb9eee2d24d567028c52",
+    "dag/derivations/17_finite_qcd/checks/check_tfq_1052_fqcd_strong_coupling_area_law.py": "77618e514855b104a320980f413fbd88e69eec35ce988f53b0ccb675510a4619",
+    "dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py": "0846def364cc1a71ab10316d2059bfb501e370a69084537759e8f87888e54a45",
+    "checks/independent/comp-c2-step3-not-word-step.py": "80606470732178cedb6f79651d3b2d772563a315591fa94f5cc541e5220f1964",
+    "checks/independent/comp-c3-no-fixed-bound.py": "2fa93bec84efdec230b996a0cd383c7bb1abe9ea86392e5cb9247bf1666def81",
+    "checks/independent/comp-c6-tm0-output-form-open.py": "42dccce6097785afa0bbd8d82702bc7775b88ba1e1f39b8489751b21464c2422",
+    "checks/independent/comp-c7-encoded-instance-reduction.py": "05cf6566eca559564061cf73917106b2294bf4ac97aa0a4df36cd8e9c7cd71d3",
+    "checks/independent/comp-c7-fixed-target-open.py": "2a46154370f94c36dcc86d7ec24d90ff221c2490c7097612aebee8218163ad8b",
+    "checks/independent/comp-c8-minimality-fence.py": "b9b71c677820433fec06900415ac2cc678ccb4271c7c8fcf5eff24f4a41b9ce1",
+    "dag/derivations/31_causal_qft/checks/cqft-causal-factorization-import.py": "3215e24a50f528ec6298d68511a7f2a7ed8180a89c6ceac0ce64c816740c5da4",
+    "dag/derivations/31_causal_qft/checks/cqft-local-net-axioms-import.py": "a8956e4f8c2113a37d7500a5002402da46dd16f7cd395aa8007bad74d229996a",
+    "dag/derivations/31_causal_qft/checks/cqft-reeh-schlieder-theorem-import.py": "43bad87e03495e9010083f5ea47880d53cc5390281f3cd60ef9dc480061b6d6a",
+    "dag/derivations/30_constructor_theory/checks/ct-information-media-interoperability.py": "6db5849f2df65e0cec2c4aa3adbc5a8018c28d842d49931601fb3d3aa2137e70",
+    "dag/derivations/30_constructor_theory/checks/ct-local-mediator-entanglement-import.py": "3c04275f2b50ebdcbf18ea5708cab3b96f3c44cd23bf10190df8b107e2fb3f09",
+    "dag/derivations/24_dressing_field/checks/dfm-bphz-continuum-fence.py": "7f740de09a98c5baa35dbc226741b6a6e84b8d323f5ecb5c4a1adb9e05dff1a5",
+    "dag/derivations/24_dressing_field/checks/dfm-ckm-physics-fence.py": "911ac822e2d935b78a8edb19a8e35965926660a6e3f5520530bc0f2fa1bfa9d5",
+    "dag/derivations/24_dressing_field/checks/dfm-continuum-interface.py": "998ca54c3b9a15ff79b1fa72254211a2ec7a09e0cd7eb84b828a43fca9808d4d",
+    "dag/derivations/24_dressing_field/checks/dfm-continuum-refinement-limit.py": "57151e569a5622447d8a899c785bf7e744c46f6991ab9873a1d1b73a46d51d50"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0042",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/Su3GribovDiamond.lean",
+        "module": "Su3GribovDiamond",
+        "sha256": "11c83de052e9eddaa2888327cc5b8384f38857ba8aa36589e237c7f7c385444c",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "Su3GribovDiamond.diamond_graph_betti_and_spanning_tree_count",
+          "Su3GribovDiamond.su3_block_links_nonabelian_commutator_witness",
+          "Su3GribovDiamond.pythagorean_qi_block_unitarity_and_det_one",
+          "Su3GribovDiamond.matrix_spanning_tree_dressing_neutralizes_tree_links",
+          "Su3GribovDiamond.su3_diagonal_klein_four_landau_gribov_64_copies",
+          "Su3GribovDiamond.lean_finite_qm_rational_shadow_vs_matrix_link_scope_separation",
+          "Su3GribovDiamond.continuum_module_title_is_not_bridge_theorem_fence",
+          "Su3GribovDiamond.missing_006_finite_qm_python_twin_and_independent_replay_fence",
+          "Su3GribovDiamond.gribov_diamond_control_does_not_derive_continuum_qcd_fence",
+          "Su3GribovDiamond.tfq0042_gribov_diamond_and_title_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "Su3GribovDiamond.diamond_graph_betti_and_spanning_tree_count": [
+            "propext"
+          ],
+          "Su3GribovDiamond.su3_block_links_nonabelian_commutator_witness": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Su3GribovDiamond.pythagorean_qi_block_unitarity_and_det_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Su3GribovDiamond.matrix_spanning_tree_dressing_neutralizes_tree_links": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Su3GribovDiamond.su3_diagonal_klein_four_landau_gribov_64_copies": [
+            "propext",
+            "Quot.sound"
+          ],
+          "Su3GribovDiamond.lean_finite_qm_rational_shadow_vs_matrix_link_scope_separation": [],
+          "Su3GribovDiamond.continuum_module_title_is_not_bridge_theorem_fence": [],
+          "Su3GribovDiamond.missing_006_finite_qm_python_twin_and_independent_replay_fence": [],
+          "Su3GribovDiamond.gribov_diamond_control_does_not_derive_continuum_qcd_fence": [],
+          "Su3GribovDiamond.tfq0042_gribov_diamond_and_title_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

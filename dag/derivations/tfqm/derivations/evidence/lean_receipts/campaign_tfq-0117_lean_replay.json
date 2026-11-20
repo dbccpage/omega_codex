@@ -1,0 +1,79 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0117",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "CyclicSelfDualityMu4Characters",
+        "dag_node": "TFQ-0117",
+        "source": "lean4/CyclicSelfDualityMu4Characters.lean",
+        "sha256": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c",
+        "sha256_after_build": "0b6ae7328c5403701cd2fe64855ac7607ae46ed2bab8e25ad2b6e7e900f93d9c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "CyclicSelfDualityMu4Characters.finite_cyclic_dual_cardinality",
+          "CyclicSelfDualityMu4Characters.finite_cyclic_periodicity",
+          "CyclicSelfDualityMu4Characters.z3_not_exponent_two_yet_torsion_three_fence",
+          "CyclicSelfDualityMu4Characters.mu4_add_mod4_homomorphism",
+          "CyclicSelfDualityMu4Characters.chi4_unit_gaussian_norm",
+          "CyclicSelfDualityMu4Characters.z4_character_orthogonality_exact",
+          "CyclicSelfDualityMu4Characters.z4_nontrivial_character_sum_zero",
+          "CyclicSelfDualityMu4Characters.c4_cochain_syndrome_and_sign_fiber_gap_replay",
+          "CyclicSelfDualityMu4Characters.haar_normalization_period_independence_fence",
+          "CyclicSelfDualityMu4Characters.haar_period_calibration_injective"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "CyclicSelfDualityMu4Characters.finite_cyclic_dual_cardinality": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CyclicSelfDualityMu4Characters.finite_cyclic_periodicity": [
+            "propext"
+          ],
+          "CyclicSelfDualityMu4Characters.z3_not_exponent_two_yet_torsion_three_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CyclicSelfDualityMu4Characters.mu4_add_mod4_homomorphism": [],
+          "CyclicSelfDualityMu4Characters.chi4_unit_gaussian_norm": [
+            "propext"
+          ],
+          "CyclicSelfDualityMu4Characters.z4_character_orthogonality_exact": [
+            "propext"
+          ],
+          "CyclicSelfDualityMu4Characters.z4_nontrivial_character_sum_zero": [
+            "propext"
+          ],
+          "CyclicSelfDualityMu4Characters.c4_cochain_syndrome_and_sign_fiber_gap_replay": [
+            "propext"
+          ],
+          "CyclicSelfDualityMu4Characters.haar_normalization_period_independence_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CyclicSelfDualityMu4Characters.haar_period_calibration_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

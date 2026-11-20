@@ -1,0 +1,42 @@
+{
+  "schema_version": "campaign_mutation.v1",
+  "AuthorityEffect": "None",
+  "base_source": "lean4/FermionSignImaginaryMuRealDet.lean",
+  "base_sha256": "6505e6a3aecb3897878da1944e0abfdfe2b1caeb6960995417e5ce09a49201e2",
+  "mutation_accounting": {
+    "killed": 2,
+    "survived": 0,
+    "invalid": 0,
+    "inconclusive": 0,
+    "unrun": 0,
+    "demonstrably_equivalent": 0,
+    "conservative_ratio": 1
+  },
+  "results": [
+    {
+      "id": "reverse-sign",
+      "before": "(z \u2022 B - z\u207b\u00b9 \u2022 A\u1d34)",
+      "after": "(z \u2022 B + z\u207b\u00b9 \u2022 A\u1d34)",
+      "source_sha256": "7ac94952224db3a4c2968e4d931ae85f396c9756fa3727b9105b9ff5b130d09d",
+      "command": "cd lean4 && lake env lean .lake/campaign-mutations/reverse-sign.lean",
+      "exit_code": 1,
+      "seconds": 48,
+      "outcome": "killed",
+      "counterexample": "staggered_unit; blocks A=1, B=0, z=1 violate the adjoint relation",
+      "output": ".lake/campaign-mutations/reverse-sign.lean:61:61: error: unsolved goals\nP : Type u_1\nN : Type u_2\ninst\u271d\u00b9 : DecidableEq P\ninst\u271d : DecidableEq N\nm : \u211d\nz : \u2102\nhz : star z * z = 1\nA : Matrix P N \u2102\nB : Matrix N P \u2102\n\u22a2 (starRingEnd \u2102) z \u2022 A\u1d34 = -((starRingEnd \u2102) z \u2022 A\u1d34)\n'FermionSignImaginaryMuRealDet.parity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.parity_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.inverse_eq_star' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_unit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_adjoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.det_real_of_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_det_real' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.two_flavor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_one_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_one_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_det_pos' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.gamma_hermitian_negative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.centerSum_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "id": "determinant-sign",
+      "before": "negativeExample.det = -1",
+      "after": "negativeExample.det = 1",
+      "source_sha256": "1ea77ca41bc2ca6d06c234d31c748b5613f874bbfb8acc7f7f7b7796d1523c6a",
+      "command": "cd lean4 && lake env lean .lake/campaign-mutations/determinant-sign.lean",
+      "exit_code": 1,
+      "seconds": 58,
+      "outcome": "killed",
+      "counterexample": "gamma_hermitian_negative; diag(-1,1) has determinant -1",
+      "output": ".lake/campaign-mutations/determinant-sign.lean:141:2: error: unsolved goals\ncase right\n\u22a2 False\n'FermionSignImaginaryMuRealDet.parity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.parity_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.inverse_eq_star' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.det_real_of_involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_det_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.two_flavor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_one_det' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_one_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.bipartite_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.staggered_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FermionSignImaginaryMuRealDet.gamma_hermitian_negative' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n'FermionSignImaginaryMuRealDet.centerSum_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "scope": "Two type-correct semantic faults; rejected proof goals are kills, syntax/import failures are invalid. No whole-program mutation coverage is claimed."
+}

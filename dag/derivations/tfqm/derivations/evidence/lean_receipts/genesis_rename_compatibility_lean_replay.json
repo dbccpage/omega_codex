@@ -1,0 +1,588 @@
+{
+  "schema_version": "genesis_rename_compatibility_replay.v1",
+  "authority_effect": "None",
+  "source_commit": "ff59f8fe712f4c8035069dca1b97521fb711d9ed",
+  "checked_at": "2026-10-23T16:00:54.485741+00:00",
+  "proof_boundary": "Compatibility replay of the existing maintained ImportedAtlas port, retaining all theorem statements and all node/status/scope boundaries; no compiler equivalence or new Genesis engine theorem.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "results": [
+      {
+        "module": "Imported.GenesisOngoing.Second.Rename",
+        "source": "lean4/Imported/GenesisOngoing/Second/Rename.lean",
+        "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71",
+        "committed_lf": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "axioms": {
+          "Seed.Second.Reach.rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.Reach3.rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.ReachNoRemove.obstruction_persists": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.ReachNoRemove.toReach": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.Step.rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.Step3.rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.costA_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.costB_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.exists_perm_of_ne": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.fewest_changes3_every_writing_A": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.fewest_changes3_every_writing_B": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.fewest_changes_every_writing_A": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.fewest_changes_every_writing_B": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.legal_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.lostA_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.lostB_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.mem_rename_A": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.mem_rename_T": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.merge_rename": [
+            "propext"
+          ],
+          "Seed.Second.miss_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.obstruction_persists_reach": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_a": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_addAssertion": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_addTerm": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_b": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_givenA_arb": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_givenB_arb": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_givenB_bra": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_id": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_identify": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_remove": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.rename_symm_apply": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.result_iff_A": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.result_iff_B": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.size_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Seed.Second.wf_rename": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [3137/3145] Replayed Imported.GenesisOngoing.H3V7N5QF.Basic\nwarning: Imported\\GenesisOngoing\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: Imported\\GenesisOngoing\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Image` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: Imported\\GenesisOngoing\\H3V7N5QF\\Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\n⚠ [3140/3145] Replayed Imported.GenesisOngoing.H3V7N5QF.Paths\nwarning: Imported/GenesisOngoing/H3V7N5QF/Paths.lean:158:18: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\n⚠ [3145/3145] Replayed Imported.GenesisOngoing.Second.Rename\nwarning: Imported/GenesisOngoing/Second/Rename.lean:59:8: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisOngoing/Second/Rename.lean:59:18: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nBuild completed successfully (3145 jobs).\n"
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 37,
+    "expected_declarations": [
+      "Seed.Second.Reach.rename",
+      "Seed.Second.Reach3.rename",
+      "Seed.Second.ReachNoRemove.obstruction_persists",
+      "Seed.Second.ReachNoRemove.toReach",
+      "Seed.Second.Step.rename",
+      "Seed.Second.Step3.rename",
+      "Seed.Second.costA_rename",
+      "Seed.Second.costB_rename",
+      "Seed.Second.exists_perm_of_ne",
+      "Seed.Second.fewest_changes3_every_writing_A",
+      "Seed.Second.fewest_changes3_every_writing_B",
+      "Seed.Second.fewest_changes_every_writing_A",
+      "Seed.Second.fewest_changes_every_writing_B",
+      "Seed.Second.legal_rename",
+      "Seed.Second.lostA_rename",
+      "Seed.Second.lostB_rename",
+      "Seed.Second.mem_rename_A",
+      "Seed.Second.mem_rename_T",
+      "Seed.Second.merge_rename",
+      "Seed.Second.miss_rename",
+      "Seed.Second.obstruction_persists_reach",
+      "Seed.Second.rename_a",
+      "Seed.Second.rename_addAssertion",
+      "Seed.Second.rename_addTerm",
+      "Seed.Second.rename_b",
+      "Seed.Second.rename_givenA_arb",
+      "Seed.Second.rename_givenB_arb",
+      "Seed.Second.rename_givenB_bra",
+      "Seed.Second.rename_id",
+      "Seed.Second.rename_identify",
+      "Seed.Second.rename_remove",
+      "Seed.Second.rename_rename",
+      "Seed.Second.rename_symm_apply",
+      "Seed.Second.result_iff_A",
+      "Seed.Second.result_iff_B",
+      "Seed.Second.size_rename",
+      "Seed.Second.wf_rename"
+    ],
+    "unresolved": [],
+    "ambiguous": {},
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": {
+      "Seed.Second.Reach.rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.Reach3.rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.ReachNoRemove.obstruction_persists": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.ReachNoRemove.toReach": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.Step.rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.Step3.rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.costA_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.costB_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.exists_perm_of_ne": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.fewest_changes3_every_writing_A": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.fewest_changes3_every_writing_B": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.fewest_changes_every_writing_A": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.fewest_changes_every_writing_B": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.legal_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.lostA_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.lostB_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.mem_rename_A": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.mem_rename_T": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.merge_rename": [
+        "propext"
+      ],
+      "Seed.Second.miss_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.obstruction_persists_reach": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_a": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_addAssertion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_addTerm": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_b": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_givenA_arb": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_givenB_arb": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_givenB_bra": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_id": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_identify": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_remove": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.rename_symm_apply": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.result_iff_A": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.result_iff_B": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.size_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Seed.Second.wf_rename": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "output": "AX\tSeed.Second.Reach.rename\tSeed.Second.Reach.rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.Reach3.rename\tSeed.Second.Reach3.rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.ReachNoRemove.obstruction_persists\tSeed.Second.ReachNoRemove.obstruction_persists\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.ReachNoRemove.toReach\tSeed.Second.ReachNoRemove.toReach\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.Step.rename\tSeed.Second.Step.rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.Step3.rename\tSeed.Second.Step3.rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.costA_rename\tSeed.Second.costA_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.costB_rename\tSeed.Second.costB_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.exists_perm_of_ne\tSeed.Second.exists_perm_of_ne\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.fewest_changes3_every_writing_A\tSeed.Second.fewest_changes3_every_writing_A\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.fewest_changes3_every_writing_B\tSeed.Second.fewest_changes3_every_writing_B\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.fewest_changes_every_writing_A\tSeed.Second.fewest_changes_every_writing_A\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.fewest_changes_every_writing_B\tSeed.Second.fewest_changes_every_writing_B\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.legal_rename\tSeed.Second.legal_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.lostA_rename\tSeed.Second.lostA_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.lostB_rename\tSeed.Second.lostB_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.mem_rename_A\tSeed.Second.mem_rename_A\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.mem_rename_T\tSeed.Second.mem_rename_T\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.merge_rename\tSeed.Second.merge_rename\t[propext]\nAX\tSeed.Second.miss_rename\tSeed.Second.miss_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.obstruction_persists_reach\tSeed.Second.obstruction_persists_reach\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_a\tSeed.Second.rename_a\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_addAssertion\tSeed.Second.rename_addAssertion\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_addTerm\tSeed.Second.rename_addTerm\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_b\tSeed.Second.rename_b\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_givenA_arb\tSeed.Second.rename_givenA_arb\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_givenB_arb\tSeed.Second.rename_givenB_arb\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_givenB_bra\tSeed.Second.rename_givenB_bra\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_id\tSeed.Second.rename_id\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_identify\tSeed.Second.rename_identify\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_remove\tSeed.Second.rename_remove\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_rename\tSeed.Second.rename_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.rename_symm_apply\tSeed.Second.rename_symm_apply\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.result_iff_A\tSeed.Second.result_iff_A\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.result_iff_B\tSeed.Second.result_iff_B\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.size_rename\tSeed.Second.size_rename\t[propext, Classical.choice, Quot.sound]\nAX\tSeed.Second.wf_rename\tSeed.Second.wf_rename\t[propext, Classical.choice, Quot.sound]\n"
+  },
+  "signature_custody": {
+    "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Rename.lean",
+    "source_sha256": "7345c48641a53a32a4952f3cd3900d3c4ef7e98e3f353df489e32429fed9a0b3",
+    "port": "lean4/Imported/GenesisOngoing/Second/Rename.lean",
+    "port_sha256": "557a06c16167db9492980b4c2df8777285c43ffc8272f8f80d5c3437e5e80491",
+    "theorem_signature_count": 37,
+    "theorem_signatures_equal": true,
+    "signatures": {
+      "rename_addTerm": "theorem rename_addTerm (s : St) (t : ℕ) : rename π (s.addTerm t) = (rename π s).addTerm (π t)",
+      "rename_addAssertion": "theorem rename_addAssertion (s : St) (x y : ℕ) : rename π (s.addAssertion x y) = (rename π s).addAssertion (π x) (π y)",
+      "merge_rename": "theorem merge_rename (hπ : Function.Injective π) (u v x : ℕ) : π (merge u v x) = merge (π u) (π v) (π x)",
+      "rename_identify": "theorem rename_identify (hπ : Function.Injective π) (s : St) (u v : ℕ) : rename π (s.identify u v) = (rename π s).identify (π u) (π v)",
+      "mem_rename_T": "theorem mem_rename_T (hπ : Function.Injective π) {s : St} {x : ℕ} : π x ∈ (rename π s).T ↔ x ∈ s.T",
+      "mem_rename_A": "theorem mem_rename_A (hπ : Function.Injective π) {s : St} {x y : ℕ} : (π x, π y) ∈ (rename π s).A ↔ (x, y) ∈ s.A",
+      "Step3.rename": "theorem Step3.rename (hπ : Function.Injective π) {s t : St} (h : Step3 s t) : Step3 (rename π s) (rename π t)",
+      "Reach3.rename": "theorem Reach3.rename (hπ : Function.Injective π) {s t : St} {n : ℕ} (h : Reach3 s t n) : Reach3 (rename π s) (rename π t) n",
+      "size_rename": "theorem size_rename (hπ : Function.Injective π) (s : St) : (rename π s).size = s.size",
+      "rename_rename": "theorem rename_rename (π σ : ℕ → ℕ) (s : St) : rename σ (rename π s) = rename (σ ∘ π) s",
+      "rename_id": "theorem rename_id (s : St) : rename id s = s",
+      "rename_symm_apply": "theorem rename_symm_apply (π : Equiv.Perm ℕ) (s : St) : rename π (rename π.symm s) = s",
+      "legal_rename": "theorem legal_rename (hπ : Function.Injective π) {s : St} (hs : s.Legal) : (rename π s).Legal",
+      "wf_rename": "theorem wf_rename {s : St} (hs : s.WF) : (rename π s).WF",
+      "rename_a": "theorem rename_a (s : St) : (rename π s).a = π s.a",
+      "rename_b": "theorem rename_b (s : St) : (rename π s).b = π s.b",
+      "exists_perm_of_ne": "theorem exists_perm_of_ne {a b : ℕ} (hab : a ≠ b) : ∃ π : Equiv.Perm ℕ, π 0 = a ∧ π 1 = b",
+      "rename_givenA_arb": "theorem rename_givenA_arb (π : Equiv.Perm ℕ) : ((rename π givenA).a, (rename π givenA).b) ∈ (rename π givenA).A",
+      "rename_givenB_arb": "theorem rename_givenB_arb (π : Equiv.Perm ℕ) : ((rename π givenB).a, (rename π givenB).b) ∈ (rename π givenB).A",
+      "rename_givenB_bra": "theorem rename_givenB_bra (π : Equiv.Perm ℕ) : ((rename π givenB).b, (rename π givenB).a) ∈ (rename π givenB).A",
+      "result_iff_A": "theorem result_iff_A (g : St) : (∃ (π : Equiv.Perm ℕ) (n : ℕ), Reach3 (rename π givenA) g n) ↔ (g.Legal ∧ g.WF ∧ g.a ≠ g.b ∧ (g.a, g.b) ∈ g.A)",
+      "result_iff_B": "theorem result_iff_B (g : St) : (∃ (π : Equiv.Perm ℕ) (n : ℕ), Reach3 (rename π givenB) g n) ↔ (g.Legal ∧ g.WF ∧ g.a ≠ g.b ∧ (g.a, g.b) ∈ g.A ∧ (g.b, g.a) ∈ g.A)",
+      "fewest_changes3_every_writing_A": "theorem fewest_changes3_every_writing_A {g : St} (hg : g.Legal) (hgw : g.WF) (hne : g.a ≠ g.b) (hab : (g.a, g.b) ∈ g.A) : (∃ (π : Equiv.Perm ℕ) (n : ℕ), Reach3 (rename π givenA) g n ∧ n + 3 = g.size) ∧ ∀ (π : Equiv.Perm ℕ) (n : ℕ), Reach3 (rename π givenA) g n → g.size ≤ n + 3",
+      "fewest_changes3_every_writing_B": "theorem fewest_changes3_every_writing_B {g : St} (hg : g.Legal) (hgw : g.WF) (hne : g.a ≠ g.b) (hab : (g.a, g.b) ∈ g.A) (hba : (g.b, g.a) ∈ g.A) : (∃ (π : Equiv.Perm ℕ) (n : ℕ), Reach3 (rename π givenB) g n ∧ n + 4 = g.size) ∧ ∀ (π : Equiv.Perm ℕ) (n : ℕ), Reach3 (rename π givenB) g n → g.size ≤ n + 4",
+      "rename_remove": "theorem rename_remove (hπ : Function.Injective π) (s : St) (p : ℕ × ℕ) : rename π (s.remove p) = (rename π s).remove (Prod.map π π p)",
+      "Step.rename": "theorem Step.rename (hπ : Function.Injective π) {s t : St} (h : Step s t) : Step (rename π s) (rename π t)",
+      "Reach.rename": "theorem Reach.rename (hπ : Function.Injective π) {s t : St} {n : ℕ} (h : Reach s t n) : Reach (rename π s) (rename π t) n",
+      "miss_rename": "theorem miss_rename (hπ : Function.Injective π) (s : St) (x y : ℕ) : miss (rename π s) (π x) (π y) = miss s x y",
+      "lostA_rename": "theorem lostA_rename (hπ : Function.Injective π) (s : St) : lostA (rename π s) = lostA s",
+      "lostB_rename": "theorem lostB_rename (hπ : Function.Injective π) (s : St) : lostB (rename π s) = lostB s",
+      "costA_rename": "theorem costA_rename (hπ : Function.Injective π) (s : St) : costA (rename π s) = costA s",
+      "costB_rename": "theorem costB_rename (hπ : Function.Injective π) (s : St) : costB (rename π s) = costB s",
+      "fewest_changes_every_writing_A": "theorem fewest_changes_every_writing_A {g : St} (hg : g.Legal) (hgw : g.WF) : (∃ (π : Equiv.Perm ℕ) (n : ℕ), Reach (rename π givenA) g n ∧ n + 3 = costA g) ∧ ∀ (π : Equiv.Perm ℕ) (n : ℕ), Reach (rename π givenA) g n → costA g ≤ n + 3",
+      "fewest_changes_every_writing_B": "theorem fewest_changes_every_writing_B {g : St} (hg : g.Legal) (hgw : g.WF) : (∃ (π : Equiv.Perm ℕ) (n : ℕ), Reach (rename π givenB) g n ∧ n + 4 = costB g) ∧ ∀ (π : Equiv.Perm ℕ) (n : ℕ), Reach (rename π givenB) g n → costB g ≤ n + 4",
+      "ReachNoRemove.toReach": "theorem ReachNoRemove.toReach {s t : St} {u₀ v₀ u v n : ℕ} (h : ReachNoRemove s u₀ v₀ t u v n) : Reach s t n",
+      "ReachNoRemove.obstruction_persists": "theorem ReachNoRemove.obstruction_persists {s t : St} {u₀ v₀ u v n : ℕ} (h : ReachNoRemove s u₀ v₀ t u v n) (hs : s.Legal) (huv₀ : (u₀, v₀) ∈ s.A) : (u, v) ∈ t.A ∧ u ≠ v ∧ ¬ (t.identify u v).Legal",
+      "obstruction_persists_reach": "theorem obstruction_persists_reach {s t : St} {n : ℕ} (h : Reach s t n) (hs : s.Legal) {u₀ v₀ : ℕ} (huv₀ : (u₀, v₀) ∈ s.A) : (∃ u v, ReachNoRemove s u₀ v₀ t u v n ∧ (u, v) ∈ t.A ∧ u ≠ v ∧ ¬ (t.identify u v).Legal) ∨ ∃ (m k : ℕ) (mid : St) (u v : ℕ), m + 1 + k = n ∧ ReachNoRemove s u₀ v₀ mid u v m ∧ (u, v) ∈ mid.A ∧ Reach (mid.remove (u, v)) t k"
+    }
+  },
+  "build_log": "lake +leanprover/lean4:v4.35.0 build Imported.GenesisOngoing.Second.Rename completed successfully (dependencies included)",
+  "replay_plan": "dag/research/genesis_rename_compatibility_plan.json",
+  "audit_source": "import Lean\nimport Imported.GenesisOngoing.Second.Rename\nopen Lean Elab Command in\n#eval show CommandElabM Unit from do\n  let env ← getEnv\n  match env.getModuleIdx? \"Imported.GenesisOngoing.Second.Rename\".toName with\n  | none => IO.println \"MODULE-NOT-FOUND\"\n  | some idx =>\n    let cited : Array String := #[\"Seed.Second.Reach.rename\", \"Seed.Second.Reach3.rename\", \"Seed.Second.ReachNoRemove.obstruction_persists\", \"Seed.Second.ReachNoRemove.toReach\", \"Seed.Second.Step.rename\", \"Seed.Second.Step3.rename\", \"Seed.Second.costA_rename\", \"Seed.Second.costB_rename\", \"Seed.Second.exists_perm_of_ne\", \"Seed.Second.fewest_changes3_every_writing_A\", \"Seed.Second.fewest_changes3_every_writing_B\", \"Seed.Second.fewest_changes_every_writing_A\", \"Seed.Second.fewest_changes_every_writing_B\", \"Seed.Second.legal_rename\", \"Seed.Second.lostA_rename\", \"Seed.Second.lostB_rename\", \"Seed.Second.mem_rename_A\", \"Seed.Second.mem_rename_T\", \"Seed.Second.merge_rename\", \"Seed.Second.miss_rename\", \"Seed.Second.obstruction_persists_reach\", \"Seed.Second.rename_a\", \"Seed.Second.rename_addAssertion\", \"Seed.Second.rename_addTerm\", \"Seed.Second.rename_b\", \"Seed.Second.rename_givenA_arb\", \"Seed.Second.rename_givenB_arb\", \"Seed.Second.rename_givenB_bra\", \"Seed.Second.rename_id\", \"Seed.Second.rename_identify\", \"Seed.Second.rename_remove\", \"Seed.Second.rename_rename\", \"Seed.Second.rename_symm_apply\", \"Seed.Second.result_iff_A\", \"Seed.Second.result_iff_B\", \"Seed.Second.size_rename\", \"Seed.Second.wf_rename\"]\n    let names := env.header.moduleData[idx.toNat]!.constNames\n    let mut anyMiss := false\n    for s in cited do\n      -- a cited symbol resolves to a constant whose full name is the symbol or ends in \".\" ++ symbol (the\n      -- evidence map's rule). All matches are printed; the driver treats a leaf with several matches and no\n      -- exact one as ambiguous, and a symbol with no match as unresolved. No other fallback.\n      let mut hit := false\n      for n in names do\n        let ns := n.toString\n        if !n.isInternal && (ns == s || ns.endsWith (\".\" ++ s)) then\n          hit := true\n          let axs ← collectAxioms n\n          IO.println s!\"AX\\t{s}\\t{ns}\\t{axs.toList.map toString}\"\n      if !hit then\n        anyMiss := true\n        IO.println s!\"UNRESOLVED\\t{s}\"\n    if cited.isEmpty || anyMiss then\n      -- extra information only: every user-facing theorem the file declares. It never sets the pass flag of\n      -- a row whose cited symbols include one that did not resolve.\n      for n in names do\n        if !n.isInternal then\n          match env.find? n with\n          | some (.thmInfo _) =>\n            let axs ← collectAxioms n\n            IO.println s!\"AX\\t*\\t{n.toString}\\t{axs.toList.map toString}\"\n          | _ => pure ()\n",
+  "historical_failure": {
+    "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Rename.lean",
+    "unchanged": true,
+    "receipt": "dag/research/genesis_merged_20261023_validation.json#original_source_failure",
+    "current_entry_point": "Imported.GenesisOngoing.Second.Rename",
+    "scope": "Archived direct source still has Lean 4.35.0 proof-script incompatibilities; its historical failure is retained, not reclassified as success."
+  },
+  "setup_attempts": [
+    {
+      "status": "excluded from proof evidence",
+      "reason": "Initial replay used relative work paths: module build succeeded but axiom audit could not find its scratch file. The absolute-path replay above passed."
+    }
+  ],
+  "node_status_changes": [],
+  "scope_fence_changes": [],
+  "integrated_rebuild": {
+    "base": "051091f7b6be583969482d323d4fac3e36b6ea8c",
+    "command": "lake +leanprover/lean4:v4.35.0 build Imported.GenesisOngoing.Second.Rename",
+    "exit_code": 0,
+    "output": "⚠ [3137/3145] Replayed Imported.GenesisOngoing.H3V7N5QF.Basic\nwarning: Imported\\GenesisOngoing\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: Imported\\GenesisOngoing\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Image` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: Imported\\GenesisOngoing\\H3V7N5QF\\Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\n⚠ [3140/3145] Replayed Imported.GenesisOngoing.H3V7N5QF.Paths\nwarning: Imported/GenesisOngoing/H3V7N5QF/Paths.lean:158:18: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\n⚠ [3145/3145] Replayed Imported.GenesisOngoing.Second.Rename\nwarning: Imported/GenesisOngoing/Second/Rename.lean:59:8: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: Imported/GenesisOngoing/Second/Rename.lean:59:18: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nBuild completed successfully (3145 jobs).\n",
+    "audited_source_and_imports": "Maintained port source unchanged; the original axiom audit above remains bound to its committed bytes. No additional source theorem claimed."
+  },
+  "dependency_custody": [
+    {
+      "module": "Imported.GenesisOngoing.H3V7N5QF.Answers",
+      "source": "lean4/Imported/GenesisOngoing/H3V7N5QF/Answers.lean",
+      "sha256": "2251e4188422c85595f3d9008098ea59306fcb583e81de00080a8b36650e0b3b",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.H3V7N5QF.Basic",
+      "source": "lean4/Imported/GenesisOngoing/H3V7N5QF/Basic.lean",
+      "sha256": "e8ed2236449a369d0736cbef29e31910d096b89ab7b98a468d7e0001ce509902",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.H3V7N5QF.Cost",
+      "source": "lean4/Imported/GenesisOngoing/H3V7N5QF/Cost.lean",
+      "sha256": "9700381f45df6ad5eabc77142f4a5c77edc93298bded5247f7afc11c33101baa",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.H3V7N5QF.Finite",
+      "source": "lean4/Imported/GenesisOngoing/H3V7N5QF/Finite.lean",
+      "sha256": "4549d09889693c3cf5f962d29057f4fad3028e55bd48a12dbded4feef446aa1d",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.H3V7N5QF.Paths",
+      "source": "lean4/Imported/GenesisOngoing/H3V7N5QF/Paths.lean",
+      "sha256": "fae639f2f5edfbefafb06df750cba34a445d978ed3b9cccddf951aac61a6f32d",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.Second.Carry",
+      "source": "lean4/Imported/GenesisOngoing/Second/Carry.lean",
+      "sha256": "6d7c19d48be69a2d3294f8a35763d53e0f77733e1bae5c83eb319df2e50ab65e",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.Second.Cost",
+      "source": "lean4/Imported/GenesisOngoing/Second/Cost.lean",
+      "sha256": "bcdd11e4b6ab8e96711732521ce4abdecbe60699d3f726c2ebcc39a4082299f5",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.Second.Rename",
+      "source": "lean4/Imported/GenesisOngoing/Second/Rename.lean",
+      "sha256": "557a06c16167db9492980b4c2df8777285c43ffc8272f8f80d5c3437e5e80491",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    },
+    {
+      "module": "Imported.GenesisOngoing.Second.Step",
+      "source": "lean4/Imported/GenesisOngoing/Second/Step.lean",
+      "sha256": "6e171561cef55105dda8b88931c4b2c1b9f2e2c9a51aa4736ea57b888139d3f1",
+      "committed_lf": true,
+      "unchanged_since_axiom_audit": true
+    }
+  ],
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

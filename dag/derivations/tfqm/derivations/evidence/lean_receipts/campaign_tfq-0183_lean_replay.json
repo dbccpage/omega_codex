@@ -1,0 +1,72 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T13:08:52Z",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed to the count triple 4, 4, 1. Then 4 - 4 + 1 = 1 and (4 - 1) - (4 - 1) = 0. Also (1 + 1) mod 2 = 0, 4 * 2 = 8, 8 mod 2 = 0, and 4 is not 2. The 2026-10-26 lake build of TetronFourModeCounts exited 0 in 18.343 seconds, with the module job at 970 ms. Each printed axiom list is empty. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/TetronFourModeCounts.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the counts 4, 4 and 1, the value 4 - 4 + 1 = 1, the value (4 - 1) - (4 - 1) = 0, the value (1 + 1) mod 2 = 0, the value 4 * 2 = 8, the value 8 mod 2 = 0, and the separation 4 is not 2. A superconducting device, a physical Majorana zero mode, noise sweeps as an authority terminal, and the GF(2) matrix rank of any larger grid stay outside this module. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "a18510cc764c93d2e57c8e70266aa63c44c60655dadf1585fecc2b3b5e0b8a13",
+    "library": "TetronFourModeCounts (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build TetronFourModeCounts",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "TetronFourModeCounts",
+        "dag_node": "TFQ-0183",
+        "source": "lean4/TetronFourModeCounts.lean",
+        "sha256": "be968a778d98f66735c626d11be80db87270f5e7a4b4c79bc5b7cd9221e9e612",
+        "sha256_after_build": "be968a778d98f66735c626d11be80db87270f5e7a4b4c79bc5b7cd9221e9e612",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 970,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "TetronFourModeCounts.counts",
+          "TetronFourModeCounts.eulerChar",
+          "TetronFourModeCounts.bettiArithmetic",
+          "TetronFourModeCounts.cornerParity",
+          "TetronFourModeCounts.fourNeTwo"
+        ],
+        "axioms": {
+          "TetronFourModeCounts.counts": [],
+          "TetronFourModeCounts.eulerChar": [],
+          "TetronFourModeCounts.bettiArithmetic": [],
+          "TetronFourModeCounts.cornerParity": [],
+          "TetronFourModeCounts.fourNeTwo": []
+        },
+        "output": "'TetronFourModeCounts.counts' does not depend on any axioms\n'TetronFourModeCounts.eulerChar' does not depend on any axioms\n'TetronFourModeCounts.bettiArithmetic' does not depend on any axioms\n'TetronFourModeCounts.cornerParity' does not depend on any axioms\n'TetronFourModeCounts.fourNeTwo' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/tfq-0183.py"
+    ],
+    "exit_code": 0,
+    "output": "four_mode modes=4 channels=4 islands=1 euler=1 betti_arith=0 corner_mod=0 ends=8 rank_d0=3 rank_d1=1 dim_h1=0 failures=0\nTFQ-0183 INDEPENDENT CHECKER PASSED: checks=482 failed=0\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

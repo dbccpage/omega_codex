@@ -1,0 +1,316 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "cb6a51b809828fbafc304feab6a03ba38d126068",
+  "checked_at": "2026-10-23",
+  "proof_boundary": "Checked positive rational normalization of supplied Gaussian-rational doublets, typed unit doublets/phases, compositional unit action and normalization/matrix covariance. Rational roots are supplied, not guaranteed to exist; no determinant/unitarity or continuum field theorem.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "57344fdfae98eff54a6290a316a98e27ca6bde354a1be8eef92dbbf588385894",
+    "library": "DressingFieldElectroweakContinuumFence (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; gitignored)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache; junction removed before commit",
+    "command": "lake --no-cache -d lean4 build DressingFieldElectroweakContinuumFence",
+    "cwd": ".",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DressingFieldElectroweakContinuumFence",
+        "dag_node": "DFM-ELECTROWEAK-CONTINUUM-FENCE",
+        "source": "lean4/DressingFieldElectroweakContinuumFence.lean",
+        "sha256": "e41bab58fa9c70e42c75c4a1536a733ec301adbccfa7673e33b6282c13a19a89",
+        "sha256_after_build": "e41bab58fa9c70e42c75c4a1536a733ec301adbccfa7673e33b6282c13a19a89",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DressingFieldElectroweakContinuumFence.Normalization.check_accepts",
+          "DressingFieldElectroweakContinuumFence.Normalization.check_preserves",
+          "DressingFieldElectroweakContinuumFence.Normalization.check_success_iff",
+          "DressingFieldElectroweakContinuumFence.Normalization.Input.normalize",
+          "DressingFieldElectroweakContinuumFence.Normalization.UnitPhase.act",
+          "DressingFieldElectroweakContinuumFence.Normalization.UnitPhase.compose",
+          "DressingFieldElectroweakContinuumFence.Normalization.Input.act",
+          "DressingFieldElectroweakContinuumFence.Normalization.action_composes",
+          "DressingFieldElectroweakContinuumFence.Normalization.normalize_covariant",
+          "DressingFieldElectroweakContinuumFence.Normalization.matrix_covariant",
+          "DressingFieldElectroweakContinuumFence.GR.mul_comm",
+          "DressingFieldElectroweakContinuumFence.GR.conj_mul",
+          "DressingFieldElectroweakContinuumFence.GR.norm2_mul",
+          "DressingFieldElectroweakContinuumFence.GR.negConj_mul_conj",
+          "DressingFieldElectroweakContinuumFence.GR.div_mul",
+          "DressingFieldElectroweakContinuumFence.Dub.v2_scale",
+          "DressingFieldElectroweakContinuumFence.unnormalized_covariance",
+          "DressingFieldElectroweakContinuumFence.div_rightDiag",
+          "DressingFieldElectroweakContinuumFence.unit_shares_norm",
+          "DressingFieldElectroweakContinuumFence.unit_normalized_covariance",
+          "DressingFieldElectroweakContinuumFence.witness_three_fifths",
+          "DressingFieldElectroweakContinuumFence.nonunit_normalized_entries_differ"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DressingFieldElectroweakContinuumFence.Normalization.check_accepts": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.check_preserves": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.check_success_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.Input.normalize": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.UnitPhase.act": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.UnitPhase.compose": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.Input.act": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.action_composes": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.normalize_covariant": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Normalization.matrix_covariant": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.GR.mul_comm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.GR.conj_mul": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.GR.norm2_mul": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.GR.negConj_mul_conj": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.GR.div_mul": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.Dub.v2_scale": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.unnormalized_covariance": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.div_rightDiag": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.unit_shares_norm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.unit_normalized_covariance": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.witness_three_fifths": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldElectroweakContinuumFence.nonunit_normalized_entries_differ": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "stdout": "\u26a0 [841/842] Built DressingFieldElectroweakContinuumFence (11s)\nwarning: DressingFieldElectroweakContinuumFence.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldElectroweakContinuumFence.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldElectroweakContinuumFence.lean:176:5: Variable name `hn` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hn\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\ninfo: DressingFieldElectroweakContinuumFence.lean:295:0: 'DressingFieldElectroweakContinuumFence.Normalization.check_accepts' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:296:0: 'DressingFieldElectroweakContinuumFence.Normalization.check_preserves' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:297:0: 'DressingFieldElectroweakContinuumFence.Normalization.check_success_iff' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:298:0: 'DressingFieldElectroweakContinuumFence.Normalization.Input.normalize' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:299:0: 'DressingFieldElectroweakContinuumFence.Normalization.UnitPhase.act' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:300:0: 'DressingFieldElectroweakContinuumFence.Normalization.UnitPhase.compose' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:301:0: 'DressingFieldElectroweakContinuumFence.Normalization.Input.act' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:302:0: 'DressingFieldElectroweakContinuumFence.Normalization.action_composes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:303:0: 'DressingFieldElectroweakContinuumFence.Normalization.normalize_covariant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:304:0: 'DressingFieldElectroweakContinuumFence.Normalization.matrix_covariant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:305:0: 'DressingFieldElectroweakContinuumFence.GR.mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:306:0: 'DressingFieldElectroweakContinuumFence.GR.conj_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:307:0: 'DressingFieldElectroweakContinuumFence.GR.norm2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:308:0: 'DressingFieldElectroweakContinuumFence.GR.negConj_mul_conj' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:309:0: 'DressingFieldElectroweakContinuumFence.GR.div_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:310:0: 'DressingFieldElectroweakContinuumFence.Dub.v2_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:311:0: 'DressingFieldElectroweakContinuumFence.unnormalized_covariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:312:0: 'DressingFieldElectroweakContinuumFence.div_rightDiag' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:313:0: 'DressingFieldElectroweakContinuumFence.unit_shares_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:314:0: 'DressingFieldElectroweakContinuumFence.unit_normalized_covariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:315:0: 'DressingFieldElectroweakContinuumFence.witness_three_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:316:0: 'DressingFieldElectroweakContinuumFence.nonunit_normalized_entries_differ' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (842 jobs).\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 12,
+    "expected_declarations": [
+      "DressingFieldElectroweakContinuumFence.GR.mul_comm",
+      "DressingFieldElectroweakContinuumFence.GR.conj_mul",
+      "DressingFieldElectroweakContinuumFence.GR.norm2_mul",
+      "DressingFieldElectroweakContinuumFence.GR.negConj_mul_conj",
+      "DressingFieldElectroweakContinuumFence.GR.div_mul",
+      "DressingFieldElectroweakContinuumFence.Dub.v2_scale",
+      "DressingFieldElectroweakContinuumFence.unnormalized_covariance",
+      "DressingFieldElectroweakContinuumFence.div_rightDiag",
+      "DressingFieldElectroweakContinuumFence.unit_shares_norm",
+      "DressingFieldElectroweakContinuumFence.unit_normalized_covariance",
+      "DressingFieldElectroweakContinuumFence.witness_three_fifths",
+      "DressingFieldElectroweakContinuumFence.nonunit_normalized_entries_differ"
+    ],
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "historical_replays": [
+    {
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lakefile_sha256": "57344fdfae98eff54a6290a316a98e27ca6bde354a1be8eef92dbbf588385894",
+      "library": "DressingFieldElectroweakContinuumFence (lean_lib in lean4/lakefile.lean; not a default target)",
+      "build_directory": "lean4/b (lakefile buildDir; gitignored)",
+      "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache; junction removed before commit",
+      "command": "lake build DressingFieldElectroweakContinuumFence",
+      "cwd": "lean4",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "results": [
+        {
+          "module": "DressingFieldElectroweakContinuumFence",
+          "dag_node": "DFM-ELECTROWEAK-CONTINUUM-FENCE",
+          "source": "lean4/DressingFieldElectroweakContinuumFence.lean",
+          "sha256": "d774d31b1966ef59e1c5043a48ed692f6b9ba84dbe438350661ac1b5ce326034",
+          "sha256_after_build": "d774d31b1966ef59e1c5043a48ed692f6b9ba84dbe438350661ac1b5ce326034",
+          "source_unchanged_during_build": true,
+          "exit_code": 0,
+          "seconds": 25.58,
+          "admission_scan_passed": true,
+          "axiom_audit_passed": true,
+          "anchors": [
+            "DressingFieldElectroweakContinuumFence.GR.mul_comm",
+            "DressingFieldElectroweakContinuumFence.GR.conj_mul",
+            "DressingFieldElectroweakContinuumFence.GR.norm2_mul",
+            "DressingFieldElectroweakContinuumFence.GR.negConj_mul_conj",
+            "DressingFieldElectroweakContinuumFence.GR.div_mul",
+            "DressingFieldElectroweakContinuumFence.Dub.v2_scale",
+            "DressingFieldElectroweakContinuumFence.unnormalized_covariance",
+            "DressingFieldElectroweakContinuumFence.div_rightDiag",
+            "DressingFieldElectroweakContinuumFence.unit_shares_norm",
+            "DressingFieldElectroweakContinuumFence.unit_normalized_covariance",
+            "DressingFieldElectroweakContinuumFence.witness_three_fifths",
+            "DressingFieldElectroweakContinuumFence.nonunit_normalized_entries_differ"
+          ],
+          "anchors_reported": true,
+          "axioms": {
+            "DressingFieldElectroweakContinuumFence.GR.mul_comm": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.GR.conj_mul": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.GR.norm2_mul": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.GR.negConj_mul_conj": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.GR.div_mul": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.Dub.v2_scale": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.unnormalized_covariance": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.div_rightDiag": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.unit_shares_norm": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.unit_normalized_covariance": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.witness_three_fifths": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "DressingFieldElectroweakContinuumFence.nonunit_normalized_entries_differ": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          "hash_basis": "LF source bytes, equal to the compiled source",
+          "output": "info: DressingFieldElectroweakContinuumFence.lean:195:0: 'DressingFieldElectroweakContinuumFence.GR.mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:196:0: 'DressingFieldElectroweakContinuumFence.GR.conj_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:197:0: 'DressingFieldElectroweakContinuumFence.GR.norm2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:198:0: 'DressingFieldElectroweakContinuumFence.GR.negConj_mul_conj' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:199:0: 'DressingFieldElectroweakContinuumFence.GR.div_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:200:0: 'DressingFieldElectroweakContinuumFence.Dub.v2_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:201:0: 'DressingFieldElectroweakContinuumFence.unnormalized_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:202:0: 'DressingFieldElectroweakContinuumFence.div_rightDiag' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:203:0: 'DressingFieldElectroweakContinuumFence.unit_shares_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:204:0: 'DressingFieldElectroweakContinuumFence.unit_normalized_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:205:0: 'DressingFieldElectroweakContinuumFence.witness_three_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldElectroweakContinuumFence.lean:206:0: 'DressingFieldElectroweakContinuumFence.nonunit_normalized_entries_differ' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (842 jobs).\n"
+        }
+      ]
+    }
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

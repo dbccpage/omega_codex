@@ -1,0 +1,56 @@
+{
+  "AuthorityEffect": "None",
+  "timestamp": "2026-11-05T04:11:15.366053+00:00",
+  "inputs": [
+    {
+      "path": ".fugu_run/assessment_v1.md",
+      "sha256": "272890ac049dc4eb2629d27e07fc0d2013cd48e711fd9ed5888b7d662ed28a16",
+      "bytes": 9229
+    },
+    {
+      "path": ".fugu_run/everett_from_weights_math_only.md",
+      "sha256": "7dad0ed58f21b45213a7a33c6ba1e04ae5742bf582b70bfe84a0abca77c48525",
+      "bytes": 17412
+    },
+    {
+      "path": ".fugu_run/run_u_prompt.md",
+      "sha256": "afcb9a09b09f5c552872b3cd3fe18461559ed927532291b7bc83cbf6ea24e487",
+      "bytes": 2506
+    },
+    {
+      "path": ".fugu_run/run_u_referee.py",
+      "sha256": "66f8bd3cd1fbc93d5cc76617888023285b1496093df499e21a23146aa830c53d",
+      "bytes": 1718
+    },
+    {
+      "path": ".fugu_run/run_u_report.md",
+      "sha256": "61b7f620fa821cfc82a3578050bfae315282e1376d664d5c625ce482108629c3",
+      "bytes": 23755
+    },
+    {
+      "path": ".fugu_run/run_u_usage.json",
+      "sha256": "4f569b2c4a08d36f85c8f9ee852ac054af327bb9c5a28f0b5b20b60a964e662e",
+      "bytes": 679
+    }
+  ],
+  "recorded_model": "sakana/run_u-ultra-v2",
+  "field_example": {
+    "amplitude": "-8*sqrt(2)/17 - 3/17",
+    "complement_amplitude": "12/17 - 2*sqrt(2)/17",
+    "norm_sum": "1",
+    "weight": "48*sqrt(2)/289 + 137/289",
+    "conjugate_weight": "137/289 - 48*sqrt(2)/289",
+    "verified_scope": "Exact symbolic arithmetic for the displayed Q(sqrt2) example."
+  },
+  "decisions": {
+    "atlas": "Retain drafts, generated critique, prompt and run receipt together as research provenance, with source claims mapped before publication.",
+    "education": "Extract the corrected report-fiber/interference examples and explicit-hypothesis exercises. Review the empirical and decision-theoretic claims before teaching them as conclusions.",
+    "current_location": "Keep the supplied packet intact while its claims are reconciled. This assessment introduces a single reading entry point."
+  },
+  "unverified_claims": [
+    "Full field-dependent Born classification and the precise Deutsch-Wallace axiom correspondence.",
+    "Literature-wide assertions, empirical bounds and publication/novelty/timeline predictions.",
+    "Each [L] label's exact theorem statement, hypotheses and current build receipt."
+  ],
+  "assessment_readme_sha256": "1591d421ecf4f88671d53bf7b702ffca820714ff45b48463f91942839c3dc6bf"
+}

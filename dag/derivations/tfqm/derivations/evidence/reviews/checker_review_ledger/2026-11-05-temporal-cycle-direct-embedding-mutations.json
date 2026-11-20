@@ -1,0 +1,1008 @@
+{
+  "AuthorityEffect": "None",
+  "baseline": {
+    "output": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 26.965s\n\nOK\n",
+    "returncode": 0
+  },
+  "inputs_sha256": {
+    ".review_work/run_temporal_mutations.py": "4a0f842d7b37082e6ae2a209b6664e4a75c2da0f6582310f826a9089ea927769",
+    "dag/derivations/implementation/checker_support/binary_frame_system.py": "843503239990f18ad076a7c5078fd084d73be12cd8314a5e9ae8f20bd6a77eb8",
+    "dag/derivations/implementation/checker_support/binary_sign_cochain.py": "b1540901c370f9464ba425922b3093507bb335c1e2ba3f08029a7b3065fa3e77",
+    "dag/derivations/implementation/checker_support/bond_graph.py": "156c9d929b5cfcfaeb846067c06ed87fd4adcf9df5575f83fbab79d147c86fa4",
+    "dag/derivations/implementation/checker_support/boundary.py": "80bc02d14a92fded8dffdecee50e5cafb8eebe5ac34b11c56197950f8442c708",
+    "dag/derivations/implementation/checker_support/cases.py": "0b49d210e9c6a80c4ec3f513a4ec75c5f9df47e407c4e7e150b228b243a3210b",
+    "dag/derivations/implementation/checker_support/cech_complex.py": "6f973fc65d6fa66ebb9078c6cc1af60683a5150b97b5510ca853517b650227dd",
+    "dag/derivations/implementation/checker_support/center_orbit.py": "636ef93743bf7456fce796d6ad350a4a5da2a5b475640f286d754db98842c678",
+    "dag/derivations/implementation/checker_support/diagonal_constraint.py": "0a6fe16223f178f266b9331f05dce342cd72a591a00181b5adb8e600ef6fedeb",
+    "dag/derivations/implementation/checker_support/domains.py": "eda1a8c3119462269574e2045d1af908061db2df23a9d1dc9e8f25aa17b33c73",
+    "dag/derivations/implementation/checker_support/empirical_model.py": "612562ec192efe40b5b9a0bb151486d4e77caf399bd853d2da712f5ca465172c",
+    "dag/derivations/implementation/checker_support/equatorial_ray_geometry.py": "ae4f3583fc892bcbfa5ed5acacdc41b88c09f2f4fe0a4811a12ec48d5c503622",
+    "dag/derivations/implementation/checker_support/exact_json_document.py": "e162590c25fab02fe87d73bc50f1e52e8083580b9faafae14ba4c50b8efb9f8c",
+    "dag/derivations/implementation/checker_support/exact_linear_program.py": "c771280ccd6473deaa011e37ca22c3e1856ccb9fbd2025580c81b87a0513f65f",
+    "dag/derivations/implementation/checker_support/gaussian_expression.py": "90aae7959a8ef6c30cc177a0322597334a8cae7d6abe0f9e771ce5ef5b19236d",
+    "dag/derivations/implementation/checker_support/gaussian_matrix.py": "90585266c6392dc3b616dacc23e7a64ad92ab21c8e11e3ffe57ce02c034a3b40",
+    "dag/derivations/implementation/checker_support/gaussian_matrix2.py": "df37dd6ab6204096f9bd154340591fc859ded52a5566ad228ec71063e12f5693",
+    "dag/derivations/implementation/checker_support/gaussian_rational.py": "82d19219de482a89cf5ad17b5b5d3a13dde8589705c4e8beacd6eaa083d40b76",
+    "dag/derivations/implementation/checker_support/gaussian_vector3.py": "7499bff94cb4a71a8dc8e4fa7ed3e08a00ac3a0e5096f925eb3e10b290f8a23e",
+    "dag/derivations/implementation/checker_support/happy_boundary.py": "5b5d7a13c37cdadc7272e2255c71355b0d58a69b8c94fc7fa8079746b3c7190b",
+    "dag/derivations/implementation/checker_support/hermitian_tomography.py": "df1760dcfb384e13a48fc572613d6d25fe051361d6ab77954dec083f498e2c69",
+    "dag/derivations/implementation/checker_support/hubbard_determinants.py": "9acddc054fa0de08d42e5651a6d444fa0b92a5ff0cbc04d748c70661fa51b5c2",
+    "dag/derivations/implementation/checker_support/hubbard_transfer.py": "71d83a109b587932f961b5e3f82650056ffbe0a2ed30b19e37b5a7cdaa963b39",
+    "dag/derivations/implementation/checker_support/inert_prime_residual.py": "55f11b7d004c29e7feb7b44461117c003821ee7781fd940e973eb8a02f3b57aa",
+    "dag/derivations/implementation/checker_support/integer_quadratic_equation.py": "7c8ae4c920631ff105ba510ce3eea40b223e3eac9af6f30988375d53770fc9d4",
+    "dag/derivations/implementation/checker_support/linear_program_certificate.py": "cfe2167737de71125118fb749a6e9ba5a2501cbee49ebc7828d2d55cc81636dc",
+    "dag/derivations/implementation/checker_support/measurement_scenario.py": "c441ba2036eca8083869d4b0fb4a49fdbc84638ca29b3cd2e90f8a07b5d71a3c",
+    "dag/derivations/implementation/checker_support/mutation_case.py": "b9e2e9e560a42cad70c9d61611d17279e5ceac7bd08d529c79f4363324d59d3a",
+    "dag/derivations/implementation/checker_support/orthogonal_gaussian_pair.py": "e5402c6601acc653d2958eb28e46bf0cc99e7616b2a9bcbc5f82611eba5f78d3",
+    "dag/derivations/implementation/checker_support/outcome.py": "b9aec1bf9505b6deb48be3bde206c8466b129dc939abe7f430830e43126bc42d",
+    "dag/derivations/implementation/checker_support/rational_determinant.py": "ae67cb13fcbb9afc6a7e0ec1ffaa3109ea8fde1d8911cd64b0fa108294257d97",
+    "dag/derivations/implementation/checker_support/rational_inverse.py": "4eadfd4b793e62a415d7d2da05964e4af8c46edfd7e59d54f86b93f29f326b9b",
+    "dag/derivations/implementation/checker_support/rational_matrix.py": "91a6d2d7ac3cdf7693ff863075046fc8dc9a6843fcc9c564a890b942c076b1ce",
+    "dag/derivations/implementation/checker_support/signed_triangle.py": "f5432fcdc944d75bf124bcc8362466a31ac6d647786073d3c03549454304d49f",
+    "dag/derivations/implementation/checker_support/simplex_tableau.py": "c5254540e60b3bd68f8bd7776162878d6a919724f88b2098f9874bb980d2c145",
+    "dag/derivations/implementation/checker_support/temporal_cycle.py": "8e4007db92d89c00622229b65a464e61949a55f04ce24702e56dcecb58ef2818",
+    "dag/derivations/implementation/checker_support/wilson_operator.py": "6f0778a64a1fbb68e179005643278b3322d313de98c26659d180cba1fa340015",
+    "dag/derivations/26_fsp/checks/fsp-imaginary-mu-real-det.py": "ab094f550383685c6198ab4a2ffc96e707c9ef75d18d704dada8872b4ead374a",
+    "dag/derivations/implementation/checker_tests/run_support_mutations.py": "07492acec164220928211177329693c321aa3f3ed2903b1100bd8df3476a90bb",
+    "dag/derivations/implementation/checker_tests/temporal_cycle_mutations.json": "514ca0ffe53070e1d5a5af7c119580ee7ab174e3beb5c06ec31e7fdfc8f09c37",
+    "dag/derivations/implementation/checker_tests/test_temporal_cycles.py": "f817bb82681f6966ec0efe062e39d543a53ae0dbaf61fdb0d0db8bd182b8c67c",
+    "reviews/repository_file_review/2026-11-05-temporal-cycle-initial-review.json": "3700627b2b8a0285ce2e766d48167742e250c7b21755039f19efa2275b71e70c"
+  },
+  "mutants": [
+    {
+      "identity": "scalar-text-evaluation",
+      "mutant_sha256": "6418fbd06838a69496b995831edf91640c362c734187deb4c17a526a60fe4b5e",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_text_and_foreign_hooks_are_never_executed (__main__.TemporalCycleTests.test_text_and_foreign_hooks_are_never_executed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 92, in test_text_and_foreign_hooks_are_never_executed\n    self.refused(decode(text))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_text_and_foreign_hooks_are_never_executed"
+      ]
+    },
+    {
+      "identity": "scalar-preflight-skipped",
+      "mutant_sha256": "0df347704e76ff710a7aef9b806f88bf712ee6964ff7b7d8a082cf3bc59fc589",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_shape_preflight_before_expression_evaluation (__main__.TemporalCycleTests.test_shape_preflight_before_expression_evaluation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 126, in test_shape_preflight_before_expression_evaluation\n    self.refused(decode(oversized),'resource')\n                 ~~~~~~^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 87, in decode\n    return evaluate(_decode, value)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 83, in _decode\n    return _value(cast(sp.Expr, value))\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1176, in __call__\n    return self._mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1180, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1241, in _execute_mock_call\n    raise effect\nRuntimeError: must not evaluate\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_shape_preflight_before_expression_evaluation"
+      ]
+    },
+    {
+      "identity": "scalar-depth-limit",
+      "mutant_sha256": "a8aede2ac11b5e7c5568d98c76b8468d133828396a01ac06e118bb090e7c4b75",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_node_depth_power_and_component_budgets (__main__.TemporalCycleTests.test_node_depth_power_and_component_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 135, in test_node_depth_power_and_component_budgets\n    self.refused(decode(expression),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_node_depth_power_and_component_budgets"
+      ]
+    },
+    {
+      "identity": "scalar-node-limit",
+      "mutant_sha256": "6ef7d2bb1bbabd8ec3e036fdb4be019749b3d4247d5786b4f82e056c023118d3",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_node_depth_power_and_component_budgets (__main__.TemporalCycleTests.test_node_depth_power_and_component_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 131, in test_node_depth_power_and_component_budgets\n    self.refused(decode(sp.Add(*([sp.Integer(1)]*64),evaluate=False)),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_node_depth_power_and_component_budgets"
+      ]
+    },
+    {
+      "identity": "scalar-symbol-admitted",
+      "mutant_sha256": "2e7bb0501884e9a8a7c8fb6d9baa9eb2deb38b673fb92eb59a1cbd96fad950f4",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_grammar_refusals_and_zero_negative_power (__main__.TemporalCycleTests.test_grammar_refusals_and_zero_negative_power)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 118, in test_grammar_refusals_and_zero_negative_power\n    self.refused(decode(expression))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_grammar_refusals_and_zero_negative_power"
+      ]
+    },
+    {
+      "identity": "scalar-component-prescreen",
+      "mutant_sha256": "b6ce9a7d6e34a579a483fc77f8e2e84c6f7737b19b8977658af963f7d7b37e6a",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_node_depth_power_and_component_budgets (__main__.TemporalCycleTests.test_node_depth_power_and_component_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 145, in test_node_depth_power_and_component_budgets\n    self.refused(decode(expression),'resource')\n                 ~~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 85, in decode\n    return evaluate(_decode, value)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 80, in _decode\n    _shape(value, 0, 64)\n    ~~~~~~^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 33, in _shape\n    _atom(cast(sp.Rational, value))\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 25, in _atom\n    return Q(int(value.p), int(value.q))\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1176, in __call__\n    return self._mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1180, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1241, in _execute_mock_call\n    raise effect\nRuntimeError: must not construct Fraction\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_node_depth_power_and_component_budgets"
+      ]
+    },
+    {
+      "identity": "scalar-power-atom-guard",
+      "mutant_sha256": "1fc637b7c1516166113f0df56b766413ee23dd9b0d245c1ddd2f03112dba0bdc",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_grammar_refusals_and_zero_negative_power (__main__.TemporalCycleTests.test_grammar_refusals_and_zero_negative_power)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 118, in test_grammar_refusals_and_zero_negative_power\n    self.refused(decode(expression))\n                 ~~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 87, in decode\n    return evaluate(_decode, value)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 82, in _decode\n    _shape(value, 0, 64)\n    ~~~~~~^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 47, in _shape\n    exponent = _atom(expression.args[1])\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 25, in _atom\n    numerator = rational(int(value.p), \"expression numerator\").numerator\n                             ^^^^^^^\nAttributeError: 'ImaginaryUnit' object has no attribute 'p'\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_grammar_refusals_and_zero_negative_power"
+      ]
+    },
+    {
+      "identity": "scalar-power-integer-guard",
+      "mutant_sha256": "eeec4b14a8b2ef547f3fc76294b17bbc3a5daf4c7f7a8f0b2b624f02f0af0ab2",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_grammar_refusals_and_zero_negative_power (__main__.TemporalCycleTests.test_grammar_refusals_and_zero_negative_power)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 118, in test_grammar_refusals_and_zero_negative_power\n    self.refused(decode(expression))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_grammar_refusals_and_zero_negative_power"
+      ]
+    },
+    {
+      "identity": "scalar-power-budget",
+      "mutant_sha256": "9c12a5ebd1f8cec2c5bd15cb24d6a1720b9f53794e8db34f07a1a6cc700ef000",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_node_depth_power_and_component_budgets (__main__.TemporalCycleTests.test_node_depth_power_and_component_budgets)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 139, in test_node_depth_power_and_component_budgets\n    self.refused(decode(expression),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_node_depth_power_and_component_budgets"
+      ]
+    },
+    {
+      "identity": "scalar-power-inverse",
+      "mutant_sha256": "012277d84e6e48aec735455ac1a0869fc079fdca8c399d1b7eac33dfd029bcdf",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_grammar_refusals_and_zero_negative_power (__main__.TemporalCycleTests.test_grammar_refusals_and_zero_negative_power)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 118, in test_grammar_refusals_and_zero_negative_power\n    self.refused(decode(expression))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_grammar_refusals_and_zero_negative_power"
+      ]
+    },
+    {
+      "identity": "scalar-imaginary-sign",
+      "mutant_sha256": "53f93b55e4fce7b7b08d3329e93300203d6a91e67ed60bef81a9110a194b27b3",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_native_and_symbolic_exact_atoms (__main__.TemporalCycleTests.test_native_and_symbolic_exact_atoms)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 84, in test_native_and_symbolic_exact_atoms\n    self.assertEqual(self.accepted(decode(self.accepted(encode(decoded)))),decoded)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: GaussianRational(re=Fraction(0, 1), im=Fraction(1, 1)) != GaussianRational(re=Fraction(0, 1), im=Fraction(-1, 1))\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_native_and_symbolic_exact_atoms"
+      ]
+    },
+    {
+      "identity": "scalar-add-identity",
+      "mutant_sha256": "2656bfc7dec90d94c7a1f93378c0f1c039174c75eb27033dfe3a69ba4988011f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_expression_arithmetic_against_symbolic_oracle (__main__.TemporalCycleTests.test_expression_arithmetic_against_symbolic_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 103, in test_expression_arithmetic_against_symbolic_oracle\n    @given(POSITIVE,SCALAR,SCALAR,SCALAR,st.integers(-3,3))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 111, in test_expression_arithmetic_against_symbolic_oracle\n    self.assertEqual(sp.expand_complex(actual-sp.expand_complex(expression)),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 0\nFailing test case: test_expression_arithmetic_against_symbolic_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_expression_arithmetic_against_symbolic_oracle>,\n    a=Fraction(1, 1),  # or any other generated value\n    b=Fraction(0, 1),  # or any other generated value\n    c=Fraction(0, 1),  # or any other generated value\n    d=Fraction(0, 1),  # or any other generated value\n    power=0,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 4.274s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_expression_arithmetic_against_symbolic_oracle"
+      ]
+    },
+    {
+      "identity": "scalar-multiply-identity",
+      "mutant_sha256": "a4978ba92eea62e9713f4274d8745be06e3df69581ee10ae093da76b3e35a40f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_expression_arithmetic_against_symbolic_oracle (__main__.TemporalCycleTests.test_expression_arithmetic_against_symbolic_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 103, in test_expression_arithmetic_against_symbolic_oracle\n    @given(POSITIVE,SCALAR,SCALAR,SCALAR,st.integers(-3,3))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 111, in test_expression_arithmetic_against_symbolic_oracle\n    self.assertEqual(sp.expand_complex(actual-sp.expand_complex(expression)),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: -I != 0\nFailing test case: test_expression_arithmetic_against_symbolic_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_expression_arithmetic_against_symbolic_oracle>,\n    a=Fraction(1, 1),  # or any other generated value\n    b=Fraction(0, 1),  # or any other generated value\n    c=Fraction(0, 1),  # or any other generated value\n    d=Fraction(\n        1,\n        1,  # or any other generated value\n    ),\n    power=0,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\printing\\printer.py:303\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\printing\\printer.py:336\n\n----------------------------------------------------------------------\nRan 1 test in 5.417s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_expression_arithmetic_against_symbolic_oracle"
+      ]
+    },
+    {
+      "identity": "scalar-owned-value-ignored",
+      "mutant_sha256": "852f1d4dfe03fd60d3701676aaae2cb403337b89a62bd3673698858179814766",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_owned_values_reentrancy_and_refusal_helper (__main__.TemporalCycleTests.test_owned_values_reentrancy_and_refusal_helper)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 150, in test_owned_values_reentrancy_and_refusal_helper\n    self.assertEqual(decoded,original)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\nAssertionError: GaussianRational(re=Fraction(1, 1), im=Fraction(0, 1)) != GaussianRational(re=Fraction(3, 5), im=Fraction(4, 5))\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_owned_values_reentrancy_and_refusal_helper"
+      ]
+    },
+    {
+      "identity": "scalar-float-coercion",
+      "mutant_sha256": "5669abc943b36d9c6ced47d0b5361515277b9752e6f03cca09f58030c97abd33",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_text_and_foreign_hooks_are_never_executed (__main__.TemporalCycleTests.test_text_and_foreign_hooks_are_never_executed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 100, in test_text_and_foreign_hooks_are_never_executed\n    self.refused(decode(value))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.015s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_text_and_foreign_hooks_are_never_executed"
+      ]
+    },
+    {
+      "identity": "scalar-encoding-imaginary-sign",
+      "mutant_sha256": "eecde433a98ede347a9ea3f776bf689ca77594eecd27ad62f24396a062b4b029",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_native_and_symbolic_exact_atoms (__main__.TemporalCycleTests.test_native_and_symbolic_exact_atoms)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 84, in test_native_and_symbolic_exact_atoms\n    self.assertEqual(self.accepted(decode(self.accepted(encode(decoded)))),decoded)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: GaussianRational(re=Fraction(0, 1), im=Fraction(-1, 1)) != GaussianRational(re=Fraction(0, 1), im=Fraction(1, 1))\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_native_and_symbolic_exact_atoms"
+      ]
+    },
+    {
+      "identity": "scalar-encoding-type",
+      "mutant_sha256": "70f6e3be08b985bed804021836722046b3c148b4023cfffa2f3919540e45c2d7",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_native_and_symbolic_exact_atoms (__main__.TemporalCycleTests.test_native_and_symbolic_exact_atoms)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 86, in test_native_and_symbolic_exact_atoms\n    self.refused(encode((1,0)))\n                 ~~~~~~^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 98, in encode\n    return evaluate(_encode, value)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 93, in _encode\n    return (sp.Rational(value.re.numerator, value.re.denominator)\n                        ^^^^^^^^\nAttributeError: 'tuple' object has no attribute 're'\n\n----------------------------------------------------------------------\nRan 1 test in 0.008s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_native_and_symbolic_exact_atoms"
+      ]
+    },
+    {
+      "identity": "scalar-public-refusal",
+      "mutant_sha256": "0a77fff09c269b749baa298eebb35c3c042168f85534d02b1c9d025a3175d9a8",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_grammar_refusals_and_zero_negative_power (__main__.TemporalCycleTests.test_grammar_refusals_and_zero_negative_power)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 118, in test_grammar_refusals_and_zero_negative_power\n    self.refused(decode(expression))\n                 ~~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 87, in decode\n    return Outcome(value=_decode(value))\n                         ~~~~~~~^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 82, in _decode\n    _shape(value, 0, 64)\n    ~~~~~~^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py\", line 40, in _shape\n    raise Violation(\"input\", \"Gaussian expression requires exact atoms, Add, Mul or integer Pow\")\nchecker_support.boundary.Violation: Gaussian expression requires exact atoms, Add, Mul or integer Pow\n\n----------------------------------------------------------------------\nRan 1 test in 0.018s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_expression.py",
+      "tests": [
+        "test_grammar_refusals_and_zero_negative_power"
+      ]
+    },
+    {
+      "identity": "matrix-row-budget",
+      "mutant_sha256": "7187609403fd419a06ba2310c241cfbe9545786a7adf26b06841c0111c69a63d",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_shape_domain_preflight (__main__.TemporalCycleTests.test_gaussian_matrix_shape_domain_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 194, in test_gaussian_matrix_shape_domain_preflight\n    self.refused(evaluate(GaussianMatrix,invalid_budget),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_shape_domain_preflight"
+      ]
+    },
+    {
+      "identity": "matrix-preflight-before-scalars",
+      "mutant_sha256": "17a4cafa8c2547b7ac2a19e16f3371f17a730199aba600cbc45f5ee254f3f0b9",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_gaussian_matrix_shape_domain_preflight (__main__.TemporalCycleTests.test_gaussian_matrix_shape_domain_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 196, in test_gaussian_matrix_shape_domain_preflight\n    self.refused(evaluate(GaussianMatrix,[[1],[1,2]]))\n                 ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_matrix.py\", line 46, in __init__\n    owned = tuple(tuple(_decode(entry) for entry in sequence(row, \"Gaussian row\", len(first), 18)) for row in outer)\n            ^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_matrix.py\", line 46, in <genexpr>\n    owned = tuple(tuple(_decode(entry) for entry in sequence(row, \"Gaussian row\", len(first), 18)) for row in outer)\n                  ^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_matrix.py\", line 46, in <genexpr>\n    owned = tuple(tuple(_decode(entry) for entry in sequence(row, \"Gaussian row\", len(first), 18)) for row in outer)\n                        ~~~~~~~^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1176, in __call__\n    return self._mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1180, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1241, in _execute_mock_call\n    raise effect\nRuntimeError\n\n----------------------------------------------------------------------\nRan 1 test in 0.011s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_shape_domain_preflight"
+      ]
+    },
+    {
+      "identity": "matrix-eye-coercion",
+      "mutant_sha256": "92c3da41876534468e765398c9fbbfc753eea774a4fbefa56f0752eb1714156d",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_boundaries_and_ownership (__main__.TemporalCycleTests.test_gaussian_matrix_boundaries_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 211, in test_gaussian_matrix_boundaries_and_ownership\n    self.refused(evaluate(GaussianMatrix.eye,size))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.018s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_boundaries_and_ownership"
+      ]
+    },
+    {
+      "identity": "matrix-operand-type",
+      "mutant_sha256": "3e31108c0a3db09156a35205cf7ff0281963cabbc45e94cccc67519f2afa964a",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_gaussian_matrix_boundaries_and_ownership (__main__.TemporalCycleTests.test_gaussian_matrix_boundaries_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 213, in test_gaussian_matrix_boundaries_and_ownership\n    self.refused(evaluate(matrix.mul,[]))\n                 ~~~~~~~~^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_matrix.py\", line 88, in mul\n    if self.shape[1] != rhs.shape[0]:\n                        ^^^^^^^^^\nAttributeError: 'list' object has no attribute 'shape'\n\n----------------------------------------------------------------------\nRan 1 test in 0.022s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_boundaries_and_ownership"
+      ]
+    },
+    {
+      "identity": "matrix-adjoint-conjugation",
+      "outcome": "inconclusive",
+      "reason": "30-second worker timeout",
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_determinant_and_adjoint"
+      ]
+    },
+    {
+      "identity": "matrix-product-order",
+      "mutant_sha256": "646db4664117d972e764342a8ea12e7033a0530e8063bb0012c15ad458d7c2a9",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_products_and_scaling (__main__.TemporalCycleTests.test_gaussian_matrix_products_and_scaling)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 178, in test_gaussian_matrix_products_and_scaling\n    @given(st.lists(SCALAR,min_size=16,max_size=16))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 183, in test_gaussian_matrix_products_and_scaling\n    self.assertEqual((left.mul(right).to_sympy()-symbolic_left*symbolic_right).applyfunc(sp.expand),sp.zeros(2))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[ 0, 0],\n[-1, 0]]) != Matrix([\n[0, 0],\n[0, 0]])\nFailing test case: test_gaussian_matrix_products_and_scaling(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_gaussian_matrix_products_and_scaling>,\n    values=[Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         1,\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         1,\n         1,  # or any other generated value\n     )],\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3733\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3735\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5106\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5109\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5110\n        (and 5 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 16.512s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_products_and_scaling"
+      ]
+    },
+    {
+      "identity": "matrix-product-columns",
+      "mutant_sha256": "80dadc545902b980b1955c50615d4c9f554caafd87f14bf714d4403f291f1eb1",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_products_and_scaling (__main__.TemporalCycleTests.test_gaussian_matrix_products_and_scaling)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 178, in test_gaussian_matrix_products_and_scaling\n    @given(st.lists(SCALAR,min_size=16,max_size=16))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 183, in test_gaussian_matrix_products_and_scaling\n    self.assertEqual((left.mul(right).to_sympy()-symbolic_left*symbolic_right).applyfunc(sp.expand),sp.zeros(2))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[0, 0],\n[1, 0]]) != Matrix([\n[0, 0],\n[0, 0]])\nFailing test case: test_gaussian_matrix_products_and_scaling(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_gaussian_matrix_products_and_scaling>,\n    values=[Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         1,\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         1,\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     )],\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3733\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3735\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5106\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5109\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5110\n        (and 5 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 15.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_products_and_scaling"
+      ]
+    },
+    {
+      "identity": "matrix-determinant-singular",
+      "mutant_sha256": "9c5bd5667f19a37600decbd78b9f85e42f0deba383195557a11368a2644d315b",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_pivots_and_complex_phase (__main__.TemporalCycleTests.test_gaussian_matrix_pivots_and_complex_phase)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 236, in test_gaussian_matrix_pivots_and_complex_phase\n    self.assertEqual(self.accepted(GaussianMatrix(rows).determinant_result()),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: GaussianRational(re=Fraction(1, 1), im=Fraction(0, 1)) != GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1))\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_pivots_and_complex_phase"
+      ]
+    },
+    {
+      "identity": "matrix-determinant-swap-sign",
+      "mutant_sha256": "97dffa75fed2203ef64c1500c352274efd671c0bb28bb119fdc2832392f8af3f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_pivots_and_complex_phase (__main__.TemporalCycleTests.test_gaussian_matrix_pivots_and_complex_phase)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 236, in test_gaussian_matrix_pivots_and_complex_phase\n    self.assertEqual(self.accepted(GaussianMatrix(rows).determinant_result()),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: GaussianRational(re=Fraction(1, 1), im=Fraction(0, 1)) != GaussianRational(re=Fraction(-1, 1), im=Fraction(0, 1))\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_pivots_and_complex_phase"
+      ]
+    },
+    {
+      "identity": "matrix-determinant-pivot-search",
+      "mutant_sha256": "d63bfb774d063c3572c50b6a52ee0792b40fe78426eb4000e4a0430d0902e46e",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_pivots_and_complex_phase (__main__.TemporalCycleTests.test_gaussian_matrix_pivots_and_complex_phase)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 236, in test_gaussian_matrix_pivots_and_complex_phase\n    self.assertEqual(self.accepted(GaussianMatrix(rows).determinant_result()),expected)\n                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 72, in accepted\n    self.assertIsNone(result.error)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: Failure(kind='input', message='zero Gaussian rational has no inverse') is not None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_pivots_and_complex_phase"
+      ]
+    },
+    {
+      "identity": "matrix-determinant-factor",
+      "mutant_sha256": "976e319df09df235b5ea2250e96a3eb4c3d155287038035db95d6f42cc04dc81",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_pivots_and_complex_phase (__main__.TemporalCycleTests.test_gaussian_matrix_pivots_and_complex_phase)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 236, in test_gaussian_matrix_pivots_and_complex_phase\n    self.assertEqual(self.accepted(GaussianMatrix(rows).determinant_result()),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: GaussianRational(re=Fraction(3, 1), im=Fraction(-1, 1)) != GaussianRational(re=Fraction(5, 1), im=Fraction(3, 1))\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_pivots_and_complex_phase"
+      ]
+    },
+    {
+      "identity": "matrix-determinant-prefix",
+      "mutant_sha256": "b8bda19dc8b2ec84bc293b0b72967bdf9dd90e61af904cbb2a2c5d2399e2f930",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_pivots_and_complex_phase (__main__.TemporalCycleTests.test_gaussian_matrix_pivots_and_complex_phase)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 236, in test_gaussian_matrix_pivots_and_complex_phase\n    self.assertEqual(self.accepted(GaussianMatrix(rows).determinant_result()),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: GaussianRational(re=Fraction(1, 1), im=Fraction(0, 1)) != GaussianRational(re=Fraction(-1, 1), im=Fraction(0, 1))\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_pivots_and_complex_phase"
+      ]
+    },
+    {
+      "identity": "matrix-square-check",
+      "mutant_sha256": "afaec6ca31ddd1e99e63ef731655dc33599dac391a8d604ab9f27640478653a1",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_boundaries_and_ownership (__main__.TemporalCycleTests.test_gaussian_matrix_boundaries_and_ownership)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 216, in test_gaussian_matrix_boundaries_and_ownership\n    self.refused(GaussianMatrix(((1,2),)).determinant_result())\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.018s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_boundaries_and_ownership"
+      ]
+    },
+    {
+      "identity": "matrix-export-mutable",
+      "mutant_sha256": "045eff762e803a6e2fe8e7c66667f312480e3c8ad737fbc980096df232aa02bc",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_gaussian_matrix_determinant_and_adjoint (__main__.TemporalCycleTests.test_gaussian_matrix_determinant_and_adjoint)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 165, in test_gaussian_matrix_determinant_and_adjoint\n    @given(st.integers(1,4),st.lists(SCALAR,min_size=32,max_size=32))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 175, in test_gaussian_matrix_determinant_and_adjoint\n    self.assertEqual(GaussianMatrix.from_sympy(symbolic),matrix)\n                     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_matrix.py\", line 118, in from_sympy\n    raise Violation(\"input\", \"Gaussian import requires an immutable dense matrix\")\nchecker_support.boundary.Violation: Gaussian import requires an immutable dense matrix\nFailing test case: test_gaussian_matrix_determinant_and_adjoint(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_gaussian_matrix_determinant_and_adjoint>,\n    size=1,  # or any other generated value\n    values=[Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1),\n     Fraction(0, 1)],  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 5.332s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_determinant_and_adjoint"
+      ]
+    },
+    {
+      "identity": "matrix-import-mutable",
+      "mutant_sha256": "26ab5b1f6b7621fdd33b77abe7e94706dc7aa8ded6d0355ec671de174503e413",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_shape_domain_preflight (__main__.TemporalCycleTests.test_gaussian_matrix_shape_domain_preflight)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 198, in test_gaussian_matrix_shape_domain_preflight\n    self.refused(evaluate(GaussianMatrix.from_sympy,foreign))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_matrix.py",
+      "tests": [
+        "test_gaussian_matrix_shape_domain_preflight"
+      ]
+    },
+    {
+      "identity": "shared-real-component-budget",
+      "mutant_sha256": "fad8c99ac87cfe865994b620ae6ab297f4fdc22ce71b4540bb5b6b8c1ac1c0f2",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_intermediate_budget_cancellation (__main__.TemporalCycleTests.test_gaussian_matrix_intermediate_budget_cancellation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 222, in test_gaussian_matrix_intermediate_budget_cancellation\n    self.refused(evaluate(term.mul,GaussianMatrix(((2,),(-2,)))),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_rational.py",
+      "tests": [
+        "test_gaussian_matrix_intermediate_budget_cancellation"
+      ]
+    },
+    {
+      "identity": "shared-imaginary-component-budget",
+      "mutant_sha256": "88947fc6b1325d26f5d83e04ad608ea95755e39d5a84442d60324b8e79532ae3",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_intermediate_budget_cancellation (__main__.TemporalCycleTests.test_gaussian_matrix_intermediate_budget_cancellation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 226, in test_gaussian_matrix_intermediate_budget_cancellation\n    self.refused(evaluate(imaginary_prefix.mul,GaussianMatrix(((1,),(1,),(-1,)))),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/gaussian_rational.py",
+      "tests": [
+        "test_gaussian_matrix_intermediate_budget_cancellation"
+      ]
+    },
+    {
+      "identity": "cycle-tuple-admission",
+      "mutant_sha256": "03d72b9b5d005770b7e3794ae0614805f0fb9f2cfb64f98ae57df48a7fdf8430",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_input_domains_preflight_and_immutable_state (__main__.TemporalCycleTests.test_cycle_input_domains_preflight_and_immutable_state)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 260, in test_cycle_input_domains_preflight_and_immutable_state\n    self.refused(evaluate(TemporalCycle,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_input_domains_preflight_and_immutable_state"
+      ]
+    },
+    {
+      "identity": "cycle-even-sites",
+      "mutant_sha256": "782b9d900cfde1c8e63268b0d9d0a89c960d2db08f79d7675c17b1768f69af09",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_input_domains_preflight_and_immutable_state (__main__.TemporalCycleTests.test_cycle_input_domains_preflight_and_immutable_state)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 260, in test_cycle_input_domains_preflight_and_immutable_state\n    self.refused(evaluate(TemporalCycle,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_input_domains_preflight_and_immutable_state"
+      ]
+    },
+    {
+      "identity": "cycle-unitarity",
+      "mutant_sha256": "a0fa5aa4e0e87f7ec52f1cb081311cf6d044af788b22605ba4336f4d59071b89",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_input_domains_preflight_and_immutable_state (__main__.TemporalCycleTests.test_cycle_input_domains_preflight_and_immutable_state)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 260, in test_cycle_input_domains_preflight_and_immutable_state\n    self.refused(evaluate(TemporalCycle,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.008s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_input_domains_preflight_and_immutable_state"
+      ]
+    },
+    {
+      "identity": "cycle-special-unitary",
+      "mutant_sha256": "8518653f64376e75e682c85467e8c14f69631e0546b1fa0eabf67e6626badacb",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_input_domains_preflight_and_immutable_state (__main__.TemporalCycleTests.test_cycle_input_domains_preflight_and_immutable_state)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 260, in test_cycle_input_domains_preflight_and_immutable_state\n    self.refused(evaluate(TemporalCycle,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_input_domains_preflight_and_immutable_state"
+      ]
+    },
+    {
+      "identity": "cycle-antiperiodic-sign",
+      "mutant_sha256": "3c7768f1a766dd4c1a4002e41809f81b62c207be1d6beb455d6011531e0497fa",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_transport_and_dirac_against_block_oracle (__main__.TemporalCycleTests.test_cycle_transport_and_dirac_against_block_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 239, in test_cycle_transport_and_dirac_against_block_oracle\n    @given(st.sampled_from((2,4,6)),SCALAR,SCALAR,st.sampled_from((1,2,sp.I,sp.Rational(3,5)+4*sp.I/5)))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 246, in test_cycle_transport_and_dirac_against_block_oracle\n    self.assertEqual((cycle.transport()-expected).applyfunc(sp.expand),sp.zeros(3*sites))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matri[60 chars]0],\n[2, 0, 0, 0, 0, 0],\n[0, 2, 0, 0, 0, 0],\n[0[13 chars] 0]]) != Matri[60 chars]0],\n[0, 0, 0, 0, 0, 0],\n[0, 0, 0, 0, 0, 0],\n[0[13 chars] 0]])\nFailing test case: test_cycle_transport_and_dirac_against_block_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_cycle_transport_and_dirac_against_block_oracle>,\n    sites=2,  # or any other generated value\n    parameter=Fraction(0, 1),  # or any other generated value\n    mass=Fraction(0, 1),  # or any other generated value\n    z=1,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 12.292s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_transport_and_dirac_against_block_oracle"
+      ]
+    },
+    {
+      "identity": "cycle-neighbor",
+      "mutant_sha256": "9b4ddc607864bbf0b34e658f17c1d02f97b2a1eee3ac26c21a435089023fcecf",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_transport_and_dirac_against_block_oracle (__main__.TemporalCycleTests.test_cycle_transport_and_dirac_against_block_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 239, in test_cycle_transport_and_dirac_against_block_oracle\n    @given(st.sampled_from((2,4,6)),SCALAR,SCALAR,st.sampled_from((1,2,sp.I,sp.Rational(3,5)+4*sp.I/5)))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 246, in test_cycle_transport_and_dirac_against_block_oracle\n    self.assertEqual((cycle.transport()-expected).applyfunc(sp.expand),sp.zeros(3*sites))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[I, 0,  0, -I,  0,  0],\n[0, I,  0,  0, -I,[97 chars]-1]]) != Matrix([\n[0, 0, 0, 0, 0, 0],\n[0, 0, 0, 0, 0, 0],\n[0[73 chars] 0]])\nFailing test case: test_cycle_transport_and_dirac_against_block_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_cycle_transport_and_dirac_against_block_oracle>,\n    sites=2,  # or any other generated value\n    parameter=Fraction(0, 1),  # or any other generated value\n    mass=Fraction(0, 1),  # or any other generated value\n    z=1,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 14.006s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_transport_and_dirac_against_block_oracle"
+      ]
+    },
+    {
+      "identity": "cycle-link-transpose",
+      "mutant_sha256": "41cdc54113b2e584957d401378e28a2b76cc8ac4f3a19f813a75d89ce2e719d8",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_transport_and_dirac_against_block_oracle (__main__.TemporalCycleTests.test_cycle_transport_and_dirac_against_block_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 239, in test_cycle_transport_and_dirac_against_block_oracle\n    @given(st.sampled_from((2,4,6)),SCALAR,SCALAR,st.sampled_from((1,2,sp.I,sp.Rational(3,5)+4*sp.I/5)))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 246, in test_cycle_transport_and_dirac_against_block_oracle\n    self.assertEqual((cycle.transport()-expected).applyfunc(sp.expand),sp.zeros(3*sites))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[ 0, 0, 0,   0, -2*I, 0],\n[ 0, 0, 0, 2*I, [109 chars] 0]]) != Matrix([\n[0, 0, 0, 0, 0, 0],\n[0, 0, 0, 0, 0, 0],\n[0[73 chars] 0]])\nFailing test case: test_cycle_transport_and_dirac_against_block_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_cycle_transport_and_dirac_against_block_oracle>,\n    sites=2,  # or any other generated value\n    parameter=Fraction(\n        1,\n        1,  # or any other generated value\n    ),\n    mass=Fraction(0, 1),  # or any other generated value\n    z=1,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py:39\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py:42\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py:43\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py:68\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_expression.py:71\n        (and 27 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 9.556s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_transport_and_dirac_against_block_oracle"
+      ]
+    },
+    {
+      "identity": "cycle-real-mass",
+      "mutant_sha256": "18a05d67ed01e1afc26f19fd7ebb46bff5fe0092b3a692dc7fef99723d1ac2cb",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_input_domains_preflight_and_immutable_state (__main__.TemporalCycleTests.test_cycle_input_domains_preflight_and_immutable_state)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 266, in test_cycle_input_domains_preflight_and_immutable_state\n    self.refused(cycle.dirac_result(mass,z))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_input_domains_preflight_and_immutable_state"
+      ]
+    },
+    {
+      "identity": "cycle-mass-omitted",
+      "mutant_sha256": "60ca59292f4f2e582da14722a773a6401aae1827b1cf10df5213811a7d0c1fd4",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_transport_and_dirac_against_block_oracle (__main__.TemporalCycleTests.test_cycle_transport_and_dirac_against_block_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 239, in test_cycle_transport_and_dirac_against_block_oracle\n    @given(st.sampled_from((2,4,6)),SCALAR,SCALAR,st.sampled_from((1,2,sp.I,sp.Rational(3,5)+4*sp.I/5)))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 251, in test_cycle_transport_and_dirac_against_block_oracle\n    self.assertEqual((actual-expected_dirac).applyfunc(sp.expand),sp.zeros(3*sites))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[-1,  0,  0,  0,  0,  0],\n[ 0, -1,  0,  0,[109 chars]-1]]) != Matrix([\n[0, 0, 0, 0, 0, 0],\n[0, 0, 0, 0, 0, 0],\n[0[73 chars] 0]])\nFailing test case: test_cycle_transport_and_dirac_against_block_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_cycle_transport_and_dirac_against_block_oracle>,\n    sites=2,  # or any other generated value\n    parameter=Fraction(0, 1),  # or any other generated value\n    mass=Fraction(\n        1,\n        1,  # or any other generated value\n    ),\n    z=1,  # or any other generated value\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3733\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3735\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5106\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5109\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:5110\n        (and 7 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 19.883s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_transport_and_dirac_against_block_oracle"
+      ]
+    },
+    {
+      "identity": "cycle-adjoint-activity",
+      "mutant_sha256": "7368d2b1433964aef8af106dcbda3ab2e76ff38b578729cbcc6218f8d2312495",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_transport_and_dirac_against_block_oracle (__main__.TemporalCycleTests.test_cycle_transport_and_dirac_against_block_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 239, in test_cycle_transport_and_dirac_against_block_oracle\n    @given(st.sampled_from((2,4,6)),SCALAR,SCALAR,st.sampled_from((1,2,sp.I,sp.Rational(3,5)+4*sp.I/5)))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 251, in test_cycle_transport_and_dirac_against_block_oracle\n    self.assertEqual((actual-expected_dirac).applyfunc(sp.expand),sp.zeros(3*sites))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[    0,     0,   0, 3/4,   0,   0],\n[    0[169 chars] 0]]) != Matrix([\n[0, 0, 0, 0, 0, 0],\n[0, 0, 0, 0, 0, 0],\n[0[73 chars] 0]])\nFailing test case: test_cycle_transport_and_dirac_against_block_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_cycle_transport_and_dirac_against_block_oracle>,\n    sites=2,  # or any other generated value\n    parameter=Fraction(0, 1),  # or any other generated value\n    mass=Fraction(0, 1),  # or any other generated value\n    z=2,\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\mul.py:187\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\mul.py:188\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1642\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\numbers.py:1939\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\matrices\\matrixbase.py:3733\n        (and 17 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 24.935s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_transport_and_dirac_against_block_oracle"
+      ]
+    },
+    {
+      "identity": "cycle-hopping-sign",
+      "mutant_sha256": "a68e720d4b35695608e8b77138602bc83a1ebe0b3cf5cfc4323948a13bed94f8",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_transport_and_dirac_against_block_oracle (__main__.TemporalCycleTests.test_cycle_transport_and_dirac_against_block_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 239, in test_cycle_transport_and_dirac_against_block_oracle\n    @given(st.sampled_from((2,4,6)),SCALAR,SCALAR,st.sampled_from((1,2,sp.I,sp.Rational(3,5)+4*sp.I/5)))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 251, in test_cycle_transport_and_dirac_against_block_oracle\n    self.assertEqual((actual-expected_dirac).applyfunc(sp.expand),sp.zeros(3*sites))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[ 0,  0,  0, -1,  0,  0],\n[ 0,  0,  0,  0,[109 chars] 0]]) != Matrix([\n[0, 0, 0, 0, 0, 0],\n[0, 0, 0, 0, 0, 0],\n[0[73 chars] 0]])\nFailing test case: test_cycle_transport_and_dirac_against_block_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_cycle_transport_and_dirac_against_block_oracle>,\n    sites=2,  # or any other generated value\n    parameter=Fraction(0, 1),  # or any other generated value\n    mass=Fraction(0, 1),  # or any other generated value\n    z=1,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 27.388s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_transport_and_dirac_against_block_oracle"
+      ]
+    },
+    {
+      "identity": "cycle-hopping-scale",
+      "mutant_sha256": "209c1064aebcfb03c475f6c43468d6f28e1563c438e12de63ff634083f9dc62c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_fixed_cycle_hopping_scale_and_activity (__main__.TemporalCycleTests.test_fixed_cycle_hopping_scale_and_activity)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 279, in test_fixed_cycle_hopping_scale_and_activity\n    self.assertEqual((unit.rows[0][0],unit.rows[0][3],unit.rows[3][0]),(G(1),G(1),G(-1)))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Gaus[76 chars]tion(2, 3), im=Fraction(0, 1)), GaussianRation[37 chars] 1))) != (Gaus[76 chars]tion(1, 1), im=Fraction(0, 1)), GaussianRation[37 chars] 1)))\n\nFirst differing element 1:\nGaussianRational(re=Fraction(2, 3), im=Fraction(0, 1))\nGaussianRational(re=Fraction(1, 1), im=Fraction(0, 1))\n\n  (GaussianRational(re=Fraction(1, 1), im=Fraction(0, 1)),\n-  GaussianRational(re=Fraction(2, 3), im=Fraction(0, 1)),\n?                               ^  ^\n\n+  GaussianRational(re=Fraction(1, 1), im=Fraction(0, 1)),\n?                               ^  ^\n\n-  GaussianRational(re=Fraction(-2, 3), im=Fraction(0, 1)))\n?                                ^  ^\n\n+  GaussianRational(re=Fraction(-1, 1), im=Fraction(0, 1)))\n?                                ^  ^\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_fixed_cycle_hopping_scale_and_activity"
+      ]
+    },
+    {
+      "identity": "cycle-untranslated-query",
+      "mutant_sha256": "2df2c99cab75db6f43d6c88c68f08c38e322fbdc3f78688b563bae09f3ad50bd",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_cycle_input_domains_preflight_and_immutable_state (__main__.TemporalCycleTests.test_cycle_input_domains_preflight_and_immutable_state)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 266, in test_cycle_input_domains_preflight_and_immutable_state\n    self.refused(cycle.dirac_result(mass,z))\n                 ~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\temporal_cycle.py\", line 93, in dirac_result\n    return Outcome(value=self._dirac(mass, fugacity))\n                         ~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\temporal_cycle.py\", line 80, in _dirac\n    raise Violation(\"input\", \"temporal mass must be real\")\nchecker_support.boundary.Violation: temporal mass must be real\n\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "checker_support/temporal_cycle.py",
+      "tests": [
+        "test_cycle_input_domains_preflight_and_immutable_state"
+      ]
+    },
+    {
+      "identity": "center-coefficient-shape",
+      "mutant_sha256": "1744c72a7955328e8eacb0d8e2710d01cab54f7ac90033b047321c5b7dce32ce",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_domains_budgets_and_reentrancy (__main__.TemporalCycleTests.test_center_domains_budgets_and_reentrancy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 319, in test_center_domains_budgets_and_reentrancy\n    self.refused(evaluate(P,invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_domains_budgets_and_reentrancy"
+      ]
+    },
+    {
+      "identity": "center-expression-degree",
+      "mutant_sha256": "13ea78949afde1dd3163e6c544ba0371d34fceea813ea3f37a72bd35465050e7",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_projection_and_values_against_root_sum (__main__.TemporalCycleTests.test_center_projection_and_values_against_root_sum)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 287, in test_center_projection_and_values_against_root_sum\n    @given(st.lists(SCALAR,min_size=14,max_size=14))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 294, in test_center_projection_and_values_against_root_sum\n    self.assertEqual(sp.expand(polynomial.expression()-expression),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: I*t**6 - I*t**3 != 0\nFailing test case: test_center_projection_and_values_against_root_sum(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_center_projection_and_values_against_root_sum>,\n    values=[Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         1,\n         1,  # or any other generated value\n     )],\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\assumptions.py:498\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\basic.py:289\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\basic.py:320\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\basic.py:321\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\core\\basic.py:904\n        (and 36 more with settings.verbosity >= verbose)\n\n----------------------------------------------------------------------\nRan 1 test in 17.510s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_projection_and_values_against_root_sum"
+      ]
+    },
+    {
+      "identity": "center-rotation-direction",
+      "mutant_sha256": "58b77d3d4ce31f8720907e9eef27bf68aaf0511f421a3d8176f069e2c2741d4d",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 359, in test_center_basis_phases_and_convolution\n    self.assertEqual(self.accepted(polynomial.evaluate(k)),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: -1/2 + sqrt(3) - I - sqrt(3)*I/2 != -sqrt(3) - 1/2 - I + sqrt(3)*I/2\n\n----------------------------------------------------------------------\nRan 1 test in 0.162s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-rotation-order",
+      "mutant_sha256": "1bd229a8aca9f5e53b30a8aa4152d674fa62906611c7eba4ad6e5ba070c27f37",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 359, in test_center_basis_phases_and_convolution\n    self.assertEqual(self.accepted(polynomial.evaluate(k)),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: -sqrt(3) - 1/2 - I + sqrt(3)*I/2 != 1 + 2*I\n\n----------------------------------------------------------------------\nRan 1 test in 0.045s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-evaluation-phase",
+      "mutant_sha256": "d6a2dbf683178c79e389b26fd5444db6dad030dcd50b52523541ca60582f7cf5",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 359, in test_center_basis_phases_and_convolution\n    self.assertEqual(self.accepted(polynomial.evaluate(k)),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 + 2*I != -sqrt(3) - 1/2 - I + sqrt(3)*I/2\n\n----------------------------------------------------------------------\nRan 1 test in 0.165s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-index-coercion",
+      "mutant_sha256": "b97cc4407bc6e067216fa8857f532f96d4e824ca5b09c5728ffca3cf35f14dff",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_domains_budgets_and_reentrancy (__main__.TemporalCycleTests.test_center_domains_budgets_and_reentrancy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 327, in test_center_domains_budgets_and_reentrancy\n    self.refused(polynomial.evaluate(invalid))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_domains_budgets_and_reentrancy"
+      ]
+    },
+    {
+      "identity": "center-projection-factor",
+      "mutant_sha256": "021d24be100c016f9cb0cff4b8b82c79933042604e65d8409543a46d474ab003",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 361, in test_center_basis_phases_and_convolution\n    self.assertEqual(self.accepted(polynomial.center()).coefficients,expected_coefficients)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Gaus[20 chars]tion(1, 1), im=Fraction(2, 1)), GaussianRation[316 chars] 1))) != (Gaus[20 chars]tion(3, 1), im=Fraction(6, 1)), GaussianRation[316 chars] 1)))\n\nFirst differing element 0:\nGaussianRational(re=Fraction(1, 1), im=Fraction(2, 1))\nGaussianRational(re=Fraction(3, 1), im=Fraction(6, 1))\n\n- (GaussianRational(re=Fraction(1, 1), im=Fraction(2, 1)),\n?                               ^                  ^\n\n+ (GaussianRational(re=Fraction(3, 1), im=Fraction(6, 1)),\n?                               ^                  ^\n\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)))\n\n----------------------------------------------------------------------\nRan 1 test in 0.062s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-projection-degrees",
+      "mutant_sha256": "4eed9ba9d707a13ef42f7b6f8bf7e4ac8da690ba5a75a7dca1247ad893fa2c57",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 361, in test_center_basis_phases_and_convolution\n    self.assertEqual(self.accepted(polynomial.center()).coefficients,expected_coefficients)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Tuples differ: (Gaus[20 chars]tion(0, 1), im=Fraction(0, 1)), GaussianRation[316 chars] 1))) != (Gaus[20 chars]tion(3, 1), im=Fraction(6, 1)), GaussianRation[316 chars] 1)))\n\nFirst differing element 0:\nGaussianRational(re=Fraction(0, 1), im=Fraction(0, 1))\nGaussianRational(re=Fraction(3, 1), im=Fraction(6, 1))\n\n- (GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n?                               ^                  ^\n\n+ (GaussianRational(re=Fraction(3, 1), im=Fraction(6, 1)),\n?                               ^                  ^\n\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)),\n   GaussianRational(re=Fraction(0, 1), im=Fraction(0, 1)))\n\n----------------------------------------------------------------------\nRan 1 test in 0.066s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-field-numerator-budget",
+      "mutant_sha256": "8e23f5998960dd779f8cd415ec1c9ed194c686f9e22ef920dbb06daef70f77de",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_domains_budgets_and_reentrancy (__main__.TemporalCycleTests.test_center_domains_budgets_and_reentrancy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 339, in test_center_domains_budgets_and_reentrancy\n    self.refused(P((maximum,0,0,maximum,0,0,-maximum)).evaluate(0),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.007s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_domains_budgets_and_reentrancy"
+      ]
+    },
+    {
+      "identity": "center-field-denominator-budget",
+      "mutant_sha256": "691f1f03abdeb00550a410cd17233fc9c290fc2e84e1e84b741b1bf2cb93423c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_domains_budgets_and_reentrancy (__main__.TemporalCycleTests.test_center_domains_budgets_and_reentrancy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 340, in test_center_domains_budgets_and_reentrancy\n    self.refused(P((0,0,0,G(0,Q(1,maximum)),0,0,0)).evaluate(0),'resource')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_domains_budgets_and_reentrancy"
+      ]
+    },
+    {
+      "identity": "center-direct-real-embedding",
+      "mutant_sha256": "9eac7d108313fbcb872f9bc79a6adfd262752ecdf7f371ecf78fb2f834f86296",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 376, in test_application_original_payload_and_live_case_counter\n    result=self.accepted(controls.verify())\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 72, in accepted\n    self.assertIsNone(result.error)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: Failure(kind='check', message='owned center evaluations differ') is not None\n\n----------------------------------------------------------------------\nRan 1 test in 1.021s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "center-direct-imaginary-embedding",
+      "outcome": "inconclusive",
+      "reason": "30-second worker timeout",
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_projection_and_values_against_root_sum"
+      ]
+    },
+    {
+      "identity": "center-direct-components-swapped",
+      "mutant_sha256": "ae437698dd4e915037a554558bc95728c9192d13693f87a75195ff4f0c62de63",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 359, in test_center_basis_phases_and_convolution\n    self.assertEqual(self.accepted(polynomial.evaluate(k)),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 2 + I != 1 + 2*I\n\n----------------------------------------------------------------------\nRan 1 test in 0.021s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-product-degree",
+      "mutant_sha256": "12c64f8d54838d9a1ff29a924cab0fda4be8d09c67bd428a95bff31d7dc9b24b",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 364, in test_center_basis_phases_and_convolution\n    self.assertEqual(sp.expand(left.mul(right).expression()-left.expression()*right.expression()),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 2*I*t**3 - 3*t**2 - 2*I*t**2 + t - 3*I*t [38 chars]/t**2 != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.733s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-product-prefix",
+      "mutant_sha256": "ac5dc558dc805d1633bf512b3ec25f45761d3492a1ee747ca44a1b2bdec1b9ff",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 364, in test_center_basis_phases_and_convolution\n    self.assertEqual(sp.expand(left.mul(right).expression()-left.expression()*right.expression()),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 4*t + 2 + 1/t - I/t != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.811s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-addition",
+      "mutant_sha256": "31a9727e9dbc7fbe812ea182c3166c5270746eb6c7484b34f2f293e6db06c9e9",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 365, in test_center_basis_phases_and_convolution\n    self.assertEqual(sp.expand(left.add(right).expression()-left.expression()-right.expression()),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 2*t + 3*I*t - 2 + I - 1/t + 2*I/t != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.785s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-scaling",
+      "mutant_sha256": "b876a68e52a6679527e4d3180a07a4b7cc218182a92eb134b527d57cc92d934f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 366, in test_center_basis_phases_and_convolution\n    self.assertEqual(sp.expand(left.scale(sp.I).expression()-sp.I*left.expression()),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: -t - I*t + 2 - 2*I + 2/t != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.760s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "center-boundary-unitarity",
+      "mutant_sha256": "faf8597876b18c310a7f68d5790cd8908266ba61b37eb5ba5899e22b85dd2159",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_domains_budgets_and_reentrancy (__main__.TemporalCycleTests.test_center_domains_budgets_and_reentrancy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 332, in test_center_domains_budgets_and_reentrancy\n    self.refused(P.from_boundary(GaussianMatrix(((2,0,0),(0,Q(1,2),0),(0,0,1)))))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.007s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_domains_budgets_and_reentrancy"
+      ]
+    },
+    {
+      "identity": "center-boundary-special-unitary",
+      "mutant_sha256": "3af9e29f850cbd5e15b310ee150805ffc6e818e8382730dee6a4ad3985edc93d",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_domains_budgets_and_reentrancy (__main__.TemporalCycleTests.test_center_domains_budgets_and_reentrancy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 333, in test_center_domains_budgets_and_reentrancy\n    self.refused(P.from_boundary(GaussianMatrix(((-1,0,0),(0,-1,0),(0,0,-1)))))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_center_domains_budgets_and_reentrancy"
+      ]
+    },
+    {
+      "identity": "center-boundary-bond-scale",
+      "mutant_sha256": "87d97910a3a2c39bbb096f0df46019907c84c248db7576ec6805776cebea179c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_boundary_polynomial_against_full_six_by_six_determinant (__main__.TemporalCycleTests.test_boundary_polynomial_against_full_six_by_six_determinant)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 314, in test_boundary_polynomial_against_full_six_by_six_determinant\n    self.assertEqual(sp.cancel(polynomial.expression()-expected),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (7*t**4 + 54*t**3 + 117*t**2 + 36*t + 3)/(64*t) != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.035s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_boundary_polynomial_against_full_six_by_six_determinant"
+      ]
+    },
+    {
+      "identity": "center-boundary-mass",
+      "mutant_sha256": "586217a955942d8d9182ee80bf442e28c75825d6e254dfb5186bbe117a00a212",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_boundary_polynomial_against_full_six_by_six_determinant (__main__.TemporalCycleTests.test_boundary_polynomial_against_full_six_by_six_determinant)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 314, in test_boundary_polynomial_against_full_six_by_six_determinant\n    self.assertEqual(sp.cancel(polynomial.expression()-expected),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (-3*t**4 - 30*t**3 - 82*t**2 - 30*t - 3)/(32*t**2) != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.067s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_boundary_polynomial_against_full_six_by_six_determinant"
+      ]
+    },
+    {
+      "identity": "center-boundary-permutation-sign",
+      "mutant_sha256": "9d479a725a24b1a0fe611dda651c69ef37d6cfae7e4a3e5aba30c47ec762eaeb",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_boundary_polynomial_against_full_six_by_six_determinant (__main__.TemporalCycleTests.test_boundary_polynomial_against_full_six_by_six_determinant)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 314, in test_boundary_polynomial_against_full_six_by_six_determinant\n    self.assertEqual(sp.cancel(polynomial.expression()-expected),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (-t**6 - 6*t**5 + t**4 + 12*t**3 + t**2 - 6*t - 1)/(50*t**3) != 0\n\n----------------------------------------------------------------------\nRan 1 test in 0.077s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "checker_support/center_orbit.py",
+      "tests": [
+        "test_boundary_polynomial_against_full_six_by_six_determinant"
+      ]
+    },
+    {
+      "identity": "application-truthy-conditions",
+      "mutant_sha256": "4609b706ec6232d2d45e7f24d62f6981220842dae9885569287470337468d78c",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_legacy_booleans_matrix_comparison_and_rejection_adapters (__main__.TemporalCycleTests.test_legacy_booleans_matrix_comparison_and_rejection_adapters)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 396, in test_legacy_booleans_matrix_comparison_and_rejection_adapters\n    self.refused(evaluate(module.require,invalid,'invalid condition'))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.006s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_legacy_booleans_matrix_comparison_and_rejection_adapters"
+      ]
+    },
+    {
+      "identity": "application-false-condition",
+      "mutant_sha256": "c70107676e2930869986b64338169027737f5e5a7d46387f0d5d6108a75558e0",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_legacy_booleans_matrix_comparison_and_rejection_adapters (__main__.TemporalCycleTests.test_legacy_booleans_matrix_comparison_and_rejection_adapters)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 394, in test_legacy_booleans_matrix_comparison_and_rejection_adapters\n    self.refused(evaluate(module.require,condition,'false condition'),'check')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.006s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_legacy_booleans_matrix_comparison_and_rejection_adapters"
+      ]
+    },
+    {
+      "identity": "application-matrix-copy-before-shape",
+      "mutant_sha256": "9e95f280ad8024f772568c96ec18eb82029729f075da96a57dcd53abc0fa397e",
+      "outcome": "killed",
+      "output": "E\n======================================================================\nERROR: test_legacy_booleans_matrix_comparison_and_rejection_adapters (__main__.TemporalCycleTests.test_legacy_booleans_matrix_comparison_and_rejection_adapters)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 402, in test_legacy_booleans_matrix_comparison_and_rejection_adapters\n    self.refused(module.matrix_equal(oversized,oversized),'resource')\n                 ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\independent\\fsp-imaginary-mu-real-det.py\", line 64, in matrix_equal\n    return evaluate(equal_matrix,left,right)\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\boundary.py\", line 30, in evaluate\n    return Outcome(value=operation(*args, **kwargs))\n                         ~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\independent\\fsp-imaginary-mu-real-det.py\", line 60, in equal_matrix\n    return _matrix(left)==_matrix(right)\n           ~~~~~~~^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\independent\\fsp-imaginary-mu-real-det.py\", line 56, in _matrix\n    return M.from_sympy(s.ImmutableMatrix(matrix))\n                        ~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1176, in __call__\n    return self._mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1180, in _mock_call\n    return self._execute_mock_call(*args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\unittest\\mock.py\", line 1241, in _execute_mock_call\n    raise effect\nRuntimeError: must not copy\n\n----------------------------------------------------------------------\nRan 1 test in 0.010s\n\nFAILED (errors=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_legacy_booleans_matrix_comparison_and_rejection_adapters"
+      ]
+    },
+    {
+      "identity": "application-rejection-never-executes",
+      "mutant_sha256": "f9538f95f348c218c4415d9fecc48882d009dd1be2b28d2f2272726a838db89b",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 376, in test_application_original_payload_and_live_case_counter\n    result=self.accepted(controls.verify())\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 72, in accepted\n    self.assertIsNone(result.error)\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: Failure(kind='check', message='invalid input accepted: odd cycle') is not None\n\n----------------------------------------------------------------------\nRan 1 test in 2.467s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "application-rejection-accepts-success",
+      "mutant_sha256": "78a8ec3c1355e31eadbaa43ebcfe05d7a1a316ff50338b410535e43f1b78327f",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_legacy_booleans_matrix_comparison_and_rejection_adapters (__main__.TemporalCycleTests.test_legacy_booleans_matrix_comparison_and_rejection_adapters)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 404, in test_legacy_booleans_matrix_comparison_and_rejection_adapters\n    self.refused(evaluate(module.expect_rejection,'accepted',lambda:1),'check')\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 76, in refused\n    self.assertIsNotNone(result.error)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\nAssertionError: unexpectedly None\n\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_legacy_booleans_matrix_comparison_and_rejection_adapters"
+      ]
+    },
+    {
+      "identity": "application-counter-constant",
+      "mutant_sha256": "b30c2a95d8aa6eb9317c1898f5a4bd802ad70db35b6f93279d4aa247644cc439",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 385, in test_application_original_payload_and_live_case_counter\n    self.assertEqual(self.accepted(controls.verify())['checks'],907)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 140 != 907\n\n----------------------------------------------------------------------\nRan 1 test in 7.194s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "application-witness-skipped",
+      "mutant_sha256": "98a4e33585d03f37a28f38d22e52221dda7d0cbb534784bf3461e9c71eccac91",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 377, in test_application_original_payload_and_live_case_counter\n    self.assertEqual(result['checks'],140)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 135 != 140\n\n----------------------------------------------------------------------\nRan 1 test in 1.648s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "application-native-determinant-guard",
+      "mutant_sha256": "a6fb71413d3041701574e2451ee6dd7937291198b7f030daa1af3519daa13416",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 377, in test_application_original_payload_and_live_case_counter\n    self.assertEqual(result['checks'],140)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 113 != 140\n\n----------------------------------------------------------------------\nRan 1 test in 1.475s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "application-schur-guard",
+      "mutant_sha256": "39cced43304c884783a73211562bdac173928b7ccb0ce6cacf09d034bb841e45",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 377, in test_application_original_payload_and_live_case_counter\n    self.assertEqual(result['checks'],140)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 122 != 140\n\n----------------------------------------------------------------------\nRan 1 test in 1.814s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "application-population-increment",
+      "mutant_sha256": "b6bf16bd17b622c607a113169209d2fc477beede747627ef14b5e9cd6da71331",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 382, in test_application_original_payload_and_live_case_counter\n    self.assertEqual(result['payload'],expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'sch[163 chars]es': 54, 'determinant_examples': [{'sites': 2,[747 chars]on.'} != {'sch[163 chars]es': 27, 'determinant_examples': [{'sites': 2,[747 chars]on.'}\nDiff is 1480 characters long. Set self.maxDiff to None to see it.\n\n----------------------------------------------------------------------\nRan 1 test in 1.931s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "application-center-native-guard",
+      "mutant_sha256": "2a6153785056d0fd8e4b8e3f332ea5c1e8b21d78108b5539d28b455a3fd1b51a",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_original_payload_and_live_case_counter (__main__.TemporalCycleTests.test_application_original_payload_and_live_case_counter)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 377, in test_application_original_payload_and_live_case_counter\n    self.assertEqual(result['checks'],140)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 139 != 140\n\n----------------------------------------------------------------------\nRan 1 test in 3.092s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_original_payload_and_live_case_counter"
+      ]
+    },
+    {
+      "identity": "application-cli-status",
+      "mutant_sha256": "4b359b4bc6c40a78d23eea82afdca89251bc5e0f3d87e6268be16374fcfe382e",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_application_failure_translation_and_cancellation (__main__.TemporalCycleTests.test_application_failure_translation_and_cancellation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 415, in test_application_failure_translation_and_cancellation\n    self.assertEqual(module.main(),1)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 1 test in 0.023s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "independent/fsp-imaginary-mu-real-det.py",
+      "tests": [
+        "test_application_failure_translation_and_cancellation"
+      ]
+    },
+    {
+      "identity": "test-refusal-helper-disabled",
+      "mutant_sha256": "89f909cea629058b8dd7a9760c0ff87e434399eeea71f2b0d4c47cd1170802ac",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_owned_values_reentrancy_and_refusal_helper (__main__.TemporalCycleTests.test_owned_values_reentrancy_and_refusal_helper)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 152, in test_owned_values_reentrancy_and_refusal_helper\n    with self.assertRaises(AssertionError):\n         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: AssertionError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_temporal_cycles.py",
+      "tests": [
+        "test_owned_values_reentrancy_and_refusal_helper"
+      ]
+    },
+    {
+      "identity": "test-transport-oracle-closing-sign",
+      "mutant_sha256": "da2c45f6330de5d64ea1df2c2c50261dc90648c4d7ee3e201e1cb8131dc49f51",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_cycle_transport_and_dirac_against_block_oracle (__main__.TemporalCycleTests.test_cycle_transport_and_dirac_against_block_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 239, in test_cycle_transport_and_dirac_against_block_oracle\n    @given(st.sampled_from((2,4,6)),SCALAR,SCALAR,st.sampled_from((1,2,sp.I,sp.Rational(3,5)+4*sp.I/5)))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 246, in test_cycle_transport_and_dirac_against_block_oracle\n    self.assertEqual((cycle.transport()-expected).applyfunc(sp.expand),sp.zeros(3*sites))\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Matrix([\n[ 0,  0,  0, 0, 0, 0],\n[ 0,  0,  0, 0, 0, [91 chars] 0]]) != Matrix([\n[0, 0, 0, 0, 0, 0],\n[0, 0, 0, 0, 0, 0],\n[0[73 chars] 0]])\nFailing test case: test_cycle_transport_and_dirac_against_block_oracle(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_cycle_transport_and_dirac_against_block_oracle>,\n    sites=2,  # or any other generated value\n    parameter=Fraction(0, 1),  # or any other generated value\n    mass=Fraction(0, 1),  # or any other generated value\n    z=1,  # or any other generated value\n)\n\n----------------------------------------------------------------------\nRan 1 test in 9.826s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_temporal_cycles.py",
+      "tests": [
+        "test_cycle_transport_and_dirac_against_block_oracle"
+      ]
+    },
+    {
+      "identity": "test-center-oracle-root-direction",
+      "mutant_sha256": "a9b197327adc71ba5c2f868a64b2ca261884a5aeb67f15feb82f16c450d32972",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_center_basis_phases_and_convolution (__main__.TemporalCycleTests.test_center_basis_phases_and_convolution)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 359, in test_center_basis_phases_and_convolution\n    self.assertEqual(self.accepted(polynomial.evaluate(k)),expected)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: -sqrt(3) - 1/2 - I + sqrt(3)*I/2 != -1/2 + sqrt(3) - I - sqrt(3)*I/2\n\n----------------------------------------------------------------------\nRan 1 test in 0.165s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_temporal_cycles.py",
+      "tests": [
+        "test_center_basis_phases_and_convolution"
+      ]
+    },
+    {
+      "identity": "test-matrix-determinant-oracle",
+      "mutant_sha256": "8370a6095d142e26d11b795cf2af4ea5a0473b3f3d17dbb36bdb7f45bf706f63",
+      "outcome": "killed",
+      "output": "F\n======================================================================\nFAIL: test_gaussian_matrix_determinant_and_adjoint (__main__.TemporalCycleTests.test_gaussian_matrix_determinant_and_adjoint)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 165, in test_gaussian_matrix_determinant_and_adjoint\n    @given(st.integers(1,4),st.lists(SCALAR,min_size=32,max_size=32))\n               ^^^^^^^\n  File \"C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\hypothesis\\core.py\", line 2299, in wrapped_test\n    raise the_error_hypothesis_found\n  File \"C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\tests\\test_temporal_cycles.py\", line 172, in test_gaussian_matrix_determinant_and_adjoint\n    self.assertEqual(sp.expand(actual+symbolic.det(method='domain-ge')),0)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 2*I != 0\nFailing test case: test_gaussian_matrix_determinant_and_adjoint(\n    # The test always failed when commented parts were varied together.\n    self=<__main__.TemporalCycleTests testMethod=test_gaussian_matrix_determinant_and_adjoint>,\n    size=1,\n    values=[Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         1,\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     ), Fraction(\n         0,  # or any other generated value\n         1,  # or any other generated value\n     )],\n)\nExplanation:\n    These lines were always and only run by failing test cases:\n        C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics\\.review_work\\temporal-cycle-mutation-0xrd03s4\\checks\\checker_support\\gaussian_matrix.py:107\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\printing\\printer.py:303\n        C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Lib\\site-packages\\sympy\\printing\\printer.py:336\n\n----------------------------------------------------------------------\nRan 1 test in 14.802s\n\nFAILED (failures=1)\n",
+      "returncode": 1,
+      "source": "tests/test_temporal_cycles.py",
+      "tests": [
+        "test_gaussian_matrix_determinant_and_adjoint"
+      ]
+    }
+  ],
+  "python": "3.14.7 (main, Aug  7 2026, 02:26:22) [MSC v.1944 64 bit (AMD64)]",
+  "summary": {
+    "counts": {
+      "equivalent": 0,
+      "inconclusive": 2,
+      "invalid": 0,
+      "killed": 84,
+      "survived": 0,
+      "unrun": 0
+    },
+    "detected_fraction": 0.9767441860465116,
+    "eligible": 86
+  }
+}

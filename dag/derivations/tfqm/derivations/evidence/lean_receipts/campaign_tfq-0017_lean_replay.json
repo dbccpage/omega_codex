@@ -1,0 +1,85 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0017",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "QuaternionQ8InSU2",
+        "dag_node": "TFQ-0017",
+        "source": "lean4/QuaternionQ8InSU2.lean",
+        "sha256": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7",
+        "sha256_after_build": "c5b4446296b44e7092eed901fd83fabd36097829c04ba27db68158dadd7a69a7",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "QuaternionQ8InSU2.quat_norm_multiplicative_four_square_identity",
+          "QuaternionQ8InSU2.q8_proper_subgroup_of_su2_pythagorean_witness",
+          "QuaternionQ8InSU2.su2_adjoint_cover_two_to_one_kernel",
+          "QuaternionQ8InSU2.binary_polyhedral_orders_and_2d_carrier",
+          "QuaternionQ8InSU2.su2_cartan_rank_one_vs_su3_gell_mann_cartan_rank_two_fence",
+          "QuaternionQ8InSU2.gell_mann_diagonal_orthogonality_and_three_color_separation",
+          "QuaternionQ8InSU2.su2_cartan_cannot_span_gell_mann_lambda8_fence",
+          "QuaternionQ8InSU2.su2_zero_d_symbol_vs_su3_lambda8_square_fence",
+          "QuaternionQ8InSU2.q8_finite_order_four_vs_continuous_lie_generator_fence",
+          "QuaternionQ8InSU2.tfq0017_su2_shadow_kept_on_gauge_side_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "QuaternionQ8InSU2.quat_norm_multiplicative_four_square_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.q8_proper_subgroup_of_su2_pythagorean_witness": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.su2_adjoint_cover_two_to_one_kernel": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.binary_polyhedral_orders_and_2d_carrier": [],
+          "QuaternionQ8InSU2.su2_cartan_rank_one_vs_su3_gell_mann_cartan_rank_two_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.gell_mann_diagonal_orthogonality_and_three_color_separation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.su2_cartan_cannot_span_gell_mann_lambda8_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.su2_zero_d_symbol_vs_su3_lambda8_square_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.q8_finite_order_four_vs_continuous_lie_generator_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "QuaternionQ8InSU2.tfq0017_su2_shadow_kept_on_gauge_side_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

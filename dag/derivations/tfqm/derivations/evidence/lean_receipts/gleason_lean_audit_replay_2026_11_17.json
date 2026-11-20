@@ -1,0 +1,35 @@
+{
+ "schema_version": "gleason-lean-audit-run.v1",
+ "authority_effect": "None",
+ "checked_at": "2026-11-17T21:20:00+00:00",
+ "where": "cloud container, Linux x86_64, 4 cores; Mathlib built from source at the lake-manifest revision (cache.mathlib.org unreachable); GitHub Actions not used",
+ "base_commit": "57ba61bf37619a8aa790eb3eeb527e49a0664582",
+ "commands": [
+  "cargo build --release -p tfqm_gleason_checks  (in code/rust)",
+  "gleason-checks lean-audit emit lean4/.audit/GleasonAudit.lean  (1078 declarations)",
+  "cd lean4 && lake build BornGaussianParallelogramRigidity GleasonRealSphere GleasonComplexSphere GleasonGaussianBridge GleasonBornCompletion BornGaussianFiniteModel GleasonContinuumShadow GleasonContinuumDevelopment ContinuumDerivationSpine  (2579 jobs, exit 0)",
+  "cd lean4 && lake env lean .audit/GleasonAudit.lean > audit.txt  (exit 0)",
+  "gleason-checks lean-audit verify --lean-output audit.txt  (all_passed true, 1078 declarations, exit 0)",
+  "cargo test -p tfqm_gleason_checks --test lean_audit -- --ignored  (1 passed: committed expectation pins the current sources)",
+  "negative control: audit.txt with sorryAx added to the first report -> verify exit 1, error 'unexpected axioms ... [sorryAx]'",
+  "negative control: audit.txt with its last 3 lines removed -> verify exit 1"
+ ],
+ "toolchain": "leanprover/lean4:v4.35.0",
+ "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+ "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+ "lakefile_sha256": "8b43d7f73fb37302fd9d207202f49dd116c7b19e8027b78e2bf04336e23fcbc1",
+ "expectation_sha256": "e5e26e5ba392b5099d1eb7ff9350470c85e188fea26863d39f6c742a206fde79",
+ "audit_lean_sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd",
+ "axiom_reports": 1066,
+ "no_axiom_reports": 12,
+ "audit_output_sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50",
+ "audit_output_same_as_2026_11_12_run": true,
+ "expectation_updated": false,
+ "declarations_checked": 1078,
+ "axioms_used_union": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "note": "First run of the Rust audit (gleason-checks lean-audit) on real Lean output. The Lean output is byte-identical to the 2026-11-12 Python audit run. The expectation file was not rewritten."
+}

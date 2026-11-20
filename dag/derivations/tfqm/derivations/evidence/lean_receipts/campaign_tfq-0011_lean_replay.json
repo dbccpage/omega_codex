@@ -1,0 +1,72 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0011",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/FiniteQcdColorWilsonLoops.lean",
+        "module": "FiniteQcdColorWilsonLoops",
+        "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FiniteQcdColorWilsonLoops.su3_color_casimir_and_fierz_channel_identities",
+          "FiniteQcdColorWilsonLoops.wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti",
+          "FiniteQcdColorWilsonLoops.qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks",
+          "FiniteQcdColorWilsonLoops.naive_lattice_dirac_doubling_obstruction_and_wilson_lift",
+          "FiniteQcdColorWilsonLoops.nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge",
+          "FiniteQcdColorWilsonLoops.exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence",
+          "FiniteQcdColorWilsonLoops.finite_wilson_beta0_control_not_continuum_confinement_fence",
+          "FiniteQcdColorWilsonLoops.lattice_dirac_doubling_recorded_as_explicit_obstruction_fence",
+          "FiniteQcdColorWilsonLoops.f002_continuum_qcd_remains_open_interface_fence",
+          "FiniteQcdColorWilsonLoops.tfq0011_finite_qcd_shadow_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FiniteQcdColorWilsonLoops.su3_color_casimir_and_fierz_channel_identities": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQcdColorWilsonLoops.wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQcdColorWilsonLoops.qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQcdColorWilsonLoops.naive_lattice_dirac_doubling_obstruction_and_wilson_lift": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQcdColorWilsonLoops.nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQcdColorWilsonLoops.exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence": [],
+          "FiniteQcdColorWilsonLoops.finite_wilson_beta0_control_not_continuum_confinement_fence": [],
+          "FiniteQcdColorWilsonLoops.lattice_dirac_doubling_recorded_as_explicit_obstruction_fence": [],
+          "FiniteQcdColorWilsonLoops.f002_continuum_qcd_remains_open_interface_fence": [],
+          "FiniteQcdColorWilsonLoops.tfq0011_finite_qcd_shadow_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

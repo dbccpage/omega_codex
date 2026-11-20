@@ -1,0 +1,39 @@
+AuthorityEffect: None.
+Review date: 2026-11-13
+Source: code/rust/src/least_action_replay/lib.rs
+Source SHA-256: 09fdeb2b5ba34d5b59fa88d1fbfe5dfec1bac34d3836dc0bf19ebbaece4f259e
+Host: x86_64-pc-windows-msvc
+Toolchain: rustc 1.99.0; cargo 1.99.0
+
+cargo test --offline --release -p least_action_replay
+test result: ok. 84 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
+Binary and documentation test targets: 0 tests, successful.
+
+Full replay: cargo run --offline --release -p least_action_replay -- --only rust
+rust: default and ignored test runs passed; verification record written
+tfqm_classical_action_wave: default 95 passed; ignored 2 passed
+tfqm_variety_graph: default 27 passed; ignored 1 passed
+tfqm_variety_fisher: default 33 passed; ignored 2 passed
+
+The unchanged base compiled and passed all six Lean rows, then refused the Rust
+dependencies because Cargo's ordinary Windows paths did not compare with the
+canonical root. This review canonicalizes both existing paths before comparison.
+The regression also checks alternate spelling and rejects an external directory.
+
+Two selected mutation trials, on the repaired source with its new regression:
+Mutation-tested SHA-256: 0a2235ef7eff45271d8deddd1912b66338ac1f7de7dfbb01862e13b8d538923f
+Subsequent source changes only qualified the process-cleanup documentation.
+The final source passed all 84 Windows tests again.
+1. canonicalize_root_only: restore one-sided path comparison; compiled; killed
+   by local_metadata_paths_match_a_canonical_root_and_reject_external_directories.
+2. accept_external_directory: let a failed canonical containment check return
+   the external path; compiled; killed by that test's rejection assertion.
+Counts: killed 2; survived 0; equivalent 0; invalid 0; inconclusive 0; unrun 0.
+Detection fraction: 2/2 for these two selected faults only.
+After restoration, the original source digest matched and the targeted test passed.
+
+Limits: this is a Windows run. Unix-only executable-fixture and process-group tests
+were not run here. The previous selected mutation campaigns and 108-test Unix run
+remain historical evidence and were not repeated. The replay trusts Cargo, the
+compiler and each crate's tests; it is neither an independent proof checker nor
+a sandbox. Passing finite checks does not establish the analytic interpretation.

@@ -1,0 +1,30 @@
+{
+ "schema_version": "gleason-lean-audit-run.v1",
+ "authority_effect": "None",
+ "checked_at": "2026-11-12T07:39:04+00:00",
+ "where": "cloud container, Linux x86_64, 4 cores; Mathlib built from source at the lake-manifest revision (cache.mathlib.org unreachable); GitHub Actions not used",
+ "base_commit": "b2aea885c2c310e1e7c6b9ed86c381703c217b1b",
+ "commands": [
+  "python -I -X utf8 scripts/gleason_lean_audit.py emit lean4/.audit/GleasonAudit.lean",
+  "cd lean4 && lake build BornGaussianParallelogramRigidity GleasonRealSphere GleasonComplexSphere GleasonGaussianBridge GleasonBornCompletion BornGaussianFiniteModel GleasonContinuumShadow GleasonContinuumDevelopment ContinuumDerivationSpine  (2579 jobs, exit 0)",
+  "cd lean4 && lake env lean .audit/GleasonAudit.lean > audit.txt  (exit 0)",
+  "python -I -X utf8 scripts/gleason_lean_audit.py verify --lean-output audit.txt  (before update: only error 'stale source pin: lean4/lakefile.lean')",
+  "python -I -X utf8 scripts/gleason_lean_audit.py update --lean-output audit.txt",
+  "python -I -X utf8 scripts/gleason_lean_audit.py verify --lean-output audit.txt  (all_passed true, 1078 declarations)"
+ ],
+ "toolchain": "leanprover/lean4:v4.35.0",
+ "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+ "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+ "lakefile_sha256_before": "a2bae388b86f60b0f6b35b38c7abcf3384c080c42c41310a5980cd8eb7c42ee1",
+ "lakefile_sha256_now": "8b43d7f73fb37302fd9d207202f49dd116c7b19e8027b78e2bf04336e23fcbc1",
+ "axiom_reports": 1066,
+ "audit_output_sha256": "bcdc43680b8fb22eb19dcab9faae96f76fbeee810f3126ea3f0908f0d6bfbf50",
+ "declarations_and_axioms_changed": false,
+ "declarations_checked": 1078,
+ "no_axiom_reports": 12,
+ "axioms_used_union": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ]
+}

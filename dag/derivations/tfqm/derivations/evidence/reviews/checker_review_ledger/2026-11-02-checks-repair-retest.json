@@ -1,0 +1,255 @@
+{
+  "schema": "tfqm.review-repair-retest.v1",
+  "AuthorityEffect": "None",
+  "timestamp": "2026-11-03T04:28:13.520540+00:00",
+  "python": "3.14.7",
+  "sources": [
+    {
+      "path": "dag/derivations/32_ads_cft/checks/ads-cft-duality-import.py",
+      "sha256": "be565a5389729dec0d7c84370bb2433e998bec014754c92a5d0679d52977961f",
+      "maximum_cyclomatic_complexity": 3
+    },
+    {
+      "path": "dag/derivations/32_ads_cft/checks/ads-happy-toy-not-duality-gap.py",
+      "sha256": "665357ae57e36ee9d5d3ed3aeb888d48aac7ff1330ddbd72b2da5c26eba8e97b",
+      "maximum_cyclomatic_complexity": 14
+    },
+    {
+      "path": "dag/derivations/32_ads_cft/checks/ads-regge-area-rt-gap.py",
+      "sha256": "c6f633774744bbc577d58dea3276164ac3e62c4ee594b6bd95c8c05cb15cde78",
+      "maximum_cyclomatic_complexity": 13
+    },
+    {
+      "path": "dag/derivations/32_ads_cft/checks/ads-rt-formula-import.py",
+      "sha256": "ec322834cf16e527936b9bf3ca6ad4e7135809a3845787c09d8e309c86a0f224",
+      "maximum_cyclomatic_complexity": 13
+    },
+    {
+      "path": "dag/derivations/independent/checks/auth-dtm2-input-request-planned.py",
+      "sha256": "6f0caa2b67e7061d30e1589f907b09230a86ace97e717706465866a4d627266e",
+      "maximum_cyclomatic_complexity": 1
+    },
+    {
+      "path": "dag/derivations/29_computation/checks/auth-rice-theorem-import.py",
+      "sha256": "530a303ec5ed584274b3db519fe2ec50feda842175394ab55813fd2776dada19",
+      "maximum_cyclomatic_complexity": 7
+    },
+    {
+      "path": "dag/derivations/independent/checks/authf-carrier-admission-gate.py",
+      "sha256": "5a3606b384ad5197cfdbbb74eca2119074ae2d3cf4701bd1f6be436e557b5223",
+      "maximum_cyclomatic_complexity": 1
+    },
+    {
+      "path": "dag/derivations/17_finite_qcd/checks/check_tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.py",
+      "sha256": "63cae3630aeea392872baff12252b9cff3d9707992a5a6738983ce3fa168d1c7",
+      "maximum_cyclomatic_complexity": 14
+    },
+    {
+      "path": "dag/derivations/17_finite_qcd/checks/check_tfq_1052_fqcd_strong_coupling_area_law.py",
+      "sha256": "a1c99234c3d3197e0ee59edd610b38a12075ca4103338a7a3b00fe9a89c36fab",
+      "maximum_cyclomatic_complexity": 13
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py",
+      "sha256": "c227500309e6ee57a431ead1d740ec8a1f167b92ec53b9e5a301fb51f11cbad3",
+      "maximum_cyclomatic_complexity": 13
+    },
+    {
+      "path": "checks/independent/comp-c2-step3-not-word-step.py",
+      "sha256": "4ac74a4483069f736256736d072483bac4e5d207e702ba408d258a028130d561",
+      "maximum_cyclomatic_complexity": 3
+    },
+    {
+      "path": "checks/independent/comp-c3-no-fixed-bound.py",
+      "sha256": "2fa93bec84efdec230b996a0cd383c7bb1abe9ea86392e5cb9247bf1666def81",
+      "maximum_cyclomatic_complexity": 14
+    },
+    {
+      "path": "checks/independent/comp-c6-tm0-output-form-open.py",
+      "sha256": "42dccce6097785afa0bbd8d82702bc7775b88ba1e1f39b8489751b21464c2422",
+      "maximum_cyclomatic_complexity": 4
+    },
+    {
+      "path": "checks/independent/comp-c7-encoded-instance-reduction.py",
+      "sha256": "05cf6566eca559564061cf73917106b2294bf4ac97aa0a4df36cd8e9c7cd71d3",
+      "maximum_cyclomatic_complexity": 1
+    },
+    {
+      "path": "checks/independent/comp-c7-fixed-target-open.py",
+      "sha256": "3ee4e04f89ee837098025c8541615dea648b9ae32cabd8553307f37b8aaa722e",
+      "maximum_cyclomatic_complexity": 1
+    },
+    {
+      "path": "checks/independent/comp-c8-minimality-fence.py",
+      "sha256": "b9b71c677820433fec06900415ac2cc678ccb4271c7c8fcf5eff24f4a41b9ce1",
+      "maximum_cyclomatic_complexity": 1
+    },
+    {
+      "path": "dag/derivations/31_causal_qft/checks/cqft-causal-factorization-import.py",
+      "sha256": "3215e24a50f528ec6298d68511a7f2a7ed8180a89c6ceac0ce64c816740c5da4",
+      "maximum_cyclomatic_complexity": 11
+    },
+    {
+      "path": "dag/derivations/31_causal_qft/checks/cqft-local-net-axioms-import.py",
+      "sha256": "5e4d516c210edb539d18b5658fa86a940b1c9600e078a6b755d581843c1dada8",
+      "maximum_cyclomatic_complexity": 12
+    },
+    {
+      "path": "dag/derivations/31_causal_qft/checks/cqft-reeh-schlieder-theorem-import.py",
+      "sha256": "43bad87e03495e9010083f5ea47880d53cc5390281f3cd60ef9dc480061b6d6a",
+      "maximum_cyclomatic_complexity": 13
+    },
+    {
+      "path": "dag/derivations/30_constructor_theory/checks/ct-information-media-interoperability.py",
+      "sha256": "6db5849f2df65e0cec2c4aa3adbc5a8018c28d842d49931601fb3d3aa2137e70",
+      "maximum_cyclomatic_complexity": 5
+    },
+    {
+      "path": "dag/derivations/30_constructor_theory/checks/ct-local-mediator-entanglement-import.py",
+      "sha256": "8354c9b5a0e5390ac8af13c58bdbd5042d795b17174e54a6f8a07a20d4820937",
+      "maximum_cyclomatic_complexity": 6
+    },
+    {
+      "path": "dag/derivations/24_dressing_field/checks/dfm-bphz-continuum-fence.py",
+      "sha256": "7887229084403a602d5df16773110b1ff86f1fb1de397eac300c80a414383885",
+      "maximum_cyclomatic_complexity": 14
+    },
+    {
+      "path": "dag/derivations/24_dressing_field/checks/dfm-ckm-physics-fence.py",
+      "sha256": "af21ad966d2b35f3debf2012a5d049b6192b0e3c53f11813fb1541a8f201d33f",
+      "maximum_cyclomatic_complexity": 12
+    },
+    {
+      "path": "dag/derivations/24_dressing_field/checks/dfm-continuum-interface.py",
+      "sha256": "2a4290c0bc38694bb2394a7a5dfbb49dc52468171f50aa37ba6ea6e2c0887977",
+      "maximum_cyclomatic_complexity": 10
+    },
+    {
+      "path": "dag/derivations/24_dressing_field/checks/dfm-continuum-refinement-limit.py",
+      "sha256": "1496d2028d2a93b5449a2dee633da8a6fe431c8d4016d523a182449dba0b660f",
+      "maximum_cyclomatic_complexity": 13
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/boundary.py",
+      "sha256": "89856df0503e9f8ef2bf4bd18a6592254e0298df8040d31a3b09d3216c995928",
+      "maximum_cyclomatic_complexity": 3
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/cases.py",
+      "sha256": "71ee374450ffa5fceedfaa77815934de24b0a497437c16a1f0b0a10ad3adbcbb",
+      "maximum_cyclomatic_complexity": 4
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/domains.py",
+      "sha256": "53fe861a3bd77733180e2381b14a13f2feb042065830b913d44dc856390c3937",
+      "maximum_cyclomatic_complexity": 6
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/failure.py",
+      "sha256": "d8fa4e0b0568d1895c6610fa09d3bb2abcdbd1bf04a1a4c83143276fb0ef5fb4",
+      "maximum_cyclomatic_complexity": 1
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_matrix2.py",
+      "sha256": "0164009e5517561ba609ce9a1ca7a08829cd9d13b1228fae3c537c73795654a1",
+      "maximum_cyclomatic_complexity": 3
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/gaussian_rational.py",
+      "sha256": "1963c1d0c4456e4b96439ac466c80fce1bf539c7b1bef3746e2f4ca0e3df09f0",
+      "maximum_cyclomatic_complexity": 2
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/happy_boundary.py",
+      "sha256": "fc25f3735ef6e2d74d8f70d1e82f30f63beb9927f380a4ae03b0124c4c2df26e",
+      "maximum_cyclomatic_complexity": 8
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/outcome.py",
+      "sha256": "e484b7af43a2f2a4bb6073ee282e9e11c765567e2c18573c9e2f3eb11828e5cd",
+      "maximum_cyclomatic_complexity": 3
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/run_counter.py",
+      "sha256": "8ad8698f7740bb0b6892746e7f7bfedeefbc0e6292ee581e2cf64249af606059",
+      "maximum_cyclomatic_complexity": 2
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/violation.py",
+      "sha256": "14f719395ab73483f4d4fd3b9c081c3b47347ea6b70153c2ec7e270e291079ba",
+      "maximum_cyclomatic_complexity": 2
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/wilson_determinant.py",
+      "sha256": "d14d88524f643ac9f4ff02803f9f2c4a7aeb8af51d1ca902a1b1e1563e684b7d",
+      "maximum_cyclomatic_complexity": 10
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/wilson_operator.py",
+      "sha256": "5cc3fd5a3e97e35cf0778035c83f78ed973ca7456fccf6ca0bc8423c4451beb1",
+      "maximum_cyclomatic_complexity": 8
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/word_replacement.py",
+      "sha256": "da95eeb857e3ee01119386643a13c64d11a8576a718233abbe2afe4a191e86ed",
+      "maximum_cyclomatic_complexity": 4
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_review_repairs.py",
+      "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5",
+      "maximum_cyclomatic_complexity": 11
+    }
+  ],
+  "runs": [
+    {
+      "mode": "normal",
+      "command": [
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "exit_code": 0,
+      "output": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 20.413s\n\nOK\n"
+    },
+    {
+      "mode": "optimized",
+      "command": [
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "-O",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "exit_code": 0,
+      "output": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 36.572s\n\nOK\n"
+    }
+  ],
+  "mutations": {
+    "scope": "Four explicitly injected semantic faults; not a comprehensive mutation campaign",
+    "killed": [
+      "GKPW mass replaced by constant 12345",
+      "controlled flip replaced by identity",
+      "symbolic simplification replaced by constant 1",
+      "gamma-five signs replaced by all +1"
+    ],
+    "survived": [],
+    "equivalent": [],
+    "invalid": [],
+    "inconclusive": [],
+    "unrun": []
+  },
+  "independent_oracles": {
+    "lineon_paths": 8200,
+    "projector_kernel_comparisons": 1925,
+    "interval_mincuts": 380,
+    "random_span_comparisons": 160,
+    "bareiss_determinants": 16
+  },
+  "development_failures": [
+    "First replay: integer subdivision expectation used / instead of Fraction and split strong-coupling helper missed parameters; repaired.",
+    "Later structural replay: two AdS section helpers received uninitialized counters; repaired before these final runs."
+  ]
+}

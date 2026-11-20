@@ -1,0 +1,58 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "checked_at": "2026-10-25",
+  "proof_boundary": "Two data and one unary form. The instance on datum 0 gives class count 2. Adding the uniform rule on form 0 gives class count 1. The no-return count is not restated. The node stays OPEN. AuthorityEffect is None.",
+  "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "689aaffdf26b810441b714d3d371a84f9ad2cde609d88ccf349a13e5508c2c26",
+    "command": "lake build UniformRuleErasesSeparation",
+    "cwd": "lean4",
+    "library": "UniformRuleErasesSeparation (non-default lean_lib)",
+    "exit_code": 0,
+    "seconds": 1.0,
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "results": [
+      {
+        "module": "UniformRuleErasesSeparation",
+        "dag_node": "TFQ-0385",
+        "source": "lean4/UniformRuleErasesSeparation.lean",
+        "sha256": "f82060123093e07bd255bb68b404aa7018d7c8f44a88ba269e72e3d293623e58",
+        "exit_code": 0,
+        "hash_basis": "LF blob bytes, equal to compiled source",
+        "anchors": [
+          "UniformRuleErasesSeparation.two_data",
+          "UniformRuleErasesSeparation.marked_separates",
+          "UniformRuleErasesSeparation.rule_collapses",
+          "UniformRuleErasesSeparation.uniform_rule_erases_separation"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "UniformRuleErasesSeparation.two_data": ["propext"],
+          "UniformRuleErasesSeparation.marked_separates": ["propext"],
+          "UniformRuleErasesSeparation.rule_collapses": ["propext"],
+          "UniformRuleErasesSeparation.uniform_rule_erases_separation": ["propext"]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 4,
+    "unexpected_axioms": []
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

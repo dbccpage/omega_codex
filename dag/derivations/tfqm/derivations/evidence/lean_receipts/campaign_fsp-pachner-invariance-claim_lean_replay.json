@@ -1,0 +1,642 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T14:28:50.079475+00:00",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed to the specified finite-group model; revised statement PROVED_LEAN. For every finite group G, the untwisted flat-connection count on the canonical 4D 1-5, 2-4 and 3-3 Pachner pairs, divided by |G| to the number of interior vertices, agrees for every fixed flat common boundary. The normalized total counts also agree for every finite compatible exterior family represented by dependent pairs, with the same outside-vertex count.",
+  "proof_boundary": "The supplied finite group, untwisted flat-connection model, canonical local complexes and compatible finite exterior interface are explicit. No general triangulation/gluing-equivalence or PL-homeomorphism library is formalized; no Regge, twisted/Crane-Yetter, fermion-sign or continuum conclusion follows. Human review remains pending.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/pachner-derivation/lake",
+    "results": [
+      {
+        "module": "FiniteGroupPachner",
+        "dag_node": "FSP-PACHNER-INVARIANCE-CLAIM",
+        "source": "lean4/FiniteGroupPachner.lean",
+        "sha256": "2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e",
+        "sha256_after_build": "2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "FiniteGroupPachner.edgeOne",
+          "FiniteGroupPachner.triangleOne",
+          "FiniteGroupPachner.edgeTwo",
+          "FiniteGroupPachner.triangleTwo",
+          "FiniteGroupPachner.triangleLeft",
+          "FiniteGroupPachner.triangleRight",
+          "FiniteGroupPachner.triangleBoundary",
+          "FiniteGroupPachner.facetFace",
+          "FiniteGroupPachner.facetFaceDecidable",
+          "FiniteGroupPachner.one_facet_edges",
+          "FiniteGroupPachner.one_facet_triangles",
+          "FiniteGroupPachner.five_facet_edges",
+          "FiniteGroupPachner.five_facet_triangles",
+          "FiniteGroupPachner.two_facet_edges",
+          "FiniteGroupPachner.two_facet_triangles",
+          "FiniteGroupPachner.four_facet_edges",
+          "FiniteGroupPachner.four_facet_triangles",
+          "FiniteGroupPachner.three_facet_edges",
+          "FiniteGroupPachner.three_facet_triangles",
+          "FiniteGroupPachner.one_boundary_skeleton",
+          "FiniteGroupPachner.two_boundary_skeleton",
+          "FiniteGroupPachner.three_boundary_skeleton",
+          "FiniteGroupPachner.one_root_triangle",
+          "FiniteGroupPachner.two_root_edges",
+          "FiniteGroupPachner.two_root_triangle",
+          "FiniteGroupPachner.boundary_has_triangle_cone",
+          "FiniteGroupPachner.Connection",
+          "FiniteGroupPachner.FlatOn",
+          "FiniteGroupPachner.Coloring",
+          "FiniteGroupPachner.Complete",
+          "FiniteGroupPachner.BoundaryOne",
+          "FiniteGroupPachner.BoundaryTwo",
+          "FiniteGroupPachner.BoundaryThree",
+          "FiniteGroupPachner.ThreeLeft",
+          "FiniteGroupPachner.ThreeRight",
+          "FiniteGroupPachner.pureConnection",
+          "FiniteGroupPachner.pureColoring",
+          "FiniteGroupPachner.edge_from_root",
+          "FiniteGroupPachner.complete_from_row",
+          "FiniteGroupPachner.triangle_from_cone",
+          "FiniteGroupPachner.boundary_three_flat",
+          "FiniteGroupPachner.flat_boundary_of_matching",
+          "FiniteGroupPachner.nonflat_boundary_has_no_extension",
+          "FiniteGroupPachner.connectionFintype",
+          "FiniteGroupPachner.coloringFintype",
+          "FiniteGroupPachner.Matches",
+          "FiniteGroupPachner.SelfFillings",
+          "FiniteGroupPachner.OneNew",
+          "FiniteGroupPachner.TwoNew",
+          "FiniteGroupPachner.ThreeOld",
+          "FiniteGroupPachner.ThreeNew",
+          "FiniteGroupPachner.selfFillingsFintype",
+          "FiniteGroupPachner.oneNewFintype",
+          "FiniteGroupPachner.twoNewFintype",
+          "FiniteGroupPachner.threeOldFintype",
+          "FiniteGroupPachner.threeNewFintype",
+          "FiniteGroupPachner.selfFilling",
+          "FiniteGroupPachner.self_filling_unique",
+          "FiniteGroupPachner.complete_eq_of_row",
+          "FiniteGroupPachner.onePotential",
+          "FiniteGroupPachner.fillOne",
+          "FiniteGroupPachner.oneParameter",
+          "FiniteGroupPachner.one_parameter_fill",
+          "FiniteGroupPachner.fill_one_parameter",
+          "FiniteGroupPachner.oneFillingEquiv",
+          "FiniteGroupPachner.fillTwo",
+          "FiniteGroupPachner.two_filling_unique",
+          "FiniteGroupPachner.fillThreeOld",
+          "FiniteGroupPachner.fillThreeNew",
+          "FiniteGroupPachner.three_old_unique",
+          "FiniteGroupPachner.three_new_unique",
+          "FiniteGroupPachner.card_of_unique_witness",
+          "FiniteGroupPachner.self_filling_count",
+          "FiniteGroupPachner.one_filling_count",
+          "FiniteGroupPachner.two_filling_count",
+          "FiniteGroupPachner.three_old_count",
+          "FiniteGroupPachner.three_new_count",
+          "FiniteGroupPachner.unnormalized_one_five_iff",
+          "FiniteGroupPachner.interiorVertices",
+          "FiniteGroupPachner.localFacets",
+          "FiniteGroupPachner.face_is_in_a_facet",
+          "FiniteGroupPachner.local_facets_have_five_vertices",
+          "FiniteGroupPachner.facet_counts",
+          "FiniteGroupPachner.one_old_interior",
+          "FiniteGroupPachner.one_new_interior",
+          "FiniteGroupPachner.two_old_interior",
+          "FiniteGroupPachner.two_new_interior",
+          "FiniteGroupPachner.three_old_interior",
+          "FiniteGroupPachner.three_new_interior",
+          "FiniteGroupPachner.localAmplitude",
+          "FiniteGroupPachner.group_order_ne_zero",
+          "FiniteGroupPachner.pachner_one_five",
+          "FiniteGroupPachner.pachner_two_four",
+          "FiniteGroupPachner.pachner_three_three",
+          "FiniteGroupPachner.stateSum",
+          "FiniteGroupPachner.glued_one_five",
+          "FiniteGroupPachner.glued_two_four",
+          "FiniteGroupPachner.glued_three_three",
+          "FiniteGroupPachner.Vertex"
+        ],
+        "axioms": {
+          "FiniteGroupPachner.edgeOne": [
+            "propext"
+          ],
+          "FiniteGroupPachner.triangleOne": [
+            "propext"
+          ],
+          "FiniteGroupPachner.edgeTwo": [
+            "propext"
+          ],
+          "FiniteGroupPachner.triangleTwo": [
+            "propext"
+          ],
+          "FiniteGroupPachner.triangleLeft": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.triangleRight": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.triangleBoundary": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.facetFace": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.facetFaceDecidable": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.one_facet_edges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.one_facet_triangles": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.five_facet_edges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.five_facet_triangles": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.two_facet_edges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.two_facet_triangles": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.four_facet_edges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.four_facet_triangles": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_facet_edges": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_facet_triangles": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.one_boundary_skeleton": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.two_boundary_skeleton": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_boundary_skeleton": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.one_root_triangle": [
+            "propext"
+          ],
+          "FiniteGroupPachner.two_root_edges": [
+            "propext"
+          ],
+          "FiniteGroupPachner.two_root_triangle": [
+            "propext"
+          ],
+          "FiniteGroupPachner.boundary_has_triangle_cone": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.Connection": [
+            "propext"
+          ],
+          "FiniteGroupPachner.FlatOn": [
+            "propext"
+          ],
+          "FiniteGroupPachner.Coloring": [
+            "propext"
+          ],
+          "FiniteGroupPachner.Complete": [
+            "propext"
+          ],
+          "FiniteGroupPachner.BoundaryOne": [
+            "propext"
+          ],
+          "FiniteGroupPachner.BoundaryTwo": [
+            "propext"
+          ],
+          "FiniteGroupPachner.BoundaryThree": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.ThreeLeft": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.ThreeRight": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.pureConnection": [
+            "propext"
+          ],
+          "FiniteGroupPachner.pureColoring": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.edge_from_root": [
+            "propext"
+          ],
+          "FiniteGroupPachner.complete_from_row": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.triangle_from_cone": [
+            "propext"
+          ],
+          "FiniteGroupPachner.boundary_three_flat": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.flat_boundary_of_matching": [
+            "propext"
+          ],
+          "FiniteGroupPachner.nonflat_boundary_has_no_extension": [
+            "propext"
+          ],
+          "FiniteGroupPachner.connectionFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.coloringFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.Matches": [
+            "propext"
+          ],
+          "FiniteGroupPachner.SelfFillings": [
+            "propext"
+          ],
+          "FiniteGroupPachner.OneNew": [
+            "propext"
+          ],
+          "FiniteGroupPachner.TwoNew": [
+            "propext"
+          ],
+          "FiniteGroupPachner.ThreeOld": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.ThreeNew": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.selfFillingsFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.oneNewFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.twoNewFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.threeOldFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.threeNewFintype": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.selfFilling": [
+            "propext"
+          ],
+          "FiniteGroupPachner.self_filling_unique": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.complete_eq_of_row": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.onePotential": [
+            "propext"
+          ],
+          "FiniteGroupPachner.fillOne": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.oneParameter": [
+            "propext"
+          ],
+          "FiniteGroupPachner.one_parameter_fill": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.fill_one_parameter": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.oneFillingEquiv": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.fillTwo": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.two_filling_unique": [
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.fillThreeOld": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.fillThreeNew": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_old_unique": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_new_unique": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.card_of_unique_witness": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.self_filling_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.one_filling_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.two_filling_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_old_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_new_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.unnormalized_one_five_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.interiorVertices": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.localFacets": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.face_is_in_a_facet": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.local_facets_have_five_vertices": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.facet_counts": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.one_old_interior": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.one_new_interior": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.two_old_interior": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.two_new_interior": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_old_interior": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.three_new_interior": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.localAmplitude": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.group_order_ne_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.pachner_one_five": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.pachner_two_four": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.pachner_three_three": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.stateSum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.glued_one_five": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.glued_two_four": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.glued_three_three": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteGroupPachner.Vertex": []
+        },
+        "output": "'FiniteGroupPachner.Vertex' does not depend on any axioms\n'FiniteGroupPachner.edgeOne' depends on axioms: [propext]\n'FiniteGroupPachner.triangleOne' depends on axioms: [propext]\n'FiniteGroupPachner.edgeTwo' depends on axioms: [propext]\n'FiniteGroupPachner.triangleTwo' depends on axioms: [propext]\n'FiniteGroupPachner.triangleLeft' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.triangleRight' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.triangleBoundary' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.facetFace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.facetFaceDecidable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.five_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.five_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.four_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.four_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_boundary_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_boundary_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_boundary_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_root_triangle' depends on axioms: [propext]\n'FiniteGroupPachner.two_root_edges' depends on axioms: [propext]\n'FiniteGroupPachner.two_root_triangle' depends on axioms: [propext]\n'FiniteGroupPachner.boundary_has_triangle_cone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.Connection' depends on axioms: [propext]\n'FiniteGroupPachner.FlatOn' depends on axioms: [propext]\n'FiniteGroupPachner.Coloring' depends on axioms: [propext]\n'FiniteGroupPachner.Complete' depends on axioms: [propext]\n'FiniteGroupPachner.BoundaryOne' depends on axioms: [propext]\n'FiniteGroupPachner.BoundaryTwo' depends on axioms: [propext]\n'FiniteGroupPachner.BoundaryThree' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.ThreeLeft' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.ThreeRight' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.pureConnection' depends on axioms: [propext]\n'FiniteGroupPachner.pureColoring' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.edge_from_root' depends on axioms: [propext]\n'FiniteGroupPachner.complete_from_row' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.triangle_from_cone' depends on axioms: [propext]\n'FiniteGroupPachner.boundary_three_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.flat_boundary_of_matching' depends on axioms: [propext]\n'FiniteGroupPachner.nonflat_boundary_has_no_extension' depends on axioms: [propext]\n'FiniteGroupPachner.connectionFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.coloringFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.Matches' depends on axioms: [propext]\n'FiniteGroupPachner.SelfFillings' depends on axioms: [propext]\n'FiniteGroupPachner.OneNew' depends on axioms: [propext]\n'FiniteGroupPachner.TwoNew' depends on axioms: [propext]\n'FiniteGroupPachner.ThreeOld' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.ThreeNew' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.selfFillingsFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.oneNewFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.twoNewFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.threeOldFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.threeNewFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.selfFilling' depends on axioms: [propext]\n'FiniteGroupPachner.self_filling_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.complete_eq_of_row' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.onePotential' depends on axioms: [propext]\n'FiniteGroupPachner.fillOne' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.oneParameter' depends on axioms: [propext]\n'FiniteGroupPachner.one_parameter_fill' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.fill_one_parameter' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.oneFillingEquiv' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.fillTwo' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.two_filling_unique' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.fillThreeOld' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.fillThreeNew' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_old_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_new_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.card_of_unique_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.self_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_old_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_new_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.unnormalized_one_five_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.interiorVertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.localFacets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.face_is_in_a_facet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.local_facets_have_five_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.facet_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_old_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_new_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_old_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_new_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_old_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_new_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.localAmplitude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.group_order_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.pachner_one_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.pachner_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.pachner_three_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.stateSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.glued_one_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.glued_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.glued_three_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "--no-cache",
+      "build",
+      "FiniteGroupPachner"
+    ],
+    "exit_code": 0,
+    "seconds": 9.004,
+    "output": "⚠ [918/919] Built FiniteGroupPachner (7.8s)\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Algebra.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGroupPachner.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: FiniteGroupPachner.lean:403:0: 'FiniteGroupPachner.nonflat_boundary_has_no_extension' depends on axioms: [propext]\ninfo: FiniteGroupPachner.lean:404:0: 'FiniteGroupPachner.unnormalized_one_five_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:405:0: 'FiniteGroupPachner.oneFillingEquiv' depends on axioms: [propext, Quot.sound]\ninfo: FiniteGroupPachner.lean:406:0: 'FiniteGroupPachner.one_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:407:0: 'FiniteGroupPachner.two_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:408:0: 'FiniteGroupPachner.three_old_count' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:409:0: 'FiniteGroupPachner.three_new_count' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:410:0: 'FiniteGroupPachner.face_is_in_a_facet' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:411:0: 'FiniteGroupPachner.pachner_one_five' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:412:0: 'FiniteGroupPachner.pachner_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:413:0: 'FiniteGroupPachner.pachner_three_three' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:414:0: 'FiniteGroupPachner.glued_one_five' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:415:0: 'FiniteGroupPachner.glued_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteGroupPachner.lean:416:0: 'FiniteGroupPachner.glued_three_three' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (919 jobs).\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-pachner-invariance-claim.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.804,
+    "output": "{\n  \"AuthorityEffect\": \"None\",\n  \"status\": \"passed\",\n  \"method\": \"edge-CSP enumeration plus independent full Cartesian C2 enumeration\",\n  \"groups\": [\n    {\n      \"group\": \"C1\",\n      \"order\": 1,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 1,\n          \"flat_colorings\": [\n            1,\n            1\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"0\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1,\n          \"flat_colorings\": [\n            1,\n            1\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"0\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1,\n          \"flat_colorings\": [\n            1,\n            1\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"0\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C2\",\n      \"order\": 2,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 16,\n          \"flat_colorings\": [\n            16,\n            32\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              2\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/16\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 32,\n          \"flat_colorings\": [\n            32,\n            32\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/16\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 32,\n          \"flat_colorings\": [\n            32,\n            32\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/16\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C3\",\n      \"order\": 3,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 81,\n          \"flat_colorings\": [\n            81,\n            243\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              3\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"40/729\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 243,\n          \"flat_colorings\": [\n            243,\n            243\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"121/2187\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 243,\n          \"flat_colorings\": [\n            243,\n            243\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"121/2187\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C4\",\n      \"order\": 4,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 256,\n          \"flat_colorings\": [\n            256,\n            1024\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              4\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/128\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1024,\n          \"flat_colorings\": [\n            1024,\n            1024\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/128\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1024,\n          \"flat_colorings\": [\n            1024,\n            1024\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/128\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C5\",\n      \"order\": 5,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 625,\n          \"flat_colorings\": [\n            625,\n            3125\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              5\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"936/78125\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 3125,\n          \"flat_colorings\": [\n            3125,\n            3125\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"4686/390625\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 3125,\n          \"flat_colorings\": [\n            3125,\n            3125\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"4686/390625\"\n        }\n      ]\n    },\n    {\n      \"group\": \"S3\",\n      \"order\": 6,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 1296,\n          \"flat_colorings\": [\n            1296,\n            7776\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              6\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"1/144\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 7776,\n          \"flat_colorings\": [\n            7776,\n            7776\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"1/144\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 7776,\n          \"flat_colorings\": [\n            7776,\n            7776\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"1/144\"\n        }\n      ]\n    }\n  ],\n  \"negative_flatness_control\": {\n    \"group\": \"C2\",\n    \"omitted_interior_flatness\": {\n      \"fillings_per_boundary\": 32,\n      \"normalized_amplitude\": \"16\"\n    }\n  },\n  \"scope\": \"Finite test groups only; the universal theorem is kernel checked separately.\"\n}\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pachner-derivation/registered-lakefile.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 5.735,
+    "output": ""
+  },
+  "build_scope": "Exact-source minimal package. The full repository Lean workspace was not built.",
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/pachner-derivation/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import FiniteGroupPachner\n#print axioms FiniteGroupPachner.Vertex\n#print axioms FiniteGroupPachner.edgeOne\n#print axioms FiniteGroupPachner.triangleOne\n#print axioms FiniteGroupPachner.edgeTwo\n#print axioms FiniteGroupPachner.triangleTwo\n#print axioms FiniteGroupPachner.triangleLeft\n#print axioms FiniteGroupPachner.triangleRight\n#print axioms FiniteGroupPachner.triangleBoundary\n#print axioms FiniteGroupPachner.facetFace\n#print axioms FiniteGroupPachner.facetFaceDecidable\n#print axioms FiniteGroupPachner.one_facet_edges\n#print axioms FiniteGroupPachner.one_facet_triangles\n#print axioms FiniteGroupPachner.five_facet_edges\n#print axioms FiniteGroupPachner.five_facet_triangles\n#print axioms FiniteGroupPachner.two_facet_edges\n#print axioms FiniteGroupPachner.two_facet_triangles\n#print axioms FiniteGroupPachner.four_facet_edges\n#print axioms FiniteGroupPachner.four_facet_triangles\n#print axioms FiniteGroupPachner.three_facet_edges\n#print axioms FiniteGroupPachner.three_facet_triangles\n#print axioms FiniteGroupPachner.one_boundary_skeleton\n#print axioms FiniteGroupPachner.two_boundary_skeleton\n#print axioms FiniteGroupPachner.three_boundary_skeleton\n#print axioms FiniteGroupPachner.one_root_triangle\n#print axioms FiniteGroupPachner.two_root_edges\n#print axioms FiniteGroupPachner.two_root_triangle\n#print axioms FiniteGroupPachner.boundary_has_triangle_cone\n#print axioms FiniteGroupPachner.Connection\n#print axioms FiniteGroupPachner.FlatOn\n#print axioms FiniteGroupPachner.Coloring\n#print axioms FiniteGroupPachner.Complete\n#print axioms FiniteGroupPachner.BoundaryOne\n#print axioms FiniteGroupPachner.BoundaryTwo\n#print axioms FiniteGroupPachner.BoundaryThree\n#print axioms FiniteGroupPachner.ThreeLeft\n#print axioms FiniteGroupPachner.ThreeRight\n#print axioms FiniteGroupPachner.pureConnection\n#print axioms FiniteGroupPachner.pureColoring\n#print axioms FiniteGroupPachner.edge_from_root\n#print axioms FiniteGroupPachner.complete_from_row\n#print axioms FiniteGroupPachner.triangle_from_cone\n#print axioms FiniteGroupPachner.boundary_three_flat\n#print axioms FiniteGroupPachner.flat_boundary_of_matching\n#print axioms FiniteGroupPachner.nonflat_boundary_has_no_extension\n#print axioms FiniteGroupPachner.connectionFintype\n#print axioms FiniteGroupPachner.coloringFintype\n#print axioms FiniteGroupPachner.Matches\n#print axioms FiniteGroupPachner.SelfFillings\n#print axioms FiniteGroupPachner.OneNew\n#print axioms FiniteGroupPachner.TwoNew\n#print axioms FiniteGroupPachner.ThreeOld\n#print axioms FiniteGroupPachner.ThreeNew\n#print axioms FiniteGroupPachner.selfFillingsFintype\n#print axioms FiniteGroupPachner.oneNewFintype\n#print axioms FiniteGroupPachner.twoNewFintype\n#print axioms FiniteGroupPachner.threeOldFintype\n#print axioms FiniteGroupPachner.threeNewFintype\n#print axioms FiniteGroupPachner.selfFilling\n#print axioms FiniteGroupPachner.self_filling_unique\n#print axioms FiniteGroupPachner.complete_eq_of_row\n#print axioms FiniteGroupPachner.onePotential\n#print axioms FiniteGroupPachner.fillOne\n#print axioms FiniteGroupPachner.oneParameter\n#print axioms FiniteGroupPachner.one_parameter_fill\n#print axioms FiniteGroupPachner.fill_one_parameter\n#print axioms FiniteGroupPachner.oneFillingEquiv\n#print axioms FiniteGroupPachner.fillTwo\n#print axioms FiniteGroupPachner.two_filling_unique\n#print axioms FiniteGroupPachner.fillThreeOld\n#print axioms FiniteGroupPachner.fillThreeNew\n#print axioms FiniteGroupPachner.three_old_unique\n#print axioms FiniteGroupPachner.three_new_unique\n#print axioms FiniteGroupPachner.card_of_unique_witness\n#print axioms FiniteGroupPachner.self_filling_count\n#print axioms FiniteGroupPachner.one_filling_count\n#print axioms FiniteGroupPachner.two_filling_count\n#print axioms FiniteGroupPachner.three_old_count\n#print axioms FiniteGroupPachner.three_new_count\n#print axioms FiniteGroupPachner.unnormalized_one_five_iff\n#print axioms FiniteGroupPachner.interiorVertices\n#print axioms FiniteGroupPachner.localFacets\n#print axioms FiniteGroupPachner.face_is_in_a_facet\n#print axioms FiniteGroupPachner.local_facets_have_five_vertices\n#print axioms FiniteGroupPachner.facet_counts\n#print axioms FiniteGroupPachner.one_old_interior\n#print axioms FiniteGroupPachner.one_new_interior\n#print axioms FiniteGroupPachner.two_old_interior\n#print axioms FiniteGroupPachner.two_new_interior\n#print axioms FiniteGroupPachner.three_old_interior\n#print axioms FiniteGroupPachner.three_new_interior\n#print axioms FiniteGroupPachner.localAmplitude\n#print axioms FiniteGroupPachner.group_order_ne_zero\n#print axioms FiniteGroupPachner.pachner_one_five\n#print axioms FiniteGroupPachner.pachner_two_four\n#print axioms FiniteGroupPachner.pachner_three_three\n#print axioms FiniteGroupPachner.stateSum\n#print axioms FiniteGroupPachner.glued_one_five\n#print axioms FiniteGroupPachner.glued_two_four\n#print axioms FiniteGroupPachner.glued_three_three\n",
+    "input_sha256": "1a40701a1eca0b20685c8a4f51aeb283c8845ed723c432bb61ab16484a452672",
+    "module_source_sha256": "e8b2c28cf6e0a0536ba15941742f07d59dc2adcbae86bdfa7311678f6c00cdca",
+    "exit_code": 0,
+    "output": "'FiniteGroupPachner.Vertex' does not depend on any axioms\n'FiniteGroupPachner.edgeOne' depends on axioms: [propext]\n'FiniteGroupPachner.triangleOne' depends on axioms: [propext]\n'FiniteGroupPachner.edgeTwo' depends on axioms: [propext]\n'FiniteGroupPachner.triangleTwo' depends on axioms: [propext]\n'FiniteGroupPachner.triangleLeft' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.triangleRight' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.triangleBoundary' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.facetFace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.facetFaceDecidable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.five_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.five_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.four_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.four_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_facet_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_facet_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_boundary_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_boundary_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_boundary_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_root_triangle' depends on axioms: [propext]\n'FiniteGroupPachner.two_root_edges' depends on axioms: [propext]\n'FiniteGroupPachner.two_root_triangle' depends on axioms: [propext]\n'FiniteGroupPachner.boundary_has_triangle_cone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.Connection' depends on axioms: [propext]\n'FiniteGroupPachner.FlatOn' depends on axioms: [propext]\n'FiniteGroupPachner.Coloring' depends on axioms: [propext]\n'FiniteGroupPachner.Complete' depends on axioms: [propext]\n'FiniteGroupPachner.BoundaryOne' depends on axioms: [propext]\n'FiniteGroupPachner.BoundaryTwo' depends on axioms: [propext]\n'FiniteGroupPachner.BoundaryThree' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.ThreeLeft' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.ThreeRight' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.pureConnection' depends on axioms: [propext]\n'FiniteGroupPachner.pureColoring' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.edge_from_root' depends on axioms: [propext]\n'FiniteGroupPachner.complete_from_row' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.triangle_from_cone' depends on axioms: [propext]\n'FiniteGroupPachner.boundary_three_flat' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.flat_boundary_of_matching' depends on axioms: [propext]\n'FiniteGroupPachner.nonflat_boundary_has_no_extension' depends on axioms: [propext]\n'FiniteGroupPachner.connectionFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.coloringFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.Matches' depends on axioms: [propext]\n'FiniteGroupPachner.SelfFillings' depends on axioms: [propext]\n'FiniteGroupPachner.OneNew' depends on axioms: [propext]\n'FiniteGroupPachner.TwoNew' depends on axioms: [propext]\n'FiniteGroupPachner.ThreeOld' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.ThreeNew' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.selfFillingsFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.oneNewFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.twoNewFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.threeOldFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.threeNewFintype' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.selfFilling' depends on axioms: [propext]\n'FiniteGroupPachner.self_filling_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.complete_eq_of_row' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.onePotential' depends on axioms: [propext]\n'FiniteGroupPachner.fillOne' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.oneParameter' depends on axioms: [propext]\n'FiniteGroupPachner.one_parameter_fill' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.fill_one_parameter' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.oneFillingEquiv' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.fillTwo' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.two_filling_unique' depends on axioms: [propext, Quot.sound]\n'FiniteGroupPachner.fillThreeOld' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.fillThreeNew' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_old_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_new_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.card_of_unique_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.self_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_filling_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_old_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_new_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.unnormalized_one_five_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.interiorVertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.localFacets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.face_is_in_a_facet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.local_facets_have_five_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.facet_counts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_old_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.one_new_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_old_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.two_new_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_old_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.three_new_interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.localAmplitude' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.group_order_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.pachner_one_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.pachner_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.pachner_three_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.stateSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.glued_one_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.glued_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiniteGroupPachner.glued_three_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "scratch_package": {
+      "lakefile": "import Lake\nopen Lake DSL\nrequire mathlib from \"/workspace/review-round2/mathlib-replay/.lake/packages/mathlib\"\npackage CampaignReplay\nlean_lib FiniteGroupPachner where\n  roots := #[`FiniteGroupPachner]\n",
+      "lean_toolchain": "leanprover/lean4:v4.35.0\n",
+      "source_copy": {
+        "from": "lean4/FiniteGroupPachner.lean",
+        "to": "FiniteGroupPachner.lean",
+        "sha256": "e8b2c28cf6e0a0536ba15941742f07d59dc2adcbae86bdfa7311678f6c00cdca"
+      }
+    }
+  },
+  "independent_optimized_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-O",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-pachner-invariance-claim.py"
+    ],
+    "exit_code": 0,
+    "seconds": 1.008,
+    "output": "{\n  \"AuthorityEffect\": \"None\",\n  \"status\": \"passed\",\n  \"method\": \"edge-CSP enumeration plus independent full Cartesian C2 enumeration\",\n  \"groups\": [\n    {\n      \"group\": \"C1\",\n      \"order\": 1,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 1,\n          \"flat_colorings\": [\n            1,\n            1\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"0\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1,\n          \"flat_colorings\": [\n            1,\n            1\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"0\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1,\n          \"flat_colorings\": [\n            1,\n            1\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"0\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C2\",\n      \"order\": 2,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 16,\n          \"flat_colorings\": [\n            16,\n            32\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              2\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/16\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 32,\n          \"flat_colorings\": [\n            32,\n            32\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/16\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 32,\n          \"flat_colorings\": [\n            32,\n            32\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/16\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C3\",\n      \"order\": 3,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 81,\n          \"flat_colorings\": [\n            81,\n            243\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              3\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"40/729\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 243,\n          \"flat_colorings\": [\n            243,\n            243\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"121/2187\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 243,\n          \"flat_colorings\": [\n            243,\n            243\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"121/2187\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C4\",\n      \"order\": 4,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 256,\n          \"flat_colorings\": [\n            256,\n            1024\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              4\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/128\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1024,\n          \"flat_colorings\": [\n            1024,\n            1024\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/128\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 1024,\n          \"flat_colorings\": [\n            1024,\n            1024\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"3/128\"\n        }\n      ]\n    },\n    {\n      \"group\": \"C5\",\n      \"order\": 5,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 625,\n          \"flat_colorings\": [\n            625,\n            3125\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              5\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"936/78125\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 3125,\n          \"flat_colorings\": [\n            3125,\n            3125\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"4686/390625\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 3125,\n          \"flat_colorings\": [\n            3125,\n            3125\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"4686/390625\"\n        }\n      ]\n    },\n    {\n      \"group\": \"S3\",\n      \"order\": 6,\n      \"moves\": [\n        {\n          \"move\": \"1-5\",\n          \"facets\": [\n            1,\n            5\n          ],\n          \"vertices\": [\n            5,\n            6\n          ],\n          \"edges\": [\n            10,\n            15\n          ],\n          \"triangles\": [\n            10,\n            20\n          ],\n          \"boundary_tetrahedra\": 5,\n          \"interior_vertices\": [\n            0,\n            1\n          ],\n          \"flat_boundaries\": 1296,\n          \"flat_colorings\": [\n            1296,\n            7776\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              6\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"1/144\"\n        },\n        {\n          \"move\": \"2-4\",\n          \"facets\": [\n            2,\n            4\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            14,\n            15\n          ],\n          \"triangles\": [\n            16,\n            20\n          ],\n          \"boundary_tetrahedra\": 8,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 7776,\n          \"flat_colorings\": [\n            7776,\n            7776\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"1/144\"\n        },\n        {\n          \"move\": \"3-3\",\n          \"facets\": [\n            3,\n            3\n          ],\n          \"vertices\": [\n            6,\n            6\n          ],\n          \"edges\": [\n            15,\n            15\n          ],\n          \"triangles\": [\n            19,\n            19\n          ],\n          \"boundary_tetrahedra\": 9,\n          \"interior_vertices\": [\n            0,\n            0\n          ],\n          \"flat_boundaries\": 7776,\n          \"flat_colorings\": [\n            7776,\n            7776\n          ],\n          \"fixed_boundary_fillings\": [\n            [\n              1\n            ],\n            [\n              1\n            ]\n          ],\n          \"normalized_local_amplitude\": \"1\",\n          \"weighted_exterior_total\": \"1/144\"\n        }\n      ]\n    }\n  ],\n  \"negative_flatness_control\": {\n    \"group\": \"C2\",\n    \"omitted_interior_flatness\": {\n      \"fillings_per_boundary\": 32,\n      \"normalized_amplitude\": \"16\"\n    }\n  },\n  \"scope\": \"Finite test groups only; the universal theorem is kernel checked separately.\"\n}\n"
+  },
+  "independent_source_sha256": "ec9f5bf0c4bdf2d8b829f23871f376b08c3f329746aaadfde6cb8293cd0b38b5",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

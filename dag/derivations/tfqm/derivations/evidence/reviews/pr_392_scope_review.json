@@ -1,0 +1,32 @@
+{
+  "authority_effect": "None",
+  "node": "OPS-RUST-RECEIPTS-AND-LIMITS",
+  "status": "CONDITIONAL",
+  "reviewer": "Codex exact-source and independent-check review; no independent-author human review claimed.",
+  "source": "lean4/ObserverPresheafReceiptLimits.lean",
+  "sha256": "7201f9dd6fb95bf9a617fcd196c551ae680bd4b6a7f480cd159a50aad1059af0",
+  "checker_source": "checks/independent/ops-rust-receipts-and-limits.py",
+  "checker_sha256": "0cc51eaca111c9af151594f42dd889351c0faa7513bbdbf4fb83ad8844814f7e",
+  "assessed_score": "L1D",
+  "scope": "Twelve fixed natural-number equalities and inequalities for two declared limits. No Rust replay, refusal behavior, zero-gap certificate, or broad target closure.",
+  "axiom_audit": {
+    "ObserverPresheafReceiptLimits.maxGlobal": [],
+    "ObserverPresheafReceiptLimits.maxLp": [],
+    "ObserverPresheafReceiptLimits.maxGlobal_eq_pow": [],
+    "ObserverPresheafReceiptLimits.maxGlobal_eq_decimal": [],
+    "ObserverPresheafReceiptLimits.maxLp_eq_pow": [],
+    "ObserverPresheafReceiptLimits.maxLp_eq_decimal": [],
+    "ObserverPresheafReceiptLimits.sixty_four_assignments_above": [],
+    "ObserverPresheafReceiptLimits.twenty_one_sections_eq": [],
+    "ObserverPresheafReceiptLimits.twenty_one_sections_above": [],
+    "ObserverPresheafReceiptLimits.ten_rows": [],
+    "ObserverPresheafReceiptLimits.ten_assignments": [],
+    "ObserverPresheafReceiptLimits.ten_entries": [],
+    "ObserverPresheafReceiptLimits.ten_assignments_inside": [],
+    "ObserverPresheafReceiptLimits.ten_entries_inside": []
+  },
+  "evidence": [
+    "dag/research/pr_392_round2_replay.json",
+    "docs/overclaim/reviews/2026-10-26_pr-392-review.md"
+  ]
+}

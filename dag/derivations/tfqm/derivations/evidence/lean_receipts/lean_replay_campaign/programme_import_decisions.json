@@ -1,0 +1,4087 @@
+[
+ {
+  "path": "AntimorphicInvolution.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "ConfluenceFlip.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "Core.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Core.lean",
+   "lean4/AuthIncompleteness/Core.lean"
+  ]
+ },
+ {
+  "path": "Demo3ProtocolInvariants.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "ExactRat.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "Expressivity.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": [
+   "lean4/Expressivity.lean"
+  ]
+ },
+ {
+  "path": "ExpressivityAxiomAudit.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "ExpressivityNorm.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "Family.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "FidelityAdequacy.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "FiniteConsequences.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "GenesisBellCertificate.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "genesis",
+  "same_module_name": []
+ },
+ {
+  "path": "GenesisContinuation.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "genesis",
+  "same_module_name": []
+ },
+ {
+  "path": "GenesisJoint.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "genesis",
+  "same_module_name": []
+ },
+ {
+  "path": "GenesisJointOperations.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "genesis",
+  "same_module_name": []
+ },
+ {
+  "path": "GenesisSimulation.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "genesis",
+  "same_module_name": []
+ },
+ {
+  "path": "GenesisTrace.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "genesis",
+  "same_module_name": []
+ },
+ {
+  "path": "GrammarCeiling.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "GrammarDepthCeiling.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "LGGR.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "LGGR1.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "LGGR2.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "LGGR3.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "Level15AuthorityCalculus.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level16IndObject.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level17HodgeDecomposition.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level18ZeroFloatLaw.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level19IharaZetaQuarantine.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level20AutopoieticCohomology.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level21DiscreteRegge.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level22FibredDependentContexts.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level23SheafDescent.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "Level80ScopedAuthorization.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "LggrNonFactorization.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "Lib.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "LiftPatchSemantics.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "LpWeakDuality.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "Master.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "MigrationAxiomAudit.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "NativeHistoryCost.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "NativeHistoryGuard.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "NormalFormsCore.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "genesis",
+  "same_module_name": []
+ },
+ {
+  "path": "OperationTreeFold.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "PrimitiveDifference.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "import of ShadowBoundary.lean",
+  "same_module_name": [
+   "lean4/PrimitiveDifference.lean"
+  ]
+ },
+ {
+  "path": "ReportRepair.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "WDP",
+  "same_module_name": []
+ },
+ {
+  "path": "RuntimeLimits.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "RustLeanNormAgreement.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "SLevel.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "ShadowBoundary.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "ShadowFactorization.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "SnPacketGame.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "SnTower.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "Stage0LiftNecessity.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "Stage1LiftNecessity.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "Sweeper.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "SymbolGame.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "TerminalizerPolicy.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "TokenFrontier.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "TowerLadder.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "MSS-N",
+  "same_module_name": []
+ },
+ {
+  "path": "TowerZeta.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "TriggerNotLicense.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "TypedPacketShadow.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "import",
+  "reason": "S(n)",
+  "same_module_name": []
+ },
+ {
+  "path": "lakefile.lean",
+  "slug": "LegacyTopLevel",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/lakefile.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/BoostComposition.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/BoostComposition.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/BornNormalization.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/BornNormalization.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/BornRedundancy.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/BornRedundancy.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/BornRedundancyAxioms.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/BornRedundancyAxioms.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/BuildabilitySetS.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/BuildabilitySetS.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/C750AxiomCensus.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "quantum_mechanics/C750Definitions.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "quantum_mechanics/C750Purity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "quantum_mechanics/C750Reduction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "quantum_mechanics/CarrierTests.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CarrierTests.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CausalOrder.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CausalOrder.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CausalPriceList.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CausalPriceList.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CellGrammar.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CellGrammar.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CoboundaryHolonomy.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CoboundaryHolonomy.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CochainWindow.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CochainWindow.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CofiberBanachQuotient.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CofiberBanachQuotient.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CommutingObservables.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CommutingObservables.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/ContextualityObstruction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ContextualityObstruction.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/Core.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Core.lean",
+   "lean4/AuthIncompleteness/Core.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/CoupledRelationalProjectors.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CoupledRelationalProjectors.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/DerivationDagQMClosure.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DerivationDagQMClosure.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/DualWitness.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DualWitness.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/Entanglement.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Entanglement.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/EntropyDichotomy.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/EntropyDichotomy.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/EventEffects.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/EventEffects.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/Expressivity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Expressivity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/FiniteCochain.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FiniteCochain.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/FiniteDensity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FiniteDensity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/FiniteN3ResidualDual.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FiniteN3ResidualDual.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/FiniteQFTAndGravity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FiniteQFTAndGravity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/FiniteQM.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FiniteQM.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/GaussIntKernel.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/GaussIntKernel.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/GleasonRationalPlane.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/GleasonRationalPlane.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/GleasonTheorem.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/GleasonTheorem.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/GroupParameter.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/GroupParameter.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H000FinitePresentedCarrier.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FinitePresentedCarrier.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H001ProbabilitySimplex.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ProbabilitySimplex.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H001Rats.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkRationals.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H002ReportDynamics.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ReportDynamics.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H003ReversibilityGate.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ReversibilityGate.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H004FreeLinearization.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FreeLinearization.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H005InnerProductAdmission.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/InnerProductAdmission.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H006Envelope.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkEnvelope.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H006PermutationUnitary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PermutationUnitary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H007Complexification.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Complexification.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H008PhaseBlindPresentation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkPhaseBlindPresentation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H009PhaseFiber.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PhaseFiber.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H010Hadamard.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkHadamard.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H010InterferenceNonDescent.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/InterferenceNonDescent.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H010Scale.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkScale.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H011Circle.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkCircle.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H011U1SelectorBoundary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/U1SelectorBoundary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H012OperatorAlgebraShadow.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/OperatorAlgebraShadow.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H013BornPairingBoundary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/BornPairingBoundary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H013FrameAdditivity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FrameAdditivity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H013QuarticRivalSeparation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/QuarticRivalSeparation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H013SameContract.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkSameContract.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H014BilinearProduct.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/BilinearProduct.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H014Interface.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkInterface.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H014TensorCompositionBoundary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/TensorCompositionBoundary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H015CollapseDilations.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CollapseDilations.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H015DilationCount.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DilationCount.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H015IrreversibleFork.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/IrreversibleFork.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H016ContinuousDynamicsFork.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ContinuousDynamicsFork.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H017Extras.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkGleasonExtras.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H017ExtrasDropone.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkGleasonExtrasDropOne.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H017Fin.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkGleasonFin.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H017Finish.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkGleasonFinish.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H017FiniteHilbertBoundary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FiniteHilbertBoundary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H017Gleason.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkGleason.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H017MatrixFiniteRecovery.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/MatrixFiniteRecovery.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H018Channel.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkChannel.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H018Density.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkDensity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H019RationalLieSpan.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/RationalLieSpan.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H020CabelloSignPolytope.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CabelloSignPolytope.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H021TriangleNetworkComplexCarrier.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/TriangleNetworkComplexCarrier.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H022SimplicialAreaLawPageCurve.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/SimplicialAreaLawPageCurve.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H023DiscreteSpinfoamAmplitudes.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscreteSpinfoamAmplitudes.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H024FourSimplexSpinfoamS4.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FourSimplexSpinfoamS4.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H025SpinfoamBoundaryUnitarity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/SpinfoamBoundaryUnitarity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H026MasterConstraintSpinfoamKernel.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/MasterConstraintSpinfoamKernel.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H027PachnerMasterConstraintFiniteness.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PachnerMasterConstraintFiniteness.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H028ArbitraryDegreePolynomialReduction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ArbitraryDegreePolynomialReduction.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H029Simplicial3complexCayleyEvolution.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Simplicial3complexCayleyEvolution.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H030OctahedralMubCliftonKent.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/OctahedralMubCliftonKent.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H031OctahedralDepolarizingThreshold.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/OctahedralDepolarizingThreshold.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H032DiscretePythagoreanBellChsh.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscretePythagoreanBellChsh.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H033PythagoreanPellTsirelsonConvergence.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PythagoreanPellTsirelsonConvergence.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H034CliffordPauliConjugationAndTGateOrbit.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CliffordPauliConjugationAndTGateOrbit.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H035DiscreteWignerNegativityResource.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscreteWignerNegativityResource.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H036ThreeQubitCodeSyndromeRecovery.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ThreeQubitCodeSyndromeRecovery.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H037FourQubitCssSurfaceCode.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FourQubitCssSurfaceCode.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H038SteaneFanoCodeTransversalGates.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/SteaneFanoCodeTransversalGates.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H039DiscreteQuantumTeleportation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscreteQuantumTeleportation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H040DiscreteSuperdenseCoding.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscreteSuperdenseCoding.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H041PrimePWignerPhaseSpace.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimePWignerPhaseSpace.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H042ShorNineQubitCode.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ShorNineQubitCode.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H043DiscretePhaseEstimation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscretePhaseEstimation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H044SurfaceCodeToricTopology.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/SurfaceCodeToricTopology.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H045DiscreteGroverSearch.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscreteGroverSearch.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H046DiscreteCliffordSymplectic.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscreteCliffordSymplectic.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H047StoneVonNeumannObstruction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/StoneVonNeumannObstruction.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H048RichardsonErrorMitigation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/RichardsonErrorMitigation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H049QuantumWalkSymmetricCayley.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/QuantumWalkSymmetricCayley.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H050MubTomographyInversion.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/MubTomographyInversion.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H051Mub4GaloisFieldContextuality.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Mub4GaloisFieldContextuality.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H052CyclotomicTowerDirected.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CyclotomicTowerDirected.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H053EverettForkingTree.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/EverettForkingTree.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H054GleasonCyclotomicObstruction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/GleasonCyclotomicObstruction.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H055DiscreteDynamicsStone.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DiscreteDynamicsStone.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H056ContinuumLiftBoundary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ContinuumLiftBoundary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H057HigherDimConductorBounds.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HigherDimConductorBounds.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H058EffectFrameBusch.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/EffectFrameBusch.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H059RationalSector.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/RationalSector.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H060EmbeddingRelativity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/EmbeddingRelativity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H061DynamicsDichotomy.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/DynamicsDichotomy.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H062CompositionTensorMub.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CompositionTensorMub.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H063CptpChannelsStinespring.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CptpChannelsStinespring.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H064ContextualityThresholds.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ContextualityThresholds.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H065CancellationCertificates.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/CancellationCertificates.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H066GrowthRefinement.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/GrowthRefinement.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H067TerminalPriceList.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/TerminalPriceList.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H068WeylCcrResidual.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WeylCcrResidual.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H069NormApproximationFrontier.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/NormApproximationFrontier.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H070HeisenbergRepresentationUniqueness.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HeisenbergRepresentationUniqueness.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H071RefinementSubsystemTower.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/RefinementSubsystemTower.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H072TowerTopologicalCompletion.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/TowerTopologicalCompletion.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H073ContinuousTimeLocalityLimit.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ContinuousTimeLocalityLimit.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H074OperationalAxiomSelection.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/OperationalAxiomSelection.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H075TensorCommutingCorrelationFrontier.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/TensorCommutingCorrelationFrontier.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H076LatticeGaugeManybodyBenchmark.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/LatticeGaugeManybodyBenchmark.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/H077FiniteOperationalClosureContract.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/FiniteOperationalClosureContract.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/HWCarrierThread.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HWCarrierThread.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/HWFullThread.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HWFullThread.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/HWKernel.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HWKernel.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/HWThread.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HWThread.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/HilbertWalkAll.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/HilbertWalkAll.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/IntegralRefinementC3C6.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/IntegralRefinementC3C6.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/InterferenceDeficit.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/InterferenceDeficit.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/LggrFiniteResults.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/LggrFiniteResults.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/LorentzBoost.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/LorentzBoost.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/MixingObstruction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/MixingObstruction.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/NoSignalling.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/NoSignalling.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/NoSignallingCore.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/NoSignallingCore.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/OntologyBasic.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/OntologyBasic.lean",
+   "lean4/Imported/OntologyBoundary/OntologyBasic.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/OntologyPrimitiveBridge.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/OntologyPrimitiveBridge.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PhaseBlindPresentation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PhaseBlindPresentation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PointedObstructionClassifier.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PointedObstructionClassifier.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveAdmissibleRepair.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveAdmissibleRepair.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveDifference.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveDifference.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveDifferenceBridge.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveDifferenceBridge.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveLiftCandidate.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveLiftCandidate.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveLiftCertificate.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveLiftCertificate.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveObstructionPipeline.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveObstructionPipeline.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveRepairBoundary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveRepairBoundary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveRepairCertificate.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveRepairCertificate.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveRepairWitness.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveRepairWitness.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveSpineSummary.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveSpineSummary.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/PrimitiveTerminalPacket.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/PrimitiveTerminalPacket.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/QuantumCorrelation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/QuantumCorrelation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/QuotientFiber.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/QuotientFiber.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/ResidualDensityBridge.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/ResidualDensityBridge.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/RetainedProfileCecBridge.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/RetainedProfileCecBridge.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/RotationGroups.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/RotationGroups.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/SharedCharacter.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/SharedCharacter.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/SolverFrontier.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/SolverFrontier.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/Superposition.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/Superposition.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/T1ScalarPeriod.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/T1ScalarPeriod.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/T2MarkedFreeLift.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/T2MarkedFreeLift.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/T4CharacterRemainder.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/T4CharacterRemainder.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/T5TorsionNotZ.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/T5TorsionNotZ.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/T7PiLocalization.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/T7PiLocalization.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/TraceZeroDuality.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/TraceZeroDuality.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/TraceZeroDualityAxioms.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/TraceZeroDualityAxioms.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/U1AngleAddition.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/U1AngleAddition.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/U1TorsionExclusion.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/U1TorsionExclusion.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WeylCommutant.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WeylCommutant.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldCHSH.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldCHSH.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldCovariantWignerYanase.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldCovariantWignerYanase.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldCycle3Quotient.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldCycle3Quotient.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldFiniteReconstruction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldFiniteReconstruction.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldFiniteToInfinite.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldFiniteToInfinite.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldGateVacuity.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldGateVacuity.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldLGGRWitness.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldLGGRWitness.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldLiftExhaustion.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldLiftExhaustion.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldObserverDirectedColimitNoGo.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldObserverDirectedColimitNoGo.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldObserverFunctoriality.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldObserverFunctoriality.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldPresentation.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldPresentation.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldRebitHiddenDirection.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldRebitHiddenDirection.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldReconstructionRetraction.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldReconstructionRetraction.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldResidualGrowth.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldResidualGrowth.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/WorldWGOCSealedRefusal.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/WorldWGOCSealedRefusal.lean"
+  ]
+ },
+ {
+  "path": "quantum_mechanics/lakefile.lean",
+  "slug": "QuantumMechanics",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": [
+   "lean4/lakefile.lean"
+  ]
+ },
+ {
+  "path": "research_programs/higher_category_theory/Bicategory.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Braided.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Census.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/CoherenceTheorems.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/CompactlyGenerated.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/DGCategory.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/DendroidalSet.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/DerivedCategory.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/DoubleCategory.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Enriched.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/HigherFunctor.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/HigherNaturalTransformation.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Master.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/ModelCategory.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Monoidal.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/OperadicNerve.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Regression.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Ribbon.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/SimplicialSet.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/StableInfinityCategory.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/Triangulated.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/higher_category_theory/TwoCategory.lean",
+  "slug": "HigherCategoryTheory",
+  "decision": "import",
+  "reason": "HCT",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/AnswerKeeping.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/AssociatorTables.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/AxiomReport.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/BoundAxioms.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/BudgetedReleases.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ClassOperations.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ClosedFaces.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/CommutingChecks.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ConfirmedRuns.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/CycleWords.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/DistanceForm.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/DualEndpoints.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/FaceProducts.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/FarBlind.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/FilteredPages.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/FlowCertificate.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ForcedDifferences.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/HingeDeficits.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/IsolatedRoots.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/JointPayoffs.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/JointRank.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/LoopProducts.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/MirrorPairs.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/NamedFrames.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/OrderedLog.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/OrderedSplits.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/OutwardBounds.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/OverlapChoices.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/PatchedViews.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/RatedLimits.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/RefinedSums.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ReindexedFibres.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/RimCochains.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/SameBackground.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ScaleSteps.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ScopeFence.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/SideReduction.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/SignedCells.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/SignedTotals.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/SizeKeeping.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/SplitWeights.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/SquareOne.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/StableProfiles.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/StepWeights.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/TablePolynomial.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/TableRoots.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/ThreeWaySplit.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/TwoPartyBound.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/UnitRows.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/UseOnceTerms.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/WalkTransport.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/WeightedUpdate.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/level_engine/WitnessedTriples.lean",
+  "slug": "LevelEngine",
+  "decision": "skip",
+  "reason": "not cited, not imported by an imported file, not in a named programme",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/AdditiveCharacter.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/AdditiveCharacter.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/AlgebraicCoefficientFieldContract.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/AlgebraicCoefficientFieldContract.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/AlgebraicCornerReconstruction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/AlgebraicCornerReconstruction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/AlgebraicGtmurLossLedgerContract.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/AlgebraicGtmurLossLedgerContract.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/AlgebraicHilbertBasisTransportContract.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/AlgebraicHilbertBasisTransportContract.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/AlgebraicTerminalizerPreservationContract.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/AlgebraicTerminalizerPreservationContract.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/BasisExtensionObstruction.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/BasisExtensionObstruction.lean']; content differs",
+  "same_module_name": [
+   "lean4/BasisExtensionObstruction.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/CADBranch.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CADBranch.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/CandidateGramPositivity.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CandidateGramPositivity.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/CaseCoverage.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CaseCoverage.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/CertificatePilot.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CertificatePilot.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/CochainObstruction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CochainObstruction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/CollarGluing.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CollarGluing.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/CommutativeFlatMoments.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CommutativeFlatMoments.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ComplexCoefficientScalars.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ComplexCoefficientScalars.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ConcreteMubFlatExtension.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ConcreteMubFlatExtension.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ConcreteMubMoments.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ConcreteMubMoments.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ConcreteMubPolynomials.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ConcreteMubPolynomials.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ConcreteMubProjectors.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ConcreteMubProjectors.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ConcreteSemantics.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ConcreteSemantics.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/Conjecture2GeneralMechanization.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/Conjecture2GeneralMechanization.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/CornerDeterminantCrossRatio.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/CornerDeterminantCrossRatio.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/DeltoidCuspGluing.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/DeltoidCuspGluing.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/DeltoidCuspInputAudit.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/DeltoidCuspInputAudit.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/DeltoidCuspLiteralSemantics.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/DeltoidCuspLiteralSemantics.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/DeltoidCuspLiteralVector.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/DeltoidCuspLiteralVector.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/DeltoidCuspPhaseReduction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/DeltoidCuspPhaseReduction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/Discrete4DBianchiSpectralContraction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/Discrete4DBianchiSpectralContraction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ExtensionCurvatureObstruction.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/ExtensionCurvatureObstruction.lean']; content differs",
+  "same_module_name": [
+   "lean4/ExtensionCurvatureObstruction.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/FiniteBasisCover.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/FiniteBasisCover.lean']; content differs",
+  "same_module_name": [
+   "lean4/FiniteBasisCover.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/FiniteFieldCharacters.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FiniteFieldCharacters.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FiniteFieldFamily.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FiniteFieldFamily.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FiniteFunctionGtmurLedger.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FiniteFunctionGtmurLedger.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FiniteFunctionGtmurLossLedger.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FiniteFunctionGtmurLossLedger.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FiniteFunctionHilbertBasisTransport.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FiniteFunctionHilbertBasisTransport.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FiniteFunctionTerminalizer.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FiniteFunctionTerminalizer.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FiniteVectorCover.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/FiniteVectorCover.lean']; content differs",
+  "same_module_name": [
+   "lean4/FiniteVectorCover.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/FixedTuplePsiCertificate.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/FixedTuplePsiCertificate.lean']; content differs",
+  "same_module_name": [
+   "lean4/FixedTuplePsiCertificate.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/FlatMomentBasisRelations.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FlatMomentBasisRelations.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FlatMomentProjectorExtraction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FlatMomentProjectorExtraction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FourierLandingBypass.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/FourierLandingBypass.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/FramePotentialObstruction.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/FramePotentialObstruction.lean']; content differs",
+  "same_module_name": [
+   "lean4/FramePotentialObstruction.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/G1_Orbits.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/G1_Orbits.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/GlobalGaugeChaining.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/GlobalGaugeChaining.lean']; content differs",
+  "same_module_name": [
+   "lean4/GlobalGaugeChaining.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/Gluing.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/Gluing.lean']; content differs",
+  "same_module_name": [
+   "lean4/Gluing.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/GrandUnifiedMasterSynthesis.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/GrandUnifiedMasterSynthesis.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/GroebnerBranch.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/GroebnerBranch.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/HilbertMubFamily.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/HilbertMubFamily.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/HilbertMubStructure.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/HilbertMubStructure.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/HilbertPhaseNormalization.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/HilbertPhaseNormalization.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/HilbertPhaseTransport.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/HilbertPhaseTransport.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/HilbertPhaseVectors.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/HilbertPhaseVectors.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/HilbertTransportEquiv.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/HilbertTransportEquiv.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/HyperGramianObstruction.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/HyperGramianObstruction.lean']; content differs",
+  "same_module_name": [
+   "lean4/HyperGramianObstruction.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/KarlssonManifold.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/KarlssonManifold.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/KarlssonVolumeObstruction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/KarlssonVolumeObstruction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/KernelReflection1024.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/KernelReflection1024.lean']; content differs",
+  "same_module_name": [
+   "lean4/KernelReflection1024.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionB1Intervals.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/KernelReflectionB1Intervals.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionBisection.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/KernelReflectionBisection.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionGrandFrontier.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/KernelReflectionGrandFrontier.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionGrandUnified.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/KernelReflectionGrandUnified.lean']; content differs",
+  "same_module_name": [
+   "lean4/KernelReflectionGrandUnified.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionKarlssonVolume.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/KernelReflectionKarlssonVolume.lean']; content differs",
+  "same_module_name": [
+   "lean4/KernelReflectionKarlssonVolume.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionPilot.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/KernelReflectionPilot.lean']; content differs",
+  "same_module_name": [
+   "lean4/KernelReflectionPilot.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionScaled.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/KernelReflectionScaled.lean']; content differs",
+  "same_module_name": [
+   "lean4/KernelReflectionScaled.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionSzollosiDeltoid.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/KernelReflectionSzollosiDeltoid.lean']; content differs",
+  "same_module_name": [
+   "lean4/KernelReflectionSzollosiDeltoid.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionTaoConfluence.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/KernelReflectionTaoConfluence.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/KernelReflectionTaoHaagerup.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/KernelReflectionTaoHaagerup.lean']; content differs",
+  "same_module_name": [
+   "lean4/KernelReflectionTaoHaagerup.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/L1CellBisectionBridge.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/L1CellBisectionBridge.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/LipschitzGapPropagation.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/LipschitzGapPropagation.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/LiteralCuspCertificate.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/LiteralCuspCertificate.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MUB.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MUB.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MasterClassification.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/MasterClassification.lean']; content differs",
+  "same_module_name": [
+   "lean4/MasterClassification.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/ModuliReduction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ModuliReduction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MomentPositivityObligation.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MomentPositivityObligation.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/Mub6.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/Mub6.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/Mub6L1SnTower.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/Mub6L1SnTower.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedCodedSystem.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBalancedCodedSystem.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedCoefficients.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBalancedCoefficients.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedCompletion.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBalancedCompletion.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedExport.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBalancedExport.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedIndices.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBalancedIndices.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedQuadraticLift.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBalancedQuadraticLift.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedQuadraticPolynomials.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBalancedQuadraticPolynomials.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBalancedTable.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/MubBalancedTable.lean']; content differs",
+  "same_module_name": [
+   "lean4/MubBalancedTable.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedBlockChart.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedBlockChart.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedCodedSystem.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedCodedSystem.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedCoefficientExpansion.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedCoefficientExpansion.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedCoordinates.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedCoordinates.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedExport.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedExport.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedExportIndices.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedExportIndices.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedExpressions.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedExpressions.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedMUFactor.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedMUFactor.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedPolynomials.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedPolynomials.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedQuartetEquations.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedQuartetEquations.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubBoundedTermCollection.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubBoundedTermCollection.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubGaugeSyzygy.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubGaugeSyzygy.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubIndexTransport.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubIndexTransport.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubMinorChart.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubMinorChart.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubMonomialTransport.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubMonomialTransport.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticCompatibilityPolynomials.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/MubQuadraticCompatibilityPolynomials.lean']; content differs",
+  "same_module_name": [
+   "lean4/MubQuadraticCompatibilityPolynomials.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLift.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLift.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftCodedSystem.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftCodedSystem.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftCoefficients.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftCoefficients.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftCompatibility.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftCompatibility.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftDegree.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftDegree.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftExport.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftExport.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftIndices.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftIndices.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftNarrowBox.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftNarrowBox.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftPolynomials.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftPolynomials.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticLiftTable.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticLiftTable.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuadraticTransitionSeparation.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuadraticTransitionSeparation.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubQuartetTransportBridge.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubQuartetTransportBridge.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MubTaoLaurent.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MubTaoLaurent.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/MultiChartTransitionCocycle.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/MultiChartTransitionCocycle.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/NormalizedTriplesChart.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/NormalizedTriplesChart.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/PolynomialEncoding.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/PolynomialEncoding.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/QuadIncompatibility.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/QuadIncompatibility.lean']; content differs",
+  "same_module_name": [
+   "lean4/QuadIncompatibility.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/QuadraticGaussReduction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/QuadraticGaussReduction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/RectangularQuadraticExclusion.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/RectangularQuadraticExclusion.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/RouteCFourierLandingBypass.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/RouteCFourierLandingBypass.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ScopeFirebreak.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ScopeFirebreak.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SharedKernelAdditiveCharacter.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/SharedKernelAdditiveCharacter.lean']; content differs",
+  "same_module_name": [
+   "lean4/SharedKernelAdditiveCharacter.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/SparseLanding.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SparseLanding.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SparseLandingGeneral.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SparseLandingGeneral.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SparseRectangularExclusion.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SparseRectangularExclusion.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiColumnGauge.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiColumnGauge.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiCommonRays.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiCommonRays.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiDeltoid.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiDeltoid.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiExecutableSystem.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiExecutableSystem.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiGaugeBalance.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiGaugeBalance.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiGaugedCover.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiGaugedCover.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiGaugedExecutable.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiGaugedExecutable.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiGaugedReflection.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiGaugedReflection.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiIntervalExclusion.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiIntervalExclusion.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiLaurentPairing.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiLaurentPairing.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiNativeInterval.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiNativeInterval.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiNativeReflection.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiNativeReflection.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiQuadraticSystem.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiQuadraticSystem.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiQuartetSystem.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiQuartetSystem.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularExclusion.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularExclusion.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian0.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian0.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian1.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian1.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian2.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian2.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian3.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian3.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian4.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian4.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian5.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian5.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian6.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian6.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobian7.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobian7.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularJacobianCore.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularJacobianCore.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiRectangularReflection.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiRectangularReflection.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiTermExpansion.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiTermExpansion.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/SzollosiTwoCirculant.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/SzollosiTwoCirculant.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TaoConfluenceObstruction.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TaoConfluenceObstruction.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/Target3NormalizedTriples.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/Target3NormalizedTriples.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/Target4GapPropagation.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/Target4GapPropagation.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA10GlobalCover.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA10GlobalCover.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA11OrbitExhaustiveness.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA11OrbitExhaustiveness.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA12SmaleSentry.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA12SmaleSentry.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA13GrandSynthesis.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA13GrandSynthesis.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA1CollarCover.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA1CollarCover.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA2DeltoidCusp.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA2DeltoidCusp.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA4Gramian.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA4Gramian.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA5FiniteCover.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA5FiniteCover.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA6TaoConfluence.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA6TaoConfluence.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA7ZeroRelVariety.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA7ZeroRelVariety.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA8CollarBoundary.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA8CollarBoundary.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetA9Haagerup.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetA9Haagerup.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetB1ContinuousChaining.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetB1ContinuousChaining.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetB2GlobalGluing.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetB2GlobalGluing.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetB3ManifoldIntegration.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetB3ManifoldIntegration.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetG1OrbitExhaustiveness.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetG1OrbitExhaustiveness.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TargetQArchimedeanPositivstellensatz.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TargetQArchimedeanPositivstellensatz.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TotalUnimodularity.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/TotalUnimodularity.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/TripleExtensionAssembly.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/TripleExtensionAssembly.lean']; content differs",
+  "same_module_name": [
+   "lean4/TripleExtensionAssembly.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/TripleGaugeReduction.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/TripleGaugeReduction.lean']; content differs",
+  "same_module_name": [
+   "lean4/TripleGaugeReduction.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/TripleHadamardDephase.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/TripleHadamardDephase.lean']; content differs",
+  "same_module_name": [
+   "lean4/TripleHadamardDephase.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/UnitaryInvariance.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/UnitaryInvariance.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/WallTransport.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/WallTransport.lean']; content differs",
+  "same_module_name": [
+   "lean4/WallTransport.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/ZeroRelInvariance.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ZeroRelInvariance.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/ZeroRelVariety.lean",
+  "slug": "Mub6",
+  "decision": "present",
+  "reason": "identical to ['lean4/ZeroRelVariety.lean']",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/mub6/cli/MubBalancedExport.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/MubBalancedExport.lean']; content differs",
+  "same_module_name": [
+   "lean4/MubBalancedExport.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/cli/MubBoundedExport.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/MubBoundedExport.lean']; content differs",
+  "same_module_name": [
+   "lean4/MubBoundedExport.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/cli/MubQuadraticLiftExport.lean",
+  "slug": "Mub6",
+  "decision": "present-by-module-name",
+  "reason": "module name already in repo as ['lean4/MubQuadraticLiftExport.lean']; content differs",
+  "same_module_name": [
+   "lean4/MubQuadraticLiftExport.lean"
+  ]
+ },
+ {
+  "path": "research_programs/mub6/external_classification/MubFiniteCornerReduction.lean",
+  "slug": "Mub6",
+  "decision": "import",
+  "reason": "MUB6",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/wdp_reasoning/ExecutableReasoning.lean",
+  "slug": "WdpReasoning",
+  "decision": "import",
+  "reason": "WDP",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/wdp_reasoning/ReasoningAxioms.lean",
+  "slug": "WdpReasoning",
+  "decision": "import",
+  "reason": "WDP",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/wdp_reasoning/RefinementAxioms.lean",
+  "slug": "WdpReasoning",
+  "decision": "import",
+  "reason": "WDP",
+  "same_module_name": []
+ },
+ {
+  "path": "research_programs/wdp_reasoning/WitnessedReasoning.lean",
+  "slug": "WdpReasoning",
+  "decision": "import",
+  "reason": "WDP",
+  "same_module_name": []
+ }
+]

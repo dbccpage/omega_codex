@@ -1,0 +1,1579 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "L1_TO_L2",
+  "result": "19 Lean module(s) cited by DAG nodes of stage L1_TO_L2; 19 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "BornNormalization",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY"
+        ],
+        "dag_node_statuses": {
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY": "PROVED_LEAN"
+        },
+        "source": "lean4/BornNormalization.lean",
+        "sha256": "83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8",
+        "sha256_after_build": "83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 19.52,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "born_normalization_redundancy"
+        ],
+        "cited_resolution": {
+          "born_normalization_redundancy": [
+            "BornNormalization.born_normalization_redundancy"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "BornNormalization.born_normalization_redundancy": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built BornNormalization (3.7s)\ninfo: BornNormalization.lean:102:0: 'BornNormalization.density_trace_eq_denom' does not depend on any axioms\ninfo: BornNormalization.lean:103:0: 'BornNormalization.born_normalization_redundancy' depends on axioms: [propext, Quot.sound]\ninfo: BornNormalization.lean:104:0: 'BornNormalization.projector_self_adjoint' depends on axioms: [propext]\ninfo: BornNormalization.lean:105:0: 'BornNormalization.projector_trace' does not depend on any axioms\ninfo: BornNormalization.lean:106:0: 'BornNormalization.projector_idempotence_00' depends on axioms: [propext]\ninfo: BornNormalization.lean:107:0: 'BornNormalization.projector_idempotence_01' depends on axioms: [propext]\ninfo: BornNormalization.lean:108:0: 'BornNormalization.ray_invariance_sign_flip' depends on axioms: [propext]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tborn_normalization_redundancy\tBornNormalization.born_normalization_redundancy\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build BornNormalization",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:32:01Z"
+      },
+      {
+        "module": "BornRedundancy",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-BORN-NORMALIZATION-REDUNDANCY",
+          "FQ-PHASE-BLIND-DESCENT-ZERO-RETAINED",
+          "L1-QM020-THM1-DIRECT-NORMALIZATION",
+          "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT",
+          "L1-QM020-THM3-ROW-SPARSITY",
+          "L1-QM020-THM6-P1-SCOPE-FENCE",
+          "L1-QM020-THM7-REPRESENTATION-CAPACITY",
+          "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED"
+        ],
+        "dag_node_statuses": {
+          "FQ-BORN-NORMALIZATION-REDUNDANCY": "PROVED_LEAN",
+          "FQ-PHASE-BLIND-DESCENT-ZERO-RETAINED": "PROVED_LEAN",
+          "L1-QM020-THM1-DIRECT-NORMALIZATION": "PROVED_LEAN",
+          "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT": "PROVED_LEAN",
+          "L1-QM020-THM3-ROW-SPARSITY": "PROVED_LEAN",
+          "L1-QM020-THM6-P1-SCOPE-FENCE": "PROVED_LEAN",
+          "L1-QM020-THM7-REPRESENTATION-CAPACITY": "PROVED_LEAN",
+          "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED": "CONDITIONAL"
+        },
+        "source": "lean4/BornRedundancy.lean",
+        "sha256": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
+        "sha256_after_build": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 9.77,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "D1_zero_iff_mul_nonneg",
+          "D1_zero_iff_same_sign",
+          "descent_compatible_iff_row_sparse",
+          "listSum_normalize",
+          "normalize",
+          "normalize_idempotent",
+          "ray_quotient_classification",
+          "row_sparse_implies_descent_compatible"
+        ],
+        "cited_resolution": {
+          "D1_zero_iff_mul_nonneg": [
+            "BornRedundancy.D1_zero_iff_mul_nonneg"
+          ],
+          "D1_zero_iff_same_sign": [
+            "BornRedundancy.D1_zero_iff_same_sign"
+          ],
+          "descent_compatible_iff_row_sparse": [
+            "BornRedundancy.descent_compatible_iff_row_sparse"
+          ],
+          "listSum_normalize": [
+            "BornRedundancy.listSum_normalize"
+          ],
+          "normalize": [
+            "BornRedundancy.normalize"
+          ],
+          "normalize_idempotent": [
+            "BornRedundancy.normalize_idempotent"
+          ],
+          "ray_quotient_classification": [
+            "BornRedundancy.ray_quotient_classification"
+          ],
+          "row_sparse_implies_descent_compatible": [
+            "BornRedundancy.row_sparse_implies_descent_compatible"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "BornRedundancy.D1_zero_iff_mul_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.D1_zero_iff_same_sign": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.descent_compatible_iff_row_sparse": [
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.listSum_normalize": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.normalize": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.normalize_idempotent": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.ray_quotient_classification": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.row_sparse_implies_descent_compatible": [
+            "propext"
+          ]
+        },
+        "output": "Build completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tD1_zero_iff_mul_nonneg\tBornRedundancy.D1_zero_iff_mul_nonneg\t[propext, Classical.choice, Quot.sound]\nAX\tD1_zero_iff_same_sign\tBornRedundancy.D1_zero_iff_same_sign\t[propext, Classical.choice, Quot.sound]\nAX\tdescent_compatible_iff_row_sparse\tBornRedundancy.descent_compatible_iff_row_sparse\t[propext, Quot.sound]\nAX\tlistSum_normalize\tBornRedundancy.listSum_normalize\t[propext, Classical.choice, Quot.sound]\nAX\tnormalize\tBornRedundancy.normalize\t[propext, Classical.choice, Quot.sound]\nAX\tnormalize_idempotent\tBornRedundancy.normalize_idempotent\t[propext, Classical.choice, Quot.sound]\nAX\tray_quotient_classification\tBornRedundancy.ray_quotient_classification\t[propext, Classical.choice, Quot.sound]\nAX\trow_sparse_implies_descent_compatible\tBornRedundancy.row_sparse_implies_descent_compatible\t[propext]\n",
+        "build_command": "cd lean4 && lake build BornRedundancy",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-23T00:02:06Z"
+      },
+      {
+        "module": "ComplexFieldSelection",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-COMPLEX-FIELD"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-COMPLEX-FIELD": "CONDITIONAL"
+        },
+        "source": "lean4/ComplexFieldSelection.lean",
+        "sha256": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535",
+        "sha256_after_build": "9fa0607d7e51940ea4e8822333df3f3dbe7f5c9332eec5c01a281c75261a0535",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "ComplexFieldSelection.conditional_discharge",
+          "ComplexFieldSelection.dimension_selection",
+          "ComplexFieldSelection.gaussian_product_span",
+          "ComplexFieldSelection.quaternion_refuted",
+          "ComplexFieldSelection.rho_same_product_statistics",
+          "ComplexFieldSelection.rho_states"
+        ],
+        "cited_resolution": {
+          "ComplexFieldSelection.conditional_discharge": [
+            "ComplexFieldSelection.conditional_discharge"
+          ],
+          "ComplexFieldSelection.dimension_selection": [
+            "ComplexFieldSelection.dimension_selection"
+          ],
+          "ComplexFieldSelection.gaussian_product_span": [
+            "ComplexFieldSelection.gaussian_product_span"
+          ],
+          "ComplexFieldSelection.quaternion_refuted": [
+            "ComplexFieldSelection.quaternion_refuted"
+          ],
+          "ComplexFieldSelection.rho_same_product_statistics": [
+            "ComplexFieldSelection.rho_same_product_statistics"
+          ],
+          "ComplexFieldSelection.rho_states": [
+            "ComplexFieldSelection.rho_states"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "ComplexFieldSelection.conditional_discharge": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldSelection.dimension_selection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldSelection.gaussian_product_span": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldSelection.quaternion_refuted": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldSelection.rho_same_product_statistics": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldSelection.rho_states": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [938/969] Replayed BornGaussRat\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Algebra.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.CharZero.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Ring.Unbundled.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Star.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is des\n...[truncated 12322 chars]...\nQuot.sound]\ninfo: ComplexFieldSelection.lean:232:0: 'ComplexFieldSelection.failing_pair_refutes' does not depend on any axioms\ninfo: ComplexFieldSelection.lean:233:0: 'ComplexFieldSelection.real_refuted' depends on axioms: [propext, Quot.sound]\ninfo: ComplexFieldSelection.lean:234:0: 'ComplexFieldSelection.quaternion_refuted' depends on axioms: [propext, Quot.sound]\ninfo: ComplexFieldSelection.lean:235:0: 'ComplexFieldSelection.trivial_factor_passes' depends on axioms: [propext]\ninfo: ComplexFieldSelection.lean:236:0: 'ComplexFieldSelection.conditional_discharge' depends on axioms: [propext, Quot.sound]\ninfo: ComplexFieldSelection.lean:237:0: 'ComplexFieldSelection.real_product_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:238:0: 'ComplexFieldSelection.delta_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:239:0: 'ComplexFieldSelection.delta_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:240:0: 'ComplexFieldSelection.rho_states' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:241:0: 'ComplexFieldSelection.rho_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:242:0: 'ComplexFieldSelection.rho_same_product_statistics' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3138 jobs).\n",
+        "axiom_audit_output": "AX\tComplexFieldSelection.conditional_discharge\tComplexFieldSelection.conditional_discharge\t[propext, Quot.sound]\nAX\tComplexFieldSelection.dimension_selection\tComplexFieldSelection.dimension_selection\t[propext, Classical.choice, Quot.sound]\nAX\tComplexFieldSelection.gaussian_product_span\tComplexFieldSelection.gaussian_product_span\t[propext, Classical.choice, Quot.sound]\nAX\tComplexFieldSelection.quaternion_refuted\tComplexFieldSelection.quaternion_refuted\t[propext, Quot.sound]\nAX\tComplexFieldSelection.rho_same_product_statistics\tComplexFieldSelection.rho_same_product_statistics\t[propext, Classical.choice, Quot.sound]\nAX\tComplexFieldSelection.rho_states\tComplexFieldSelection.rho_states\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build ComplexFieldSelection",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "FiniteWignerKernel",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
+        },
+        "source": "lean4/FiniteWignerKernel.lean",
+        "sha256": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814",
+        "sha256_after_build": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "WignerFinite.Kernel.Similarity",
+          "WignerFinite.Kernel.eq_smul_of_normSq_ip_eq",
+          "WignerFinite.Kernel.expansion",
+          "WignerFinite.Kernel.tp",
+          "WignerFinite.Kernel.tp_eq_born"
+        ],
+        "cited_resolution": {
+          "WignerFinite.Kernel.Similarity": [
+            "WignerFinite.Kernel.Similarity"
+          ],
+          "WignerFinite.Kernel.eq_smul_of_normSq_ip_eq": [
+            "WignerFinite.Kernel.eq_smul_of_normSq_ip_eq"
+          ],
+          "WignerFinite.Kernel.expansion": [
+            "WignerFinite.Kernel.expansion"
+          ],
+          "WignerFinite.Kernel.tp": [
+            "WignerFinite.Kernel.tp"
+          ],
+          "WignerFinite.Kernel.tp_eq_born": [
+            "WignerFinite.Kernel.tp_eq_born"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WignerFinite.Kernel.Similarity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Kernel.eq_smul_of_normSq_ip_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Kernel.expansion": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Kernel.tp": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Kernel.tp_eq_born": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1012/1068] Replayed BornEffectValuation\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Abel` from package `mathli\n...[truncated 40933 chars]...\nrnel.lean:746:0: 'WignerFinite.Kernel.ip_colMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:747:0: 'WignerFinite.Kernel.vnorm_colMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:748:0: 'WignerFinite.Kernel.ip_f_colMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:749:0: 'WignerFinite.Kernel.coords' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:750:0: 'WignerFinite.Kernel.coords_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:751:0: 'WignerFinite.Kernel.coords_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:752:0: 'WignerFinite.Kernel.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:753:0: 'WignerFinite.Kernel.ip_f_eq_vnorm_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:754:0: 'WignerFinite.Kernel.coords_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:755:0: 'WignerFinite.Kernel.similarity_colMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:756:0: 'WignerFinite.Kernel.coords_of_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1814 jobs).\n",
+        "axiom_audit_output": "AX\tWignerFinite.Kernel.Similarity\tWignerFinite.Kernel.Similarity\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Kernel.eq_smul_of_normSq_ip_eq\tWignerFinite.Kernel.eq_smul_of_normSq_ip_eq\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Kernel.expansion\tWignerFinite.Kernel.expansion\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Kernel.tp\tWignerFinite.Kernel.tp\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Kernel.tp_eq_born\tWignerFinite.Kernel.tp_eq_born\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build FiniteWignerKernel",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "FiniteWignerSimilarity",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
+        },
+        "source": "lean4/FiniteWignerSimilarity.lean",
+        "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
+        "sha256_after_build": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "WignerFinite.Similarity.F3_not_induced_by_antiunitary",
+          "WignerFinite.Similarity.F3_not_induced_by_unitary",
+          "WignerFinite.Similarity.F3_similarity",
+          "WignerFinite.Similarity.F3_tpPreserving",
+          "WignerFinite.Similarity.exists_unitary_iff",
+          "WignerFinite.Similarity.permMatrix_unitary",
+          "WignerFinite.Similarity.three_not_sum_two_sq",
+          "WignerFinite.Similarity.tpPreserving_iff_born"
+        ],
+        "cited_resolution": {
+          "WignerFinite.Similarity.F3_not_induced_by_antiunitary": [
+            "WignerFinite.Similarity.F3_not_induced_by_antiunitary"
+          ],
+          "WignerFinite.Similarity.F3_not_induced_by_unitary": [
+            "WignerFinite.Similarity.F3_not_induced_by_unitary"
+          ],
+          "WignerFinite.Similarity.F3_similarity": [
+            "WignerFinite.Similarity.F3_similarity"
+          ],
+          "WignerFinite.Similarity.F3_tpPreserving": [
+            "WignerFinite.Similarity.F3_tpPreserving"
+          ],
+          "WignerFinite.Similarity.exists_unitary_iff": [
+            "WignerFinite.Similarity.exists_unitary_iff"
+          ],
+          "WignerFinite.Similarity.permMatrix_unitary": [
+            "WignerFinite.Similarity.permMatrix_unitary"
+          ],
+          "WignerFinite.Similarity.three_not_sum_two_sq": [
+            "WignerFinite.Similarity.three_not_sum_two_sq"
+          ],
+          "WignerFinite.Similarity.tpPreserving_iff_born": [
+            "WignerFinite.Similarity.tpPreserving_iff_born"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WignerFinite.Similarity.F3_not_induced_by_antiunitary": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Similarity.F3_not_induced_by_unitary": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Similarity.F3_similarity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Similarity.F3_tpPreserving": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Similarity.exists_unitary_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Similarity.permMatrix_unitary": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Similarity.three_not_sum_two_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Similarity.tpPreserving_iff_born": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1016/1068] Replayed BornEffectValuation\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Abel` from package `mathli\n...[truncated 64789 chars]...\n [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:465:0: 'WignerFinite.Similarity.F3_not_induced_by_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:466:0: 'WignerFinite.Similarity.F3_not_induced_by_antiunitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:467:0: 'WignerFinite.Similarity.permMatrix' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:468:0: 'WignerFinite.Similarity.permMatrix_apply' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:469:0: 'WignerFinite.Similarity.permMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:470:0: 'WignerFinite.Similarity.permMatrix_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:471:0: 'WignerFinite.Similarity.permMatrix_ip' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:472:0: 'WignerFinite.Similarity.tpPreserving_iff_born' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:473:0: 'WignerFinite.Similarity.Unitary.vnorm_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:474:0: 'WignerFinite.Similarity.similarity_hf_one_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1817 jobs).\n",
+        "axiom_audit_output": "AX\tWignerFinite.Similarity.F3_not_induced_by_antiunitary\tWignerFinite.Similarity.F3_not_induced_by_antiunitary\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Similarity.F3_not_induced_by_unitary\tWignerFinite.Similarity.F3_not_induced_by_unitary\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Similarity.F3_similarity\tWignerFinite.Similarity.F3_similarity\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Similarity.F3_tpPreserving\tWignerFinite.Similarity.F3_tpPreserving\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Similarity.exists_unitary_iff\tWignerFinite.Similarity.exists_unitary_iff\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Similarity.permMatrix_unitary\tWignerFinite.Similarity.permMatrix_unitary\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Similarity.three_not_sum_two_sq\tWignerFinite.Similarity.three_not_sum_two_sq\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Similarity.tpPreserving_iff_born\tWignerFinite.Similarity.tpPreserving_iff_born\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build FiniteWignerSimilarity",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "FiniteWignerTheorem",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
+        },
+        "source": "lean4/FiniteWignerTheorem.lean",
+        "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+        "sha256_after_build": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "WignerFinite.Theorem.TpPreserving",
+          "WignerFinite.Theorem.coord_rigidity",
+          "WignerFinite.Theorem.finite_wigner",
+          "WignerFinite.Theorem.finite_wigner_cases",
+          "WignerFinite.Theorem.sgn_consistent",
+          "WignerFinite.Theorem.similarity_bijective",
+          "WignerFinite.Theorem.tpPreserving_of_similarity"
+        ],
+        "cited_resolution": {
+          "WignerFinite.Theorem.TpPreserving": [
+            "WignerFinite.Theorem.TpPreserving"
+          ],
+          "WignerFinite.Theorem.coord_rigidity": [
+            "WignerFinite.Theorem.coord_rigidity"
+          ],
+          "WignerFinite.Theorem.finite_wigner": [
+            "WignerFinite.Theorem.finite_wigner"
+          ],
+          "WignerFinite.Theorem.finite_wigner_cases": [
+            "WignerFinite.Theorem.finite_wigner_cases"
+          ],
+          "WignerFinite.Theorem.sgn_consistent": [
+            "WignerFinite.Theorem.sgn_consistent"
+          ],
+          "WignerFinite.Theorem.similarity_bijective": [
+            "WignerFinite.Theorem.similarity_bijective"
+          ],
+          "WignerFinite.Theorem.tpPreserving_of_similarity": [
+            "WignerFinite.Theorem.tpPreserving_of_similarity"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WignerFinite.Theorem.TpPreserving": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Theorem.coord_rigidity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Theorem.finite_wigner": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Theorem.finite_wigner_cases": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Theorem.sgn_consistent": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Theorem.similarity_bijective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "WignerFinite.Theorem.tpPreserving_of_similarity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1012/1043] Replayed BornEffectValuation\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Abel` from package `mathli\n...[truncated 51238 chars]...\nignerTheorem.lean:904:0: 'WignerFinite.Theorem.normalised_data' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:905:0: 'WignerFinite.Theorem.stage1' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:906:0: 'WignerFinite.Theorem.T_r_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:907:0: 'WignerFinite.Theorem.sgn_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:908:0: 'WignerFinite.Theorem.stage2' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:909:0: 'WignerFinite.Theorem.induced_of_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:910:0: 'WignerFinite.Theorem.exists_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:911:0: 'WignerFinite.Theorem.finite_wigner' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:912:0: 'WignerFinite.Theorem.finite_wigner_cases' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:913:0: 'WignerFinite.Theorem.tpPreserving_of_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:914:0: 'WignerFinite.Theorem.similarity_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1815 jobs).\n",
+        "axiom_audit_output": "AX\tWignerFinite.Theorem.TpPreserving\tWignerFinite.Theorem.TpPreserving\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Theorem.coord_rigidity\tWignerFinite.Theorem.coord_rigidity\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Theorem.finite_wigner\tWignerFinite.Theorem.finite_wigner\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Theorem.finite_wigner_cases\tWignerFinite.Theorem.finite_wigner_cases\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Theorem.sgn_consistent\tWignerFinite.Theorem.sgn_consistent\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Theorem.similarity_bijective\tWignerFinite.Theorem.similarity_bijective\t[propext, Classical.choice, Quot.sound]\nAX\tWignerFinite.Theorem.tpPreserving_of_similarity\tWignerFinite.Theorem.tpPreserving_of_similarity\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build FiniteWignerTheorem",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "GaussRatAutomorphisms",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
+        },
+        "source": "lean4/GaussRatAutomorphisms.lean",
+        "sha256": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c",
+        "sha256_after_build": "9d44ef37e63ef81c2c065116f1355ff405b8d62345314d23702fc937c84c2d3c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "WignerFinite.GaussRatAut.ringHom_eq_id_or_star"
+        ],
+        "cited_resolution": {
+          "WignerFinite.GaussRatAut.ringHom_eq_id_or_star": [
+            "WignerFinite.GaussRatAut.ringHom_eq_id_or_star"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "WignerFinite.GaussRatAut.ringHom_eq_id_or_star": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [939/959] Replayed BornGaussRat\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Algebra.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.CharZero.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Ring.Unbundled.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Star.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is des\n...[truncated 8082 chars]...\n from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GaussRatAutomorphisms.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: GaussRatAutomorphisms.lean:93:0: 'WignerFinite.GaussRatAut.mul_self_eq_neg_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GaussRatAutomorphisms.lean:94:0: 'WignerFinite.GaussRatAut.ringHom_apply_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GaussRatAutomorphisms.lean:95:0: 'WignerFinite.GaussRatAut.ringHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GaussRatAutomorphisms.lean:96:0: 'WignerFinite.GaussRatAut.ringHom_eq_id_or_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GaussRatAutomorphisms.lean:97:0: 'WignerFinite.GaussRatAut.id_ringHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GaussRatAutomorphisms.lean:98:0: 'WignerFinite.GaussRatAut.star_ringHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GaussRatAutomorphisms.lean:99:0: 'WignerFinite.GaussRatAut.id_and_star_are_ringHoms' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GaussRatAutomorphisms.lean:100:0: 'WignerFinite.GaussRatAut.star_ne_id' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (959 jobs).\n",
+        "axiom_audit_output": "AX\tWignerFinite.GaussRatAut.ringHom_eq_id_or_star\tWignerFinite.GaussRatAut.ringHom_eq_id_or_star\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build GaussRatAutomorphisms",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "ReversibilityGate",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
+        },
+        "source": "lean4/ReversibilityGate.lean",
+        "sha256": "2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677",
+        "sha256_after_build": "2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.ReversibilityGate.Reversible.mk.inj": [
+            "HilbertWalk.ReversibilityGate.Reversible.mk.inj"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.mk.injEq": [
+            "HilbertWalk.ReversibilityGate.Reversible.mk.injEq"
+          ],
+          "HilbertWalk.ReversibilityGate.collapse_not_reversible": [
+            "HilbertWalk.ReversibilityGate.collapse_not_reversible"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.right": [
+            "HilbertWalk.ReversibilityGate.Reversible.right"
+          ],
+          "HilbertWalk.ReversibilityGate.reversibility_gate": [
+            "HilbertWalk.ReversibilityGate.reversibility_gate"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.left": [
+            "HilbertWalk.ReversibilityGate.Reversible.left"
+          ],
+          "HilbertWalk.ReversibilityGate.pushforward_reversible": [
+            "HilbertWalk.ReversibilityGate.pushforward_reversible"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.mk.sizeOf_spec": [
+            "HilbertWalk.ReversibilityGate.Reversible.mk.sizeOf_spec"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.ReversibilityGate.Reversible.mk.inj": [],
+          "HilbertWalk.ReversibilityGate.Reversible.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.ReversibilityGate.collapse_not_reversible": [],
+          "HilbertWalk.ReversibilityGate.Reversible.right": [],
+          "HilbertWalk.ReversibilityGate.reversibility_gate": [
+            "propext"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.left": [],
+          "HilbertWalk.ReversibilityGate.pushforward_reversible": [
+            "propext"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.mk.sizeOf_spec": []
+        },
+        "output": "⚠ [2/3] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 7012 chars]...\n[propext]\ninfo: HWKernel.lean:618:0: 'HilbertWalk.HWKernel.ratPack' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:619:0: 'Rat.add_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:620:0: 'Rat.add_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:621:0: 'Rat.zero_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:622:0: 'Rat.add_neg_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:623:0: 'Rat.mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:624:0: 'Rat.mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:625:0: 'Rat.one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:626:0: 'Rat.mul_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:627:0: 'Rat.mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3/3] Replayed ReversibilityGate\ninfo: ReversibilityGate.lean:38:0: 'HilbertWalk.ReversibilityGate.collapse_not_reversible' does not depend on any axioms\ninfo: ReversibilityGate.lean:58:0: 'HilbertWalk.ReversibilityGate.pushforward_reversible' depends on axioms: [propext]\ninfo: ReversibilityGate.lean:70:0: 'HilbertWalk.ReversibilityGate.reversibility_gate' depends on axioms: [propext]\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.ReversibilityGate.Reversible.left\tHilbertWalk.ReversibilityGate.Reversible.left\t[]\nAX\tHilbertWalk.ReversibilityGate.Reversible.mk.inj\tHilbertWalk.ReversibilityGate.Reversible.mk.inj\t[]\nAX\tHilbertWalk.ReversibilityGate.Reversible.mk.injEq\tHilbertWalk.ReversibilityGate.Reversible.mk.injEq\t[propext]\nAX\tHilbertWalk.ReversibilityGate.Reversible.mk.sizeOf_spec\tHilbertWalk.ReversibilityGate.Reversible.mk.sizeOf_spec\t[]\nAX\tHilbertWalk.ReversibilityGate.Reversible.right\tHilbertWalk.ReversibilityGate.Reversible.right\t[]\nAX\tHilbertWalk.ReversibilityGate.collapse_not_reversible\tHilbertWalk.ReversibilityGate.collapse_not_reversible\t[]\nAX\tHilbertWalk.ReversibilityGate.pushforward_reversible\tHilbertWalk.ReversibilityGate.pushforward_reversible\t[propext]\nAX\tHilbertWalk.ReversibilityGate.reversibility_gate\tHilbertWalk.ReversibilityGate.reversibility_gate\t[propext]\n",
+        "build_command": "cd lean4 && lake build ReversibilityGate",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "InnerProductAdmission",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-HILBERT-INNER-PRODUCT"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-HILBERT-INNER-PRODUCT": "CONDITIONAL"
+        },
+        "source": "lean4/InnerProductAdmission.lean",
+        "sha256": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
+        "sha256_after_build": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "gram_not_unique",
+          "inner_product_admission"
+        ],
+        "cited_resolution": {
+          "gram_not_unique": [
+            "HilbertWalk.InnerProductAdmission.gram_not_unique"
+          ],
+          "inner_product_admission": [
+            "HilbertWalk.InnerProductAdmission.inner_product_admission"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.InnerProductAdmission.gram_not_unique": [
+            "propext"
+          ],
+          "HilbertWalk.InnerProductAdmission.inner_product_admission": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/4] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 10868 chars]...\nWalk20260819.H005.gram_not_unique' depends on axioms: [propext]\ninfo: InnerProductAdmission.lean:87:0: 'HilbertWalk.InnerProductAdmission.f2_isotropic' does not depend on any axioms\ninfo: InnerProductAdmission.lean:114:0: 'HilbertWalk.InnerProductAdmission.int_pos_semidef' depends on axioms: [propext, Quot.sound]\ninfo: InnerProductAdmission.lean:142:0: 'HilbertWalk.InnerProductAdmission.gramStd_pos_def' depends on axioms: [propext, Quot.sound]\ninfo: InnerProductAdmission.lean:162:0: 'HilbertWalk.InnerProductAdmission.gramWeighted_pos_def' depends on axioms: [propext, Quot.sound]\nwarning: InnerProductAdmission.lean:170:45: This simp argument is unused:\n  Int.neg_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp [GaussInt.gmul, GaussInt.gconj, Int.mul_neg, Int.mul_comm]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: InnerProductAdmission.lean:174:10: This simp argument is unused:\n  Int.mul_neg\n\nHint: Omit it from the simp argument list.\n  [apply] simp [GaussInt.gmul, GaussInt.gconj, Int.neg_mul, Int.sub_eq_add_neg, Int.neg_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: InnerProductAdmission.lean:179:0: 'HilbertWalk.InnerProductAdmission.gauss_self_real' depends on axioms: [propext, Quot.sound]\ninfo: InnerProductAdmission.lean:190:0: 'HilbertWalk.InnerProductAdmission.inner_product_admission' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (4 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.InnerProductAdmission.gram_not_unique\tHilbertWalk.InnerProductAdmission.gram_not_unique\t[propext]\nAX\tHilbertWalk.InnerProductAdmission.inner_product_admission\tHilbertWalk.InnerProductAdmission.inner_product_admission\t[propext, Quot.sound]\nAX\tgram_not_unique\tHilbertWalk.InnerProductAdmission.gram_not_unique\t[propext]\nAX\tinner_product_admission\tHilbertWalk.InnerProductAdmission.inner_product_admission\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build InnerProductAdmission",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "PermutationUnitary",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL"
+        },
+        "source": "lean4/PermutationUnitary.lean",
+        "sha256": "7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263",
+        "sha256_after_build": "7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.PermutationUnitary.swapI_not_permutation": [
+            "HilbertWalk.PermutationUnitary.swapI_not_permutation"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_norm": [
+            "HilbertWalk.PermutationUnitary.permutation_norm"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_right_inverse": [
+            "HilbertWalk.PermutationUnitary.permU_right_inverse"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_left_inverse": [
+            "HilbertWalk.PermutationUnitary.permU_left_inverse"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_isometry_envelope": [
+            "HilbertWalk.PermutationUnitary.permutation_isometry_envelope"
+          ],
+          "HilbertWalk.PermutationUnitary.swapI_isometry": [
+            "HilbertWalk.PermutationUnitary.swapI_isometry"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef": [
+            "HilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_isometry": [
+            "HilbertWalk.PermutationUnitary.permutation_isometry"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_on_basis": [
+            "HilbertWalk.PermutationUnitary.permutation_on_basis"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.PermutationUnitary.swapI_not_permutation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_norm": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_right_inverse": [
+            "Quot.sound"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_left_inverse": [
+            "Quot.sound"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_isometry_envelope": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.swapI_isometry": [
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_isometry": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_on_basis": []
+        },
+        "output": "⚠ [2/6] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 16022 chars]...\n\n  Int.one_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [GaussInt.gmul, GaussInt.gconj, GaussInt.gi, Int.neg_mul, Int.mul_neg, Int.neg_neg,\n    Int.sub_eq_add_neg, Int.neg_add, Int.zero_mul, Int.mul_zero, Int.zero_add, Int.add_zero, Int.mul_comm, Int.mul_one,\n    GaussInt.mk.injEq]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: PermutationUnitary.lean:127:0: 'HilbertWalk.PermutationUnitary.swapI_isometry' depends on axioms: [propext]\nwarning: PermutationUnitary.lean:138:8: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: PermutationUnitary.lean:143:8: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: PermutationUnitary.lean:145:8: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\ninfo: PermutationUnitary.lean:148:0: 'HilbertWalk.PermutationUnitary.swapI_not_permutation' depends on axioms: [propext, Quot.sound]\ninfo: PermutationUnitary.lean:166:0: 'HilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef' depends on axioms: [propext, Quot.sound]\ninfo: PermutationUnitary.lean:180:0: 'HilbertWalk.PermutationUnitary.permutation_isometry_envelope' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (6 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef\tHilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef\t[propext, Quot.sound]\nAX\tHilbertWalk.PermutationUnitary.permU_left_inverse\tHilbertWalk.PermutationUnitary.permU_left_inverse\t[Quot.sound]\nAX\tHilbertWalk.PermutationUnitary.permU_right_inverse\tHilbertWalk.PermutationUnitary.permU_right_inverse\t[Quot.sound]\nAX\tHilbertWalk.PermutationUnitary.permutation_isometry\tHilbertWalk.PermutationUnitary.permutation_isometry\t[propext, Quot.sound]\nAX\tHilbertWalk.PermutationUnitary.permutation_isometry_envelope\tHilbertWalk.PermutationUnitary.permutation_isometry_envelope\t[propext, Quot.sound]\nAX\tHilbertWalk.PermutationUnitary.permutation_norm\tHilbertWalk.PermutationUnitary.permutation_norm\t[propext, Quot.sound]\nAX\tHilbertWalk.PermutationUnitary.permutation_on_basis\tHilbertWalk.PermutationUnitary.permutation_on_basis\t[]\nAX\tHilbertWalk.PermutationUnitary.swapI_isometry\tHilbertWalk.PermutationUnitary.swapI_isometry\t[propext]\nAX\tHilbertWalk.PermutationUnitary.swapI_not_permutation\tHilbertWalk.PermutationUnitary.swapI_not_permutation\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build PermutationUnitary",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Complexification",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-COMPLEX-FIELD"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-COMPLEX-FIELD": "CONDITIONAL"
+        },
+        "source": "lean4/Complexification.lean",
+        "sha256": "c975faaac47ea63dbbbfb40959b5af8c0cee04edb5a5c91f39f912fae741f6cf",
+        "sha256_after_build": "c975faaac47ea63dbbbfb40959b5af8c0cee04edb5a5c91f39f912fae741f6cf",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "gi_not_embedded"
+        ],
+        "cited_resolution": {
+          "gi_not_embedded": [
+            "HilbertWalk.Complexification.gi_not_embedded"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.Complexification.gi_not_embedded": [
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/7] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 16645 chars]...\necated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: PermutationUnitary.lean:143:8: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: PermutationUnitary.lean:145:8: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\ninfo: PermutationUnitary.lean:148:0: 'HilbertWalk.PermutationUnitary.swapI_not_permutation' depends on axioms: [propext, Quot.sound]\ninfo: PermutationUnitary.lean:166:0: 'HilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef' depends on axioms: [propext, Quot.sound]\ninfo: PermutationUnitary.lean:180:0: 'HilbertWalk.PermutationUnitary.permutation_isometry_envelope' depends on axioms: [propext, Quot.sound]\nℹ [7/7] Built Complexification (2.9s)\ninfo: Complexification.lean:25:0: 'HilbertWalk.Complexification.gi_squared' does not depend on any axioms\ninfo: Complexification.lean:42:0: 'HilbertWalk.Complexification.embed_mul' depends on axioms: [propext]\ninfo: Complexification.lean:50:0: 'HilbertWalk.Complexification.gi_not_embedded' depends on axioms: [propext]\ninfo: Complexification.lean:70:0: 'HilbertWalk.Complexification.real_pipeline_complete' depends on axioms: [propext, Quot.sound]\ninfo: Complexification.lean:80:0: 'HilbertWalk.Complexification.complexification' depends on axioms: [propext]\nBuild completed successfully (7 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.Complexification.gi_not_embedded\tHilbertWalk.Complexification.gi_not_embedded\t[propext]\nAX\tgi_not_embedded\tHilbertWalk.Complexification.gi_not_embedded\t[propext]\n",
+        "build_command": "cd lean4 && lake build Complexification",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "BornPairingBoundary",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM207-211-FIVE-IMPORT-CASCADE",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY",
+          "L1-QM020-THM6-P1-SCOPE-FENCE",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE"
+        ],
+        "dag_node_statuses": {
+          "DS-QM207-211-FIVE-IMPORT-CASCADE": "COMPUTATIONALLY_CHECKED",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL",
+          "L1-QM020-THM6-P1-SCOPE-FENCE": "PROVED_LEAN",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE": "PROVED_LEAN"
+        },
+        "source": "lean4/BornPairingBoundary.lean",
+        "sha256": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
+        "sha256_after_build": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "born_nonuniqueness_open",
+          "pairing_exists",
+          "quartic_not_proportional",
+          "quartic_rival",
+          "uniqueness_not_discharged"
+        ],
+        "cited_resolution": {
+          "born_nonuniqueness_open": [
+            "HilbertWalk.BornPairingBoundary.born_nonuniqueness_open"
+          ],
+          "pairing_exists": [
+            "HilbertWalk.BornPairingBoundary.pairing_exists"
+          ],
+          "quartic_not_proportional": [
+            "HilbertWalk.BornPairingBoundary.quartic_not_proportional"
+          ],
+          "quartic_rival": [
+            "HilbertWalk.BornPairingBoundary.quartic_rival"
+          ],
+          "uniqueness_not_discharged": [
+            "HilbertWalk.BornPairingBoundary.uniqueness_not_discharged"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.BornPairingBoundary.born_nonuniqueness_open": [],
+          "HilbertWalk.BornPairingBoundary.pairing_exists": [
+            "propext"
+          ],
+          "HilbertWalk.BornPairingBoundary.quartic_not_proportional": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.BornPairingBoundary.quartic_rival": [
+            "propext"
+          ],
+          "HilbertWalk.BornPairingBoundary.uniqueness_not_discharged": []
+        },
+        "output": "⚠ [2/6] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 12706 chars]...\nual_weights' does not depend on any axioms\ninfo: HilbertWalkPhaseBlindPresentation.lean:57:0: 'HilbertWalk.PhaseBlindPresentation.distinct_vectors' does not depend on any axioms\ninfo: HilbertWalkPhaseBlindPresentation.lean:66:0: 'HilbertWalk.PhaseBlindPresentation.global_phase_blind' depends on axioms: [propext]\ninfo: HilbertWalkPhaseBlindPresentation.lean:78:0: 'HilbertWalk.PhaseBlindPresentation.phase_blind_presentation' depends on axioms: [propext]\nℹ [6/6] Built BornPairingBoundary (3.5s)\ninfo: BornPairingBoundary.lean:28:0: 'HilbertWalk.BornPairingBoundary.pairing_exists' depends on axioms: [propext]\ninfo: BornPairingBoundary.lean:48:0: 'HilbertWalk.BornPairingBoundary.quartic_rival' depends on axioms: [propext]\ninfo: BornPairingBoundary.lean:74:0: 'HilbertWalk.BornPairingBoundary.pair_linear_effect' depends on axioms: [propext]\ninfo: BornPairingBoundary.lean:75:0: 'HilbertWalk.BornPairingBoundary.pair_linear_state' depends on axioms: [propext]\ninfo: BornPairingBoundary.lean:91:0: 'HilbertWalk.BornPairingBoundary.quartic_not_proportional' depends on axioms: [propext, Quot.sound]\ninfo: BornPairingBoundary.lean:113:0: 'HilbertWalk.BornPairingBoundary.uniqueness_not_discharged' does not depend on any axioms\ninfo: BornPairingBoundary.lean:133:0: 'HilbertWalk.BornPairingBoundary.born_nonuniqueness_open' does not depend on any axioms\ninfo: BornPairingBoundary.lean:143:0: 'HilbertWalk.BornPairingBoundary.born_pairing_boundary' depends on axioms: [propext]\nBuild completed successfully (6 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.BornPairingBoundary.born_nonuniqueness_open\tHilbertWalk.BornPairingBoundary.born_nonuniqueness_open\t[]\nAX\tHilbertWalk.BornPairingBoundary.pairing_exists\tHilbertWalk.BornPairingBoundary.pairing_exists\t[propext]\nAX\tHilbertWalk.BornPairingBoundary.quartic_not_proportional\tHilbertWalk.BornPairingBoundary.quartic_not_proportional\t[propext, Quot.sound]\nAX\tHilbertWalk.BornPairingBoundary.quartic_rival\tHilbertWalk.BornPairingBoundary.quartic_rival\t[propext]\nAX\tHilbertWalk.BornPairingBoundary.uniqueness_not_discharged\tHilbertWalk.BornPairingBoundary.uniqueness_not_discharged\t[]\nAX\tborn_nonuniqueness_open\tHilbertWalk.BornPairingBoundary.born_nonuniqueness_open\t[]\nAX\tpairing_exists\tHilbertWalk.BornPairingBoundary.pairing_exists\t[propext]\nAX\tquartic_not_proportional\tHilbertWalk.BornPairingBoundary.quartic_not_proportional\t[propext, Quot.sound]\nAX\tquartic_rival\tHilbertWalk.BornPairingBoundary.quartic_rival\t[propext]\nAX\tuniqueness_not_discharged\tHilbertWalk.BornPairingBoundary.uniqueness_not_discharged\t[]\n",
+        "build_command": "cd lean4 && lake build BornPairingBoundary",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "FrameAdditivity",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-ORTHOGONAL-ADDITIVITY"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL"
+        },
+        "source": "lean4/FrameAdditivity.lean",
+        "sha256": "206d6e450b91e9ae9c16b0e2ab305b735b5691215fe4ee185c111535f0fd89c3",
+        "sha256_after_build": "206d6e450b91e9ae9c16b0e2ab305b735b5691215fe4ee185c111535f0fd89c3",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {
+          "HilbertWalk.FrameAdditivity.fourth_power_dies_under_frame_additivity": [
+            "HilbertWalk.FrameAdditivity.fourth_power_dies_under_frame_additivity"
+          ],
+          "HilbertWalk.FrameAdditivity.quadratic_same_total_scale_two": [
+            "HilbertWalk.FrameAdditivity.quadratic_same_total_scale_two"
+          ],
+          "HilbertWalk.FrameAdditivity.rot_is_orthogonal_scale_two": [
+            "HilbertWalk.FrameAdditivity.rot_is_orthogonal_scale_two"
+          ],
+          "HilbertWalk.FrameAdditivity.quartic_fails_same_total_scale_two": [
+            "HilbertWalk.FrameAdditivity.quartic_fails_same_total_scale_two"
+          ],
+          "HilbertWalk.FrameAdditivity.had_is_orthogonal_scale_two": [
+            "HilbertWalk.FrameAdditivity.had_is_orthogonal_scale_two"
+          ],
+          "HilbertWalk.FrameAdditivity.quartic_report_basis_total": [
+            "HilbertWalk.FrameAdditivity.quartic_report_basis_total"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "HilbertWalk.FrameAdditivity.fourth_power_dies_under_frame_additivity": [
+            "propext"
+          ],
+          "HilbertWalk.FrameAdditivity.quadratic_same_total_scale_two": [
+            "propext"
+          ],
+          "HilbertWalk.FrameAdditivity.rot_is_orthogonal_scale_two": [
+            "propext"
+          ],
+          "HilbertWalk.FrameAdditivity.quartic_fails_same_total_scale_two": [
+            "propext"
+          ],
+          "HilbertWalk.FrameAdditivity.had_is_orthogonal_scale_two": [
+            "propext"
+          ],
+          "HilbertWalk.FrameAdditivity.quartic_report_basis_total": [
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/7] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 13554 chars]...\nn:75:0: 'HilbertWalk.BornPairingBoundary.pair_linear_state' depends on axioms: [propext]\ninfo: BornPairingBoundary.lean:91:0: 'HilbertWalk.BornPairingBoundary.quartic_not_proportional' depends on axioms: [propext, Quot.sound]\ninfo: BornPairingBoundary.lean:113:0: 'HilbertWalk.BornPairingBoundary.uniqueness_not_discharged' does not depend on any axioms\ninfo: BornPairingBoundary.lean:133:0: 'HilbertWalk.BornPairingBoundary.born_nonuniqueness_open' does not depend on any axioms\ninfo: BornPairingBoundary.lean:143:0: 'HilbertWalk.BornPairingBoundary.born_pairing_boundary' depends on axioms: [propext]\nℹ [7/7] Built FrameAdditivity (897ms)\ninfo: FrameAdditivity.lean:70:0: 'HilbertWalk.FrameAdditivity.had_is_orthogonal_scale_two' depends on axioms: [propext]\ninfo: FrameAdditivity.lean:77:0: 'HilbertWalk.FrameAdditivity.rot_is_orthogonal_scale_two' depends on axioms: [propext]\ninfo: FrameAdditivity.lean:84:0: 'HilbertWalk.FrameAdditivity.quadratic_same_total_scale_two' depends on axioms: [propext]\ninfo: FrameAdditivity.lean:92:0: 'HilbertWalk.FrameAdditivity.quartic_fails_same_total_scale_two' depends on axioms: [propext]\ninfo: FrameAdditivity.lean:100:0: 'HilbertWalk.FrameAdditivity.quartic_report_basis_total' depends on axioms: [propext]\ninfo: FrameAdditivity.lean:115:0: 'HilbertWalk.FrameAdditivity.fourth_power_dies_under_frame_additivity' depends on axioms: [propext]\nBuild completed successfully (7 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.FrameAdditivity.fourth_power_dies_under_frame_additivity\tHilbertWalk.FrameAdditivity.fourth_power_dies_under_frame_additivity\t[propext]\nAX\tHilbertWalk.FrameAdditivity.had_is_orthogonal_scale_two\tHilbertWalk.FrameAdditivity.had_is_orthogonal_scale_two\t[propext]\nAX\tHilbertWalk.FrameAdditivity.quadratic_same_total_scale_two\tHilbertWalk.FrameAdditivity.quadratic_same_total_scale_two\t[propext]\nAX\tHilbertWalk.FrameAdditivity.quartic_fails_same_total_scale_two\tHilbertWalk.FrameAdditivity.quartic_fails_same_total_scale_two\t[propext]\nAX\tHilbertWalk.FrameAdditivity.quartic_report_basis_total\tHilbertWalk.FrameAdditivity.quartic_report_basis_total\t[propext]\nAX\tHilbertWalk.FrameAdditivity.rot_is_orthogonal_scale_two\tHilbertWalk.FrameAdditivity.rot_is_orthogonal_scale_two\t[propext]\n",
+        "build_command": "cd lean4 && lake build FrameAdditivity",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "HilbertWalkSameContract",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-ORTHOGONAL-ADDITIVITY"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL"
+        },
+        "source": "lean4/HilbertWalkSameContract.lean",
+        "sha256": "2eb51f295c76c23187d8f9edb6f0282199b1d867abe698b1cae2fe5a5d519d09",
+        "sha256_after_build": "2eb51f295c76c23187d8f9edb6f0282199b1d867abe698b1cae2fe5a5d519d09",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "two_effect_rules_share_unit_total_and_disagree"
+        ],
+        "cited_resolution": {
+          "two_effect_rules_share_unit_total_and_disagree": [
+            "HilbertWalk.SameContract.two_effect_rules_share_unit_total_and_disagree"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.SameContract.two_effect_rules_share_unit_total_and_disagree": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/7] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 13653 chars]...\nrnPairingBoundary.lean:91:0: 'HilbertWalk.BornPairingBoundary.quartic_not_proportional' depends on axioms: [propext, Quot.sound]\ninfo: BornPairingBoundary.lean:113:0: 'HilbertWalk.BornPairingBoundary.uniqueness_not_discharged' does not depend on any axioms\ninfo: BornPairingBoundary.lean:133:0: 'HilbertWalk.BornPairingBoundary.born_nonuniqueness_open' does not depend on any axioms\ninfo: BornPairingBoundary.lean:143:0: 'HilbertWalk.BornPairingBoundary.born_pairing_boundary' depends on axioms: [propext]\nℹ [7/7] Replayed HilbertWalkSameContract\ninfo: HilbertWalkSameContract.lean:39:0: 'HilbertWalk.SameContract.rsum_nonneg' depends on axioms: [propext]\ninfo: HilbertWalkSameContract.lean:49:0: 'HilbertWalk.SameContract.born_unit_is_total' depends on axioms: [propext]\ninfo: HilbertWalkSameContract.lean:59:0: 'HilbertWalk.SameContract.swapped_unit_is_total' depends on axioms: [propext]\ninfo: HilbertWalkSameContract.lean:68:0: 'HilbertWalk.SameContract.born_positive' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkSameContract.lean:77:0: 'HilbertWalk.SameContract.swapped_positive' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkSameContract.lean:84:0: 'HilbertWalk.SameContract.disagree_on_false_indicator' depends on axioms: [propext]\ninfo: HilbertWalkSameContract.lean:98:0: 'HilbertWalk.SameContract.two_effect_rules_share_unit_total_and_disagree' depends on axioms: [propext,\n Quot.sound]\nBuild completed successfully (7 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.SameContract.two_effect_rules_share_unit_total_and_disagree\tHilbertWalk.SameContract.two_effect_rules_share_unit_total_and_disagree\t[propext, Quot.sound]\nAX\ttwo_effect_rules_share_unit_total_and_disagree\tHilbertWalk.SameContract.two_effect_rules_share_unit_total_and_disagree\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build HilbertWalkSameContract",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.ConditionalDensityLift.Xi",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009"
+        ],
+        "dag_node_statuses": {
+          "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/ConditionalDensityLift/Xi.lean",
+        "sha256": "39768ebfef137380ba5af96445973d5d2777476867eb0a0edab787d9d961bbee",
+        "sha256_after_build": "39768ebfef137380ba5af96445973d5d2777476867eb0a0edab787d9d961bbee",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [],
+        "cited_resolution": {},
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "every theorem of the file (no declaration cited)",
+        "axioms": {
+          "xiIfZero.eq_1": [
+            "Quot.sound",
+            "propext"
+          ],
+          "forced_sign": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "slack_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "sq_eq_zero": [
+            "propext"
+          ],
+          "weight_div": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "cross_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "natCast_mul": [
+            "propext"
+          ],
+          "weight_scale_cross": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "mass.eq_2": [],
+          "nsum.eq_def": [],
+          "slack.eq_1": [
+            "propext"
+          ],
+          "sq_nonneg": [
+            "propext"
+          ],
+          "cast_ne_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "sumSq.eq_2": [],
+          "admissible.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "primary_increase_rejects": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "weightSum.eq_2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "dotp.eq_1": [
+            "propext"
+          ],
+          "not_lt_of_gt": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "dotp.eq_2": [
+            "propext"
+          ],
+          "slack.eq_3": [
+            "propext"
+          ],
+          "natAbs_neg": [
+            "propext"
+          ],
+          "nonneg_of_mul_pos_left": [
+            "Quot.sound",
+            "propext"
+          ],
+          "nsum.eq_2": [],
+          "zero_mass_convention": [
+            "Quot.sound",
+            "propext"
+          ],
+          "mass.eq_def": [],
+          "sumSq_nonneg": [
+            "propext"
+          ],
+          "add_div_same": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "slack.eq_def": [
+            "propext"
+          ],
+          "trichotomy_unit": [
+            "propext"
+          ],
+          "expand_gap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "nsum.eq_1": [],
+          "mass_eq_nsum": [
+            "propext"
+          ],
+          "term.eq_1": [],
+          "guardrail_rejects": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "weightSum.eq_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "sumSq.eq_1": [],
+          "cauchy_gap_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "primary_decrease_accepts": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "mass.eq_1": [],
+          "secondary_increase_rejects": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "dotp.eq_3": [
+            "propext"
+          ],
+          "slack.eq_2": [
+            "propext"
+          ],
+          "mass_neg": [
+            "propext"
+          ],
+          "div_self": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "weights_sum_to_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "dotp.eq_def": [
+            "propext"
+          ],
+          "natAbs_nsmul": [
+            "propext"
+          ],
+          "dual_mass_at_least_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "weightSum.eq_def": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "sumSq.eq_def": [],
+          "weight_sign_cross": [
+            "propext"
+          ],
+          "term_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "mass_scale": [
+            "propext"
+          ],
+          "cross_id": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "add_nonneg_pair": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [2/2] Built Imported.ConditionalDensityLift.Xi (1.4s)\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tadd_div_same\tadd_div_same\t[propext, Classical.choice, Quot.sound]\nAX\tadd_nonneg_pair\tadd_nonneg_pair\t[propext, Classical.choice, Quot.sound]\nAX\tadmissible.eq_1\tadmissible.eq_1\t[propext, Classical.choice, Quot.sound]\nAX\tcast_ne_zero\tcast_ne_zero\t[propext, Quot.sound]\nAX\tcauchy_gap_nonneg\tcauchy_gap_nonneg\t[propext, Classical.choice, Quot.sound]\nAX\tcross_id\tcross_id\t[propext, Classical.choice, Quot.sound]\nAX\tcross_nonneg\tcross_nonneg\t[propext, Classical.choice, Quot.sound]\nAX\tdiv_self\tdiv_self\t[propext, Classical.choice, Quot.sound]\nAX\tdotp.eq_1\tdotp.eq_1\t[propext]\nAX\tdotp.eq_2\tdotp.eq_2\t[propext]\nAX\tdotp.eq_3\tdotp.eq_3\t[propext]\nAX\tdotp.eq_def\tdotp.eq_def\t[propext]\nAX\tdual_mass_at_least_one\tdual_mass_at_least_one\t[propext, Classical.choice, Quot.sound]\nAX\texpand_gap\texpand_gap\t[propext, Classical.choice, Quot.sound]\nAX\tforced_sign\tforced_sign\t[propext, Classical.choice, Quot.sound]\nAX\tguardrail_rejects\tguardrail_rejects\t[propext, Classical.choice, Quot.sound]\nAX\tmass.eq_1\tmass.eq_1\t[]\nAX\tmass.eq_2\tmass.eq_2\t[]\nAX\tmass.eq_def\tmass.eq_def\t[]\nAX\tmass_eq_nsum\tmass_eq_nsum\t[propext]\nAX\tmass_neg\tmass_neg\t[propext]\nAX\tmass_scale\tmass_scale\t[propext]\nAX\tnatAbs_neg\tnatAbs_neg\t[propext]\nAX\tnatAbs_nsmul\tnatAbs_nsmul\t[propext]\nAX\tnatCast_mul\tnatCast_mul\t[propext]\nAX\tnonneg_of_mul_pos_left\tnonneg_of_mul_pos_left\t[propext, Quot.sound]\nAX\tnot_lt_of_gt\tnot_lt_of_gt\t[propext, Classical.choice, Quot.sound]\nAX\tnsum.eq_1\tnsum.eq_1\t[]\nAX\tnsum.eq_2\tnsum.eq_2\t[]\nAX\tnsum.eq_def\tnsum.eq_def\t[]\nAX\tprimary_decrease_accepts\tprimary_decrease_accepts\t[propext, Classical.choice, Quot.sound]\nAX\tprimary_increase_rejects\tprimary_increase_rejects\t[propext, Classical.choice, Quot.sound]\nAX\tsecondary_increase_rejects\tsecondary_increase_rejects\t[propext, Classical.choice, Quot.sound]\nAX\tslack.eq_1\tslack.eq_1\t[propext]\nAX\tslack.eq_2\tslack.eq_2\t[propext]\nAX\tslack.eq_3\tslack.eq_3\t[propext]\nAX\tslack.eq_def\tslack.eq_def\t[propext]\nAX\tslack_nonneg\tslack_nonneg\t[propext, Classical.choice, Quot.sound]\nAX\tsq_eq_zero\tsq_eq_zero\t[propext]\nAX\tsq_nonneg\tsq_nonneg\t[propext]\nAX\tsumSq.eq_1\tsumSq.eq_1\t[]\nAX\tsumSq.eq_2\tsumSq.eq_2\t[]\nAX\tsumSq.eq_def\tsumSq.eq_def\t[]\nAX\tsumSq_nonneg\tsumSq_nonneg\t[propext]\nAX\tterm.eq_1\tterm.eq_1\t[]\nAX\tterm_nonneg\tterm_nonneg\t[propext, Classical.choice, Quot.sound]\nAX\ttrichotomy_unit\ttrichotomy_unit\t[propext]\nAX\tweightSum.eq_1\tweightSum.eq_1\t[propext, Classical.choice, Quot.sound]\nAX\tweightSum.eq_2\tweightSum.eq_2\t[propext, Classical.choice, Quot.sound]\nAX\tweightSum.eq_def\tweightSum.eq_def\t[propext, Classical.choice, Quot.sound]\nAX\tweight_div\tweight_div\t[propext, Classical.choice, Quot.sound]\nAX\tweight_scale_cross\tweight_scale_cross\t[propext, Classical.choice, Quot.sound]\nAX\tweight_sign_cross\tweight_sign_cross\t[propext]\nAX\tweights_sum_to_one\tweights_sum_to_one\t[propext, Classical.choice, Quot.sound]\nAX\txiIfZero.eq_1\txiIfZero.eq_1\t[propext, Quot.sound]\nAX\tzero_mass_convention\tzero_mass_convention\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build Imported.ConditionalDensityLift.Xi",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "Imported.OperatorLifts.Lifts",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-OPERATOR-LIFT-TRACE-EMBED-013"
+        ],
+        "dag_node_statuses": {
+          "L1-OPERATOR-LIFT-TRACE-EMBED-013": "PROVED_LEAN"
+        },
+        "source": "lean4/Imported/OperatorLifts/Lifts.lean",
+        "sha256": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
+        "sha256_after_build": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "trace_norm_eq_mass"
+        ],
+        "cited_resolution": {
+          "trace_norm_eq_mass": [
+            "trace_norm_eq_mass"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "trace_norm_eq_mass": [
+            "propext"
+          ]
+        },
+        "output": "✔ [2/2] Built Imported.OperatorLifts.Lifts (8.1s)\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\ttrace_norm_eq_mass\ttrace_norm_eq_mass\t[propext]\n",
+        "build_command": "cd lean4 && lake build Imported.OperatorLifts.Lifts",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "OperationalFieldSelection",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-COMPLEX-FIELD"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-COMPLEX-FIELD": "CONDITIONAL"
+        },
+        "source": "lean4/OperationalFieldSelection.lean",
+        "sha256": "c754b4ebbd10a6be222a822a885c76d31247739bd3a133c787df6d9775ad5631",
+        "sha256_after_build": "c754b4ebbd10a6be222a822a885c76d31247739bd3a133c787df6d9775ad5631",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 56.95,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "OperationalFieldSelection.selected_parameter"
+        ],
+        "cited_resolution": {
+          "OperationalFieldSelection.selected_parameter": [
+            "OperationalFieldSelection.selected_parameter"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "OperationalFieldSelection.selected_parameter": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1678/1702] Replayed OperationalTomography\nwarning: OperationalTomography.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: OperationalTomography.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: OperationalTomography.lean: imports `Mathlib.LinearAlgebra.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: OperationalTomography.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: OperationalTomography.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: OperationalTomography.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: OperationalTomography.lean:311:57: This simp argument is unused:\n  LinearMap.pi_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [doubledProduct, doubledProductOps, matrixUnit, LinearMap.add_apply, LinearMap.proj_appl\n...[truncated 19403 chars]...\npropext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:239:0: 'ComplexFieldSelection.delta_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:240:0: 'ComplexFieldSelection.rho_states' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:241:0: 'ComplexFieldSelection.rho_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldSelection.lean:242:0: 'ComplexFieldSelection.rho_same_product_statistics' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [3140/3140] Built OperationalFieldSelection (36s)\nwarning: OperationalFieldSelection.lean:26:2: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\ninfo: OperationalFieldSelection.lean:65:0: 'OperationalFieldSelection.selected_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: OperationalFieldSelection.lean:67:0: 'OperationalFieldSelection.selected_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: OperationalFieldSelection.lean:68:0: 'OperationalFieldSelection.two_hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3140 jobs).\n",
+        "axiom_audit_output": "AX\tOperationalFieldSelection.selected_parameter\tOperationalFieldSelection.selected_parameter\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build OperationalFieldSelection",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T23:13:13Z"
+      },
+      {
+        "module": "SectorFormHermitian",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-HILBERT-INNER-PRODUCT",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-HILBERT-INNER-PRODUCT": "CONDITIONAL",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL"
+        },
+        "source": "lean4/SectorFormHermitian.lean",
+        "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
+        "sha256_after_build": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "InnerProductFinite.HermitianSectorForm.eq_smul_one",
+          "InnerProductFinite.HermitianSectorForm.eq_smul_one_generated",
+          "InnerProductFinite.HermitianSectorForm.hf_eq_scale_vnorm",
+          "InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive",
+          "InnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive",
+          "InnerProductFinite.HermitianSectorForm.offdiag_eq_zero"
+        ],
+        "cited_resolution": {
+          "InnerProductFinite.HermitianSectorForm.eq_smul_one": [
+            "InnerProductFinite.HermitianSectorForm.eq_smul_one"
+          ],
+          "InnerProductFinite.HermitianSectorForm.eq_smul_one_generated": [
+            "InnerProductFinite.HermitianSectorForm.eq_smul_one_generated"
+          ],
+          "InnerProductFinite.HermitianSectorForm.hf_eq_scale_vnorm": [
+            "InnerProductFinite.HermitianSectorForm.hf_eq_scale_vnorm"
+          ],
+          "InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive": [
+            "InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive"
+          ],
+          "InnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive": [
+            "InnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive"
+          ],
+          "InnerProductFinite.HermitianSectorForm.offdiag_eq_zero": [
+            "InnerProductFinite.HermitianSectorForm.offdiag_eq_zero"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "InnerProductFinite.HermitianSectorForm.eq_smul_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.HermitianSectorForm.eq_smul_one_generated": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.HermitianSectorForm.hf_eq_scale_vnorm": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.HermitianSectorForm.offdiag_eq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1012/1022] Replayed BornEffectValuation\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Abel` from package `mathli\n...[truncated 33684 chars]...\ne.HermitianSectorForm.one_posdef' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:356:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:357:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_00' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:358:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_01' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:359:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_10' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:360:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_11' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:361:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:362:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_real_direction_additive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:363:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:364:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (1331 jobs).\n",
+        "axiom_audit_output": "AX\tInnerProductFinite.HermitianSectorForm.eq_smul_one\tInnerProductFinite.HermitianSectorForm.eq_smul_one\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.HermitianSectorForm.eq_smul_one_generated\tInnerProductFinite.HermitianSectorForm.eq_smul_one_generated\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.HermitianSectorForm.hf_eq_scale_vnorm\tInnerProductFinite.HermitianSectorForm.hf_eq_scale_vnorm\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive\tInnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive\tInnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.HermitianSectorForm.offdiag_eq_zero\tInnerProductFinite.HermitianSectorForm.offdiag_eq_zero\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build SectorFormHermitian",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "SectorFormUniqueness",
+        "standalone_file": false,
+        "dag_nodes": [
+          "L1-IMP-HILBERT-INNER-PRODUCT",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY"
+        ],
+        "dag_node_statuses": {
+          "L1-IMP-HILBERT-INNER-PRODUCT": "CONDITIONAL",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL"
+        },
+        "source": "lean4/SectorFormUniqueness.lean",
+        "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde",
+        "sha256_after_build": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "InnerProductFinite.SectorForm.diag12_not_invariant_swap",
+          "InnerProductFinite.SectorForm.eq_diagonal_of_sectorAdditive",
+          "InnerProductFinite.SectorForm.eq_one_of_normalized",
+          "InnerProductFinite.SectorForm.eq_smul_one",
+          "InnerProductFinite.SectorForm.eq_smul_one_generated",
+          "InnerProductFinite.SectorForm.l1_disjoint_additive",
+          "InnerProductFinite.SectorForm.offdiag_eq_zero",
+          "InnerProductFinite.SectorForm.offdiag_pair_sum_eq_zero",
+          "InnerProductFinite.SectorForm.qf_eq_scale_dot",
+          "InnerProductFinite.SectorForm.qf_eq_sum_diag_sq_of_sectorAdditive",
+          "InnerProductFinite.SectorForm.scale_pos",
+          "InnerProductFinite.SectorForm.unif12_not_sectorAdditive",
+          "InnerProductFinite.SectorForm.unique_up_to_scale"
+        ],
+        "cited_resolution": {
+          "InnerProductFinite.SectorForm.diag12_not_invariant_swap": [
+            "InnerProductFinite.SectorForm.diag12_not_invariant_swap"
+          ],
+          "InnerProductFinite.SectorForm.eq_diagonal_of_sectorAdditive": [
+            "InnerProductFinite.SectorForm.eq_diagonal_of_sectorAdditive"
+          ],
+          "InnerProductFinite.SectorForm.eq_one_of_normalized": [
+            "InnerProductFinite.SectorForm.eq_one_of_normalized"
+          ],
+          "InnerProductFinite.SectorForm.eq_smul_one": [
+            "InnerProductFinite.SectorForm.eq_smul_one"
+          ],
+          "InnerProductFinite.SectorForm.eq_smul_one_generated": [
+            "InnerProductFinite.SectorForm.eq_smul_one_generated"
+          ],
+          "InnerProductFinite.SectorForm.l1_disjoint_additive": [
+            "InnerProductFinite.SectorForm.l1_disjoint_additive"
+          ],
+          "InnerProductFinite.SectorForm.offdiag_eq_zero": [
+            "InnerProductFinite.SectorForm.offdiag_eq_zero"
+          ],
+          "InnerProductFinite.SectorForm.offdiag_pair_sum_eq_zero": [
+            "InnerProductFinite.SectorForm.offdiag_pair_sum_eq_zero"
+          ],
+          "InnerProductFinite.SectorForm.qf_eq_scale_dot": [
+            "InnerProductFinite.SectorForm.qf_eq_scale_dot"
+          ],
+          "InnerProductFinite.SectorForm.qf_eq_sum_diag_sq_of_sectorAdditive": [
+            "InnerProductFinite.SectorForm.qf_eq_sum_diag_sq_of_sectorAdditive"
+          ],
+          "InnerProductFinite.SectorForm.scale_pos": [
+            "InnerProductFinite.SectorForm.scale_pos"
+          ],
+          "InnerProductFinite.SectorForm.unif12_not_sectorAdditive": [
+            "InnerProductFinite.SectorForm.unif12_not_sectorAdditive"
+          ],
+          "InnerProductFinite.SectorForm.unique_up_to_scale": [
+            "InnerProductFinite.SectorForm.unique_up_to_scale"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "InnerProductFinite.SectorForm.diag12_not_invariant_swap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.eq_diagonal_of_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.eq_one_of_normalized": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.eq_smul_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.eq_smul_one_generated": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.l1_disjoint_additive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.offdiag_eq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.offdiag_pair_sum_eq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.qf_eq_scale_dot": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.qf_eq_sum_diag_sq_of_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.scale_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.unif12_not_sectorAdditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "InnerProductFinite.SectorForm.unique_up_to_scale": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1012/1083] Replayed BornEffectValuation\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Abel` from package `mathli\n...[truncated 19563 chars]...\n, Quot.sound]\ninfo: SectorFormUniqueness.lean:549:0: 'InnerProductFinite.SectorForm.unif12_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:550:0: 'InnerProductFinite.SectorForm.unif12_qf' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:551:0: 'InnerProductFinite.SectorForm.unif12_posdef' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:552:0: 'InnerProductFinite.SectorForm.permute_swap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:553:0: 'InnerProductFinite.SectorForm.permute_swap_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:554:0: 'InnerProductFinite.SectorForm.S₂' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:555:0: 'InnerProductFinite.SectorForm.S₂_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:556:0: 'InnerProductFinite.SectorForm.unif12_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:557:0: 'InnerProductFinite.SectorForm.unif12_not_sectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormUniqueness.lean:558:0: 'InnerProductFinite.SectorForm.unif12_not_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1337 jobs).\n",
+        "axiom_audit_output": "AX\tInnerProductFinite.SectorForm.diag12_not_invariant_swap\tInnerProductFinite.SectorForm.diag12_not_invariant_swap\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.eq_diagonal_of_sectorAdditive\tInnerProductFinite.SectorForm.eq_diagonal_of_sectorAdditive\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.eq_one_of_normalized\tInnerProductFinite.SectorForm.eq_one_of_normalized\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.eq_smul_one\tInnerProductFinite.SectorForm.eq_smul_one\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.eq_smul_one_generated\tInnerProductFinite.SectorForm.eq_smul_one_generated\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.l1_disjoint_additive\tInnerProductFinite.SectorForm.l1_disjoint_additive\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.offdiag_eq_zero\tInnerProductFinite.SectorForm.offdiag_eq_zero\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.offdiag_pair_sum_eq_zero\tInnerProductFinite.SectorForm.offdiag_pair_sum_eq_zero\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.qf_eq_scale_dot\tInnerProductFinite.SectorForm.qf_eq_scale_dot\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.qf_eq_sum_diag_sq_of_sectorAdditive\tInnerProductFinite.SectorForm.qf_eq_sum_diag_sq_of_sectorAdditive\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.scale_pos\tInnerProductFinite.SectorForm.scale_pos\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.unif12_not_sectorAdditive\tInnerProductFinite.SectorForm.unif12_not_sectorAdditive\t[propext, Classical.choice, Quot.sound]\nAX\tInnerProductFinite.SectorForm.unique_up_to_scale\tInnerProductFinite.SectorForm.unique_up_to_scale\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build SectorFormUniqueness",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 14,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  },
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 2,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "S-K-K1",
+    "statement": "Inner sum of eq. (9) skips k = i and k = j (as eq. (12) does).",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 9, 12",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Reading K1 run in variety() and variety_fast(); values in table_output.txt (render_declared_table).",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-K-K2",
+    "statement": "Inner sum keeps k = i and k = j and drops only the undefined view (V^i_i or V^j_j) from the squared difference.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 8, 9",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Reading K2 run separately; found algebraically equal to K3 (the surviving term at k = i is (V^i_j)^2 in both); tested on random configurations.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-K-K3",
+    "statement": "Inner sum keeps all k and sets the undefined view to 0.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 8, 9",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Reading K3 run separately.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-CUT-C0",
+    "statement": "Cutoff function Theta(0) = 0: a view at distance exactly R is cut off. Theta is not defined in the source.",
+    "source": "Smolin, arXiv:1506.02938 v1, eq. 6",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Reading C0 run; differs from C1 only at ties |x_i - x_k| = R (hand case x = {0,1,3}, R = 2, K1: 4/27 against 7/27).",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-CUT-C1",
+    "statement": "Cutoff function Theta(0) = 1: a view at distance exactly R is kept.",
+    "source": "Smolin, arXiv:1506.02938 v1, eq. 6",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Reading C1 run.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-CUT-INF",
+    "statement": "R = infinity (no cutoff, eq. 2) as a third setting.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 2, 6",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Cutoff::Infinite run; in d = 1 the value is a sum of two-point terms (identity in the code comments, tested for N = 2..14).",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-INT",
+    "statement": "Fisher integral of the declared family F1, int_1^4 rho (rho'/rho)^2 dx for rho = 1/(2 sqrt x), equals 7/96. Hand derivation: rho'/rho = -1/(2x); integrand x^(-5/2)/8; with x = s^2 the integrand is s^(-4)/4 on [1,2] with antiderivative -s^(-3)/12; value -1/96 + 1/12 = 7/96. The derivation is a hand proof; the Rust test checks only the arithmetic of the formula (G(2) - G(1) in exact rationals) and the algebra of the substitution at sample points, not the integral.",
+    "source": "Smolin, arXiv:1506.02938 v1, eq. 31 (the integrand)",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "fisher_integral_f1() = 7/96 (test fisher_integrals_and_continuum_terms).",
+    "node": "VAR-SMOLIN-LARGE-N-ADMISSIONS"
+  },
+  {
+    "id": "S-GAP",
+    "statement": "The certificate target, as restated in VAR-SMOLIN-LARGE-N-ADMISSIONS: for each N and a declared family, a bound on |-(hbar^2/8m)(Z_V(N) V_N - C_R) - (hbar^2/8m) integral (grad rho)^2/rho|, with the normalisation Z_V(N) (eq. 29), the subtracted constant C_R, the map from the N configurations to rho (S4 there), the cutoff scaling r' (S5) and the boundary and support hypotheses under which total derivatives are dropped (S6) all declared. No such bound is proved here, and none of those ingredients is fixed by this package. The raw comparison of V_N/A with the eq. (30) bracket in the tables is an observation, not this target: by eq. (30) the raw variety is a constant 1/R^2 term minus the Fisher term plus corrections. With A independent of N, no tabulated series approaches the eq. (30) bracket; this is an observation on seven values of N, not a limit.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 10, 22-31; VAR-SMOLIN-LARGE-N-ADMISSIONS",
+    "coda_layer": "CS_Q",
+    "budget": null,
+    "mark": "OracleNeeded(Convergence)",
+    "finite_replacement": "Exact gap values for the declared families at N = 8..512 and the summary block of table_output.txt (observation only).",
+    "node": "VAR-SMOLIN-LARGE-N-ADMISSIONS"
+  },
+  {
+    "id": "S-EQ7",
+    "statement": "Form of D(i,k)^2 in eq. (7) as printed, |x_i - x_k|^2 * 1 * Theta(R - |x_i - x_k|), cannot make a view infinite beyond R; read as the view of eq. (6), 0 beyond R.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 6, 7",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "The code uses eq. (6): view = 1/(x_i - x_k) at distance below R, 0 beyond; eq. (7) is not used.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-THETA",
+    "statement": "Theta is read as a Heaviside function; the source does not define it.",
+    "source": "Smolin, arXiv:1506.02938 v1, eq. 6",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Covered by the C0 and C1 rows; no smooth cutoff is run.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-A",
+    "statement": "The normalisation constant A of eq. (9) is not given. With A independent of N, no tabulated series approaches the eq. (30) bracket; this is an observation on seven values of N, not a limit.",
+    "source": "Smolin, arXiv:1506.02938 v1, eq. 9",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "V/A is returned; A stays a separate factor.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-EQ4-EQ9",
+    "statement": "Eq. (4) normalises by 1/(N(N-1)) over i != j; eq. (9) by A/N^3. The two differ by an N-dependent factor; the code uses eq. (9).",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 4, 9",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Only eq. (9) is computed.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-D1",
+    "statement": "Reduction to d = 1: (x_i - x_k)/|x_i - x_k|^2 = 1/(x_i - x_k), so |V|^2 = 1/(x_i - x_k)^2.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 2, 6",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Exact algebra; used in view().",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-COINCIDENT",
+    "statement": "Two labels with the same coordinate make the view undefined; the code refuses with an error.",
+    "source": "Smolin, arXiv:1506.02938 v1, eq. 6",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "PAID",
+    "finite_replacement": "Refused with VarietyError::Coincident by Config::new (every entry point takes a Config, so variety, variety_fast, variety_fast_all, family_f0, family_f1, n3_* and eq56_braces cannot be reached with coincident points) and with VarietyError::EqualArguments by view(); tested.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-RSCALE",
+    "statement": "Scaling of R with N: eq. (26) holds r' = N^(1/d) R fixed; in d = 1 the code takes R = r'/N with the declared r' = 3 (a choice of this package), and also runs a fixed R (1/2 for F0, 3/2 for F1) and R = infinity.",
+    "source": "Smolin, arXiv:1506.02938 v1, eq. 26",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Three declared scalings in table_output.txt (render_declared_table).",
+    "node": "VAR-SMOLIN-LARGE-N-ADMISSIONS"
+  },
+  {
+    "id": "S-FAMILIES",
+    "statement": "The families F0 (x_k = k/N) and F1 (x_k = (1+(2k+1)/(2N))^2) are declared by this package; the source gives a density, not a configuration family.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 22-30",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "family_f0, family_f1.",
+    "node": "VAR-SMOLIN-LARGE-N-ADMISSIONS"
+  },
+  {
+    "id": "S-BOUNDARY",
+    "statement": "rho of F0 and F1 jumps at the ends of the support; the Fisher integral is taken between the end points of the support (0 for F0, 7/96 for F1); boundary terms of a distributional rho'/rho are not counted.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 28-31",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "fisher_integral_f0() = 0; fisher_integral_f1() = 7/96.",
+    "node": "VAR-SMOLIN-LARGE-N-ADMISSIONS"
+  },
+  {
+    "id": "S-EQ30",
+    "statement": "Eq. (30) has no A and no prefactor other than 1/N^(2/d) in its correction; V_N/A is compared with its bracket as printed; this raw comparison is an observation, not the certificate target of S-GAP. Over the seven tabulated N (8 to 512), V_N/A increases with N while the bracket is constant at fixed R (observation on the table, no rate claimed); whether a normalisation factor is missing is not decided. In the summary block of table_output.txt, in all 30 series (17 of them with distinct values: K2 and K3 agree throughout, and some cutoff settings coincide) V_N/A increases strictly at every step over N = 8..512, V_512/V_256 lies strictly between 3/2 and 5/2, and |gap| at N = 512 exceeds |gap| at N = 8; under scaling (a) (eq. 26) the bracket N^2/9 - Fisher grows and outgrows V_N/A. With A independent of N, no tabulated series approaches the eq. (30) bracket; this is an observation on seven values of N, not a limit.",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 9, 30",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "The gap column of the table.",
+    "node": "VAR-SMOLIN-LARGE-N-ADMISSIONS"
+  },
+  {
+    "id": "S-EQ56",
+    "statement": "Eq. (56) (N = 3, d = 1) as transcribed mixes first and second powers of 1/D (not homogeneous) with ambiguous exponent placement. Three readings compared with V/A at N = 3: E-A literal (not homogeneous, so not proportional to V/A); E-B all squared with printed signs (identically 0); E-C all squared and all plus (V/A = (2/27) E-C for K1, R = infinity; its sign is then opposite to U_V = -(hbar^2/8m) V unless A < 0).",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 10, 56",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "eq56_braces under three readings; test eq56_readings.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  },
+  {
+    "id": "S-ASYM",
+    "statement": "Asymptotics of V/A(K1, F0, R = infinity)/N: the limit 2 pi^2/3 = 4 zeta(2) as N grows is not computed or proved here. The finite statements are the closed form 4(N-2)/N * sum_{m=1}^{N-1} (N-m)/m^2 (tested equal to the triple sum for N <= 24 and to the rearrangement at N = 32, 64, 100, 200) and the bound V/A >= 4(N-1)(N-2)/N (from the m = 1 term, tested over a range of N).",
+    "source": "Smolin, arXiv:1506.02938 v1, eqs. 9, 30",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "f0_k1_infinite_closed_form and f0_k1_infinite_lower_bound; the F0/K1/c/inf series in table_output.txt.",
+    "node": "VAR-SMOLIN-LARGE-N-ADMISSIONS"
+  },
+  {
+    "id": "S-QP-IDENT",
+    "statement": "That the nonconstant finite N = 3 variety is Bohm's quantum potential is not decided by the finite computation; eq. (31) is a limit statement.",
+    "source": "Smolin, arXiv:1506.02938 v1, section 4, eq. 31",
+    "coda_layer": "CS_Q",
+    "budget": null,
+    "mark": "OracleNeeded(Convergence)",
+    "finite_replacement": "Only nonconstancy and the exact form of V are decided.",
+    "node": "VAR-SMOLIN-FINITE-N-DEPARTURES"
+  }
+]

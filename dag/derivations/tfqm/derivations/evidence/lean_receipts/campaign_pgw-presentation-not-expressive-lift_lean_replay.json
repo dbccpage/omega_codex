@@ -1,0 +1,218 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-27",
+  "node_id": "PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT",
+  "tfq_id": "TFQ-0422",
+  "outcome": "Narrowed",
+  "module": "PregenesisPresentationLift",
+  "source": "lean4/PregenesisPresentationLift.lean",
+  "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc",
+  "exit_code": 0,
+  "toolchain": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+  "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lakefile_sha256": "8a72580ebfcbee8fcf4524536c764f108d1e68623412e5201372ce913da08335",
+  "library": "PregenesisPresentationLift (lean_lib in lean4/lakefile.lean; not a default target)",
+  "command": "lake build PregenesisPresentationLift",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "anchors": [
+    "PregenesisPresentationLift.inscription_card",
+    "PregenesisPresentationLift.nil_ne_markA",
+    "PregenesisPresentationLift.P0_ssubset_P1",
+    "PregenesisPresentationLift.no_new_internal_distinction",
+    "PregenesisPresentationLift.q_non_injective_witness",
+    "PregenesisPresentationLift.exists_distinct_presentations_same_class",
+    "PregenesisPresentationLift.new_presentation_not_implies_new_internal_class",
+    "PregenesisPresentationLift.same_internal_class_not_implies_same_presentation",
+    "PregenesisPresentationLift.general_non_injectivity_consequences",
+    "PregenesisPresentationLift.opaque_nil_markA_equiv",
+    "PregenesisPresentationLift.exact_nil_markA_not_equiv",
+    "PregenesisPresentationLift.holds_under_opaque",
+    "PregenesisPresentationLift.fails_under_exact",
+    "PregenesisPresentationLift.statement_holds_under_opaque_only",
+    "PregenesisPresentationLift.opaque_quotient_card",
+    "PregenesisPresentationLift.exact_presentation_card",
+    "PregenesisPresentationLift.two_marks_in_unformed_regime_collapsed"
+  ],
+  "axioms": {
+    "PregenesisPresentationLift.inscription_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.nil_ne_markA": [],
+    "PregenesisPresentationLift.P0_ssubset_P1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.no_new_internal_distinction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.q_non_injective_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.exists_distinct_presentations_same_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.new_presentation_not_implies_new_internal_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.same_internal_class_not_implies_same_presentation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.general_non_injectivity_consequences": [],
+    "PregenesisPresentationLift.opaque_nil_markA_equiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.exact_nil_markA_not_equiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.holds_under_opaque": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.fails_under_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.statement_holds_under_opaque_only": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.opaque_quotient_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.exact_presentation_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PregenesisPresentationLift.two_marks_in_unformed_regime_collapsed": [
+      "propext"
+    ]
+  },
+  "output": "Built PregenesisPresentationLift cleanly with exit code 0, rebuilt on 2026-10-22 from the sha256 above (Lean 4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679). Every printed axiom set is a subset of {propext, Classical.choice, Quot.sound}. No sorry, admit, axiom declaration, native_decide or unsafe in the module.",
+  "scope_note": "Model-level receipt. The module checks a two-inscription model in which the distinction map q is the constant empty map by definition; it does not state the full node statement, so the node PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT stays CONDITIONAL (review of PR 185).",
+  "results": [
+    {
+      "module": "PregenesisPresentationLift",
+      "dag_node": "PGW-PRESENTATION-NOT-EXPRESSIVE-LIFT",
+      "source": "lean4/PregenesisPresentationLift.lean",
+      "sha256": "fd65daacff92b9e244716272be323ce9e5364e7cbfe6c8f4e69ca8bf2e4d13cc",
+      "exit_code": 0,
+      "admission_scan_passed": true,
+      "axiom_audit_passed": true,
+      "anchors": [
+        "PregenesisPresentationLift.inscription_card",
+        "PregenesisPresentationLift.nil_ne_markA",
+        "PregenesisPresentationLift.P0_ssubset_P1",
+        "PregenesisPresentationLift.no_new_internal_distinction",
+        "PregenesisPresentationLift.q_non_injective_witness",
+        "PregenesisPresentationLift.exists_distinct_presentations_same_class",
+        "PregenesisPresentationLift.new_presentation_not_implies_new_internal_class",
+        "PregenesisPresentationLift.same_internal_class_not_implies_same_presentation",
+        "PregenesisPresentationLift.general_non_injectivity_consequences",
+        "PregenesisPresentationLift.opaque_nil_markA_equiv",
+        "PregenesisPresentationLift.exact_nil_markA_not_equiv",
+        "PregenesisPresentationLift.holds_under_opaque",
+        "PregenesisPresentationLift.fails_under_exact",
+        "PregenesisPresentationLift.statement_holds_under_opaque_only",
+        "PregenesisPresentationLift.opaque_quotient_card",
+        "PregenesisPresentationLift.exact_presentation_card",
+        "PregenesisPresentationLift.two_marks_in_unformed_regime_collapsed"
+      ],
+      "axioms": {
+        "PregenesisPresentationLift.inscription_card": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.nil_ne_markA": [],
+        "PregenesisPresentationLift.P0_ssubset_P1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.no_new_internal_distinction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.q_non_injective_witness": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.exists_distinct_presentations_same_class": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.new_presentation_not_implies_new_internal_class": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.same_internal_class_not_implies_same_presentation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.general_non_injectivity_consequences": [],
+        "PregenesisPresentationLift.opaque_nil_markA_equiv": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.exact_nil_markA_not_equiv": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.holds_under_opaque": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.fails_under_exact": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.statement_holds_under_opaque_only": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.opaque_quotient_card": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.exact_presentation_card": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PregenesisPresentationLift.two_marks_in_unformed_regime_collapsed": [
+          "propext"
+        ]
+      }
+    }
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 2,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

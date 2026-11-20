@@ -1,0 +1,73 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T17:23:47.714113+00:00",
+  "review_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "proof_boundary": "Two closed Lean histories replay to distinct regimes. No Python-to-Lean refinement is established. The L2D capability assessment and OPEN node status are retained.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "LEAN_PATH=/workspace/pr-review/lean-cache lean PregenesisPythonLeanCarrierBridge.lean",
+    "cwd": "lean4",
+    "dependency_replay": {
+      "source": "lean4/Imported/GenesisDerivation/SecondRun/Kernel.lean",
+      "sha256": "c88243985ee7dc438aa644b70a3259fd192647a25ee9ce4f3699ab44c130b1b4",
+      "exit_code": 0,
+      "output": ""
+    },
+    "results": [
+      {
+        "module": "PregenesisPythonLeanCarrierBridge",
+        "dag_node": "PGW-PYTHON-LEAN-CARRIER-BRIDGE",
+        "source": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+        "sha256": "e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce",
+        "sha256_after_build": "e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "axiom_audit_passed": true,
+        "admission_scan_passed": true,
+        "anchors": [
+          "pgwHistoryL_replays",
+          "pgwHistoryF_replays",
+          "pgwReplay_ne",
+          "pgwR2L_ne_R2F",
+          "pgwData_counts",
+          "pgwReqs",
+          "pgwEmpty_carriers",
+          "pgwHistory_lengths"
+        ],
+        "axioms": {
+          "pgwHistoryL_replays": [
+            "propext"
+          ],
+          "pgwHistoryF_replays": [
+            "propext"
+          ],
+          "pgwReplay_ne": [
+            "propext"
+          ],
+          "pgwR2L_ne_R2F": [],
+          "pgwData_counts": [],
+          "pgwReqs": [],
+          "pgwEmpty_carriers": [],
+          "pgwHistory_lengths": []
+        },
+        "output": "'pgwHistoryL_replays' depends on axioms: [propext]\n'pgwHistoryF_replays' depends on axioms: [propext]\n'pgwR2L_ne_R2F' does not depend on any axioms\n'pgwReplay_ne' depends on axioms: [propext]\n'pgwData_counts' does not depend on any axioms\n'pgwReqs' does not depend on any axioms\n'pgwEmpty_carriers' does not depend on any axioms\n'pgwHistory_lengths' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": "python -I -X utf8 checks/independent/pgw-python-lean-carrier-bridge.py",
+    "exit_code": 0,
+    "output": "checked 26 claims, failures 0\n"
+  },
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

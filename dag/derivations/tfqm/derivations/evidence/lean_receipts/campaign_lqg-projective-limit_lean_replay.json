@@ -1,0 +1,214 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T17:08:21.515178+00:00",
+  "source_base": "948f4e7102e67661381afce3fd9ad3742b719536",
+  "result": "Narrowed: conditional mathematical continuum result; original OPEN node retained. For a supplied finite discrete label alphabet and normalized nonnegative probability laws on every finite set of natural-number coordinates, compatibility under coordinate restriction is equivalent to existence of an infinite projective-limit measure. Under compatibility, that probability measure is unique. Every countable family of measurable finite-window constraints having mass one in its finite law holds almost everywhere simultaneously in the limit, and at least one satisfying infinite configuration exists. The theorem specializes to the three level-two spin labels Fin 3 and arbitrary predicates on their finite windows.",
+  "proof_boundary": "The alphabet, discrete topology, product measurable structure, compatible finite probability laws and full-mass constraint premises are supplied. Physical LQG or complex spin-foam amplitudes are not shown to satisfy them. No triangulation refinement, manifold, semiclassical geometry, Einstein dynamics or physical cosmological constant is derived; the original node and physical routes remain OPEN/GAP.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/continuum-two/lqg-projective-limit/lake",
+    "results": [
+      {
+        "module": "LqgProjectiveLimit",
+        "dag_node": "LQG-CONTINUUM-LIMIT-GAP",
+        "source": "lean4/LqgProjectiveLimit.lean",
+        "sha256": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef",
+        "sha256_after_build": "da2eeaf7235a9235d37adfabb167008dbd920d935f71a1d8bb862c142052b3ef",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "LqgProjectiveLimit.cylinder_closed",
+          "LqgProjectiveLimit.empty_stage",
+          "LqgProjectiveLimit.content_tendsto_zero",
+          "LqgProjectiveLimit.content_sigma_subadditive",
+          "LqgProjectiveLimit.limitMeasure",
+          "LqgProjectiveLimit.limit_marginals",
+          "LqgProjectiveLimit.limit_probability",
+          "LqgProjectiveLimit.limit_unique",
+          "LqgProjectiveLimit.exists_unique_limit",
+          "LqgProjectiveLimit.countable_constraints",
+          "LqgProjectiveLimit.constraints_have_configuration",
+          "LqgProjectiveLimit.projective_of_limit",
+          "LqgProjectiveLimit.exists_limit_iff_projective",
+          "LqgProjectiveLimit.spin_labels_extension",
+          "LqgProjectiveLimit.spin_constraints_ae",
+          "LqgProjectiveLimit.Config"
+        ],
+        "axioms": {
+          "LqgProjectiveLimit.cylinder_closed": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.empty_stage": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.content_tendsto_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.content_sigma_subadditive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.limitMeasure": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.limit_marginals": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.limit_probability": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.limit_unique": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.exists_unique_limit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.countable_constraints": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.constraints_have_configuration": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.projective_of_limit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.exists_limit_iff_projective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.spin_labels_extension": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.spin_constraints_ae": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LqgProjectiveLimit.Config": []
+        },
+        "output": "'LqgProjectiveLimit.Config' does not depend on any axioms\n'LqgProjectiveLimit.cylinder_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.empty_stage' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.content_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.content_sigma_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limitMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limit_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limit_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limit_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.exists_unique_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.countable_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.constraints_have_configuration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.projective_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.exists_limit_iff_projective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.spin_labels_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.spin_constraints_ae' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "--no-cache",
+      "build",
+      "LqgProjectiveLimit"
+    ],
+    "exit_code": 0,
+    "seconds": 13.56,
+    "output": "⚠ [3101/3102] Built LqgProjectiveLimit (11s)\nwarning: LqgProjectiveLimit.lean: imports `Mathlib.Probability.ProductMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: LqgProjectiveLimit.lean: imports `Mathlib.Topology.Compactness.Compact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: LqgProjectiveLimit.lean: imports `Mathlib.Topology.Instances.Discrete` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: LqgProjectiveLimit.lean:140:0: 'LqgProjectiveLimit.spin_constraints_ae' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:141:0: 'LqgProjectiveLimit.spin_labels_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:142:0: 'LqgProjectiveLimit.countable_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:143:0: 'LqgProjectiveLimit.constraints_have_configuration' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:144:0: 'LqgProjectiveLimit.projective_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:145:0: 'LqgProjectiveLimit.exists_limit_iff_projective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:147:0: 'LqgProjectiveLimit.empty_stage' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:148:0: 'LqgProjectiveLimit.content_sigma_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:149:0: 'LqgProjectiveLimit.limit_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LqgProjectiveLimit.lean:150:0: 'LqgProjectiveLimit.limit_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3102 jobs).\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/lqg-projective-limit.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.107,
+    "output": "{\n  \"AuthorityEffect\": \"None\",\n  \"status\": \"passed\",\n  \"checks\": 1043,\n  \"method\": \"rational Markov path enumeration and independent transfer matrices\",\n  \"cases\": [\n    {\n      \"blocks\": 1,\n      \"label_coordinates\": 3,\n      \"positive_support\": 3,\n      \"tested_coordinate_subsets_size_at_most_three\": 8,\n      \"total_mass\": \"1\"\n    },\n    {\n      \"blocks\": 2,\n      \"label_coordinates\": 6,\n      \"positive_support\": 9,\n      \"tested_coordinate_subsets_size_at_most_three\": 42,\n      \"total_mass\": \"1\"\n    },\n    {\n      \"blocks\": 3,\n      \"label_coordinates\": 9,\n      \"positive_support\": 27,\n      \"tested_coordinate_subsets_size_at_most_three\": 130,\n      \"total_mass\": \"1\"\n    },\n    {\n      \"blocks\": 4,\n      \"label_coordinates\": 12,\n      \"positive_support\": 81,\n      \"tested_coordinate_subsets_size_at_most_three\": 299,\n      \"total_mass\": \"1\"\n    }\n  ],\n  \"negative_controls\": [\n    \"normalized incompatible marginals\",\n    \"negative weights with unit total\",\n    \"missing constraint premise\",\n    \"same support does not determine weights\"\n  ],\n  \"scope\": \"Finite controls for the declared correlated model; no physical LQG or continuum spacetime claim.\"\n}\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/continuum-two/lqg-projective-limit/registered-lakefile.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 5.768,
+    "output": ""
+  },
+  "build_scope": "Exact-source minimal package. The full repository Lean workspace was not built. Mathlib source remains at its pin; an optional private generated-artifact cache uses read-only source links and local dependency paths.",
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/continuum-two/lqg-projective-limit/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import LqgProjectiveLimit\n#print axioms LqgProjectiveLimit.Config\n#print axioms LqgProjectiveLimit.cylinder_closed\n#print axioms LqgProjectiveLimit.empty_stage\n#print axioms LqgProjectiveLimit.content_tendsto_zero\n#print axioms LqgProjectiveLimit.content_sigma_subadditive\n#print axioms LqgProjectiveLimit.limitMeasure\n#print axioms LqgProjectiveLimit.limit_marginals\n#print axioms LqgProjectiveLimit.limit_probability\n#print axioms LqgProjectiveLimit.limit_unique\n#print axioms LqgProjectiveLimit.exists_unique_limit\n#print axioms LqgProjectiveLimit.countable_constraints\n#print axioms LqgProjectiveLimit.constraints_have_configuration\n#print axioms LqgProjectiveLimit.projective_of_limit\n#print axioms LqgProjectiveLimit.exists_limit_iff_projective\n#print axioms LqgProjectiveLimit.spin_labels_extension\n#print axioms LqgProjectiveLimit.spin_constraints_ae\n",
+    "input_sha256": "3648e9008b7a2b22df63bb29c766517d8e546d3da04324e5a5566b633bcb73f6",
+    "module_source_sha256": "44e21fe5531a266095edfbf5a78b818b9e2778dd96c8b4bccd4e800c1dac03a5",
+    "exit_code": 0,
+    "output": "'LqgProjectiveLimit.Config' does not depend on any axioms\n'LqgProjectiveLimit.cylinder_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.empty_stage' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.content_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.content_sigma_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limitMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limit_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limit_probability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.limit_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.exists_unique_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.countable_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.constraints_have_configuration' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.projective_of_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.exists_limit_iff_projective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.spin_labels_extension' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LqgProjectiveLimit.spin_constraints_ae' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "scratch_package": {
+      "lakefile": "import Lake\nopen Lake DSL\nrequire mathlib from \"/workspace/continuum-two/mathlib-cache\"\npackage CampaignReplay\nlean_lib LqgProjectiveLimit where\n  roots := #[`LqgProjectiveLimit]\n",
+      "lean_toolchain": "leanprover/lean4:v4.35.0\n",
+      "source_copy": {
+        "from": "lean4/LqgProjectiveLimit.lean",
+        "to": "LqgProjectiveLimit.lean",
+        "sha256": "44e21fe5531a266095edfbf5a78b818b9e2778dd96c8b4bccd4e800c1dac03a5"
+      }
+    }
+  },
+  "independent_optimized_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-O",
+      "-X",
+      "utf8",
+      "checks/independent/lqg-projective-limit.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.161,
+    "output": "{\n  \"AuthorityEffect\": \"None\",\n  \"status\": \"passed\",\n  \"checks\": 1043,\n  \"method\": \"rational Markov path enumeration and independent transfer matrices\",\n  \"cases\": [\n    {\n      \"blocks\": 1,\n      \"label_coordinates\": 3,\n      \"positive_support\": 3,\n      \"tested_coordinate_subsets_size_at_most_three\": 8,\n      \"total_mass\": \"1\"\n    },\n    {\n      \"blocks\": 2,\n      \"label_coordinates\": 6,\n      \"positive_support\": 9,\n      \"tested_coordinate_subsets_size_at_most_three\": 42,\n      \"total_mass\": \"1\"\n    },\n    {\n      \"blocks\": 3,\n      \"label_coordinates\": 9,\n      \"positive_support\": 27,\n      \"tested_coordinate_subsets_size_at_most_three\": 130,\n      \"total_mass\": \"1\"\n    },\n    {\n      \"blocks\": 4,\n      \"label_coordinates\": 12,\n      \"positive_support\": 81,\n      \"tested_coordinate_subsets_size_at_most_three\": 299,\n      \"total_mass\": \"1\"\n    }\n  ],\n  \"negative_controls\": [\n    \"normalized incompatible marginals\",\n    \"negative weights with unit total\",\n    \"missing constraint premise\",\n    \"same support does not determine weights\"\n  ],\n  \"scope\": \"Finite controls for the declared correlated model; no physical LQG or continuum spacetime claim.\"\n}\n"
+  },
+  "independent_source_sha256": "92a2722ef79365d7e7ea13e60d613f3897e801a00878e6ef4d46b1cf613405d4",
+  "mathlib_source_root": "/workspace/review-round2/mathlib-replay/.lake/packages/mathlib",
+  "mathlib_replay_cache": "/workspace/continuum-two/mathlib-cache",
+  "replay_dependency_manifest_sha256": "6d4358869b783e61e849426ad36bae198af56c098480a8345789ada4cedda122",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "omega.pfp.lean-replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-11-13T03:58:31.183780+00:00",
+  "source": "evidence/classical_action_wave/verify.py (direct lean compilation; the module imports nothing)",
+  "lean_replay": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "executable": {
+      "name": "lean.exe",
+      "sha256": "ec7a472d1c12a09b0c0c718f7427c2be527b3f5f07810fdbe076c2507c7a91ea",
+      "reported_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+    },
+    "results": [
+      {
+        "module": "ClassicalActionWave",
+        "dag_node": "CAW-SCHRODINGER-RESIDUAL-IDENTITY",
+        "source": "lean4/ClassicalActionWave.lean",
+        "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "sha256_after_build": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ClassicalActionWave.residual_identity",
+          "ClassicalActionWave.residual_identity3"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ClassicalActionWave.residual_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionWave.residual_identity3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "ClassicalActionWave",
+        "dag_node": "CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE",
+        "source": "lean4/ClassicalActionWave.lean",
+        "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "sha256_after_build": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ClassicalActionWave.schrodinger_iff_amplitude_flat",
+          "ClassicalActionWave.schrodinger_iff_amplitude_harmonic3",
+          "ClassicalActionWave.residual_under_classical_equations"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ClassicalActionWave.schrodinger_iff_amplitude_flat": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionWave.schrodinger_iff_amplitude_harmonic3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionWave.residual_under_classical_equations": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "ClassicalActionWave",
+        "dag_node": "CAW-BRANCH-SUM-OF-EXACT-BRANCHES",
+        "source": "lean4/ClassicalActionWave.lean",
+        "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "sha256_after_build": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ClassicalActionWave.residual_add",
+          "ClassicalActionWave.residual_sum",
+          "ClassicalActionWave.branch_sum_solves",
+          "ClassicalActionWave.branch_sum_solves_iff"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ClassicalActionWave.residual_add": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionWave.residual_sum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionWave.branch_sum_solves": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionWave.branch_sum_solves_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "limits": "Ring-level identities with supplied derivations and phase-factor law; see evidence/classical_action_wave/README.md."
+}

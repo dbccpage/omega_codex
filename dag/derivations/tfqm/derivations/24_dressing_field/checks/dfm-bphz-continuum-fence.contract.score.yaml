@@ -1,0 +1,1461 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "checks/independent/dfm-bphz-continuum-fence.py",
+  "assurance": "Completed exact-source L4B assessment; all prior histories remain intact.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "checks/independent/dfm-bphz-continuum-fence.py",
+      "sha256": "ab7cab34c584e8ed44ff97bd1de64aaa90c197bafafc93762bf39336df7865c3"
+    },
+    "audited_consumers": [
+      {
+        "path": "dag/theory_of_finite_qm.jsonl",
+        "sha256": "3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/fragments/unified_dag.json",
+        "sha256": "c7845b4f150f45fece1c97988789f0c2ea458b088cfa20db09f43bc6fff0d753",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/fragments/application_branches.json",
+        "sha256": "7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/evidence/evidence_map.json",
+        "sha256": "6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "sha256": "7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/derivations/24_dressing_field/tfq_1110_dfm_bphz_continuum_fence.md",
+        "sha256": "e2d2ef1e522afb96bc505eac9300e49542bc6e2e41f1934717567a149da1fc64",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/three_proof_l4_post230_custody.json",
+        "sha256": "7384bd1d8f48e6a23157378cb8db4c290f3017fe9775aa083c5c0d29bf0c6cac",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/three_proof_l4_final_pipeline.json",
+        "sha256": "3b8cfefb0474bb40788d1886442e905bb04654932d6b8294f02684f1fae640eb",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/three_proof_l4_custody.json",
+        "sha256": "b89fd0b01957abab8c6740f4e7dc9873f52161e798289f8266232a262ac95f1d",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/pr237_review_validation.json",
+        "sha256": "a644944088de51f9654710014df396a8165f194feee71e5c2dc77844fad31402",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/pr230_repair_integrated_validation.json",
+        "sha256": "24d6a74c37e5ed04ff5613358eb24d10708709eaee5541ec3c759c68bde7861e",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/dfm_bphz_l4_independent.json",
+        "sha256": "3aff80c770a6287b650683f28f9a8fe7bd9811e5c51d5c671184432006fabc31",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/evidence/stages/DRESSING_FIELD.md",
+        "sha256": "83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+        "sha256": "a7a463c5bb77b720612f5b2b9a6172b04f7fc985d6e7ce6675ced0731308163b",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/evidence/nodes/DFM-BPHZ-CONTINUUM-FENCE.md",
+        "sha256": "90000ffa2c1d6f75a29d03796ceaa4839630e7efbc2cf474d6bc6371c2f8aadb",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "checks/tests/test_bphz_checker.py",
+        "sha256": "8a4069aa2431072a60f6170445b381516ddc0b7a513d74b1659f062d9f3187ce",
+        "state": "current local consumer"
+      },
+      {
+        "path": "checks/tests/test_review_repairs.py",
+        "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+        "state": "current local consumer"
+      },
+      {
+        "path": ".github/workflows/reviewed-checkers.yml",
+        "sha256": "b7184079f9990f64a8dc4727ab01e88388fb8edfe8a2643b205803e9bfac1d94",
+        "state": "current local consumer"
+      }
+    ],
+    "boundaries": [
+      "Projectors and commutation are supplied and checked, not derived from Feynman data.",
+      "No noncommuting forest theorem, positive Taylor degree or continuum convergence is established.",
+      "Shared arithmetic is a dependency; separate bitmask/symbolic/partial-fraction/diagonal oracles support the tests.",
+      "No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection."
+    ],
+    "bounded_context": "Bounded finite forest enumeration and supplied commuting rational-projector verification; no continuum renormalization construction.",
+    "consumer_boundary": "Executable path and all original helper names remain. Forest edges now have explicit labels, carrier and exact-index limits; unused malformed entries are refused. Scalar and matrix output/intermediate costs are bounded. check_family accepts the full64-projector domain without constructing an oversized duplicate family. New aggregate methods return Outcome; existing pure helpers retain their evaluated typed-exception interface. CLI now includes a575-obligation JSON receipt. Existing1925 joint-kernel regressions remain. Historical scientific/DAG receipt bytes and statuses are unchanged.",
+    "contract_urn": "urn:tfqm:checker-review:2026-11-03:dfm-bphz-continuum-fence",
+    "evidence": [
+      {
+        "path": "reviews/repository_file_review/2026-11-03-bphz-checker.md",
+        "sha256": "d44ea9b09dcdd9c88a6c1cda38fc2a577c77bc740fa086c93e71ba26d40c9c23"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-bphz-mutations.json",
+        "sha256": "8a94985a5d088b9bb8175187d5ecab0961adc04a7ae5197935567e24d58e1780"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-bphz-quality.json",
+        "sha256": "af0e775f17577696aba3879f236a7d027a1d03e3f557a5cabbc7b3bf7be84ca4"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-bphz-requirements.json",
+        "sha256": "1f3e1d2eb184d0c571e1dbdd802047dfac9b3be60c21154e76673210eb768b8d"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-cqft-quality.json",
+        "sha256": "f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json",
+        "sha256": "0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      },
+      {
+        "path": "checks/tests/bphz_mutations.json",
+        "sha256": "1980764dc282bf46304415d68862789fc0a4d88c8fc77f1a3072ff041bd7c1e4"
+      }
+    ],
+    "failure_policy": "Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.",
+    "nested_declaration_ownership": {
+      "compatible.ok": {
+        "owned_by": "compatible",
+        "requirements_via": "compatible"
+      }
+    },
+    "operational_cost": "Forest labels<=12, each1..64 characters; each edge carrier<=64 exact indices0..4095. Enumeration<=4096 subsets, at most66 pair checks per subset, each set operation O(64). Projector family<=64; admission O(k^2) fixed2x2 matrix products and reduction O(k). Stored values and every matrix product/accumulator are admitted to4096 bits; conservative intermediate rejection may refuse mathematically cancellable expressions. Scalar formulas use a fixed number of bounded exact inputs and admit each returned value. Default575 executed obligations; fixed projector census12 projectors/77 compatible lists.",
+    "origin": {
+      "path": "lean4/DressingFieldBphzContinuumFence.lean",
+      "sha256": "878e25acc8ba9a63eec10dd9d436f8cb5b578fde0e0faca4e6d736b681a0fcaf"
+    },
+    "owned_invariants": [
+      "At most12 labels and4096 subsets; the complete edge map is validated and snapshotted.",
+      "At most64 Fraction-only rational2x2 idempotents, with all pair commutation checked.",
+      "Stored rationals and matrix product/accumulator results have4096-bit budgets; exact fixed scalar expressions admit their output.",
+      "Empty reduction is identity; duplicate-family controls do not shrink the admitted64-projector domain.",
+      "575 actual obligations in the default run, with no literal numerator coefficient sentinel."
+    ],
+    "requirements": [
+      {
+        "requirement": "Admit distinct nonempty bounded labels and the entire supplied finite edge mapping, including unused entries. Require frozenset carriers with exact nonnegative bounded integer indices. Own snapshots before returning the compatibility closure or powerset iterator; refuse missing labels even in singleton forests. Enumerate exactly the subsets whose pairs are nested or disjoint.",
+        "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-1",
+        "symbols": [
+          "_label",
+          "_names",
+          "_edge_map",
+          "powerset",
+          "compatible",
+          "forests"
+        ],
+        "tests": [
+          "BphzCheckerTests.test_forests_against_bitmask_oracle",
+          "BphzCheckerTests.test_forest_snapshots_and_full_budget",
+          "BphzCheckerTests.test_forest_domains_and_unused_entries"
+        ]
+      },
+      {
+        "requirement": "Admit exact int/Fraction scalars excluding bool/float, enforce4096-bit input/output limits, compute the declared polynomial, six-term and inclusion subtractions, and sector ratio with both poles refused. These formulas have no Feynman or continuum interpretation beyond the supplied finite controls.",
+        "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-2",
+        "symbols": [
+          "exact",
+          "N",
+          "six",
+          "inclusion",
+          "sector_k"
+        ],
+        "tests": [
+          "BphzCheckerTests.test_numerator_and_sector_exact_oracles",
+          "BphzCheckerTests.test_scalar_domains_and_derived_budgets",
+          "BphzCheckerTests.test_fixture_counts_numerator_challenge_and_cli"
+        ]
+      },
+      {
+        "requirement": "Compose the previously reviewed RationalMatrix value for exact flat2 multiplication and I-P; preserve malformed-shape and conservative intermediate resource refusals.",
+        "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-3",
+        "symbols": [
+          "multiply",
+          "residual"
+        ],
+        "tests": [
+          "BphzCheckerTests.test_matrix_operations_against_symbolic_oracle",
+          "BphzCheckerTests.test_projector_domains_and_conservative_product_budget"
+        ]
+      },
+      {
+        "requirement": "Own a frozen tuple of<=64 Fraction-only rational2x2 projectors. Check every idempotence and distinct pair commutation before admission. Reduction is the right-recursive product of remainders; its public result and two-vector application use Outcome. The legacy checked_reduce boundary preserves raw-flat2 success and typed refusal for evaluated callers.",
+        "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-4",
+        "symbols": [
+          "_projector",
+          "CommutingProjectorFamily",
+          "CommutingProjectorFamily.__init__",
+          "CommutingProjectorFamily._reduction",
+          "CommutingProjectorFamily.reduction",
+          "CommutingProjectorFamily._apply",
+          "CommutingProjectorFamily.apply",
+          "checked_reduce"
+        ],
+        "tests": [
+          "BphzCheckerTests.test_projector_reduction_and_joint_kernel",
+          "BphzCheckerTests.test_projector_snapshots_maximum_and_empty",
+          "BphzCheckerTests.test_projector_domains_and_conservative_product_budget",
+          "BphzCheckerTests.test_recorders_railway_and_cancellation"
+        ]
+      },
+      {
+        "requirement": "Use exact Cases recorders or fresh per-call recorders. Check reduction idempotence, supplied kernels and subfamily absorption on the entire admitted family; duplicate-family fixtures are separate and never cause valid64-projector check_family input to expand past its bound. Enumerate the fixed12-projector/77-family census and two invalid families. Recompute numerator coefficients from evaluations, retain all forest/grid/witness/sector controls, count575 executed obligations and expose nonzero typed CLI failure/cancellation.",
+        "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-5",
+        "symbols": [
+          "_cases",
+          "check_family",
+          "check_projector_api",
+          "check_invalid_scalars",
+          "check_forest_carriers",
+          "check_numerator_examples",
+          "check_sector_example",
+          "main"
+        ],
+        "tests": [
+          "BphzCheckerTests.test_projector_reduction_and_joint_kernel",
+          "BphzCheckerTests.test_projector_snapshots_maximum_and_empty",
+          "BphzCheckerTests.test_fixture_counts_numerator_challenge_and_cli",
+          "BphzCheckerTests.test_recorders_railway_and_cancellation"
+        ]
+      }
+    ],
+    "role": "Bounded finite-forest and supplied-projector verification application with an owned commuting-projector aggregate, exact rational algebra, typed failures and counted CLI controls",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CommutingProjectorFamily",
+      "CommutingProjectorFamily.__init__",
+      "CommutingProjectorFamily._apply",
+      "CommutingProjectorFamily._reduction",
+      "CommutingProjectorFamily.apply",
+      "CommutingProjectorFamily.reduction",
+      "N",
+      "_cases",
+      "_edge_map",
+      "_label",
+      "_names",
+      "_projector",
+      "check_family",
+      "check_forest_carriers",
+      "check_invalid_scalars",
+      "check_numerator_examples",
+      "check_projector_api",
+      "check_sector_example",
+      "checked_reduce",
+      "compatible",
+      "exact",
+      "forests",
+      "inclusion",
+      "main",
+      "multiply",
+      "powerset",
+      "residual",
+      "sector_k",
+      "six"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#independent-review"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite domain and numerator, no general forest-operator API.\",\n    \"No full campaign synchronization or default Lean build certified.\",\n    \"One source mutant is not comprehensive mutation coverage.\"\n  ],\n  \"contract_id\": \"pr227-independent-review\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json\",\n      \"sha256\": \"1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md\",\n      \"sha256\": \"201e24d1498916d7f32bce1f204782fdb90b1545a6def23004984b9df7184391\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational values and declared finite edge sets.\",\n    \"No custom axiom or admitted proof.\",\n    \"Open continuum obligations remain open.\"\n  ],\n  \"purpose\": \"Regression enumeration and exact sample identities.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7\",\n  \"subject\": \"checks/independent/dfm-bphz-continuum-fence.py\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite domain and numerator, no general forest-operator API.",
+          "No full campaign synchronization or default Lean build certified.",
+          "One source mutant is not comprehensive mutation coverage."
+        ],
+        "contract_id": "pr227-independent-review",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+            "sha256": "1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md",
+            "sha256": "201e24d1498916d7f32bce1f204782fdb90b1545a6def23004984b9df7184391"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational values and declared finite edge sets.",
+          "No custom axiom or admitted proof.",
+          "Open continuum obligations remain open."
+        ],
+        "purpose": "Regression enumeration and exact sample identities.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7",
+        "subject": "checks/independent/dfm-bphz-continuum-fence.py"
+      },
+      "sha256": "a37fb799fc31d7019eabd514d53bd5c7fcede86f67dfe93304aeb5e4af248a58"
+    },
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#independent-review"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite domain and numerator, no general forest-operator API.\",\n    \"No full campaign synchronization or default Lean build certified.\",\n    \"One source mutant is not comprehensive mutation coverage.\"\n  ],\n  \"contract_id\": \"pr227-independent-review\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json\",\n      \"sha256\": \"1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md\",\n      \"sha256\": \"c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational values and declared finite edge sets.\",\n    \"No custom axiom or admitted proof.\",\n    \"Open continuum obligations remain open.\"\n  ],\n  \"purpose\": \"Regression enumeration and exact sample identities.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7\",\n  \"subject\": \"checks/independent/dfm-bphz-continuum-fence.py\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite domain and numerator, no general forest-operator API.",
+          "No full campaign synchronization or default Lean build certified.",
+          "One source mutant is not comprehensive mutation coverage."
+        ],
+        "contract_id": "pr227-independent-review",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+            "sha256": "1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md",
+            "sha256": "c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational values and declared finite edge sets.",
+          "No custom axiom or admitted proof.",
+          "Open continuum obligations remain open."
+        ],
+        "purpose": "Regression enumeration and exact sample identities.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7",
+        "subject": "checks/independent/dfm-bphz-continuum-fence.py"
+      },
+      "sha256": "18416f9ba42c9e772c775490fd090e4898a1936d4c1194e4e92f92be30626a53"
+    },
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#pr227-l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"12d649fe404c8f99ad913303836c7a365a6e61fdd5fbbeb6bab1d748d91923be\"\n  },\n  \"boundaries\": [\n    \"Projectors and pairwise commutation are supplied, not derived from Feynman data.\",\n    \"No noncommuting forest theorem, positive Taylor degree or continuum convergence.\",\n    \"Independent regression is bounded; no exhaustive mutation/performance claim.\"\n  ],\n  \"contract_id\": \"pr227-l4-repair\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_replay.json\",\n      \"sha256\": \"055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706\"\n    },\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_independent.json\",\n      \"sha256\": \"d0d46ed0a88b297576d645ee4f277994c216910b176cbfb5d719e0bf01ed7f79\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json\",\n      \"sha256\": \"a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The full family kills the reduced value.\",\n    \"Fixed points are exactly the joint kernel; reduction is idempotent.\",\n    \"Empty list and duplicates are included; exact inputs and poles are handled explicitly.\"\n  ],\n  \"purpose\": \"Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "12d649fe404c8f99ad913303836c7a365a6e61fdd5fbbeb6bab1d748d91923be"
+        },
+        "boundaries": [
+          "Projectors and pairwise commutation are supplied, not derived from Feynman data.",
+          "No noncommuting forest theorem, positive Taylor degree or continuum convergence.",
+          "Independent regression is bounded; no exhaustive mutation/performance claim."
+        ],
+        "contract_id": "pr227-l4-repair",
+        "evidence": [
+          {
+            "path": "dag/research/dfm_bphz_l4_replay.json",
+            "sha256": "055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706"
+          },
+          {
+            "path": "dag/research/dfm_bphz_l4_independent.json",
+            "sha256": "d0d46ed0a88b297576d645ee4f277994c216910b176cbfb5d719e0bf01ed7f79"
+          },
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json",
+            "sha256": "a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3"
+          }
+        ],
+        "owned_invariants": [
+          "The full family kills the reduced value.",
+          "Fixed points are exactly the joint kernel; reduction is idempotent.",
+          "Empty list and duplicates are included; exact inputs and poles are handled explicitly."
+        ],
+        "purpose": "Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "74059edb7921e52dbbe6cc17f3cec1a538c404891bd8227720376c6e0799a12a"
+    },
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#rebind-merge-pr227"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"7c0c0536b49de93f95ef86ba6ce3bc5b6cb7ddf15f7146fdb2d655b00745836c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite domain and numerator, no general forest-operator API.\",\n    \"No full campaign synchronization or default Lean build certified.\",\n    \"One source mutant is not comprehensive mutation coverage.\"\n  ],\n  \"contract_id\": \"pr227-independent-review\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json\",\n      \"sha256\": \"1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md\",\n      \"sha256\": \"c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational values and declared finite edge sets.\",\n    \"No custom axiom or admitted proof.\",\n    \"Open continuum obligations remain open.\"\n  ],\n  \"purpose\": \"Regression enumeration and exact sample identities.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"7c0c0536b49de93f95ef86ba6ce3bc5b6cb7ddf15f7146fdb2d655b00745836c\",\n  \"subject\": \"checks/independent/dfm-bphz-continuum-fence.py\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "7c0c0536b49de93f95ef86ba6ce3bc5b6cb7ddf15f7146fdb2d655b00745836c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite domain and numerator, no general forest-operator API.",
+          "No full campaign synchronization or default Lean build certified.",
+          "One source mutant is not comprehensive mutation coverage."
+        ],
+        "contract_id": "pr227-independent-review",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+            "sha256": "1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md",
+            "sha256": "c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational values and declared finite edge sets.",
+          "No custom axiom or admitted proof.",
+          "Open continuum obligations remain open."
+        ],
+        "purpose": "Regression enumeration and exact sample identities.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "7c0c0536b49de93f95ef86ba6ce3bc5b6cb7ddf15f7146fdb2d655b00745836c",
+        "subject": "checks/independent/dfm-bphz-continuum-fence.py"
+      },
+      "sha256": "b3bac1b8efbb22e2875d1005f4ebce5be8c01c970401fb543caeeb68c95e82c1"
+    },
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#concurrent-checker-replay"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752\"\n  },\n  \"boundaries\": [\n    \"Projectors and pairwise commutation are supplied, not derived from Feynman data.\",\n    \"No noncommuting forest theorem, positive Taylor degree or continuum convergence.\",\n    \"Independent regression is bounded; no exhaustive mutation/performance claim.\"\n  ],\n  \"contract_id\": \"pr227-l4-repair\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_replay.json\",\n      \"sha256\": \"055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706\"\n    },\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_independent.json\",\n      \"sha256\": \"3aff80c770a6287b650683f28f9a8fe7bd9811e5c51d5c671184432006fabc31\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json\",\n      \"sha256\": \"a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The full family kills the reduced value.\",\n    \"Fixed points are exactly the joint kernel; reduction is idempotent.\",\n    \"Empty list and duplicates are included; exact inputs and poles are handled explicitly.\"\n  ],\n  \"purpose\": \"Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752"
+        },
+        "boundaries": [
+          "Projectors and pairwise commutation are supplied, not derived from Feynman data.",
+          "No noncommuting forest theorem, positive Taylor degree or continuum convergence.",
+          "Independent regression is bounded; no exhaustive mutation/performance claim."
+        ],
+        "contract_id": "pr227-l4-repair",
+        "evidence": [
+          {
+            "path": "dag/research/dfm_bphz_l4_replay.json",
+            "sha256": "055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706"
+          },
+          {
+            "path": "dag/research/dfm_bphz_l4_independent.json",
+            "sha256": "3aff80c770a6287b650683f28f9a8fe7bd9811e5c51d5c671184432006fabc31"
+          },
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json",
+            "sha256": "a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3"
+          }
+        ],
+        "owned_invariants": [
+          "The full family kills the reduced value.",
+          "Fixed points are exactly the joint kernel; reduction is idempotent.",
+          "Empty list and duplicates are included; exact inputs and poles are handled explicitly."
+        ],
+        "purpose": "Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "5164332f838b579919dcd317702a56f0daba7a855dac228c221a9aa5fbbb9b72"
+    },
+    {
+      "bytes": 1642,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#systematic-file-review-dfm-bphz-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752\"\n  },\n  \"boundaries\": [\n    \"Projectors and commutation are supplied, not derived from Feynman data.\",\n    \"No noncommuting forest theorem, positive Taylor degree or continuum convergence is established.\",\n    \"Bounded vector checks do not constitute a general proof.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:file-review:2026-11-02:dfm-bphz\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-dfm-bphz.md\",\n      \"sha256\": \"2de2d2458020634bf5f58dc4581ed1c7f23b53e2e66ca22950153e79facbc019\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Fixed finite checks report failure explicitly in normal and optimized Python.\",\n    \"Projector inputs must be exact, idempotent and mutually commuting; malformed matrix shape requires an explicit typed failure.\",\n    \"Forest labels should be distinct and belong to the supplied edge map; current deficiencies are recorded.\"\n  ],\n  \"purpose\": \"Independent finite forest arithmetic and exact commuting rational-projector fixture checks.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"powerset\",\n    \"compatible\",\n    \"forests\",\n    \"exact\",\n    \"N\",\n    \"six\",\n    \"inclusion\",\n    \"sector_k\",\n    \"multiply\",\n    \"residual\",\n    \"checked_reduce\",\n    \"check_family\",\n    \"check_projector_api\",\n    \"check_invalid_scalars\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752"
+        },
+        "boundaries": [
+          "Projectors and commutation are supplied, not derived from Feynman data.",
+          "No noncommuting forest theorem, positive Taylor degree or continuum convergence is established.",
+          "Bounded vector checks do not constitute a general proof."
+        ],
+        "contract_urn": "urn:tfqm:file-review:2026-11-02:dfm-bphz",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-dfm-bphz.md",
+            "sha256": "2de2d2458020634bf5f58dc4581ed1c7f23b53e2e66ca22950153e79facbc019"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Fixed finite checks report failure explicitly in normal and optimized Python.",
+          "Projector inputs must be exact, idempotent and mutually commuting; malformed matrix shape requires an explicit typed failure.",
+          "Forest labels should be distinct and belong to the supplied edge map; current deficiencies are recorded."
+        ],
+        "purpose": "Independent finite forest arithmetic and exact commuting rational-projector fixture checks.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "powerset",
+          "compatible",
+          "forests",
+          "exact",
+          "N",
+          "six",
+          "inclusion",
+          "sector_k",
+          "multiply",
+          "residual",
+          "checked_reduce",
+          "check_family",
+          "check_projector_api",
+          "check_invalid_scalars"
+        ]
+      },
+      "sha256": "9e00a2716f53ead4786cfffdc0747d822c5dee7575b6db25653ef98d2e1366bf"
+    },
+    {
+      "bytes": 2764,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"7887229084403a602d5df16773110b1ff86f1fb1de397eac300c80a414383885\"\n  },\n  \"boundaries\": [\n    \"Finite supplied models do not discharge unimplemented general, continuum or physical statements.\",\n    \"Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.\",\n    \"This contract does not establish the requested L4B acceptance floor or hosted-CI success.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:review-repair:2026-11-02:dfm-bphz-continuum-fence\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"imports\": [\n    \"__future__\",\n    \"checker_support.boundary\",\n    \"checker_support.domains\",\n    \"checker_support.violation\",\n    \"collections.abc\",\n    \"fractions\",\n    \"itertools\",\n    \"pathlib\",\n    \"sys\"\n  ],\n  \"owned_invariants\": [\n    \"Current source identity and callable scope are bound by this contract and the exact retest receipt.\",\n    \"Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.\",\n    \"No executable assertions are relied on; regression verifies normal and optimized Python.\",\n    \"Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries.\"\n  ],\n  \"purpose\": \"Independent check for the finite forest formula of DFM-BPHZ-CONTINUUM-FENCE.\\n\\nOnly shared independent checker infrastructure is imported. Rational arithmetic is exact.\",\n  \"role\": \"independent finite checker\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"powerset\",\n    \"compatible\",\n    \"forests\",\n    \"exact\",\n    \"N\",\n    \"six\",\n    \"inclusion\",\n    \"sector_k\",\n    \"multiply\",\n    \"residual\",\n    \"checked_reduce\",\n    \"check_family\",\n    \"check_projector_api\",\n    \"check_invalid_scalars\",\n    \"check_forest_carriers\",\n    \"check_numerator_examples\",\n    \"check_sector_example\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "7887229084403a602d5df16773110b1ff86f1fb1de397eac300c80a414383885"
+        },
+        "boundaries": [
+          "Finite supplied models do not discharge unimplemented general, continuum or physical statements.",
+          "Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.",
+          "This contract does not establish the requested L4B acceptance floor or hosted-CI success."
+        ],
+        "contract_urn": "urn:tfqm:review-repair:2026-11-02:dfm-bphz-continuum-fence",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "imports": [
+          "__future__",
+          "checker_support.boundary",
+          "checker_support.domains",
+          "checker_support.violation",
+          "collections.abc",
+          "fractions",
+          "itertools",
+          "pathlib",
+          "sys"
+        ],
+        "owned_invariants": [
+          "Current source identity and callable scope are bound by this contract and the exact retest receipt.",
+          "Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.",
+          "No executable assertions are relied on; regression verifies normal and optimized Python.",
+          "Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries."
+        ],
+        "purpose": "Independent check for the finite forest formula of DFM-BPHZ-CONTINUUM-FENCE.\n\nOnly shared independent checker infrastructure is imported. Rational arithmetic is exact.",
+        "role": "independent finite checker",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "powerset",
+          "compatible",
+          "forests",
+          "exact",
+          "N",
+          "six",
+          "inclusion",
+          "sector_k",
+          "multiply",
+          "residual",
+          "checked_reduce",
+          "check_family",
+          "check_projector_api",
+          "check_invalid_scalars",
+          "check_forest_carriers",
+          "check_numerator_examples",
+          "check_sector_example",
+          "main"
+        ]
+      },
+      "sha256": "0d109f66f7412e31c50466e56e6b833968a7f51e7df25935fd1c577e23582d7c"
+    },
+    {
+      "bytes": 13930,
+      "original_paths": [
+        "bphz-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"ab7cab34c584e8ed44ff97bd1de64aaa90c197bafafc93762bf39336df7865c3\"\n  },\n  \"audited_consumers\": [\n    {\n      \"path\": \"dag/theory_of_finite_qm.jsonl\",\n      \"sha256\": \"3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/fragments/unified_dag.json\",\n      \"sha256\": \"c7845b4f150f45fece1c97988789f0c2ea458b088cfa20db09f43bc6fff0d753\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/fragments/application_branches.json\",\n      \"sha256\": \"7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/evidence/evidence_map.json\",\n      \"sha256\": \"6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/derivation_dag.json\",\n      \"sha256\": \"7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/derivations/24_dressing_field/tfq_1110_dfm_bphz_continuum_fence.md\",\n      \"sha256\": \"e2d2ef1e522afb96bc505eac9300e49542bc6e2e41f1934717567a149da1fc64\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/three_proof_l4_post230_custody.json\",\n      \"sha256\": \"7384bd1d8f48e6a23157378cb8db4c290f3017fe9775aa083c5c0d29bf0c6cac\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/three_proof_l4_final_pipeline.json\",\n      \"sha256\": \"3b8cfefb0474bb40788d1886442e905bb04654932d6b8294f02684f1fae640eb\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/three_proof_l4_custody.json\",\n      \"sha256\": \"b89fd0b01957abab8c6740f4e7dc9873f52161e798289f8266232a262ac95f1d\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/pr237_review_validation.json\",\n      \"sha256\": \"a644944088de51f9654710014df396a8165f194feee71e5c2dc77844fad31402\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/pr230_repair_integrated_validation.json\",\n      \"sha256\": \"24d6a74c37e5ed04ff5613358eb24d10708709eaee5541ec3c759c68bde7861e\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_independent.json\",\n      \"sha256\": \"3aff80c770a6287b650683f28f9a8fe7bd9811e5c51d5c671184432006fabc31\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/evidence/stages/DRESSING_FIELD.md\",\n      \"sha256\": \"83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json\",\n      \"sha256\": \"a7a463c5bb77b720612f5b2b9a6172b04f7fc985d6e7ce6675ced0731308163b\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/evidence/nodes/DFM-BPHZ-CONTINUUM-FENCE.md\",\n      \"sha256\": \"90000ffa2c1d6f75a29d03796ceaa4839630e7efbc2cf474d6bc6371c2f8aadb\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"checks/tests/test_bphz_checker.py\",\n      \"sha256\": \"8a4069aa2431072a60f6170445b381516ddc0b7a513d74b1659f062d9f3187ce\",\n      \"state\": \"current local consumer\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4\",\n      \"state\": \"current local consumer\"\n    },\n    {\n      \"path\": \".github/workflows/reviewed-checkers.yml\",\n      \"sha256\": \"b7184079f9990f64a8dc4727ab01e88388fb8edfe8a2643b205803e9bfac1d94\",\n      \"state\": \"current local consumer\"\n    }\n  ],\n  \"boundaries\": [\n    \"Projectors and commutation are supplied and checked, not derived from Feynman data.\",\n    \"No noncommuting forest theorem, positive Taylor degree or continuum convergence is established.\",\n    \"Shared arithmetic is a dependency; separate bitmask/symbolic/partial-fraction/diagonal oracles support the tests.\",\n    \"No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection.\"\n  ],\n  \"bounded_context\": \"Bounded finite forest enumeration and supplied commuting rational-projector verification; no continuum renormalization construction.\",\n  \"consumer_boundary\": \"Executable path and all original helper names remain. Forest edges now have explicit labels, carrier and exact-index limits; unused malformed entries are refused. Scalar and matrix output/intermediate costs are bounded. check_family accepts the full64-projector domain without constructing an oversized duplicate family. New aggregate methods return Outcome; existing pure helpers retain their evaluated typed-exception interface. CLI now includes a575-obligation JSON receipt. Existing1925 joint-kernel regressions remain. Historical scientific/DAG receipt bytes and statuses are unchanged.\",\n  \"contract_urn\": \"urn:tfqm:checker-review:2026-11-03:dfm-bphz-continuum-fence\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-checker.md\",\n      \"sha256\": \"d44ea9b09dcdd9c88a6c1cda38fc2a577c77bc740fa086c93e71ba26d40c9c23\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-mutations.json\",\n      \"sha256\": \"8a94985a5d088b9bb8175187d5ecab0961adc04a7ae5197935567e24d58e1780\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-quality.json\",\n      \"sha256\": \"af0e775f17577696aba3879f236a7d027a1d03e3f557a5cabbc7b3bf7be84ca4\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-requirements.json\",\n      \"sha256\": \"1f3e1d2eb184d0c571e1dbdd802047dfac9b3be60c21154e76673210eb768b8d\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-quality.json\",\n      \"sha256\": \"f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json\",\n      \"sha256\": \"0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/bphz_mutations.json\",\n      \"sha256\": \"1980764dc282bf46304415d68862789fc0a4d88c8fc77f1a3072ff041bd7c1e4\"\n    }\n  ],\n  \"failure_policy\": \"Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.\",\n  \"nested_declaration_ownership\": {\n    \"compatible.ok\": {\n      \"owned_by\": \"compatible\",\n      \"requirements_via\": \"compatible\"\n    }\n  },\n  \"operational_cost\": \"Forest labels<=12, each1..64 characters; each edge carrier<=64 exact indices0..4095. Enumeration<=4096 subsets, at most66 pair checks per subset, each set operation O(64). Projector family<=64; admission O(k^2) fixed2x2 matrix products and reduction O(k). Stored values and every matrix product/accumulator are admitted to4096 bits; conservative intermediate rejection may refuse mathematically cancellable expressions. Scalar formulas use a fixed number of bounded exact inputs and admit each returned value. Default575 executed obligations; fixed projector census12 projectors/77 compatible lists.\",\n  \"origin\": {\n    \"path\": \"lean4/DressingFieldBphzContinuumFence.lean\",\n    \"sha256\": \"878e25acc8ba9a63eec10dd9d436f8cb5b578fde0e0faca4e6d736b681a0fcaf\"\n  },\n  \"owned_invariants\": [\n    \"At most12 labels and4096 subsets; the complete edge map is validated and snapshotted.\",\n    \"At most64 Fraction-only rational2x2 idempotents, with all pair commutation checked.\",\n    \"Stored rationals and matrix product/accumulator results have4096-bit budgets; exact fixed scalar expressions admit their output.\",\n    \"Empty reduction is identity; duplicate-family controls do not shrink the admitted64-projector domain.\",\n    \"575 actual obligations in the default run, with no literal numerator coefficient sentinel.\"\n  ],\n  \"requirements\": [\n    {\n      \"requirement\": \"Admit distinct nonempty bounded labels and the entire supplied finite edge mapping, including unused entries. Require frozenset carriers with exact nonnegative bounded integer indices. Own snapshots before returning the compatibility closure or powerset iterator; refuse missing labels even in singleton forests. Enumerate exactly the subsets whose pairs are nested or disjoint.\",\n      \"requirement_id\": \"TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-1\",\n      \"symbols\": [\n        \"_label\",\n        \"_names\",\n        \"_edge_map\",\n        \"powerset\",\n        \"compatible\",\n        \"forests\"\n      ],\n      \"tests\": [\n        \"BphzCheckerTests.test_forests_against_bitmask_oracle\",\n        \"BphzCheckerTests.test_forest_snapshots_and_full_budget\",\n        \"BphzCheckerTests.test_forest_domains_and_unused_entries\"\n      ]\n    },\n    {\n      \"requirement\": \"Admit exact int/Fraction scalars excluding bool/float, enforce4096-bit input/output limits, compute the declared polynomial, six-term and inclusion subtractions, and sector ratio with both poles refused. These formulas have no Feynman or continuum interpretation beyond the supplied finite controls.\",\n      \"requirement_id\": \"TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-2\",\n      \"symbols\": [\n        \"exact\",\n        \"N\",\n        \"six\",\n        \"inclusion\",\n        \"sector_k\"\n      ],\n      \"tests\": [\n        \"BphzCheckerTests.test_numerator_and_sector_exact_oracles\",\n        \"BphzCheckerTests.test_scalar_domains_and_derived_budgets\",\n        \"BphzCheckerTests.test_fixture_counts_numerator_challenge_and_cli\"\n      ]\n    },\n    {\n      \"requirement\": \"Compose the previously reviewed RationalMatrix value for exact flat2 multiplication and I-P; preserve malformed-shape and conservative intermediate resource refusals.\",\n      \"requirement_id\": \"TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-3\",\n      \"symbols\": [\n        \"multiply\",\n        \"residual\"\n      ],\n      \"tests\": [\n        \"BphzCheckerTests.test_matrix_operations_against_symbolic_oracle\",\n        \"BphzCheckerTests.test_projector_domains_and_conservative_product_budget\"\n      ]\n    },\n    {\n      \"requirement\": \"Own a frozen tuple of<=64 Fraction-only rational2x2 projectors. Check every idempotence and distinct pair commutation before admission. Reduction is the right-recursive product of remainders; its public result and two-vector application use Outcome. The legacy checked_reduce boundary preserves raw-flat2 success and typed refusal for evaluated callers.\",\n      \"requirement_id\": \"TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-4\",\n      \"symbols\": [\n        \"_projector\",\n        \"CommutingProjectorFamily\",\n        \"CommutingProjectorFamily.__init__\",\n        \"CommutingProjectorFamily._reduction\",\n        \"CommutingProjectorFamily.reduction\",\n        \"CommutingProjectorFamily._apply\",\n        \"CommutingProjectorFamily.apply\",\n        \"checked_reduce\"\n      ],\n      \"tests\": [\n        \"BphzCheckerTests.test_projector_reduction_and_joint_kernel\",\n        \"BphzCheckerTests.test_projector_snapshots_maximum_and_empty\",\n        \"BphzCheckerTests.test_projector_domains_and_conservative_product_budget\",\n        \"BphzCheckerTests.test_recorders_railway_and_cancellation\"\n      ]\n    },\n    {\n      \"requirement\": \"Use exact Cases recorders or fresh per-call recorders. Check reduction idempotence, supplied kernels and subfamily absorption on the entire admitted family; duplicate-family fixtures are separate and never cause valid64-projector check_family input to expand past its bound. Enumerate the fixed12-projector/77-family census and two invalid families. Recompute numerator coefficients from evaluations, retain all forest/grid/witness/sector controls, count575 executed obligations and expose nonzero typed CLI failure/cancellation.\",\n      \"requirement_id\": \"TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-5\",\n      \"symbols\": [\n        \"_cases\",\n        \"check_family\",\n        \"check_projector_api\",\n        \"check_invalid_scalars\",\n        \"check_forest_carriers\",\n        \"check_numerator_examples\",\n        \"check_sector_example\",\n        \"main\"\n      ],\n      \"tests\": [\n        \"BphzCheckerTests.test_projector_reduction_and_joint_kernel\",\n        \"BphzCheckerTests.test_projector_snapshots_maximum_and_empty\",\n        \"BphzCheckerTests.test_fixture_counts_numerator_challenge_and_cli\",\n        \"BphzCheckerTests.test_recorders_railway_and_cancellation\"\n      ]\n    }\n  ],\n  \"role\": \"Bounded finite-forest and supplied-projector verification application with an owned commuting-projector aggregate, exact rational algebra, typed failures and counted CLI controls\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CommutingProjectorFamily\",\n    \"CommutingProjectorFamily.__init__\",\n    \"CommutingProjectorFamily._apply\",\n    \"CommutingProjectorFamily._reduction\",\n    \"CommutingProjectorFamily.apply\",\n    \"CommutingProjectorFamily.reduction\",\n    \"N\",\n    \"_cases\",\n    \"_edge_map\",\n    \"_label\",\n    \"_names\",\n    \"_projector\",\n    \"check_family\",\n    \"check_forest_carriers\",\n    \"check_invalid_scalars\",\n    \"check_numerator_examples\",\n    \"check_projector_api\",\n    \"check_sector_example\",\n    \"checked_reduce\",\n    \"compatible\",\n    \"exact\",\n    \"forests\",\n    \"inclusion\",\n    \"main\",\n    \"multiply\",\n    \"powerset\",\n    \"residual\",\n    \"sector_k\",\n    \"six\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "ab7cab34c584e8ed44ff97bd1de64aaa90c197bafafc93762bf39336df7865c3"
+        },
+        "audited_consumers": [
+          {
+            "path": "dag/theory_of_finite_qm.jsonl",
+            "sha256": "3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/fragments/unified_dag.json",
+            "sha256": "c7845b4f150f45fece1c97988789f0c2ea458b088cfa20db09f43bc6fff0d753",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/fragments/application_branches.json",
+            "sha256": "7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/evidence/evidence_map.json",
+            "sha256": "6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/derivation_dag.json",
+            "sha256": "7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/derivations/24_dressing_field/tfq_1110_dfm_bphz_continuum_fence.md",
+            "sha256": "e2d2ef1e522afb96bc505eac9300e49542bc6e2e41f1934717567a149da1fc64",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/three_proof_l4_post230_custody.json",
+            "sha256": "7384bd1d8f48e6a23157378cb8db4c290f3017fe9775aa083c5c0d29bf0c6cac",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/three_proof_l4_final_pipeline.json",
+            "sha256": "3b8cfefb0474bb40788d1886442e905bb04654932d6b8294f02684f1fae640eb",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/three_proof_l4_custody.json",
+            "sha256": "b89fd0b01957abab8c6740f4e7dc9873f52161e798289f8266232a262ac95f1d",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/pr237_review_validation.json",
+            "sha256": "a644944088de51f9654710014df396a8165f194feee71e5c2dc77844fad31402",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/pr230_repair_integrated_validation.json",
+            "sha256": "24d6a74c37e5ed04ff5613358eb24d10708709eaee5541ec3c759c68bde7861e",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/dfm_bphz_l4_independent.json",
+            "sha256": "3aff80c770a6287b650683f28f9a8fe7bd9811e5c51d5c671184432006fabc31",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/evidence/stages/DRESSING_FIELD.md",
+            "sha256": "83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+            "sha256": "a7a463c5bb77b720612f5b2b9a6172b04f7fc985d6e7ce6675ced0731308163b",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/evidence/nodes/DFM-BPHZ-CONTINUUM-FENCE.md",
+            "sha256": "90000ffa2c1d6f75a29d03796ceaa4839630e7efbc2cf474d6bc6371c2f8aadb",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "checks/tests/test_bphz_checker.py",
+            "sha256": "8a4069aa2431072a60f6170445b381516ddc0b7a513d74b1659f062d9f3187ce",
+            "state": "current local consumer"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+            "state": "current local consumer"
+          },
+          {
+            "path": ".github/workflows/reviewed-checkers.yml",
+            "sha256": "b7184079f9990f64a8dc4727ab01e88388fb8edfe8a2643b205803e9bfac1d94",
+            "state": "current local consumer"
+          }
+        ],
+        "boundaries": [
+          "Projectors and commutation are supplied and checked, not derived from Feynman data.",
+          "No noncommuting forest theorem, positive Taylor degree or continuum convergence is established.",
+          "Shared arithmetic is a dependency; separate bitmask/symbolic/partial-fraction/diagonal oracles support the tests.",
+          "No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection."
+        ],
+        "bounded_context": "Bounded finite forest enumeration and supplied commuting rational-projector verification; no continuum renormalization construction.",
+        "consumer_boundary": "Executable path and all original helper names remain. Forest edges now have explicit labels, carrier and exact-index limits; unused malformed entries are refused. Scalar and matrix output/intermediate costs are bounded. check_family accepts the full64-projector domain without constructing an oversized duplicate family. New aggregate methods return Outcome; existing pure helpers retain their evaluated typed-exception interface. CLI now includes a575-obligation JSON receipt. Existing1925 joint-kernel regressions remain. Historical scientific/DAG receipt bytes and statuses are unchanged.",
+        "contract_urn": "urn:tfqm:checker-review:2026-11-03:dfm-bphz-continuum-fence",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-checker.md",
+            "sha256": "d44ea9b09dcdd9c88a6c1cda38fc2a577c77bc740fa086c93e71ba26d40c9c23"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-mutations.json",
+            "sha256": "8a94985a5d088b9bb8175187d5ecab0961adc04a7ae5197935567e24d58e1780"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-quality.json",
+            "sha256": "af0e775f17577696aba3879f236a7d027a1d03e3f557a5cabbc7b3bf7be84ca4"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-requirements.json",
+            "sha256": "1f3e1d2eb184d0c571e1dbdd802047dfac9b3be60c21154e76673210eb768b8d"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-quality.json",
+            "sha256": "f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json",
+            "sha256": "0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/bphz_mutations.json",
+            "sha256": "1980764dc282bf46304415d68862789fc0a4d88c8fc77f1a3072ff041bd7c1e4"
+          }
+        ],
+        "failure_policy": "Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.",
+        "nested_declaration_ownership": {
+          "compatible.ok": {
+            "owned_by": "compatible",
+            "requirements_via": "compatible"
+          }
+        },
+        "operational_cost": "Forest labels<=12, each1..64 characters; each edge carrier<=64 exact indices0..4095. Enumeration<=4096 subsets, at most66 pair checks per subset, each set operation O(64). Projector family<=64; admission O(k^2) fixed2x2 matrix products and reduction O(k). Stored values and every matrix product/accumulator are admitted to4096 bits; conservative intermediate rejection may refuse mathematically cancellable expressions. Scalar formulas use a fixed number of bounded exact inputs and admit each returned value. Default575 executed obligations; fixed projector census12 projectors/77 compatible lists.",
+        "origin": {
+          "path": "lean4/DressingFieldBphzContinuumFence.lean",
+          "sha256": "878e25acc8ba9a63eec10dd9d436f8cb5b578fde0e0faca4e6d736b681a0fcaf"
+        },
+        "owned_invariants": [
+          "At most12 labels and4096 subsets; the complete edge map is validated and snapshotted.",
+          "At most64 Fraction-only rational2x2 idempotents, with all pair commutation checked.",
+          "Stored rationals and matrix product/accumulator results have4096-bit budgets; exact fixed scalar expressions admit their output.",
+          "Empty reduction is identity; duplicate-family controls do not shrink the admitted64-projector domain.",
+          "575 actual obligations in the default run, with no literal numerator coefficient sentinel."
+        ],
+        "requirements": [
+          {
+            "requirement": "Admit distinct nonempty bounded labels and the entire supplied finite edge mapping, including unused entries. Require frozenset carriers with exact nonnegative bounded integer indices. Own snapshots before returning the compatibility closure or powerset iterator; refuse missing labels even in singleton forests. Enumerate exactly the subsets whose pairs are nested or disjoint.",
+            "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-1",
+            "symbols": [
+              "_label",
+              "_names",
+              "_edge_map",
+              "powerset",
+              "compatible",
+              "forests"
+            ],
+            "tests": [
+              "BphzCheckerTests.test_forests_against_bitmask_oracle",
+              "BphzCheckerTests.test_forest_snapshots_and_full_budget",
+              "BphzCheckerTests.test_forest_domains_and_unused_entries"
+            ]
+          },
+          {
+            "requirement": "Admit exact int/Fraction scalars excluding bool/float, enforce4096-bit input/output limits, compute the declared polynomial, six-term and inclusion subtractions, and sector ratio with both poles refused. These formulas have no Feynman or continuum interpretation beyond the supplied finite controls.",
+            "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-2",
+            "symbols": [
+              "exact",
+              "N",
+              "six",
+              "inclusion",
+              "sector_k"
+            ],
+            "tests": [
+              "BphzCheckerTests.test_numerator_and_sector_exact_oracles",
+              "BphzCheckerTests.test_scalar_domains_and_derived_budgets",
+              "BphzCheckerTests.test_fixture_counts_numerator_challenge_and_cli"
+            ]
+          },
+          {
+            "requirement": "Compose the previously reviewed RationalMatrix value for exact flat2 multiplication and I-P; preserve malformed-shape and conservative intermediate resource refusals.",
+            "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-3",
+            "symbols": [
+              "multiply",
+              "residual"
+            ],
+            "tests": [
+              "BphzCheckerTests.test_matrix_operations_against_symbolic_oracle",
+              "BphzCheckerTests.test_projector_domains_and_conservative_product_budget"
+            ]
+          },
+          {
+            "requirement": "Own a frozen tuple of<=64 Fraction-only rational2x2 projectors. Check every idempotence and distinct pair commutation before admission. Reduction is the right-recursive product of remainders; its public result and two-vector application use Outcome. The legacy checked_reduce boundary preserves raw-flat2 success and typed refusal for evaluated callers.",
+            "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-4",
+            "symbols": [
+              "_projector",
+              "CommutingProjectorFamily",
+              "CommutingProjectorFamily.__init__",
+              "CommutingProjectorFamily._reduction",
+              "CommutingProjectorFamily.reduction",
+              "CommutingProjectorFamily._apply",
+              "CommutingProjectorFamily.apply",
+              "checked_reduce"
+            ],
+            "tests": [
+              "BphzCheckerTests.test_projector_reduction_and_joint_kernel",
+              "BphzCheckerTests.test_projector_snapshots_maximum_and_empty",
+              "BphzCheckerTests.test_projector_domains_and_conservative_product_budget",
+              "BphzCheckerTests.test_recorders_railway_and_cancellation"
+            ]
+          },
+          {
+            "requirement": "Use exact Cases recorders or fresh per-call recorders. Check reduction idempotence, supplied kernels and subfamily absorption on the entire admitted family; duplicate-family fixtures are separate and never cause valid64-projector check_family input to expand past its bound. Enumerate the fixed12-projector/77-family census and two invalid families. Recompute numerator coefficients from evaluations, retain all forest/grid/witness/sector controls, count575 executed obligations and expose nonzero typed CLI failure/cancellation.",
+            "requirement_id": "TFQM-BPHZ-REVIEW-DFM-BPHZ-CONTINUUM-FENCE-5",
+            "symbols": [
+              "_cases",
+              "check_family",
+              "check_projector_api",
+              "check_invalid_scalars",
+              "check_forest_carriers",
+              "check_numerator_examples",
+              "check_sector_example",
+              "main"
+            ],
+            "tests": [
+              "BphzCheckerTests.test_projector_reduction_and_joint_kernel",
+              "BphzCheckerTests.test_projector_snapshots_maximum_and_empty",
+              "BphzCheckerTests.test_fixture_counts_numerator_challenge_and_cli",
+              "BphzCheckerTests.test_recorders_railway_and_cancellation"
+            ]
+          }
+        ],
+        "role": "Bounded finite-forest and supplied-projector verification application with an owned commuting-projector aggregate, exact rational algebra, typed failures and counted CLI controls",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CommutingProjectorFamily",
+          "CommutingProjectorFamily.__init__",
+          "CommutingProjectorFamily._apply",
+          "CommutingProjectorFamily._reduction",
+          "CommutingProjectorFamily.apply",
+          "CommutingProjectorFamily.reduction",
+          "N",
+          "_cases",
+          "_edge_map",
+          "_label",
+          "_names",
+          "_projector",
+          "check_family",
+          "check_forest_carriers",
+          "check_invalid_scalars",
+          "check_numerator_examples",
+          "check_projector_api",
+          "check_sector_example",
+          "checked_reduce",
+          "compatible",
+          "exact",
+          "forests",
+          "inclusion",
+          "main",
+          "multiply",
+          "powerset",
+          "residual",
+          "sector_k",
+          "six"
+        ]
+      },
+      "sha256": "bc3db2e4670b08ffac7fbaade395c07bee9f59590fb2289da55cbb140bf32340"
+    }
+  ],
+  "current_contract": "bc3db2e4670b08ffac7fbaade395c07bee9f59590fb2289da55cbb140bf32340",
+  "current_scoring": "1bb53dc8f6408c0cf08fd2bbb2450ff9989dceee4733e9d3ed7b2fee38455746",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2249,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#independent-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7\"\n  },\n  \"assessment_id\": \"pr227-independent-review\",\n  \"assessment_status\": \"complete_scoped_independent_review\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T08:40:09.281488+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json\",\n      \"sha256\": \"1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md\",\n      \"sha256\": \"201e24d1498916d7f32bce1f204782fdb90b1545a6def23004984b9df7184391\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"gate_evidence\": {\n    \"G1\": \"Atomic claim map retains supplied finite model and continuum boundary.\",\n    \"G2\": \"Exact forest enumeration, coefficient and quotient controls independently replayed.\",\n    \"G3\": \"Permitted Lean axioms checked; nonzero denominator precondition explicit; fixed CLI input scope.\",\n    \"G4\": \"Fresh Lake/direct Lean, normal/optimized checker, strict typing and actual wrong-coefficient challenge.\",\n    \"G5\": \"Bounded structured proof; checker CCN 5/cognitive 3; no general graph or lifecycle API claimed.\"\n  },\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_assessment\": \"Regression enumeration and exact sample identities. No L4 capability is asserted.\",\n  \"limiting_reason\": \"Fixed finite domain and numerator, no general forest-operator API.; No full campaign synchronization or default Lean build certified.; One source mutant is not comprehensive mutation coverage.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"Reviewed declared profile\",\n  \"required_for_completion\": [],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7"
+        },
+        "assessment_id": "pr227-independent-review",
+        "assessment_status": "complete_scoped_independent_review",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T08:40:09.281488+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+            "sha256": "1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md",
+            "sha256": "201e24d1498916d7f32bce1f204782fdb90b1545a6def23004984b9df7184391"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "gate_evidence": {
+          "G1": "Atomic claim map retains supplied finite model and continuum boundary.",
+          "G2": "Exact forest enumeration, coefficient and quotient controls independently replayed.",
+          "G3": "Permitted Lean axioms checked; nonzero denominator precondition explicit; fixed CLI input scope.",
+          "G4": "Fresh Lake/direct Lean, normal/optimized checker, strict typing and actual wrong-coefficient challenge.",
+          "G5": "Bounded structured proof; checker CCN 5/cognitive 3; no general graph or lifecycle API claimed."
+        },
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_assessment": "Regression enumeration and exact sample identities. No L4 capability is asserted.",
+        "limiting_reason": "Fixed finite domain and numerator, no general forest-operator API.; No full campaign synchronization or default Lean build certified.; One source mutant is not comprehensive mutation coverage.",
+        "profile": "Exact",
+        "profile_status": "Reviewed declared profile",
+        "required_for_completion": [],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D",
+        "support_exception": true
+      },
+      "sha256": "34075b76b47d049ee0da4de2d271a21c8e4eee16a1ee492add52842940eed99f"
+    },
+    {
+      "bytes": 2249,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#independent-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7\"\n  },\n  \"assessment_id\": \"pr227-independent-review\",\n  \"assessment_status\": \"complete_scoped_independent_review\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T08:43:52.653964+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json\",\n      \"sha256\": \"1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md\",\n      \"sha256\": \"c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"gate_evidence\": {\n    \"G1\": \"Atomic claim map retains supplied finite model and continuum boundary.\",\n    \"G2\": \"Exact forest enumeration, coefficient and quotient controls independently replayed.\",\n    \"G3\": \"Permitted Lean axioms checked; nonzero denominator precondition explicit; fixed CLI input scope.\",\n    \"G4\": \"Fresh Lake/direct Lean, normal/optimized checker, strict typing and actual wrong-coefficient challenge.\",\n    \"G5\": \"Bounded structured proof; checker CCN 5/cognitive 3; no general graph or lifecycle API claimed.\"\n  },\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_assessment\": \"Regression enumeration and exact sample identities. No L4 capability is asserted.\",\n  \"limiting_reason\": \"Fixed finite domain and numerator, no general forest-operator API.; No full campaign synchronization or default Lean build certified.; One source mutant is not comprehensive mutation coverage.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"Reviewed declared profile\",\n  \"required_for_completion\": [],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "d1990dd966bb65587be0b071279c77c46543dad046842844b9c4e750afdaa2b7"
+        },
+        "assessment_id": "pr227-independent-review",
+        "assessment_status": "complete_scoped_independent_review",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T08:43:52.653964+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+            "sha256": "1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md",
+            "sha256": "c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "gate_evidence": {
+          "G1": "Atomic claim map retains supplied finite model and continuum boundary.",
+          "G2": "Exact forest enumeration, coefficient and quotient controls independently replayed.",
+          "G3": "Permitted Lean axioms checked; nonzero denominator precondition explicit; fixed CLI input scope.",
+          "G4": "Fresh Lake/direct Lean, normal/optimized checker, strict typing and actual wrong-coefficient challenge.",
+          "G5": "Bounded structured proof; checker CCN 5/cognitive 3; no general graph or lifecycle API claimed."
+        },
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_assessment": "Regression enumeration and exact sample identities. No L4 capability is asserted.",
+        "limiting_reason": "Fixed finite domain and numerator, no general forest-operator API.; No full campaign synchronization or default Lean build certified.; One source mutant is not comprehensive mutation coverage.",
+        "profile": "Exact",
+        "profile_status": "Reviewed declared profile",
+        "required_for_completion": [],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D",
+        "support_exception": true
+      },
+      "sha256": "5cc67ec3458911670a27326b0a643df0d7d4512f1c77d2e46a562d4fec0f7645"
+    },
+    {
+      "bytes": 2409,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#pr227-l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"12d649fe404c8f99ad913303836c7a365a6e61fdd5fbbeb6bab1d748d91923be\"\n  },\n  \"assessment_id\": \"pr227-l4-repair\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.\",\n    \"G2\": \"Fresh scoped Lake build and 28 allowed axiom audits; independent exact formulas and projector matrices agree.\",\n    \"G3\": \"Typed algebraic hypotheses; empty and duplicate lists covered. Invalid non-idempotent/noncommuting families, inexact inputs and sector poles refused.\",\n    \"G4\": \"12 idempotents, 77 compatible lists, normal/optimized checks, strict mypy; four selected faults killed. Failed client-proof attempt retained separately.\",\n    \"G5\": \"Separated projector, reduction and client layers; independent checker CCN11/cognitive11.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T17:38:53.340097+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_replay.json\",\n      \"sha256\": \"055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706\"\n    },\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_independent.json\",\n      \"sha256\": \"d0d46ed0a88b297576d645ee4f277994c216910b176cbfb5d719e0bf01ed7f79\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json\",\n      \"sha256\": \"a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.\",\n  \"open_higher_grade_findings\": [\n    \"Projectors and pairwise commutation are supplied, not derived from Feynman data.\",\n    \"No noncommuting forest theorem, positive Taylor degree or continuum convergence.\",\n    \"Independent regression is bounded; no exhaustive mutation/performance claim.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "12d649fe404c8f99ad913303836c7a365a6e61fdd5fbbeb6bab1d748d91923be"
+        },
+        "assessment_id": "pr227-l4-repair",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.",
+          "G2": "Fresh scoped Lake build and 28 allowed axiom audits; independent exact formulas and projector matrices agree.",
+          "G3": "Typed algebraic hypotheses; empty and duplicate lists covered. Invalid non-idempotent/noncommuting families, inexact inputs and sector poles refused.",
+          "G4": "12 idempotents, 77 compatible lists, normal/optimized checks, strict mypy; four selected faults killed. Failed client-proof attempt retained separately.",
+          "G5": "Separated projector, reduction and client layers; independent checker CCN11/cognitive11."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T17:38:53.340097+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/dfm_bphz_l4_replay.json",
+            "sha256": "055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706"
+          },
+          {
+            "path": "dag/research/dfm_bphz_l4_independent.json",
+            "sha256": "d0d46ed0a88b297576d645ee4f277994c216910b176cbfb5d719e0bf01ed7f79"
+          },
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json",
+            "sha256": "a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.",
+        "open_higher_grade_findings": [
+          "Projectors and pairwise commutation are supplied, not derived from Feynman data.",
+          "No noncommuting forest theorem, positive Taylor degree or continuum convergence.",
+          "Independent regression is bounded; no exhaustive mutation/performance claim."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D",
+        "support_exception": true
+      },
+      "sha256": "4e71e65eeee682475ac7e71ebfaacce17772ff6c2739ec5f8366443ccf696956"
+    },
+    {
+      "bytes": 2249,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#rebind-merge-pr227"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"7c0c0536b49de93f95ef86ba6ce3bc5b6cb7ddf15f7146fdb2d655b00745836c\"\n  },\n  \"assessment_id\": \"pr227-independent-review\",\n  \"assessment_status\": \"complete_scoped_independent_review\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T08:43:52.653964+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json\",\n      \"sha256\": \"1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md\",\n      \"sha256\": \"c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"gate_evidence\": {\n    \"G1\": \"Atomic claim map retains supplied finite model and continuum boundary.\",\n    \"G2\": \"Exact forest enumeration, coefficient and quotient controls independently replayed.\",\n    \"G3\": \"Permitted Lean axioms checked; nonzero denominator precondition explicit; fixed CLI input scope.\",\n    \"G4\": \"Fresh Lake/direct Lean, normal/optimized checker, strict typing and actual wrong-coefficient challenge.\",\n    \"G5\": \"Bounded structured proof; checker CCN 5/cognitive 3; no general graph or lifecycle API claimed.\"\n  },\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_assessment\": \"Regression enumeration and exact sample identities. No L4 capability is asserted.\",\n  \"limiting_reason\": \"Fixed finite domain and numerator, no general forest-operator API.; No full campaign synchronization or default Lean build certified.; One source mutant is not comprehensive mutation coverage.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"Reviewed declared profile\",\n  \"required_for_completion\": [],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "7c0c0536b49de93f95ef86ba6ce3bc5b6cb7ddf15f7146fdb2d655b00745836c"
+        },
+        "assessment_id": "pr227-independent-review",
+        "assessment_status": "complete_scoped_independent_review",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T08:43:52.653964+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_review_validation.json",
+            "sha256": "1702544e86dd50bab057819ef99bc1391ab9966ffcf4d5b1d82be2bc4fe05cc0"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_pr-227-batch-review.md",
+            "sha256": "c2299be9d39a654874e019359f4df4f4962b6c22a894ecf6227251cc9c8ad891"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "gate_evidence": {
+          "G1": "Atomic claim map retains supplied finite model and continuum boundary.",
+          "G2": "Exact forest enumeration, coefficient and quotient controls independently replayed.",
+          "G3": "Permitted Lean axioms checked; nonzero denominator precondition explicit; fixed CLI input scope.",
+          "G4": "Fresh Lake/direct Lean, normal/optimized checker, strict typing and actual wrong-coefficient challenge.",
+          "G5": "Bounded structured proof; checker CCN 5/cognitive 3; no general graph or lifecycle API claimed."
+        },
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_assessment": "Regression enumeration and exact sample identities. No L4 capability is asserted.",
+        "limiting_reason": "Fixed finite domain and numerator, no general forest-operator API.; No full campaign synchronization or default Lean build certified.; One source mutant is not comprehensive mutation coverage.",
+        "profile": "Exact",
+        "profile_status": "Reviewed declared profile",
+        "required_for_completion": [],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D",
+        "support_exception": true
+      },
+      "sha256": "7876746d7d40dc89de777987143d521e8cecc21246778156802d1799427a503e"
+    },
+    {
+      "bytes": 2409,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#concurrent-checker-replay"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752\"\n  },\n  \"assessment_id\": \"pr227-l4-repair\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.\",\n    \"G2\": \"Fresh scoped Lake build and 28 allowed axiom audits; independent exact formulas and projector matrices agree.\",\n    \"G3\": \"Typed algebraic hypotheses; empty and duplicate lists covered. Invalid non-idempotent/noncommuting families, inexact inputs and sector poles refused.\",\n    \"G4\": \"12 idempotents, 77 compatible lists, normal/optimized checks, strict mypy; four selected faults killed. Failed client-proof attempt retained separately.\",\n    \"G5\": \"Separated projector, reduction and client layers; independent checker CCN11/cognitive11.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T17:38:53.340097+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_replay.json\",\n      \"sha256\": \"055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706\"\n    },\n    {\n      \"path\": \"dag/research/dfm_bphz_l4_independent.json\",\n      \"sha256\": \"3aff80c770a6287b650683f28f9a8fe7bd9811e5c51d5c671184432006fabc31\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json\",\n      \"sha256\": \"a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.\",\n  \"open_higher_grade_findings\": [\n    \"Projectors and pairwise commutation are supplied, not derived from Feynman data.\",\n    \"No noncommuting forest theorem, positive Taylor degree or continuum convergence.\",\n    \"Independent regression is bounded; no exhaustive mutation/performance claim.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\",\n  \"support_exception\": true\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752"
+        },
+        "assessment_id": "pr227-l4-repair",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.",
+          "G2": "Fresh scoped Lake build and 28 allowed axiom audits; independent exact formulas and projector matrices agree.",
+          "G3": "Typed algebraic hypotheses; empty and duplicate lists covered. Invalid non-idempotent/noncommuting families, inexact inputs and sector poles refused.",
+          "G4": "12 idempotents, 77 compatible lists, normal/optimized checks, strict mypy; four selected faults killed. Failed client-proof attempt retained separately.",
+          "G5": "Separated projector, reduction and client layers; independent checker CCN11/cognitive11."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T17:38:53.340097+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/dfm_bphz_l4_replay.json",
+            "sha256": "055015ce1c4be118766b6bee8a07bfce48133a9cbb771d30910c3dd11f1db706"
+          },
+          {
+            "path": "dag/research/dfm_bphz_l4_independent.json",
+            "sha256": "3aff80c770a6287b650683f28f9a8fe7bd9811e5c51d5c671184432006fabc31"
+          },
+          {
+            "path": "dag/research/campaign_dfm-bphz-continuum-fence_lean_replay.json",
+            "sha256": "a2d38c9beee6a4470f153b0dd9174a0a5389183b85a558371e4c39864ee1d7a3"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Independent exact regression for the finite formulas and rational-matrix projector API; authorized support exception.",
+        "open_higher_grade_findings": [
+          "Projectors and pairwise commutation are supplied, not derived from Feynman data.",
+          "No noncommuting forest theorem, positive Taylor degree or continuum convergence.",
+          "Independent regression is bounded; no exhaustive mutation/performance claim."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D",
+        "support_exception": true
+      },
+      "sha256": "1925a026985e096e6fd6923a8f34dc10a93d896bf29cccc116ebd7560db872b8"
+    },
+    {
+      "bytes": 1785,
+      "original_paths": [
+        "checks/independent/dfm-bphz-continuum-fence.contract.score.yaml#systematic-file-review-dfm-bphz-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752\"\n  },\n  \"assessment_id\": \"systematic-file-review-dfm-bphz-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Two historical replay evidence hashes no longer match their current files.\",\n    \"G2\": \"Exact fixture arithmetic and selected input refusals pass; complete semantic review remains unassessed.\",\n    \"G3\": \"Malformed matrix shape raises raw IndexError and duplicate forest labels are silently admitted.\",\n    \"G4\": \"Normal and optimized fixture runs and 1925 bounded fixed-point comparisons passed; complete verification and mutation evidence remains unassessed.\",\n    \"G5\": \"Radon maximum CCN 11 was measured; full structure and cost analysis remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T03:57:49.674826+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-dfm-bphz.md\",\n      \"sha256\": \"2de2d2458020634bf5f58dc4581ed1c7f23b53e2e66ca22950153e79facbc019\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": null,\n    \"G3\": \"D\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded exact forest and commuting-projector computations; complete production-quality validation and verification have not been established.\",\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"At least one gate is unassessed. The requested L4B floor is not established; no completed token is asserted.\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "0cad33ad25b1937de952b38c978ac1ef1058f91a938dc39efb5ad18f5be27752"
+        },
+        "assessment_id": "systematic-file-review-dfm-bphz-2026-11-02",
+        "basis": {
+          "G1": "Two historical replay evidence hashes no longer match their current files.",
+          "G2": "Exact fixture arithmetic and selected input refusals pass; complete semantic review remains unassessed.",
+          "G3": "Malformed matrix shape raises raw IndexError and duplicate forest labels are silently admitted.",
+          "G4": "Normal and optimized fixture runs and 1925 bounded fixed-point comparisons passed; complete verification and mutation evidence remains unassessed.",
+          "G5": "Radon maximum CCN 11 was measured; full structure and cost analysis remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T03:57:49.674826+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-dfm-bphz.md",
+            "sha256": "2de2d2458020634bf5f58dc4581ed1c7f23b53e2e66ca22950153e79facbc019"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": null,
+          "G3": "D",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Bounded exact forest and commuting-projector computations; complete production-quality validation and verification have not been established.",
+        "profile": "Exact",
+        "refusal_reason": "At least one gate is unassessed. The requested L4B floor is not established; no completed token is asserted.",
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7cff0fd94df4d4f7fbbb327922567b73fb6922373e5857fb366d982d9ba9ef20"
+    },
+    {
+      "bytes": 2905,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"7887229084403a602d5df16773110b1ff86f1fb1de397eac300c80a414383885\"\n  },\n  \"assessment_id\": \"review-repair-retest-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.\",\n    \"G2\": \"Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.\",\n    \"G3\": \"Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.\",\n    \"G4\": \"24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.\",\n    \"G5\": \"Maximum Radon cyclomatic complexity 14; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T04:29:31.870897+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.\",\n  \"open_findings\": [\n    \"Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted.\"\n  ],\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.\",\n  \"resolved_findings\": [\n    \"Import-safe; validates projector shape and distinct known forest names before computation. Durable regression checks the joint-kernel converse on 1,925 finite cases.\"\n  ],\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "7887229084403a602d5df16773110b1ff86f1fb1de397eac300c80a414383885"
+        },
+        "assessment_id": "review-repair-retest-2026-11-02",
+        "basis": {
+          "G1": "Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.",
+          "G2": "Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.",
+          "G3": "Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.",
+          "G4": "24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.",
+          "G5": "Maximum Radon cyclomatic complexity 14; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T04:29:31.870897+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.",
+        "open_findings": [
+          "Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted."
+        ],
+        "profile": "Exact",
+        "refusal_reason": "The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.",
+        "resolved_findings": [
+          "Import-safe; validates projector shape and distinct known forest names before computation. Durable regression checks the joint-kernel converse on 1,925 finite cases."
+        ],
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ad09f02c6ff68caabc64b85ede44d2ca2d56a1d578abd1b0cee2d23398a7d135"
+    },
+    {
+      "bytes": 3827,
+      "original_paths": [
+        "bphz-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-bphz-continuum-fence.py\",\n    \"sha256\": \"ab7cab34c584e8ed44ff97bd1de64aaa90c197bafafc93762bf39336df7865c3\"\n  },\n  \"assessment_id\": \"bphz-production-review-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Full Lean origin and current consumers audited; every declaration and nested ownership maps bidirectionally to tested requirements, with finite claim ceiling.\",\n    \"G2\": \"Exact admitted inputs and returned arithmetic, independent bitmask/polynomial/matrix/partial-fraction/diagonal oracles, empty/degenerate/repeated and noncommuting boundaries.\",\n    \"G3\": \"Detached frozen aggregate and closure/iterator snapshots, validated indexing and denominators, bounded enumeration/arithmetic, typed domain/resource/check failures and cancellation-safe test lifecycle.\",\n    \"G4\": \"Strict pinned typing;12 BPHZ and24 integration groups pass normal/optimized runs;80 deterministic examples per generated property,1925 retained kernel cases,40/40 critical faults detected with all six outcomes accounted for.\",\n    \"G5\": \"CCN 9, cognitive 7, nesting 3; at most one class. Forest labels<=12, each1..64 characters; each edge carrier<=64 exact indices0..4095. Enumeration<=4096 subsets, at most66 pair checks per subset, each set operation O(64). Projector family<=64; admission O(k^2) fixed2x2 matrix products and reduction O(k). Stored values and every matrix product/accumulator are admitted to4096 bits; conservative intermediate rejection may refuse mathematically cancellable expressions. Scalar formulas use a fixed number of bounded exact inputs and admit each returned value. Default575 executed obligations; fixed projector census12 projectors/77 compatible lists.\"\n  },\n  \"composite_grade\": \"B\",\n  \"evaluation_timestamp\": \"2026-11-03T09:01:10.706335+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-checker.md\",\n      \"sha256\": \"d44ea9b09dcdd9c88a6c1cda38fc2a577c77bc740fa086c93e71ba26d40c9c23\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-mutations.json\",\n      \"sha256\": \"8a94985a5d088b9bb8175187d5ecab0961adc04a7ae5197935567e24d58e1780\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-quality.json\",\n      \"sha256\": \"af0e775f17577696aba3879f236a7d027a1d03e3f557a5cabbc7b3bf7be84ca4\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-bphz-requirements.json\",\n      \"sha256\": \"1f3e1d2eb184d0c571e1dbdd802047dfac9b3be60c21154e76673210eb768b8d\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-quality.json\",\n      \"sha256\": \"f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json\",\n      \"sha256\": \"0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/bphz_mutations.json\",\n      \"sha256\": \"1980764dc282bf46304415d68862789fc0a4d88c8fc77f1a3072ff041bd7c1e4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"B\",\n    \"G2\": \"B\",\n    \"G3\": \"B\",\n    \"G4\": \"B\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"B\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Bounded finite-forest and supplied-projector verification application with an owned commuting-projector aggregate, exact rational algebra, typed failures and counted CLI controls. Explicit bounded API grain, invariant ownership, typed failure paths and independently tested composition supply production craft beyond fixed literal demonstrations.\",\n  \"open_findings\": [],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4B\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-bphz-continuum-fence.py",
+          "sha256": "ab7cab34c584e8ed44ff97bd1de64aaa90c197bafafc93762bf39336df7865c3"
+        },
+        "assessment_id": "bphz-production-review-2026-11-03",
+        "basis": {
+          "G1": "Full Lean origin and current consumers audited; every declaration and nested ownership maps bidirectionally to tested requirements, with finite claim ceiling.",
+          "G2": "Exact admitted inputs and returned arithmetic, independent bitmask/polynomial/matrix/partial-fraction/diagonal oracles, empty/degenerate/repeated and noncommuting boundaries.",
+          "G3": "Detached frozen aggregate and closure/iterator snapshots, validated indexing and denominators, bounded enumeration/arithmetic, typed domain/resource/check failures and cancellation-safe test lifecycle.",
+          "G4": "Strict pinned typing;12 BPHZ and24 integration groups pass normal/optimized runs;80 deterministic examples per generated property,1925 retained kernel cases,40/40 critical faults detected with all six outcomes accounted for.",
+          "G5": "CCN 9, cognitive 7, nesting 3; at most one class. Forest labels<=12, each1..64 characters; each edge carrier<=64 exact indices0..4095. Enumeration<=4096 subsets, at most66 pair checks per subset, each set operation O(64). Projector family<=64; admission O(k^2) fixed2x2 matrix products and reduction O(k). Stored values and every matrix product/accumulator are admitted to4096 bits; conservative intermediate rejection may refuse mathematically cancellable expressions. Scalar formulas use a fixed number of bounded exact inputs and admit each returned value. Default575 executed obligations; fixed projector census12 projectors/77 compatible lists."
+        },
+        "composite_grade": "B",
+        "evaluation_timestamp": "2026-11-03T09:01:10.706335+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-checker.md",
+            "sha256": "d44ea9b09dcdd9c88a6c1cda38fc2a577c77bc740fa086c93e71ba26d40c9c23"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-mutations.json",
+            "sha256": "8a94985a5d088b9bb8175187d5ecab0961adc04a7ae5197935567e24d58e1780"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-quality.json",
+            "sha256": "af0e775f17577696aba3879f236a7d027a1d03e3f557a5cabbc7b3bf7be84ca4"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-bphz-requirements.json",
+            "sha256": "1f3e1d2eb184d0c571e1dbdd802047dfac9b3be60c21154e76673210eb768b8d"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-quality.json",
+            "sha256": "f531f9e11189a053da9fa1abe238e169a50008eee8681df7bd2935b746da7a37"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-cqft-mutations-adjudicated.json",
+            "sha256": "0112582c49fb176de79174d6a19af63fea21ff5c7e0eff55d25a34b04d879d95"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/bphz_mutations.json",
+            "sha256": "1980764dc282bf46304415d68862789fc0a4d88c8fc77f1a3072ff041bd7c1e4"
+          }
+        ],
+        "gates": {
+          "G1": "B",
+          "G2": "B",
+          "G3": "B",
+          "G4": "B",
+          "G5": "B"
+        },
+        "grade_ceiling": "B",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Bounded finite-forest and supplied-projector verification application with an owned commuting-projector aggregate, exact rational algebra, typed failures and counted CLI controls. Explicit bounded API grain, invariant ownership, typed failure paths and independently tested composition supply production craft beyond fixed literal demonstrations.",
+        "open_findings": [],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L4B"
+      },
+      "sha256": "1bb53dc8f6408c0cf08fd2bbb2450ff9989dceee4733e9d3ed7b2fee38455746"
+    }
+  ]
+}

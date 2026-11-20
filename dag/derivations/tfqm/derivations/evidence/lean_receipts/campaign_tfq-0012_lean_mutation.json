@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0012",
+  "lean_file": "lean4/QuaternionQ8GaugeShadow.lean",
+  "sha256": "01d4a1c09ac17234803e9c3a1c0591e34a4fb53d2ce55f39fdfc160027577d83",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_q8_mul_qi_qj_swap_sign",
+        "description": "Mutate q8Mul (qi, qj) from qk to negQk, falsifying q8_group_associativity_unit_and_inverses and q8_nonabelian_hamilton_relations_and_class_equation.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp1pu1bcct.lean:144:53: error: Tactic `rfl` failed: The left-hand side\n  q8Mul (q8Mul negOne qi) qj\nis not definitionally equal to the right-hand side\n  q8Mul negOne (q8Mul qi qj)\n\ncase refine_1.negOne.qi.qj\n\u22a2 q8Mul (q8Mul negOne qi) qj = q8Mul negOne (q8Mul qi qj)\ntmp1pu1bcct.lean:144:53: error: Tactic `rfl` failed: The left-hand side\n  q8Mul (q8Mul negOne negQi) qj\nis not definitionally equal t"
+      },
+      {
+        "id": "M2_q8_inv_qi_self_instead_of_neg",
+        "description": "Mutate q8Inv qi from negQi to qi, falsifying q8_group_associativity_unit_and_inverses.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpzug6z34q.lean:146:25: error: Tactic `decide` proved that the proposition\n  q8Mul qi (q8Inv qi) = one \u2227 q8Mul (q8Inv qi) qi = one\nis false\ntmpzug6z34q.lean:244:26: error: Tactic `rfl` failed: The left-hand side\n  mat2GITraceRe (q8ToMat2GI (q8Conj qi one))\nis not definitionally equal to the right-hand side\n  mat2GITraceRe (q8ToMat2GI one)\n\ncase qi.one\n\u22a2 mat2GITraceRe (q8ToMat2GI (q8Conj qi one)) "
+      },
+      {
+        "id": "M3_q8_to_mat2gi_qi_drop_minus_on_bottom_right",
+        "description": "Mutate q8ToMat2GI qi from \u27e8giI, giZero, giZero, giNegI\u27e9 to \u27e8giI, giZero, giZero, giI\u27e9, falsifying q8_mat2gi_embedding_homomorphism and q8_mat2gi_embedding_injective_and_unit_det.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpgrk3s5qb.lean:225:26: error: Tactic `rfl` failed: The left-hand side\n  q8ToMat2GI (q8Mul negOne qi)\nis not definitionally equal to the right-hand side\n  mat2GIMul (q8ToMat2GI negOne) (q8ToMat2GI qi)\n\ncase negOne.qi\n\u22a2 q8ToMat2GI (q8Mul negOne qi) = mat2GIMul (q8ToMat2GI negOne) (q8ToMat2GI qi)\ntmpgrk3s5qb.lean:225:26: error: Tactic `rfl` failed: The left-hand side\n  q8ToMat2GI (q8Mul negOne negQ"
+      },
+      {
+        "id": "M4_su_lie_dim_drop_minus_one",
+        "description": "Mutate suLieDim from N ^ 2 - 1 to N ^ 2, falsifying q8_su2_vs_su3_color_dimension_and_center_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmp_9313aqg.lean:267:2: error: Tactic `decide` proved that the proposition\n  \u00ac2 = 3 \u2227 4 = 3 \u2227 9 = 8 \u2227 \u00ac4 = 9 \u2227 2 = 2 \u2227 \u00ac2 = 0\nis false\n'QuaternionQ8GaugeShadow.q8_group_associativity_unit_and_inverses' does not depend on any axioms\n'QuaternionQ8GaugeShadow.q8_nonabelian_hamilton_relations_and_class_equation' depends on axioms: [propext]\n'QuaternionQ8GaugeShadow.q8_mat2gi_embedding_homomorphism'"
+      },
+      {
+        "id": "M5_diag_square_linear_identity",
+        "description": "Mutate diagSquare from x ^ 2 to x, falsifying group_like_coproduct_vs_hopf_linearity_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpxz1j2y9q.lean:292:23: error: unsolved goals\n\u22a2 False\n'QuaternionQ8GaugeShadow.q8_group_associativity_unit_and_inverses' does not depend on any axioms\n'QuaternionQ8GaugeShadow.q8_nonabelian_hamilton_relations_and_class_equation' depends on axioms: [propext]\n'QuaternionQ8GaugeShadow.q8_mat2gi_embedding_homomorphism' does not depend on any axioms\n'QuaternionQ8GaugeShadow.q8_mat2gi_embedding_inj"
+      },
+      {
+        "id": "M6_repo_ledger_claim_hopf_module_present",
+        "description": "Mutate tfq0012RepoLedger hasHopfGaugeModule from false to true, falsifying f001_s000_carrier_coordination_not_color_connection_fence.",
+        "killed": true,
+        "exit_code": 1,
+        "error_excerpt": "tmpcgmc0ja2.lean:313:2: error: Tactic `decide` proved that the proposition\n  tfq0012RepoLedger.hasQ8MatrixShadow = true \u2227\n    tfq0012RepoLedger.hasCayleyTable = true \u2227\n      tfq0012RepoLedger.hasHopfGaugeModule = false \u2227 tfq0012RepoLedger.hasSu3ColorConnection = false\nis false\n'QuaternionQ8GaugeShadow.q8_group_associativity_unit_and_inverses' does not depend on any axioms\n'CampaignTfq0012FiniteQc"
+      }
+    ]
+  }
+}

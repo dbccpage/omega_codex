@@ -1,0 +1,101 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0090",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "CochainCurvatureReggeDeficit",
+        "dag_node": "TFQ-0090",
+        "source": "lean4/CochainCurvatureReggeDeficit.lean",
+        "sha256": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1",
+        "sha256_after_build": "4f016aa3613d63a851c91b4773ded3a9ae9296a103ccb758f2a91ce54bae24d1",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "CochainCurvatureReggeDeficit.cochain_curvature_of_coboundary_zero",
+          "CochainCurvatureReggeDeficit.cochain_curvature_gauge_invariant",
+          "CochainCurvatureReggeDeficit.cochain_curvature_linear_scaling",
+          "CochainCurvatureReggeDeficit.tetrahedral_bianchi_identity",
+          "CochainCurvatureReggeDeficit.obl_r03_scaling_dichotomy_cochain_vs_regge",
+          "CochainCurvatureReggeDeficit.obl_r03_flat_hinge_with_arbitrary_cochain_curvature",
+          "CochainCurvatureReggeDeficit.obl_r03_zero_cochain_curvature_with_positive_regge_deficit",
+          "CochainCurvatureReggeDeficit.obl_r03_gauss_bonnet_vs_bianchi_sum_contrast",
+          "CochainCurvatureReggeDeficit.obl_r01_any_light_cone_slope_by_spacing_calibration",
+          "CochainCurvatureReggeDeficit.obl_r01_spacing_calibration_injective",
+          "CochainCurvatureReggeDeficit.obl_r01_causal_character_depends_on_uncalibrated_spacing",
+          "CochainCurvatureReggeDeficit.obl_r01_manhattan_vs_euclidean_light_cone_anisotropy"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "CochainCurvatureReggeDeficit.cochain_curvature_of_coboundary_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.cochain_curvature_gauge_invariant": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.cochain_curvature_linear_scaling": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.tetrahedral_bianchi_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r03_scaling_dichotomy_cochain_vs_regge": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r03_flat_hinge_with_arbitrary_cochain_curvature": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r03_zero_cochain_curvature_with_positive_regge_deficit": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r03_gauss_bonnet_vs_bianchi_sum_contrast": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r01_any_light_cone_slope_by_spacing_calibration": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r01_spacing_calibration_injective": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r01_causal_character_depends_on_uncalibrated_spacing": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CochainCurvatureReggeDeficit.obl_r01_manhattan_vs_euclidean_light_cone_anisotropy": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,318 @@
+# hilbert_walk.yaml -- machine-readable rung records
+# run_f_hilbert_walk_20260819. AuthorityEffect: None.
+# proof_status vocabulary: proposed | defined | computed | proved |
+#   proved_conditional | refuted | quarantined
+# Every lean_theorems entry names a declaration compiled by
+#   `lake build HilbertWalk` at the revision in
+#   build_receipt.md. HWKernel is an implicit input_module of
+#   every rung (all campaign files import it); it is not repeated
+#   in each input_modules list.
+
+- id: H000
+  name: finite_presented_carrier
+  input_claims: [J011-mini-spine]
+  input_modules: [Core, ProjectionFiberPrimitiveDifference, FiberQuotientEquivalence]
+  added_structure: [presentation_map, finite_enumeration_Enum]
+  construction: "PresentedCarrier pack; same-report relation as trunk fiberPD zero-relation"
+  preserved_invariants: [report_equality]
+  new_expressive_capacity: [finite_state_dynamics_statable]
+  forgotten_information: [intra-fiber identity of carrier points]
+  proof_status: proved
+  lean_theorems: [H000.presented_carrier_replays, H000.presented_carrier_separates, H000.finite_presented_carrier]
+  finite_witnesses: [BoolxBool_fstBool_fixture]
+  separating_countermodels: [H000.no_enum_nat, H000.parity_laws_hold]
+  physical_contacts: [QM_121 finite sector set]
+  imports: [finiteness_of_window]
+  nonclaims: ["no physical carrier is claimed finite", "presentation map not canonical (E003 presentation_is_supplied)"]
+
+- id: H001
+  name: scaled_integer_simplex_shadow  # work-order rung name: probability simplex
+  input_claims: [HW-H000]
+  input_modules: []
+  added_structure: [Int_mass_carrier_at_declared_scale, nonnegativity, normalization]
+  construction: "ScaledProb: integer weights, total mass = declared positive scale"
+  preserved_invariants: [total_mass, l1_distance_defined]
+  new_expressive_capacity: [finite_weight_vectors_at_declared_scale, outcome_distribution_syntax_at_exact_scale]
+  forgotten_information: [any data internal to a report fiber]
+  proof_status: proved
+  lean_theorems: [H001.probability_simplex, H001.l1dist_self]
+  finite_witnesses: [H001.pointMass]
+  separating_countermodels: [H001.signed_not_nonneg, H001.double_not_normalized, "ratPack axiom receipts (axiom_report.txt; a receipt, not a declaration)"]
+  physical_contacts: [QM_020 L1 sector weights, QM_121 L1 rung]
+  imports: [Int_as_mass_carrier, nonnegativity, normalization, "NOTE: host Rat is Classical.choice-tainted; dense carrier itself is an import"]
+  nonclaims: ["no frequency/propensity interpretation", "L1 not claimed canonical"]
+
+- id: H002
+  name: report_dynamics
+  input_claims: [HW-H001]
+  input_modules: [Core, FiberDynamicsCongruence, UniqueDescendedDynamics, DescentFailureWithoutEscape]
+  added_structure: [report_map_tau]
+  construction: "fiberwise pushforward of weights along tau"
+  preserved_invariants: [total_mass_under_any_tau]
+  new_expressive_capacity: [time_step_evolution_on_reports]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H002.pushforward_mass, H002.report_dynamics, H002.mutation_descent_restored]
+  finite_witnesses: [any Bool fixtures via general theorem]
+  separating_countermodels: [H002.descent_failure_replay]
+  physical_contacts: [QM_121 dynamics rung]
+  imports: [tau_as_declared_data]
+  nonclaims: ["tau descends from ambient T only under the fiber law (E011/E014); E018 refutes representative checks"]
+
+- id: H003
+  name: reversibility_gate
+  input_claims: [HW-H002]
+  input_modules: []
+  added_structure: [two_sided_inverse]
+  construction: "Reversible pack; pushforward becomes precomposition with inverse"
+  preserved_invariants: [each_weight_value, counting_measure]
+  new_expressive_capacity: [reversible_finite_dynamics]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H003.pushforward_reversible, H003.reversibility_gate]
+  finite_witnesses: [H003.toggleRev]
+  separating_countermodels: [H003.collapse_not_reversible]
+  physical_contacts: [QM_121 reversibility rung]
+  imports: [inverse_map_and_its_two_laws]
+  nonclaims: ["determinism does not imply reversibility (obligation 7 discharged)"]
+
+- id: H004
+  name: free_linearization
+  input_claims: [HW-H003]
+  input_modules: []
+  added_structure: [coefficient_pack_K]
+  construction: "K^Q with delta basis; linear pushforward"
+  preserved_invariants: [basis_labels, total_pack_sum]
+  new_expressive_capacity: [formal_linear_combinations, superposition_syntax]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H004.basis_expansion, H004.linPush_total, H004.free_linearization]
+  finite_witnesses: [deltaTrueInt, deltaTrueF2]
+  separating_countermodels: [H004.f2_superposition_cancels, H004.int_superposition_persists]
+  physical_contacts: [QM_020 amplitude carrier]
+  imports: [the_coefficient_carrier_itself]
+  nonclaims: ["PD does not select the carrier; R and C unavailable in host, so both remain imports"]
+
+- id: H005
+  name: inner_product_admission
+  input_claims: [HW-H004]
+  input_modules: [H004]
+  added_structure: [sesquilinear_form, declared_orthonormal_basis]
+  construction: "sesq over any pack; conjugate-linear first slot by convention"
+  preserved_invariants: [orthonormality_of_declared_basis]
+  new_expressive_capacity: [angles, L2_geometry, orthogonality]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H005.delta_orthonormal, H005.int_pos_semidef, H005.gramStd_pos_def, H005.gramWeighted_pos_def, H005.gauss_self_real, H005.inner_product_admission]
+  finite_witnesses: [gramStd_on_deltas]
+  separating_countermodels: [H005.gram_not_unique, H005.f2_isotropic]
+  physical_contacts: [QM_200, QM_201 (as proposals)]
+  imports: [the_form, conjugation_placement, basis_orthonormality_declaration]
+  nonclaims: ["form not canonical", "positivity rides on the carrier import"]
+
+- id: H006
+  name: permutation_isometry_envelope  # work order rung name is 'permutation unitary'; the general theorem is an isometry, not a unitary
+  input_claims: [HW-H003, HW-H004, HW-H005]
+  input_modules: [H003, H004, H005]
+  added_structure: []
+  construction: "permU: precompose with supplied inverse; U delta_q = delta_(tau q)"
+  preserved_invariants: [sesq_form, norm_squared]
+  new_expressive_capacity: [finite_isometry_envelope_of_reversible_reports, positive_definite_host_automorphism_over_Int]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H006.permutation_isometry, H006.permU_left_inverse, H006.permU_right_inverse, H006.permU_isometric_automorphism_over_posdef, H006.permutation_norm, H006.permutation_on_basis, H006.permutation_isometry_envelope]
+  finite_witnesses: [toggle_on_Int_and_GaussInt]
+  separating_countermodels: [H006.swapI_isometry, H006.swapI_not_permutation]
+  physical_contacts: [QM_121 unitary rung (work order rung name); work order obligation 1]
+  imports: []
+  nonclaims: ["an ENVELOPE, not all unitary dynamics: swapI is an isometry outside it", "'unitary' is the work order rung name only: general statement is an isometry of a possibly-degenerate form; over the Int positive-definite host an isometric automorphism; NOT a Hilbert unitary (*-ring, not a field; no completeness)"]
+
+- id: H007
+  name: complexification
+  input_claims: [HW-H006]
+  input_modules: [H004, H005, H006]
+  added_structure: [GaussInt_carrier_with_i]
+  construction: "Z[i] pack; Int embeds respecting ops and conjugation"
+  preserved_invariants: [embedded_real_line, extension_of_admitted_ops]
+  new_expressive_capacity: [discrete_phase_i, complex_interference_syntax]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H007.gi_squared, H007.embed_mul, H007.gi_not_embedded, H007.real_pipeline_complete]
+  finite_witnesses: [gi, embed]
+  separating_countermodels: [H007.real_pipeline_complete]
+  physical_contacts: [QM_062, QM_207 (as proposals); obligation 6]
+  imports: [Z_i_carrier, "continuous U(1) NOT included: Z[i] has 4 units"]
+  nonclaims: ["available, not forced", "no analytic density claim"]
+
+- id: H008
+  name: phase_blind_presentation
+  input_claims: [HW-H007]
+  input_modules: [H004, H005]
+  added_structure: [quadratic_readout, declared_sector_basis]
+  construction: "phaseBlind v q = re(conj(v q) * v q); totalWeight explicit"
+  preserved_invariants: [nonnegativity, reality, explicit_total]
+  new_expressive_capacity: [compare_amplitude_presentations_with_L1_reports]
+  forgotten_information: [global_phase, relative_phase_for_diagonal_readout]
+  proof_status: proved
+  lean_theorems: [H008.weight_nonneg, H008.weight_real, H008.global_phase_blind, H008.phase_blind_presentation]
+  finite_witnesses: [psi1, psi2]
+  separating_countermodels: [H008.equal_weights + H008.distinct_vectors]
+  physical_contacts: [QM_020 C-layer, QM_060, QM_061 C1-C2, QM_208 (proposal)]
+  imports: [the_quadratic_rule_itself, declared_sector_basis]
+  nonclaims: ["NOT named Born: no probability semantics, no uniqueness (H013)"]
+
+- id: H009
+  name: phase_fiber
+  input_claims: [HW-H008]
+  input_modules: [Core, H004, H008]
+  added_structure: []
+  construction: "PrimitiveDifference with delta = weight-report pair, Zero = equality (trunk pack)"
+  preserved_invariants: [fiber_membership_under_global_units]
+  new_expressive_capacity: [phase_named_as_hidden_information_of_a_PD_presentation]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H009.phasePD_zeroRel_iff, H009.global_phase_in_fiber, H009.relative_phase_in_fiber, H009.psi2_not_scalar_multiple, H009.phase_fiber]
+  finite_witnesses: [psi1_psi2_one_fiber]
+  separating_countermodels: [H009.psi2_not_unit_multiple]
+  physical_contacts: [QM_060 quotient-fiber claim, obligation 5]
+  imports: []
+  nonclaims: ["fiber = superposition only relative to declared carrier/basis/normalization/equivalence", "fiber is NOT the unit orbit"]
+
+- id: H010
+  name: interference_non_descent
+  input_claims: [HW-H008, HW-H009]
+  input_modules: [H004, H008, H009]
+  added_structure: [mixing_presentation_unnormalized_Hadamard]
+  construction: "readout = phaseBlind o mix; integer entries; scale doubling disclosed"
+  preserved_invariants: [input_diagonal_weights_agree]
+  new_expressive_capacity: [finite_exact_witness_that_phase_becomes_observable]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H010.mix_separates, H010.no_descent_through_fiber, H010.mutation_phase_removed, H010.mutant_is_phase_stripped, H010.int_realization, H010.int_no_descent, H010.interference_non_descent]
+  finite_witnesses: ["psi1 -> (4,0), psi2 -> (0,4)"]
+  separating_countermodels: [H010.mutation_diagonal_readout, H010.diagonal_blind_on_witnesses]
+  physical_contacts: [QM_061 C3-C5 witness replayed at integer scale; obligations 2,3,4; gate G6]
+  imports: [the_mixing_map, its_normalization_convention]
+  nonclaims: ["no claim every interference experiment is represented", "complex amplitudes NOT unique or necessary: int_realization"]
+
+- id: H011
+  name: u1_selector_boundary
+  input_claims: [HW-H010]
+  input_modules: [H010]
+  added_structure: [SelectorPack_of_named_assumptions]
+  construction: "QM_062 assumption surface as bare Bool data (no propositional content); rival carrier re-exported from H010"
+  preserved_invariants: []
+  new_expressive_capacity: [distinguish_selector_theorem_from_bare_choice_of_C]
+  forgotten_information: []
+  proof_status: computed
+  lean_theorems: [H011.selector_not_free, H011.sign_carrier_suffices, H011.u1_selector_boundary]
+  finite_witnesses: [qm062Route_pack]
+  separating_countermodels: [H010.int_realization sign-group rival]
+  physical_contacts: [QM_062, QM_207 (as proposals)]
+  imports: [every_SelectorPack_field]
+  nonclaims: ["U(1)/C neither selected nor refuted: the exclusion theorem is open (O-1)"]
+
+- id: H012
+  name: operator_algebra_shadow
+  input_claims: [HW-H005]
+  input_modules: []
+  added_structure: [matrix_host, composition]
+  construction: "2x2 Int matrices; diagonal subalgebra as the report shadow"
+  preserved_invariants: [algebra_laws_actually_proved_only]
+  new_expressive_capacity: [noncommuting_contexts]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H012.noncomm_witness, H012.diagonal_commutes, H012.operator_algebra_shadow]
+  finite_witnesses: [nilpotent_pair]
+  separating_countermodels: [H012.diagonal_commutes]
+  physical_contacts: [QM_202, QM_209 (as proposals)]
+  imports: [operators, composition, observable_class]
+  nonclaims: ["no adjoint, no C*-structure, no spectral theorem, no contextuality claim at this dimension"]
+
+- id: H013
+  name: born_pairing_boundary
+  input_claims: [HW-H008]
+  input_modules: [H008]
+  added_structure: [bilinear_state_effect_pairing]
+  construction: "pair(w,e) = sum w q * e q on integer weights; bilinearity proved generally (pair_linear_*). CORRECTED review round 3: the quartic rival is positive + non-proportional but at a DIFFERENT total (17 vs 5), so NOT a shared-normalization-contract Born non-uniqueness (open O-6, born_nonuniqueness_open = false)"
+  preserved_invariants: [positivity_and_normalization_at_declared_scales]
+  new_expressive_capacity: [general_finite_measurement_statistics_syntax]
+  forgotten_information: []
+  proof_status: computed
+  lean_theorems: [H013.pairing_exists, H013.pair_linear_effect, H013.pair_linear_state, H013.quartic_nonneg, H013.quartic_rival, H013.quartic_not_proportional, H013.uniqueness_not_discharged, H013.born_nonuniqueness_open, H013.born_pairing_boundary]
+  finite_witnesses: [psi21_amplitudes_2_1]
+  separating_countermodels: [H013.quartic_rival]
+  physical_contacts: [QM_020 Theorem 4, QM_204, QM_210 (as proposals); obligation 9 (hypotheses named/imported, not a Born theorem)]
+  imports: [pairing_form, "uniqueness priced at GleasonPack: dim>=3, noncontextuality, sigma-additivity, continuity"]
+  nonclaims: ["no same-contract Born non-uniqueness is proved", "Gleason and O-6 Bool packs are hand-set status metadata, not theorem-bound gates"]
+
+- id: H014
+  name: tensor_composition_boundary
+  input_claims: [HW-H004]
+  input_modules: []
+  added_structure: [tensor_rule]
+  construction: "tensor(u,v)(p) = u p1 * v p2; direct-sum host for structural contrast (NOT a same-interface rival)"
+  preserved_invariants: [product_state_embedding]
+  new_expressive_capacity: [entanglement_witness_non_product_vector]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H014.bell_not_product, H014.sum_component_embedding_surjective, H014.tensor_not_forced_open, H014.tensor_composition_boundary]
+  finite_witnesses: [bell_vector_2x2_identity]
+  separating_countermodels: [H014.bell_not_product]
+  physical_contacts: [QM_121 composition rung, QM_211 (as proposal)]
+  imports: [the_tensor_rule]
+  nonclaims: ["CORRECTED 2026-08-19: the earlier 'different coordinate count' claim was false (Bool*Bool and Bool+Bool both have 4 elements); withdrawn with its never-implemented composite_sizes_differ", "proved: entanglement witness (tensor host has a non-product vector) + structural inequivalence with the direct sum", "NOT proved: that tensor composition is 'not forced' (needs a same-interface rival; tensor_not_forced_open = false, open O-5)", "no Bell-inequality or locality claim: the witness is algebraic"]
+
+- id: H015
+  name: irreversible_fork
+  input_claims: [HW-H003, HW-H006]
+  input_modules: [H003, H004, H005]
+  added_structure: []
+  construction: "the fork priced: refuse / dilate / import channels"
+  preserved_invariants: [reduced_report_dynamics_under_both_dilations]
+  new_expressive_capacity: [open_system_syntax_priced]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H015.collapse_no_isometry, H015.same_reduction, H015.dilations_distinct, H015.irreversible_fork]
+  finite_witnesses: [dil1, dil2]
+  separating_countermodels: [H015.collapse_no_isometry, H015.dilations_distinct]
+  physical_contacts: [QM_203, QM_205 (as proposals); obligation 8]
+  imports: ["CPTP class NOT imported; dilation choice NOT canonical"]
+  nonclaims: ["dilation not impossible, just not canonical"]
+
+- id: H016
+  name: continuous_dynamics_fork
+  input_claims: [HW-H006, HW-H007]
+  input_modules: [H003, H004]
+  added_structure: []
+  construction: "interpolation priced: report level refused, amplitude level non-unique at scale 4"
+  preserved_invariants: [scaled_swap_after_two_steps]
+  new_expressive_capacity: [names_the_exact_continuum_imports]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H016.no_report_half_step, H016.sqrtSwap_squares_to_scaled_swap, H016.sqrtSwapNeg_also_squares, H016.interpolant_not_unique, H016.continuous_dynamics_fork]
+  finite_witnesses: [sqrtSwap, sqrtSwapNeg]
+  separating_countermodels: [H016.no_report_half_step, H016.interpolant_not_unique]
+  physical_contacts: [QM_211 (as proposal), QM_121 continuum rung; obligation 10]
+  imports: ["topology, one-parameter group, Stone hypotheses: all named, none taken"]
+  nonclaims: ["no continuity claim; scale-4 convention not physical normalization"]
+
+- id: H017
+  name: finite_hilbert_boundary
+  input_claims: [HW-H003, HW-H004, HW-H005, HW-H006, HW-H008, HW-H009, HW-H010, HW-H013, HW-H014, HW-H015, HW-H016]
+  input_modules: [Core, H003, H004, H005, H006, H008, H009, H010, H013, H014, H015, H016]
+  # the boundary assembles the selected subset of the walk whose
+  # theorems appear as conjuncts; H000-H002, H007, H011, H012 feed
+  # the walk's documents but not this assembly theorem
+  added_structure: []
+  construction: "assembly conjunction + hand-set ImportLedger status metadata"
+  preserved_invariants: [every_conjunct_names_an_earlier_theorem]
+  new_expressive_capacity: [the_boundary_statement_itself]
+  forgotten_information: []
+  proof_status: proved
+  lean_theorems: [H017.finite_hilbert_boundary, H017.import_ledger_gate]
+  finite_witnesses: []
+  separating_countermodels: []
+  physical_contacts: [the work order's target sentence, explicitly not the formal theorem type]
+  imports: []
+  nonclaims: ["QM not derived, not forced, not unique, not complete; residues in frontier.md", "ImportLedger flags are hand-set metadata, not a theorem gate or countermodel", "not a connected PresentedCarrier derivation"]

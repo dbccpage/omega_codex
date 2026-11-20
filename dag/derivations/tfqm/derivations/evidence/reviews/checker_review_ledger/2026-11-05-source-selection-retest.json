@@ -1,0 +1,241 @@
+{
+  "AuthorityEffect": "None",
+  "writes": [
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.py",
+      "before_sha256": "4dcfb6f1fa67d11c33284657e4cdc333848ff80df7b557390a93f5c19099830a",
+      "after_sha256": "4887f130b326d74c00edcf81508feaab3d4c7faf92256d779ac6a60170dd5ef6"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/ds-positive-form-controls.contract.score.yaml",
+      "before_sha256": "25586732d9767048b9671edc0eedd36892b401b777781fce4880d23a445f890e",
+      "after_sha256": "4dbda97bd7caf3a988ad0a6c42f0acb67e2c4af9d6cad2b36301da9124b746fe"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_positive_form_controls.py",
+      "before_sha256": "e953590dcfabaa561bddd6caa3294afe70198765f4609da74fd544d3e37692cd",
+      "after_sha256": "57f42e2e0f226319c34828b16b84eebeee3842190a3ee4c5e3e4606e02eba73b"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_positive_form_controls.contract.score.yaml",
+      "before_sha256": "4fcf3c824c1dc3b87d2731fce2d66892fd977eec9defc8aa68b575af7af218ec",
+      "after_sha256": "4c89e3dee3b5b005b6e6af7dcfd3ec56bb043feb7702c58783c9486a18774147"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/selection_controls_mutations.json",
+      "before_sha256": null,
+      "after_sha256": "8a0686a30a6159cd99613213fd2e18e9e69146e4c9907d5a7c2090e4fffeb157"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-initial-review.json",
+      "before_sha256": null,
+      "after_sha256": "359de97c45371463ebf681137ba116d2bf90fe25c33299bad8944dbc7635238b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-mutations-adjudicated.json",
+      "before_sha256": null,
+      "after_sha256": "638e57cb40a08c568dc43cdca74a8e01bcb933e8a3fbf77033c2dfc2e852184b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "20382f0cfcfce595e00a6ec18ee994e61d471beb99fb3f25f8d19da03e842e5e"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-ds-positive-form-controls.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "25586732d9767048b9671edc0eedd36892b401b777781fce4880d23a445f890e"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-ds-positive-form-controls.py.txt",
+      "before_sha256": null,
+      "after_sha256": "4dcfb6f1fa67d11c33284657e4cdc333848ff80df7b557390a93f5c19099830a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "ad914f183f6a3249ff07ff8494606527d211b73508424088936811bebe7b17a1"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.py.txt",
+      "before_sha256": null,
+      "after_sha256": "c34d80dd31d3b6b62f4773165707bfd5c67a3de6834a1941bfc5e7dadbf45760"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-obligations.json",
+      "before_sha256": null,
+      "after_sha256": "249a23a9fd2b3bcb12e95e431035ece145052d40e7fb74baf21acfd0144a6cb9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-test_positive_form_controls.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "4fcf3c824c1dc3b87d2731fce2d66892fd977eec9defc8aa68b575af7af218ec"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-original-test_positive_form_controls.py.txt",
+      "before_sha256": null,
+      "after_sha256": "e953590dcfabaa561bddd6caa3294afe70198765f4609da74fd544d3e37692cd"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-preservation.json",
+      "before_sha256": null,
+      "after_sha256": "60c2887ff73fceb629dde25c6f03c34ca10358860e57f4e8e636d793f73876f0"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-selection-quality.json",
+      "before_sha256": null,
+      "after_sha256": "fdcc55db58619d1a8a513078aa4603f4948fd3a3918d0c4d8a975010f9cad716"
+    }
+  ],
+  "removed": [
+    {
+      "path": "checks/independent/fq-prim-to-qm-selection-open.py",
+      "sha256": "c34d80dd31d3b6b62f4773165707bfd5c67a3de6834a1941bfc5e7dadbf45760",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.py.txt"
+    },
+    {
+      "path": "checks/independent/fq-prim-to-qm-selection-open.contract.score.yaml",
+      "sha256": "ad914f183f6a3249ff07ff8494606527d211b73508424088936811bebe7b17a1",
+      "archive": "reviews/repository_file_review/2026-11-05-selection-original-fq-prim-to-qm-selection-open.contract.score.yaml.txt"
+    }
+  ],
+  "commands": [
+    {
+      "root": "C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/tools/render_dag_views.py",
+        "--write"
+      ],
+      "returncode": 0,
+      "stdout": "stale=dag/derivations/implementation/theory_of_finite_qm.jsonl\n",
+      "stderr": ""
+    },
+    {
+      "root": "C:\\Users\\a343o\\.codex\\worktrees\\pr497-everett-fixes\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/evidence/build_evidence.py",
+        "--write"
+      ],
+      "returncode": 0,
+      "stdout": "evidence map written: 938 nodes, grades {'E0': 70, 'E1': 267, 'E2': 51, 'E3': 549, 'E4': 1}, 257 flags\n",
+      "stderr": ""
+    },
+    {
+      "root": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/tools/render_dag_views.py",
+        "--write"
+      ],
+      "returncode": 0,
+      "stdout": "stale=dag/derivations/implementation/theory_of_finite_qm.jsonl\n",
+      "stderr": ""
+    },
+    {
+      "root": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/evidence/build_evidence.py",
+        "--write"
+      ],
+      "returncode": 0,
+      "stdout": "evidence map written: 933 nodes, grades {'E0': 70, 'E1': 267, 'E2': 84, 'E3': 510, 'E4': 2}, 266 flags\n",
+      "stderr": ""
+    },
+    {
+      "root": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "checks\\independent\\ds-positive-form-controls.py",
+        "checks\\tests\\test_positive_form_controls.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 2 source files\n",
+      "stderr": ""
+    },
+    {
+      "root": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "checks\\tests\\test_positive_form_controls.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_admission_precedes_dependent_arithmetic (__main__.PositiveFormTests.test_admission_precedes_dependent_arithmetic) ... ok\ntest_born_exact_domains_and_zero_totals (__main__.PositiveFormTests.test_born_exact_domains_and_zero_totals) ... ok\ntest_born_full_arithmetic_budgets (__main__.PositiveFormTests.test_born_full_arithmetic_budgets) ... ok\ntest_born_preflight_lifecycle_and_section_counts (__main__.PositiveFormTests.test_born_preflight_lifecycle_and_section_counts) ... ok\ntest_coarse_graining_against_incidence_matrix (__main__.PositiveFormTests.test_coarse_graining_against_incidence_matrix) ... ok\ntest_counts_faults_and_programming_error_lifecycle (__main__.PositiveFormTests.test_counts_faults_and_programming_error_lifecycle) ... ok\ntest_distinct_normalization_witnesses (__main__.PositiveFormTests.test_distinct_normalization_witnesses) ... ok\ntest_executable_receipt_and_failure_exit (__main__.PositiveFormTests.test_executable_receipt_and_failure_exit) ... ok\ntest_fixed_nondiagonal_and_multifeature_examples (__main__.PositiveFormTests.test_fixed_nondiagonal_and_multifeature_examples) ... ok\ntest_fixed_shares_and_rotation_orientation (__main__.PositiveFormTests.test_fixed_shares_and_rotation_orientation) ... ok\ntest_gram_bilinear_quadratic_and_normalized_weights (__main__.PositiveFormTests.test_gram_bilinear_quadratic_and_normalized_weights) ... ok\ntest_input_shapes_scalars_and_full_budgets (__main__.PositiveFormTests.test_input_shapes_scalars_and_full_budgets) ... ok\ntest_negative_pairing_and_nonnegative_products (__main__.PositiveFormTests.test_negative_pairing_and_nonnegative_products) ... ok\ntest_oracles_and_import_lifecycle (__main__.PositiveFormTests.test_oracles_and_import_lifecycle) ... ok\ntest_original_selection_witness_and_actual_guard_correspondence (__main__.PositiveFormTests.test_original_selection_witness_and_actual_guard_correspondence) ... ok\ntest_partition_refusals_and_canonical_group_order (__main__.PositiveFormTests.test_partition_refusals_and_canonical_group_order) ... ok\ntest_power_shares_against_symbolic_normalization (__main__.PositiveFormTests.test_power_shares_against_symbolic_normalization) ... ok\ntest_resource_boundaries_and_later_cancellation (__main__.PositiveFormTests.test_resource_boundaries_and_later_cancellation) ... ok\ntest_rotations_against_symbolic_matrix_and_complex_product (__main__.PositiveFormTests.test_rotations_against_symbolic_matrix_and_complex_product) ... ok\ntest_snapshot_ownership (__main__.PositiveFormTests.test_snapshot_ownership) ... ok\ntest_vectors_events_and_denominator_refusals (__main__.PositiveFormTests.test_vectors_events_and_denominator_refusals) ... ok\n\n----------------------------------------------------------------------\nRan 21 tests in 3.763s\n\nOK\n"
+    },
+    {
+      "root": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "checks\\tests\\test_positive_form_controls.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_admission_precedes_dependent_arithmetic (__main__.PositiveFormTests.test_admission_precedes_dependent_arithmetic) ... ok\ntest_born_exact_domains_and_zero_totals (__main__.PositiveFormTests.test_born_exact_domains_and_zero_totals) ... ok\ntest_born_full_arithmetic_budgets (__main__.PositiveFormTests.test_born_full_arithmetic_budgets) ... ok\ntest_born_preflight_lifecycle_and_section_counts (__main__.PositiveFormTests.test_born_preflight_lifecycle_and_section_counts) ... ok\ntest_coarse_graining_against_incidence_matrix (__main__.PositiveFormTests.test_coarse_graining_against_incidence_matrix) ... ok\ntest_counts_faults_and_programming_error_lifecycle (__main__.PositiveFormTests.test_counts_faults_and_programming_error_lifecycle) ... ok\ntest_distinct_normalization_witnesses (__main__.PositiveFormTests.test_distinct_normalization_witnesses) ... ok\ntest_executable_receipt_and_failure_exit (__main__.PositiveFormTests.test_executable_receipt_and_failure_exit) ... ok\ntest_fixed_nondiagonal_and_multifeature_examples (__main__.PositiveFormTests.test_fixed_nondiagonal_and_multifeature_examples) ... ok\ntest_fixed_shares_and_rotation_orientation (__main__.PositiveFormTests.test_fixed_shares_and_rotation_orientation) ... ok\ntest_gram_bilinear_quadratic_and_normalized_weights (__main__.PositiveFormTests.test_gram_bilinear_quadratic_and_normalized_weights) ... ok\ntest_input_shapes_scalars_and_full_budgets (__main__.PositiveFormTests.test_input_shapes_scalars_and_full_budgets) ... ok\ntest_negative_pairing_and_nonnegative_products (__main__.PositiveFormTests.test_negative_pairing_and_nonnegative_products) ... ok\ntest_oracles_and_import_lifecycle (__main__.PositiveFormTests.test_oracles_and_import_lifecycle) ... ok\ntest_original_selection_witness_and_actual_guard_correspondence (__main__.PositiveFormTests.test_original_selection_witness_and_actual_guard_correspondence) ... ok\ntest_partition_refusals_and_canonical_group_order (__main__.PositiveFormTests.test_partition_refusals_and_canonical_group_order) ... ok\ntest_power_shares_against_symbolic_normalization (__main__.PositiveFormTests.test_power_shares_against_symbolic_normalization) ... ok\ntest_resource_boundaries_and_later_cancellation (__main__.PositiveFormTests.test_resource_boundaries_and_later_cancellation) ... ok\ntest_rotations_against_symbolic_matrix_and_complex_product (__main__.PositiveFormTests.test_rotations_against_symbolic_matrix_and_complex_product) ... ok\ntest_snapshot_ownership (__main__.PositiveFormTests.test_snapshot_ownership) ... ok\ntest_vectors_events_and_denominator_refusals (__main__.PositiveFormTests.test_vectors_events_and_denominator_refusals) ... ok\n\n----------------------------------------------------------------------\nRan 21 tests in 4.815s\n\nOK\n"
+    },
+    {
+      "root": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/validate_derivation_dag.py",
+        "--no-files"
+      ],
+      "returncode": 0,
+      "stdout": "nodes=933 routes=942 records=985 failures=0\n",
+      "stderr": ""
+    },
+    {
+      "root": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics",
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/evidence/build_evidence.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "evidence map current\n",
+      "stderr": ""
+    }
+  ]
+}

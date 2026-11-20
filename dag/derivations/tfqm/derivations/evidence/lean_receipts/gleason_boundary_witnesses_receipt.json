@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "authority_effect": "None",
+  "phase": "Boundary witnesses for the Gleason continuum modules (follow-up to the PR 678 review)",
+  "lean_module": {
+    "path": "lean4/GleasonBoundaryWitnesses.lean",
+    "sha256": "d9905da4985e1262cc7e0d9ef2f01e56c3e6f19ae7effd92ae392921a4caffb9"
+  },
+  "build": {
+    "command": "lake build GleasonBoundaryWitnesses (run in lean4/)",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "lakefile_sha256": "420b15b544e1c2ecd520ff70758ca790db4660275bb2408520ae9b4f14039f77",
+    "lake_manifest_sha256": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+    "result": "Build completed successfully (2564 jobs).",
+    "warnings_or_errors_in_this_module": [],
+    "print_axioms_output": [
+      "info: GleasonBoundaryWitnesses.lean:244:0: 'BornFinite.BoundaryWitnesses.bounded_readings_do_not_certify_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "info: GleasonBoundaryWitnesses.lean:245:0: 'BornFinite.BoundaryWitnesses.tightness_separation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "run_date": "2026-11-18",
+    "host": "cloud container, Linux"
+  },
+  "parts": {
+    "part_a_bounded_readings_do_not_certify_positivity": {
+      "verified": true,
+      "base_state": "diag(1, 0, 0)",
+      "changed_reading": "ninth anchor reading, 0 -> 1/100",
+      "readings_in_unit_interval": true,
+      "decoded_trace": "1",
+      "readings_reproduced_exactly": true,
+      "negative_ray": "(0, 1, -i)",
+      "rayleigh_on_negative_ray": "-1/100",
+      "consistent_with_proved_lower_bound": "-27 * (1/100)",
+      "summary_theorem": "BornFinite.BoundaryWitnesses.bounded_readings_do_not_certify_positivity"
+    },
+    "part_b_uniform_family_tightness": {
+      "verified": true,
+      "definition": "IsUniformlyTightFamily w: nonneg, every compression trace <= 1, and for every eps > 0 one N with 1 - eps <= compressionTrace (w k) N for all k",
+      "fixed_escape_family": "3/4 * geomWeight + 1/4 * delta_k: each member tight, family not uniformly tight (eps = 1/8, witness k = N)",
+      "shrinking_escape_family": "(1 - 2^-k) * geomWeight + 2^-k * delta_k: uniformly tight",
+      "shrinking_uniform_bound": "1 - 2 * (1/2)^N <= compressionTrace (shrinkingEscapeFamily k) N for all k",
+      "summary_theorem": "BornFinite.BoundaryWitnesses.tightness_separation"
+    }
+  },
+  "not_covered": [
+    "Trace preservation in a limit under coordinatewise convergence plus uniform tightness is not proved.",
+    "This module is not in the nine-module per-declaration audit (gleason_lean_audit.json); its axiom record is the #print axioms output above, for the two summary theorems only."
+  ]
+}

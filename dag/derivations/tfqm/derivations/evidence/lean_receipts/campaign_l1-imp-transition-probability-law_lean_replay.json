@@ -1,0 +1,771 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23T02:39:04.818590+00:00",
+  "source_base": "3924d378ff1de685948bf2b419dc63a5a9560881",
+  "outcome": "Narrowed",
+  "result": "The explicit hypothesis map compiles; the physical law remains IMPORTED_ASSUMPTION.",
+  "proof_boundary": "No TpPreserving premise in a sufficient theorem. Fixed-frame tomography fixes all rays; the linear route supplies linear structure. Countermodels refute specified packages, not all repository primitives.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "03869b7cf5406aad29832d2c83cdd14ca0c01990d13be6607be060999cc08b85",
+    "library": "TransitionProbability (non-default lean_lib)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "Read-only use through lean4/.lake/packages junction to C:/lq/l4/.lake/packages; removed after publication.",
+    "build_command": "lake build TransitionProbability",
+    "build_exit_code": 0,
+    "build_output": "⚠ [1014/1060] Replayed BornEffectValuation\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Algebra.Order.Ring.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Data.Rat.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornEffectValuation.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: BornEffectValuation.lean:277:0: 'BornFinite.OrderedQUnit.le_iff_sub_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:278:0: 'BornFinite.OrderedQUnit.add_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:279:0: 'BornFinite.OrderedQUnit.smul_le_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:280:0: 'BornFinite.OrderedQUnit.neg_le_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:281:0: 'BornFinite.val_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:282:0: 'BornFinite.effect_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:283:0: 'BornFinite.val_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:284:0: 'BornFinite.val_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:285:0: 'BornFinite.effect_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:286:0: 'BornFinite.val_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:287:0: 'BornFinite.val_rat_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:288:0: 'BornFinite.val_sub_le_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornEffectValuation.lean:289:0: 'BornFinite.val_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [1031/1060] Replayed BornGaussRat\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Algebra.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.CharZero.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Order.Ring.Unbundled.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Algebra.Star.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornGaussRat.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: BornGaussRat.lean:313:0: 'BornFinite.GaussRat.instCommRing' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:314:0: 'BornFinite.GaussRat.instStarRing' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:315:0: 'BornFinite.GaussRat.instAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:316:0: 'BornFinite.GaussRat.instField' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:317:0: 'BornFinite.GaussRat.instNontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:318:0: 'BornFinite.GaussRat.instCharZero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:319:0: 'BornFinite.GaussRat.re_zero' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:320:0: 'BornFinite.GaussRat.im_zero' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:321:0: 'BornFinite.GaussRat.re_one' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:322:0: 'BornFinite.GaussRat.im_one' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:323:0: 'BornFinite.GaussRat.re_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:324:0: 'BornFinite.GaussRat.im_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:325:0: 'BornFinite.GaussRat.re_neg' does not depend on any axioms\ninfo: BornGaussRat.lean:326:0: 'BornFinite.GaussRat.im_neg' does not depend on any axioms\ninfo: BornGaussRat.lean:327:0: 'BornFinite.GaussRat.re_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:328:0: 'BornFinite.GaussRat.im_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:329:0: 'BornFinite.GaussRat.re_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:330:0: 'BornFinite.GaussRat.im_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:331:0: 'BornFinite.GaussRat.re_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:332:0: 'BornFinite.GaussRat.im_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:333:0: 'BornFinite.GaussRat.re_star' does not depend on any axioms\ninfo: BornGaussRat.lean:334:0: 'BornFinite.GaussRat.im_star' does not depend on any axioms\ninfo: BornGaussRat.lean:335:0: 'BornFinite.GaussRat.re_I' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:336:0: 'BornFinite.GaussRat.im_I' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:337:0: 'BornFinite.GaussRat.re_natCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:338:0: 'BornFinite.GaussRat.im_natCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:339:0: 'BornFinite.GaussRat.re_intCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:340:0: 'BornFinite.GaussRat.im_intCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:341:0: 'BornFinite.GaussRat.re_ratCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:342:0: 'BornFinite.GaussRat.im_ratCast' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:343:0: 'BornFinite.GaussRat.smul_mk' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:344:0: 'BornFinite.GaussRat.re_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:345:0: 'BornFinite.GaussRat.im_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:346:0: 'BornFinite.GaussRat.re_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:347:0: 'BornFinite.GaussRat.im_zsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:348:0: 'BornFinite.GaussRat.re_ofNat' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:349:0: 'BornFinite.GaussRat.im_ofNat' depends on axioms: [propext, Quot.sound]\ninfo: BornGaussRat.lean:350:0: 'BornFinite.GaussRat.star_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:351:0: 'BornFinite.GaussRat.re_ofRat' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:352:0: 'BornFinite.GaussRat.im_ofRat' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:353:0: 'BornFinite.GaussRat.re_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:354:0: 'BornFinite.GaussRat.im_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:355:0: 'BornFinite.GaussRat.algebraMap_eq_ratCast' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:356:0: 'BornFinite.GaussRat.I_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:357:0: 'BornFinite.GaussRat.mk_eq_add_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:358:0: 'BornFinite.GaussRat.normSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:359:0: 'BornFinite.GaussRat.normSq_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:360:0: 'BornFinite.GaussRat.normSq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:361:0: 'BornFinite.GaussRat.normSq_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:362:0: 'BornFinite.GaussRat.star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:363:0: 'BornFinite.GaussRat.re_star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:364:0: 'BornFinite.GaussRat.im_star_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:365:0: 'BornFinite.GaussRat.re_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:366:0: 'BornFinite.GaussRat.im_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:367:0: 'BornFinite.GaussRat.re_star_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:368:0: 'BornFinite.GaussRat.im_star_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:369:0: 'BornFinite.GaussRat.re_smul_rat' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:370:0: 'BornFinite.GaussRat.re_algebraMap_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:371:0: 'BornFinite.GaussRat.reAddMonoidHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:372:0: 'BornFinite.GaussRat.imAddMonoidHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:373:0: 'BornFinite.GaussRat.re_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:374:0: 'BornFinite.GaussRat.im_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:375:0: 'BornFinite.GaussRat.re_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:376:0: 'BornFinite.GaussRat.im_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:377:0: 'BornFinite.GaussRat.inv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornGaussRat.lean:378:0: 'BornFinite.GaussRat.mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [1328/1355] Replayed BornHermitianCarrier\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Data.Matrix.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Data.Matrix.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.LinearAlgebra.Matrix.ConjTranspose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Star.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Order.Ring.Unbundled.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Data.Rat.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianCarrier.lean: imports `Mathlib.Tactic.Abel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: BornHermitianCarrier.lean:461:0: 'BornFinite.HermitianCarrier.vnorm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:462:0: 'BornFinite.HermitianCarrier.vnorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:463:0: 'BornFinite.HermitianCarrier.vnorm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:464:0: 'BornFinite.HermitianCarrier.vnorm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:465:0: 'BornFinite.HermitianCarrier.vnorm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:466:0: 'BornFinite.HermitianCarrier.normSq_le_vnorm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:467:0: 'BornFinite.HermitianCarrier.hf' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:468:0: 'BornFinite.HermitianCarrier.hf_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:469:0: 'BornFinite.HermitianCarrier.hf_sub' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:470:0: 'BornFinite.HermitianCarrier.hf_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:471:0: 'BornFinite.HermitianCarrier.hf_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:472:0: 'BornFinite.HermitianCarrier.hf_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:473:0: 'BornFinite.HermitianCarrier.hf_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:474:0: 'BornFinite.HermitianCarrier.hf_eq_sum_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:475:0: 'BornFinite.HermitianCarrier.PsdH' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:476:0: 'BornFinite.HermitianCarrier.space' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:477:0: 'BornFinite.HermitianCarrier.space_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:478:0: 'BornFinite.HermitianCarrier.space_u' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:479:0: 'BornFinite.HermitianCarrier.effect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:480:0: 'BornFinite.HermitianCarrier.effect_iff'' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:481:0: 'BornFinite.HermitianCarrier.re_star_mul_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:482:0: 'BornFinite.HermitianCarrier.abs_hf_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:483:0: 'BornFinite.HermitianCarrier.order_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:484:0: 'BornFinite.HermitianCarrier.star_dot_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:485:0: 'BornFinite.HermitianCarrier.dot_vecMulVec_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:486:0: 'BornFinite.HermitianCarrier.hf_vecMulVec_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:487:0: 'BornFinite.HermitianCarrier.normSq_dot_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:488:0: 'BornFinite.HermitianCarrier.P' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:489:0: 'BornFinite.HermitianCarrier.hf_rankOne' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:490:0: 'BornFinite.HermitianCarrier.rankOne_effect' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:491:0: 'BornFinite.HermitianCarrier.repMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:492:0: 'BornFinite.HermitianCarrier.repMatrix_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:493:0: 'BornFinite.HermitianCarrier.repMatrix_re' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:494:0: 'BornFinite.HermitianCarrier.repMatrix_im' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:495:0: 'BornFinite.HermitianCarrier.trace_mul_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:496:0: 'BornFinite.HermitianCarrier.re_trace_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:497:0: 'BornFinite.HermitianCarrier.single_eq_smul_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:498:0: 'BornFinite.HermitianCarrier.trace_rep' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:499:0: 'BornFinite.HermitianCarrier.re_trace_mul_single_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:500:0: 'BornFinite.HermitianCarrier.re_trace_mul_single_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:501:0: 'BornFinite.HermitianCarrier.rep_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:502:0: 'BornFinite.HermitianCarrier.dot_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:503:0: 'BornFinite.HermitianCarrier.hf_eq_re_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:504:0: 'BornFinite.HermitianCarrier.star_dot_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:505:0: 'BornFinite.HermitianCarrier.hf_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:506:0: 'BornFinite.HermitianCarrier.re_trace_mul_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:507:0: 'BornFinite.HermitianCarrier.hf_eq_zero_of_skew' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianCarrier.lean:508:0: 'BornFinite.HermitianCarrier.skew_le_zero_and_ge' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [1329/1355] Replayed BornHermitianPsdDecomposition\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Algebra.Star.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.LinearAlgebra.Matrix.ConjTranspose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.LinearAlgebra.Matrix.Trace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: BornHermitianPsdDecomposition.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: BornHermitianPsdDecomposition.lean:280:0: 'BornFinite.HermitianPsd.HasGramH' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:281:0: 'BornFinite.HermitianPsd.normSq_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:282:0: 'BornFinite.HermitianPsd.re_mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:283:0: 'BornFinite.HermitianPsd.mulVec_apply_dot' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:284:0: 'BornFinite.HermitianPsd.mulVec_single'' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:285:0: 'BornFinite.HermitianPsd.hf_add_vec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:286:0: 'BornFinite.HermitianPsd.hf_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:287:0: 'BornFinite.HermitianPsd.hf_add_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:288:0: 'BornFinite.HermitianPsd.hermitian_apply' depends on axioms: [Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:289:0: 'BornFinite.HermitianPsd.transpose_row_of_hermitian' depends on axioms: [Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:290:0: 'BornFinite.HermitianPsd.star_transpose_row_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:291:0: 'BornFinite.HermitianPsd.diag_real_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:292:0: 'BornFinite.HermitianPsd.hf_add_single_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:293:0: 'BornFinite.HermitianPsd.psd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:294:0: 'BornFinite.HermitianPsd.psd_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:295:0: 'BornFinite.HermitianPsd.psd_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:296:0: 'BornFinite.HermitianPsd.psd_vecMulVec_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:297:0: 'BornFinite.HermitianPsd.psd_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:298:0: 'BornFinite.HermitianPsd.diag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:299:0: 'BornFinite.HermitianPsd.trace_mul_nonneg_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:300:0: 'BornFinite.HermitianPsd.hasGram_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:301:0: 'BornFinite.HermitianPsd.hasGram_add_smul_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:302:0: 'BornFinite.HermitianPsd.row_eq_zero_of_diag_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:303:0: 'BornFinite.HermitianPsd.hasGram_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:304:0: 'BornFinite.HermitianPsd.gram_of_psd' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:305:0: 'BornFinite.HermitianPsd.psd_iff_hasGram' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: BornHermitianPsdDecomposition.lean:306:0: 'BornFinite.HermitianPsd.trace_mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [1810/1819] Replayed SectorFormHermitian\nwarning: SectorFormHermitian.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: SectorFormHermitian.lean: imports `Mathlib.Logic.Equiv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: SectorFormHermitian.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: SectorFormHermitian.lean:318:0: 'InnerProductFinite.HermitianSectorForm.DisjointSupport' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:319:0: 'InnerProductFinite.HermitianSectorForm.SectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:320:0: 'InnerProductFinite.HermitianSectorForm.disjoint_single_single' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:321:0: 'InnerProductFinite.HermitianSectorForm.cross_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:322:0: 'InnerProductFinite.HermitianSectorForm.hf_single_add_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:323:0: 'InnerProductFinite.HermitianSectorForm.offdiag_re_add_re' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:324:0: 'InnerProductFinite.HermitianSectorForm.offdiag_im_sub_im' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:325:0: 'InnerProductFinite.HermitianSectorForm.offdiag_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:326:0: 'InnerProductFinite.HermitianSectorForm.permute' depends on axioms: [Quot.sound]\ninfo: SectorFormHermitian.lean:327:0: 'InnerProductFinite.HermitianSectorForm.permute_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:328:0: 'InnerProductFinite.HermitianSectorForm.Invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:329:0: 'InnerProductFinite.HermitianSectorForm.TransitiveOn' depends on axioms: [Quot.sound]\ninfo: SectorFormHermitian.lean:330:0: 'InnerProductFinite.HermitianSectorForm.hf_single_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:331:0: 'InnerProductFinite.HermitianSectorForm.diag_re_eq_of_invariant' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:332:0: 'InnerProductFinite.HermitianSectorForm.diag_re_const_of_transitive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:333:0: 'InnerProductFinite.HermitianSectorForm.Generated' depends on axioms: [Quot.sound]\ninfo: SectorFormHermitian.lean:334:0: 'InnerProductFinite.HermitianSectorForm.permute_one' depends on axioms: [Quot.sound]\ninfo: SectorFormHermitian.lean:335:0: 'InnerProductFinite.HermitianSectorForm.permute_mul' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:336:0: 'InnerProductFinite.HermitianSectorForm.permute_inv_left' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:337:0: 'InnerProductFinite.HermitianSectorForm.permute_inv_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:338:0: 'InnerProductFinite.HermitianSectorForm.invariant_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:339:0: 'InnerProductFinite.HermitianSectorForm.invariant_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:340:0: 'InnerProductFinite.HermitianSectorForm.invariant_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:341:0: 'InnerProductFinite.HermitianSectorForm.invariant_of_generated' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:342:0: 'InnerProductFinite.HermitianSectorForm.diag_eq_of_hermitian_transitive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:343:0: 'InnerProductFinite.HermitianSectorForm.eq_smul_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:344:0: 'InnerProductFinite.HermitianSectorForm.eq_smul_one_generated' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:345:0: 'InnerProductFinite.HermitianSectorForm.hf_eq_scale_vnorm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:346:0: 'InnerProductFinite.HermitianSectorForm.single_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:347:0: 'InnerProductFinite.HermitianSectorForm.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:348:0: 'InnerProductFinite.HermitianSectorForm.unique_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:349:0: 'InnerProductFinite.HermitianSectorForm.eq_one_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:350:0: 'InnerProductFinite.HermitianSectorForm.normSq_add_of_disjoint' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:351:0: 'InnerProductFinite.HermitianSectorForm.vnorm_add_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:352:0: 'InnerProductFinite.HermitianSectorForm.one_sectorAdditive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:353:0: 'InnerProductFinite.HermitianSectorForm.vnorm_permute' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:354:0: 'InnerProductFinite.HermitianSectorForm.one_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:355:0: 'InnerProductFinite.HermitianSectorForm.one_posdef' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:356:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:357:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_00' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:358:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_01' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:359:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_10' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:360:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_apply_11' depends on axioms: [propext, Quot.sound]\ninfo: SectorFormHermitian.lean:361:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SectorFormHermitian.lean:362:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_real_direction_additive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:363:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_imag_direction_not_additive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: SectorFormHermitian.lean:364:0: 'InnerProductFinite.HermitianSectorForm.imagLeak12_not_sectorAdditive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n⚠ [1815/1819] Replayed FiniteWignerKernel\nwarning: FiniteWignerKernel.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteWignerKernel.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteWignerKernel.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: FiniteWignerKernel.lean:647:0: 'WignerFinite.Kernel.normSq_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:648:0: 'WignerFinite.Kernel.normSq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:649:0: 'WignerFinite.Kernel.normSq_ratCast' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:650:0: 'WignerFinite.Kernel.normSq_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:651:0: 'WignerFinite.Kernel.normSq_one_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:652:0: 'WignerFinite.Kernel.ratCast_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:653:0: 'WignerFinite.Kernel.ratCast_ne_zero' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerKernel.lean:654:0: 'WignerFinite.Kernel.re_mul_star_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:655:0: 'WignerFinite.Kernel.mul_self_eq_one_iff'' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:656:0: 'WignerFinite.Kernel.ip' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:657:0: 'WignerFinite.Kernel.ip_def' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:658:0: 'WignerFinite.Kernel.ip_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:659:0: 'WignerFinite.Kernel.star_ip' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:660:0: 'WignerFinite.Kernel.ip_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:661:0: 'WignerFinite.Kernel.ip_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:662:0: 'WignerFinite.Kernel.ip_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:663:0: 'WignerFinite.Kernel.ip_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:664:0: 'WignerFinite.Kernel.ip_star_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:665:0: 'WignerFinite.Kernel.ip_self_re' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:666:0: 'WignerFinite.Kernel.ip_self_im' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:667:0: 'WignerFinite.Kernel.ip_self_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:668:0: 'WignerFinite.Kernel.normSq_ip_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:669:0: 'WignerFinite.Kernel.vnorm_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:670:0: 'WignerFinite.Kernel.vnorm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:671:0: 'WignerFinite.Kernel.vnorm_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:672:0: 'WignerFinite.Kernel.vnorm_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:673:0: 'WignerFinite.Kernel.ne_zero_of_vnorm_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:674:0: 'WignerFinite.Kernel.ip_ne_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:675:0: 'WignerFinite.Kernel.ip_ne_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:676:0: 'WignerFinite.Kernel.e' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerKernel.lean:677:0: 'WignerFinite.Kernel.e_apply' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerKernel.lean:678:0: 'WignerFinite.Kernel.e_apply_self' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerKernel.lean:679:0: 'WignerFinite.Kernel.e_apply_ne' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerKernel.lean:680:0: 'WignerFinite.Kernel.ip_e_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:681:0: 'WignerFinite.Kernel.ip_e_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:682:0: 'WignerFinite.Kernel.vnorm_e' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:683:0: 'WignerFinite.Kernel.e_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:684:0: 'WignerFinite.Kernel.ip_e_e' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:685:0: 'WignerFinite.Kernel.ip_e_e_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:686:0: 'WignerFinite.Kernel.eq_sum_smul_e' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:687:0: 'WignerFinite.Kernel.tp' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:688:0: 'WignerFinite.Kernel.tp_def' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:689:0: 'WignerFinite.Kernel.tp_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:690:0: 'WignerFinite.Kernel.tp_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:691:0: 'WignerFinite.Kernel.tp_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:692:0: 'WignerFinite.Kernel.tp_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:693:0: 'WignerFinite.Kernel.tp_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:694:0: 'WignerFinite.Kernel.tp_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:695:0: 'WignerFinite.Kernel.tp_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:696:0: 'WignerFinite.Kernel.tp_star_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:697:0: 'WignerFinite.Kernel.tp_e_e' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:698:0: 'WignerFinite.Kernel.vnorm_smul_sub_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:699:0: 'WignerFinite.Kernel.eq_smul_of_normSq_ip_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:700:0: 'WignerFinite.Kernel.tp_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:701:0: 'WignerFinite.Kernel.tp_eq_born' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:702:0: 'WignerFinite.Kernel.tw' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:703:0: 'WignerFinite.Kernel.twist' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:704:0: 'WignerFinite.Kernel.twist_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:705:0: 'WignerFinite.Kernel.tw_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:706:0: 'WignerFinite.Kernel.tw_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:707:0: 'WignerFinite.Kernel.twist_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:708:0: 'WignerFinite.Kernel.twist_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:709:0: 'WignerFinite.Kernel.tw_tw' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:710:0: 'WignerFinite.Kernel.twist_twist' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:711:0: 'WignerFinite.Kernel.tw_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:712:0: 'WignerFinite.Kernel.tw_one'' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:713:0: 'WignerFinite.Kernel.tw_ratCast' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:714:0: 'WignerFinite.Kernel.tw_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:715:0: 'WignerFinite.Kernel.tw_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:716:0: 'WignerFinite.Kernel.normSq_tw' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:717:0: 'WignerFinite.Kernel.twist_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:718:0: 'WignerFinite.Kernel.twist_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:719:0: 'WignerFinite.Kernel.twist_e' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:720:0: 'WignerFinite.Kernel.twist_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:721:0: 'WignerFinite.Kernel.tp_twist' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:722:0: 'WignerFinite.Kernel.vnorm_twist' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:723:0: 'WignerFinite.Kernel.Similarity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:724:0: 'WignerFinite.Kernel.ip_mulVec_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:725:0: 'WignerFinite.Kernel.Similarity.ip_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:726:0: 'WignerFinite.Kernel.Similarity.vnorm_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:727:0: 'WignerFinite.Kernel.Similarity.tp_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:728:0: 'WignerFinite.Kernel.Similarity.mulVec_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:729:0: 'WignerFinite.Kernel.Similarity.mulVec_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:730:0: 'WignerFinite.Kernel.Similarity.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:731:0: 'WignerFinite.Kernel.Similarity.left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:732:0: 'WignerFinite.Kernel.Similarity.right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:733:0: 'WignerFinite.Kernel.conjTranspose_qsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:734:0: 'WignerFinite.Kernel.Similarity.mul_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:735:0: 'WignerFinite.Kernel.Similarity.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:736:0: 'WignerFinite.Kernel.Similarity.one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:737:0: 'WignerFinite.Kernel.colMatrix' depends on axioms: [Quot.sound]\ninfo: FiniteWignerKernel.lean:738:0: 'WignerFinite.Kernel.colMatrix_apply' depends on axioms: [Quot.sound]\ninfo: FiniteWignerKernel.lean:739:0: 'WignerFinite.Kernel.colMatrix_mulVec_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:740:0: 'WignerFinite.Kernel.colMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:741:0: 'WignerFinite.Kernel.colMatrix_mulVec_e' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:742:0: 'WignerFinite.Kernel.colMatrix_mulVec_single' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:743:0: 'WignerFinite.Kernel.conjTranspose_colMatrix_mulVec_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:744:0: 'WignerFinite.Kernel.gram_colMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:745:0: 'WignerFinite.Kernel.gram_eq_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:746:0: 'WignerFinite.Kernel.ip_colMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:747:0: 'WignerFinite.Kernel.vnorm_colMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:748:0: 'WignerFinite.Kernel.ip_f_colMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:749:0: 'WignerFinite.Kernel.coords' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:750:0: 'WignerFinite.Kernel.coords_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:751:0: 'WignerFinite.Kernel.coords_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:752:0: 'WignerFinite.Kernel.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:753:0: 'WignerFinite.Kernel.ip_f_eq_vnorm_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:754:0: 'WignerFinite.Kernel.coords_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:755:0: 'WignerFinite.Kernel.similarity_colMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerKernel.lean:756:0: 'WignerFinite.Kernel.coords_of_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [1816/1819] Replayed FiniteWignerTheorem\ninfo: FiniteWignerTheorem.lean:836:0: 'WignerFinite.Theorem.TpPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:837:0: 'WignerFinite.Theorem.p' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:838:0: 'WignerFinite.Theorem.qs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:839:0: 'WignerFinite.Theorem.star_smul_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:840:0: 'WignerFinite.Theorem.normSq_smul_I' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:841:0: 'WignerFinite.Theorem.ip_p_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:842:0: 'WignerFinite.Theorem.ip_qs_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:843:0: 'WignerFinite.Theorem.p_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:844:0: 'WignerFinite.Theorem.qs_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:845:0: 'WignerFinite.Theorem.vnorm_p' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:846:0: 'WignerFinite.Theorem.vnorm_qs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:847:0: 'WignerFinite.Theorem.p_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:848:0: 'WignerFinite.Theorem.qs_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:849:0: 'WignerFinite.Theorem.p_apply_i₀' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:850:0: 'WignerFinite.Theorem.p_apply_j' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:851:0: 'WignerFinite.Theorem.p_apply_other' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:852:0: 'WignerFinite.Theorem.qs_apply_i₀' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:853:0: 'WignerFinite.Theorem.qs_apply_j' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:854:0: 'WignerFinite.Theorem.qs_apply_other' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:855:0: 'WignerFinite.Theorem.tp_e_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:856:0: 'WignerFinite.Theorem.smul_inv_apply_self' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:857:0: 'WignerFinite.Theorem.normSq_inv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:858:0: 'WignerFinite.Theorem.normSq_div' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:859:0: 'WignerFinite.Theorem.vnorm_add_of_ip_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:860:0: 'WignerFinite.Theorem.tp_e_qs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:861:0: 'WignerFinite.Theorem.tp_ej_qs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:862:0: 'WignerFinite.Theorem.tp_p_qs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:863:0: 'WignerFinite.Theorem.eq_smul_I_of_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:864:0: 'WignerFinite.Theorem.normSq_ip_qs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:865:0: 'WignerFinite.Theorem.normSq_ip_p' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:866:0: 'WignerFinite.Theorem.coord_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:867:0: 'WignerFinite.Theorem.coord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:868:0: 'WignerFinite.Theorem.g' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerTheorem.lean:869:0: 'WignerFinite.Theorem.align' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:870:0: 'WignerFinite.Theorem.f' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:871:0: 'WignerFinite.Theorem.F' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:872:0: 'WignerFinite.Theorem.d' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:873:0: 'WignerFinite.Theorem.sgn' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:874:0: 'WignerFinite.Theorem.align_i₀' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:875:0: 'WignerFinite.Theorem.align_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:876:0: 'WignerFinite.Theorem.f_i₀' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:877:0: 'WignerFinite.Theorem.F_mulVec_e' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:878:0: 'WignerFinite.Theorem.g_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:879:0: 'WignerFinite.Theorem.ip_g_g' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:880:0: 'WignerFinite.Theorem.d_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:881:0: 'WignerFinite.Theorem.d_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:882:0: 'WignerFinite.Theorem.expansion_g' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:883:0: 'WignerFinite.Theorem.ip_g_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:884:0: 'WignerFinite.Theorem.tp_g_T' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:885:0: 'WignerFinite.Theorem.coords_g_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:886:0: 'WignerFinite.Theorem.p_coord_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:887:0: 'WignerFinite.Theorem.p_coord_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:888:0: 'WignerFinite.Theorem.align_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:889:0: 'WignerFinite.Theorem.f_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:890:0: 'WignerFinite.Theorem.ip_f_f' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:891:0: 'WignerFinite.Theorem.vnorm_f' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:892:0: 'WignerFinite.Theorem.similarity_F' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:893:0: 'WignerFinite.Theorem.expansion_f' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:894:0: 'WignerFinite.Theorem.T_e_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:895:0: 'WignerFinite.Theorem.T_p_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:896:0: 'WignerFinite.Theorem.tp_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:897:0: 'WignerFinite.Theorem.tp_e_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:898:0: 'WignerFinite.Theorem.tp_p_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:899:0: 'WignerFinite.Theorem.vnorm_coords_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:900:0: 'WignerFinite.Theorem.coords_f_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:901:0: 'WignerFinite.Theorem.coords_f_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:902:0: 'WignerFinite.Theorem.sgn_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:903:0: 'WignerFinite.Theorem.tp_qs_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:904:0: 'WignerFinite.Theorem.normalised_data' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:905:0: 'WignerFinite.Theorem.stage1' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:906:0: 'WignerFinite.Theorem.T_r_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:907:0: 'WignerFinite.Theorem.sgn_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:908:0: 'WignerFinite.Theorem.stage2' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:909:0: 'WignerFinite.Theorem.induced_of_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:910:0: 'WignerFinite.Theorem.exists_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:911:0: 'WignerFinite.Theorem.finite_wigner' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:912:0: 'WignerFinite.Theorem.finite_wigner_cases' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:913:0: 'WignerFinite.Theorem.tpPreserving_of_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerTheorem.lean:914:0: 'WignerFinite.Theorem.similarity_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [1817/1819] Replayed FiniteWignerSimilarity\nwarning: FiniteWignerSimilarity.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteWignerSimilarity.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteWignerSimilarity.lean: imports `Mathlib.Data.Rat.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteWignerSimilarity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: FiniteWignerSimilarity.lean:439:0: 'WignerFinite.Similarity.Unitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:440:0: 'WignerFinite.Similarity.unitary_iff_similarity_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:441:0: 'WignerFinite.Similarity.Unitary.ip_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:442:0: 'WignerFinite.Similarity.Unitary.mul_conjTranspose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:443:0: 'WignerFinite.Similarity.qsmul_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:444:0: 'WignerFinite.Similarity.conjTranspose_gsmul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:445:0: 'WignerFinite.Similarity.similarity_of_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:446:0: 'WignerFinite.Similarity.unitary_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:447:0: 'WignerFinite.Similarity.exists_unitary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:448:0: 'WignerFinite.Similarity.norm_iff_sum_two_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:449:0: 'WignerFinite.Similarity.three_dvd_of_sq_add_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:450:0: 'WignerFinite.Similarity.descent_three' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:451:0: 'WignerFinite.Similarity.int_sq_add_sq_eq_three_mul_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:452:0: 'WignerFinite.Similarity.three_not_sum_two_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:453:0: 'WignerFinite.Similarity.three_not_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:454:0: 'WignerFinite.Similarity.mulVec_e_apply' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:455:0: 'WignerFinite.Similarity.eq_smul_one_of_rays' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:456:0: 'WignerFinite.Similarity.mulVec_e_eq_zero_of_antilinear_rays' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:457:0: 'WignerFinite.Similarity.F3' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:458:0: 'WignerFinite.Similarity.F3_apply_00' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:459:0: 'WignerFinite.Similarity.F3_apply_01' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:460:0: 'WignerFinite.Similarity.F3_apply_10' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:461:0: 'WignerFinite.Similarity.F3_apply_11' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:462:0: 'WignerFinite.Similarity.F3_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:463:0: 'WignerFinite.Similarity.F3_tpPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:464:0: 'WignerFinite.Similarity.F3_mulVec_e_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:465:0: 'WignerFinite.Similarity.F3_not_induced_by_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:466:0: 'WignerFinite.Similarity.F3_not_induced_by_antiunitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:467:0: 'WignerFinite.Similarity.permMatrix' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:468:0: 'WignerFinite.Similarity.permMatrix_apply' depends on axioms: [propext, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:469:0: 'WignerFinite.Similarity.permMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:470:0: 'WignerFinite.Similarity.permMatrix_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:471:0: 'WignerFinite.Similarity.permMatrix_ip' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:472:0: 'WignerFinite.Similarity.tpPreserving_iff_born' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:473:0: 'WignerFinite.Similarity.Unitary.vnorm_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteWignerSimilarity.lean:474:0: 'WignerFinite.Similarity.similarity_hf_one_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [1818/1819] Replayed TransitionProbability\ninfo: TransitionProbability.lean:521:0: 'TransitionProbability.Vec' does not depend on any axioms\ninfo: TransitionProbability.lean:522:0: 'TransitionProbability.BornRule' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:523:0: 'TransitionProbability.born_rule' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:524:0: 'TransitionProbability.Nonvanishing' depends on axioms: [propext, Quot.sound]\ninfo: TransitionProbability.lean:525:0: 'TransitionProbability.Reversible' does not depend on any axioms\ninfo: TransitionProbability.lean:526:0: 'TransitionProbability.Orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:527:0: 'TransitionProbability.BasisStatistics' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:528:0: 'TransitionProbability.NormPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:529:0: 'TransitionProbability.LinearLift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:530:0: 'TransitionProbability.OrthogonalCalibration' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:531:0: 'TransitionProbability.NonzeroAnchor' depends on axioms: [propext, Quot.sound]\ninfo: TransitionProbability.lean:532:0: 'TransitionProbability.ip_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:533:0: 'TransitionProbability.ip_sub_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:534:0: 'TransitionProbability.calibration_norms' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:535:0: 'TransitionProbability.calibration_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:536:0: 'TransitionProbability.linear_calibration_tpPreserving' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:537:0: 'TransitionProbability.orthogonality_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:538:0: 'TransitionProbability.linear_calibration_wigner' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:539:0: 'TransitionProbability.Balanced' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:540:0: 'TransitionProbability.conditionalConjugation' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:541:0: 'TransitionProbability.balanced_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:542:0: 'TransitionProbability.conditionalConjugation_involutive' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:543:0: 'TransitionProbability.conditionalConjugation_reversible' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:544:0: 'TransitionProbability.conditionalConjugation_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:545:0: 'TransitionProbability.conditionalConjugation_nonvanishing' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:546:0: 'TransitionProbability.conditionalConjugation_coordinate_norm' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:547:0: 'TransitionProbability.conditionalConjugation_basis' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:548:0: 'TransitionProbability.normSq_neg_local' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:549:0: 'TransitionProbability.balanced_of_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:550:0: 'TransitionProbability.conditionalConjugation_orth_forward' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:551:0: 'TransitionProbability.conditionalConjugation_orthogonality' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:552:0: 'TransitionProbability.witnessA' depends on axioms: [propext, Quot.sound]\ninfo: TransitionProbability.lean:553:0: 'TransitionProbability.witnessB' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:554:0: 'TransitionProbability.witnessA_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:555:0: 'TransitionProbability.witnessB_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:556:0: 'TransitionProbability.countermodel_probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:557:0: 'TransitionProbability.conditionalConjugation_not_tpPreserving' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:558:0: 'TransitionProbability.SameRay' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:559:0: 'TransitionProbability.sameRay_refl' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:560:0: 'TransitionProbability.sameRay_symm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:561:0: 'TransitionProbability.sameRay_trans' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:562:0: 'TransitionProbability.NonzeroVec' depends on axioms: [propext, Quot.sound]\ninfo: TransitionProbability.lean:563:0: 'TransitionProbability.raySetoid' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:564:0: 'TransitionProbability.Ray' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:565:0: 'TransitionProbability.RayCompatible' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:566:0: 'TransitionProbability.rayMap' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:567:0: 'TransitionProbability.involutiveRayEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:568:0: 'TransitionProbability.balanced_smul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:569:0: 'TransitionProbability.conditionalConjugation_rayCompatible' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:570:0: 'TransitionProbability.countermodelRayEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:571:0: 'TransitionProbability.reportSwap' depends on axioms: [propext]\ninfo: TransitionProbability.lean:572:0: 'TransitionProbability.ReportSwapCovariant' depends on axioms: [propext]\ninfo: TransitionProbability.lean:573:0: 'TransitionProbability.balanced_reportSwap' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:574:0: 'TransitionProbability.conditionalConjugation_reportSwap' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:575:0: 'TransitionProbability.insufficient_operational_package' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:576:0: 'TransitionProbability.ProbeStatistics' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:577:0: 'TransitionProbability.TomographicStatistics' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:578:0: 'TransitionProbability.tomography_sameRay' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:579:0: 'TransitionProbability.tomography_tpPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:580:0: 'TransitionProbability.tomography_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:581:0: 'TransitionProbability.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:582:0: 'TransitionProbability.SubspaceLatticeLift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:583:0: 'TransitionProbability.stretchLattice' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:584:0: 'TransitionProbability.stretch_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:585:0: 'TransitionProbability.linearRayEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:586:0: 'TransitionProbability.stretchRayEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:587:0: 'TransitionProbability.stretch_probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:588:0: 'TransitionProbability.stretch_not_tpPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:589:0: 'TransitionProbability.RealProbeStatistics' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:590:0: 'TransitionProbability.conditionalConjugation_realProbes' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:591:0: 'TransitionProbability.imaginary_probe_probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:592:0: 'TransitionProbability.conditionalConjugation_not_linearLift' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:593:0: 'TransitionProbability.conditionalConjugation_not_tomographic' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: TransitionProbability.lean:594:0: 'TransitionProbability.identity_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:595:0: 'TransitionProbability.identity_linearLift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:596:0: 'TransitionProbability.identity_nonvanishing' depends on axioms: [propext, Quot.sound]\ninfo: TransitionProbability.lean:597:0: 'TransitionProbability.stretch_linearLift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:598:0: 'TransitionProbability.insufficient_lattice_package' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:599:0: 'TransitionProbability.oneSector_sameRay' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TransitionProbability.lean:600:0: 'TransitionProbability.oneSector_tpPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1819 jobs).\n",
+    "build_warning_boundary": "Existing imported modules emit module-system compatibility warnings; the new module has no warnings.",
+    "command": "lake env lean TransitionProbability.lean",
+    "cwd": "C:/gw/tp-law/lean4",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "local_import_source_sha256": {
+      "lean4/TransitionProbability.lean": "c1049f591250df2dfcb3f87f2f7a8c4e2b3ba51949d08f86a3d53d23fcf82b42",
+      "lean4/FiniteWignerSimilarity.lean": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
+      "lean4/FiniteWignerTheorem.lean": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
+      "lean4/FiniteWignerKernel.lean": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab",
+      "lean4/BornHermitianCarrier.lean": "ce59c8f922be95483f8e6c6319d92dfcca15244f23067af62a2564419e388336",
+      "lean4/BornEffectValuation.lean": "667f6f7a73ca630a4c395a424a68398c9daebfba404d5284abe56dfdbe2955cc",
+      "lean4/BornGaussRat.lean": "b3cd5a1f31afc2f074455cc29337108b57366739b707668448f2328d16c2c056",
+      "lean4/BornHermitianPsdDecomposition.lean": "35fe7beaeab4e29cc2c0b710a911d403aa1a573db5634e9c92af9618ce16eb32",
+      "lean4/SectorFormHermitian.lean": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc"
+    },
+    "results": [
+      {
+        "module": "TransitionProbability",
+        "dag_node": "L1-IMP-TRANSITION-PROBABILITY-LAW",
+        "source": "lean4/TransitionProbability.lean",
+        "sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
+        "sha256_after_build": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "TransitionProbability.Vec",
+          "TransitionProbability.BornRule",
+          "TransitionProbability.born_rule",
+          "TransitionProbability.Nonvanishing",
+          "TransitionProbability.Reversible",
+          "TransitionProbability.Orthogonality",
+          "TransitionProbability.BasisStatistics",
+          "TransitionProbability.NormPreserving",
+          "TransitionProbability.LinearLift",
+          "TransitionProbability.OrthogonalCalibration",
+          "TransitionProbability.NonzeroAnchor",
+          "TransitionProbability.ip_sub_left",
+          "TransitionProbability.ip_sub_right",
+          "TransitionProbability.calibration_norms",
+          "TransitionProbability.calibration_similarity",
+          "TransitionProbability.linear_calibration_tpPreserving",
+          "TransitionProbability.orthogonality_calibration",
+          "TransitionProbability.linear_calibration_wigner",
+          "TransitionProbability.Balanced",
+          "TransitionProbability.conditionalConjugation",
+          "TransitionProbability.balanced_star",
+          "TransitionProbability.conditionalConjugation_involutive",
+          "TransitionProbability.conditionalConjugation_reversible",
+          "TransitionProbability.conditionalConjugation_norm",
+          "TransitionProbability.conditionalConjugation_nonvanishing",
+          "TransitionProbability.conditionalConjugation_coordinate_norm",
+          "TransitionProbability.conditionalConjugation_basis",
+          "TransitionProbability.normSq_neg_local",
+          "TransitionProbability.balanced_of_orthogonal",
+          "TransitionProbability.conditionalConjugation_orth_forward",
+          "TransitionProbability.conditionalConjugation_orthogonality",
+          "TransitionProbability.witnessA",
+          "TransitionProbability.witnessB",
+          "TransitionProbability.witnessA_ne",
+          "TransitionProbability.witnessB_ne",
+          "TransitionProbability.countermodel_probabilities",
+          "TransitionProbability.conditionalConjugation_not_tpPreserving",
+          "TransitionProbability.SameRay",
+          "TransitionProbability.sameRay_refl",
+          "TransitionProbability.sameRay_symm",
+          "TransitionProbability.sameRay_trans",
+          "TransitionProbability.NonzeroVec",
+          "TransitionProbability.raySetoid",
+          "TransitionProbability.Ray",
+          "TransitionProbability.RayCompatible",
+          "TransitionProbability.rayMap",
+          "TransitionProbability.involutiveRayEquiv",
+          "TransitionProbability.balanced_smul",
+          "TransitionProbability.conditionalConjugation_rayCompatible",
+          "TransitionProbability.countermodelRayEquiv",
+          "TransitionProbability.reportSwap",
+          "TransitionProbability.ReportSwapCovariant",
+          "TransitionProbability.balanced_reportSwap",
+          "TransitionProbability.conditionalConjugation_reportSwap",
+          "TransitionProbability.insufficient_operational_package",
+          "TransitionProbability.ProbeStatistics",
+          "TransitionProbability.TomographicStatistics",
+          "TransitionProbability.tomography_sameRay",
+          "TransitionProbability.tomography_tpPreserving",
+          "TransitionProbability.tomography_identity",
+          "TransitionProbability.stretch",
+          "TransitionProbability.SubspaceLatticeLift",
+          "TransitionProbability.stretchLattice",
+          "TransitionProbability.stretch_lattice",
+          "TransitionProbability.linearRayEquiv",
+          "TransitionProbability.stretchRayEquiv",
+          "TransitionProbability.stretch_probabilities",
+          "TransitionProbability.stretch_not_tpPreserving",
+          "TransitionProbability.RealProbeStatistics",
+          "TransitionProbability.conditionalConjugation_realProbes",
+          "TransitionProbability.imaginary_probe_probabilities",
+          "TransitionProbability.conditionalConjugation_not_linearLift",
+          "TransitionProbability.conditionalConjugation_not_tomographic",
+          "TransitionProbability.identity_calibration",
+          "TransitionProbability.identity_linearLift",
+          "TransitionProbability.identity_nonvanishing",
+          "TransitionProbability.stretch_linearLift",
+          "TransitionProbability.insufficient_lattice_package",
+          "TransitionProbability.oneSector_sameRay",
+          "TransitionProbability.oneSector_tpPreserving"
+        ],
+        "axiom_reports": [
+          {
+            "declaration": "TransitionProbability.Vec",
+            "axioms": []
+          },
+          {
+            "declaration": "TransitionProbability.BornRule",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.born_rule",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.Nonvanishing",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.Reversible",
+            "axioms": []
+          },
+          {
+            "declaration": "TransitionProbability.Orthogonality",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.BasisStatistics",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.NormPreserving",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.LinearLift",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.OrthogonalCalibration",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.NonzeroAnchor",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.ip_sub_left",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.ip_sub_right",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.calibration_norms",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.calibration_similarity",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.linear_calibration_tpPreserving",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.orthogonality_calibration",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.linear_calibration_wigner",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.Balanced",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.balanced_star",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_involutive",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_reversible",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_norm",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_nonvanishing",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_coordinate_norm",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_basis",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.normSq_neg_local",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.balanced_of_orthogonal",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_orth_forward",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_orthogonality",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.witnessA",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.witnessB",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.witnessA_ne",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.witnessB_ne",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.countermodel_probabilities",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_not_tpPreserving",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.SameRay",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.sameRay_refl",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.sameRay_symm",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.sameRay_trans",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.NonzeroVec",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.raySetoid",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.Ray",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.RayCompatible",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.rayMap",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.involutiveRayEquiv",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.balanced_smul",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_rayCompatible",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.countermodelRayEquiv",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.reportSwap",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.ReportSwapCovariant",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.balanced_reportSwap",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_reportSwap",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.insufficient_operational_package",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.ProbeStatistics",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.TomographicStatistics",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.tomography_sameRay",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.tomography_tpPreserving",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.tomography_identity",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.stretch",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.SubspaceLatticeLift",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.stretchLattice",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.stretch_lattice",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.linearRayEquiv",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.stretchRayEquiv",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.stretch_probabilities",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.stretch_not_tpPreserving",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.RealProbeStatistics",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_realProbes",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.imaginary_probe_probabilities",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_not_linearLift",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.conditionalConjugation_not_tomographic",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.identity_calibration",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.identity_linearLift",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.identity_nonvanishing",
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.stretch_linearLift",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.insufficient_lattice_package",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.oneSector_sameRay",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "TransitionProbability.oneSector_tpPreserving",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        ],
+        "output": "'TransitionProbability.Balanced' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.BasisStatistics' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.BornRule' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.LinearLift' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.Nonvanishing' depends on axioms: [Quot.sound, propext]\n'TransitionProbability.NonzeroAnchor' depends on axioms: [Quot.sound, propext]\n'TransitionProbability.NonzeroVec' depends on axioms: [Quot.sound, propext]\n'TransitionProbability.NormPreserving' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.OrthogonalCalibration' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.Orthogonality' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.ProbeStatistics' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.Ray' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.RayCompatible' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.RealProbeStatistics' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.ReportSwapCovariant' depends on axioms: [propext]\n'TransitionProbability.Reversible' does not depend on any axioms\n'TransitionProbability.SameRay' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.SubspaceLatticeLift' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.TomographicStatistics' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.Vec' does not depend on any axioms\n'TransitionProbability.balanced_of_orthogonal' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.balanced_reportSwap' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.balanced_smul' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.balanced_star' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.born_rule' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.calibration_norms' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.calibration_similarity' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_basis' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_coordinate_norm' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_involutive' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_nonvanishing' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_norm' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_not_linearLift' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_not_tomographic' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_not_tpPreserving' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_orth_forward' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_orthogonality' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_rayCompatible' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_realProbes' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_reportSwap' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.conditionalConjugation_reversible' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.countermodelRayEquiv' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.countermodel_probabilities' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.identity_calibration' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.identity_linearLift' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.identity_nonvanishing' depends on axioms: [Quot.sound, propext]\n'TransitionProbability.imaginary_probe_probabilities' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.insufficient_lattice_package' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.insufficient_operational_package' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.involutiveRayEquiv' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.ip_sub_left' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.ip_sub_right' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.linearRayEquiv' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.linear_calibration_tpPreserving' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.linear_calibration_wigner' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.normSq_neg_local' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.oneSector_sameRay' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.oneSector_tpPreserving' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.orthogonality_calibration' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.rayMap' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.raySetoid' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.reportSwap' depends on axioms: [propext]\n'TransitionProbability.sameRay_refl' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.sameRay_symm' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.sameRay_trans' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.stretch' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.stretchLattice' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.stretchRayEquiv' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.stretch_lattice' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.stretch_linearLift' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.stretch_not_tpPreserving' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.stretch_probabilities' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.tomography_identity' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.tomography_sameRay' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.tomography_tpPreserving' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.witnessA' depends on axioms: [Quot.sound, propext]\n'TransitionProbability.witnessA_ne' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.witnessB' depends on axioms: [Classical.choice, Quot.sound, propext]\n'TransitionProbability.witnessB_ne' depends on axioms: [Classical.choice, Quot.sound, propext]\n",
+        "output_sha256": "691ba7443b21d214fe12fac4ee0394e8c67f6c509dc28504879fb7fc22d21714"
+      }
+    ],
+    "lakefile_byte_policy": "LF normalization verified by a successful lake build after normalization."
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

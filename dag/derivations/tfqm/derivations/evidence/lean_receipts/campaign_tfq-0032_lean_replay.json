@@ -1,0 +1,87 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0032",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "MesonColorChannels",
+        "dag_node": "TFQ-0032",
+        "source": "lean4/MesonColorChannels.lean",
+        "sha256": "42f5377c5cb144c7daf118858049b1c11acedb5488fbd364c9c7b2cb2e483b0d",
+        "sha256_after_build": "42f5377c5cb144c7daf118858049b1c11acedb5488fbd364c9c7b2cb2e483b0d",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "MesonColorChannels.suN_qqbar_casimir_channel_formulas",
+          "MesonColorChannels.su3_qqbar_dimension_and_weighted_trace_sum_zero",
+          "MesonColorChannels.singlet_attractive_vs_octet_repulsive_sign_dichotomy",
+          "MesonColorChannels.su2_vs_su3_qqbar_casimir_channel_contrast",
+          "MesonColorChannels.color_contraction_projector_idempotence_and_orthogonality",
+          "MesonColorChannels.finite_meson_composite_carrier_dimension",
+          "MesonColorChannels.meson_mass_operator_requires_spatial_kinetic_and_potential_terms_fence",
+          "MesonColorChannels.channel_casimir_ratio_not_spatial_wavefunction_fence",
+          "MesonColorChannels.pseudoscalar_vs_vector_hyperfine_splitting_requires_spin_operator_fence",
+          "MesonColorChannels.tfq0032_meson_channel_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "MesonColorChannels.suN_qqbar_casimir_channel_formulas": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.su3_qqbar_dimension_and_weighted_trace_sum_zero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.singlet_attractive_vs_octet_repulsive_sign_dichotomy": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.su2_vs_su3_qqbar_casimir_channel_contrast": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.color_contraction_projector_idempotence_and_orthogonality": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.finite_meson_composite_carrier_dimension": [
+            "propext"
+          ],
+          "MesonColorChannels.meson_mass_operator_requires_spatial_kinetic_and_potential_terms_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.channel_casimir_ratio_not_spatial_wavefunction_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.pseudoscalar_vs_vector_hyperfine_splitting_requires_spin_operator_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MesonColorChannels.tfq0032_meson_channel_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

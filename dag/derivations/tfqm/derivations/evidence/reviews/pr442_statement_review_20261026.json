@@ -1,0 +1,14 @@
+{
+  "AuthorityEffect": "None",
+  "task_id": "FQ-GAP-TENSOR-UNIQUENESS",
+  "status": "scoped_result_or_obstruction_reviewed",
+  "reviewer": "Codex AI source review; independent human review pending",
+  "source": "lean4/TensorUniquenessOuterProducts.lean",
+  "sha256": "e49a61cbcdcbd8f885d757b2cb03962e3db9ec07a5dcb1573308d0ebd2f3a971",
+  "claim_boundary": {
+    "narrowest_claim": "Every 2 by 2 outer product of integer vectors has determinant zero; the identity matrix has determinant one and is not such an outer product.",
+    "does_not_support": "This integer coefficient-matrix obstruction does not select a tensor product or establish state/effect-cone reconstruction. Previously verified conditional reconstruction and measurement results remain separately cited; local complex QM, tomography, calibrated reversible interactions and saturation hypotheses remain supplied.",
+    "next_test": "Derive the supplied operational hypotheses from primitive difference; do not replace the existing conditional reconstruction with this finite obstruction."
+  },
+  "prior_review": "dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261019_scope_audit/review_result.json"
+}

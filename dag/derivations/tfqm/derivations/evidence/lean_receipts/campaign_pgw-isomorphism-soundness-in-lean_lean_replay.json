@@ -1,0 +1,58 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to colorings of two data. The 2026-10-25 lake build of PregenesisIsomorphismSoundness exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/PregenesisIsomorphismSoundness.lean type-checks with no imports. The recorded case is four bit-pair colorings. The key is the lexicographic minimum of a coloring and its swap. The four keys are (0, 0), (0, 1), (0, 1), and (1, 1). Equal keys hold exactly when one coloring is the other or its swap. The implemented key, the regimes past the brute-force limit, and the orbit comparison stay open. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "2e2ba87600626684fdb050f35e9ef16f0b6aca97892cb87446d5c8230ed1375d",
+    "library": "PregenesisIsomorphismSoundness (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PregenesisIsomorphismSoundness",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 890,
+    "module_job_ms": 890,
+    "results": [
+      {
+        "module": "PregenesisIsomorphismSoundness",
+        "dag_node": "PGW-ISOMORPHISM-SOUNDNESS-IN-LEAN",
+        "source": "lean4/PregenesisIsomorphismSoundness.lean",
+        "sha256": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0",
+        "sha256_after_build": "0a7746fe915e4c36af9af95683c1155804f19a4287682731f226aac7b794e2d0",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "pgwIsoSwapInvolutive",
+          "pgwIsoKeysOfFour",
+          "pgwIsoKeySwap",
+          "pgwIsoKeyIff",
+          "pgwIsoConstants",
+          "pgwIsoFour",
+          "pgwIsoMixed"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "pgwIsoSwapInvolutive": [],
+          "pgwIsoKeysOfFour": [],
+          "pgwIsoKeySwap": [],
+          "pgwIsoKeyIff": [],
+          "pgwIsoConstants": [],
+          "pgwIsoFour": [],
+          "pgwIsoMixed": []
+        },
+        "output": "info: PregenesisIsomorphismSoundness.lean:61:0: 'pgwIsoSwapInvolutive' does not depend on any axioms\ninfo: PregenesisIsomorphismSoundness.lean:62:0: 'pgwIsoKeysOfFour' does not depend on any axioms\ninfo: PregenesisIsomorphismSoundness.lean:63:0: 'pgwIsoKeySwap' does not depend on any axioms\ninfo: PregenesisIsomorphismSoundness.lean:64:0: 'pgwIsoKeyIff' does not depend on any axioms\ninfo: PregenesisIsomorphismSoundness.lean:65:0: 'pgwIsoConstants' does not depend on any axioms\ninfo: PregenesisIsomorphismSoundness.lean:66:0: 'pgwIsoFour' does not depend on any axioms\ninfo: PregenesisIsomorphismSoundness.lean:67:0: 'pgwIsoMixed' does not depend on any axioms\n"
+      }
+    ]
+  }
+}

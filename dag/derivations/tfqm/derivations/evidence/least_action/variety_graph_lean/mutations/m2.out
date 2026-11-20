@@ -1,0 +1,22 @@
+evidence/least_action/variety_graph_lean/mutations/m2.lean:468:2: error: Missing cases:
+(Nat.succ _), _
+evidence/least_action/variety_graph_lean/mutations/m2.lean:586:2: error: Missing cases:
+(Nat.succ (Nat.succ _)), _
+evidence/least_action/variety_graph_lean/mutations/m2.lean:593:2: error: Missing cases:
+(Nat.succ _), _
+evidence/least_action/variety_graph_lean/mutations/m2.lean:625:20: error: Application type mismatch: The argument
+  h
+has type
+  ∀ (m' : Nat), m' < m → Indiff g m' i j
+but is expected to have type
+  ∀ (m_1 : Nat), m_1 ≤ m → Indiff g m_1 i j
+in the application
+  ⟨hm, h⟩
+evidence/least_action/variety_graph_lean/mutations/m2.lean:633:49: error: Application type mismatch: The argument
+  Nat.lt_of_not_le hn
+has type
+  m < k
+but is expected to have type
+  m ≤ k
+in the application
+  hk.right m (Nat.lt_of_not_le hn)

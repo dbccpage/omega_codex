@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "writes": [
+    {
+      "path": "dag/derivations/implementation/checker_support/signed_triangle.py",
+      "before_sha256": null,
+      "after_sha256": "f5432fcdc944d75bf124bcc8362466a31ac6d647786073d3c03549454304d49f"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_support/signed_triangle.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "0a1faee51189660fc100eeb8b019a86b68722da3231bd5b108e1bbc0becbf972"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-cobordism-intrinsic-sign.py",
+      "before_sha256": "f3b7bf730dfeca78e102054fbae9b6df8493110d91ebce7567f75db85535f078",
+      "after_sha256": "99dc50c9c7ad9175f125adafaba37b865226062cafeecb156ecd5b16d1b0b427"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-cobordism-intrinsic-sign.contract.score.yaml",
+      "before_sha256": "e1eba6a8933132caad2cc5539c5d13cc26a896109d9d465656ba1d74ffc39d25",
+      "after_sha256": "2f9319e942a53beea656acb4ca0043746f6350bd0baaa6a40ddd04215b483720"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.py",
+      "before_sha256": null,
+      "after_sha256": "1553263853cecf711d15c99ddc74ed67e0b7f3ab4440ca0e692cbbb122e64c90"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "27c480a4b35ff5e61b1951d249335a320c1f3691dca453298b02250aaab0a58b"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/signed_triangle_mutations.json",
+      "before_sha256": null,
+      "after_sha256": "13d0563a3bbdb31b6c024743df62b5c5c223931f228c66b6c6bc4145ef0999d9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-initial-review.json",
+      "before_sha256": null,
+      "after_sha256": "3e870bd9faa97e8af34e964e83217040177cfe297ff93d80643ee59403f10b2a"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-mutations.json",
+      "before_sha256": null,
+      "after_sha256": "ce32456b72a1ef60de6205aeba57659e2c4f9b7d18bc3846f20601a0d787212d"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-original-fsp-cobordism-intrinsic-sign.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "e1eba6a8933132caad2cc5539c5d13cc26a896109d9d465656ba1d74ffc39d25"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-original-fsp-cobordism-intrinsic-sign.py.txt",
+      "before_sha256": null,
+      "after_sha256": "f3b7bf730dfeca78e102054fbae9b6df8493110d91ebce7567f75db85535f078"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-quality.json",
+      "before_sha256": null,
+      "after_sha256": "9a80fca6acb7aefdda7784948f0703a9e51c32d2b524f9c8c1d09c2feb7d7ced"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-requirements.json",
+      "before_sha256": null,
+      "after_sha256": "a223bd0e7a1aa94235a1d5a2510481d91fe6da97684d0082a27601886c718780"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-review.md",
+      "before_sha256": null,
+      "after_sha256": "fd0a92368c04b8a7453a624372d15353caea1bcaf878bd6abd6e0c94aa444c8b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-stage-one-quality.json",
+      "before_sha256": null,
+      "after_sha256": "595ddf97475b1b6a5af4e49e1297aa1e0fbc8c21c86200118e3593e2325d1457"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-signed-triangle-stage-one-tests.py.txt",
+      "before_sha256": null,
+      "after_sha256": "551e872f87a54109158c6ce57db2552b550efe5ce7d01b4bfd08eb4ca52b03f4"
+    }
+  ],
+  "validated": [
+    {
+      "path": "dag/derivations/implementation/checker_support/signed_triangle.py",
+      "sha256": "f5432fcdc944d75bf124bcc8362466a31ac6d647786073d3c03549454304d49f"
+    },
+    {
+      "path": "dag/derivations/26_fsp/checks/fsp-cobordism-intrinsic-sign.py",
+      "sha256": "99dc50c9c7ad9175f125adafaba37b865226062cafeecb156ecd5b16d1b0b427"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.py",
+      "sha256": "1553263853cecf711d15c99ddc74ed67e0b7f3ab4440ca0e692cbbb122e64c90"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/implementation/checker_support/signed_triangle.py",
+        "dag/derivations/26_fsp/checks/fsp-cobordism-intrinsic-sign.py",
+        "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 3 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.675s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_signed_triangle_switching.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.907s\n\nOK\n"
+    }
+  ]
+}

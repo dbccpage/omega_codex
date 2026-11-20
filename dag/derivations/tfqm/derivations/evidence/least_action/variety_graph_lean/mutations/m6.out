@@ -1,0 +1,9 @@
+evidence/least_action/variety_graph_lean/mutations/m6.lean:639:50: error: Type mismatch
+  Nat.le_trans (kleast_le hk hm) hmr
+has type
+  x✝ ≤ r
+but is expected to have type
+  True
+evidence/least_action/variety_graph_lean/mutations/m6.lean:656:24: error: Tactic `decide` proved that the proposition
+  ¬True
+is false

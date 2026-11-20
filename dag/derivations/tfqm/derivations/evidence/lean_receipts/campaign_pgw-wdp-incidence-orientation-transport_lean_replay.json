@@ -1,0 +1,68 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to one triangle transport. The 2026-10-25 lake build of PregenesisWdpIncidenceTransport exited 0. Printed axioms are propext and Quot.sound, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/PregenesisWdpIncidenceTransport.lean type-checks with no imports. Incidence edges (01, 02, 12) reorder to (01, 12, 02). The face column (1, -1, 1) becomes (1, 1, -1), and its incidence boundary is zero. Dot products with the incidence columns equal the coboundary (f1 - f0, f2 - f1, f2 - f0). The evaluation x01 + x12 - x02 vanishes on every such coboundary, agrees with the cyclic sum for edge 20, and sends (1, 1, 0) to 2. The unit-weight residual equals 2 at (0, 1, 0) and is at least 2 for every integer vertex triple. A transport for every window quantity, a derivation of the WDP window from Genesis admission, and the external orientation test stay open. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "735e88b087afc5828f6c83f54ec9c4aff019e0a1622e46a81ff33274788566c3",
+    "library": "PregenesisWdpIncidenceTransport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PregenesisWdpIncidenceTransport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 1300,
+    "module_job_ms": 1300,
+    "results": [
+      {
+        "module": "PregenesisWdpIncidenceTransport",
+        "dag_node": "PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT",
+        "source": "lean4/PregenesisWdpIncidenceTransport.lean",
+        "sha256": "d1671fb7df23ee9b65b0032c9bab2f4875067f141e045a8da64e107ffea5fbcf",
+        "sha256_after_build": "d1671fb7df23ee9b65b0032c9bab2f4875067f141e045a8da64e107ffea5fbcf",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "column_01",
+          "column_02",
+          "column_12",
+          "transport_matches_transpose",
+          "face_reorders",
+          "incidence_face_boundary_zero",
+          "wdp_d1_d0",
+          "reverse_edge_20",
+          "defect_charge",
+          "pairing_is_two",
+          "residual_at_repair",
+          "residual_at_least_two"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "column_01": [],
+          "column_02": [],
+          "column_12": [],
+          "transport_matches_transpose": ["propext", "Quot.sound"],
+          "face_reorders": [],
+          "incidence_face_boundary_zero": [],
+          "wdp_d1_d0": ["propext", "Quot.sound"],
+          "reverse_edge_20": ["propext", "Quot.sound"],
+          "defect_charge": [],
+          "pairing_is_two": ["propext", "Quot.sound"],
+          "residual_at_repair": [],
+          "residual_at_least_two": ["propext", "Quot.sound"]
+        },
+        "output": "info: PregenesisWdpIncidenceTransport.lean:149:0: 'column_01' does not depend on any axioms\ninfo: PregenesisWdpIncidenceTransport.lean:150:0: 'column_02' does not depend on any axioms\ninfo: PregenesisWdpIncidenceTransport.lean:151:0: 'column_12' does not depend on any axioms\ninfo: PregenesisWdpIncidenceTransport.lean:152:0: 'transport_matches_transpose' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpIncidenceTransport.lean:153:0: 'face_reorders' does not depend on any axioms\ninfo: PregenesisWdpIncidenceTransport.lean:154:0: 'incidence_face_boundary_zero' does not depend on any axioms\ninfo: PregenesisWdpIncidenceTransport.lean:155:0: 'wdp_d1_d0' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpIncidenceTransport.lean:156:0: 'reverse_edge_20' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpIncidenceTransport.lean:157:0: 'defect_charge' does not depend on any axioms\ninfo: PregenesisWdpIncidenceTransport.lean:158:0: 'pairing_is_two' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisWdpIncidenceTransport.lean:159:0: 'residual_at_repair' does not depend on any axioms\ninfo: PregenesisWdpIncidenceTransport.lean:160:0: 'residual_at_least_two' depends on axioms: [propext, Quot.sound]\n"
+      }
+    ]
+  }
+}

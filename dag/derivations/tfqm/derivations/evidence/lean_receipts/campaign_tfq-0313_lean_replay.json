@@ -1,0 +1,138 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Lean module Z4ModuleOperatorAlgebra compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the Z4ModuleOperatorAlgebra library registered in lean4/lakefile.lean; every printed axiom list is propext.",
+  "proof_boundary": "Two additive homogeneous endomorphisms of the 16-element module (Z/4Z)^2, the products AB = [[1, 0], [0, 0]] and BA = [[0, 0], [0, 1]], the commutator [[1, 0], [0, 3]], one commuting diagonal pair with product diag(3, 2), the char-4 coefficient identity, and the 16-vector carrier. The QM_202 stub, continuum operator algebra, and the derivation from the scoped QM_122 Gaussian-integer stand-in stay open. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "c96494d6a139117c9ce3fa187c146355cba4b3c84a66a0230417646589a294ec",
+    "library": "Z4ModuleOperatorAlgebra (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build Z4ModuleOperatorAlgebra",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "Z4ModuleOperatorAlgebra",
+        "dag_node": "TFQ-0313",
+        "source": "lean4/Z4ModuleOperatorAlgebra.lean",
+        "sha256": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
+        "sha256_after_build": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "Z4ModuleOperatorAlgebra.A_on",
+          "Z4ModuleOperatorAlgebra.B_on",
+          "Z4ModuleOperatorAlgebra.A_additive",
+          "Z4ModuleOperatorAlgebra.B_additive",
+          "Z4ModuleOperatorAlgebra.A_homogeneous",
+          "Z4ModuleOperatorAlgebra.B_homogeneous",
+          "Z4ModuleOperatorAlgebra.ab_matrix",
+          "Z4ModuleOperatorAlgebra.ba_matrix",
+          "Z4ModuleOperatorAlgebra.commutator_matrix",
+          "Z4ModuleOperatorAlgebra.ab_ne_ba",
+          "Z4ModuleOperatorAlgebra.ab_matches_composition",
+          "Z4ModuleOperatorAlgebra.ba_matches_composition",
+          "Z4ModuleOperatorAlgebra.actions_differ_on_e0",
+          "Z4ModuleOperatorAlgebra.left_action_e0",
+          "Z4ModuleOperatorAlgebra.right_action_e0",
+          "Z4ModuleOperatorAlgebra.commutator_on_e0",
+          "Z4ModuleOperatorAlgebra.diagonals_commute",
+          "Z4ModuleOperatorAlgebra.diagonal_product",
+          "Z4ModuleOperatorAlgebra.A_not_scalar",
+          "Z4ModuleOperatorAlgebra.coeff_char_four",
+          "Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
+          "Z4ModuleOperatorAlgebra.module_lists_every_vector"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "Z4ModuleOperatorAlgebra.A_on": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_on": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_additive": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_additive": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_homogeneous": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_homogeneous": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ba_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.commutator_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_ne_ba": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_matches_composition": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ba_matches_composition": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.actions_differ_on_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.left_action_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.right_action_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.commutator_on_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.diagonals_commute": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.diagonal_product": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_not_scalar": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.coeff_char_four": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.module_has_sixteen_vectors": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.module_lists_every_vector": [
+            "propext"
+          ]
+        },
+        "output": "Build completed successfully. Each printed axiom list is [propext]."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

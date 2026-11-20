@@ -1,0 +1,1513 @@
+{
+  "schema": "pfp_review_decisions/1",
+  "authority_effect": "None",
+  "note": "Curated decisions for incorporating the 151 reviewed PFP result folders into derivation_dag.json. Rule: a node stays PROVED_LEAN only when its statement lies within the review narrowest_claim or the cited declaration was read and states it; otherwise the statement is rewritten down to the narrowest claim and the unmet part goes to the bottleneck, and when the narrow statement has no matching Lean declaration the status is lowered. No status is raised. Review text copied into the DAG replaces the words universal, proves and impossible (forbidden in the DAG file); the review files are unchanged.",
+  "boilerplate_next_test": [
+    "Challenge every output coordinate and strict custody/type boundary, then address the explicit unpaid mathematical bridge.",
+    "Mutate actual outputs, types, complete source coverage and sealed public request; then pursue the explicit unpaid target.",
+    "Batch-wide source/custody/claim review after the next nine prompts."
+  ],
+  "decisions": [
+    {
+      "node_id": "DS-CONTINUOUS-TIME-EXP-GENERATOR",
+      "review": "dag/derivations/evidence/results/DS-CONTINUOUS-TIME-EXP-GENERATOR/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "reason": "Boolean toggle has no square root, two Gaussian matrices square to the scale-4 swap and differ, the Cayley polynomial holds for each integer, distinct integers have distinct odd branch energies, and no integer matrix shifts the identity onto the swap while squaring to zero. Continuous time, exp, log and a path-integral measure stay imported.",
+      "bottleneck": "The one-parameter family T(t) = exp(tH), the generator H = log T, and a continuum path integral stay imported. They still ask for real or complex time, a convergence oracle, and a measure, and none of those is constructed from the finite transport calculus. Generator selection among the odd branch energies stays a priced interface. The Boolean toggle, the two scale-4 matrices, the Cayley polynomial, the branch energies, and the absent nilpotent integer logarithm of the swap are one finite case."
+    },
+    {
+      "node_id": "DS-CPTP-COMPLETE-POSITIVITY-IMPORT",
+      "review": "dag/derivations/evidence/results/DS-CPTP-COMPLETE-POSITIVITY-IMPORT/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "reason": "A nonnegative integer times a square is at least 0. The pairing 1 * (-1) + (-1) * 1 equals -2, so for t greater than 0 the product t * (-2) is less than 0, while at t = 0 that product is 0. The sum of squares of 0, 1, -1 and 0 equals 2, and t * (-2) equals 2 * (-t). Complete positivity and Stinespring stay imported.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/DS-CPTP-COMPLETE-POSITIVITY-IMPORT/reviews/20261019_dynamics_audit/scope_review_v2.json"
+      ],
+      "bottleneck": "Complete positivity of a tensor extension, Kraus, Choi and Stinespring forms, and coherence transport above a classical kernel stay imported. The nonnegative product t * ((x + w) * (x + w)) for t at least 0, and the strict negative value t * (-2) for t greater than 0, are one finite scalar case. At t = 0 the product t * (-2) is 0."
+    },
+    {
+      "node_id": "DS-QM021-IDEMPOTENT-CONDITIONING",
+      "review": "dag/derivations/evidence/results/DS-QM021-IDEMPOTENT-CONDITIONING/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Exact sector normalization, support collapse and repeated-conditioning idempotence are reproduced on retained finite tables.",
+      "bottleneck": "Unmet after the PFP review: Formalize the masked support/restriction bridge and justify any physical sector rule. Classical normalization is not a derived projection postulate or solution to measurement. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Review reproduces conditioning only on retained finite tables; the cited Lean theorem covers idempotence of the Z0 projection on 2x2 integer matrices, not general sector conditioning."
+    },
+    {
+      "node_id": "DS-QM030-GRADED-PATHSUM",
+      "review": "dag/derivations/evidence/results/DS-QM030-GRADED-PATHSUM/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Exact two-state path enumeration, matrix powers and graded composition agree on retained lengths, including zero.",
+      "bottleneck": "Unmet after the PFP review: Prove the full path-enumeration/matrix-power bridge and transport to a selected physical dynamics; a weighted graph and chosen grading are inputs. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Statement is a general graded-category path-sum theorem; the cited Lean certificate is 2x2 integer matrix algebra and the review checks only two-state enumeration on retained lengths."
+    },
+    {
+      "node_id": "DS-QM030-PROJECTION-POSTULATE-AND-BORN-PAIRING-IMPORT",
+      "review": "dag/derivations/evidence/results/DS-QM030-PROJECTION-POSTULATE-AND-BORN-PAIRING-IMPORT/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported-assumption statement already says the projection postulate and Born pairing are imported; the review supplies scalar idempotence and two pairings only."
+    },
+    {
+      "node_id": "DS-QM030-TRANSFER-OPERATOR-SHADOW",
+      "review": "dag/derivations/evidence/results/DS-QM030-TRANSFER-OPERATOR-SHADOW/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: All coefficients of AB, (AB)v, A(Bv), fA, f(Av), and (fA)v agree on exact retained inputs.",
+      "bottleneck": "Unmet after the PFP review: Formalize the full arbitrary finite action/dual sum transport; the state carrier, linearity and coefficients are supplied. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "General free-module transfer-matrix identity is not in Lean (the cited certificate is 2x2 integer associativity); the review checks coefficients on retained inputs only."
+    },
+    {
+      "node_id": "DS-QM030-UNGRADED-OVERCOUNT",
+      "review": "dag/derivations/evidence/results/DS-QM030-UNGRADED-OVERCOUNT/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Actual acyclic arrays give Z20=d+ab and (Z²)20=2d+3ab, with pure and mixed-length controls.",
+      "bottleneck": "Unmet after the PFP review: Grading is one sufficient bookkeeping choice. Do not claim that every possible ungraded formulation is not possible or that the old arithmetic identity was a path-count theorem. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "The cited Lean witness is the identity x - x = 0 with x + x != 0; the path counts come from the native arrays, and the review rejects reading the old arithmetic as a path-count theorem."
+    },
+    {
+      "node_id": "DS-QM032-CONTINUUM-LIMIT-CONDITIONAL",
+      "review": "dag/derivations/evidence/results/DS-QM032-CONTINUUM-LIMIT-CONDITIONAL/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Affine restriction maps on declared singleton states compose and the states are compatible; retained ambient separations show that this bookkeeping alone supplies no convergence bound. If compatible refinements and a convergence certificate are supplied a limit object is defined; none is supplied here.",
+      "bottleneck": "Unmet after the PFP review: Specify compatible approximation spaces, a common embedding/topology, quantitative error and a real convergence proof before any continuum limit. This example does not refute a correctly hypothesized convergence theorem. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Vacuous source: the node records an OracleNeeded conditional with no convergence argument; the review supports only composition of affine restrictions on singleton states."
+    },
+    {
+      "node_id": "DS-QM032-FINITE-FEYNMAN-SHADOW",
+      "review": "dag/derivations/evidence/results/DS-QM032-FINITE-FEYNMAN-SHADOW/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Two-path interference has residual 2pq, including cancellation and rational controls.",
+      "bottleneck": "Unmet after the PFP review: Supply action weights, refinement, measure and convergence before invoking a Feynman continuum formula. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Cited Lean theorem is two numeric 2x2 products; the review reproduces the 2pq two-path residual and rational controls natively, with no kernel claim for the general weighted-history sum."
+    },
+    {
+      "node_id": "DS-QM033-064-074-083-QHELD-CONTINUUM",
+      "review": "dag/derivations/evidence/results/DS-QM033-064-074-083-QHELD-CONTINUUM/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported-assumption statement already records continuum non-promotion; the review adds a phase-blind 4ab mixed-readout separation."
+    },
+    {
+      "node_id": "DS-QM033-SCHRODINGER-DISCRETE-COCHAIN",
+      "review": "dag/derivations/evidence/results/DS-QM033-SCHRODINGER-DISCRETE-COCHAIN/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Full Gaussian Hψ and derivative coordinates reproduce zero instantaneous mass rate and the nonzero exact Euler drift formula.",
+      "bottleneck": "Unmet after the PFP review: Derive H and its units/interface; construct an exact propagator and prove the formal matrix-to-rate transport. No differential equation solution or continuum limit is provided. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Cited Lean certificate is a two-vertex integer identity; the review checks the Gaussian mass rate and Euler drift on one carrier and does not prove the general Hermitian-graph conservation law."
+    },
+    {
+      "node_id": "DS-QM034-035-050-051-095-RESERVED-STUBS",
+      "review": "dag/derivations/evidence/results/DS-QM034-035-050-051-095-RESERVED-STUBS/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement already says the slots carry no claim; the review adds Cayley-orthogonality and Clifford controls and does not close the stubs."
+    },
+    {
+      "node_id": "DS-QM040-GAUSSINT-LAMBDA-COMMUTATOR-WITNESS",
+      "review": "dag/derivations/evidence/results/DS-QM040-GAUSSINT-LAMBDA-COMMUTATOR-WITNESS/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: All cyclic identities [Li,Lj]=2ir Lk hold entrywise at retained scales, and declared coordinate projectors are idempotent.",
+      "bottleneck": "Unmet after the PFP review: Formalize every Gaussian matrix entry and projector relation in Lean, then transport to the proposed Lambda mechanism. No dynamics is selected by these witnesses. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "The 3x3 Gaussian-integer commutator relations are verified entrywise at retained scales; the cited Lean theorem is a scalar identity and the review asks for the entries to be formalized."
+    },
+    {
+      "node_id": "DS-QM041-HEISENBERG-PICTURE-FINITE",
+      "review": "dag/derivations/evidence/results/DS-QM041-HEISENBERG-PICTURE-FINITE/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: The two exact expectation pairings agree on the declared two-state carrier.",
+      "bottleneck": "Unmet after the PFP review: Transport the expanded quadratic identity to full Gaussian matrices, and supply any selected time law, Hamiltonian and physical readout. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "General finite-matrix Heisenberg equation is not in Lean (cited certificate is 2x2 integer algebra); the review checks two expectation pairings on a two-state carrier."
+    },
+    {
+      "node_id": "DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT",
+      "review": "dag/derivations/evidence/results/DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "reason": "An integer Gram value is a square, so it is at least 0, and the table with entries a*a, a*b, b*b has determinant 0. The pair 1, 1 separates a cleared sum 1 from a cleared square-sum 1, and the pair 3, 4 separates them in the other direction. The trace formula stays imported.",
+      "bottleneck": "The formula D_jk = Tr(C_j rho C_k^dagger), a density operator, class operators, and a bridge from finite transport stay imported. Positive semidefiniteness and trace one for a general history model stay imported. The integer Gram square, the determinant identity, and the cleared witnesses (1, 1) over 2 and (3, 4) over 5 are one finite case."
+    },
+    {
+      "node_id": "DS-QM043-OFFDIAG-GLOBAL-WEIGHT-IDENTITY",
+      "review": "dag/derivations/evidence/results/DS-QM043-OFFDIAG-GLOBAL-WEIGHT-IDENTITY/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Cited Lean certificate states globalWeight - localDiagonalWeight = 2 d12 for all integers, matching the statement; the open phase-class descent is already named in the statement."
+    },
+    {
+      "node_id": "DS-QM060-SUPERPOSITION-QUOTIENT-FIBER",
+      "review": "dag/derivations/evidence/results/DS-QM060-SUPERPOSITION-QUOTIENT-FIBER/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Cited phase_fiber and global_phase_in_fiber state the Gaussian-integer fiber claims directly; the statement is conditional on the supplied lift."
+    },
+    {
+      "node_id": "DS-QM061-BUILDABILITY-SET-S",
+      "review": "dag/derivations/evidence/results/DS-QM061-BUILDABILITY-SET-S/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "In the declared finite device model UsefulQC is defined as the conjunction S (race, floor, reachability, advantage), so the stated iff is definitional; the declared rate inequality and all four Boolean conjunction controls are exact. This is a criterion about the model, not evidence that any device satisfies S.",
+      "bottleneck": "Unmet after the PFP review: Provide measured or derived rate/floor/reachability/advantage evidence and a justified device-to-fields bridge before claiming a buildable useful quantum computer. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Vacuous source: useful_qc_iff_set_S is an iff between a definition and its alias; only the declared rate inequality and four Boolean conjunction controls are exact."
+    },
+    {
+      "node_id": "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE",
+      "review": "dag/derivations/evidence/results/DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Cited L1_cannot_compute_interference and deficit_eq_cross_term state the claim over Gaussian-integer vectors; statement is relative to that carrier."
+    },
+    {
+      "node_id": "DS-QM062-U1-RESIDUES-IMPORT",
+      "review": "dag/derivations/evidence/results/DS-QM062-U1-RESIDUES-IMPORT/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "reason": "Right-multiplication by the integer matrix with rows (0, -1) and (1, 0) has order 4, and for every natural number k the power equals the representative of k modulo 4. The remainder of k + 4 equals the remainder of k. Continuity, local tomography and a phase fiber stay imported.",
+      "bottleneck": "Continuity of reversible dynamics, global field uniqueness, local tomography, a U(1) phase fiber, a complex involution, and a separation of that fiber from Q/Z torsion stay imported. The integer matrix of order 4 and the remainder identity (k + 4) modulo 4 are one finite case. This case does not select a phase fiber."
+    },
+    {
+      "node_id": "DS-QM062-U1-SELECTOR-LAYERS",
+      "review": "dag/derivations/evidence/results/DS-QM062-U1-SELECTOR-LAYERS/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Actual rational matrix products, Gaussian coefficients and norm-multiplicativity/conjugation polynomials are checked.",
+      "bottleneck": "Unmet after the PFP review: Prove the full ring homomorphism/embedding and the R/C/H selection hypotheses, continuity and global uniqueness separately; algebraic controls do not exclude H by themselves. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Forcing of a conjugation and Frobenius-class exclusion are not in the cited Lean (J^2 = -I and 2x2 integer products); the review checks rational matrix products and norm polynomials natively."
+    },
+    {
+      "node_id": "DS-QM063-HOLONOMY-COHERENT-INTENSITY",
+      "review": "dag/derivations/evidence/results/DS-QM063-HOLONOMY-COHERENT-INTENSITY/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "For two paths, coherent intensity equals the L1 sum plus the real part of relative loop holonomy; holonomy and intensity are invariant under vertex gauge repair; U(1) connections on a tree are gauge-trivial; intensity does not factor through L1 weights when holonomy varies. Higher-form holonomy refused; matrix-valued SU(2) trace bound is a CONJECTURE.",
+      "bottleneck": "Lean states the two-path identity |z1 + z2|^2 = |z1|^2 + |z2|^2 + 2 Re(conj(z1) z2) over Gaussian integers, invariance under the common phase i, holonomy zero for coboundaries on closed vertex paths, and a three-edge tree gauge. General U(1) phases and general trees are not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM064-074-083-ANNEX-REDIRECT-ROWS",
+      "review": "dag/derivations/evidence/results/DS-QM064-074-083-ANNEX-REDIRECT-ROWS/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "The 064, 074 and 083 annex claims (phase 1-cochain coboundary d1 d0 = 0, gauge invariance of triangle cycle holonomy, no-signaling marginal condition, and L1 contraction of stochastic Markov kernels) are mechanized in DerivationDagQMClosure.lean and NoSignalling.lean.",
+      "bottleneck": "Lean states triangle holonomy gauge invariance and L1 contraction for 2x2 column-stochastic integer kernels. General kernels and the no-signalling clause are not in the cited Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM070-PRODUCT-NONFACTORIZATION",
+      "review": "dag/derivations/evidence/results/DS-QM070-PRODUCT-NONFACTORIZATION/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "For a finite nonnegative joint table w on A x B with W>0, the product defect Phi(w) vanishes iff w factors through its marginals. Phi is basis-relative and does not see entanglement (Bell state and the classical mixture share the (1/2,0,0,1/2) table).",
+      "bottleneck": "Lean states the 2x2 case only: a product table has determinant 0 and the identity table does not factor. The iff for general A x B is not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS",
+      "review": "dag/derivations/evidence/results/DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement is soundness for a declared product family and says completeness is not claimed; cited dual_witness_certifies_trace_distance and bell_state_is_entangled match."
+    },
+    {
+      "node_id": "DS-QM072-QUBIT-SUPERPOSITION-OBSTRUCTED",
+      "review": "dag/derivations/evidence/results/DS-QM072-QUBIT-SUPERPOSITION-OBSTRUCTED/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "The bit shadow is derived (P7-C1..C4) but the qubit and superposition are obstructed: the Q1-Q4 import price list names what must be added; completeness of that list is only an interpretive reading (P7-C7, fenced). The generalized Bloch-contraction statement (P7-C10) is a CONJECTURE and the ledger records a computation refuting a sharpened form.",
+      "bottleneck": "The obstruction is a record of what must be imported, not a theorem. The cited Lean consists of integer identities for fixed 2x2 matrices.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "DS-QM073-BELL-THEOREM-OBSTRUCTED",
+      "review": "dag/derivations/evidence/results/DS-QM073-BELL-THEOREM-OBSTRUCTED/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Bell theorem is obstructed clause by clause with three named admissions; no derivation of quantum violation or of the Tsirelson bound from the finite tables.",
+      "bottleneck": "A record of three admissions, not a theorem. The cited Lean has finite CHSH identities and a Boolean conjunction.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "DS-QM073-FINITE-CHSH-AND-PR-BOX",
+      "review": "dag/derivations/evidence/results/DS-QM073-FINITE-CHSH-AND-PR-BOX/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Bare joint tables are always separable (P8-C3); under a single global joint table the finite CHSH bound is 2; the PR box reaches 4 and has no joint table. The load-bearing hypothesis is the existence of one global joint table. Tsirelson ceiling is not derived (P8-C8 OPEN).",
+      "bottleneck": "Lean checks that every deterministic +/-1 assignment has CHSH value of square 4 and the PR-box value 4. The bound 2 for a single joint table follows by convexity, which is not in Lean; separability of bare tables is a native check.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM074-NO-SIGNALING-MARGINAL",
+      "review": "dag/derivations/evidence/results/DS-QM074-NO-SIGNALING-MARGINAL/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "In a bipartite joint distribution rho(a,b|x,y), the no-signaling marginal condition holds under an admitted composition rule, and local marginals do not force product factorization. The statement is about admitted tables, not about relativistic causality (that is Q-held).",
+      "bottleneck": "Lean states the two-qubit case: under an admitted tensor composition, a unitary on Alice's factor leaves the partial trace over A unchanged (no_signalling_under_admitted_composition). General finite bipartite carriers are not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM080-081-TRACE-NORM-CONDITIONAL-SELECTION",
+      "review": "dag/derivations/evidence/results/DS-QM080-081-TRACE-NORM-CONDITIONAL-SELECTION/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "The half trace norm is the distinguishability metric under four imports: quantum interface M_n(C), trace-distance axioms (unitary invariance, classical total-variation reduction, homogeneity), CPTP compatibility and edge additivity. Does not survive removal of those imports.",
+      "bottleneck": "Not in Lean. The cited Lean is integer arithmetic and the 2x2 pinching inequality.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "DS-QM080-IMPORT-FREE-TRACE-NORM-CORE",
+      "review": "dag/derivations/evidence/results/DS-QM080-IMPORT-FREE-TRACE-NORM-CORE/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Quotient invariance of the trace-distance defect (Thm 4), finite convex duality (Thm 5) and existence of bounded dual witnesses (Thm 6) hold over any finite-dimensional normed space; identifying the dual with the trace-zero ball and the matrix lift need the spectral theorem (imported).",
+      "bottleneck": "Lean states the two-coordinate case of the duality and a discrete dual-witness bound. Theorems 4 to 6 for an arbitrary finite-dimensional normed space are not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM081-CPTP-MONOTONE-NOT-SELECTING",
+      "review": "dag/derivations/evidence/results/DS-QM081-CPTP-MONOTONE-NOT-SELECTING/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Cited scaleMetric_monotone and monotone_metric_distinct state exactly the scalar-family non-selection the statement claims."
+    },
+    {
+      "node_id": "DS-QM081-STOCHASTIC-L1-CONTRACTION",
+      "review": "dag/derivations/evidence/results/DS-QM081-STOCHASTIC-L1-CONTRACTION/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Review kernel-checks the generic rational column-stochastic L1 contraction; the operator trace-norm upgrade is already named open."
+    },
+    {
+      "node_id": "DS-QM082-STOCHASTIC-KERNEL-CPTP-DIAGONAL",
+      "review": "dag/derivations/evidence/results/DS-QM082-STOCHASTIC-KERNEL-CPTP-DIAGONAL/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "A stochastic kernel preserves states and composes; a CPTP map with Kraus operators induces a column-stochastic population shadow after a basis choice and diagonal read. The induced kernel is basis-relative and the diagonal shadow does not fix the full channel.",
+      "bottleneck": "Lean exhibits two channels with the same diagonal shadow (diagonal_shadow_does_not_fix_channel), which settles the last clause. That a Kraus channel induces a column-stochastic shadow is a native check, not Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM090-092-AUTHORITY-FIREWALL",
+      "review": "dag/derivations/evidence/results/DS-QM090-092-AUTHORITY-FIREWALL/reviews/20261019_resources_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "In a toy zero-defect gate, authorization from a receipt holds exactly when its defect is zero (a definitional iff) and a Boolean non-implication from structure-derived to authorized holds; every run keeps AuthorityEffect None. No constructor-level theorem and no real receipt-validation policy is established.",
+      "bottleneck": "Unmet after the PFP review: Define a trusted receipt-validation/packet policy before any real authorization; no general no-constructor theorem, publication terminal or physical claim is proved. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Vacuous source: qm090_authority_firewall_zero_defect_iff equates a receipt gate with defect = 0 by definition; the review supports toy gate arithmetic only."
+    },
+    {
+      "node_id": "DS-QM090-093-O022-REGISTRY-RELATIVE-MINIMALITY",
+      "review": "dag/derivations/evidence/results/DS-QM090-093-O022-REGISTRY-RELATIVE-MINIMALITY/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement is already registry-relative and the review confirms the frozen-row conjunction and the non-transfer witness."
+    },
+    {
+      "node_id": "DS-QM090-093-QM-UNIQUENESS-TIER3",
+      "review": "dag/derivations/evidence/results/DS-QM090-093-QM-UNIQUENESS-TIER3/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "That contextual obstruction plus the five conditions (finite contexts, overlap, no global repair, probabilistic pairing, no-signalling) uniquely select complex Hilbert QM is open; non-QM contextual packet theories are not excluded. Tier-4 ontological derivation is refused.",
+      "bottleneck": "The node records an open question. The cited Lean is integer arithmetic and Boolean conjunctions.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "DS-QM093-QUANTUM-COCHAIN-D1D0-ZERO",
+      "review": "dag/derivations/evidence/results/DS-QM093-QUANTUM-COCHAIN-D1D0-ZERO/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "For M_2 packets, trace cyclicity gives d1_Q d0_Q = 0 (Born/trace invariance under exact unitary gauge); Born is a defect face at C^2, invariance not selection; classical gluing fails for contextual observables (Phi_Q>0). Packet-specific.",
+      "bottleneck": "Lean states only the scalar telescoping identity (fj - fi) + (fk - fj) - (fk - fi) = 0. The M_2 trace-cyclicity statement is checked natively on fixed matrices.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM093-SURVIVAL-THEOREM",
+      "review": "dag/derivations/evidence/results/DS-QM093-SURVIVAL-THEOREM/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "The declared three-field antecedent (imported interface, verified finite replay, sealed replay terminalization) has the expected truth table and a missing seal is refused; this is a Boolean conjunction. The real survival antecedent, in particular the sealed external replay, is undischarged.",
+      "bottleneck": "Unmet after the PFP review: Obtain and validate the imported interface, replay evidence and sealed external terminalizer. A true input flag is not that evidence and does not terminalize anything. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Vacuous source: the cited theorem is a Boolean conjunction (true && true && true); the survival antecedent (sealed external replay) is undischarged."
+    },
+    {
+      "node_id": "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
+      "review": "dag/derivations/evidence/results/DS-QM094-EVERETT-RELATIVE-STATE-CONTACT/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Under an imported finite Hilbert/tensor/partial-trace package, orthogonal records make the reduced state diagonal; Phi_off bounds expectation differences; equal local L1 shadows can hide distinguishable coherent states. Holonomy alone selecting a branch basis is NoRule; relative-state representation does not entail many-worlds ontology (refused); Everettian probability from branch weights is an open obstruction.",
+      "bottleneck": "Checked on fixed exact matrices natively. The cited Lean has scalar identities only; the reduced-state statement is not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE",
+      "review": "dag/derivations/evidence/results/DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "If declared threshold hypotheses hold at the target workload and p_pair -> 0, the projection-obstruction conditional no-go does not follow. The threshold theorem itself is cited as standard, not re-proved. The rate inequality mu_repair >= lambda_proj at scale is open; physical scalability is not claimed.",
+      "bottleneck": "A conditional record citing the standard threshold theorem. The cited Lean evaluates a declared Boolean certificate; the rate inequality at scale is open.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "DS-QM102-SYNDROME-CAPACITY-BOUND",
+      "review": "dag/derivations/evidence/results/DS-QM102-SYNDROME-CAPACITY-BOUND/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "An error syndrome is a coboundary defect s = delta^1 e and the guaranteed-correctable weight is t = floor((d-1)/2) via cochain homology distance. The proof supports the lower bound direction only; an upper-bound reading would be a different statement. Local syndrome zeroing does not prevent logical errors (C3).",
+      "bottleneck": "Checked exhaustively for the three-bit repetition code. The general bound t = floor((d - 1)/2) is not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM103-SHOW-THE-PACKET-PROTOCOL",
+      "review": "dag/derivations/evidence/results/DS-QM103-SHOW-THE-PACKET-PROTOCOL/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition of an evidence-packet protocol; the review confirms field-completeness controls and states field presence is not validation of contents."
+    },
+    {
+      "node_id": "DS-QM110-111-LQG-GR-KINEMATICAL-SHADOWS",
+      "review": "dag/derivations/evidence/results/DS-QM110-111-LQG-GR-KINEMATICAL-SHADOWS/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "On toy carriers: pure-gauge connections have trivial loop holonomy, Q8 plaquette gives a nonzero Wilson loop, Bianchi-shaped d1 d0 = 0, transport composes, an incomplete geodesic is a refusal. Imported: continuum connection and measure, SU(2) representation theory, spin-network Hilbert space, manifold, metric, Levi-Civita, Einstein tensor. Hamiltonian constraint and the Einstein equation are Q-held / open. Q8 is a shadow, not SU(2).",
+      "bottleneck": "Checked on the declared Q8 carrier natively. The cited Lean has spin admissibility for two triples and 360 - 6*60 = 0.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION",
+      "review": "dag/derivations/evidence/results/DS-QM120-MERMIN-PERES-F2-OBSTRUCTION/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "The six signed parity contexts of the Mermin-Peres square have no global assignment: for every assignment of the nine entries in F2, the row parities and column parities cannot equal the declared values 0, 0, 0, 0, 0, 1, because the sum of the row parities equals the sum of the column parities.",
+      "bottleneck": "In Lean: no assignment in F2 satisfies the six parity constraints (ds_qm120_mermin_peres_f2_no_global_section, mermin_peres_parity_obstruction). Satisfiability of each single context and each five-context subset is a native check and is not part of this statement. It derives neither QM nor Hilbert space.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean."
+    },
+    {
+      "node_id": "DS-QM204-BORN-UNIQUENESS-IMPORT-BOUNDARY",
+      "review": "dag/derivations/evidence/results/DS-QM204-BORN-UNIQUENESS-IMPORT-BOUNDARY/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Gleason uniqueness, frame-function, effect, continuity and dimension hypotheses, and L^p pairings in measure theory stay imported. The integer sum identity, the rotation identity, and the two splits of the pair (3, 4) are one finite case. Bare normalization does not select a quadratic pairing.",
+      "reason": "Integer pair-sum, rotation, and the two splits of the pair (3, 4) are the finite case recorded here. Gleason uniqueness and L^p measure pairings stay imported."
+    },
+    {
+      "node_id": "DS-QM206-BOUNDARY-SYNTHESIS",
+      "review": "dag/derivations/evidence/results/DS-QM206-BOUNDARY-SYNTHESIS/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "On a declared four-vertex toy map the image and kernel and all composition controls are exact, and additive homomorphism, collision and missed-arrow statements hold. The toy map is not the intended descent functor from the graph-transport category to finite-dimensional Hilbert spaces; functoriality, non-fullness and non-faithfulness are not established.",
+      "bottleneck": "Unmet after the PFP review: Define the intended GTOC/Hilb categories and actual descent functor, prove its properties and discharge the QM205 pointer-basis stub. The toy map is not that functor. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Vacuous source: the checked object is a toy C4 map, not the GTOC to Hilb descent functor; the QM205 pointer-basis stub is undischarged."
+    },
+    {
+      "node_id": "DS-QM207-211-FIVE-IMPORT-CASCADE",
+      "review": "dag/derivations/evidence/results/DS-QM207-211-FIVE-IMPORT-CASCADE/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Exact phase/readout and noncommutative matrix controls are retained, and the cross-term and quartic-gap polynomials are exact identities over the rationals. They do not derive the five imports (U(1) phase fiber, quadratic readout, operator algebra, Born uniqueness, continuous dynamics) or establish that those imports are independent.",
+      "bottleneck": "Unmet after the PFP review: Prove each correctly specified physical necessity claim and supply phase, quadratic pairing, operator algebra, Born uniqueness and continuous dynamics. These controls do not derive or establish independence of all five imports. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Vacuous source: the cited ladder is Boolean; the review supports phase/readout and noncommutativity controls and polynomial identities, not the derivation or independence of the five imports."
+    },
+    {
+      "node_id": "DS-QM212-MAJORANA-PROBLEM",
+      "review": "dag/derivations/evidence/results/DS-QM212-MAJORANA-PROBLEM/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement is the Clifford and parity relations of the named theorem, which the review confirms with full matrices and general rational identities."
+    },
+    {
+      "node_id": "FQ-BELL-CLASSICAL-JOINT-EXTENSION",
+      "review": "dag/derivations/evidence/results/FQ-BELL-CLASSICAL-JOINT-EXTENSION/reviews/20261018_separator_audit/audit_results.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "If four binary response variables A0,A1,B0,B1 in {-1,+1} share one positive normalized joint law, every deterministic assignment has S in {-2,2} and |S| <= 2 by convexity. The integer-scale separator/CHSH equivalence and the scaled facet bounds for Nat-weighted binary-assignment lists are formal, and finite exact native certificates cover the saved rational cases. The full formal rational Fine converse (a common joint law exists exactly when the CHSH family holds) remains open, and physical conclusions additionally need locality and setting independence.",
+      "bottleneck": "Formalize the rational Fine converse: existence of a common positive joint law versus satisfaction of the CHSH family over the rationals.",
+      "reason": "Fine equivalence is narrower than stated: the formal result is the integer-scale separator/CHSH equivalence and scaled facet bounds; the full formal rational Fine converse remains open.",
+      "review_digest": {
+        "verdict": "separator_extension_reviewed_guards_repaired",
+        "narrowest_claim": "Integer separator theorem and finite exact native certificates; full formal rational Fine converse remains open.",
+        "does_not_support": "The full formal rational Fine converse (common positive joint law versus the CHSH family over the rationals) remains open.",
+        "next_test": "Formalize the rational Fine converse and rerun the separator extension against it."
+      },
+      "extra_reviews": [
+        "dag/derivations/evidence/results/FQ-BELL-CLASSICAL-JOINT-EXTENSION/reviews/20261018_claim_audit/findings.json"
+      ]
+    },
+    {
+      "node_id": "FQ-BELL-RATIONAL-VIOLATION-14-5",
+      "review": "dag/derivations/evidence/results/FQ-BELL-RATIONAL-VIOLATION-14-5/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "A rational density matrix with (3,4,5)-triangle observables has S_CHSH = 14/5 > 2 while the four pair distributions have full support and admit no positive common joint law (full-support Bell tables require positivity, not support alone).",
+      "bottleneck": "Lean checks the scaled value 5 S = 14 and that no deterministic mixture with integer weights summing to 25 reaches the quantum value. A joint law with arbitrary rational weights, and the full-support claim, are native checks, not Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-BORN-NORMALIZATION-REDUNDANCY",
+      "review": "dag/derivations/evidence/results/FQ-BORN-NORMALIZATION-REDUNDANCY/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement is already limited to the finite rational domain and positive-scaling quotient, as the review states."
+    },
+    {
+      "node_id": "FQ-BUSCH-EFFECT-FRAME",
+      "review": "dag/derivations/evidence/results/FQ-BUSCH-EFFECT-FRAME/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "At declared real places, an informationally-complete POVM family and a polyhedral frame cone are distinguished (busch_ic_povm_vs_polyhedral_frame_cone); Galois-conjugate negativity versus SOS total positivity is witnessed (galois_conjugate_negativity_vs_sos_total_positivity). Busch-type effect hypotheses are explicit.",
+      "bottleneck": "Lean evaluates fixed rational traces, determinants, Bloch sums and minors for the declared effects and frame cone. No general Busch-type theorem is stated.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-CABELLO-FRAME-POLYTOPE-146",
+      "review": "dag/derivations/evidence/results/FQ-CABELLO-FRAME-POLYTOPE-146/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Independently exhaustive exact basis computations and every actual finite matrix witness, with a separate literal integer-list kernel certificate; the general real-polytope completeness bridge remains open.",
+      "bottleneck": "Unmet after the PFP review: A formal Lean theorem identifying the entire real polytope vertex set, a general real spectral/PSD transport theorem, or positivity from finite frame additivity. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "The 146-vertex census is an exhaustive native basis computation on the fixed 18-ray input (no Lean file mentions 146); the real-polytope completeness bridge is open."
+    },
+    {
+      "node_id": "FQ-CABELLO-NO-INTEGER-FRAME",
+      "review": "dag/derivations/evidence/results/FQ-CABELLO-NO-INTEGER-FRAME/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Cited cabello_no_integer_frame_assignment and frame_additivity_not_force_psd state the integer parity obstruction and the PSD counterexample the review confirms."
+    },
+    {
+      "node_id": "FQ-CARRIER-CONTRACT-V2",
+      "review": "dag/derivations/evidence/results/FQ-CARRIER-CONTRACT-V2/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition node; statement already says Q^ab is named but not constructed and Kronecker-Weber is declared."
+    },
+    {
+      "node_id": "FQ-COMMUTATOR-TRACE-OBSTRUCTION",
+      "review": "dag/derivations/evidence/results/FQ-COMMUTATOR-TRACE-OBSTRUCTION/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "statement": "In nonzero finite dimension, trace cyclicity gives tr[A,B] = 0 while tr(lambda I) = n lambda, so [A,B] = lambda I forces lambda = 0: canonical [X,P] = i hbar I has no finite-dimensional representation. Lean covers 2x2 integer matrices; Rust covers d=3 over Q(zeta_24).",
+      "bottleneck": "The n x n argument is the prose proof in the statement and needs a scalar field in which n is nonzero (characteristic 0 suffices). Lean states only the 2x2 case (wintner_wielandt_dim2_obstruction over Z, weyl_heisenberg_finite_trace_obstruction over Q, tr_comm2_vanishes); Rust checks d = 3 over Q(zeta_24).",
+      "status": "PROVED_PROSE"
+    },
+    {
+      "node_id": "FQ-CONTEXTUALITY-CECH-F2",
+      "review": "dag/derivations/evidence/results/FQ-CONTEXTUALITY-CECH-F2/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "Over F2 the cochain complex of a finite measurement scenario satisfies d1 d0 = 0. The Cabello scenario X1 has no global section. No +/-1 assignment of the Mermin-Peres square has all row products +1 and column products +1, +1, -1.",
+      "bottleneck": "In Lean: d1 d0 = 0 for every finite scenario (differential_squares_to_zero), no global section for the Cabello scenario X1 (x1_has_no_global_section), and the Mermin-Peres parity contradiction (mermin_peres_parity_obstruction). The Peres-Mermin incidence rank 8 is a native exact computation and is not part of this statement.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean."
+    },
+    {
+      "node_id": "FQ-CPTP-CLASS-DEFINITION",
+      "review": "dag/derivations/evidence/results/FQ-CPTP-CLASS-DEFINITION/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition node; the review confirms the depolarizing Choi arrays and states a class definition does not derive the channel class."
+    },
+    {
+      "node_id": "FQ-DECLARED-QUANTUM-INTERFACE",
+      "review": "dag/derivations/evidence/results/FQ-DECLARED-QUANTUM-INTERFACE/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported hub node, declared not derived; the review adds three exact examples on the admitted carrier."
+    },
+    {
+      "node_id": "FQ-DISCRETE-DYNAMICS-DICHOTOMY",
+      "review": "dag/derivations/evidence/results/FQ-DISCRETE-DYNAMICS-DICHOTOMY/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "For a declared finite unitary step, finite order is decided by cyclotomic characteristic factors with replay; the Lean example is the Pythagorean rotation (3/5,4/5), whose powers never return to the identity (pythagorean_rotation_order_infinite). Two bookkeeping theorems (periodic_sector_requires_declaration, aperiodic_sector_closure_no_declaration) hold by rfl on declared price constants and carry no independent mathematical content.",
+      "bottleneck": "Lean states that no power of the Pythagorean rotation (3/5, 4/5) is the identity (pythagorean_rotation_order_infinite). The cyclotomic decision procedure for a general declared step is a native replay. periodic_sector_requires_declaration evaluates a declared constant.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-DISCRETE-TIME-STONE-AMBIGUITY",
+      "review": "dag/derivations/evidence/results/FQ-DISCRETE-TIME-STONE-AMBIGUITY/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "The two-state toggle has no report-level square root (no_bool_half_step); complex interpolants are not unique because of matrix-logarithm branches (interpolant_not_unique, branch_ambiguity_distinct, stone_discrete_generator_ambiguity); dense-orbit closure already uses an ambient topology and selects no one-parameter interpolation.",
+      "bottleneck": "Lean states that the Boolean toggle has no square root as a map Bool -> Bool (no_bool_half_step). The non-uniqueness of complex interpolants rests on two explicit Gaussian matrices checked natively; the cited branch theorems distinguish labels only.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-ENTROPY-DICHOTOMY-BAKER",
+      "review": "dag/derivations/evidence/results/FQ-ENTROPY-DICHOTOMY-BAKER/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement already supplies Baker as a hypothesis; the review confirms the general-dimension signatures and five rational series."
+    },
+    {
+      "node_id": "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY",
+      "review": "dag/derivations/evidence/results/FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Equal-weight branch counting in a forking tree reproduces Born weights iff all weights are rational. For Born weights in Q(zeta_n)^+ minus Q (witness conductor 5, weights (5 +- sqrt5)/10) no finite integer fine-graining N = sum m_j gives m_j/N = w_j (witness polynomial 5x^2-5x+1 has no rational root).",
+      "bottleneck": "Lean states the two-outcome case: rational weights p0/D, p1/D have an equal-weight fine-graining. For the witness polynomial 5x^2 - 5x + 1 Lean checks the rational-root candidates; the multi-outcome iff is not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-FIVE-IMPORT-PROXY-SEPARATION",
+      "review": "dag/derivations/evidence/results/FQ-FIVE-IMPORT-PROXY-SEPARATION/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement already says proxy separation is not independence of the physical imports."
+    },
+    {
+      "node_id": "FQ-GAP-BORN-UNIQUENESS-GLEASON",
+      "review": "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Review predates four later Born runs; current statement and bottleneck already cite them.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit",
+        "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean",
+        "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier"
+      ]
+    },
+    {
+      "node_id": "FQ-GAP-C500-ORIGINAL-TARGETS",
+      "review": "dag/derivations/evidence/results/FQ-GAP-C500-ORIGINAL-TARGETS/reviews/20261019_next_ten_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Not run here: a fresh reading of each original target contract, the evidence files named beside the ten blocks, and any claim that a scoped receipt discharges a block. The gap-register titles say the original contracts remain open. These counts of register names do not discharge a block.",
+      "reason": "Campaign narrowing records the ten target-numeral runs, the ten clause-list lengths, and the five Block 10 labels. Status stays OPEN. The original contracts are not run here.",
+      "review_digest": {
+        "verdict": "scoped_block_numeral_slice_reviewed",
+        "narrowest_claim": "For every natural number k, the numerals from 276 + 25 * k through 300 + 25 * k are a run of 25, and the next run starts at the next numeral. The ten runs for k from 1 through 10 begin at 301 and end at 550, covering 250 numerals, and 10 * 25 = 250. The ten clause-list lengths 0, 2, 4, 2, 4, 1, 1, 1, 1, 5 sum to 21, and the last length 5 is strictly greater than each earlier length. The five labels M2, M5, M7, J1 and J2 are pairwise distinct.",
+        "does_not_support": "A fresh reading of each original target contract, the evidence files named beside the ten blocks, or a claim that a scoped receipt discharges a block.",
+        "next_test": "Read each original target contract and the evidence files named beside the ten blocks before treating any block as discharged."
+      }
+    },
+    {
+      "node_id": "FQ-GAP-CONTINUUM-HILBERT-LIFT",
+      "review": "dag/derivations/evidence/reviews/pr_374_current_scope_review.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Campaign integer slice: no integer a satisfies 2 * a = 1; for every integer t, 4 * (t * t - t - 1) + 5 = (2 * t - 1) * (2 * t - 1); no integer square equals 5; and t * t - t - 1 is not 0. Scalar-field selection, l2 uniformity, the completion, a Gaussian-integer eigenvalue and the matrix stay open. What remains at this node is the selection of the scalar field (R or C) and of the l2 uniformity from finite-theory primitives, which no source derives; the construction, the identification with l2(N, k), the intrinsic-uniformity completion and the lifting of bounded exact operators are recorded at FQ-CONTINUUM-HILBERT-LIFT-CONSTRUCTION; dynamics and generators remain at FQ-GAP-STONE-CONTINUOUS-TIME. Z[i] non-field obstruction and discriminant-5 spectral exit from Q(i) remain mechanized.",
+      "reason": "Current review covers all four integer claims: 2*a is not 1, the discriminant identity, no integer square is 5, and t*t-t-1 is not 0. Status stays CONDITIONAL; the older Gaussian/matrix review is historical context.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261020T230000Z_completion",
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps"
+      ]
+    },
+    {
+      "node_id": "FQ-GAP-CORPUS-REWRITE",
+      "review": "dag/derivations/evidence/results/FQ-GAP-CORPUS-REWRITE/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "OPEN node; the review confirms a scoped inventory cannot discharge the whole rewrite."
+    },
+    {
+      "node_id": "FQ-GAP-CUSTODY-AND-RECEIPTS",
+      "review": "dag/derivations/evidence/results/FQ-GAP-CUSTODY-AND-RECEIPTS/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Not run here: a recount of the ledger rows behind the numeral 48, a check that the GAP-FQM-002 text says 24, a search for the QM_208-211 libraries, the eight Mathlib claims of GAP-FQM-019, the Classical.choice dependency named H019.basisGen8_eval_pos, the GAP-FQM-022 provenance pointers, the Zenodo status of QM_020 and QM_080, and the README code-companion check. A stale receipt over H000..H018 coexists with Lean headers that say Candidate only. The three Nat identities do not discharge that inventory.",
+      "reason": "Campaign narrowing records the Nat identities 48 - 24 = 24, 53 - 22 = 31 and 22 < 53. Status stays OPEN. The custody inventory is not run here.",
+      "review_digest": {
+        "verdict": "scoped_numeral_slice_reviewed",
+        "narrowest_claim": "The named untyped-row numerals satisfy 48 - 24 = 24. The named coverage numerals satisfy 53 - 22 = 31 and 22 < 53.",
+        "does_not_support": "A recount of ledger rows, missing libraries, Mathlib promotion, the named Classical.choice dependency, provenance pointers, Zenodo publication status, or the README code-companion check.",
+        "next_test": "Recount the ledger rows, the named libraries, the Mathlib claims, the Classical.choice dependency, the provenance pointers, the Zenodo records, and the README check on a clean tree."
+      }
+    },
+    {
+      "node_id": "FQ-GAP-REAL-EMBEDDING-CHOICE",
+      "review": "dag/derivations/evidence/results/FQ-GAP-REAL-EMBEDDING-CHOICE/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Exact quadratic-field Gram/conjugate coefficients, a mixed signature control and real-root inequalities are checked; the fake 9/4 root is explicitly rejected.",
+      "bottleneck": "Unmet after the PFP review: Formalize the coefficient-to-real embedding homomorphisms, full Gram PSD and cyclotomic fixed-field degree identification. A declared evaluation is not that embedding. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Review checks Gram/conjugate coefficients and real-root inequalities natively; the embedding homomorphisms, full Gram PSD and the 16-embedding count are not proved (needs real-embedding homomorphisms)."
+    },
+    {
+      "node_id": "FQ-GAP-STONE-CONTINUOUS-TIME",
+      "review": "dag/derivations/evidence/results/FQ-GAP-STONE-CONTINUOUS-TIME/reviews/20261019_dynamics_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Standing slice: the integers 3, 4 and 5 satisfy 3 * 3 + 4 * 4 = 5 * 5, and for all natural numbers a and b, if 5 * a * a = 4 * b * b then a = 0 and b = 0. Outside this slice, continuous time and the Stone theorem are not constructed: strong continuity, one-parameter group and generator selection are priced interfaces; rational entries alone do not imply infinite order. Causal order between events is also admitted externally (GAP-C1000-001, declared_assumption, non-blocking): Q(zeta_n) carriers supply no relation between spacetime events. Specified on the carrier: continuous time = a Q-parameter group extending the Z-action of a unit step; this needs roots of every order, which the rational 2x2 Pythagorean rotation lacks already at order two (no rational half-step; a half-step exists only after adjoining sqrt 5), so continuous time requires a carrier extension and a generator choice. Discrete Cayley unitary steps U_H(t) = (I - i t H)(I + i t H)^(-1) on 2x2 Hermitian Q(i) generators (with projective-tangent composition law (t1+t2)/(1 - t1*t2*||H||^2), south-pole collision -I_2 at t1*t2*||H||^2 = 1, and Born trace invariance) are kernel-checked. Open: the general triviality of Q-parameter groups over Q(i) (needs unique factorisation in Z[i]); strong continuity and the R-completion remain declared external imports. Discrete step aliasing and non-trivial Pythagorean rotation powers without rational angle logarithms remain mechanized.",
+      "reason": "The 20261019 review predates the discrete-time Stone spec. The standing text is the integer equation 3 * 3 + 4 * 4 = 5 * 5 together with the condition that 5 * a * a = 4 * b * b forces a = 0 and b = 0 for natural numbers a and b. Status stays CONDITIONAL.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-STONE-CONTINUOUS-TIME/runs/20261020T225000Z_discrete_time_spec"
+      ]
+    },
+    {
+      "node_id": "FQ-GAP-TENSOR-UNIQUENESS",
+      "review": "dag/derivations/evidence/reviews/pr442_statement_review_20261026.json",
+      "scope_effect": "consistent",
+      "reason": "The application sync owns the conditional reconstruction statement; earlier reconstruction receipts remain authoritative for those claims. This current source review adds only the integer determinant lemma and retains the earlier scope audit as provenance.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/tensor_composition_validation.json",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+        "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+      ],
+      "extra_reviews": [
+        "dag/derivations/evidence/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261019_scope_audit/review_result.json"
+      ]
+    },
+    {
+      "node_id": "FQ-GAP-U1-CIRCLE",
+      "review": "dag/derivations/evidence/results/FQ-GAP-U1-CIRCLE/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Still open: the circle group U(1) on the finite host and continuity of a one-parameter phase group. Injectivity of n mapped to u^n for u = (3+4i)/5 and the absence of a homomorphism from (Q, +) into U(1)(Q(i)) sending 1 to u are kernel-checked in the superseding run (u345IntPow_injective, no_rat_add_to_rat_circle_hom_u345). Projective Cayley, the 5-adic half-angle, mod-5 Gaussian powers, Q/Z torsion, the quadratic sqrt(5) tower, Chebyshev and Taylor approximations, 4D Hermitian Born traces, and discrete Cayley steps stay outside this integer witness. Compact continuous R/Z remains an external completion.",
+      "reason": "Campaign narrowing records the integer descent 5*a*a = 4*b*b only at b = 0 and the cleared pair only at 0, 0, 0. The circle, continuity, the power map, and the homomorphism stay open.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean"
+      ]
+    },
+    {
+      "node_id": "FQ-GLEASON-D2-RATIONAL-PLANE-OBSTRUCTION",
+      "review": "dag/derivations/evidence/results/FQ-GLEASON-D2-RATIONAL-PLANE-OBSTRUCTION/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Review confirms the rational-plane binary frame function is scale-invariant, additive and has no quadratic representation, as stated; dimension >= 3 is already excluded."
+    },
+    {
+      "node_id": "FQ-IMPL-F64-GATING",
+      "review": "dag/derivations/evidence/results/FQ-IMPL-F64-GATING/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition of the float policy; the review notes repository-wide gating is not audited, which the bottleneck already says."
+    },
+    {
+      "node_id": "FQ-IMPL-PAIRING-AUDIT",
+      "review": "dag/derivations/evidence/results/FQ-IMPL-PAIRING-AUDIT/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Actual state/projector arrays and pairing differences plus a negative nonlinear extension are exact; off-diagonal and polynomial-negative identities are kernel checked.",
+      "bottleneck": "Unmet after the PFP review: Run the full source registry and its complete positivity/normalization/composite contracts, then justify a uniqueness theorem if available. This small packet neither selects Born nor makes every nonlinear alternative physically admissible. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "The statement itself says it is a Rust-only negative result with no Lean theorem; PROVED_LEAN contradicted it. The review checks a small packet natively."
+    },
+    {
+      "node_id": "FQ-IMPL-REALIFICATION-ADAPTER",
+      "review": "dag/derivations/evidence/results/FQ-IMPL-REALIFICATION-ADAPTER/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "statement": "A declared finite complex realization over Q(i) is mapped to its balanced real tensor (realify operator/density, product operator/density), in both tfqm_wdp (Genesis side) and quantum_physics (quantum owner). State admission stays with the quantum owner and balancing with the math owner; this is the Rust site where a Genesis result meets a declared complex structure, and the code states it chooses none.",
+      "bottleneck": "The claims describe Rust code and are backed by its native exact tests. The cited Lean is integer arithmetic and does not state the claims.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored."
+    },
+    {
+      "node_id": "FQ-IMPL-WDP-AMPLITUDE-BRIDGE",
+      "review": "dag/derivations/evidence/results/FQ-IMPL-WDP-AMPLITUDE-BRIDGE/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "statement": "tfqm_wdp amplitude_bridge.rs is the only artifact for WDP-CH19-P11/P12: with unit phase u=(3+4i)/5, integer edge cochains give transports u^{a_e}; adding a coboundary conjugates transports and leaves cycle holonomy unchanged; both readouts N(z1+z2) and N(z1+z2)^2 are common-phase invariant and left free; no homomorphism (Q,+) -> U(1)(Q(i)) sends 1 to u, and u^n != 1 for every n >= 1 (certified via (3+4i)^n mod 5).",
+      "bottleneck": "WDP-CH19-P11/P12 mechanized in WdpBatch4.lean alongside amplitude_bridge.rs; continuous U(1) Lie-group topologies remain outside the finite Gaussian-rational carrier.",
+      "reason": "WDP Batch 4 mechanization: WdpBatch4.lean proves unit norm of u=(3+4i)/5, coboundary invariance of cycle holonomy, unit-phase invariance and non-coincidence of quadratic and quartic readouts, and u^n != 1 for all n >= 1 via mod-5 induction."
+    },
+    {
+      "node_id": "FQ-INTERFERENCE-NONDESCENT",
+      "review": "dag/derivations/evidence/results/FQ-INTERFERENCE-NONDESCENT/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Review confirms no function of the populations reproduces the mixed readout; the non-diagonal context is already named as admitted."
+    },
+    {
+      "node_id": "FQ-PHASE-BLIND-DESCENT-ZERO-RETAINED",
+      "review": "dag/derivations/evidence/results/FQ-PHASE-BLIND-DESCENT-ZERO-RETAINED/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "A matrix A descends through the phase-blind population report iff every row has at most one nonzero entry, provided the quotient retains the zero vector as a distinct output; without the retained zero point the claim is false on projective space (A = [[1,1],[1,1]]).",
+      "bottleneck": "Lean states the 2x2 integer case (descent_compatible_iff_row_sparse). The n x n statement is not in Lean; the all-ones counterexample on projective space is a native check.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-PHASE-FIBER-QUOTIENT",
+      "review": "dag/derivations/evidence/results/FQ-PHASE-FIBER-QUOTIENT/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Not covered by the PFP review: Relate multi-report unit-group orbits to the intended quotient without identifying an orbit with the full norm fiber. A general finite-group action/quotient operad and coherence proof remain open.",
+      "reason": "Statement is supported; the review warns that the declared unit orbit (4 points) is not the full norm-25 integer fiber (12 points)."
+    },
+    {
+      "node_id": "FQ-POSITIVE-WEIGHTS-ADMITTED",
+      "review": "dag/derivations/evidence/results/FQ-POSITIVE-WEIGHTS-ADMITTED/reviews/20261019_scope_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported node; the review adds a general two-weight convex bound and same-carrier examples and claims no impossibility theorem."
+    },
+    {
+      "node_id": "FQ-POWER-RULE-P2-SELECTION",
+      "review": "dag/derivations/evidence/results/FQ-POWER-RULE-P2-SELECTION/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Within the declared positive-power family P_p(i) = |c_i|^p / sum_j |c_j|^p on two rational orthonormal contexts sharing a ray (psi = (1,1,0), (3,4,5) rotation), context-independence holds iff (3/5)^p + (4/5)^p = 1, whose unique positive solution is p = 2. Classifies the power family; not a Gleason theorem. Sorkin I3 does not select p (vanishes at p=1 and p=2).",
+      "bottleneck": "The real equation (3/5)^p + (4/5)^p = 1 iff p = 2 is stated in lean4/PromptStructure.lean (power_real_unique). The step that context-independence on the declared pair of contexts is equivalent to this equation is checked natively for integer p = 1..8, not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-PRIM-TO-QM-SELECTION-OPEN",
+      "review": "dag/derivations/evidence/results/FQ-PRIM-TO-QM-SELECTION-OPEN/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Selection of a declared quantum model or readout from primitive difference stays open. Packet-walk execution, the complexes, the Cayley parameter, cyclotomic weights, the detector and a squared-amplitude readout are not this integer witness. Continuum M_n(C) and Gleason n>=3 remain external imports. The D2, D3, D2xD3, D3^2 and D3^3 counts and the gap d-1 < d^2-1 for d >= 2 stay outside this witness.",
+      "reason": "Campaign narrowing to amplitudes 1 and 2: quadratic weights 1/5 and 4/5, quartic weights 1/17 and 16/17, and agreement on equal amplitudes 1 and 1. The quantum-model selection gap stays open."
+    },
+    {
+      "node_id": "FQ-PRIMDIFF-QUOTIENT-KERNEL",
+      "review": "dag/derivations/evidence/results/FQ-PRIMDIFF-QUOTIENT-KERNEL/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement is exactly the general ZeroRel equivalence and report-partition facts the review rechecks, with inputs named."
+    },
+    {
+      "node_id": "FQ-QM207-231-FINITE-MAP-CONTROLS",
+      "review": "dag/derivations/evidence/results/FQ-QM207-231-FINITE-MAP-CONTROLS/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Twenty-five finite-map controls QM-207..QM-231 (phase fiber, readout, context parity, frame function, clock tower, Symanzik/BPHZ, Dirac Ward-Takahashi, vacuum polarization, Kravchuk/hydrogen, Page-Wootters/Tsirelson/Wigner, electroweak, QCD beta0, Regge, Conf_2 spin-statistics, Dirac-Coulomb/helium, tree-level QED, PPN, GHZ/Mermin, Chern parity) each compute an exact finite invariant over Q or Q(zeta_N) and name the completion step and residual import in its own row. They are on main (PR #1132 merged, 5c6706eba; QM-226..231 added by bfa800fe2, 3c3042143, 0c3532f3b). Each row lists what is NOT derived (e.g. non-triviality of tau, second measurement context, Gleason positivity closure, Stone strong continuity, Feynman-parameter measure, UV subtraction).",
+      "bottleneck": "The 25 controls are exact native computations. Lean restates three of them (a helium variational identity, a Conf_2 character count, one Klein-Nishina ratio).",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-SORKIN-READOUT-CLASS-QM208",
+      "review": "dag/derivations/evidence/results/FQ-SORKIN-READOUT-CLASS-QM208/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Inside the phase-blind family alpha|c|^2 + beta|c|^4, third-order Sorkin I3 vanishes identically iff beta = 0; over Z[zeta_12] the I3 = 0 rational readout cone R_{A,B} is classified and Galois-invariance selects equal embedding weights alpha = beta. Does not hold outside the polynomial family.",
+      "bottleneck": "Lean checks rational identities for the declared Z[zeta_12] readout family R_{A,B} (vanishing iff B = 0 on the two test vectors) and fixed positive minors. The full classification of the I3 = 0 cone and the Galois selection alpha = beta are not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-TENSOR-LU-RIVAL-EXCLUSION",
+      "review": "dag/derivations/evidence/results/FQ-TENSOR-LU-RIVAL-EXCLUSION/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "caveat_added",
+      "statement": "On Bool x Bool a bilinear, integer-homogeneous, Kronecker-normalized combining rule equals the pointwise product (bilinear_product_unique_on_bool_prod); the weaker interface has a dump-the-right-report rival u boxtimes v = (<0|v>+<1|v>) u, which fails local-unitary covariance (rival_fails_local_unitary_covariance).",
+      "bottleneck": "Stated in BilinearProduct.lean, HilbertWalkInterface.lean and CompositionTensorMub.lean. The setting is two Boolean factors; larger factor sets are not covered.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored."
+    },
+    {
+      "node_id": "FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY",
+      "review": "dag/derivations/evidence/results/FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "consistent",
+      "statement": "If norms N_n on Herm_0(n,C) satisfy N_m(Phi(X)) <= N_n(X) for every CPTP map Phi : M_n(C) -> M_m(C), then there is one c > 0 with N_n = c ||.||_1 on every nonzero space. Holds on the full stated channel and matrix domain; not a selection of that domain from primitive difference.",
+      "bottleneck": "In Lean for every dimension and every channel given in Kraus (operator-sum) form: lean4/TraceNormCptpMonotone.lean::TraceNormCptpMonotone.traceNorm_of_cptp_monotone, built with zero sorry and only propext, Classical.choice and Quot.sound (receipt dag/derivations/evidence/lean_receipts/campaign_fq-trace-norm-from-cptp-monotonicity_lean_replay.json). Kraus-form maps are shown trace preserving, Hermiticity preserving and completely positive in the module, so the hypothesis quantified over them is implied by the hypothesis over the full CPTP class. Not formalized and not needed: the converse Choi-Kraus statement that every CPTP map has a Kraus form. The trace norm is defined as the sum of the absolute values of the Mathlib eigenvalues of a Hermitian matrix.",
+      "reason": "2026-10-26 status audit lowered the node to OPEN because no Lean declaration stated the theorem. 2026-11-08: the full theorem is proved in lean4/TraceNormCptpMonotone.lean for every dimension and every Kraus-form channel; the review's narrowest claim (2x2 pinching, scale family) is subsumed, and the status returns to PROVED_LEAN."
+    },
+    {
+      "node_id": "FQ-TRACE-ZERO-DUALITY-K23",
+      "review": "dag/derivations/evidence/results/FQ-TRACE-ZERO-DUALITY-K23/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: Actual diagonal K23 primal/dual arrays have equal objectives6 and9/2 at unit defect scale, with correct polar balls and divergence. Native certificates bind each edge and potential. Lean checks scalar-shift invariance under a trace-zero hypothesis and the exact objective arithmetic.",
+      "bottleneck": "Unmet after the PFP review: Transport the explicit matrix/graph certificates to a full Lean matrix-norm duality/LP theorem. No scalar4/12 substitution, no general strong-duality theorem, and no publication correction is inferred from these local certificates. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "The K23 primal/dual values 6 and 9/2 are native certificates with no Lean theorem; Lean covers scalar-shift invariance and the objective arithmetic only."
+    },
+    {
+      "node_id": "FQ-TSIRELSON-SOS-Q-SQRT2",
+      "review": "dag/derivations/evidence/results/FQ-TSIRELSON-SOS-Q-SQRT2/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "On the declared bipartite carrier with A0=Z, A1=X, B0=(Z+X)/sqrt2, B1=(Z-X)/sqrt2 and |Phi+>, the CHSH operator satisfies two exact SOS inequalities and attains 2sqrt2; the witness lives in the real field Q(sqrt2) and is static, so complex U(1) phase and continuous time are not needed. Lean: unit-norm-squared-4 vectors over Z[sqrt2] with scaled CHSH sum 8.",
+      "bottleneck": "Lean exhibits four vectors over Z[sqrt2] with squared norm 4 whose scaled CHSH sum is 8 sqrt2 (q2_tsirelson_attainment). The two SOS operator inequalities are native exact checks, not Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-U1-TRANSPORT-N-TORSION",
+      "review": "dag/derivations/evidence/results/FQ-U1-TRANSPORT-N-TORSION/reviews/20261019_boundaries_audit/review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "N-torsion edge 1-cochain tau with values in mu_N in Q(zeta_N)^x: gauge classes Hom(H_1(G,Z), mu_N) have size N^{beta_1(G)}; relative report phase equals path holonomy tau(p1)tau(p2)^-1. Sign group {+1,-1} fails connectedness under \"not exponent two\"; Gaussian units and three-cycle meet it.",
+      "bottleneck": "Lean states gauge invariance of a triangle holonomy modulo N and small modular facts. The count N^beta_1(G) of gauge classes and the holonomy identity on general graphs are native exact checks on declared graphs, not Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "FQ-WEYL-FINITE-SCHRODINGER-IRREDUCIBILITY",
+      "review": "dag/derivations/evidence/results/FQ-WEYL-FINITE-SCHRODINGER-IRREDUCIBILITY/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For every n >= 1 and every field K, an (n+1) x (n+1) matrix that commutes with a diagonal clock matrix with distinct eigenvalues and with the cyclic shift is scalar. In particular, for odd prime d the clock and shift matrices over Q(zeta_d) have scalar commutant.",
+      "bottleneck": "Stated in WeylCommutant.lean (clock_shift_commutant_scalar). Irreducibility of the Schrodinger representation follows by Schur's lemma, and the Weyl commutator X^a Z^b X^-a Z^-b = omega^(-ab) I is a separate computation; neither is a cited Lean declaration. No statement for infinite dimension.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean."
+    },
+    {
+      "node_id": "GP-DROP-ONE-CENSUS",
+      "review": "dag/derivations/evidence/results/GP-DROP-ONE-CENSUS/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Statement is a census, not a necessity theorem, as the review confirms."
+    },
+    {
+      "node_id": "GP-FIN-GAUSS-MATRIX-ALGEBRA",
+      "review": "dag/derivations/evidence/results/GP-FIN-GAUSS-MATRIX-ALGEBRA/reviews/20261019_structure_audit/review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Review rechecks the Gauss-integer matrix recovery in general on the source enumeration interface; M_n(C) is already excluded."
+    },
+    {
+      "node_id": "GP-GAP-EXACT-DUALITY",
+      "review": "dag/derivations/evidence/results/GP-GAP-EXACT-DUALITY/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "COMPUTATIONALLY_CHECKED",
+      "statement": "Reviewed scope: A complete nine-witness rational l1 dual control has exact zero gap; Lean establishes the literal triangle/positive-sign identities.",
+      "bottleneck": "Unmet after the PFP review: Construct the actual QM080 primal/dual quotient maps, hypotheses and attainment proof. This two-coordinate support function is not the general quotient theorem or a revalidation of the source K2,3 model. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "Statement claims the QM_080 Theorem 5-6 certificate; the review supports a nine-witness two-coordinate l1 control and literal triangle identities in Lean, not the quotient maps or attainment."
+    },
+    {
+      "node_id": "GP-IMPORT-CIRCLE-U1",
+      "review": "dag/derivations/evidence/reviews/pr_391_current_scope_review.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The circle group U(1), a continuous one-parameter phase group, and a selector for that circle remain imported. The sign, Gaussian-integer pair and three-cycle examples neither construct U(1) nor rule it out.",
+      "reason": "Current source review covers the sign-square lemma and the explicit pair and cycle computations. These examples do not discharge the original circle-group import; IMPORTED_ASSUMPTION is retained."
+    },
+    {
+      "node_id": "GP-IMPORT-COMPLEX-FIELD",
+      "review": "dag/derivations/evidence/reviews/pr_390_current_scope_review.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The example rules out Gaussian-integer eigenpairs for this one matrix. A spectral theorem after extending scalars to a complete complex field, and a derivation or selection of that field from primitive difference, remain imported. This obstruction does not prove that completion or the complex numbers are uniquely necessary; the cyclotomic ring Z[zeta_n] remains a recorded discrete substitute.",
+      "reason": "Current review covers the Gaussian-integer non-unit and fixed-matrix obstruction with all variables restricted to Gaussian integers. The complete complex-field target stays IMPORTED_ASSUMPTION."
+    },
+    {
+      "node_id": "GP-IMPORT-CONTINUOUS-TIME",
+      "review": "dag/derivations/evidence/results/GP-IMPORT-CONTINUOUS-TIME/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Continuous time, a topology, a one-parameter unitary group and Stone's theorem stay imported. The Boolean toggle and the two Gaussian-integer interpolants at scale 4 are one finite case. A rational Cayley transform and a hyperoctahedral residue stay outside this case.",
+      "reason": "Boolean toggle has no square root on the two labels, and two Gaussian-integer interpolants square to the scale-4 swap and differ at one input. Continuous time and Stone's theorem stay imported.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-STONE-CONTINUOUS-TIME/runs/20261020T225000Z_discrete_time_spec"
+      ]
+    },
+    {
+      "node_id": "GP-IMPORT-CONTINUUM-HILBERT",
+      "review": "dag/derivations/evidence/results/GP-IMPORT-CONTINUUM-HILBERT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The transition from a finite presented carrier, with integer weights and finite report labels, to a continuous infinite-dimensional Hilbert space stays imported. Scalar-field selection, l2 uniformity, a verified topology, a Cauchy completion and the lift of bounded exact operators stay imported. The completion record sits at FQ-CONTINUUM-HILBERT-LIFT-CONSTRUCTION (runs 20261020T230000Z_completion and 20261021T003000Z_lift_steps). QM_122 section 6 refuses that transition, and the QM_020 demotion box fences it. The length-4 window and the finite power-of-four identity are one finite case.",
+      "reason": "The length-4 window (8, 4, 2, 1) and the identity 3 * sumPow4 n + 1 = pow4 n are one finite case. Scalar-field selection, l2 uniformity and a Cauchy completion stay imported.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261020T230000Z_completion",
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps"
+      ]
+    },
+    {
+      "node_id": "GP-IMPORT-CPTP-CLASS",
+      "review": "dag/derivations/evidence/results/GP-IMPORT-CPTP-CLASS/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The class of completely positive trace-preserving maps on a Hilbert space is not derived. Choi positivity, Kraus form and a Stinespring realization of that class stay imported. The Boolean collapse, the integer mass image and the four ancilla-false reversible dilations are one finite case. This mass image is a stochastic-kernel population shadow in the sense of QM_082, and it is not that channel class.",
+      "reason": "Boolean collapse, the integer mass image and four ancilla-false reversible dilations are recorded. The Hilbert-space channel class stays imported."
+    },
+    {
+      "node_id": "GP-IMPORT-GLEASON",
+      "review": "dag/derivations/evidence/results/GP-IMPORT-GLEASON/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Uniqueness of the Born quadratic form for dimension at least 3, under noncontextuality, sigma-additivity and continuity, stays imported. The two-label disagreements do not refute that uniqueness under those hypotheses. Quartic readout under scale-2 frame additivity stays outside this slice.",
+      "reason": "Campaign narrowing records the two-label dimension failure and the unit-effect pairings 5 and 5 together with the false-indicator pairings 4 and 1. Status stays IMPORTED_ASSUMPTION.",
+      "review_digest": {
+        "verdict": "scoped_two_label_pairing_reviewed",
+        "narrowest_claim": "On the two-label host, 2 < 3 and 3 ≤ 2 fails, and no three pairwise distinct labels exist. Amplitudes 2 on the false label and 1 on the true label have squared weights 4 and 1. The unit effect pairs both readout orders with 5. The false-indicator pairs as 4 in the direct order and as 1 after swapping the effect.",
+        "does_not_support": "Uniqueness of the Born quadratic form for dimension at least 3 under noncontextuality, sigma-additivity and continuity, or a refutation of that uniqueness.",
+        "next_test": "Admit the Gleason hypotheses and a host with at least three labels before treating Born uniqueness as derived."
+      },
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit",
+        "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean",
+        "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier"
+      ]
+    },
+    {
+      "node_id": "GP-IMPORT-TENSOR-PRODUCT",
+      "review": "dag/derivations/evidence/results/GP-IMPORT-TENSOR-PRODUCT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "reason": "Finite Bool-by-Bool agreement and a dump-right rival are recorded; Hilbert-space uniqueness stays imported.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/tensor_composition_validation.json",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+        "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+      ],
+      "bottleneck": "The Hilbert-space tensor product is not derived as the unique way to combine systems. The agreement above uses additivity, integer homogeneity and the identity tag (i, j) on one Bool-by-Bool host. The dump-right map is a same-host rival whose tag collapses the second Boolean factor, so a weaker tag does not select the pointwise product. A second presented carrier and a physical composition rule stay imported (QM_122 7.1 item 1)."
+    },
+    {
+      "node_id": "IMPL-FSP-SWITCHING-NORMAL-FORM-NF002",
+      "review": "dag/derivations/evidence/results/IMPL-FSP-SWITCHING-NORMAL-FORM-NF002/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Review audited four declared graphs; the current node text (owned by the application sync) cites lean4/SwitchingNormalForm.lean and its T1-T5 and enumeration symbols, which supersede the review.",
+      "superseded_by": [
+        "lean4/SwitchingNormalForm.lean"
+      ]
+    },
+    {
+      "node_id": "IMPL-LGGR-FINITE-RESULTS-LEAN",
+      "review": "dag/derivations/evidence/results/IMPL-LGGR-FINITE-RESULTS-LEAN/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Not covered by the PFP review: Prove the external Rust gate/representation and arbitrary LP/cycle refinements. Proposition II-open and physical-selection claims remain open; a census/route partition is not this proof.",
+      "reason": "Statement says finite results only; its bottleneck claimed the Rust gate equivalence is mechanized, which the review does not support."
+    },
+    {
+      "node_id": "IMPL-THYMUS-SCREENING-SOUNDNESS",
+      "review": "dag/derivations/evidence/results/IMPL-THYMUS-SCREENING-SOUNDNESS/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For a screening predicate d and a sealed panel, the screen admits the panel iff d holds on every panel member, and an admitted panel has no false positives under d.",
+      "bottleneck": "Stated in ThymusScreening.lean (thymus_admit_iff, self_panel_soundness). It concerns the repository's screening tool, not quantum mechanics.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean."
+    },
+    {
+      "node_id": "L1-CHAIN-D1D0-AXIOM",
+      "review": "dag/derivations/evidence/results/L1-CHAIN-D1D0-AXIOM/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Admitted primitive; the review adds triangle d1 d0 arrays with flat and non-flat controls."
+    },
+    {
+      "node_id": "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009",
+      "review": "dag/derivations/evidence/results/L1-DENSITY-LIFT-SIGNED-SQRT-PUB009/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "For an l1 residual v with mass M(v) > 0, psi(v)_i = sgn(v_i) sqrt(|v_i| / M(v)) gives the rank-one real projector rho(v) = psi psi^T, a real L2 lift. The alignment statistic Xi = (1/2) ||rho(h*) - rho(phi*)||_tr is strictly below 1 by complementary slackness. Xi depends on coordinate order and is undefined at zero residual. It does not derive QM.",
+      "bottleneck": "The bound Xi < 1 is not in Lean. The cited Lean states only that a sum of squared differences of three integers is nonnegative and vanishes on a constant triple. The construction of psi(v) and rho(v) is a definition.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "L1-FRAMEWORK-KKT-CERT",
+      "review": "dag/derivations/evidence/results/L1-FRAMEWORK-KKT-CERT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean.",
+      "statement": "For integer lists of equal length: if a dual vector z is annihilated by every coboundary (z . (coboundary p') = 0 for all p'), satisfies the capacity bound |z_i| <= w_i, and closes the gap (sum w_i |r_i| = z . omega), then sum w_i |r_i| is a lower bound: sum w_i |r_i| <= sum w_i |(omega + coboundary(p'))_i| for every p'. The theorem does not assume that r is feasible (r = omega + coboundary(p) for some p); only a feasible r attains the minimum. Without feasibility the conclusion can hold for a non-feasible r: omega = [1], coboundary = 0, w = [1], z = [0], r = [0] meets every hypothesis, yet the only feasible residual is [1].",
+      "bottleneck": "Stated over integer lists in lean4/Imported/L1ObstructionFramework/lp_general_certificate.lean (general_finite_certificate_optimality). The real-vector version is weak LP duality and is not in Lean. The 3-step iterator in the same paper is REFUTED per its ledger."
+    },
+    {
+      "node_id": "L1-GS000-EDGEWISE-L1",
+      "review": "dag/derivations/evidence/results/L1-GS000-EDGEWISE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "statement": "Under H1-H5 the aggregate seminorm is an edgewise weighted l1 sum (Thm 1), with orbit-constant weights under graph symmetry (Thm 2); with edge-transitivity the weights collapse to unweighted l1 (Thm 3). Counterexamples CE1-CE5 show each axiom is used.",
+      "bottleneck": "Lean states only fixed small cases: a two-edge weighted l1 sum, a three-coordinate seminorm that is additive and homogeneous by hypothesis, and the l-infinity counterexample on two coordinates. Theorems 1 to 3 under H1-H5 on a general edge set, and the counterexamples CE1-CE5, are not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored."
+    },
+    {
+      "node_id": "L1-GS001-GAUGE-L1",
+      "review": "dag/derivations/evidence/results/L1-GS001-GAUGE-L1/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "A faithful, edge-additive, maximal bounded-linear symmetry on the gauge presentation gives weighted l1 as the outer aggregation. Alternative route to l1 to L1-GS000-EDGEWISE-L1, with a different hypothesis set.",
+      "bottleneck": "Checked slice (L1SignedPermutationGauge), two integer coordinates only: On two integer coordinates, for all integers x, y, and k and every coordinate swap and pair of coordinate signs, the aggregate |x| + |y| is unchanged by that signed permutation, equals |x| + |0| plus |0| + |y|, and after scaling both coordinates by k equals |k| times (|x| + |y|). The eight signed permutations send (1, 2) to (1, 2), (-1, 2), (1, -2), (-1, -2), (2, 1), (2, -1), (-2, 1), and (-2, -1), and these eight pairs are distinct, so equal images of (1, 2) force equal bit choices. For natural weights w1 and w2, w1 |x| + w2 |y| is unchanged by swapping the two coordinates for every integer pair if and only if w1 = w2, and in that case it equals w1 times (|x| + |y|). The weights 1 and 2 give 1 on (1, 0) and 2 on (0, 1). The pairs (3, 4) and (5, 0) both have squared length 25, and their aggregates are 7 and 5. A faithful, edge-additive, maximal bounded-linear symmetry on a general gauge presentation is not derived, and weighted l1 is not obtained as that symmetry outer aggregation. Route L1-R-GS001 from L1-OBSERVER-AXIOMS-H1-H5 stays GAP_NO_DERIVATION. The conditional norming package in gs001_maximal_symmetry_direction_independence_and_gauge_proportionality remains a hypothesis package.",
+      "reason": "2026-10-26 status audit kept this node OPEN. The target statement is restored; the two-coordinate signed-permutation shadow in L1SignedPermutationGauge is recorded in the bottleneck. The general maximal bounded-linear classification stays outside that shadow.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "L1-IMP-COMPLEX-FIELD",
+      "review": "dag/derivations/evidence/results/L1-IMP-COMPLEX-FIELD/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported node; the review adds exact Q(i) controls. A later complex-carrier run constructs the completion.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261020T230000Z_completion",
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps"
+      ]
+    },
+    {
+      "node_id": "L1-IMP-HAAR-INDEPENDENT-PHASES",
+      "review": "dag/derivations/evidence/results/L1-IMP-HAAR-INDEPENDENT-PHASES/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported node; the review adds C4 intensity tables and states C4 cancellation is not a Haar construction."
+    },
+    {
+      "node_id": "L1-IMP-HILBERT-INNER-PRODUCT",
+      "review": "dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Review predates the sector-form uniqueness run (#125); current node text derives the form up to scale from two sector laws and already cites it.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form"
+      ]
+    },
+    {
+      "node_id": "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS",
+      "review": "dag/derivations/evidence/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported node; the review adds Boolean linear-extension controls. The later operator-lift run lifts bounded exact operators.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261020T230000Z_completion",
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps"
+      ]
+    },
+    {
+      "node_id": "L1-IMP-ORTHOGONAL-ADDITIVITY",
+      "review": "dag/derivations/evidence/reviews/pr440_statement_review_20261026.json",
+      "scope_effect": "statement_narrowed",
+      "reason": "Correct the missing symmetry premise and add one nonsymmetric coefficient-matrix counterexample; preserve CONDITIONAL status and historical review provenance.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form"
+      ],
+      "extra_reviews": [
+        "dag/derivations/evidence/results/L1-IMP-ORTHOGONAL-ADDITIVITY/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "statement": "For a sector-additive rational coefficient matrix, the sum of each off-diagonal pair is zero and the quadratic readout equals the sum of the diagonal squares. Symmetry of the matrix is a further hypothesis before each off-diagonal entry is zero. On the 2 by 2 integer matrix with entries 1, 1, -1 and 1, the off-diagonal pair sums to 0, neither off-diagonal entry is 0, and for every integer pair a, b the quadratic form equals a*a + b*b, which equals the sum of the forms on (a, 0) and (0, b). Probability additive on arbitrary orthogonal frames, and projection measures, stay supplied.",
+      "bottleneck": "The 2 by 2 matrix is one witness that a sector-additive form can keep a nonzero off-diagonal entry when the pair sums to zero. Frame additivity on arbitrary orthogonal frames, projection measures, and Gleason-type uniqueness stay supplied. Sector additivity of the quadratic readout on a general carrier remains the hypothesis transcribed from l1 additivity. AuthorityEffect: None."
+    },
+    {
+      "node_id": "L1-IMP-SQRT-FIELD",
+      "review": "dag/derivations/evidence/results/L1-IMP-SQRT-FIELD/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported node; the review adds normalized-square classification. Later Hilbert-lift runs construct the scalar field and l2 model.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261020T230000Z_completion",
+        "dag/derivations/evidence/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps"
+      ]
+    },
+    {
+      "node_id": "L1-IMP-U1-PHASES",
+      "review": "dag/derivations/evidence/results/L1-IMP-U1-PHASES/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported node; the review adds relative-phase readouts and sign controls. Later U(1) runs construct parts of the circle.",
+      "superseded_by": [
+        "dag/derivations/evidence/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean"
+      ]
+    },
+    {
+      "node_id": "L1-OBSERVER-AXIOMS-H1-H5",
+      "review": "dag/derivations/evidence/results/L1-OBSERVER-AXIOMS-H1-H5/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Admitted primitive; the review adds rival-defect controls and states samples do not establish the axioms in general."
+    },
+    {
+      "node_id": "L1-OPERATOR-LIFT-TRACE-EMBED-013",
+      "review": "dag/derivations/evidence/results/L1-OPERATOR-LIFT-TRACE-EMBED-013/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "statement": "For integer lists v the diagonal trace norm equals sum |v_i| (trace_norm_eq_mass). Scaling by c != 0 keeps the normalized absolute weights and, for |c|>1, raises the mass. Reconstruction without an admitted mass returns failure. The real operator embedding is not constructed in Lean. C05: the trace embedding carries no physical state or quantum claim.",
+      "bottleneck": "Lean states only that the diagonal trace norm of an integer list is the sum of absolute values (trace_norm_eq_mass). The scaling and reconstruction clauses are native checks; the Banach-space embedding, injectivity and fibre statements are not formalised.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM002-O022A-PHI1-QUOTIENT",
+      "review": "dag/derivations/evidence/results/L1-QM002-O022A-PHI1-QUOTIENT/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "For a finite-dimensional repair packet with c = d0, Phi1([x]) equals the Banach-quotient norm of the cofiber shadow. The Lean statement named in the ledger is definitional, so the analytic identity is carried by the prose proof only. The unrestricted CODA-A bridge is refused / OPEN.",
+      "bottleneck": "The identity Phi1([x]) = Banach-quotient norm is not in Lean (the source says its Lean statement is definitional). The cited Lean has the gauge-shift identity on one edge and additivity of an edge residual sum. The prose argument in the source paper has not been reviewed here.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "L1-QM003-C17-COMPOSABLE-FACTORIZATION",
+      "review": "dag/derivations/evidence/results/L1-QM003-C17-COMPOSABLE-FACTORIZATION/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Diagonal Markov-composable channels factor through the residual density carrier (qm003_c17_diagonal_composable_factorization), while Hadamard off-diagonal coherence separates matrix composition from diagonal multiplication.",
+      "bottleneck": "Lean states the 2x2 case: products of diagonal 2x2 integer matrices are diagonal with entrywise products, and the Hadamard matrix gives an explicit off-diagonal counterexample. General dimension and general Markov kernels are not in Lean.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM020-C10-BRANCH-LOCALIZATION",
+      "review": "dag/derivations/evidence/results/L1-QM020-C10-BRANCH-LOCALIZATION/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Branch-localization and many-worlds readings of the lifted phases are conjectures, not part of the QM_020 theorems.",
+      "bottleneck": "Interpretive readings (branch localization, many worlds) are not formalised. The cited Lean has 2x2 pinching and sign identities, which bear on dephasing but not on the readings.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "L1-QM020-THM1-DIRECT-NORMALIZATION",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM1-DIRECT-NORMALIZATION/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For a list w of rationals with nonzero total W, the normalized list P = w/W sums to one and normalizing P again returns P. For two lists w, w' with positive totals, P(w) = P(w') iff w' = c w for some rational c > 0. The ray criterion needs positive totals: with W < 0 the lists w and -w have the same normalization.",
+      "bottleneck": "Stated over List Rat in BornRedundancy.lean (listSum_normalize, normalize_idempotent, ray_quotient_classification). The source version, which asks only for a nonzero total in the ray criterion, is false for negative totals and is not claimed.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean."
+    },
+    {
+      "node_id": "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM2A-L1-ADDITIVITY-DEFECT/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For integers x and y, the l1 additivity defect D1(x, y) = |x| + |y| - |x + y| is zero iff x y >= 0, that is, iff x and y are not of strictly opposite sign.",
+      "bottleneck": "Stated for integer scalars in BornRedundancy.lean (D1_zero_iff_same_sign, D1_zero_iff_mul_nonneg). The coordinatewise vector version follows by summing over coordinates and is not separately in Lean. The l^p statements for p > 1 are not in Lean. The source phrase 'for disjoint supports' is dropped: on disjoint supports the defect is always zero.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The statement is the exact content of the cited Lean."
+    },
+    {
+      "node_id": "L1-QM020-THM2B-MINKOWSKI",
+      "review": "dag/derivations/evidence/reviews/pr_388_current_scope_review.json",
+      "scope_effect": "caveat_added",
+      "statement": "Strict l^p (p>1) subadditivity for two nonzero vectors with disjoint supports follows from standard Minkowski / strict convexity. The paper cites it as standard analysis.",
+      "bottleneck": "Real exponent p>1, a Minkowski comparison on real vectors, strict convexity, roots, and transport past this Nat square, cubic, and one disjoint pair stay outside the checked slice. A zero input is an equality case of the square expansion.",
+      "reason": "Nine current Lean theorems establish the natural-number square/cubic identities, positive square gap and zero-input controls. Retain IMPORTED_ASSUMPTION for the original real-p Minkowski obligation; the arithmetic slice does not discharge that import."
+    },
+    {
+      "node_id": "L1-QM020-THM3-ROW-SPARSITY",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM3-ROW-SPARSITY/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "A linear map that is descent-compatible (respects the l1 weight descent on a chosen sector basis, with phase rotation freedom) is monomial, i.e. strictly row-sparse. Lean covers the 2x2 real case.",
+      "bottleneck": "Lean states the 2x2 integer case: a 2x2 matrix is descent-compatible iff each row has at most one nonzero entry (descent_compatible_iff_row_sparse). The n x n statement is not in Lean, and 'monomial' (invertible) needs an injectivity or column condition the statement omits.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "statement": "Given a supplied lift c with |c_i|^2 = w_i (for example c_i = sqrt(w_i) e^{i theta_i}), |c_i|^2 / sum |c|^2 = w_i / sum w. So the Born-form probability of the lift equals the l1 normalization, and the lift is redundant for probability. Existence of the lift requires square roots (not available over Q in general) and a complex structure.",
+      "bottleneck": "The identity is the substitution |c_i|^2 = w_i in numerator and denominator, so it holds whenever sum w is nonzero. No cited Lean declaration states it: the cited Lean concerns a 2x2 discrete density with a two-outcome POVM and diagonal expectations on three sectors.",
+      "status": "PROVED_PROSE"
+    },
+    {
+      "node_id": "L1-QM020-THM5-PHASE-AVERAGED-SHADOW",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM5-PHASE-AVERAGED-SHADOW/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Under a chosen Hilbert lift with independent Haar-uniform phases, E |<u, psi(theta)>|^2 = sum |u_gamma|^2 w_gamma. Worked replay w=(2,1,1) gives 37/16. Rust replaces Haar by a declared finite phase group (decided for n <= 3). The paper says it must not be upgraded without full Hilbert and Haar discharge.",
+      "bottleneck": "Lean states the two-sector sign average ((a1+a2)^2 + (a1-a2)^2 + (-a1+a2)^2 + (-a1-a2)^2)/4 = a1^2 + a2^2 and the 2x2 diagonal pinching. Haar measure and independent continuous phases are not constructed; the worked value 37/16 is a native replay.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM020-THM6-P1-SCOPE-FENCE",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM6-P1-SCOPE-FENCE/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Additive sector weights alone do not force the quadratic Born form. One exact example witnesses this: the normalized readouts P_p(c)_i = |c_i|^p / sum_j |c_j|^p for p = 2 and p = 4 are both nonnegative, normalized and additive over sets of outcomes; they agree at (1,0) and (1,1) and differ at (1,2), where P_2 = (1/5, 4/5) and P_4 = (1/17, 16/17). This is a scope statement checked by exact computation, not a Lean theorem.",
+      "bottleneck": "Lean checks two numerical identities, 1^2 + 0^2 = 1^4 + 0^4 and (1^2 + 1^2)^2 != 1^4 + 1^4, which compare unnormalized sums only. Neither shows the normalized rules disagreeing: at (1,1) both normalized readouts are (1/2, 1/2). The disagreement at (1,2) is checked by exact computation (atlas/archive/finite_carriers_to_born/review_controls.rs), not in Lean. That the quartic rule is a normalized map with the same additive structure is a native check.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM020-THM6-P2-GLEASON",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM6-P2-GLEASON/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Imported firewall node; the review adds quadratic-frame identities and reconstruction in a known ansatz."
+    },
+    {
+      "node_id": "L1-QM020-THM7-REPRESENTATION-CAPACITY",
+      "review": "dag/derivations/evidence/results/L1-QM020-THM7-REPRESENTATION-CAPACITY/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "statement": "The Hilbert lift is probability-redundant (Thm 4) but dynamics-capable: it can host interference and reversible linear dynamics that l1 weights alone cannot. This is a capacity statement about the representation, not a derivation that physical dynamics are linear or unitary.",
+      "bottleneck": "Lean states one separation: two diagonal states with the same weights have the same plus/minus expectation at zero coherence and different ones at nonzero coherence c (qm020_thm7_representation_capacity). The capacity statement about reversible linear dynamics is not formalised.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM121-LADDER-RUNGS-2-6",
+      "review": "dag/derivations/evidence/results/L1-QM121-LADDER-RUNGS-2-6/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "Ladder over QM_020 rung 1: diagonal density (2), channels as stochastic kernels (3), path-sum as matrix power (4), superposition phase content as quotient fiber U(1)^(|E_w|-1) (5), interference as non-l1 cross term (6). The ceiling of the ladder is the C/U(1) carrier, Born-quadratic uniqueness (Gleason) and the continuum / unitarity limit, all imported.",
+      "bottleneck": "Lean checks fixed numerical instances of rungs 2 to 6 (one diagonal expectation, one diagonal matrix product, the Hadamard square, one cross-term inequality). The rungs as general statements are not in Lean; the ceiling imports stay imported.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM122-BORN-PAIRING-NONUNIQUE",
+      "review": "dag/derivations/evidence/results/L1-QM122-BORN-PAIRING-NONUNIQUE/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "A pairing exists (pairing_exists), a quartic rival to the quadratic pairing exists (quartic_rival), and uniqueness is not discharged (uniqueness_not_discharged, born_nonuniqueness_open). Under frame additivity the fourth power is excluded. Ordinary Gleason dimension is not matched by the two-label host (HilbertWalkGleason).",
+      "bottleneck": "Lean exhibits the pairing on one state and an explicit quartic rival on one state (pairing_exists, quartic_rival), which settles the existence claims. Exclusion of the fourth power under frame additivity is not in the cited Lean. uniqueness_not_discharged and born_nonuniqueness_open evaluate a declared Boolean flag and carry no mathematical content.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM122-CIRCLE-SELECTOR-BOUNDARY",
+      "review": "dag/derivations/evidence/results/L1-QM122-CIRCLE-SELECTOR-BOUNDARY/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "A sign carrier ({+1,-1}) suffices for the finite phase tasks tested (sign_carrier_suffices) and the circle is not forced: excluding the sign group needs an extra condition, and the circle itself stays imported.",
+      "bottleneck": "Lean states, for the declared finite carriers, that the sign group fails the connectedness condition while the Gaussian units and the order-3 cyclic group meet it, and that two states with equal weights have different coherent readouts. That the circle is not forced is a statement about the absence of a derivation, recorded in the bottleneck rather than proved.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "COMPUTATIONALLY_CHECKED"
+    },
+    {
+      "node_id": "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED",
+      "review": "dag/derivations/evidence/results/L1-QM122-LEFTOVER-MNC-NOT-RECOVERED/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "statement": "The finite Hilbert boundary from primitive difference does not recover ordinary M_n(C). Open: Gleason at n >= 3, CPTP, tensor uniqueness, circle, Python dual. Imports listed in section 7: complex scalars as a field, circle phases, Born uniqueness (Gleason), Hilbert tensor, CPTP, continuous time. HilbertWalkGleasonFinish gives a declared finish table, not a derivation.",
+      "bottleneck": "This node records that no derivation of M_n(C) exists here; that is not a theorem. The cited Lean is a census of a declared Boolean table and Gaussian-integer norm identities. The listed imports stay imported.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
+      "status": "OPEN"
+    },
+    {
+      "node_id": "L1-WDP-CH08-C01-REPLICA-L1",
+      "review": "dag/derivations/evidence/results/L1-WDP-CH08-C01-REPLICA-L1/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "statement": "l1 appears when aggregation over independent replicas is required to be extensive. WDP 8.5 states that l2 is not excluded by this argument.",
+      "bottleneck": "Finite replica additivity and degree-1 positive homogeneity mechanized over Q in WdpBatch5.lean; continuum Banach space characterizations remain outside finite scope.",
+      "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored."
+    },
+    {
+      "node_id": "L1-WDP-WINDOW-PHI1-GAMMA2",
+      "review": "dag/derivations/evidence/results/L1-WDP-WINDOW-PHI1-GAMMA2/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition node; the review confirms the flatness refusal and Gamma2/Phi1 with zero-denominator handling."
+    },
+    {
+      "node_id": "L1-WDP-WITNESS-MASS",
+      "review": "dag/derivations/evidence/results/L1-WDP-WITNESS-MASS/reviews/20261019_l1_import_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition node; the review confirms atom and cell normalization and refusal controls."
+    },
+    {
+      "node_id": "PG-GEN-COLLAPSE-AND-FIRST-SEPARATION",
+      "review": "dag/derivations/evidence/results/PG-GEN-COLLAPSE-AND-FIRST-SEPARATION/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "Reviewed scope: All 111 declared candidate sequences are replayed; no cost<2 response separates, six cost-two responses tie, and the two unary responses minimize the secondary arity sum.",
+      "bottleneck": "Unmet after the PFP review: Transport this bounded alphabet to arbitrary source Item arguments/arities and the full validResponse requirements; do not claim a global or physical minimum from a finite declared candidate set. The broader source statement is kept in pfp_review.prior_statement.",
+      "reason": "The cost-two floor and tie structure come from replaying 111 declared candidate sequences natively; the cited Lean shows only that a valid separating response exists."
+    },
+    {
+      "node_id": "PG-GEN-IRREFLEXIVE-DISTINCT",
+      "review": "dag/derivations/evidence/results/PG-GEN-IRREFLEXIVE-DISTINCT/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Cited given_distinct and irreflexive_endpoints state the claim for arbitrary relations; the premise is named."
+    },
+    {
+      "node_id": "PG-GEN-NO-RETURN",
+      "review": "dag/derivations/evidence/results/PG-GEN-NO-RETURN/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The complete five-field array and Boolean-mode source interpreter refinement, all finite partial histories, and strict source potential increase on actual regime changes now have local Lean proofs. External Python/Rust runtime/compiler and responder/license refinement remain separate.",
+      "reason": "Cited no_return, cycle_regime_const and ereplay_elems_lt_of_ne (read in the run input copy) state the claim for arbitrary histories; the review reproduced a conditional count version only and the atlas source is not in this checkout.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/campaign_pg-gen-no-return_lean_replay.json"
+      ]
+    },
+    {
+      "node_id": "PG-GEN-ONGOING-FEWEST-CHANGES",
+      "review": "dag/derivations/evidence/results/PG-GEN-ONGOING-FEWEST-CHANGES/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The complete source/wire state, Legal/WF/Step/Reach and cost refinement now covers merged names, arbitrary labels and every identification. Matching lower/upper bounds are transported for some initial writing and all-writing lower bounds. The unchanged original Second/Rename fails Lean 4.35.0; a separately scored compatibility proof port compiles. External runtime/compiler and serialization refinement remain separate.",
+      "reason": "Cited fewest_changes_A states matching bounds in the source library; the review checked 68-state tables and scalar algebra only, and the source library is not in this checkout.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/campaign_pg-gen-ongoing-fewest-changes_lean_replay.json"
+      ]
+    },
+    {
+      "node_id": "PG-GEN-ONGOING-OBSTRUCTION",
+      "review": "dag/derivations/evidence/results/PG-GEN-ONGOING-OBSTRUCTION/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Full source/wire Legal/WF/Step/Reach correspondence and exact obstruction iff statements now compile. A legal build is constructed in two steps, with a general two-step lower bound under the stated quotient-fixes-old-terms premise. An illegal diagnostic image is not a performed change. External runtime/compiler refinement remains separate.",
+      "reason": "Cited identify_legal_iff, adding_xrx_always_obstructed and remove_obstruction_first_or_last state the finite-game claims; the build-structure answer and minimality theorem are not formalized.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/campaign_pg-gen-ongoing-fewest-changes_lean_replay.json"
+      ]
+    },
+    {
+      "node_id": "PG-GEN-REGIME-EVENTS",
+      "review": "dag/derivations/evidence/results/PG-GEN-REGIME-EVENTS/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition node; the review confirms event and replay guards and that an event schema is not a derived mechanism."
+    },
+    {
+      "node_id": "PG-GEN-REWRITING-COMMUTATION",
+      "review": "dag/derivations/evidence/results/PG-GEN-REWRITING-COMMUTATION/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "General source step/history rewriting, exact costs and wire transports for injective natural term writings, and multi-step tracked obstruction persistence now compile via an explicit compatibility proof port. The original Second/Rename remains unchanged and fails its old proof scripts; no finite permutation census is promoted into the general result.",
+      "reason": "Cited Rename.lean theorems state the claims for arbitrary term rewritings; the review checked six permutations and a generic merge rewriting only, and the source library is not in this checkout.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/campaign_pg-gen-ongoing-fewest-changes_lean_replay.json"
+      ]
+    },
+    {
+      "node_id": "PG-GEN-SAMENESS-REFINEMENTS",
+      "review": "dag/derivations/evidence/results/PG-GEN-SAMENESS-REFINEMENTS/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "statement": "Derivations 22-25 sameness refinements (together pairs, raising terms, filled terms, filled triples) and their loop, two-way, and triangle circulation invariants are mechanized in Twentysecond..Twentyfifth and WdpBatch4.lean.",
+      "bottleneck": "Claim ledgers 22-25 inventoried and sameness refinement invariants mechanized in Twentysecond..Twentyfifth and WdpBatch4.lean; continuum limits remain outside scope.",
+      "reason": "WDP Batch 4 mechanization: Twentysecond..Twentyfifth Lean libraries and WdpBatch4.lean mechanize the sameness hierarchy and its cohomological invariants."
+    },
+    {
+      "node_id": "PG-GEN-SUPPLY-ERASURE",
+      "review": "dag/derivations/evidence/results/PG-GEN-SUPPLY-ERASURE/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The five-field array/copy/source representation, all finite partial histories, both readings and state-dependent token erasure now have local Lean evidence. Runtime/compiler refinement of Python and Rust and the Alpha responder license protocol remain separate.",
+      "reason": "Cited replayE_filter_supply states the erasure claim for arbitrary histories; the review asks for the partial-failure and five-field Regime bridge and the source library is not in this checkout.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/campaign_pg-gen-supply-erasure_lean_replay.json"
+      ]
+    },
+    {
+      "node_id": "PG-GEN-SUPPLY-NO-OP",
+      "review": "dag/derivations/evidence/results/PG-GEN-SUPPLY-NO-OP/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The five-field array/copy/source representation, all finite partial histories, both readings and state-dependent token erasure now have local Lean evidence. Runtime/compiler refinement of Python and Rust and the Alpha responder license protocol remain separate.",
+      "reason": "Cited supply_no_op states the claim for arbitrary regimes; the source Regime representation bridge is not proved by the review and the source library is not in this checkout.",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/campaign_pg-gen-supply-erasure_lean_replay.json"
+      ]
+    },
+    {
+      "node_id": "PG-MSS0-ONLY-DIAMOND",
+      "review": "dag/derivations/evidence/results/PG-MSS0-ONLY-DIAMOND/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "Definition node; the review confirms the declared eligibility controls and the structural-only authority ceiling."
+    },
+    {
+      "node_id": "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE",
+      "review": "dag/derivations/evidence/results/L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "Over Z[i] with the unnormalized two-sector Hadamard readout (|a+b|^2, |a-b|^2): for any nonzero Gaussian amplitudes a, b no function of the phase-blind weights (|a|^2, |b|^2) determines the readout on the product of the weight fibers (rotation by i or by -1 suffices); mixing doubles the total weight and the readout difference is 4 Re(a conj b); a zero first or zero second sector makes the readout descend. The source witnesses (1,1)/(1,-1) are instances. Complex Hilbert amplitudes, normalized or projective states, more than two sectors, other mixes and the link to the Vec GaussInt Bool declarations (H008/H010) are not covered.",
+      "bottleneck": "Z[i] -> C embedding and the identification with the source H008/H010 declarations are not formalised; normalized/projective readout with n>=3 sectors and non-Hadamard unitary mixes are open.",
+      "reason": "Kernel and checker establish non-descent for every pair of nonzero Gaussian-integer amplitudes under the unnormalized two-sector Hadamard readout, not for normalized/projective complex states; the source cited only the (1,1)/(1,-1) witnesses.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
+      "review": "dag/derivations/evidence/results/L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "statement": "Sectors are residual sectors with declared finite nonnegative masses mu(s), total M > 0. The carrier is the weight vector w. No derivation of w from the Phi1 / Gamma2 residual is given in the sources read: w is an input to QM_003, QM_012 and QM_020.",
+      "bottleneck": "The general n-cycle, the weighted L1 form with declared masses, the sum-of-squares reading of Gamma2, and any selector other than these two length-4 holonomy checks stay open. The pairs (2, 0) and (0, 2) are one witness that a common coordinate sum does not fix the pair.",
+      "reason": "The cited Lean theorems are fixed C4 instances and a list-sum bound; the new kernel result is non-derivability of the sector weights on the unweighted n-cycle only, and the weighted form of the source is not treated (a unique minimal-mass edge gives a unique minimizer).",
+      "superseded_by": [
+        "dag/derivations/evidence/lean_receipts/campaign_l1-residual-sector-weights-declared_lean_replay.json"
+      ],
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "L1-U1-SELECTOR-OTHER-SEGMENT",
+      "review": "dag/derivations/evidence/results/L1-U1-SELECTOR-OTHER-SEGMENT/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "status_lowered",
+      "status": "OPEN",
+      "statement": "Pointer to QM_028 / QM_062 (owned by another segment): selection of C and U(1) from finite carriers is not established here. The only general fact proved in this repository for it is that the torsion of the unit Gaussian rationals {(x,y) in Q^2 : x^2+y^2=1} is exactly mu_4 (U1SelectorSegment.circle_torsion_iff), so every finite phase group inside Q(i) lies in mu_4; a general finite-field/ring classification, cyclotomic extensions, completion and continuity remain open. Separate modulo-7 result: On the integers modulo 7, with product (a, b) * (c, d) = (a*c - b*d, a*d + b*c), the pairs (x, y) with x*x + y*y = 1 are exactly the powers g^0 through g^7, in exponent order, for g = (2, 2): (1, 0), (2, 2), (0, 1), (5, 2), (6, 0), (5, 5), (0, 6) and (2, 5). The next power g^8 is (1, 0), and g^1 through g^7 all differ from (1, 0). The count 8 equals 7 + 1 and is not 4.",
+      "bottleneck": "Selection of C and U(1) from finite carriers proper (finite fields/rings, cyclotomic extensions, completion, continuity) is not derived; the pointer target in QM_028 / QM_062 is unresolved. Only the explicit modulo-7 carrier and its stated operations are covered. The Nat subtraction encoding agrees with integer subtraction only on the bounded residue domain. Selection of C or U(1), general prime or ring classification, cyclotomic fields, completion and continuity remain open; the older Gaussian-rational torsion result is retained separately.",
+      "reason": "The node is a pointer to QM_028/QM_062; its cited Lean witnesses are fixed small instances and a Boolean flag. The only general fact established here is the torsion of the unit Gaussian rationals (mu_4), which does not select C or U(1).",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "L1-WDP-REALIFICATION-J",
+      "review": "dag/derivations/evidence/results/L1-WDP-REALIFICATION-J/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Selection of J not derived (see L1-U1-SELECTOR-OTHER-SEGMENT). Lean for Thm 1/2 now exists (RealificationJ.lean). Positivity, states sigma = R(rho)/2 and the pair-model vs Mathlib complex-matrix identification are unpaid.",
+      "reason": "Statement supported and now kernel-checked for the declared pair model of complex matrices (Theorems 1 and 2); J, states sigma = R(rho)/2, positivity and the identification with Mathlib complex matrices are not covered.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-OBLIGATION-MONOID",
+      "review": "dag/derivations/evidence/results/PG-OBLIGATION-MONOID/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "Obligation counter vectors Fin k -> Nat under pointwise sum form the free commutative monoid on k obligation ids (cancellative, not a group for k >= 1); with a count bound the checked combine is associative with equal definedness on both bracketings; a re-declared copy of the source four-event, three-counter trace is a monoid homomorphism from event lists, and in an unbounded k-id ledger model every successful generate/discharge run from the empty ledger ends valid. That Genesis events or S(n) maps carry generated/discharged vectors as monoid morphisms (TFQ-0342) is not established.",
+      "bottleneck": "Genesis events and S(n) maps carrying context-independent generated/discharged vectors (PG-GAP-EVENT-OBLIGATION, TFQ-0342); Ev/evOb is a copy of the source table, not derived, and is unlinked by any theorem to PrimGenEvent/eventObligation; the Lean abstract-k ledger is unlinked to the three-id u64 Python/Rust ledger.",
+      "reason": "Kernel results concern the counter monoid, a re-declared copy of the source event table and an abstract ledger; the source declare_then_assert floor is a counter inequality, not an ordering, and Genesis events being monoid morphisms stays unproved.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-SN-CARRIER",
+      "review": "dag/derivations/evidence/results/PG-SN-CARRIER/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For a Lean restatement of the pinned restricted S(n) model over any glyph alphabet G, the section lift of base presentations is injective with the retraction as left inverse at every stage (old-image law), and its image has 1 + g + 3 g^2 points; the unrestricted lift of SnCarrierDischarge is not injective, admits no recovery and sends the refusal token to the ground presentation, which is the interface to which the WDP-P001-019 defects belong; the advertised carrierCard table is a declaration that is not derived from the model and differs from the stage-independent base total at stages 0, 2, 3 for every g (and at stage 1 unless g = 0); the index-zero carrier is empty by declaration.",
+      "bottleneck": "A corrected cardinality theorem deriving Carrier n from the lift image or the stage-n shape set (the stage of the directed cut must be settled by the source), off-image refusal completeness (PG-SN-OFF-IMAGE-REFUSAL), and identification of the restatement with the pinned types at G = Glyph; the source old_image_base still reports Classical.choice.",
+      "reason": "Kernel results are about a Lean restatement of the pinned restricted S(n) model: the old-image law and injectivity hold, the unrestricted lift of the discharge file is not injective, and the advertised carrier cardinalities are a declaration not derived from the model; the WDP-P001-019 conflict concerns the unrestricted interface and a separate type.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-ADMISSION-FLOOR",
+      "review": "dag/derivations/evidence/results/PG-ADMISSION-FLOOR/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "consistent",
+      "reason": "The statement is supported and generalized (cut exists iff two distinct points; exact converse for law targets); no result changes its scope. The law is still not derived from <> or Real_0.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-CHAIN-RETRACTION",
+      "review": "dag/derivations/evidence/results/PG-CHAIN-RETRACTION/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The bridge from declared inclusions to the Genesis/WDP growth statement (WDP-CH04-N02) on an actual Genesis/WDP complex pair; full-complex formalisation of the two named cases; non-linear retractions.",
+      "reason": "Injectivity under a chain retraction is kernel-checked over any ring; the two named non-examples are modelled as degree fragments and the source impossibility theorems take their key facts as hypotheses; the bridge to WDP-CH04-N02 on an actual Genesis complex pair is open.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-COLLAPSE-BARRIER",
+      "review": "dag/derivations/evidence/results/PG-COLLAPSE-BARRIER/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Choice and existence of the added tag for the actual inscription strings <a>, <ab>, <aa> of the Pre-Genesis paper under the supplied decoder; the empty-alphabet case (empty X) and Z empty are native conventions, not kernel theorems.",
+      "reason": "The barrier is kernel-checked and nearly tautological; the converse needs an inhabited task codomain; the DAG-cited aggregate theorem is a bundle of fixed instances and is not the barrier.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-DEMAND-ACCOUNTING",
+      "review": "dag/derivations/evidence/results/PG-DEMAND-ACCOUNTING/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For finite sets, |(W minus D) union B| = |W| - |D| + |B| (integer arithmetic) holds when D is a subset of W and the births B avoid the survivors W minus D (births may coincide with discharged elements); in general the identity holds iff |D minus W| = |(W minus D) cap B|, so exactly one violated hypothesis always breaks it and both violated hypotheses can cancel; natural-number truncation can mask a violated subset hypothesis; the identity imposes no constraint on a sequence of counts (the displayed survivor sequence is a chosen ledger example). Proved for Finsets; the list-register readings of Paper.lean and Paper001.lean are not re-proved beyond the filter-based length and Nodup statements.",
+      "bottleneck": "The engine wrapper over preservation.demand_step is not connected; the identification of the active count with the cumulative history is not addressed.",
+      "reason": "The identity is exact for finite sets under the two hypotheses; dropping exactly one never permits it, both dropped can cancel, natural-number truncation masks a violated subset hypothesis, and the identity imposes no constraint on a count sequence.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-FREE-MONOID-NONISO",
+      "review": "dag/derivations/evidence/results/PG-FREE-MONOID-NONISO/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "Free monoids on alphabets of different finite sizes are not isomorphic (a monoid isomorphism induces a bijection of alphabets via atoms; in general FreeMonoid a is isomorphic to FreeMonoid b iff a and b are in bijection), and discrete categories with different finite object counts are not equivalent. The underlying sets of nonempty free monoids are in bijection, so a numeral/alphabet re-presentation can be a set bijection but cannot be an isomorphism of the free-monoid multiplication or an equivalence of discrete categories; other structures are not addressed.",
+      "bottleneck": "The obstruction is multiplicativity via atoms, not cardinality; Classical.choice is used for the isomorphism-to-alphabet-bijection direction; structures other than free-monoid multiplication and discrete categories are unaddressed.",
+      "reason": "Non-isomorphism is of the free-monoid multiplication and non-equivalence of discrete categories; a bare set bijection between the underlying sets exists, so the obstruction is multiplicativity via atoms, not cardinality.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-HISTORY-REPORT-CRITERION",
+      "review": "dag/derivations/evidence/results/PG-HISTORY-REPORT-CRITERION/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "A question over histories factors through the report image iff it is constant on report fibers, and the factorization is unique on the image (the extension to all reports is unique iff the report is surjective or the answer set is trivial). The direction constancy => factoring is proved from a selector of fiber representatives without any axiom, and with Classical.choice for an arbitrary report; a choice-free version for explicitly listed histories is PG-PREGEN-CONSTRUCTIVE-SUMMARY; necessity of choice for arbitrary history types is not decided.",
+      "bottleneck": "Whether Classical.choice is necessary for constancy => factoring on arbitrary history types is undecided.",
+      "reason": "The criterion is kernel-checked; constancy implies factoring is proved from a selector of fiber representatives and with Classical.choice; a choice-free listed-history version exists (PG-PREGEN-CONSTRUCTIVE-SUMMARY); necessity of choice is undecided.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-INERT-DIAMOND",
+      "review": "dag/derivations/evidence/results/PG-INERT-DIAMOND/reviews/20261021_batch01a_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "The identification '<> = Real_0 = Difference join Structure' remains without derivation; the model covers three of six events and its correspondence to admission.rs is by reading.",
+      "reason": "Definition node: only consistency and independence of the inert-inscription reading are shown in a stipulated three-event model (supply is the identity by rule); the identification with Real_0 is not modelled.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-OLD-IMAGE-INJECTIVE",
+      "review": "dag/derivations/evidence/results/PG-OLD-IMAGE-INJECTIVE/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "If a lift u : A -> B has a typed recovery r : B -> A + E with r(u a) = inl a for all a, then u is injective (all types); conversely, for E = Unit, every injective u has such a recovery, and for finite types there are (|A|+1)^(|B|-|A|) of them. Off-image rejection and observation preservation do not follow from the law (general statements). For obstruction repair only persistence of a Boolean predicate through the identity lift is shown; no repair notion is defined.",
+      "bottleneck": "Off-image refusal is PG-SN-OFF-IMAGE-REFUSAL; a definition of obstruction repair for a lift is still missing, so the repair clause of the source statement is open.",
+      "reason": "Injectivity from a typed recovery is kernel-checked for all types; off-image rejection and observation preservation are shown not to follow from the law in general; the repair clause is open because no notion of repair for a lift is defined (only persistence of a Boolean predicate through the identity lift is shown).",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-PREGEN-CONSTRUCTIVE-SUMMARY",
+      "review": "dag/derivations/evidence/results/PG-PREGEN-CONSTRUCTIVE-SUMMARY/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Applies to explicitly listed histories with decidable report equality; unlisted or infinite populations and report types without decidable equality (choice-free substitute, or unavoidability of choice) remain outside.",
+      "reason": "The choice-free statement is kernel-checked for the in-repo re-derivation PregenConstructive with a supplied decidable equality on reports; the cited ListedHistorySummary.lean is external and not gated here.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-PRIMDIFF-AXIOMS",
+      "review": "dag/derivations/evidence/results/PG-PRIMDIFF-AXIOMS/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Bridge obligation GEN-WDP-O01 (justify or explicitly admit the primitive-to-witness carrier, signature, law and challenge-generation floor) is open; the explicit admission is done, the stronger derivation is not; definitions of A2, A4 and A6-A9 are not in the pinned source.",
+      "reason": "The pinned enum carries ten axiom names without predicates, the kernel enforces only a != b and carrier membership and stores the token unchecked, and the R_cl refusal branch is unreachable through compute_triad_signature; small-model independence of transcribed predicates is not a derivation.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-REFINE-SEPARATES",
+      "review": "dag/derivations/evidence/results/PG-REFINE-SEPARATES/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "A supplied tag t separates a collapsed pair exactly when it differs there, and the refined report (q, t) keeps q as its first projection and never merges what q separated. For a conflict relation inside the collapse of q, some b-bit tag resolves every conflict iff the relation has a proper 2^b-colouring (an odd closed walk forbids one bit; a finite type with all pairs in conflict needs ceil(log2 m) bits). Finding such a tag, its cost, and the one-bit converse (Konig) in the kernel are not addressed.",
+      "bottleneck": "Tag supply is an input; the node establishes existence criteria only, with no algorithm or complexity statement for finding a tag.",
+      "reason": "Existence of a satisfying b-bit tag for conflicts inside a collapse is exactly proper 2^b-colourability (kernel-checked); finding a tag and the one-bit Koenig converse in the kernel remain unaddressed.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-ROOT-DIFF-STRUCTURE",
+      "review": "dag/derivations/evidence/results/PG-ROOT-DIFF-STRUCTURE/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "Admitted root of the programme: Real_0 = PrimitiveDifference ⊔ Structure, a typed coproduct of two independently posited channels. As a type construction (arbitrary payload types, same two-constructor shape as OntologyBasic.Real0) the coproduct is a categorical coproduct that singles out no map between the channels and supplies no element of either; the existence of a map out of it that is the identity on one channel holds exactly when that channel is nonempty or the other is empty, so for inhabited channels (as the real record types are) bare function-existence is not a no-reduction theorem. [The clauses 'carrier-Structure precedes a primitive difference', 'residual-Structure (Q^1 = C^1/im d0) is what the difference produces' and 'the ladder is a definability order and mints no authority' are not addressed.]",
+      "bottleneck": "Admitted, not derived. Only coproduct neutrality for abstract payload types is kernel-checked; 'no reduction of either channel to the other' has no non-trivial formalisation here and the precedence/definability clauses are untouched. Two sources mark the lineage withdrawn (ENC-1138); no derivation from the literal inscription (PG-INERT-DIAMOND).",
+      "reason": "Only coproduct neutrality for abstract payload types is kernel-checked; for inhabited channels, as the real record types are, bare function existence is not a no-reduction theorem, and the precedence and definability clauses are untouched. The posit stays admitted, not derived.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-SIX-OPERATIONS",
+      "review": "dag/derivations/evidence/results/PG-SIX-OPERATIONS/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Definitional separation; the model-level frame and separation theorems are kernel-checked for an author-built machine and are not bridged to the Genesis event model (stepE has a token-less counter admitDatum and a whole-regime supply_no_op).",
+      "reason": "Distinctness and only-Admit-writes-admitted hold by construction in an author-built Finset machine that is not bridged to the Genesis event model (token-less counter admission); the Reading L/F interpretation is not derived.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-SN-OFF-IMAGE-REFUSAL",
+      "review": "dag/derivations/evidence/results/PG-SN-OFF-IMAGE-REFUSAL/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Off-image points are refused because the retraction is sound (accepted only from section images); the old-image law alone does not refuse. Nested terms as base members and the WDP-P001-019 ledger closure remain open.",
+      "reason": "Refusal exactly off the section image is kernel-checked for a restatement of the pinned S(n) section and retraction and rests on the soundness of the retraction, not on the old-image law alone; the ledger reading of closing the WDP-P001-019 half was not examined.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-WDP-DEGREE1-WINDOW",
+      "review": "dag/derivations/evidence/results/PG-WDP-DEGREE1-WINDOW/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "A degree-1 window is (C0,C1,C2,d0,d1) of finite-dimensional spaces with a norm J; Q1 = C1/im d0; kappa1([h]) = d1 h is defined exactly when d1 d0 = 0 (the window hypothesis; otherwise no kappa1 exists on Q1), H1 = ker kappa1, Phi1 = quotient defect Phi_J, Gamma2 = L1 norm of d1 h, R_cl = Gamma2/Phi1 only when Phi1 > 0; the diagnostic classes ExactClass (Phi1 = 0), ClosedResidual (Phi1 > 0, Gamma2 = 0), ActiveClosureFailure (Phi1 > 0, Gamma2 > 0) partition the (Phi1, Gamma2) pairs. [Kernel-checked over a field for the algebra and for the abstract defect; for weighted-L1 cost on graph windows with positive weights the cost is proved to be the IsPhi defect of a definite J, so Phi1 = 0 iff the class is zero; Phi1 values on 17 integer windows are certified by verified primal/dual pairs; norms other than weighted L1 and attainment for general windows are not covered.]",
+      "bottleneck": "The window is declared, not derived from <> or Real_0 (PG-GAP-GENESIS-TO-WINDOW). Existence of the attained minimum for every weighted-L1 window (strong duality) is not a Lean theorem; per-window attainment rests on verified primal/dual witnesses.",
+      "reason": "kappa1 on Q1 exists exactly when d1 d0 = 0; for weighted-L1 graph windows with positive weights the cost is the defect of a definite norm and Phi1 values are certified by verified primal/dual pairs; attainment for general windows and other norms are not covered.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-WDP-DIAGNOSTIC-NOT-ROUTING",
+      "review": "dag/derivations/evidence/results/PG-WDP-DIAGNOSTIC-NOT-ROUTING/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "caveat_added",
+      "bottleneck": "Separation is a definitional discipline that the source code does not follow at the tag level (run.rs 626-633; the Rust exact class is named ExactRepair; tfqm_mub maps the class to a CodaTerminal); WDP-CH04-O01 (diagnostics feed checked finite routing receipts under a declared terminal, lift and guarded-change policy) is CONDITIONAL and only partially ported.",
+      "reason": "Over transcribed tables the diagnostic class, routing terminal, residual class and authority tag are distinct finite types with no forced map; the only declared class-to-terminal composite is partial and the class is at most a necessary eligibility gate for authority.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-WDP-GENESIS-BRIDGE-OBLIGATIONS",
+      "review": "dag/derivations/evidence/results/PG-WDP-GENESIS-BRIDGE-OBLIGATIONS/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "Five open bridge obligations (register rows GEN-WDP-O01..O05): O01 carrier/signature/law/challenge-generation floor; O02 source transition/admission systems to the WDP bridge by preservation/reflection maps; O03 dynamic carrier transport and higher fillers; O04 effect/probability, scalar and Hilbert choices; O05 governance refinement.",
+      "bottleneck": "O01..O05 remain open in the register. PregenesisWdpBridgeObligations records the symmetrised-adjacency candidate only: it is not a directed-step certificate, while the identity on adjacency is one, so O02 is not refuted. The integer relation p * p = 2 * q * q has no positive solution and is not the O04 scalar or Hilbert choice. No source admission system is given a preservation map. Checked slice, status unchanged. Narrowed finite case, status left OPEN: on any finite window, symmetrised adjacency is false at a pair exactly when both directed adjacencies are false; on two vertices that symmetrisation is not a directed-step certificate, since edge01 and edge10 differ as directed steps and both have pair-defect true at (0,1); the identity on adjacency is a directed-step certificate on every finite window; and no positive integers p, q satisfy p * p = 2 * q * q, with the numerical case 1 * 1 = 1 and 2 * 1 * 1 = 2. O01, O03, O04, O05, and the existence of an O02 map from a source admission system stay open.",
+      "reason": "The campaign module adds a finite directed-step reading of the symmetrised-adjacency candidate and the integer descent for p * p = 2 * q * q. O01-O05 stay open; status stays OPEN.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-WDP-GROWTH-NO-REPAIR",
+      "review": "dag/derivations/evidence/results/PG-WDP-GROWTH-NO-REPAIR/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For weighted-L1 windows with attained minima: if the sub-window's d0 is the restriction of the big d0, its cochain is the restriction and its weights are at most the restrictions, then Phi1(sub) <= Phi1(big), so growth with an extending cochain and weights not lowered never lowers Phi1 (a decrease needs deleting cells, lowered weights, a changed d0 or changed cochain values); attaching a 2-cell whose row satisfies d1 d0 = 0 leaves (D0, w, h) and hence Phi1 unchanged (definitional) and adds |row . h| to Gamma2 = ||d1 h||_1, so Gamma2 cannot decrease. Monotonicity fails when weights are raised, when d0 is not the restriction, or for a norm not monotone under coordinate deletion (norm arithmetic only). Equal-weight subdivision, filtration limit pages, complex coefficients and the existence of minimisers are not covered.",
+      "bottleneck": "The source Lean theorems (wdp_growth_subcomplex_monotone, wdp_two_simplex_attachment_preserves_phi1) are a List Nat sum bound and an rfl; the real statement is proved here only under hcompat, restricted cochain, weights not raised and attained minima; equal-weight subdivision and existence of minimisers are unported.",
+      "reason": "Restriction monotonicity of Phi1 is kernel-checked for weighted-L1 windows with restricted d0, cochain and non-raised weights and attained minima; the source Lean theorems are a List Nat sum bound and an rfl; equal-weight subdivision and minimiser existence are unported.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-WDP-PROTECTED-QUESTIONS",
+      "review": "dag/derivations/evidence/results/PG-WDP-PROTECTED-QUESTIONS/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "On an unstructured set with at least two elements no point is fixed by every permutation (the bare-set form of: no Sym(X)-equivariant distinguished-point selection exists). In the pointwise-stabiliser model, in which a declared input set is fixed pointwise, the inclusion-minimal declarations that make some point invariant are exactly the singletons (price one declared point; price zero on a one-point carrier; no selection on the empty carrier). The ledger definition D01 of the asymmetry-price frontier relative to an implementation class and dependency preorder is not formalised. The result says selection is not free on a bare set; it does not say retention or observers cannot exist.",
+      "bottleneck": "WDP-CH03-P03 (no response of at most one item separates a from b in the declare-then-assert grammar) has no Lean port; the asymmetry-price frontier is proved only in the pointwise-stabiliser modelling choice, not for D01 with an implementation class and dependency preorder.",
+      "reason": "No fully invariant point on a bare set of at least two elements is kernel-checked; the frontier is proved only in the pointwise-stabiliser modelling choice, where it is near-tautological, not for ledger definition D01 with an implementation class and dependency preorder.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    },
+    {
+      "node_id": "PG-WDP-QUOTIENT-EXACT-SEQUENCE",
+      "review": "dag/derivations/evidence/results/PG-WDP-QUOTIENT-EXACT-SEQUENCE/reviews/20261021_batch01b_audit/delivery_review_result.json",
+      "scope_effect": "statement_narrowed",
+      "statement": "For a window over a field with d1 d0 = 0, kappa1 is well defined on Q1 and 0 -> H1 -> Q1 -> im d1 -> 0 is exact with dim Q1 = dim H1 + dim im d1; when dim H1 > 0 and dim im d1 > 0 no section is invariant under the automorphisms 1 + incl f pi of the extension (which act freely on the sections and are not automorphisms of the window), and when either vanishes the section is unique and invariant; every pair (Phi1, Gamma2) lies in exactly one diagnostic class; for a definite J, Phi1 = 0 iff the class of h is zero (false for a seminorm); and for weighted L1 over Q with an attained minimum, ||d1 h||_1 <= c Phi1 whenever c is at least the largest column-sum-to-weight ratio (equivalent to the operator bound). Naturality of the splitting for automorphisms of the window, other norms, complex coefficients and Phi1 >= 0 are not covered.",
+      "bottleneck": "'No canonical splitting' is proved only for the unipotent automorphisms of the extension (a torsor statement) and is false for dim H1 = 0 or d1 = 0; Gamma2 is the representative norm (equal to the source value at the minimal residual when d1 d0 = 0); the norm hypothesis and an attained minimiser are assumed; naturality for window automorphisms is the node's next test.",
+      "reason": "Exactness and unique diagnostic class are kernel-checked over a field; no canonical splitting holds only for dim H1 > 0 and dim im d1 > 0 against the unipotent automorphisms of the extension; Phi1 = 0 iff zero class needs a definite norm; the Gamma2 bound needs the operator-norm hypothesis.",
+      "second_review": "Fresh-context same-model review (final pass) recorded in the batch second_reviews.json; not a human-independent review."
+    }
+  ]
+}

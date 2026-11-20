@@ -1,0 +1,52 @@
+[
+  {
+    "id": "B-FIN",
+    "statement": "Two points of a connected graph on n points are indiscernible at every radius iff they are indiscernible at radius n - 1 (equivalently K_ij <= n - 1 or undefined).",
+    "source": "Barbour and Smolin 1992 (arXiv:hep-th/9203041v1) Sec. 4; tfq_2640 prose proof",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Lean proves the version with an unbounded radius (aut_of_indiff_all, leibnizian_iff_trivial_automorphisms) using a radius M chosen from connectivity; the bound M <= n - 1 is not proved. The Python check indifference() tests radii 0..n-1 for n <= 6.",
+    "node": "VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC"
+  },
+  {
+    "id": "B-N5",
+    "statement": "No connected Leibnizian graph on 5 points, decided in Lean.",
+    "source": "tfq_2640; checks/independent/var-graph-leibniz-iff-asymmetric.py (N = 5 row)",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Lean decides n = 2, 3, 4 (no_connected_leibnizian_2/3/4). For n = 5 the enumeration of all adjacency tables (2^25) is too large for the table enumerator used; a triangular-table enumerator would be needed. The Python check and the Rust census are the finite replacement.",
+    "node": "VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC"
+  },
+  {
+    "id": "B-N6-COUNT",
+    "statement": "There are 8 unlabelled connected Leibnizian graphs on 6 points (5760 labelled).",
+    "source": "tfq_2640; checks/independent/var-graph-leibniz-iff-asymmetric.py (N = 6 row)",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Not stated in Lean. The Rust census in tfqm_variety_graph and the Python enumeration are the finite replacement. Lean proves only that one six-point graph (mask 694) is Leibnizian (gk2_leibnizian).",
+    "node": "VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC"
+  },
+  {
+    "id": "B-N6-MAXV",
+    "statement": "The largest V' = sum_i 1/R_i among connected Leibnizian graphs on 6 points is 6.",
+    "source": "tfq_2640; Barbour and Smolin 1992 eq. 5",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "Not stated in Lean (no rational sum is formed; only R_i >= 1 and R_0 = 2 on one graph are proved). The Rust census in tfqm_variety_graph and the Python enumeration are the finite replacement.",
+    "node": "VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC"
+  },
+  {
+    "id": "VARIETY-SUM",
+    "statement": "V' = sum_i 1/R_i <= N as a rational sum.",
+    "source": "Barbour and Smolin 1992 eq. 5; tfq_2639",
+    "coda_layer": null,
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "NARROWED to R_i >= 1 (r_ge_one), the only fact V' <= N needs; no rational sum is formed.",
+    "node": "VAR-GRAPH-LEIBNIZ-IFF-ASYMMETRIC"
+  }
+]

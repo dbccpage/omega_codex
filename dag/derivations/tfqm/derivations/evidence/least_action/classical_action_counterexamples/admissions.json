@@ -1,0 +1,22 @@
+[
+  {
+    "id": "G-MODEL",
+    "statement": "Some differential ring over the rationals realizes G with dx G = -(x/2 sigma^2) G, dt G = 0. The Lean statements model exp(-x^2/(4 sigma^2)) only through that derivation law; no concrete ring is constructed in Lean.",
+    "source": "Lohmiller and Slotine, Proc. R. Soc. A 482: 20250413 (2026), Lemma 3.1; counterexample in dag/derivations/20_continuum_interface/tfq_2622_*.md",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "The Rust exact engine case of work package WP4: the exact polynomial ring over the rationals with the adjoined generator G and the derivation law, checked by exact arithmetic.",
+    "node": "CAW-LEMMA-3-1-AS-STATED"
+  },
+  {
+    "id": "G-MODEL2",
+    "statement": "Some differential ring over the rationals realizes the constant-start data: u = 1 + c x t^2 with an inverse ui (a = 1/(1 + c x t^2)) and a phase factor E with dt E = (i/hbar)(dt phi) E, dx E = (i/hbar)(dx phi) E for phi = lambda t x^3. The Lean statements model e^{i lambda t x^3/hbar} only through those derivation laws; no concrete ring is constructed in Lean.",
+    "source": "Lohmiller and Slotine, Proc. R. Soc. A 482: 20250413 (2026), Lemma 3.1; counterexample in dag/derivations/20_continuum_interface/tfq_2622_*.md",
+    "coda_layer": "CS",
+    "budget": null,
+    "mark": "OPEN",
+    "finite_replacement": "The Rust exact engine case of work package WP4: the exact polynomial ring over the rationals with inverse of u and the adjoined phase generator, checked by exact arithmetic.",
+    "node": "CAW-LEMMA-3-1-AS-STATED"
+  }
+]

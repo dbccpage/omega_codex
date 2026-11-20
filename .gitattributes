@@ -525,3 +525,6 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json -text
 /dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json -text
 /dag/derivations/evidence/gleason_checks/mutation_receipt.json -text
+
+# Keep the imported TFQM DAG edition byte-identical on every checkout.
+/dag/derivations/tfqm/** -text -whitespace

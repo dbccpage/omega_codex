@@ -1,0 +1,80 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0199",
+  "lean_replay": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_rev": "56a005855ea16ab1ab8ab9db4bf0b8f09ff3a970",
+    "all_passed": true,
+    "results": [
+      {
+        "file": "lean4/GravityProxyVsReggeSum.lean",
+        "module": "GravityProxyVsReggeSum",
+        "sha256": "78ae8ebafa5c99f148e2a4f8ae6ebf18ca852c77d41aeabb13aaefb583de2495",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "GravityProxyVsReggeSum.simplex_carrier_dimension_separation",
+          "GravityProxyVsReggeSum.euler_characteristic_contractible_invariance",
+          "GravityProxyVsReggeSum.orthogonal_pentatope_hinge_areas_squared",
+          "GravityProxyVsReggeSum.exact_flat_fence_rejects_sub_cutoff_curvature",
+          "GravityProxyVsReggeSum.defect_bound_exact_rational_witnesses",
+          "GravityProxyVsReggeSum.regge_2d_vertex_sum_vs_4d_area_sq_scaling",
+          "GravityProxyVsReggeSum.gf2_plaquette_holonomy_vs_rational_quaternion",
+          "GravityProxyVsReggeSum.finite_qft_and_gravity_pi_sqrt_free_identities",
+          "GravityProxyVsReggeSum.canonical_gravity_shadow_fence_valid",
+          "GravityProxyVsReggeSum.tfq0199_gr_holonomy_regge_not_4d_gravity_shadow_scope_certificate"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GravityProxyVsReggeSum.simplex_carrier_dimension_separation": [],
+          "GravityProxyVsReggeSum.euler_characteristic_contractible_invariance": [],
+          "GravityProxyVsReggeSum.orthogonal_pentatope_hinge_areas_squared": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GravityProxyVsReggeSum.exact_flat_fence_rejects_sub_cutoff_curvature": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GravityProxyVsReggeSum.defect_bound_exact_rational_witnesses": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GravityProxyVsReggeSum.regge_2d_vertex_sum_vs_4d_area_sq_scaling": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GravityProxyVsReggeSum.gf2_plaquette_holonomy_vs_rational_quaternion": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GravityProxyVsReggeSum.finite_qft_and_gravity_pi_sqrt_free_identities": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GravityProxyVsReggeSum.canonical_gravity_shadow_fence_valid": [],
+          "GravityProxyVsReggeSum.tfq0199_gr_holonomy_regge_not_4d_gravity_shadow_scope_certificate": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

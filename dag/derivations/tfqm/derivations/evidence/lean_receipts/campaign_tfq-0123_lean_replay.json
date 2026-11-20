@@ -1,0 +1,81 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0123",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "LossLedgerAssociativity",
+        "dag_node": "TFQ-0123",
+        "source": "lean4/LossLedgerAssociativity.lean",
+        "sha256": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3",
+        "sha256_after_build": "ce3cc57ead3bfad507751151f7bc5519c8ba271fa57a83e7bee4603a55bd36f3",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "LossLedgerAssociativity.nat_transport_cell_assoc",
+          "LossLedgerAssociativity.nat_transport_cell_unit_laws",
+          "LossLedgerAssociativity.nat_transport_loss_monotonicity_and_zero_iff",
+          "LossLedgerAssociativity.dyadic_triple_exact_coincidence",
+          "LossLedgerAssociativity.gap_f002_s000_002_float_absorption_breaks_associativity",
+          "LossLedgerAssociativity.gap_f002_s000_002_nat_not_divisible_carrier_mismatch",
+          "LossLedgerAssociativity.simplex_11d_combinatorial_skeleton_counts",
+          "LossLedgerAssociativity.simplex_11d_hinge_codimension_and_euler_characteristic",
+          "LossLedgerAssociativity.transport_loss_ledger_discards_frame_rotation_fence",
+          "LossLedgerAssociativity.scalar_loss_ledger_underdetermines_11d_ricci_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "LossLedgerAssociativity.nat_transport_cell_assoc": [
+            "propext",
+            "Quot.sound"
+          ],
+          "LossLedgerAssociativity.nat_transport_cell_unit_laws": [
+            "propext",
+            "Quot.sound"
+          ],
+          "LossLedgerAssociativity.nat_transport_loss_monotonicity_and_zero_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "LossLedgerAssociativity.dyadic_triple_exact_coincidence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "LossLedgerAssociativity.gap_f002_s000_002_float_absorption_breaks_associativity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "LossLedgerAssociativity.gap_f002_s000_002_nat_not_divisible_carrier_mismatch": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "LossLedgerAssociativity.simplex_11d_combinatorial_skeleton_counts": [
+            "propext"
+          ],
+          "LossLedgerAssociativity.simplex_11d_hinge_codimension_and_euler_characteristic": [],
+          "LossLedgerAssociativity.transport_loss_ledger_discards_frame_rotation_fence": [],
+          "LossLedgerAssociativity.scalar_loss_ledger_underdetermines_11d_ricci_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

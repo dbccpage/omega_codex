@@ -1,0 +1,278 @@
+{
+  "schema_version": "omega.pfp.lean-replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-11-13T03:34:08+00:00",
+  "source": "code/rust/src/least_action_replay (direct lean compilation of lean4/ClassicalActionWave.lean and then each module of the table)",
+  "lean_replay": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "executable": {
+      "name": "lean.exe",
+      "sha256": "ec7a472d1c12a09b0c0c718f7427c2be527b3f5f07810fdbe076c2507c7a91ea",
+      "reported_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+    },
+    "results": [
+      {
+        "module": "VarietyFisher",
+        "dag_node": "VAR-FISHER-EL-IS-Q-LEAN",
+        "source": "lean4/VarietyFisher.lean",
+        "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+        "sha256_after_build": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+        "source_unchanged_during_build": true,
+        "imports_sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "VarietyFisher.fisher_variation_is_bohm_potential",
+          "VarietyFisher.fisher_el_eq_q",
+          "VarietyFisher.fisher_el_eq_q2",
+          "VarietyFisher.fisher_el_eq_q3"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "VarietyFisher.fisher_variation_is_bohm_potential": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyFisher.fisher_el_eq_q": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyFisher.fisher_el_eq_q2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyFisher.fisher_el_eq_q3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "VarietyFisher",
+        "dag_node": "VAR-WAVE-EXACT-WITH-Q-LEAN",
+        "source": "lean4/VarietyFisher.lean",
+        "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+        "sha256_after_build": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+        "source_unchanged_during_build": true,
+        "imports_sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "VarietyFisher.wave_exact_with_q",
+          "VarietyFisher.wave_exact_with_q3",
+          "VarietyFisher.residual_is_minus_q",
+          "VarietyFisher.residual_is_minus_q3"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "VarietyFisher.wave_exact_with_q": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyFisher.wave_exact_with_q3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyFisher.residual_is_minus_q": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyFisher.residual_is_minus_q3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "ClassicalActionCounterexamples",
+        "dag_node": "CAW-LEMMA31-GAUSSIAN-COUNTEREXAMPLE-LEAN",
+        "source": "lean4/ClassicalActionCounterexamples.lean",
+        "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70",
+        "sha256_after_build": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70",
+        "source_unchanged_during_build": true,
+        "imports_sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ClassicalActionCounterexamples.gaussian_classical_equations",
+          "ClassicalActionCounterexamples.gaussian_residual",
+          "ClassicalActionCounterexamples.gaussian_residual_ne_zero"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ClassicalActionCounterexamples.gaussian_classical_equations": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionCounterexamples.gaussian_residual": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionCounterexamples.gaussian_residual_ne_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "ClassicalActionCounterexamples",
+        "dag_node": "CAW-LEMMA31-CONSTANT-START-LEAN",
+        "source": "lean4/ClassicalActionCounterexamples.lean",
+        "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70",
+        "sha256_after_build": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70",
+        "source_unchanged_during_build": true,
+        "imports_sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "ClassicalActionCounterexamples.cs_classical_equations",
+          "ClassicalActionCounterexamples.cs_residual",
+          "ClassicalActionCounterexamples.cs_residual_ne_zero"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ClassicalActionCounterexamples.cs_classical_equations": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionCounterexamples.cs_residual": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ClassicalActionCounterexamples.cs_residual_ne_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "VarietyGraph",
+        "dag_node": "VAR-GRAPH-LEIBNIZ-IFF-TRIVIAL-AUT-LEAN",
+        "source": "lean4/VarietyGraph.lean",
+        "sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
+        "sha256_after_build": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "VarietyGraph.leibnizian_iff_trivial_automorphisms",
+          "VarietyGraph.automorphism_indiff",
+          "VarietyGraph.aut_of_indiff_all",
+          "VarietyGraph.indiff_zero",
+          "VarietyGraph.k_ge_one",
+          "VarietyGraph.r_ge_one"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "VarietyGraph.leibnizian_iff_trivial_automorphisms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.automorphism_indiff": [],
+          "VarietyGraph.aut_of_indiff_all": [
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.indiff_zero": [],
+          "VarietyGraph.k_ge_one": [],
+          "VarietyGraph.r_ge_one": []
+        }
+      },
+      {
+        "module": "VarietyGraph",
+        "dag_node": "VAR-GRAPH-NO-CONNECTED-LEIBNIZIAN-2-TO-4-LEAN",
+        "source": "lean4/VarietyGraph.lean",
+        "sha256": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
+        "sha256_after_build": "a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "VarietyGraph.no_connected_leibnizian_2",
+          "VarietyGraph.no_connected_leibnizian_3",
+          "VarietyGraph.no_connected_leibnizian_4",
+          "VarietyGraph.checkAll_sound",
+          "VarietyGraph.gk2_connected",
+          "VarietyGraph.gk2_leibnizian",
+          "VarietyGraph.gk2_K02",
+          "VarietyGraph.gk2_K13",
+          "VarietyGraph.gk2_R0",
+          "VarietyGraph.path3_K01"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "VarietyGraph.no_connected_leibnizian_2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.no_connected_leibnizian_3": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.no_connected_leibnizian_4": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.checkAll_sound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.gk2_connected": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.gk2_leibnizian": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.gk2_K02": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.gk2_K13": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.gk2_R0": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "VarietyGraph.path3_K01": [
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "limits": "Lexical admission scan plus the compiler's own axiom report for the listed anchors only, against {propext, Classical.choice, Quot.sound}; no independent kernel replay. What each anchor states, and its limits, are in the per-package READMEs and claims files under evidence/least_action/ and in evidence/least_action/README.md."
+}

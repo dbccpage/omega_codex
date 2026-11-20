@@ -1,0 +1,80 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "c54ab983ebffd28f05f0e52cd419e647ef5e6cf4",
+  "result": "Narrowed to the two generator squares and the quadratic values 2, -2, and 0 on Omega1. The 2026-10-23 lake build of DressingFieldGribovContinuumFence exited 0. Every printed axiom list is propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/DressingFieldGribovContinuumFence.lean type-checks and which axioms its #print axioms lines report. The proved arithmetic is H23^2 = diag(0, 1, 1), H12^2 = diag(1, 1, 0), Omega1^2 = I, the diagonal product 1, traces 3 and -1, the quadratic values 2, -2, and 0, and the inequality of -2 and 0. No continuum operator, graph, or tree is constructed. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "ba77f49693ed872421fafb89b2c3ca6bf066a99ffdd8f20b80855086c19a93d1",
+    "library": "DressingFieldGribovContinuumFence (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build DressingFieldGribovContinuumFence",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DressingFieldGribovContinuumFence",
+        "dag_node": "DFM-GRIBOV-CONTINUUM-FENCE",
+        "source": "lean4/DressingFieldGribovContinuumFence.lean",
+        "sha256": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7",
+        "sha256_after_build": "5fc39e796df35b9b985b8b6371a866c117a3c61f9671ee8a25f98b60a04b12b7",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DressingFieldGribovContinuumFence.h23_square",
+          "DressingFieldGribovContinuumFence.h12_square",
+          "DressingFieldGribovContinuumFence.omega1_square_and_det",
+          "DressingFieldGribovContinuumFence.trace_pair",
+          "DressingFieldGribovContinuumFence.forms_differ"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DressingFieldGribovContinuumFence.h23_square": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "DressingFieldGribovContinuumFence.h12_square": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "DressingFieldGribovContinuumFence.omega1_square_and_det": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "DressingFieldGribovContinuumFence.trace_pair": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "DressingFieldGribovContinuumFence.forms_differ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "Build completed successfully (833 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

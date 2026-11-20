@@ -1,0 +1,245 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "4a1e551210459ca8b410fada1e8eddb75e7b052c",
+  "source_commit": "179f52093cf02beb6a8bbb87443e1e9f8831c3f8",
+  "checked_at": "2026-10-23T07:07:38.894129+00:00",
+  "proof_boundary": "Full mathematical array/mode/source interpreter representation and all finite partial histories. No external runtime/compiler, responder/license refinement or autonomous engine theorem.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "b78c0c160ebc5aa7d25d61a7189d79c8f3371dec82cf03b36d7b50f147fcaa95",
+    "command": "lake build GenesisNoReturn",
+    "cwd": "lean4",
+    "library": "GenesisNoReturn (non-default lean_lib)",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "GenesisNoReturn",
+        "dag_node": "PG-GEN-NO-RETURN",
+        "source": "lean4/GenesisNoReturn.lean",
+        "source_commit": "179f52093cf02beb6a8bbb87443e1e9f8831c3f8",
+        "sha256": "81b3ae2cc8bc285ce3ff5f1342edbb4a983f4af56d68c3758f4cdd4dd32c3a7b",
+        "exit_code": 0,
+        "anchors": [
+          "GenesisNoReturn.decode_encode",
+          "GenesisNoReturn.encode_decode",
+          "GenesisNoReturn.array_step_commutes",
+          "GenesisNoReturn.array_replay_exact",
+          "GenesisNoReturn.array_failure_exact",
+          "GenesisNoReturn.second_step_commutes",
+          "GenesisNoReturn.engine_step_commutes",
+          "GenesisNoReturn.engine_replay_commutes",
+          "GenesisNoReturn.engine_replay_failure_exact",
+          "GenesisNoReturn.engine_replay_source",
+          "GenesisNoReturn.no_return",
+          "GenesisNoReturn.cycle_regime_const",
+          "GenesisNoReturn.strict_potential",
+          "GenesisNoReturn.two_switches_return",
+          "GenesisNoReturn.source_array",
+          "GenesisNoReturn.array_source",
+          "GenesisNoReturn.sourceState_injective",
+          "GenesisNoReturn.engine_replay_exact",
+          "GenesisNoReturn.sourceEvent_arrayEvent",
+          "GenesisNoReturn.arrayEvent_sourceEvent",
+          "GenesisNoReturn.cumulative_potential"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GenesisNoReturn.decode_encode": [
+            "propext"
+          ],
+          "GenesisNoReturn.encode_decode": [
+            "propext"
+          ],
+          "GenesisNoReturn.array_step_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.array_replay_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.array_failure_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.second_step_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.engine_step_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.engine_replay_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.engine_replay_failure_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.engine_replay_source": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.no_return": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.cycle_regime_const": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.strict_potential": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.two_switches_return": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.source_array": [
+            "propext"
+          ],
+          "GenesisNoReturn.array_source": [
+            "propext"
+          ],
+          "GenesisNoReturn.sourceState_injective": [
+            "propext"
+          ],
+          "GenesisNoReturn.engine_replay_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisNoReturn.sourceEvent_arrayEvent": [],
+          "GenesisNoReturn.arrayEvent_sourceEvent": [],
+          "GenesisNoReturn.cumulative_potential": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "hash_basis": "COMMITTED LF blob bytes, equal to compiled source",
+        "output": "⚠ [99/103] Replayed Derivation.Erasure\nwarning: ../atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Erasure.lean:96:33: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp [stepT, eraseEvent, stepE, TRegime.erase]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n⚠ [102/103] Built GenesisNoReturn (7.8s)\nwarning: GenesisNoReturn.lean: imports `Mathlib.Tactic.SplitIfs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisNoReturn.lean:62:59: This simp argument is unused:\n  arrayInsert_toList\n\nHint: Omit it from the simp argument list.\n  [apply] simp [arrayStep, Derivation.stepE, decode, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisNoReturn.lean:85:39: This simp argument is unused:\n  hx\n\nHint: Omit it from the simp argument list.\n  [apply] simp [← hs]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisNoReturn.lean:132:91: This simp argument is unused:\n  Derivation.insertNew\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Derivation.stepE, SecondRun.Sealed.stepE, secondRegime, secondEvent, SecondRun.Sealed.insertNew, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisNoReturn.lean:132:113: This simp argument is unused:\n  SecondRun.Sealed.insertNew\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Derivation.stepE, SecondRun.Sealed.stepE, secondRegime, secondEvent, Derivation.insertNew, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisNoReturn.lean:132:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisNoReturn.lean:132:148: Unused tactic linter: `split_ifs` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisNoReturn.lean:132:158: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisNoReturn.lean:132:162: Unused tactic linter: `simp_all` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisNoReturn.lean:135:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisNoReturn.lean:138:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisNoReturn.lean:141:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisNoReturn.lean:228:37: This simp argument is unused:\n  he\n\nHint: Omit it from the simp argument list.\n  [apply] simp [← hs]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: GenesisNoReturn.lean:282:0: 'GenesisNoReturn.decode_encode' depends on axioms: [propext]\ninfo: GenesisNoReturn.lean:283:0: 'GenesisNoReturn.encode_decode' depends on axioms: [propext]\ninfo: GenesisNoReturn.lean:284:0: 'GenesisNoReturn.array_step_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:285:0: 'GenesisNoReturn.array_replay_exact' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:286:0: 'GenesisNoReturn.array_failure_exact' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:287:0: 'GenesisNoReturn.second_step_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:288:0: 'GenesisNoReturn.engine_step_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:289:0: 'GenesisNoReturn.engine_replay_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:290:0: 'GenesisNoReturn.engine_replay_failure_exact' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:291:0: 'GenesisNoReturn.engine_replay_source' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:292:0: 'GenesisNoReturn.no_return' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:293:0: 'GenesisNoReturn.cycle_regime_const' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:294:0: 'GenesisNoReturn.strict_potential' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:295:0: 'GenesisNoReturn.two_switches_return' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:297:0: 'GenesisNoReturn.source_array' depends on axioms: [propext]\ninfo: GenesisNoReturn.lean:298:0: 'GenesisNoReturn.array_source' depends on axioms: [propext]\ninfo: GenesisNoReturn.lean:299:0: 'GenesisNoReturn.sourceState_injective' depends on axioms: [propext]\ninfo: GenesisNoReturn.lean:300:0: 'GenesisNoReturn.engine_replay_exact' depends on axioms: [propext, Quot.sound]\ninfo: GenesisNoReturn.lean:302:0: 'GenesisNoReturn.sourceEvent_arrayEvent' does not depend on any axioms\ninfo: GenesisNoReturn.lean:303:0: 'GenesisNoReturn.arrayEvent_sourceEvent' does not depend on any axioms\ninfo: GenesisNoReturn.lean:305:0: 'GenesisNoReturn.cumulative_potential' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (103 jobs).\n"
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 21,
+    "expected_declarations": [
+      "GenesisNoReturn.decode_encode",
+      "GenesisNoReturn.encode_decode",
+      "GenesisNoReturn.array_step_commutes",
+      "GenesisNoReturn.array_replay_exact",
+      "GenesisNoReturn.array_failure_exact",
+      "GenesisNoReturn.second_step_commutes",
+      "GenesisNoReturn.engine_step_commutes",
+      "GenesisNoReturn.engine_replay_commutes",
+      "GenesisNoReturn.engine_replay_failure_exact",
+      "GenesisNoReturn.engine_replay_source",
+      "GenesisNoReturn.no_return",
+      "GenesisNoReturn.cycle_regime_const",
+      "GenesisNoReturn.strict_potential",
+      "GenesisNoReturn.two_switches_return",
+      "GenesisNoReturn.source_array",
+      "GenesisNoReturn.array_source",
+      "GenesisNoReturn.sourceState_injective",
+      "GenesisNoReturn.engine_replay_exact",
+      "GenesisNoReturn.sourceEvent_arrayEvent",
+      "GenesisNoReturn.arrayEvent_sourceEvent",
+      "GenesisNoReturn.cumulative_potential"
+    ],
+    "reported_declarations": [
+      "GenesisNoReturn.decode_encode",
+      "GenesisNoReturn.encode_decode",
+      "GenesisNoReturn.array_step_commutes",
+      "GenesisNoReturn.array_replay_exact",
+      "GenesisNoReturn.array_failure_exact",
+      "GenesisNoReturn.second_step_commutes",
+      "GenesisNoReturn.engine_step_commutes",
+      "GenesisNoReturn.engine_replay_commutes",
+      "GenesisNoReturn.engine_replay_failure_exact",
+      "GenesisNoReturn.engine_replay_source",
+      "GenesisNoReturn.no_return",
+      "GenesisNoReturn.cycle_regime_const",
+      "GenesisNoReturn.strict_potential",
+      "GenesisNoReturn.two_switches_return",
+      "GenesisNoReturn.source_array",
+      "GenesisNoReturn.array_source",
+      "GenesisNoReturn.sourceState_injective",
+      "GenesisNoReturn.engine_replay_exact",
+      "GenesisNoReturn.sourceEvent_arrayEvent",
+      "GenesisNoReturn.arrayEvent_sourceEvent",
+      "GenesisNoReturn.cumulative_potential"
+    ],
+    "unexpected_axioms": []
+  },
+  "source_dependencies": [
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Basic.lean",
+      "source_commit": "179f52093cf02beb6a8bbb87443e1e9f8831c3f8",
+      "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Erasure.lean",
+      "source_commit": "179f52093cf02beb6a8bbb87443e1e9f8831c3f8",
+      "sha256": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/SecondRun/Kernel.lean",
+      "source_commit": "179f52093cf02beb6a8bbb87443e1e9f8831c3f8",
+      "sha256": "274e62062c31cc5f1244183f44b29db12b44e9808287f4669e4c530686211490",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/SecondRun/Run.lean",
+      "source_commit": "179f52093cf02beb6a8bbb87443e1e9f8831c3f8",
+      "sha256": "bf29bf397be25c76b7f1c0173fe4cec06f932d900d9021ad3eb5f0a08c0b5c15",
+      "hash_basis": "committed blob bytes"
+    }
+  ],
+  "compilation_scope": {
+    "compiled": [
+      "GenesisNoReturn",
+      "Lake configuration"
+    ],
+    "imported_local_cache": [
+      "Derivation.Basic",
+      "Derivation.Erasure",
+      "SecondRun.Kernel",
+      "SecondRun.Run"
+    ],
+    "not_rebuilt": [
+      "default FiniteQuantum library",
+      "Mathlib",
+      "other campaign PR modules"
+    ],
+    "warnings": "Compatibility and unused tactic/simp warnings retained; no admission in the successful replay."
+  },
+  "sealed_source": {
+    "repository": "dbccpage/19L57G1",
+    "commit": "3100c4ed5ce70d2b6cff6d2ccd3b0251cf918d0a",
+    "path": "lean4/Derivation/Basic.lean",
+    "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1",
+    "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "local_bytes_equal_fetched_blob": true
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

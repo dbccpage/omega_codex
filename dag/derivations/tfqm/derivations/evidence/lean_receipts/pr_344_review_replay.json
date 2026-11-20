@@ -1,0 +1,111 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T17:00:47.838768+00:00",
+  "source_commit": "87d06eb661bf6cd0574817530c9a3d56c93e9cd7",
+  "proof_boundary": "Campaign: PGW-CONTEXT-FIDELITY — Narrowed: two-value replay separates a stale context; status is not promoted. Standalone Lean replay; no Mathlib dependency is imported by this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "lean lean4/PregenesisContextFidelity.lean",
+    "cwd": ".",
+    "results": [
+      {
+        "module": "PregenesisContextFidelity",
+        "dag_node": "PGW-CONTEXT-FIDELITY",
+        "source": "lean4/PregenesisContextFidelity.lean",
+        "sha256": "1014a0c4622f95bfac19d876c5f31a22e13f26868d3763867d8a429a29d6afac",
+        "sha256_after_build": "1014a0c4622f95bfac19d876c5f31a22e13f26868d3763867d8a429a29d6afac",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "PregenesisContextFidelity.separatingStep_valid",
+          "PregenesisContextFidelity.separatingStep_invalid",
+          "PregenesisContextFidelity.stale_not_transferred",
+          "PregenesisContextFidelity.sound_implies_equal",
+          "PregenesisContextFidelity.sound_iff_only_replay",
+          "PregenesisContextFidelity.truncated_verified",
+          "PregenesisContextFidelity.full_retracted",
+          "PregenesisContextFidelity.answers_follow_received_history",
+          "PregenesisContextFidelity.acceptEqual_sound",
+          "PregenesisContextFidelity.equal_implies_sound",
+          "PregenesisContextFidelity.replay_supply",
+          "PregenesisContextFidelity.replay_full",
+          "PregenesisContextFidelity.unequal_pair_count",
+          "PregenesisContextFidelity.history_count"
+        ],
+        "axioms": {
+          "PregenesisContextFidelity.separatingStep_valid": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.separatingStep_invalid": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.stale_not_transferred": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.sound_implies_equal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PregenesisContextFidelity.sound_iff_only_replay": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "PregenesisContextFidelity.truncated_verified": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.full_retracted": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.answers_follow_received_history": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.acceptEqual_sound": [],
+          "PregenesisContextFidelity.equal_implies_sound": [],
+          "PregenesisContextFidelity.replay_supply": [],
+          "PregenesisContextFidelity.replay_full": [],
+          "PregenesisContextFidelity.unequal_pair_count": [],
+          "PregenesisContextFidelity.history_count": []
+        },
+        "output": "'PregenesisContextFidelity.separatingStep_valid' depends on axioms: [propext]\n'PregenesisContextFidelity.separatingStep_invalid' depends on axioms: [propext]\n'PregenesisContextFidelity.stale_not_transferred' depends on axioms: [propext]\n'PregenesisContextFidelity.acceptEqual_sound' does not depend on any axioms\n'PregenesisContextFidelity.sound_implies_equal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PregenesisContextFidelity.equal_implies_sound' does not depend on any axioms\n'PregenesisContextFidelity.sound_iff_only_replay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PregenesisContextFidelity.replay_supply' does not depend on any axioms\n'PregenesisContextFidelity.replay_full' does not depend on any axioms\n'PregenesisContextFidelity.truncated_verified' depends on axioms: [propext]\n'PregenesisContextFidelity.full_retracted' depends on axioms: [propext]\n'PregenesisContextFidelity.answers_follow_received_history' depends on axioms: [propext]\n'PregenesisContextFidelity.unequal_pair_count' does not depend on any axioms\n'PregenesisContextFidelity.history_count' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/pgw-context-fidelity.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.013,
+    "output": "checked 38 conditions, 0 failures\nunequal pairs 2; histories of length at most 2: 7\nreplay([supplyDiamond]) = false; replay([supplyDiamond, designateA]) = true\nanswers: verified on the first history, retracted on the second\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pr-review/344/lakefile-reviewed.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 0.372,
+    "output": ""
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26",
+  "source_base": "f49b3c3b96fa82ebb0adf905d8aa9ca1a0fdbc99",
+  "result": "Narrowed to two integer coordinates. Signed permutations leave |x|+|y| unchanged, the aggregate is edge-additive and absolutely homogeneous, the eight images of (1, 2) are distinct, equal weights are exactly the swap-invariant ones, weights 1 and 2 separate the axes by 1 and 2, and squared length 25 splits into aggregates 7 and 5. The 2026-10-26 lake build of L1SignedPermutationGauge exited 0. Printed axioms are only propext and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/L1SignedPermutationGauge.lean type-checks and which axioms its print-axioms lines report. The recorded facts are the two-coordinate signed-permutation shadow. A faithful edge-additive maximal bounded-linear symmetry on a general gauge presentation is not derived. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "44677bc8b5e8732d3a71a598ea752b5d2df2cad7e956845ce2ce2dc45821742a",
+    "library": "L1SignedPermutationGauge (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build L1SignedPermutationGauge",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "L1SignedPermutationGauge",
+        "dag_node": "L1-GS001-GAUGE-L1",
+        "source": "lean4/L1SignedPermutationGauge.lean",
+        "sha256": "e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65",
+        "sha256_after_build": "e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 1600,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "L1SignedPermutationGauge.signed_permutation_gauge_shadow",
+          "L1SignedPermutationGauge.signed_permutation_preserves_l1",
+          "L1SignedPermutationGauge.edge_additive",
+          "L1SignedPermutationGauge.absolutely_homogeneous",
+          "L1SignedPermutationGauge.eight_images_of_one_two",
+          "L1SignedPermutationGauge.faithful_on_one_two",
+          "L1SignedPermutationGauge.swap_invariant_weighted_iff",
+          "L1SignedPermutationGauge.equal_weight_is_scaled_l1",
+          "L1SignedPermutationGauge.unequal_weights_separate_axes",
+          "L1SignedPermutationGauge.equal_squared_length_splits_l1"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "L1SignedPermutationGauge.l1_sign_invariant": ["propext"],
+          "L1SignedPermutationGauge.l1_swap_invariant": ["propext"],
+          "L1SignedPermutationGauge.signed_permutation_preserves_l1": ["propext"],
+          "L1SignedPermutationGauge.edge_additive": ["propext"],
+          "L1SignedPermutationGauge.absolutely_homogeneous": ["propext"],
+          "L1SignedPermutationGauge.eight_images_of_one_two": [],
+          "L1SignedPermutationGauge.faithful_on_one_two": ["propext"],
+          "L1SignedPermutationGauge.swap_invariant_weighted_iff": ["propext", "Quot.sound"],
+          "L1SignedPermutationGauge.equal_weight_is_scaled_l1": ["propext"],
+          "L1SignedPermutationGauge.unequal_weights_separate_axes": [],
+          "L1SignedPermutationGauge.equal_squared_length_splits_l1": [],
+          "L1SignedPermutationGauge.signed_permutation_gauge_shadow": ["propext", "Quot.sound"]
+        },
+        "output": "Built L1SignedPermutationGauge (1.6s). l1_sign_invariant, l1_swap_invariant, signed_permutation_preserves_l1, edge_additive, absolutely_homogeneous, faithful_on_one_two, and equal_weight_is_scaled_l1 depend on propext. swap_invariant_weighted_iff and signed_permutation_gauge_shadow depend on propext and Quot.sound. eight_images_of_one_two, unequal_weights_separate_axes, and equal_squared_length_splits_l1 depend on no axioms. Build completed successfully (3 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

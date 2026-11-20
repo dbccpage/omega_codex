@@ -1,0 +1,419 @@
+{
+  "schema_version": "tfqm.least-action-verification.v2",
+  "authority_effect": "None",
+  "checked_at": "2026-11-13T03:55:54+00:00",
+  "toolchain": {
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)\nrelease: 1.99.0\ncommit-hash: 5f94df4789f005f9a352888e8355ffc645b7ed0e\ncommit-date: 2026-08-27\nhost: x86_64-pc-windows-msvc\nlibgit2: 1.9.6 (sys:0.21.0 vendored)\nlibcurl: 8.21.0-DEV (sys:0.4.90+curl-8.21.0 vendored ssl:Schannel)\nos: Windows 10.0.26300 (Windows 11 Core) [64-bit]"
+  },
+  "passed": true,
+  "crates": [
+    {
+      "package": "tfqm_classical_action_wave",
+      "default_run": {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--release",
+          "-p",
+          "tfqm_classical_action_wave"
+        ],
+        "ok": true,
+        "passed": 95,
+        "result_lines": [
+          "test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s",
+          "test result: ok. 65 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s",
+          "test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.04s",
+          "test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s",
+          "test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.03s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      },
+      "ignored_run": {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--release",
+          "-p",
+          "tfqm_classical_action_wave",
+          "--",
+          "--ignored"
+        ],
+        "ok": true,
+        "passed": 2,
+        "result_lines": [
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 65 filtered out; finished in 0.00s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.12s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s",
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.05s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      },
+      "expected_outputs": [
+        {
+          "path": "evidence/least_action/classical_action_wave_engine/rust_rows.jsonl",
+          "sha256": "f323052bb3965498759e90b3977e71585713a53ed7fc4e3270854b3a42dcff07"
+        },
+        {
+          "path": "evidence/least_action/classical_action_wave_engine/mutation_receipt.json",
+          "sha256": "6e40dfb74e61e26c0360db750b998ee388b51c15f14ddc0c58d32e6101c95612"
+        }
+      ],
+      "sources": [
+        {
+          "path": "code/rust/src/classical_action_wave/Cargo.toml",
+          "sha256": "7b779ab26f98cb7f2dd62e1be934e93ab20eed264312114a090acecd9def346c"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/build.rs",
+          "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/cases.rs",
+          "sha256": "5b3e10e54eed759abd3c20b2a443060fd54a2df632fb6f5ed25b54fc4da47a6f"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/laurent.rs",
+          "sha256": "07ff084629f43b5a8198f1a7d001004f4359187ee68d2eadfb020080a36e170e"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/lib.rs",
+          "sha256": "e3da9251be740d472c8ecdaa6e4270ce451fecf185507c90bf77cdd7440a32d0"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/tests/case_tests.rs",
+          "sha256": "47c8141806a93113616679c064f2aa5884792cabcfa596dfc76d879ce54a27c1"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/tests/mutation_campaign.rs",
+          "sha256": "3699bd1a518a55cf53ec7df1c981bdd677332e3684d003c690789c4bbda22a10"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+          "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/tests/reference_agreement.rs",
+          "sha256": "8b4d0f076f9bf481d6af898ef3b34a575d9dcff2ac84e7b42e149444a05e5e69"
+        },
+        {
+          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "sha256": "f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c"
+        }
+      ],
+      "included_files": [
+        {
+          "path": "evidence/least_action/classical_action_wave_engine/mutation_receipt.json",
+          "sha256": "6e40dfb74e61e26c0360db750b998ee388b51c15f14ddc0c58d32e6101c95612"
+        },
+        {
+          "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+          "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+        },
+        {
+          "path": "evidence/least_action/classical_action_wave_engine/rust_rows.jsonl",
+          "sha256": "f323052bb3965498759e90b3977e71585713a53ed7fc4e3270854b3a42dcff07"
+        }
+      ],
+      "local_dependencies": [
+        "code/rust/src/governance"
+      ],
+      "build_inputs": [
+        {
+          "path": "code/rust/Cargo.lock",
+          "sha256": "cd4a7835be3b0d2859fcb102e2f68d744d2f0df02c4d82c7cc26f38366997762"
+        },
+        {
+          "path": "code/rust/Cargo.toml",
+          "sha256": "a0811bda9d85a5c5999a84cbef9a099e7098ee21543c8ba900e69ed05cd2594f"
+        },
+        {
+          "path": "code/rust/src/governance/Cargo.toml",
+          "sha256": "b7ae08ddd0c7c53b4a01934d108544cbca38665948820c0d050fb4f7c2eaf8aa"
+        },
+        {
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "0d3e61604da22ef5af2602107d09f37cc6063ff32686175610604e55c70295d9"
+        },
+        {
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        {
+          "path": "code/rust/src/governance/src/descriptor.rs",
+          "sha256": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055"
+        },
+        {
+          "path": "code/rust/src/governance/src/lib.rs",
+          "sha256": "711c4706ce6b52a0c88b5592c42b9e1ac5431e0d995d8b1398329fc50f9b4081"
+        },
+        {
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "e859abdf9b1c494c75dca2d5d503fca3db0bc14ae746fa0ef7dadf848050cd02"
+        },
+        {
+          "path": "code/rust/src/governance/src/repo.rs",
+          "sha256": "3cd394747f97ae637f5d53ed2f05d0bf1ca386f0c743261d298631628913bfc2"
+        },
+        {
+          "path": "code/rust/src/governance/src/score.rs",
+          "sha256": "840c01413306730286cf7c219fe548bd388760a0e1deadb86479275190c75382"
+        },
+        {
+          "path": "code/rust/src/governance/src/verify.rs",
+          "sha256": "a99fe98135e6594e49d5d636da52df40e94c04b382b2802fa5778e283d270abb"
+        }
+      ]
+    },
+    {
+      "package": "tfqm_variety_graph",
+      "default_run": {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--release",
+          "-p",
+          "tfqm_variety_graph"
+        ],
+        "ok": true,
+        "passed": 27,
+        "result_lines": [
+          "test result: ok. 27 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 6.70s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      },
+      "ignored_run": {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--release",
+          "-p",
+          "tfqm_variety_graph",
+          "--",
+          "--ignored"
+        ],
+        "ok": true,
+        "passed": 1,
+        "result_lines": [
+          "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 35.83s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      },
+      "expected_outputs": [
+        {
+          "path": "evidence/least_action/variety_graph_engine/n6_output.txt",
+          "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+        },
+        {
+          "path": "evidence/least_action/variety_graph_engine/n7_output.txt",
+          "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+        }
+      ],
+      "sources": [
+        {
+          "path": "code/rust/src/variety_graph/Cargo.toml",
+          "sha256": "1ba4e2b341bdf262470b1822110934fb929421487fd4455f2fc6e8e5bba8a621"
+        },
+        {
+          "path": "code/rust/src/variety_graph/build.rs",
+          "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13"
+        },
+        {
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a"
+        }
+      ],
+      "included_files": [
+        {
+          "path": "evidence/least_action/variety_graph_engine/mutation_receipt.json",
+          "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+        },
+        {
+          "path": "evidence/least_action/variety_graph_engine/n6_output.txt",
+          "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+        },
+        {
+          "path": "evidence/least_action/variety_graph_engine/n7_output.txt",
+          "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+        }
+      ],
+      "local_dependencies": [
+        "code/rust/src/governance"
+      ],
+      "build_inputs": [
+        {
+          "path": "code/rust/Cargo.lock",
+          "sha256": "cd4a7835be3b0d2859fcb102e2f68d744d2f0df02c4d82c7cc26f38366997762"
+        },
+        {
+          "path": "code/rust/Cargo.toml",
+          "sha256": "a0811bda9d85a5c5999a84cbef9a099e7098ee21543c8ba900e69ed05cd2594f"
+        },
+        {
+          "path": "code/rust/src/governance/Cargo.toml",
+          "sha256": "b7ae08ddd0c7c53b4a01934d108544cbca38665948820c0d050fb4f7c2eaf8aa"
+        },
+        {
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "0d3e61604da22ef5af2602107d09f37cc6063ff32686175610604e55c70295d9"
+        },
+        {
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        {
+          "path": "code/rust/src/governance/src/descriptor.rs",
+          "sha256": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055"
+        },
+        {
+          "path": "code/rust/src/governance/src/lib.rs",
+          "sha256": "711c4706ce6b52a0c88b5592c42b9e1ac5431e0d995d8b1398329fc50f9b4081"
+        },
+        {
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "e859abdf9b1c494c75dca2d5d503fca3db0bc14ae746fa0ef7dadf848050cd02"
+        },
+        {
+          "path": "code/rust/src/governance/src/repo.rs",
+          "sha256": "3cd394747f97ae637f5d53ed2f05d0bf1ca386f0c743261d298631628913bfc2"
+        },
+        {
+          "path": "code/rust/src/governance/src/score.rs",
+          "sha256": "840c01413306730286cf7c219fe548bd388760a0e1deadb86479275190c75382"
+        },
+        {
+          "path": "code/rust/src/governance/src/verify.rs",
+          "sha256": "a99fe98135e6594e49d5d636da52df40e94c04b382b2802fa5778e283d270abb"
+        }
+      ]
+    },
+    {
+      "package": "tfqm_variety_fisher",
+      "default_run": {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--release",
+          "-p",
+          "tfqm_variety_fisher"
+        ],
+        "ok": true,
+        "passed": 33,
+        "result_lines": [
+          "test result: ok. 27 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 8.02s",
+          "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      },
+      "ignored_run": {
+        "command": [
+          "cargo",
+          "test",
+          "--offline",
+          "--release",
+          "-p",
+          "tfqm_variety_fisher",
+          "--",
+          "--ignored"
+        ],
+        "ok": true,
+        "passed": 2,
+        "result_lines": [
+          "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 293.69s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 0.00s",
+          "test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s"
+        ]
+      },
+      "expected_outputs": [
+        {
+          "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+          "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+        }
+      ],
+      "sources": [
+        {
+          "path": "code/rust/src/variety_fisher/Cargo.toml",
+          "sha256": "a38de7c74e49c34d7e0da1cab614ccc30df94422a7118c93d508c321cad36da3"
+        },
+        {
+          "path": "code/rust/src/variety_fisher/build.rs",
+          "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13"
+        },
+        {
+          "path": "code/rust/src/variety_fisher/lib.rs",
+          "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
+        },
+        {
+          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+        }
+      ],
+      "included_files": [
+        {
+          "path": "evidence/least_action/variety_fisher_engine/mutation_receipt.json",
+          "sha256": "bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53"
+        },
+        {
+          "path": "evidence/least_action/variety_fisher_engine/table_output.txt",
+          "sha256": "50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e"
+        }
+      ],
+      "local_dependencies": [
+        "code/rust/src/governance"
+      ],
+      "build_inputs": [
+        {
+          "path": "code/rust/Cargo.lock",
+          "sha256": "cd4a7835be3b0d2859fcb102e2f68d744d2f0df02c4d82c7cc26f38366997762"
+        },
+        {
+          "path": "code/rust/Cargo.toml",
+          "sha256": "a0811bda9d85a5c5999a84cbef9a099e7098ee21543c8ba900e69ed05cd2594f"
+        },
+        {
+          "path": "code/rust/src/governance/Cargo.toml",
+          "sha256": "b7ae08ddd0c7c53b4a01934d108544cbca38665948820c0d050fb4f7c2eaf8aa"
+        },
+        {
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "0d3e61604da22ef5af2602107d09f37cc6063ff32686175610604e55c70295d9"
+        },
+        {
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        {
+          "path": "code/rust/src/governance/src/descriptor.rs",
+          "sha256": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055"
+        },
+        {
+          "path": "code/rust/src/governance/src/lib.rs",
+          "sha256": "711c4706ce6b52a0c88b5592c42b9e1ac5431e0d995d8b1398329fc50f9b4081"
+        },
+        {
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "e859abdf9b1c494c75dca2d5d503fca3db0bc14ae746fa0ef7dadf848050cd02"
+        },
+        {
+          "path": "code/rust/src/governance/src/repo.rs",
+          "sha256": "3cd394747f97ae637f5d53ed2f05d0bf1ca386f0c743261d298631628913bfc2"
+        },
+        {
+          "path": "code/rust/src/governance/src/score.rs",
+          "sha256": "840c01413306730286cf7c219fe548bd388760a0e1deadb86479275190c75382"
+        },
+        {
+          "path": "code/rust/src/governance/src/verify.rs",
+          "sha256": "a99fe98135e6594e49d5d636da52df40e94c04b382b2802fa5778e283d270abb"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

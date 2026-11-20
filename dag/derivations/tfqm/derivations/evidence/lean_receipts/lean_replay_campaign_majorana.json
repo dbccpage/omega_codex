@@ -1,0 +1,425 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "MAJORANA",
+  "result": "2 Lean module(s) cited by DAG nodes of stage MAJORANA; 2 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "papers.core.majorana.lean4.MajoranaCore",
+        "standalone_file": true,
+        "dag_nodes": [
+          "MAJ-DETECTOR-INADEQUATE",
+          "MAJ-ENVELOPE-NAT-ARITHMETIC",
+          "MAJ-F2-PARITY-SCHEDULE",
+          "MAJ-HARDWARE-NARRATIVE-QUARANTINE",
+          "MAJ-LEGACY-CARRIER-RETRACTION",
+          "MAJ-LGGR-TORUS-INSTANCE",
+          "MAJ-NILPOTENCY-REFUSAL",
+          "MAJ-PARITY-OBSERVABLE-FENCE",
+          "MAJ-PHI1-HAMMING-COSET",
+          "MAJ-PHI1-SYNDROME-DECODING",
+          "MAJ-REALIZATION-PACKET-GAP",
+          "MAJ-SURFACE-SHADOW-FENCE",
+          "MAJ-TORUS-3X4-COSET-WEIGHTS",
+          "MAJ-TORUS-6X6-BENCHMARK",
+          "MAJ-TRICHOTOMY-LABELS",
+          "MAJ-TRICHOTOMY-PAIRWISE-EXCLUSION",
+          "MAJ-TRIVIAL-H1-NO-CLOSED"
+        ],
+        "dag_node_statuses": {
+          "MAJ-DETECTOR-INADEQUATE": "DEFINITION",
+          "MAJ-ENVELOPE-NAT-ARITHMETIC": "PROVED_LEAN",
+          "MAJ-F2-PARITY-SCHEDULE": "DEFINITION",
+          "MAJ-HARDWARE-NARRATIVE-QUARANTINE": "DEFINITION",
+          "MAJ-LEGACY-CARRIER-RETRACTION": "CONDITIONAL",
+          "MAJ-LGGR-TORUS-INSTANCE": "COMPUTATIONALLY_CHECKED",
+          "MAJ-NILPOTENCY-REFUSAL": "DEFINITION",
+          "MAJ-PARITY-OBSERVABLE-FENCE": "DEFINITION",
+          "MAJ-PHI1-HAMMING-COSET": "DEFINITION",
+          "MAJ-PHI1-SYNDROME-DECODING": "CONDITIONAL",
+          "MAJ-REALIZATION-PACKET-GAP": "DEFINITION",
+          "MAJ-SURFACE-SHADOW-FENCE": "DEFINITION",
+          "MAJ-TORUS-3X4-COSET-WEIGHTS": "COMPUTATIONALLY_CHECKED",
+          "MAJ-TORUS-6X6-BENCHMARK": "COMPUTATIONALLY_CHECKED",
+          "MAJ-TRICHOTOMY-LABELS": "DEFINITION",
+          "MAJ-TRICHOTOMY-PAIRWISE-EXCLUSION": "PROVED_LEAN",
+          "MAJ-TRIVIAL-H1-NO-CLOSED": "PROVED_LEAN"
+        },
+        "source": "atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean",
+        "sha256": "10e0d2ffb73e63771564891d2ced8c72798f1c36c9adb82afdd574d86ad0d071",
+        "sha256_after_build": "10e0d2ffb73e63771564891d2ced8c72798f1c36c9adb82afdd574d86ad0d071",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 7.78,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "F2CochainComplex",
+          "F2Map",
+          "F2Vec.add",
+          "F2Vec.weight",
+          "MeasurementProjection",
+          "ParityObservable",
+          "SurfaceCodeShadow",
+          "TrichotomyClass",
+          "candidate_gauge_is_upper_bound",
+          "closed_residual_not_open",
+          "coboundary_is_cocycle",
+          "coset_weight_upper_bound",
+          "detector_inadequate",
+          "detector_inadequate_when_kernel_nontrivial",
+          "disorder_gap_degradation_lower_bound",
+          "evaluate_complex_nilpotency",
+          "exact_not_closed_residual",
+          "exact_not_open",
+          "gaussian_elimination_cubic_bound",
+          "is_closed_residual",
+          "is_cocycle",
+          "is_exact",
+          "is_open_obstruction",
+          "legacy_carrier_obstruction",
+          "local_green_not_global_red",
+          "multiterminal_crosstalk_channels_pos",
+          "multiterminal_pareto_defect_pos",
+          "multiterminal_transfer_defect_pos",
+          "nilpotency_refusal_sound",
+          "non_markovian_pareto_defect_pos",
+          "non_markovian_transfer_defect_pos",
+          "pareto_denominator_pos",
+          "parity_eigenvalues",
+          "sub_ohmic_exponent_shift",
+          "surface_code_error_detection_bound",
+          "toric_distance_3x4",
+          "torus_3x4_additive_weight",
+          "transfer_defect_lower_bound_pos",
+          "transfer_gap_strictly_positive",
+          "transfer_pareto_defect_pos",
+          "trichotomy_pairwise_disjoint"
+        ],
+        "cited_resolution": {
+          "F2CochainComplex": [
+            "F2CochainComplex"
+          ],
+          "F2Map": [
+            "F2Map"
+          ],
+          "F2Vec.add": [
+            "F2Vec.add"
+          ],
+          "F2Vec.weight": [
+            "F2Vec.weight"
+          ],
+          "MeasurementProjection": [
+            "MeasurementProjection"
+          ],
+          "ParityObservable": [
+            "ParityObservable"
+          ],
+          "SurfaceCodeShadow": [
+            "SurfaceCodeShadow"
+          ],
+          "TrichotomyClass": [
+            "TrichotomyClass"
+          ],
+          "candidate_gauge_is_upper_bound": [
+            "candidate_gauge_is_upper_bound"
+          ],
+          "closed_residual_not_open": [
+            "closed_residual_not_open"
+          ],
+          "coboundary_is_cocycle": [
+            "coboundary_is_cocycle"
+          ],
+          "coset_weight_upper_bound": [
+            "coset_weight_upper_bound"
+          ],
+          "detector_inadequate": [
+            "detector_inadequate"
+          ],
+          "detector_inadequate_when_kernel_nontrivial": [
+            "detector_inadequate_when_kernel_nontrivial"
+          ],
+          "disorder_gap_degradation_lower_bound": [
+            "disorder_gap_degradation_lower_bound"
+          ],
+          "evaluate_complex_nilpotency": [
+            "evaluate_complex_nilpotency"
+          ],
+          "exact_not_closed_residual": [
+            "exact_not_closed_residual"
+          ],
+          "exact_not_open": [
+            "exact_not_open"
+          ],
+          "gaussian_elimination_cubic_bound": [
+            "gaussian_elimination_cubic_bound"
+          ],
+          "is_closed_residual": [
+            "is_closed_residual"
+          ],
+          "is_cocycle": [
+            "is_cocycle"
+          ],
+          "is_exact": [
+            "is_exact"
+          ],
+          "is_open_obstruction": [
+            "is_open_obstruction"
+          ],
+          "legacy_carrier_obstruction": [
+            "legacy_carrier_obstruction"
+          ],
+          "local_green_not_global_red": [
+            "local_green_not_global_red"
+          ],
+          "multiterminal_crosstalk_channels_pos": [
+            "multiterminal_crosstalk_channels_pos"
+          ],
+          "multiterminal_pareto_defect_pos": [
+            "multiterminal_pareto_defect_pos"
+          ],
+          "multiterminal_transfer_defect_pos": [
+            "multiterminal_transfer_defect_pos"
+          ],
+          "nilpotency_refusal_sound": [
+            "nilpotency_refusal_sound"
+          ],
+          "non_markovian_pareto_defect_pos": [
+            "non_markovian_pareto_defect_pos"
+          ],
+          "non_markovian_transfer_defect_pos": [
+            "non_markovian_transfer_defect_pos"
+          ],
+          "pareto_denominator_pos": [
+            "pareto_denominator_pos"
+          ],
+          "parity_eigenvalues": [
+            "parity_eigenvalues"
+          ],
+          "sub_ohmic_exponent_shift": [
+            "sub_ohmic_exponent_shift"
+          ],
+          "surface_code_error_detection_bound": [
+            "surface_code_error_detection_bound"
+          ],
+          "toric_distance_3x4": [
+            "toric_distance_3x4"
+          ],
+          "torus_3x4_additive_weight": [
+            "torus_3x4_additive_weight"
+          ],
+          "transfer_defect_lower_bound_pos": [
+            "transfer_defect_lower_bound_pos"
+          ],
+          "transfer_gap_strictly_positive": [
+            "transfer_gap_strictly_positive"
+          ],
+          "transfer_pareto_defect_pos": [
+            "transfer_pareto_defect_pos"
+          ],
+          "trichotomy_pairwise_disjoint": [
+            "trichotomy_pairwise_disjoint"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "F2CochainComplex": [],
+          "F2Map": [],
+          "F2Vec.add": [],
+          "F2Vec.weight": [],
+          "MeasurementProjection": [],
+          "ParityObservable": [],
+          "SurfaceCodeShadow": [],
+          "TrichotomyClass": [],
+          "candidate_gauge_is_upper_bound": [],
+          "closed_residual_not_open": [],
+          "coboundary_is_cocycle": [],
+          "coset_weight_upper_bound": [],
+          "detector_inadequate": [],
+          "detector_inadequate_when_kernel_nontrivial": [],
+          "disorder_gap_degradation_lower_bound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "evaluate_complex_nilpotency": [],
+          "exact_not_closed_residual": [],
+          "exact_not_open": [],
+          "gaussian_elimination_cubic_bound": [],
+          "is_closed_residual": [],
+          "is_cocycle": [],
+          "is_exact": [],
+          "is_open_obstruction": [],
+          "legacy_carrier_obstruction": [],
+          "local_green_not_global_red": [],
+          "multiterminal_crosstalk_channels_pos": [
+            "Quot.sound",
+            "propext"
+          ],
+          "multiterminal_pareto_defect_pos": [
+            "Quot.sound",
+            "propext"
+          ],
+          "multiterminal_transfer_defect_pos": [],
+          "nilpotency_refusal_sound": [],
+          "non_markovian_pareto_defect_pos": [
+            "Quot.sound",
+            "propext"
+          ],
+          "non_markovian_transfer_defect_pos": [],
+          "pareto_denominator_pos": [
+            "Quot.sound",
+            "propext"
+          ],
+          "parity_eigenvalues": [],
+          "sub_ohmic_exponent_shift": [
+            "Quot.sound",
+            "propext"
+          ],
+          "surface_code_error_detection_bound": [],
+          "toric_distance_3x4": [],
+          "torus_3x4_additive_weight": [],
+          "transfer_defect_lower_bound_pos": [],
+          "transfer_gap_strictly_positive": [],
+          "transfer_pareto_defect_pos": [
+            "Quot.sound",
+            "propext"
+          ],
+          "trichotomy_pairwise_disjoint": []
+        },
+        "output": "",
+        "axiom_audit_output": "AX\tF2CochainComplex\tF2CochainComplex\t[]\nAX\tF2Map\tF2Map\t[]\nAX\tF2Vec.add\tF2Vec.add\t[]\nAX\tF2Vec.weight\tF2Vec.weight\t[]\nAX\tMeasurementProjection\tMeasurementProjection\t[]\nAX\tParityObservable\tParityObservable\t[]\nAX\tSurfaceCodeShadow\tSurfaceCodeShadow\t[]\nAX\tTrichotomyClass\tTrichotomyClass\t[]\nAX\tcandidate_gauge_is_upper_bound\tcandidate_gauge_is_upper_bound\t[]\nAX\tclosed_residual_not_open\tclosed_residual_not_open\t[]\nAX\tcoboundary_is_cocycle\tcoboundary_is_cocycle\t[]\nAX\tcoset_weight_upper_bound\tcoset_weight_upper_bound\t[]\nAX\tdetector_inadequate\tdetector_inadequate\t[]\nAX\tdetector_inadequate_when_kernel_nontrivial\tdetector_inadequate_when_kernel_nontrivial\t[]\nAX\tdisorder_gap_degradation_lower_bound\tdisorder_gap_degradation_lower_bound\t[propext, Quot.sound]\nAX\tevaluate_complex_nilpotency\tevaluate_complex_nilpotency\t[]\nAX\texact_not_closed_residual\texact_not_closed_residual\t[]\nAX\texact_not_open\texact_not_open\t[]\nAX\tgaussian_elimination_cubic_bound\tgaussian_elimination_cubic_bound\t[]\nAX\tis_closed_residual\tis_closed_residual\t[]\nAX\tis_cocycle\tis_cocycle\t[]\nAX\tis_exact\tis_exact\t[]\nAX\tis_open_obstruction\tis_open_obstruction\t[]\nAX\tlegacy_carrier_obstruction\tlegacy_carrier_obstruction\t[]\nAX\tlocal_green_not_global_red\tlocal_green_not_global_red\t[]\nAX\tmultiterminal_crosstalk_channels_pos\tmultiterminal_crosstalk_channels_pos\t[propext, Quot.sound]\nAX\tmultiterminal_pareto_defect_pos\tmultiterminal_pareto_defect_pos\t[propext, Quot.sound]\nAX\tmultiterminal_transfer_defect_pos\tmultiterminal_transfer_defect_pos\t[]\nAX\tnilpotency_refusal_sound\tnilpotency_refusal_sound\t[]\nAX\tnon_markovian_pareto_defect_pos\tnon_markovian_pareto_defect_pos\t[propext, Quot.sound]\nAX\tnon_markovian_transfer_defect_pos\tnon_markovian_transfer_defect_pos\t[]\nAX\tpareto_denominator_pos\tpareto_denominator_pos\t[propext, Quot.sound]\nAX\tparity_eigenvalues\tparity_eigenvalues\t[]\nAX\tsub_ohmic_exponent_shift\tsub_ohmic_exponent_shift\t[propext, Quot.sound]\nAX\tsurface_code_error_detection_bound\tsurface_code_error_detection_bound\t[]\nAX\ttoric_distance_3x4\ttoric_distance_3x4\t[]\nAX\ttorus_3x4_additive_weight\ttorus_3x4_additive_weight\t[]\nAX\ttransfer_defect_lower_bound_pos\ttransfer_defect_lower_bound_pos\t[]\nAX\ttransfer_gap_strictly_positive\ttransfer_gap_strictly_positive\t[]\nAX\ttransfer_pareto_defect_pos\ttransfer_pareto_defect_pos\t[propext, Quot.sound]\nAX\ttrichotomy_pairwise_disjoint\ttrichotomy_pairwise_disjoint\t[]\n",
+        "build_command": "cd lean4 && lake env lean atlas/archive/papers/core/majorana/lean4/MajoranaCore.lean",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:27:37Z"
+      },
+      {
+        "module": "papers.core.majorana.lean4.MajoranaGinCore",
+        "standalone_file": true,
+        "dag_nodes": [
+          "MAJ-GIN-INVOLUTION-PAIR-CANCEL",
+          "MAJ-GIN-TERMINAL-ROUTING",
+          "MAJ-KITAEV-EDGE-INDEX-DISJOINT"
+        ],
+        "dag_node_statuses": {
+          "MAJ-GIN-INVOLUTION-PAIR-CANCEL": "PROVED_LEAN",
+          "MAJ-GIN-TERMINAL-ROUTING": "DEFINITION",
+          "MAJ-KITAEV-EDGE-INDEX-DISJOINT": "PROVED_LEAN"
+        },
+        "source": "atlas/archive/papers/core/majorana/lean4/MajoranaGinCore.lean",
+        "sha256": "33ca2d4ec9a96398a74c96207caf0aa46d91b15ff4f10d245f394440a5102102",
+        "sha256_after_build": "33ca2d4ec9a96398a74c96207caf0aa46d91b15ff4f10d245f394440a5102102",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 6.28,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "edge_mode_1_not_in_bulk",
+          "edge_mode_2L_not_in_bulk",
+          "evaluate_gin_fermion_recovery",
+          "exact_gin_cancellation_routes_to_repair",
+          "invalid_gin_routes_to_closure_failure",
+          "involution_pair_cancels_sign",
+          "is_bulk_kitaev_bond",
+          "is_exact_involution_partner",
+          "residual_sign_routes_to_refusal"
+        ],
+        "cited_resolution": {
+          "edge_mode_1_not_in_bulk": [
+            "MajoranaGinCore.edge_mode_1_not_in_bulk"
+          ],
+          "edge_mode_2L_not_in_bulk": [
+            "MajoranaGinCore.edge_mode_2L_not_in_bulk"
+          ],
+          "evaluate_gin_fermion_recovery": [
+            "MajoranaGinCore.evaluate_gin_fermion_recovery"
+          ],
+          "exact_gin_cancellation_routes_to_repair": [
+            "MajoranaGinCore.exact_gin_cancellation_routes_to_repair"
+          ],
+          "invalid_gin_routes_to_closure_failure": [
+            "MajoranaGinCore.invalid_gin_routes_to_closure_failure"
+          ],
+          "involution_pair_cancels_sign": [
+            "MajoranaGinCore.involution_pair_cancels_sign"
+          ],
+          "is_bulk_kitaev_bond": [
+            "MajoranaGinCore.is_bulk_kitaev_bond"
+          ],
+          "is_exact_involution_partner": [
+            "MajoranaGinCore.is_exact_involution_partner"
+          ],
+          "residual_sign_routes_to_refusal": [
+            "MajoranaGinCore.residual_sign_routes_to_refusal"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "MajoranaGinCore.edge_mode_1_not_in_bulk": [
+            "Quot.sound",
+            "propext"
+          ],
+          "MajoranaGinCore.edge_mode_2L_not_in_bulk": [
+            "Quot.sound",
+            "propext"
+          ],
+          "MajoranaGinCore.evaluate_gin_fermion_recovery": [],
+          "MajoranaGinCore.exact_gin_cancellation_routes_to_repair": [],
+          "MajoranaGinCore.invalid_gin_routes_to_closure_failure": [],
+          "MajoranaGinCore.involution_pair_cancels_sign": [
+            "propext"
+          ],
+          "MajoranaGinCore.is_bulk_kitaev_bond": [],
+          "MajoranaGinCore.is_exact_involution_partner": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "MajoranaGinCore.residual_sign_routes_to_refusal": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "",
+        "axiom_audit_output": "AX\tedge_mode_1_not_in_bulk\tMajoranaGinCore.edge_mode_1_not_in_bulk\t[propext, Quot.sound]\nAX\tedge_mode_2L_not_in_bulk\tMajoranaGinCore.edge_mode_2L_not_in_bulk\t[propext, Quot.sound]\nAX\tevaluate_gin_fermion_recovery\tMajoranaGinCore.evaluate_gin_fermion_recovery\t[]\nAX\texact_gin_cancellation_routes_to_repair\tMajoranaGinCore.exact_gin_cancellation_routes_to_repair\t[]\nAX\tinvalid_gin_routes_to_closure_failure\tMajoranaGinCore.invalid_gin_routes_to_closure_failure\t[]\nAX\tinvolution_pair_cancels_sign\tMajoranaGinCore.involution_pair_cancels_sign\t[propext]\nAX\tis_bulk_kitaev_bond\tMajoranaGinCore.is_bulk_kitaev_bond\t[]\nAX\tis_exact_involution_partner\tMajoranaGinCore.is_exact_involution_partner\t[propext, Classical.choice, Quot.sound]\nAX\tresidual_sign_routes_to_refusal\tMajoranaGinCore.residual_sign_routes_to_refusal\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake env lean atlas/archive/papers/core/majorana/lean4/MajoranaGinCore.lean",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:27:55Z"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ]
+}

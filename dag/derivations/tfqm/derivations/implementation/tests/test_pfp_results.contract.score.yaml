@@ -1,0 +1,391 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "dag/test_pfp_results.py",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "dag/test_pfp_results.py",
+      "sha256": "2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21"
+    },
+    "boundaries": [
+      "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+      "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+    ],
+    "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+    "contract_urn": "urn:tfqm:pr208-repair:test_pfp_results",
+    "evidence": [
+      {
+        "path": "dag/research/foc035_l4_refactor_equivalence.json",
+        "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+      },
+      {
+        "path": "dag/research/foc035_l4_tests_retry.json",
+        "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+      },
+      {
+        "path": "dag/research/foc035_l4_gate_replay.json",
+        "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+      },
+      {
+        "path": "dag/research/foc035_l4_checker_refactor.json",
+        "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+      },
+      {
+        "path": "dag/research/foc035_l4_metrics.json",
+        "sha256": "bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6"
+      }
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "test/check entrypoints"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1259,
+      "original_paths": [
+        "dag/test_pfp_results.py.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: dag/test_pfp_results.py\nsource_sha256: c3627774628638171db087507ca15e5e1a7698b4e6285544959581a8cb8c33fe\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:review-incorporation-tests:c3627774628638171db0\nsymbols:\n- load\n- nodes_by_id\n- reviewed_folders\n- test_applying_the_decisions_twice_changes_nothing\n- test_boilerplate_is_replaced_by_the_does_not_support_obligation\n- test_decisions_cannot_raise_a_status\n- test_every_base_row_naming_a_reviewed_node_carries_review_refs\n- test_every_reviewed_node_has_a_pfp_review_and_only_those\n- test_no_boilerplate_next_test_remains\n- test_no_status_is_promoted_relative_to_prior_status\n- test_packaged_graph_passes_the_validator_with_file_checks\n- test_review_is_the_latest_review_file_of_its_folder\n- test_review_sha256_values_match_the_review_files\n- test_review_synchronization_is_a_fixed_point\n- test_routes_into_a_lowered_node_are_not_stronger_than_the_node\nowned_invariants:\n- Only the literal assertions of this test module are claimed.\nboundaries:\n- Checks synchronization and custody of review text only; it does not check that a review or a node statement\n  is true.\nevidence:\n- dag/fragments/pfp_review_decisions.json\n- dag/derivation_dag_reading_note.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks synchronization and custody of review text only; it does not check that a review or a node statement is true."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:review-incorporation-tests:c3627774628638171db0",
+        "evidence": [
+          "dag/fragments/pfp_review_decisions.json",
+          "dag/derivation_dag_reading_note.md"
+        ],
+        "owned_invariants": [
+          "Only the literal assertions of this test module are claimed."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "c3627774628638171db087507ca15e5e1a7698b4e6285544959581a8cb8c33fe",
+        "subject": "dag/test_pfp_results.py",
+        "symbols": [
+          "load",
+          "nodes_by_id",
+          "reviewed_folders",
+          "test_applying_the_decisions_twice_changes_nothing",
+          "test_boilerplate_is_replaced_by_the_does_not_support_obligation",
+          "test_decisions_cannot_raise_a_status",
+          "test_every_base_row_naming_a_reviewed_node_carries_review_refs",
+          "test_every_reviewed_node_has_a_pfp_review_and_only_those",
+          "test_no_boilerplate_next_test_remains",
+          "test_no_status_is_promoted_relative_to_prior_status",
+          "test_packaged_graph_passes_the_validator_with_file_checks",
+          "test_review_is_the_latest_review_file_of_its_folder",
+          "test_review_sha256_values_match_the_review_files",
+          "test_review_synchronization_is_a_fixed_point",
+          "test_routes_into_a_lowered_node_are_not_stronger_than_the_node"
+        ]
+      },
+      "sha256": "77b7c18eff5bf104444fce51305e8d6bcf204ea432bd7b824eab25aee52bb252"
+    },
+    {
+      "bytes": 1602,
+      "original_paths": [
+        "dag\\test_pfp_results.contract.score.yaml#pr208-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_pfp_results.py\",\n    \"sha256\": \"2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21\"\n  },\n  \"boundaries\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"claim\": \"Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:test_pfp_results\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"test/check entrypoints\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_pfp_results.py",
+          "sha256": "2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21"
+        },
+        "boundaries": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+        "contract_urn": "urn:tfqm:pr208-repair:test_pfp_results",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "test/check entrypoints"
+        ]
+      },
+      "sha256": "5d9d93df90f642d26efba83223f9d78896eab5ee69a2370fa44ca052e4c1fd7f"
+    },
+    {
+      "bytes": 1602,
+      "original_paths": [
+        "dag/test_pfp_results.py#final-source-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_pfp_results.py\",\n    \"sha256\": \"2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21\"\n  },\n  \"boundaries\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"claim\": \"Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:test_pfp_results\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"test/check entrypoints\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_pfp_results.py",
+          "sha256": "2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21"
+        },
+        "boundaries": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+        "contract_urn": "urn:tfqm:pr208-repair:test_pfp_results",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "test/check entrypoints"
+        ]
+      },
+      "sha256": "698141ed3621840d4430d9b9e6ef366b644835a6df5dbbe771b4fc25dba887c2"
+    }
+  ],
+  "current_contract": "698141ed3621840d4430d9b9e6ef366b644835a6df5dbbe771b4fc25dba887c2",
+  "current_scoring": "eec09322248a70fe900c51e9ce779db43aaae2430cb43e1d3b1f516b29143b26",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "dag/test_pfp_results.py.contract.yaml": "77b7c18eff5bf104444fce51305e8d6bcf204ea432bd7b824eab25aee52bb252",
+    "dag/test_pfp_results.py.score.yaml": "ebfb501750db06220825ca5cee8e6834228d7749111b382b27ac60a9978af8fc"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 872,
+      "original_paths": [
+        "dag/test_pfp_results.py.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: dag/test_pfp_results.py\nsource_sha256: c3627774628638171db087507ca15e5e1a7698b4e6285544959581a8cb8c33fe\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; the tests support only their\n  stated structural scope.\nevidence:\n- dag/fragments/pfp_review_decisions.json\n- dag/derivation_dag_reading_note.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/fragments/pfp_review_decisions.json",
+          "dag/derivation_dag_reading_note.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; the tests support only their stated structural scope.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "c3627774628638171db087507ca15e5e1a7698b4e6285544959581a8cb8c33fe",
+        "subject": "dag/test_pfp_results.py"
+      },
+      "sha256": "ebfb501750db06220825ca5cee8e6834228d7749111b382b27ac60a9978af8fc"
+    },
+    {
+      "bytes": 2839,
+      "original_paths": [
+        "dag\\test_pfp_results.contract.score.yaml#pr208-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_pfp_results.py\",\n    \"sha256\": \"2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21\"\n  },\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.\",\n    \"G2\": \"Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.\",\n    \"G3\": \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"G4\": \"117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.\",\n    \"G5\": \"Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T16:31:30.336767+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Regression artifact under the user-authorized support exception.\",\n  \"metrics\": {\n    \"ccn_max\": 10,\n    \"cognitive_max\": 5,\n    \"sha256\": \"2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21\"\n  },\n  \"open_higher_grade_findings\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_pfp_results.py",
+          "sha256": "2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21"
+        },
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.",
+          "G2": "Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.",
+          "G3": "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "G4": "117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.",
+          "G5": "Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T16:31:30.336767+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Regression artifact under the user-authorized support exception.",
+        "metrics": {
+          "ccn_max": 10,
+          "cognitive_max": 5,
+          "sha256": "2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21"
+        },
+        "open_higher_grade_findings": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4fc6bbe982d78ebb152b2d6a30aa11483daac420974801686eecd6865137e9a3"
+    },
+    {
+      "bytes": 2839,
+      "original_paths": [
+        "dag/test_pfp_results.py#final-source-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_pfp_results.py\",\n    \"sha256\": \"2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21\"\n  },\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.\",\n    \"G2\": \"Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.\",\n    \"G3\": \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"G4\": \"117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.\",\n    \"G5\": \"Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T16:31:30.336767+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Regression artifact under the user-authorized support exception.\",\n  \"metrics\": {\n    \"ccn_max\": 10,\n    \"cognitive_max\": 5,\n    \"sha256\": \"2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21\"\n  },\n  \"open_higher_grade_findings\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_pfp_results.py",
+          "sha256": "2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21"
+        },
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.",
+          "G2": "Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.",
+          "G3": "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "G4": "117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.",
+          "G5": "Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T16:31:30.336767+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Regression artifact under the user-authorized support exception.",
+        "metrics": {
+          "ccn_max": 10,
+          "cognitive_max": 5,
+          "sha256": "2700d803f5ae9002f0058d1041cd0893406d73c0b1c5bf75dcdcee886a4fbb21"
+        },
+        "open_higher_grade_findings": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "eec09322248a70fe900c51e9ce779db43aaae2430cb43e1d3b1f516b29143b26"
+    }
+  ]
+}

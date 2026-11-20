@@ -1,0 +1,184 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "946ea1f59c45db4b3773b65c6cda4cf6479fffe9",
+  "source_commit": "fef70f540951dae38d913d287f5c5fd8fb68e8ba",
+  "checked_at": "2026-10-23T05:59:24.111529+00:00",
+  "proof_boundary": "Certified source contextual-collapse map into the local book candidate PrimitiveDifference mirror and its quotient. No cochains, host, runtime refinement or authority; proposed-gap acceptance remains a human decision.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "a430548463d68b50eaca72748f1b6f3dd3eedae34b080d07bbb34b7a46ccadef",
+    "command": "lake build GenesisCarrierBridge",
+    "cwd": "lean4",
+    "library": "GenesisCarrierBridge (non-default lean_lib)",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "GenesisCarrierBridge",
+        "dag_node": "TFQ-0396",
+        "source": "lean4/GenesisCarrierBridge.lean",
+        "source_commit": "fef70f540951dae38d913d287f5c5fd8fb68e8ba",
+        "sha256": "ddded13a15134d217885f36270fce9a38aec9bf8780f1f9e579b8140f9a96316",
+        "exit_code": 0,
+        "anchors": [
+          "GenesisCarrierBridge.source_relation_refl",
+          "GenesisCarrierBridge.source_relation_symm",
+          "GenesisCarrierBridge.source_relation_trans",
+          "GenesisCarrierBridge.certified_zero_iff",
+          "GenesisCarrierBridge.termMap_eq_iff",
+          "GenesisCarrierBridge.termMap_surjective",
+          "GenesisCarrierBridge.separation_gives_raw_distinction",
+          "GenesisCarrierBridge.factorization_iff",
+          "GenesisCarrierBridge.sealed_response_reaches_separated",
+          "GenesisCarrierBridge.separated_witness",
+          "GenesisCarrierBridge.sealed_image_has_raw_distinction",
+          "GenesisCarrierBridge.undeclared_marks_collapse",
+          "GenesisCarrierBridge.uniform_rule_erases_distinction",
+          "GenesisCarrierBridge.inert_inscription_has_no_distinction"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GenesisCarrierBridge.source_relation_refl": [
+            "propext"
+          ],
+          "GenesisCarrierBridge.source_relation_symm": [
+            "propext"
+          ],
+          "GenesisCarrierBridge.source_relation_trans": [
+            "propext"
+          ],
+          "GenesisCarrierBridge.certified_zero_iff": [
+            "propext"
+          ],
+          "GenesisCarrierBridge.termMap_eq_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisCarrierBridge.termMap_surjective": [
+            "propext"
+          ],
+          "GenesisCarrierBridge.separation_gives_raw_distinction": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisCarrierBridge.factorization_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisCarrierBridge.sealed_response_reaches_separated": [
+            "propext"
+          ],
+          "GenesisCarrierBridge.separated_witness": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisCarrierBridge.sealed_image_has_raw_distinction": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisCarrierBridge.undeclared_marks_collapse": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisCarrierBridge.uniform_rule_erases_distinction": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisCarrierBridge.inert_inscription_has_no_distinction": [
+            "propext"
+          ]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "hash_basis": "COMMITTED LF blob bytes, equal to compiled source",
+        "output": "warning: mathlib: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\mathlib\nwarning: plausible: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\plausible\nwarning: LeanSearchClient: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\LeanSearchClient\nwarning: importGraph: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\importGraph\nwarning: proofwidgets: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\proofwidgets\nwarning: aesop: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\aesop\nwarning: Qq: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Qq\nwarning: batteries: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\batteries\nwarning: Cli: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Cli\nℹ [3/5] Built Core (3.0s)\ninfo: Core.lean:89:0: 'ProjectionFiber.Core.classOf_eq_iff' depends on axioms: [propext, Quot.sound]\nℹ [4/5] Built GenesisCarrierBridge (3.4s)\ninfo: GenesisCarrierBridge.lean:127:0: 'GenesisCarrierBridge.source_relation_refl' depends on axioms: [propext]\ninfo: GenesisCarrierBridge.lean:128:0: 'GenesisCarrierBridge.source_relation_symm' depends on axioms: [propext]\ninfo: GenesisCarrierBridge.lean:129:0: 'GenesisCarrierBridge.source_relation_trans' depends on axioms: [propext]\ninfo: GenesisCarrierBridge.lean:130:0: 'GenesisCarrierBridge.certified_zero_iff' depends on axioms: [propext]\ninfo: GenesisCarrierBridge.lean:131:0: 'GenesisCarrierBridge.termMap_eq_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisCarrierBridge.lean:132:0: 'GenesisCarrierBridge.termMap_surjective' depends on axioms: [propext]\ninfo: GenesisCarrierBridge.lean:133:0: 'GenesisCarrierBridge.separation_gives_raw_distinction' depends on axioms: [propext, Quot.sound]\ninfo: GenesisCarrierBridge.lean:134:0: 'GenesisCarrierBridge.factorization_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisCarrierBridge.lean:135:0: 'GenesisCarrierBridge.sealed_response_reaches_separated' depends on axioms: [propext]\ninfo: GenesisCarrierBridge.lean:136:0: 'GenesisCarrierBridge.separated_witness' depends on axioms: [propext, Quot.sound]\ninfo: GenesisCarrierBridge.lean:137:0: 'GenesisCarrierBridge.sealed_image_has_raw_distinction' depends on axioms: [propext, Quot.sound]\ninfo: GenesisCarrierBridge.lean:138:0: 'GenesisCarrierBridge.undeclared_marks_collapse' depends on axioms: [propext, Quot.sound]\ninfo: GenesisCarrierBridge.lean:139:0: 'GenesisCarrierBridge.uniform_rule_erases_distinction' depends on axioms: [propext, Quot.sound]\ninfo: GenesisCarrierBridge.lean:140:0: 'GenesisCarrierBridge.inert_inscription_has_no_distinction' depends on axioms: [propext]\nBuild completed successfully (5 jobs).\n"
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 14,
+    "expected_declarations": [
+      "GenesisCarrierBridge.source_relation_refl",
+      "GenesisCarrierBridge.source_relation_symm",
+      "GenesisCarrierBridge.source_relation_trans",
+      "GenesisCarrierBridge.certified_zero_iff",
+      "GenesisCarrierBridge.termMap_eq_iff",
+      "GenesisCarrierBridge.termMap_surjective",
+      "GenesisCarrierBridge.separation_gives_raw_distinction",
+      "GenesisCarrierBridge.factorization_iff",
+      "GenesisCarrierBridge.sealed_response_reaches_separated",
+      "GenesisCarrierBridge.separated_witness",
+      "GenesisCarrierBridge.sealed_image_has_raw_distinction",
+      "GenesisCarrierBridge.undeclared_marks_collapse",
+      "GenesisCarrierBridge.uniform_rule_erases_distinction",
+      "GenesisCarrierBridge.inert_inscription_has_no_distinction"
+    ],
+    "reported_declarations": [
+      "GenesisCarrierBridge.source_relation_refl",
+      "GenesisCarrierBridge.source_relation_symm",
+      "GenesisCarrierBridge.source_relation_trans",
+      "GenesisCarrierBridge.certified_zero_iff",
+      "GenesisCarrierBridge.termMap_eq_iff",
+      "GenesisCarrierBridge.termMap_surjective",
+      "GenesisCarrierBridge.separation_gives_raw_distinction",
+      "GenesisCarrierBridge.factorization_iff",
+      "GenesisCarrierBridge.sealed_response_reaches_separated",
+      "GenesisCarrierBridge.separated_witness",
+      "GenesisCarrierBridge.sealed_image_has_raw_distinction",
+      "GenesisCarrierBridge.undeclared_marks_collapse",
+      "GenesisCarrierBridge.uniform_rule_erases_distinction",
+      "GenesisCarrierBridge.inert_inscription_has_no_distinction"
+    ],
+    "unexpected_axioms": []
+  },
+  "source_dependencies": [
+    {
+      "source": "lean4/Core.lean",
+      "source_commit": "fef70f540951dae38d913d287f5c5fd8fb68e8ba",
+      "sha256": "2418e9177f2fb2bcffb4fc98f9a3c599a6151485514c12da7c140d9b96ee1f22",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Basic.lean",
+      "source_commit": "fef70f540951dae38d913d287f5c5fd8fb68e8ba",
+      "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "hash_basis": "committed blob bytes"
+    }
+  ],
+  "compilation_scope": {
+    "compiled": [
+      "Core",
+      "Derivation.Basic",
+      "GenesisCarrierBridge",
+      "Lake configuration"
+    ],
+    "not_rebuilt": [
+      "default FiniteQuantum library",
+      "Mathlib",
+      "previous PR 207 and 217 modules"
+    ],
+    "warnings": "No new theorem admission; source Core axiom line printed. General kernel proof, not finite-census promotion."
+  },
+  "sealed_source": {
+    "repository": "dbccpage/19L57G1",
+    "commit": "3100c4ed5ce70d2b6cff6d2ccd3b0251cf918d0a",
+    "path": "lean4/Derivation/Basic.lean",
+    "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1",
+    "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "local_bytes_equal_fetched_blob": true
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

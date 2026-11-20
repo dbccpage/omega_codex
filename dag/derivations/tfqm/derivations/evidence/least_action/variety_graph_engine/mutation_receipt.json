@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-11",
+  "mutants": [
+    {"name": "marked point not fixed", "killed": true},
+    {"name": "R_i = min instead of max", "killed": true},
+    {"name": "radius off by one", "killed": true},
+    {"name": "automorphism check skips the pair (idx-1, idx) at every step", "killed": true},
+    {"name": "canonical search without branching", "killed": true},
+    {"name": "merge keeps the first maximum", "killed": true},
+    {"name": "connectivity ignores the last point", "killed": true},
+    {"name": "degree pruning against the wrong set", "killed": true},
+    {"name": "R_i over j < i only", "killed": true},
+    {"name": "colours by first appearance", "killed": true},
+    {"name": "census canonical count set to the orbit count", "killed": true},
+    {"name": "tally merge overwrites the classes", "killed": true}
+  ],
+  "killed": 12,
+  "survived": 0,
+  "total": 12,
+  "R": "12/12"
+}

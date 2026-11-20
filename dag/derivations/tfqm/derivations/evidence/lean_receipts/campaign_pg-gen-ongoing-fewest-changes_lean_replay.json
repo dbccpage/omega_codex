@@ -1,0 +1,531 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "d5c544cc94ad7a85f8853df7aa65107e2801796c",
+  "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+  "checked_at": "2026-10-23T07:58:15.221872+00:00",
+  "proof_boundary": "Actual finite-game mathematical state/Legal/WF/Step/Reach and all-writing cost refinement with explicit compatibility proof port. Set normalization, classical encode and original source proof failures disclosed. No runtime/compiler or whole-engine theorem.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "04880e364625e43cc907072039f6f19cb759f1b2e52cf110724f4f49b0038ce4",
+    "command": "lake build GenesisOngoingRefinement",
+    "cwd": "lean4",
+    "library": "GenesisOngoingRefinement (non-default lean_lib)",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "GenesisOngoingRefinement",
+        "dag_node": "PG-GEN-ONGOING-FEWEST-CHANGES",
+        "source": "lean4/GenesisOngoingRefinement.lean",
+        "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+        "sha256": "8efdfb4d1fc45ff8803ba9e76d2f6d66d4213e4e82de5a0c9a8fdf906829ae76",
+        "exit_code": 0,
+        "anchors": [
+          "GenesisOngoingRefinement.decode_encode",
+          "GenesisOngoingRefinement.decode_addTerm",
+          "GenesisOngoingRefinement.decode_addAssertion",
+          "GenesisOngoingRefinement.decode_remove",
+          "GenesisOngoingRefinement.decode_identify",
+          "GenesisOngoingRefinement.step_sound",
+          "GenesisOngoingRefinement.step_complete",
+          "GenesisOngoingRefinement.reach_sound",
+          "GenesisOngoingRefinement.reach_complete",
+          "GenesisOngoingRefinement.exact_transition_representation",
+          "GenesisOngoingRefinement.legal_wf_preserved",
+          "GenesisOngoingRefinement.full_fewest_A",
+          "GenesisOngoingRefinement.full_fewest_B",
+          "GenesisOngoingRefinement.legal_iff_source",
+          "GenesisOngoingRefinement.wf_iff_source",
+          "GenesisOngoingRefinement.costA_exact",
+          "GenesisOngoingRefinement.costB_exact",
+          "GenesisOngoingRefinement.one_step_new_assertion_old_endpoints",
+          "GenesisOngoingRefinement.build_lower_bound",
+          "GenesisOngoingRefinement.build_two_steps",
+          "GenesisOngoingRefinement.wire_build_lower_bound",
+          "GenesisOngoingRefinement.decode_rename",
+          "GenesisOngoingRefinement.source_step_rename",
+          "GenesisOngoingRefinement.source_reach_rename",
+          "GenesisOngoingRefinement.renaming_costs",
+          "GenesisOngoingRefinement.wire_reach_rename",
+          "GenesisOngoingRefinement.tracked_obstruction_persists",
+          "GenesisOngoingRefinement.identify_obstruction_iff",
+          "GenesisOngoingRefinement.assertion_obstruction_iff"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GenesisOngoingRefinement.decode_encode": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.decode_addTerm": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.decode_addAssertion": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.decode_remove": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.decode_identify": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.step_sound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.step_complete": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.reach_sound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.reach_complete": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.exact_transition_representation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.legal_wf_preserved": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.full_fewest_A": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.full_fewest_B": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.legal_iff_source": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.wf_iff_source": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.costA_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.costB_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.one_step_new_assertion_old_endpoints": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.build_lower_bound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.build_two_steps": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.wire_build_lower_bound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.decode_rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.source_step_rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.source_reach_rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.renaming_costs": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.wire_reach_rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.tracked_obstruction_persists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.identify_obstruction_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GenesisOngoingRefinement.assertion_obstruction_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "hash_basis": "COMMITTED LF blob bytes, equal to compiled source",
+        "output": "⚠ [3137/3147] Replayed H3V7N5QF.Basic\nwarning: ..\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: ..\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Image` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: ..\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\H3V7N5QF\\Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\n⚠ [3140/3147] Replayed H3V7N5QF.Paths\nwarning: ../atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Paths.lean:149:18: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\n⚠ [3145/3147] Built GenesisOngoingRename (29s)\nwarning: GenesisOngoingRename.lean:51:8: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: GenesisOngoingRename.lean:51:18: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\ninfo: GenesisOngoingRename.lean:500:0: 'Seed.Second.Step.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:501:0: 'Seed.Second.Reach.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:502:0: 'Seed.Second.rename_identify' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:503:0: 'Seed.Second.size_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:504:0: 'Seed.Second.costA_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:505:0: 'Seed.Second.costB_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:506:0: 'Seed.Second.fewest_changes_every_writing_A' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:507:0: 'Seed.Second.fewest_changes_every_writing_B' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:508:0: 'Seed.Second.ReachNoRemove.toReach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:509:0: 'Seed.Second.ReachNoRemove.pair_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:510:0: 'Seed.Second.ReachNoRemove.obstruction_persists' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:511:0: 'Seed.Second.obstruction_persists_reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:513:0: 'Seed.Second.Step3.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:514:0: 'Seed.Second.Reach3.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:515:0: 'Seed.Second.fewest_changes3_every_writing_A' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:516:0: 'Seed.Second.fewest_changes3_every_writing_B' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3146/3147] Replayed GenesisOngoingRefinement\ninfo: GenesisOngoingRefinement.lean:256:0: 'GenesisOngoingRefinement.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:257:0: 'GenesisOngoingRefinement.decode_addTerm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:258:0: 'GenesisOngoingRefinement.decode_addAssertion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:259:0: 'GenesisOngoingRefinement.decode_remove' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:260:0: 'GenesisOngoingRefinement.decode_identify' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:261:0: 'GenesisOngoingRefinement.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:262:0: 'GenesisOngoingRefinement.step_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:263:0: 'GenesisOngoingRefinement.reach_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:264:0: 'GenesisOngoingRefinement.reach_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:265:0: 'GenesisOngoingRefinement.exact_transition_representation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: GenesisOngoingRefinement.lean:266:0: 'GenesisOngoingRefinement.legal_wf_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:267:0: 'GenesisOngoingRefinement.full_fewest_A' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:268:0: 'GenesisOngoingRefinement.full_fewest_B' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:269:0: 'Seed.Second.Step.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:270:0: 'Seed.Second.Reach.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:271:0: 'Seed.Second.costA_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:272:0: 'Seed.Second.costB_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:273:0: 'Seed.Second.ReachNoRemove.obstruction_persists' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:274:0: 'Seed.build_answer' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:275:0: 'Seed.build_answer_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:276:0: 'Seed.build_gives_back' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:277:0: 'Seed.build_needs_term_and_assertion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:279:0: 'GenesisOngoingRefinement.legal_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:280:0: 'GenesisOngoingRefinement.wf_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:281:0: 'GenesisOngoingRefinement.costA_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:282:0: 'GenesisOngoingRefinement.costB_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:284:0: 'GenesisOngoingRefinement.one_step_new_assertion_old_endpoints' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: GenesisOngoingRefinement.lean:285:0: 'GenesisOngoingRefinement.build_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:286:0: 'GenesisOngoingRefinement.build_two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:287:0: 'GenesisOngoingRefinement.wire_build_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:289:0: 'GenesisOngoingRefinement.decode_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:290:0: 'GenesisOngoingRefinement.source_step_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:291:0: 'GenesisOngoingRefinement.source_reach_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:292:0: 'GenesisOngoingRefinement.renaming_costs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:293:0: 'GenesisOngoingRefinement.wire_reach_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:294:0: 'GenesisOngoingRefinement.tracked_obstruction_persists' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: GenesisOngoingRefinement.lean:296:0: 'GenesisOngoingRefinement.identify_obstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:297:0: 'GenesisOngoingRefinement.assertion_obstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3147 jobs).\n"
+      },
+      {
+        "module": "GenesisOngoingRename",
+        "dag_node": "PG-GEN-ONGOING-FEWEST-CHANGES",
+        "source": "lean4/GenesisOngoingRename.lean",
+        "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+        "sha256": "971377d196cba3ab5b36d0dad1ff0f2ba9c951634c944f6607f6c344aeac5cc2",
+        "exit_code": 0,
+        "anchors": [
+          "Seed.Second.Step.rename",
+          "Seed.Second.Reach.rename",
+          "Seed.Second.rename_identify",
+          "Seed.Second.size_rename",
+          "Seed.Second.costA_rename",
+          "Seed.Second.costB_rename",
+          "Seed.Second.fewest_changes_every_writing_A",
+          "Seed.Second.fewest_changes_every_writing_B",
+          "Seed.Second.ReachNoRemove.toReach",
+          "Seed.Second.ReachNoRemove.pair_mem",
+          "Seed.Second.ReachNoRemove.obstruction_persists",
+          "Seed.Second.obstruction_persists_reach",
+          "Seed.Second.Step3.rename",
+          "Seed.Second.Reach3.rename",
+          "Seed.Second.fewest_changes3_every_writing_A",
+          "Seed.Second.fewest_changes3_every_writing_B"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "Seed.Second.Step.rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.Reach.rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.rename_identify": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.size_rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.costA_rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.costB_rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.fewest_changes_every_writing_A": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.fewest_changes_every_writing_B": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.ReachNoRemove.toReach": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.ReachNoRemove.pair_mem": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.ReachNoRemove.obstruction_persists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.obstruction_persists_reach": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.Step3.rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.Reach3.rename": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.fewest_changes3_every_writing_A": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Seed.Second.fewest_changes3_every_writing_B": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "hash_basis": "COMMITTED LF blob bytes; dependency built by the recorded target",
+        "output": "⚠ [3137/3147] Replayed H3V7N5QF.Basic\nwarning: ..\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: ..\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\H3V7N5QF\\Basic.lean: imports `Mathlib.Data.Finset.Image` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: ..\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\H3V7N5QF\\Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\n⚠ [3140/3147] Replayed H3V7N5QF.Paths\nwarning: ../atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Paths.lean:149:18: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\n⚠ [3145/3147] Built GenesisOngoingRename (29s)\nwarning: GenesisOngoingRename.lean:51:8: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: GenesisOngoingRename.lean:51:18: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\ninfo: GenesisOngoingRename.lean:500:0: 'Seed.Second.Step.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:501:0: 'Seed.Second.Reach.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:502:0: 'Seed.Second.rename_identify' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:503:0: 'Seed.Second.size_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:504:0: 'Seed.Second.costA_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:505:0: 'Seed.Second.costB_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:506:0: 'Seed.Second.fewest_changes_every_writing_A' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:507:0: 'Seed.Second.fewest_changes_every_writing_B' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:508:0: 'Seed.Second.ReachNoRemove.toReach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:509:0: 'Seed.Second.ReachNoRemove.pair_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:510:0: 'Seed.Second.ReachNoRemove.obstruction_persists' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:511:0: 'Seed.Second.obstruction_persists_reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:513:0: 'Seed.Second.Step3.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:514:0: 'Seed.Second.Reach3.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:515:0: 'Seed.Second.fewest_changes3_every_writing_A' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRename.lean:516:0: 'Seed.Second.fewest_changes3_every_writing_B' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3146/3147] Replayed GenesisOngoingRefinement\ninfo: GenesisOngoingRefinement.lean:256:0: 'GenesisOngoingRefinement.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:257:0: 'GenesisOngoingRefinement.decode_addTerm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:258:0: 'GenesisOngoingRefinement.decode_addAssertion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:259:0: 'GenesisOngoingRefinement.decode_remove' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:260:0: 'GenesisOngoingRefinement.decode_identify' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:261:0: 'GenesisOngoingRefinement.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:262:0: 'GenesisOngoingRefinement.step_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:263:0: 'GenesisOngoingRefinement.reach_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:264:0: 'GenesisOngoingRefinement.reach_complete' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:265:0: 'GenesisOngoingRefinement.exact_transition_representation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: GenesisOngoingRefinement.lean:266:0: 'GenesisOngoingRefinement.legal_wf_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:267:0: 'GenesisOngoingRefinement.full_fewest_A' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:268:0: 'GenesisOngoingRefinement.full_fewest_B' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:269:0: 'Seed.Second.Step.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:270:0: 'Seed.Second.Reach.rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:271:0: 'Seed.Second.costA_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:272:0: 'Seed.Second.costB_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:273:0: 'Seed.Second.ReachNoRemove.obstruction_persists' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:274:0: 'Seed.build_answer' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:275:0: 'Seed.build_answer_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:276:0: 'Seed.build_gives_back' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:277:0: 'Seed.build_needs_term_and_assertion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:279:0: 'GenesisOngoingRefinement.legal_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:280:0: 'GenesisOngoingRefinement.wf_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:281:0: 'GenesisOngoingRefinement.costA_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:282:0: 'GenesisOngoingRefinement.costB_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:284:0: 'GenesisOngoingRefinement.one_step_new_assertion_old_endpoints' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: GenesisOngoingRefinement.lean:285:0: 'GenesisOngoingRefinement.build_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:286:0: 'GenesisOngoingRefinement.build_two_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:287:0: 'GenesisOngoingRefinement.wire_build_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:289:0: 'GenesisOngoingRefinement.decode_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:290:0: 'GenesisOngoingRefinement.source_step_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:291:0: 'GenesisOngoingRefinement.source_reach_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:292:0: 'GenesisOngoingRefinement.renaming_costs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:293:0: 'GenesisOngoingRefinement.wire_reach_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:294:0: 'GenesisOngoingRefinement.tracked_obstruction_persists' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: GenesisOngoingRefinement.lean:296:0: 'GenesisOngoingRefinement.identify_obstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisOngoingRefinement.lean:297:0: 'GenesisOngoingRefinement.assertion_obstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3147 jobs).\n"
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 49,
+    "expected_declarations": [
+      "GenesisOngoingRefinement.decode_encode",
+      "GenesisOngoingRefinement.decode_addTerm",
+      "GenesisOngoingRefinement.decode_addAssertion",
+      "GenesisOngoingRefinement.decode_remove",
+      "GenesisOngoingRefinement.decode_identify",
+      "GenesisOngoingRefinement.step_sound",
+      "GenesisOngoingRefinement.step_complete",
+      "GenesisOngoingRefinement.reach_sound",
+      "GenesisOngoingRefinement.reach_complete",
+      "GenesisOngoingRefinement.exact_transition_representation",
+      "GenesisOngoingRefinement.legal_wf_preserved",
+      "GenesisOngoingRefinement.full_fewest_A",
+      "GenesisOngoingRefinement.full_fewest_B",
+      "Seed.Second.Step.rename",
+      "Seed.Second.Reach.rename",
+      "Seed.Second.costA_rename",
+      "Seed.Second.costB_rename",
+      "Seed.Second.ReachNoRemove.obstruction_persists",
+      "Seed.build_answer",
+      "Seed.build_answer_reverse",
+      "Seed.build_gives_back",
+      "Seed.build_needs_term_and_assertion",
+      "GenesisOngoingRefinement.legal_iff_source",
+      "GenesisOngoingRefinement.wf_iff_source",
+      "GenesisOngoingRefinement.costA_exact",
+      "GenesisOngoingRefinement.costB_exact",
+      "GenesisOngoingRefinement.one_step_new_assertion_old_endpoints",
+      "GenesisOngoingRefinement.build_lower_bound",
+      "GenesisOngoingRefinement.build_two_steps",
+      "GenesisOngoingRefinement.wire_build_lower_bound",
+      "GenesisOngoingRefinement.decode_rename",
+      "GenesisOngoingRefinement.source_step_rename",
+      "GenesisOngoingRefinement.source_reach_rename",
+      "GenesisOngoingRefinement.renaming_costs",
+      "GenesisOngoingRefinement.wire_reach_rename",
+      "GenesisOngoingRefinement.tracked_obstruction_persists",
+      "GenesisOngoingRefinement.identify_obstruction_iff",
+      "GenesisOngoingRefinement.assertion_obstruction_iff",
+      "Seed.Second.rename_identify",
+      "Seed.Second.size_rename",
+      "Seed.Second.fewest_changes_every_writing_A",
+      "Seed.Second.fewest_changes_every_writing_B",
+      "Seed.Second.ReachNoRemove.toReach",
+      "Seed.Second.ReachNoRemove.pair_mem",
+      "Seed.Second.obstruction_persists_reach",
+      "Seed.Second.Step3.rename",
+      "Seed.Second.Reach3.rename",
+      "Seed.Second.fewest_changes3_every_writing_A",
+      "Seed.Second.fewest_changes3_every_writing_B"
+    ],
+    "reported_declarations": [
+      "GenesisOngoingRefinement.decode_encode",
+      "GenesisOngoingRefinement.decode_addTerm",
+      "GenesisOngoingRefinement.decode_addAssertion",
+      "GenesisOngoingRefinement.decode_remove",
+      "GenesisOngoingRefinement.decode_identify",
+      "GenesisOngoingRefinement.step_sound",
+      "GenesisOngoingRefinement.step_complete",
+      "GenesisOngoingRefinement.reach_sound",
+      "GenesisOngoingRefinement.reach_complete",
+      "GenesisOngoingRefinement.exact_transition_representation",
+      "GenesisOngoingRefinement.legal_wf_preserved",
+      "GenesisOngoingRefinement.full_fewest_A",
+      "GenesisOngoingRefinement.full_fewest_B",
+      "Seed.Second.Step.rename",
+      "Seed.Second.Reach.rename",
+      "Seed.Second.costA_rename",
+      "Seed.Second.costB_rename",
+      "Seed.Second.ReachNoRemove.obstruction_persists",
+      "Seed.build_answer",
+      "Seed.build_answer_reverse",
+      "Seed.build_gives_back",
+      "Seed.build_needs_term_and_assertion",
+      "GenesisOngoingRefinement.legal_iff_source",
+      "GenesisOngoingRefinement.wf_iff_source",
+      "GenesisOngoingRefinement.costA_exact",
+      "GenesisOngoingRefinement.costB_exact",
+      "GenesisOngoingRefinement.one_step_new_assertion_old_endpoints",
+      "GenesisOngoingRefinement.build_lower_bound",
+      "GenesisOngoingRefinement.build_two_steps",
+      "GenesisOngoingRefinement.wire_build_lower_bound",
+      "GenesisOngoingRefinement.decode_rename",
+      "GenesisOngoingRefinement.source_step_rename",
+      "GenesisOngoingRefinement.source_reach_rename",
+      "GenesisOngoingRefinement.renaming_costs",
+      "GenesisOngoingRefinement.wire_reach_rename",
+      "GenesisOngoingRefinement.tracked_obstruction_persists",
+      "GenesisOngoingRefinement.identify_obstruction_iff",
+      "GenesisOngoingRefinement.assertion_obstruction_iff",
+      "Seed.Second.rename_identify",
+      "Seed.Second.size_rename",
+      "Seed.Second.fewest_changes_every_writing_A",
+      "Seed.Second.fewest_changes_every_writing_B",
+      "Seed.Second.ReachNoRemove.toReach",
+      "Seed.Second.ReachNoRemove.pair_mem",
+      "Seed.Second.obstruction_persists_reach",
+      "Seed.Second.Step3.rename",
+      "Seed.Second.Reach3.rename",
+      "Seed.Second.fewest_changes3_every_writing_A",
+      "Seed.Second.fewest_changes3_every_writing_B"
+    ],
+    "unexpected_axioms": []
+  },
+  "source_dependencies": [
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Basic.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "c825d2168d8a5b13299ce07d59afa6c7d6d5a220fa1329c1ad31cbab09bda5dc",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Finite.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "b91ea84641b12795b0790ca63f1871172674713f68174cc0381ad1b68718a4f2",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Cost.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "1667c61c62622dd434aadd6a93aaa2c6bfa98a5597ddaa06143e705ba634ca60",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Paths.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "4ce85210218e6b2eff2b73c67d18f867bc467a79f418d102c123f2347b684f2c",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/H3V7N5QF/Answers.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "aab23f1f4667a65febd439501f5322296cd164c72d71fb83fc2d9cca061249e0",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Step.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "f5142e9bb7a438196ffc5b7e3bc4d30cf305e02971b399dd68dbe05d0a543fe9",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Carry.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "df2417d7e8972791a7fc5f47b952afe9dc8c1b9df7dc599bed342c03f79d20cb",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Cost.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "7a32f97ce1cd089447f4d400f72f95dbcb84beb5155fe3558136ff9abbc8cbad",
+      "hash_basis": "committed blob bytes"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Rename.lean",
+      "source_commit": "5ade947c2453840319532b8f8dc116a0a8c06ac4",
+      "sha256": "7345c48641a53a32a4952f3cd3900d3c4ef7e98e3f353df489e32429fed9a0b3",
+      "hash_basis": "committed blob bytes"
+    }
+  ],
+  "compilation_scope": {
+    "compiled": [
+      "GenesisOngoingRename",
+      "GenesisOngoingRefinement",
+      "Lake configuration"
+    ],
+    "source_dependencies": [
+      "H3V7N5QF.Basic",
+      "H3V7N5QF.Finite",
+      "H3V7N5QF.Cost",
+      "H3V7N5QF.Paths",
+      "H3V7N5QF.Answers",
+      "Second.Step",
+      "Second.Carry",
+      "Second.Cost"
+    ],
+    "did_not_compile_unchanged": [
+      "Second.Rename"
+    ],
+    "not_rebuilt": [
+      "default FiniteQuantum library",
+      "Mathlib",
+      "other campaign PR modules"
+    ],
+    "warnings": "Legacy and deprecation warnings in unchanged source retained; original Rename proof failures recorded separately; no admission in successful port/refinement."
+  },
+  "unchanged_source_failure": {
+    "source": "atlas/papers/finite_obstruction_calculus/genesis_ongoing/lean4/Second/Rename.lean",
+    "sha256": "7345c48641a53a32a4952f3cd3900d3c4ef7e98e3f353df489e32429fed9a0b3",
+    "compiled_unchanged": false,
+    "output": "C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\H3V7N5QF\\Paths.lean:149:18: warning: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:46:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:46:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:361:9: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  rename (?σ ∘ ?π) ?s\nin the target expression\n  Reach (rename (⇑(Equiv.symm π)) (rename (⇑π) givenA)) (rename (⇑(Equiv.symm π)) g) n\n\ncase right\ng : St\nhg : g.Legal\nhgw : g.WF\nπ : Equiv.Perm ℕ\nn : ℕ\nh : Reach (rename (⇑π) givenA) g n\nh' : Reach (rename (⇑(Equiv.symm π)) (rename (⇑π) givenA)) (rename (⇑(Equiv.symm π)) g) n\n⊢ costA g ≤ n + 3\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:395:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  rename (?σ ∘ ?π) ?s\nin the target expression\n  Reach (rename (⇑(Equiv.symm π)) (rename (⇑π) givenB)) (rename (⇑(Equiv.symm π)) g) n\n\ncase right\ng : St\nhg : g.Legal\nhgw : g.WF\nπ : Equiv.Perm ℕ\nn : ℕ\nh : Reach (rename (⇑π) givenB) g n\nh' : Reach (rename (⇑(Equiv.symm π)) (rename (⇑π) givenB)) (rename (⇑(Equiv.symm π)) g) n\n⊢ costB g ≤ n + 4\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:423:2: error: Too many variable names provided at alternative `refl`: 3 provided, but 2 expected\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:423:35: error: Application type mismatch: The argument\n  s\nhas type\n  ℕ\nbut is expected to have type\n  St\nin the application\n  Reach.refl s\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:436:2: error: Too many variable names provided at alternative `refl`: 3 provided, but 2 expected\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:437:50: error: Application type mismatch: The argument\n  huv₀\nhas type\n  (s, u) ∈ s✝.A\nbut is expected to have type\n  (u, u) ∈ s✝.A\nin the application\n  hs u huv₀\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:438:21: error(lean.invalidField): Invalid field `identify`: The environment does not contain `Nat.identify`, so it is not possible to project the field `identify` from an expression\n  s\nof type `ℕ`\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:442:17: error: Application type mismatch: The argument\n  hne\nhas type\n  u ≠ v\nbut is expected to have type\n  s ≠ u\nin the application\n  And.intro hne\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:444:11: error: Tactic `rcases` failed: `ih : (u₀✝, v₀✝) ∈ s.A →\n  (u✝, v✝) ∈ t✝.A ∧ u✝ ≠ v✝ ∧ ¬(t✝.identify u✝ v✝).Legal` is not an inductive datatype\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:451:11: error: Tactic `rcases` failed: `ih : (u₀✝, v₀✝) ∈ s.A →\n  (u✝, v✝) ∈ t✝.A ∧ u✝ ≠ v✝ ∧ ¬(t✝.identify u✝ v✝).Legal` is not an inductive datatype\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:459:11: error: Tactic `rcases` failed: `ih : (u₀✝, v₀✝) ∈ s.A →\n  (u✝, v✝) ∈ t✝.A ∧ u✝ ≠ v✝ ∧ ¬(t✝.identify u✝ v✝).Legal` is not an inductive datatype\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:467:11: error: Tactic `rcases` failed: `ih : (u₀✝, v₀✝) ∈ s.A →\n  (u✝, v✝) ∈ t✝.A ∧ u✝ ≠ v✝ ∧ ¬(t✝.identify u✝ v✝).Legal` is not an inductive datatype\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:496:6: error: Too many variable names provided at alternative `addTerm`: 3 provided, but 2 expected\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:498:47: error(lean.unknownIdentifier): Unknown identifier `hw`\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:501:6: error: Too many variable names provided at alternative `addAssertion`: 7 provided, but 6 expected\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:503:58: error: Application type mismatch: The argument\n  hxy\nhas type\n  (x✝, x) ∉ t✝.A\nbut is expected to have type\n  x ≠ ?m.284\nin the application\n  ReachNoRemove.addAssertion hnr hx ?m.286 hxy\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:503:62: error(lean.unknownIdentifier): Unknown identifier `hnew`\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:503:55: error: Application type mismatch: The argument\n  hy\nhas type\n  x✝ ≠ x\nbut is expected to have type\n  ?m.284 ∈ t✝.T\nin the application\n  ReachNoRemove.addAssertion hnr hx hy\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:506:6: error: Too many variable names provided at alternative `remove`: 3 provided, but 2 expected\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:507:27: error: Type mismatch\n  (u, v)\nhas type\n  ℕ × ℕ\nof sort `Type` but is expected to have type\n  p✝ ∈ t✝.A\nof sort `Prop`\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:508:10: error: Tactic `subst` failed: did not find equation for eliminating 'hpe'\n\ncase pos\ns t : St\nn : ℕ\nhs : s.Legal\nu₀ v₀ : ℕ\nhuv₀ : (u₀, v₀) ∈ s.A\nt✝ : St\nn✝ : ℕ\nr : Reach s t✝ n✝\nu v : ℕ\nhnr : ReachNoRemove s u₀ v₀ t✝ u v n✝\nhmem : (u, v) ∈ t✝.A\nhne : u ≠ v\nhobs : ¬(t✝.identify u v).Legal\np✝ : ℕ × ℕ\np : p✝ ∈ t✝.A\nhpe : sorry\n⊢ (∃ u v,\n      ReachNoRemove s u₀ v₀ (t✝.remove p✝) u v (n✝ + 1) ∧\n        (u, v) ∈ (t✝.remove p✝).A ∧ u ≠ v ∧ ¬((t✝.remove p✝).identify u v).Legal) ∨\n    ∃ m k mid u v,\n      m + 1 + k = n✝ + 1 ∧ ReachNoRemove s u₀ v₀ mid u v m ∧ (u, v) ∈ mid.A ∧ Reach (mid.remove (u, v)) (t✝.remove p✝) k\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:512:53: error(lean.unknownIdentifier): Unknown identifier `hp`\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:515:6: error: Too many variable names provided at alternative `identify`: 8 provided, but 7 expected\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:517:54: error: Application type mismatch: The argument\n  hpq\nhas type\n  (u✝, p) ∉ t✝.A\nbut is expected to have type\n  p ≠ ?m.373\nin the application\n  ReachNoRemove.identify hnr hp ?m.375 hpq\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:517:61: error(lean.unknownIdentifier): Unknown identifier `h2`\nC:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\atlas\\papers\\finite_obstruction_calculus\\genesis_ongoing\\lean4\\Second\\Rename.lean:517:51: error: Application type mismatch: The argument\n  hq\nhas type\n  u✝ ≠ p\nbut is expected to have type\n  u✝ ∈ t✝.T\nin the application\n  ReachNoRemove.identify hnr hp hq\n",
+    "scope": "Original archive stays unchanged. A separate scored proof port is compiled instead."
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

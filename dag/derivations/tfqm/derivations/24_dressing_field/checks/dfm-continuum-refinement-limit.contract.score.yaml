@@ -1,0 +1,1074 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "checks/independent/dfm-continuum-refinement-limit.py",
+  "assurance": "Completed exact-source L4B assessment; all prior histories remain intact.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "checks/independent/dfm-continuum-refinement-limit.py",
+      "sha256": "e61e1c31a0a2b6732464f85eccdebc86bcdd7ad9847cd8e5b867f4594ac633db"
+    },
+    "audited_consumers": [
+      {
+        "path": "dag/theory_of_finite_qm.jsonl",
+        "sha256": "3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "checks/tests/test_review_repairs.py",
+        "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "checks/tests/README.md",
+        "sha256": "46471db4ce83c200a66b7a264ced617826ee7ce9e96a3501bd9bbb4425dadfe5",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/maintenance/pr433_independent_review_20261026.json",
+        "sha256": "ca1f18d0b60587272f4a65e44f30f9fb8885f57c3f03dfbc30b3231528bb6179",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/maintenance/pr433_exact_source_approval_20261026.json",
+        "sha256": "fd75807fd3142ff9dd712dfffec09caf28cb43097168238ade7b901845eddb74",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/evidence/stages/DRESSING_FIELD.md",
+        "sha256": "83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/fragments/application_branches.json",
+        "sha256": "7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/evidence/evidence_map.json",
+        "sha256": "6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "sha256": "7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "docs/evidence/nodes/DFM-CONTINUUM-INTERFACE.md",
+        "sha256": "852b3ba0ac6cd036a3e95caf778c7cb21b5eee1f3a2421d70f3a1a3fb0d333a9",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/operads/dfm_continuum_interface.yaml",
+        "sha256": "b556a8824e430d86d9e6c49b90ffc68a55861a800b3ccf6c7b1c4c04d5cd56b0",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/derivations/independent/dfm-continuum-refinement-limit.md",
+        "sha256": "fbcba7e57b6eddd5b53eaf9bac795fd4e3d5153eeb11786abf84e0a2e6dca493",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json",
+        "sha256": "900745fe5193694ae7595e86b5c563b88c48ba31a6cac90225e458937a4435ee",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "dag/research/approved_pr_433_continuum_acceptance_2026_10_26.json",
+        "sha256": "6fbc773e41daaf8f6a6ff6435a30b551912c9908aa9dfbe26056a87479e561fa",
+        "state": "pre-change consumer/provenance audit"
+      },
+      {
+        "path": "checks/tests/test_refinement_limit.py",
+        "sha256": "06ed40ed3e65d156ab14fe76dd04132d9a502726b147dc8b75a220cf8329bb5f",
+        "state": "current local consumer"
+      },
+      {
+        "path": "checks/tests/test_review_repairs.py",
+        "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+        "state": "current local consumer"
+      },
+      {
+        "path": ".github/workflows/reviewed-checkers.yml",
+        "sha256": "176d4963a8b105acd0ce145ed477370fbb08de3269fd5f82f3811cf2ed2d3bd3",
+        "state": "current local consumer"
+      }
+    ],
+    "boundaries": [
+      "Callbacks are trusted synchronous repository functions; call counts are bounded, arbitrary callback execution time is not.",
+      "The complete metric, refinement family, geometric split bound and uniformity hypotheses are supplied to the separate Lean statements.",
+      "These finite controls do not prove completeness, convergence, continuity, smoothness or field dynamics.",
+      "Additional non-involutive endpoint fixtures challenge the coherent formula beyond the original fixed gauge family.",
+      "No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection."
+    ],
+    "bounded_context": "Bounded exact dyadic-cell refinement with rational and S3 transport; separate analytic results require supplied completeness and decay hypotheses.",
+    "consumer_boundary": "Executable path and all prior callable entry points remain. Legacy leaf ordering and list format, little-endian words, permutation order and14642-obligation receipt remain. Scalar callbacks now exclude bool/float/foreign values and every exact accumulation has a4096-bit budget. DyadicCell owns immutable words and adds Outcome operations. Deep scalar/control loops are factored into small functions; fixed fixture generation has no arbitrary size argument. Callbacks are trusted synchronous repository functions, not untrusted code or a bounded-time service. The Lean origin supplies completeness, metric and geometric-decay hypotheses; no scientific DAG status is promoted.",
+    "contract_urn": "urn:tfqm:checker-review:2026-11-03:dfm-continuum-refinement-limit",
+    "evidence": [
+      {
+        "path": "reviews/repository_file_review/2026-11-03-refinement-limit-checker.md",
+        "sha256": "41af1774de2e8b36cc9f0652fe3e5956e911bc3de6a32ee2f3a59ca6c711acb6"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-refinement-limit-initial-tests.py.txt",
+        "sha256": "d855b19b038c81e5dea19f8fba8d8e3ca313e91342ea6ac49d9a88edb7515313"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-refinement-limit-mutations-closure.json",
+        "sha256": "47983ff917f673c21daba03d7c0e715d870a22c6bde7a854aad681d46bff93ec"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-refinement-limit-mutations.json",
+        "sha256": "e34afdb9ca7db8bd9b5ce3464437a7f7a884b336cc6d74f198c5cbcd1c939f13"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-refinement-limit-quality-initial.json",
+        "sha256": "a603637b35f6f76be66f6746be8054f86c76adee5ed271f8028deeb5adc455bc"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-refinement-limit-quality.json",
+        "sha256": "30871fbd700f3da9bc6ca91cf54022c0035b016af46239fa1164bac3ba458810"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-refinement-limit-requirements.json",
+        "sha256": "2947eb71eb46a7cfdfd377c2d4275e1e8328ebba5547b8b226473c53025fb861"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-support-quality-complete.json",
+        "sha256": "3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d"
+      },
+      {
+        "path": "reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json",
+        "sha256": "a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      },
+      {
+        "path": "checks/tests/refinement_limit_mutations.json",
+        "sha256": "196d05f155757dbc7586ce7a8da95383d902d910765afa6cc10e9037483de608"
+      }
+    ],
+    "failure_policy": "Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.",
+    "nested_declaration_ownership": {},
+    "operational_cost": "Input words<=64 bool bits; depth0..12 and total word length<=64. Refinement creates<=4096 immutable words, O(2^depth*(word_length+depth)) work/storage. Scalar/ordered transport invoke a trusted synchronous callback once per leaf, at most4096 times; callback execution cost is external to this bound. Exact scalar edges and every accumulation have<=4096-bit numerator/denominator; S3 operations use exactly three integer labels. Fixed fixture words have length<=3, scalar depths<=9, S3 depths<=6. Default14642 obligations =14336 scalar+306 noncommutative; no convergence search is performed.",
+    "origin": {
+      "path": "lean4/DressingFieldRefinementLimit.lean",
+      "sha256": "19ff11d132d403af3df0b05d760411a9394d25fc0b36b4e8b7fdb1f06309f1af"
+    },
+    "owned_invariants": [
+      "DyadicCell owns a little-endian bool word<=64 bits; refinement depth0..12 and combined word length<=64 are preflighted.",
+      "Refinement yields<=4096 immutable leaves in interval order; callback execution occurs once per leaf until refusal.",
+      "Scalar callback outputs and every accumulated sum must be exact int/Fraction values within4096-bit numerator/denominator budgets.",
+      "S3 labels are exactly the integers0,1,2; later factors compose on the left and invalid callback permutations are refused.",
+      "Aggregate refinement/scalar/ordered methods return Outcome; cancellation and unexpected programming failures propagate.",
+      "The original14642 obligations remain, split14336 scalar and306 noncommutative; no numerical search for a continuum limit occurs."
+    ],
+    "requirements": [
+      {
+        "requirement": "Own a little-endian bool word of at most64 bits, compute exact rational endpoints, and enumerate its binary descendants in increasing interval order. Preflight exact depth0..12 and combined64-bit length before allocating leaves. Return Outcome from refinement and preserve the legacy detached list-of-tuples export.",
+        "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-1",
+        "symbols": [
+          "DyadicCell",
+          "DyadicCell.__init__",
+          "DyadicCell.endpoints",
+          "DyadicCell._refined_words",
+          "DyadicCell.refine",
+          "endpoints",
+          "leaves"
+        ],
+        "tests": [
+          "RefinementLimitTests.test_cells_partition_against_recursive_oracle",
+          "RefinementLimitTests.test_cell_ownership_and_resource_boundaries",
+          "RefinementLimitTests.test_word_depth_and_callback_preflight",
+          "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+        ]
+      },
+      {
+        "requirement": "Require a callable edge assignment, validate words/depth before invoking it, and call each leaf once. Scalar transport accepts only exact int/Fraction callback results and bounds each accumulation. Ordered transport validates each S3 callback result and multiplies later factors on the left. Aggregate methods return Outcome; expected failures/cancellation retain their declared behavior.",
+        "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-2",
+        "symbols": [
+          "_callback",
+          "DyadicCell._scalar",
+          "DyadicCell.scalar",
+          "DyadicCell._ordered",
+          "DyadicCell.ordered",
+          "scalar_transport",
+          "ordered_transport"
+        ],
+        "tests": [
+          "RefinementLimitTests.test_scalar_transport_against_recursive_oracle",
+          "RefinementLimitTests.test_ordered_transport_against_recursive_action",
+          "RefinementLimitTests.test_scalar_edge_exactness_and_accumulator_budget",
+          "RefinementLimitTests.test_ordered_edge_refusal_and_callback_snapshot",
+          "RefinementLimitTests.test_word_depth_and_callback_preflight",
+          "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+        ]
+      },
+      {
+        "requirement": "Admit each permutation as exactly the three integer labels0,1,2, excluding bool/float/duplicates. Implement composition as function composition and inverse as the inverse permutation.",
+        "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-3",
+        "symbols": [
+          "mul",
+          "inv"
+        ],
+        "tests": [
+          "RefinementLimitTests.test_permutation_full_census_and_domains",
+          "RefinementLimitTests.test_ordered_transport_against_recursive_action",
+          "RefinementLimitTests.test_ordered_edge_refusal_and_callback_snapshot"
+        ]
+      },
+      {
+        "requirement": "Use the fixed15-word fixture population and explicit Cases recorders. Factor the original geometric grid into word/depth checks without changing obligations. Check exact leaf sums, split envelopes, binary2q accumulation and endpoint-gauge telescoping; preserve alternating perturbations, the omitted-binary-factor negative control and the excluded q=1/2 threshold. Private fixture parameters/callbacks are trusted exact values, not a new general convergence API.",
+        "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-4",
+        "symbols": [
+          "_cases",
+          "_words",
+          "_scalar_gauge",
+          "_geometric_edge",
+          "_scalar_dressed",
+          "_check_geometric_depth",
+          "_check_geometric_word",
+          "_check_geometric_family",
+          "_alternating_edge",
+          "_check_alternating_word",
+          "_critical_edge",
+          "_check_threshold",
+          "scalar_controls"
+        ],
+        "tests": [
+          "RefinementLimitTests.test_geometric_and_threshold_closed_forms",
+          "RefinementLimitTests.test_scalar_transport_against_recursive_oracle",
+          "RefinementLimitTests.test_fixed_controls_counts_receipt_and_negative_challenges",
+          "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+        ]
+      },
+      {
+        "requirement": "Use the declared finite S3 endpoint and edge assignments to verify all216 associativity triples, six inverses,75 covariance cases, two explicit order/inverse counterexample detectors and seven zero-defect coherent-tower controls. Main counts14642 executed obligations and declares supplied analytic hypotheses rather than claiming finite tests prove completeness/continuity.",
+        "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-5",
+        "symbols": [
+          "_permutation_gauge",
+          "_permutation_edge",
+          "_permutation_dressed",
+          "_coherent_edge",
+          "_check_noncommutative_word",
+          "noncommutative_controls",
+          "main"
+        ],
+        "tests": [
+          "RefinementLimitTests.test_ordered_transport_against_recursive_action",
+          "RefinementLimitTests.test_permutation_full_census_and_domains",
+          "RefinementLimitTests.test_coherent_fixture_with_noninvolutive_start_gauge",
+          "RefinementLimitTests.test_fixed_controls_counts_receipt_and_negative_challenges",
+          "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+        ]
+      }
+    ],
+    "role": "Bounded exact dyadic-cell transport verification application with an owned word value object, checked scalar/permutation callbacks, Railway operations and factored geometric/covariance controls",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DyadicCell",
+      "DyadicCell.__init__",
+      "DyadicCell._ordered",
+      "DyadicCell._refined_words",
+      "DyadicCell._scalar",
+      "DyadicCell.endpoints",
+      "DyadicCell.ordered",
+      "DyadicCell.refine",
+      "DyadicCell.scalar",
+      "_alternating_edge",
+      "_callback",
+      "_cases",
+      "_check_alternating_word",
+      "_check_geometric_depth",
+      "_check_geometric_family",
+      "_check_geometric_word",
+      "_check_noncommutative_word",
+      "_check_threshold",
+      "_coherent_edge",
+      "_critical_edge",
+      "_geometric_edge",
+      "_permutation_dressed",
+      "_permutation_edge",
+      "_permutation_gauge",
+      "_scalar_dressed",
+      "_scalar_gauge",
+      "_words",
+      "endpoints",
+      "inv",
+      "leaves",
+      "main",
+      "mul",
+      "noncommutative_controls",
+      "ordered_transport",
+      "scalar_controls",
+      "scalar_transport"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1817,
+      "original_paths": [
+        "checks/independent/dfm-continuum-refinement-limit.py#continuum-two-dfm-continuum-refinement-limit"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d\"\n  },\n  \"boundaries\": [\n    \"Bounded exact rational leaf sums, sharp geometric bounds, varying-sign perturbations, S3 endpoint covariance and zero-defect towers; controls detect reversed order, a missing inverse, an omitted binary factor and critical decay. Universal convergence/extension belongs to the separate Lean proof.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:continuum-two:dfm-continuum-refinement-limit:dfm-continuum-refinement-limit\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json\",\n      \"sha256\": \"7b9cbf2a84505205171e31fe5a3d7478173ef2011e41d80638a39f3dd5bb3e97\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/dfm-continuum-refinement-limit.md\",\n      \"sha256\": \"199f91dcd9bb26c55240196ad66dba656b26070a5f921f08f97bf1cef4a8066b\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-26_dfm-continuum-refinement-limit.md\",\n      \"sha256\": \"69d64cfbab080df756a001bea59f2301af95fe02e962a49df3d2717c6611f86f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Bounded exact rational leaf sums, sharp geometric bounds, varying-sign perturbations, S3 endpoint covariance and zero-defect towers; controls detect reversed order, a missing inverse, an omitted binary factor and critical decay.\"\n  ],\n  \"purpose\": \"Independent exact check of the declared model for DFM-CONTINUUM-INTERFACE\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"require\",\n    \"endpoints\",\n    \"leaves\",\n    \"scalar_transport\",\n    \"scalar_controls\",\n    \"mul\",\n    \"inv\",\n    \"ordered_transport\",\n    \"noncommutative_controls\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d"
+        },
+        "boundaries": [
+          "Bounded exact rational leaf sums, sharp geometric bounds, varying-sign perturbations, S3 endpoint covariance and zero-defect towers; controls detect reversed order, a missing inverse, an omitted binary factor and critical decay. Universal convergence/extension belongs to the separate Lean proof."
+        ],
+        "contract_urn": "urn:tfqm:continuum-two:dfm-continuum-refinement-limit:dfm-continuum-refinement-limit",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json",
+            "sha256": "7b9cbf2a84505205171e31fe5a3d7478173ef2011e41d80638a39f3dd5bb3e97"
+          },
+          {
+            "path": "dag/derivations/independent/dfm-continuum-refinement-limit.md",
+            "sha256": "199f91dcd9bb26c55240196ad66dba656b26070a5f921f08f97bf1cef4a8066b"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-26_dfm-continuum-refinement-limit.md",
+            "sha256": "69d64cfbab080df756a001bea59f2301af95fe02e962a49df3d2717c6611f86f"
+          }
+        ],
+        "owned_invariants": [
+          "Bounded exact rational leaf sums, sharp geometric bounds, varying-sign perturbations, S3 endpoint covariance and zero-defect towers; controls detect reversed order, a missing inverse, an omitted binary factor and critical decay."
+        ],
+        "purpose": "Independent exact check of the declared model for DFM-CONTINUUM-INTERFACE",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "require",
+          "endpoints",
+          "leaves",
+          "scalar_transport",
+          "scalar_controls",
+          "mul",
+          "inv",
+          "ordered_transport",
+          "noncommutative_controls",
+          "main"
+        ]
+      },
+      "sha256": "d48af86494e1a47e6efb147b35dabe7cf8f8c1ed856c49985769f67f49a24107"
+    },
+    {
+      "bytes": 1604,
+      "original_paths": [
+        "checks/independent/dfm-continuum-refinement-limit.contract.score.yaml#systematic-file-review-dfm-refinement-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d\"\n  },\n  \"boundaries\": [\n    \"The finite controls do not prove a universal limit, complete metric or physical continuum dynamics.\",\n    \"The stated Lean theorem depends on its supplied hypotheses.\",\n    \"This contract records requirements, not proof of compliance.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:file-review:2026-11-02:dfm-refinement\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-dfm-refinement.md\",\n      \"sha256\": \"fede90d28cc8e04c91ba27010a3f00699e48fa9c2802d96ce3b46ecf262d2146\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Each run should report only its own executed check count and fail explicitly on a detected mismatch.\",\n    \"Binary words, nonnegative integer depths and valid S3 permutations require explicit validated boundaries.\",\n    \"Finite traversal needs a declared resource bound or streaming policy; observed gaps are documented.\"\n  ],\n  \"purpose\": \"Independent exact finite controls for a supplied binary-refinement transport model.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CheckFailure\",\n    \"require\",\n    \"endpoints\",\n    \"leaves\",\n    \"scalar_transport\",\n    \"scalar_controls\",\n    \"mul\",\n    \"inv\",\n    \"ordered_transport\",\n    \"noncommutative_controls\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d"
+        },
+        "boundaries": [
+          "The finite controls do not prove a universal limit, complete metric or physical continuum dynamics.",
+          "The stated Lean theorem depends on its supplied hypotheses.",
+          "This contract records requirements, not proof of compliance."
+        ],
+        "contract_urn": "urn:tfqm:file-review:2026-11-02:dfm-refinement",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-dfm-refinement.md",
+            "sha256": "fede90d28cc8e04c91ba27010a3f00699e48fa9c2802d96ce3b46ecf262d2146"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Each run should report only its own executed check count and fail explicitly on a detected mismatch.",
+          "Binary words, nonnegative integer depths and valid S3 permutations require explicit validated boundaries.",
+          "Finite traversal needs a declared resource bound or streaming policy; observed gaps are documented."
+        ],
+        "purpose": "Independent exact finite controls for a supplied binary-refinement transport model.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CheckFailure",
+          "require",
+          "endpoints",
+          "leaves",
+          "scalar_transport",
+          "scalar_controls",
+          "mul",
+          "inv",
+          "ordered_transport",
+          "noncommutative_controls",
+          "main"
+        ]
+      },
+      "sha256": "d7adab25bf7f22f86db2a39e86d1bacf6d998d46e9d0e92f368e0fdfcfa50b9c"
+    },
+    {
+      "bytes": 2691,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"1496d2028d2a93b5449a2dee633da8a6fe431c8d4016d523a182449dba0b660f\"\n  },\n  \"boundaries\": [\n    \"Finite supplied models do not discharge unimplemented general, continuum or physical statements.\",\n    \"Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.\",\n    \"This contract does not establish the requested L4B acceptance floor or hosted-CI success.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:review-repair:2026-11-02:dfm-continuum-refinement-limit\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"imports\": [\n    \"checker_support.boundary\",\n    \"checker_support.domains\",\n    \"checker_support.run_counter\",\n    \"checker_support.violation\",\n    \"fractions\",\n    \"itertools\",\n    \"json\",\n    \"pathlib\",\n    \"sys\"\n  ],\n  \"owned_invariants\": [\n    \"Current source identity and callable scope are bound by this contract and the exact retest receipt.\",\n    \"Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.\",\n    \"No executable assertions are relied on; regression verifies normal and optimized Python.\",\n    \"Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries.\"\n  ],\n  \"purpose\": \"Exact finite controls for the binary-refinement transport limit.\\n\\nAuthorityEffect: None. Imports checker infrastructure only; no production implementation. Finite computations\\nsupplement, and do not establish, the universal convergence theorems in Lean.\",\n  \"role\": \"independent finite checker\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"endpoints\",\n    \"leaves\",\n    \"scalar_transport\",\n    \"scalar_controls\",\n    \"mul\",\n    \"inv\",\n    \"ordered_transport\",\n    \"noncommutative_controls\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "1496d2028d2a93b5449a2dee633da8a6fe431c8d4016d523a182449dba0b660f"
+        },
+        "boundaries": [
+          "Finite supplied models do not discharge unimplemented general, continuum or physical statements.",
+          "Shared checker helpers are not independent confirmation of one another; regression oracles are separately constructed.",
+          "This contract does not establish the requested L4B acceptance floor or hosted-CI success."
+        ],
+        "contract_urn": "urn:tfqm:review-repair:2026-11-02:dfm-continuum-refinement-limit",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "imports": [
+          "checker_support.boundary",
+          "checker_support.domains",
+          "checker_support.run_counter",
+          "checker_support.violation",
+          "fractions",
+          "itertools",
+          "json",
+          "pathlib",
+          "sys"
+        ],
+        "owned_invariants": [
+          "Current source identity and callable scope are bound by this contract and the exact retest receipt.",
+          "Expected independent-checker input failures are represented by Failure/Outcome at the evaluate boundary; CLI refusals exit nonzero.",
+          "No executable assertions are relied on; regression verifies normal and optimized Python.",
+          "Exact numerical paths reject unadmitted floats and booleans at the repaired input boundaries."
+        ],
+        "purpose": "Exact finite controls for the binary-refinement transport limit.\n\nAuthorityEffect: None. Imports checker infrastructure only; no production implementation. Finite computations\nsupplement, and do not establish, the universal convergence theorems in Lean.",
+        "role": "independent finite checker",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "endpoints",
+          "leaves",
+          "scalar_transport",
+          "scalar_controls",
+          "mul",
+          "inv",
+          "ordered_transport",
+          "noncommutative_controls",
+          "main"
+        ]
+      },
+      "sha256": "214c3e86cbcd924de05adf450d21f3315604e5d1e3f42b96d380850f54a14fe9"
+    },
+    {
+      "bytes": 15897,
+      "original_paths": [
+        "refinement-limit-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"e61e1c31a0a2b6732464f85eccdebc86bcdd7ad9847cd8e5b867f4594ac633db\"\n  },\n  \"audited_consumers\": [\n    {\n      \"path\": \"dag/theory_of_finite_qm.jsonl\",\n      \"sha256\": \"3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"checks/tests/README.md\",\n      \"sha256\": \"46471db4ce83c200a66b7a264ced617826ee7ce9e96a3501bd9bbb4425dadfe5\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr433_independent_review_20261026.json\",\n      \"sha256\": \"ca1f18d0b60587272f4a65e44f30f9fb8885f57c3f03dfbc30b3231528bb6179\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr433_exact_source_approval_20261026.json\",\n      \"sha256\": \"fd75807fd3142ff9dd712dfffec09caf28cb43097168238ade7b901845eddb74\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/evidence/stages/DRESSING_FIELD.md\",\n      \"sha256\": \"83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/fragments/application_branches.json\",\n      \"sha256\": \"7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/evidence/evidence_map.json\",\n      \"sha256\": \"6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/derivation_dag.json\",\n      \"sha256\": \"7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"docs/evidence/nodes/DFM-CONTINUUM-INTERFACE.md\",\n      \"sha256\": \"852b3ba0ac6cd036a3e95caf778c7cb21b5eee1f3a2421d70f3a1a3fb0d333a9\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/operads/dfm_continuum_interface.yaml\",\n      \"sha256\": \"b556a8824e430d86d9e6c49b90ffc68a55861a800b3ccf6c7b1c4c04d5cd56b0\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/dfm-continuum-refinement-limit.md\",\n      \"sha256\": \"fbcba7e57b6eddd5b53eaf9bac795fd4e3d5153eeb11786abf84e0a2e6dca493\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json\",\n      \"sha256\": \"900745fe5193694ae7595e86b5c563b88c48ba31a6cac90225e458937a4435ee\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"dag/research/approved_pr_433_continuum_acceptance_2026_10_26.json\",\n      \"sha256\": \"6fbc773e41daaf8f6a6ff6435a30b551912c9908aa9dfbe26056a87479e561fa\",\n      \"state\": \"pre-change consumer/provenance audit\"\n    },\n    {\n      \"path\": \"checks/tests/test_refinement_limit.py\",\n      \"sha256\": \"06ed40ed3e65d156ab14fe76dd04132d9a502726b147dc8b75a220cf8329bb5f\",\n      \"state\": \"current local consumer\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4\",\n      \"state\": \"current local consumer\"\n    },\n    {\n      \"path\": \".github/workflows/reviewed-checkers.yml\",\n      \"sha256\": \"176d4963a8b105acd0ce145ed477370fbb08de3269fd5f82f3811cf2ed2d3bd3\",\n      \"state\": \"current local consumer\"\n    }\n  ],\n  \"boundaries\": [\n    \"Callbacks are trusted synchronous repository functions; call counts are bounded, arbitrary callback execution time is not.\",\n    \"The complete metric, refinement family, geometric split bound and uniformity hypotheses are supplied to the separate Lean statements.\",\n    \"These finite controls do not prove completeness, convergence, continuity, smoothness or field dynamics.\",\n    \"Additional non-involutive endpoint fixtures challenge the coherent formula beyond the original fixed gauge family.\",\n    \"No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection.\"\n  ],\n  \"bounded_context\": \"Bounded exact dyadic-cell refinement with rational and S3 transport; separate analytic results require supplied completeness and decay hypotheses.\",\n  \"consumer_boundary\": \"Executable path and all prior callable entry points remain. Legacy leaf ordering and list format, little-endian words, permutation order and14642-obligation receipt remain. Scalar callbacks now exclude bool/float/foreign values and every exact accumulation has a4096-bit budget. DyadicCell owns immutable words and adds Outcome operations. Deep scalar/control loops are factored into small functions; fixed fixture generation has no arbitrary size argument. Callbacks are trusted synchronous repository functions, not untrusted code or a bounded-time service. The Lean origin supplies completeness, metric and geometric-decay hypotheses; no scientific DAG status is promoted.\",\n  \"contract_urn\": \"urn:tfqm:checker-review:2026-11-03:dfm-continuum-refinement-limit\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-checker.md\",\n      \"sha256\": \"41af1774de2e8b36cc9f0652fe3e5956e911bc3de6a32ee2f3a59ca6c711acb6\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-initial-tests.py.txt\",\n      \"sha256\": \"d855b19b038c81e5dea19f8fba8d8e3ca313e91342ea6ac49d9a88edb7515313\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-mutations-closure.json\",\n      \"sha256\": \"47983ff917f673c21daba03d7c0e715d870a22c6bde7a854aad681d46bff93ec\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-mutations.json\",\n      \"sha256\": \"e34afdb9ca7db8bd9b5ce3464437a7f7a884b336cc6d74f198c5cbcd1c939f13\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-quality-initial.json\",\n      \"sha256\": \"a603637b35f6f76be66f6746be8054f86c76adee5ed271f8028deeb5adc455bc\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-quality.json\",\n      \"sha256\": \"30871fbd700f3da9bc6ca91cf54022c0035b016af46239fa1164bac3ba458810\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-requirements.json\",\n      \"sha256\": \"2947eb71eb46a7cfdfd377c2d4275e1e8328ebba5547b8b226473c53025fb861\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-quality-complete.json\",\n      \"sha256\": \"3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json\",\n      \"sha256\": \"a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/refinement_limit_mutations.json\",\n      \"sha256\": \"196d05f155757dbc7586ce7a8da95383d902d910765afa6cc10e9037483de608\"\n    }\n  ],\n  \"failure_policy\": \"Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.\",\n  \"nested_declaration_ownership\": {},\n  \"operational_cost\": \"Input words<=64 bool bits; depth0..12 and total word length<=64. Refinement creates<=4096 immutable words, O(2^depth*(word_length+depth)) work/storage. Scalar/ordered transport invoke a trusted synchronous callback once per leaf, at most4096 times; callback execution cost is external to this bound. Exact scalar edges and every accumulation have<=4096-bit numerator/denominator; S3 operations use exactly three integer labels. Fixed fixture words have length<=3, scalar depths<=9, S3 depths<=6. Default14642 obligations =14336 scalar+306 noncommutative; no convergence search is performed.\",\n  \"origin\": {\n    \"path\": \"lean4/DressingFieldRefinementLimit.lean\",\n    \"sha256\": \"19ff11d132d403af3df0b05d760411a9394d25fc0b36b4e8b7fdb1f06309f1af\"\n  },\n  \"owned_invariants\": [\n    \"DyadicCell owns a little-endian bool word<=64 bits; refinement depth0..12 and combined word length<=64 are preflighted.\",\n    \"Refinement yields<=4096 immutable leaves in interval order; callback execution occurs once per leaf until refusal.\",\n    \"Scalar callback outputs and every accumulated sum must be exact int/Fraction values within4096-bit numerator/denominator budgets.\",\n    \"S3 labels are exactly the integers0,1,2; later factors compose on the left and invalid callback permutations are refused.\",\n    \"Aggregate refinement/scalar/ordered methods return Outcome; cancellation and unexpected programming failures propagate.\",\n    \"The original14642 obligations remain, split14336 scalar and306 noncommutative; no numerical search for a continuum limit occurs.\"\n  ],\n  \"requirements\": [\n    {\n      \"requirement\": \"Own a little-endian bool word of at most64 bits, compute exact rational endpoints, and enumerate its binary descendants in increasing interval order. Preflight exact depth0..12 and combined64-bit length before allocating leaves. Return Outcome from refinement and preserve the legacy detached list-of-tuples export.\",\n      \"requirement_id\": \"TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-1\",\n      \"symbols\": [\n        \"DyadicCell\",\n        \"DyadicCell.__init__\",\n        \"DyadicCell.endpoints\",\n        \"DyadicCell._refined_words\",\n        \"DyadicCell.refine\",\n        \"endpoints\",\n        \"leaves\"\n      ],\n      \"tests\": [\n        \"RefinementLimitTests.test_cells_partition_against_recursive_oracle\",\n        \"RefinementLimitTests.test_cell_ownership_and_resource_boundaries\",\n        \"RefinementLimitTests.test_word_depth_and_callback_preflight\",\n        \"RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation\"\n      ]\n    },\n    {\n      \"requirement\": \"Require a callable edge assignment, validate words/depth before invoking it, and call each leaf once. Scalar transport accepts only exact int/Fraction callback results and bounds each accumulation. Ordered transport validates each S3 callback result and multiplies later factors on the left. Aggregate methods return Outcome; expected failures/cancellation retain their declared behavior.\",\n      \"requirement_id\": \"TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-2\",\n      \"symbols\": [\n        \"_callback\",\n        \"DyadicCell._scalar\",\n        \"DyadicCell.scalar\",\n        \"DyadicCell._ordered\",\n        \"DyadicCell.ordered\",\n        \"scalar_transport\",\n        \"ordered_transport\"\n      ],\n      \"tests\": [\n        \"RefinementLimitTests.test_scalar_transport_against_recursive_oracle\",\n        \"RefinementLimitTests.test_ordered_transport_against_recursive_action\",\n        \"RefinementLimitTests.test_scalar_edge_exactness_and_accumulator_budget\",\n        \"RefinementLimitTests.test_ordered_edge_refusal_and_callback_snapshot\",\n        \"RefinementLimitTests.test_word_depth_and_callback_preflight\",\n        \"RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation\"\n      ]\n    },\n    {\n      \"requirement\": \"Admit each permutation as exactly the three integer labels0,1,2, excluding bool/float/duplicates. Implement composition as function composition and inverse as the inverse permutation.\",\n      \"requirement_id\": \"TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-3\",\n      \"symbols\": [\n        \"mul\",\n        \"inv\"\n      ],\n      \"tests\": [\n        \"RefinementLimitTests.test_permutation_full_census_and_domains\",\n        \"RefinementLimitTests.test_ordered_transport_against_recursive_action\",\n        \"RefinementLimitTests.test_ordered_edge_refusal_and_callback_snapshot\"\n      ]\n    },\n    {\n      \"requirement\": \"Use the fixed15-word fixture population and explicit Cases recorders. Factor the original geometric grid into word/depth checks without changing obligations. Check exact leaf sums, split envelopes, binary2q accumulation and endpoint-gauge telescoping; preserve alternating perturbations, the omitted-binary-factor negative control and the excluded q=1/2 threshold. Private fixture parameters/callbacks are trusted exact values, not a new general convergence API.\",\n      \"requirement_id\": \"TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-4\",\n      \"symbols\": [\n        \"_cases\",\n        \"_words\",\n        \"_scalar_gauge\",\n        \"_geometric_edge\",\n        \"_scalar_dressed\",\n        \"_check_geometric_depth\",\n        \"_check_geometric_word\",\n        \"_check_geometric_family\",\n        \"_alternating_edge\",\n        \"_check_alternating_word\",\n        \"_critical_edge\",\n        \"_check_threshold\",\n        \"scalar_controls\"\n      ],\n      \"tests\": [\n        \"RefinementLimitTests.test_geometric_and_threshold_closed_forms\",\n        \"RefinementLimitTests.test_scalar_transport_against_recursive_oracle\",\n        \"RefinementLimitTests.test_fixed_controls_counts_receipt_and_negative_challenges\",\n        \"RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation\"\n      ]\n    },\n    {\n      \"requirement\": \"Use the declared finite S3 endpoint and edge assignments to verify all216 associativity triples, six inverses,75 covariance cases, two explicit order/inverse counterexample detectors and seven zero-defect coherent-tower controls. Main counts14642 executed obligations and declares supplied analytic hypotheses rather than claiming finite tests prove completeness/continuity.\",\n      \"requirement_id\": \"TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-5\",\n      \"symbols\": [\n        \"_permutation_gauge\",\n        \"_permutation_edge\",\n        \"_permutation_dressed\",\n        \"_coherent_edge\",\n        \"_check_noncommutative_word\",\n        \"noncommutative_controls\",\n        \"main\"\n      ],\n      \"tests\": [\n        \"RefinementLimitTests.test_ordered_transport_against_recursive_action\",\n        \"RefinementLimitTests.test_permutation_full_census_and_domains\",\n        \"RefinementLimitTests.test_coherent_fixture_with_noninvolutive_start_gauge\",\n        \"RefinementLimitTests.test_fixed_controls_counts_receipt_and_negative_challenges\",\n        \"RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation\"\n      ]\n    }\n  ],\n  \"role\": \"Bounded exact dyadic-cell transport verification application with an owned word value object, checked scalar/permutation callbacks, Railway operations and factored geometric/covariance controls\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DyadicCell\",\n    \"DyadicCell.__init__\",\n    \"DyadicCell._ordered\",\n    \"DyadicCell._refined_words\",\n    \"DyadicCell._scalar\",\n    \"DyadicCell.endpoints\",\n    \"DyadicCell.ordered\",\n    \"DyadicCell.refine\",\n    \"DyadicCell.scalar\",\n    \"_alternating_edge\",\n    \"_callback\",\n    \"_cases\",\n    \"_check_alternating_word\",\n    \"_check_geometric_depth\",\n    \"_check_geometric_family\",\n    \"_check_geometric_word\",\n    \"_check_noncommutative_word\",\n    \"_check_threshold\",\n    \"_coherent_edge\",\n    \"_critical_edge\",\n    \"_geometric_edge\",\n    \"_permutation_dressed\",\n    \"_permutation_edge\",\n    \"_permutation_gauge\",\n    \"_scalar_dressed\",\n    \"_scalar_gauge\",\n    \"_words\",\n    \"endpoints\",\n    \"inv\",\n    \"leaves\",\n    \"main\",\n    \"mul\",\n    \"noncommutative_controls\",\n    \"ordered_transport\",\n    \"scalar_controls\",\n    \"scalar_transport\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "e61e1c31a0a2b6732464f85eccdebc86bcdd7ad9847cd8e5b867f4594ac633db"
+        },
+        "audited_consumers": [
+          {
+            "path": "dag/theory_of_finite_qm.jsonl",
+            "sha256": "3f731a626fd2287ddb67a1ce3816cf1b897eb58eab5334950f3378d93662ae57",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "checks/tests/README.md",
+            "sha256": "46471db4ce83c200a66b7a264ced617826ee7ce9e96a3501bd9bbb4425dadfe5",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/maintenance/pr433_independent_review_20261026.json",
+            "sha256": "ca1f18d0b60587272f4a65e44f30f9fb8885f57c3f03dfbc30b3231528bb6179",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/maintenance/pr433_exact_source_approval_20261026.json",
+            "sha256": "fd75807fd3142ff9dd712dfffec09caf28cb43097168238ade7b901845eddb74",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/evidence/stages/DRESSING_FIELD.md",
+            "sha256": "83ac7ddd7480d115aadfe42ddeb3bd78094fb68c4f34a95916643351180adcb2",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/fragments/application_branches.json",
+            "sha256": "7569bc0053202d28d9d8d6c7cc9328884fd2ccfe0dc1c0a3e1770f4eb4a9d684",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/evidence/evidence_map.json",
+            "sha256": "6cbb3bb0a72c75d5b557f508ef8cf01fea3adea16db23c3e4e14725e2022e64f",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/derivation_dag.json",
+            "sha256": "7b656c2fa36e943f1cf821534ea60b6a953bd0f2aed82889e7f39e6dc4e6e586",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "docs/evidence/nodes/DFM-CONTINUUM-INTERFACE.md",
+            "sha256": "852b3ba0ac6cd036a3e95caf778c7cb21b5eee1f3a2421d70f3a1a3fb0d333a9",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/operads/dfm_continuum_interface.yaml",
+            "sha256": "b556a8824e430d86d9e6c49b90ffc68a55861a800b3ccf6c7b1c4c04d5cd56b0",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/derivations/independent/dfm-continuum-refinement-limit.md",
+            "sha256": "fbcba7e57b6eddd5b53eaf9bac795fd4e3d5153eeb11786abf84e0a2e6dca493",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json",
+            "sha256": "900745fe5193694ae7595e86b5c563b88c48ba31a6cac90225e458937a4435ee",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "dag/research/approved_pr_433_continuum_acceptance_2026_10_26.json",
+            "sha256": "6fbc773e41daaf8f6a6ff6435a30b551912c9908aa9dfbe26056a87479e561fa",
+            "state": "pre-change consumer/provenance audit"
+          },
+          {
+            "path": "checks/tests/test_refinement_limit.py",
+            "sha256": "06ed40ed3e65d156ab14fe76dd04132d9a502726b147dc8b75a220cf8329bb5f",
+            "state": "current local consumer"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "6bb0b7602707a2ee0c7277558cb8cb74eb6d986d2cc0ffb1be6a9df23fe0c6a4",
+            "state": "current local consumer"
+          },
+          {
+            "path": ".github/workflows/reviewed-checkers.yml",
+            "sha256": "176d4963a8b105acd0ce145ed477370fbb08de3269fd5f82f3811cf2ed2d3bd3",
+            "state": "current local consumer"
+          }
+        ],
+        "boundaries": [
+          "Callbacks are trusted synchronous repository functions; call counts are bounded, arbitrary callback execution time is not.",
+          "The complete metric, refinement family, geometric split bound and uniformity hypotheses are supplied to the separate Lean statements.",
+          "These finite controls do not prove completeness, convergence, continuity, smoothness or field dynamics.",
+          "Additional non-involutive endpoint fixtures challenge the coherent formula beyond the original fixed gauge family.",
+          "No new Lean build, hosted CI or higher-tier assurance is claimed. Retention label5 is not perfection."
+        ],
+        "bounded_context": "Bounded exact dyadic-cell refinement with rational and S3 transport; separate analytic results require supplied completeness and decay hypotheses.",
+        "consumer_boundary": "Executable path and all prior callable entry points remain. Legacy leaf ordering and list format, little-endian words, permutation order and14642-obligation receipt remain. Scalar callbacks now exclude bool/float/foreign values and every exact accumulation has a4096-bit budget. DyadicCell owns immutable words and adds Outcome operations. Deep scalar/control loops are factored into small functions; fixed fixture generation has no arbitrary size argument. Callbacks are trusted synchronous repository functions, not untrusted code or a bounded-time service. The Lean origin supplies completeness, metric and geometric-decay hypotheses; no scientific DAG status is promoted.",
+        "contract_urn": "urn:tfqm:checker-review:2026-11-03:dfm-continuum-refinement-limit",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-checker.md",
+            "sha256": "41af1774de2e8b36cc9f0652fe3e5956e911bc3de6a32ee2f3a59ca6c711acb6"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-initial-tests.py.txt",
+            "sha256": "d855b19b038c81e5dea19f8fba8d8e3ca313e91342ea6ac49d9a88edb7515313"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-mutations-closure.json",
+            "sha256": "47983ff917f673c21daba03d7c0e715d870a22c6bde7a854aad681d46bff93ec"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-mutations.json",
+            "sha256": "e34afdb9ca7db8bd9b5ce3464437a7f7a884b336cc6d74f198c5cbcd1c939f13"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-quality-initial.json",
+            "sha256": "a603637b35f6f76be66f6746be8054f86c76adee5ed271f8028deeb5adc455bc"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-quality.json",
+            "sha256": "30871fbd700f3da9bc6ca91cf54022c0035b016af46239fa1164bac3ba458810"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-requirements.json",
+            "sha256": "2947eb71eb46a7cfdfd377c2d4275e1e8328ebba5547b8b226473c53025fb861"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-quality-complete.json",
+            "sha256": "3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json",
+            "sha256": "a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/refinement_limit_mutations.json",
+            "sha256": "196d05f155757dbc7586ce7a8da95383d902d910765afa6cc10e9037483de608"
+          }
+        ],
+        "failure_policy": "Owned finite inputs are admitted before dependent lookups and arithmetic. Expected input/resource/check/duplicate refusals use typed Violation, evaluate/Outcome and cli; aggregate operations return Outcome directly. Resource refusal differs from mathematical falsehood. Cancellation and unexpected programming errors propagate. Scoped test resources restore captures, mocks and module registration.",
+        "nested_declaration_ownership": {},
+        "operational_cost": "Input words<=64 bool bits; depth0..12 and total word length<=64. Refinement creates<=4096 immutable words, O(2^depth*(word_length+depth)) work/storage. Scalar/ordered transport invoke a trusted synchronous callback once per leaf, at most4096 times; callback execution cost is external to this bound. Exact scalar edges and every accumulation have<=4096-bit numerator/denominator; S3 operations use exactly three integer labels. Fixed fixture words have length<=3, scalar depths<=9, S3 depths<=6. Default14642 obligations =14336 scalar+306 noncommutative; no convergence search is performed.",
+        "origin": {
+          "path": "lean4/DressingFieldRefinementLimit.lean",
+          "sha256": "19ff11d132d403af3df0b05d760411a9394d25fc0b36b4e8b7fdb1f06309f1af"
+        },
+        "owned_invariants": [
+          "DyadicCell owns a little-endian bool word<=64 bits; refinement depth0..12 and combined word length<=64 are preflighted.",
+          "Refinement yields<=4096 immutable leaves in interval order; callback execution occurs once per leaf until refusal.",
+          "Scalar callback outputs and every accumulated sum must be exact int/Fraction values within4096-bit numerator/denominator budgets.",
+          "S3 labels are exactly the integers0,1,2; later factors compose on the left and invalid callback permutations are refused.",
+          "Aggregate refinement/scalar/ordered methods return Outcome; cancellation and unexpected programming failures propagate.",
+          "The original14642 obligations remain, split14336 scalar and306 noncommutative; no numerical search for a continuum limit occurs."
+        ],
+        "requirements": [
+          {
+            "requirement": "Own a little-endian bool word of at most64 bits, compute exact rational endpoints, and enumerate its binary descendants in increasing interval order. Preflight exact depth0..12 and combined64-bit length before allocating leaves. Return Outcome from refinement and preserve the legacy detached list-of-tuples export.",
+            "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-1",
+            "symbols": [
+              "DyadicCell",
+              "DyadicCell.__init__",
+              "DyadicCell.endpoints",
+              "DyadicCell._refined_words",
+              "DyadicCell.refine",
+              "endpoints",
+              "leaves"
+            ],
+            "tests": [
+              "RefinementLimitTests.test_cells_partition_against_recursive_oracle",
+              "RefinementLimitTests.test_cell_ownership_and_resource_boundaries",
+              "RefinementLimitTests.test_word_depth_and_callback_preflight",
+              "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+            ]
+          },
+          {
+            "requirement": "Require a callable edge assignment, validate words/depth before invoking it, and call each leaf once. Scalar transport accepts only exact int/Fraction callback results and bounds each accumulation. Ordered transport validates each S3 callback result and multiplies later factors on the left. Aggregate methods return Outcome; expected failures/cancellation retain their declared behavior.",
+            "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-2",
+            "symbols": [
+              "_callback",
+              "DyadicCell._scalar",
+              "DyadicCell.scalar",
+              "DyadicCell._ordered",
+              "DyadicCell.ordered",
+              "scalar_transport",
+              "ordered_transport"
+            ],
+            "tests": [
+              "RefinementLimitTests.test_scalar_transport_against_recursive_oracle",
+              "RefinementLimitTests.test_ordered_transport_against_recursive_action",
+              "RefinementLimitTests.test_scalar_edge_exactness_and_accumulator_budget",
+              "RefinementLimitTests.test_ordered_edge_refusal_and_callback_snapshot",
+              "RefinementLimitTests.test_word_depth_and_callback_preflight",
+              "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+            ]
+          },
+          {
+            "requirement": "Admit each permutation as exactly the three integer labels0,1,2, excluding bool/float/duplicates. Implement composition as function composition and inverse as the inverse permutation.",
+            "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-3",
+            "symbols": [
+              "mul",
+              "inv"
+            ],
+            "tests": [
+              "RefinementLimitTests.test_permutation_full_census_and_domains",
+              "RefinementLimitTests.test_ordered_transport_against_recursive_action",
+              "RefinementLimitTests.test_ordered_edge_refusal_and_callback_snapshot"
+            ]
+          },
+          {
+            "requirement": "Use the fixed15-word fixture population and explicit Cases recorders. Factor the original geometric grid into word/depth checks without changing obligations. Check exact leaf sums, split envelopes, binary2q accumulation and endpoint-gauge telescoping; preserve alternating perturbations, the omitted-binary-factor negative control and the excluded q=1/2 threshold. Private fixture parameters/callbacks are trusted exact values, not a new general convergence API.",
+            "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-4",
+            "symbols": [
+              "_cases",
+              "_words",
+              "_scalar_gauge",
+              "_geometric_edge",
+              "_scalar_dressed",
+              "_check_geometric_depth",
+              "_check_geometric_word",
+              "_check_geometric_family",
+              "_alternating_edge",
+              "_check_alternating_word",
+              "_critical_edge",
+              "_check_threshold",
+              "scalar_controls"
+            ],
+            "tests": [
+              "RefinementLimitTests.test_geometric_and_threshold_closed_forms",
+              "RefinementLimitTests.test_scalar_transport_against_recursive_oracle",
+              "RefinementLimitTests.test_fixed_controls_counts_receipt_and_negative_challenges",
+              "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+            ]
+          },
+          {
+            "requirement": "Use the declared finite S3 endpoint and edge assignments to verify all216 associativity triples, six inverses,75 covariance cases, two explicit order/inverse counterexample detectors and seven zero-defect coherent-tower controls. Main counts14642 executed obligations and declares supplied analytic hypotheses rather than claiming finite tests prove completeness/continuity.",
+            "requirement_id": "TFQM-REFINEMENT-REVIEW-DFM-CONTINUUM-REFINEMENT-LIMIT-5",
+            "symbols": [
+              "_permutation_gauge",
+              "_permutation_edge",
+              "_permutation_dressed",
+              "_coherent_edge",
+              "_check_noncommutative_word",
+              "noncommutative_controls",
+              "main"
+            ],
+            "tests": [
+              "RefinementLimitTests.test_ordered_transport_against_recursive_action",
+              "RefinementLimitTests.test_permutation_full_census_and_domains",
+              "RefinementLimitTests.test_coherent_fixture_with_noninvolutive_start_gauge",
+              "RefinementLimitTests.test_fixed_controls_counts_receipt_and_negative_challenges",
+              "RefinementLimitTests.test_railway_callbacks_recorders_and_cancellation"
+            ]
+          }
+        ],
+        "role": "Bounded exact dyadic-cell transport verification application with an owned word value object, checked scalar/permutation callbacks, Railway operations and factored geometric/covariance controls",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DyadicCell",
+          "DyadicCell.__init__",
+          "DyadicCell._ordered",
+          "DyadicCell._refined_words",
+          "DyadicCell._scalar",
+          "DyadicCell.endpoints",
+          "DyadicCell.ordered",
+          "DyadicCell.refine",
+          "DyadicCell.scalar",
+          "_alternating_edge",
+          "_callback",
+          "_cases",
+          "_check_alternating_word",
+          "_check_geometric_depth",
+          "_check_geometric_family",
+          "_check_geometric_word",
+          "_check_noncommutative_word",
+          "_check_threshold",
+          "_coherent_edge",
+          "_critical_edge",
+          "_geometric_edge",
+          "_permutation_dressed",
+          "_permutation_edge",
+          "_permutation_gauge",
+          "_scalar_dressed",
+          "_scalar_gauge",
+          "_words",
+          "endpoints",
+          "inv",
+          "leaves",
+          "main",
+          "mul",
+          "noncommutative_controls",
+          "ordered_transport",
+          "scalar_controls",
+          "scalar_transport"
+        ]
+      },
+      "sha256": "2567389e19741d5a66a1303580dc2cff2c2f82832053ebbef57c11e386f8e779"
+    }
+  ],
+  "current_contract": "2567389e19741d5a66a1303580dc2cff2c2f82832053ebbef57c11e386f8e779",
+  "current_scoring": "cc2d1de115ed20f06c9d15ada017e87fe7e59cb8111e2e5999029565cd3d7533",
+  "history_order": "append order; exact UTF-8 records retained",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2710,
+      "original_paths": [
+        "checks/independent/dfm-continuum-refinement-limit.py#continuum-two-dfm-continuum-refinement-limit"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d\"\n  },\n  \"assessment_id\": \"continuum-two-dfm-continuum-refinement-limit\",\n  \"basis\": {\n    \"G1\": \"Every advertised model-specific claim is mapped to the current source and replay; the new conditional theorem is fully covered; original broad obligations and node status remain explicit. Human review remains pending.\",\n    \"G2\": \"The Lean kernel checks the declared symbolic/finite structures; independent computations use exact integer, symbolic or finite data without floating-point certificates.\",\n    \"G3\": \"All explicit proof declarations are audited against the three standard allowed axioms; no admissions or custom axioms. Independent scripts fail explicitly on a mismatch and make no remote calls.\",\n    \"G4\": \"Exact-source compilation, full explicit declaration audits and independent checks are recorded. Exhaustive mutation coverage and a full repository workspace build are not established.\",\n    \"G5\": \"Small namespaced modules and bounded audit scripts with declared imports. No production lifetime, global performance or physical-model claim. Foundational completeness/compactness/measure-theory inputs are explicit.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-26T16:58:45.318029+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json\",\n      \"sha256\": \"7b9cbf2a84505205171e31fe5a3d7478173ef2011e41d80638a39f3dd5bb3e97\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/dfm-continuum-refinement-limit.md\",\n      \"sha256\": \"199f91dcd9bb26c55240196ad66dba656b26070a5f921f08f97bf1cef4a8066b\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-26_dfm-continuum-refinement-limit.md\",\n      \"sha256\": \"69d64cfbab080df756a001bea59f2301af95fe02e962a49df3d2717c6611f86f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Independent exact finite computations with separate representations and negative controls; no executable proof of an infinite limit.\",\n  \"open_higher_grade_findings\": [\n    \"The complete metric, group topology, refinement family and geometric local bound are supplied. Smooth-field existence, arbitrary triangulation refinements, patching, physical locality and continuum dynamics are not derived; the original node and physical bridge remain OPEN.\"\n  ],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d"
+        },
+        "assessment_id": "continuum-two-dfm-continuum-refinement-limit",
+        "basis": {
+          "G1": "Every advertised model-specific claim is mapped to the current source and replay; the new conditional theorem is fully covered; original broad obligations and node status remain explicit. Human review remains pending.",
+          "G2": "The Lean kernel checks the declared symbolic/finite structures; independent computations use exact integer, symbolic or finite data without floating-point certificates.",
+          "G3": "All explicit proof declarations are audited against the three standard allowed axioms; no admissions or custom axioms. Independent scripts fail explicitly on a mismatch and make no remote calls.",
+          "G4": "Exact-source compilation, full explicit declaration audits and independent checks are recorded. Exhaustive mutation coverage and a full repository workspace build are not established.",
+          "G5": "Small namespaced modules and bounded audit scripts with declared imports. No production lifetime, global performance or physical-model claim. Foundational completeness/compactness/measure-theory inputs are explicit."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-26T16:58:45.318029+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json",
+            "sha256": "7b9cbf2a84505205171e31fe5a3d7478173ef2011e41d80638a39f3dd5bb3e97"
+          },
+          {
+            "path": "dag/derivations/independent/dfm-continuum-refinement-limit.md",
+            "sha256": "199f91dcd9bb26c55240196ad66dba656b26070a5f921f08f97bf1cef4a8066b"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-26_dfm-continuum-refinement-limit.md",
+            "sha256": "69d64cfbab080df756a001bea59f2301af95fe02e962a49df3d2717c6611f86f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Independent exact finite computations with separate representations and negative controls; no executable proof of an infinite limit.",
+        "open_higher_grade_findings": [
+          "The complete metric, group topology, refinement family and geometric local bound are supplied. Smooth-field existence, arbitrary triangulation refinements, patching, physical locality and continuum dynamics are not derived; the original node and physical bridge remain OPEN."
+        ],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c40dad10f45b0a1e0726ead4fbf75ca2431cc4f554deb8113c63196704812d27"
+    },
+    {
+      "bytes": 1771,
+      "original_paths": [
+        "checks/independent/dfm-continuum-refinement-limit.contract.score.yaml#systematic-file-review-dfm-refinement-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d\"\n  },\n  \"assessment_id\": \"systematic-file-review-dfm-refinement-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Two historical evidence hashes no longer match their current files.\",\n    \"G2\": \"Nonbinary words and boolean depths are accepted despite the declared binary/refinement domain.\",\n    \"G3\": \"Negative depth recurses to RecursionError; repeated runs report cumulative check counts.\",\n    \"G4\": \"One fixed run and selected adversarial probes were observed; complete verification and mutation accounting remain unassessed.\",\n    \"G5\": \"Radon maximum CCN 12 was measured; full structural and resource assessment remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T04:01:42.762630+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-dfm-refinement.md\",\n      \"sha256\": \"fede90d28cc8e04c91ba27010a3f00699e48fa9c2802d96ce3b46ecf262d2146\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded nontrivial exact binary-refinement and finite-group calculations; production-quality boundary and verification evidence is not established.\",\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"At least one gate is unassessed. The requested L4B floor is not established; no completed token is asserted.\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "f4954a40a525a19e69588eb436c2810f2c021e4456e6d4f3595998ff41c0220d"
+        },
+        "assessment_id": "systematic-file-review-dfm-refinement-2026-11-02",
+        "basis": {
+          "G1": "Two historical evidence hashes no longer match their current files.",
+          "G2": "Nonbinary words and boolean depths are accepted despite the declared binary/refinement domain.",
+          "G3": "Negative depth recurses to RecursionError; repeated runs report cumulative check counts.",
+          "G4": "One fixed run and selected adversarial probes were observed; complete verification and mutation accounting remain unassessed.",
+          "G5": "Radon maximum CCN 12 was measured; full structural and resource assessment remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T04:01:42.762630+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-dfm-refinement.md",
+            "sha256": "fede90d28cc8e04c91ba27010a3f00699e48fa9c2802d96ce3b46ecf262d2146"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Bounded nontrivial exact binary-refinement and finite-group calculations; production-quality boundary and verification evidence is not established.",
+        "profile": "Exact",
+        "refusal_reason": "At least one gate is unassessed. The requested L4B floor is not established; no completed token is asserted.",
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "66d14136baae668a958617e88a8f40a5b8ffa17a4f1d10849c13d26bc5f31fb5"
+    },
+    {
+      "bytes": 2930,
+      "original_paths": [
+        "review-repair-2026-11-02"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"1496d2028d2a93b5449a2dee633da8a6fe431c8d4016d523a182449dba0b660f\"\n  },\n  \"assessment_id\": \"review-repair-retest-2026-11-02\",\n  \"basis\": {\n    \"G1\": \"Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.\",\n    \"G2\": \"Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.\",\n    \"G3\": \"Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.\",\n    \"G4\": \"24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.\",\n    \"G5\": \"Maximum Radon cyclomatic complexity 13; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed.\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-03T04:29:31.882535+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repairs.md\",\n      \"sha256\": \"82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-02-checks-repair-retest.json\",\n      \"sha256\": \"ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34\"\n    },\n    {\n      \"path\": \"checks/tests/test_review_repairs.py\",\n      \"sha256\": \"d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5\"\n    },\n    {\n      \"path\": \"checks/checker_support/README.md\",\n      \"sha256\": \"96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"level_basis\": \"Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.\",\n  \"open_findings\": [\n    \"Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted.\"\n  ],\n  \"profile\": \"Exact\",\n  \"refusal_reason\": \"The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.\",\n  \"resolved_findings\": [\n    \"Per-invocation counter, strict binary words, bounded nonnegative integer depths, and validated S3 permutations. Two runs both report 14,642; a failed run does not contaminate the next.\"\n  ],\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "1496d2028d2a93b5449a2dee633da8a6fe431c8d4016d523a182449dba0b660f"
+        },
+        "assessment_id": "review-repair-retest-2026-11-02",
+        "basis": {
+          "G1": "Source identity, concrete role, imports and scope are declared; fresh evidence replaces stale current bindings while history is retained.",
+          "G2": "Reported semantic and exact-input defects are repaired; the bounded normal/optimized regression and independent oracles pass.",
+          "G3": "Known optimization bypasses and invalid-domain successes are repaired; typed evaluation and nonzero CLI failures are exercised.",
+          "G4": "24 regression groups pass in each interpreter mode, with four specified mutants killed; complete per-artifact branch and mutation evidence for B is not established.",
+          "G5": "Maximum Radon cyclomatic complexity 13; no assertion-dependent checks and at most one class per checker/support source. Full cognitive complexity, static typing and operational assessment remains unassessed."
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-03T04:29:31.882535+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repairs.md",
+            "sha256": "82db030642db352aca1fd3ab9677515df96ec207e3dd6b9096cd06886aee55ca"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-02-checks-repair-retest.json",
+            "sha256": "ef357c98fbe380729b1099dfa61a677845c51adcf74edc1ff3c897f534a38b34"
+          },
+          {
+            "path": "checks/tests/test_review_repairs.py",
+            "sha256": "d88864962ba4fe0e6a25cb9b2c6c2ba83b4d0dc687efcf5093c838eb162dfac5"
+          },
+          {
+            "path": "checks/checker_support/README.md",
+            "sha256": "96cb7a9253e8f0578b022554272ba596f5daff0be2b9af92566016e1d28d44a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Capability remains scoped to the delivered finite checker, helper or test harness; repairs do not automatically promote a literal fixture or utility to L4.",
+        "open_findings": [
+          "Complete five-gate assessment and the user-requested L4B floor remain unmet; no completed score token is asserted."
+        ],
+        "profile": "Exact",
+        "refusal_reason": "The full B-level assessment is incomplete and some delivered utilities/fixtures have capability below L4. Do not promote these bytes by relabeling.",
+        "resolved_findings": [
+          "Per-invocation counter, strict binary words, bounded nonnegative integer depths, and validated S3 permutations. Two runs both report 14,642; a failed run does not contaminate the next."
+        ],
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "bfb389fdb7aa330b3bb51ec56182386fc7040828eee37408dd13c0c4d17a1738"
+    },
+    {
+      "bytes": 4704,
+      "original_paths": [
+        "refinement-limit-review-2026-11-03"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"checks/independent/dfm-continuum-refinement-limit.py\",\n    \"sha256\": \"e61e1c31a0a2b6732464f85eccdebc86bcdd7ad9847cd8e5b867f4594ac633db\"\n  },\n  \"assessment_id\": \"refinement-limit-production-review-2026-11-03\",\n  \"basis\": {\n    \"G1\": \"Full Lean origin and current consumers audited; every declaration and nested ownership maps bidirectionally to tested requirements, with finite claim ceiling.\",\n    \"G2\": \"Exact bool-word/rational/permutation domains, checked callback results and accumulators, independent recursive partition/sum/group-action oracles and full S3 composition/inverse census.\",\n    \"G3\": \"Owned immutable dyadic words, depth/combined-length preflight before callbacks, conservative accumulator bounds, typed input/resource/check failures and explicit trusted-callback/cancellation lifecycle.\",\n    \"G4\": \"Strict pinned typing;13 refinement-limit and24 integration groups pass normal/optimized runs;80 deterministic examples per property. All35 mutation candidates detected. Initial34 detections and the coherent-inverse survivor remain; two added endpoint assignments use a non-involutive start to remove an accidental symmetry of the original fixture. Scope expansion and exact additive-test custody are recorded.\",\n    \"G5\": \"CCN 5, cognitive 4, nesting 2; at most one class. Input words<=64 bool bits; depth0..12 and total word length<=64. Refinement creates<=4096 immutable words, O(2^depth*(word_length+depth)) work/storage. Scalar/ordered transport invoke a trusted synchronous callback once per leaf, at most4096 times; callback execution cost is external to this bound. Exact scalar edges and every accumulation have<=4096-bit numerator/denominator; S3 operations use exactly three integer labels. Fixed fixture words have length<=3, scalar depths<=9, S3 depths<=6. Default14642 obligations =14336 scalar+306 noncommutative; no convergence search is performed.\"\n  },\n  \"composite_grade\": \"B\",\n  \"evaluation_timestamp\": \"2026-11-03T09:46:22.907434+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-checker.md\",\n      \"sha256\": \"41af1774de2e8b36cc9f0652fe3e5956e911bc3de6a32ee2f3a59ca6c711acb6\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-initial-tests.py.txt\",\n      \"sha256\": \"d855b19b038c81e5dea19f8fba8d8e3ca313e91342ea6ac49d9a88edb7515313\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-mutations-closure.json\",\n      \"sha256\": \"47983ff917f673c21daba03d7c0e715d870a22c6bde7a854aad681d46bff93ec\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-mutations.json\",\n      \"sha256\": \"e34afdb9ca7db8bd9b5ce3464437a7f7a884b336cc6d74f198c5cbcd1c939f13\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-quality-initial.json\",\n      \"sha256\": \"a603637b35f6f76be66f6746be8054f86c76adee5ed271f8028deeb5adc455bc\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-quality.json\",\n      \"sha256\": \"30871fbd700f3da9bc6ca91cf54022c0035b016af46239fa1164bac3ba458810\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-refinement-limit-requirements.json\",\n      \"sha256\": \"2947eb71eb46a7cfdfd377c2d4275e1e8328ebba5547b8b226473c53025fb861\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-quality-complete.json\",\n      \"sha256\": \"3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d\"\n    },\n    {\n      \"path\": \"reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json\",\n      \"sha256\": \"a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"checks/tests/refinement_limit_mutations.json\",\n      \"sha256\": \"196d05f155757dbc7586ce7a8da95383d902d910765afa6cc10e9037483de608\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"B\",\n    \"G2\": \"B\",\n    \"G3\": \"B\",\n    \"G4\": \"B\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"B\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Bounded exact dyadic-cell transport verification application with an owned word value object, checked scalar/permutation callbacks, Railway operations and factored geometric/covariance controls. Explicit bounded API grain, invariant ownership, typed failure paths and independently tested composition supply production craft beyond fixed literal demonstrations.\",\n  \"open_findings\": [],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4B\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "checks/independent/dfm-continuum-refinement-limit.py",
+          "sha256": "e61e1c31a0a2b6732464f85eccdebc86bcdd7ad9847cd8e5b867f4594ac633db"
+        },
+        "assessment_id": "refinement-limit-production-review-2026-11-03",
+        "basis": {
+          "G1": "Full Lean origin and current consumers audited; every declaration and nested ownership maps bidirectionally to tested requirements, with finite claim ceiling.",
+          "G2": "Exact bool-word/rational/permutation domains, checked callback results and accumulators, independent recursive partition/sum/group-action oracles and full S3 composition/inverse census.",
+          "G3": "Owned immutable dyadic words, depth/combined-length preflight before callbacks, conservative accumulator bounds, typed input/resource/check failures and explicit trusted-callback/cancellation lifecycle.",
+          "G4": "Strict pinned typing;13 refinement-limit and24 integration groups pass normal/optimized runs;80 deterministic examples per property. All35 mutation candidates detected. Initial34 detections and the coherent-inverse survivor remain; two added endpoint assignments use a non-involutive start to remove an accidental symmetry of the original fixture. Scope expansion and exact additive-test custody are recorded.",
+          "G5": "CCN 5, cognitive 4, nesting 2; at most one class. Input words<=64 bool bits; depth0..12 and total word length<=64. Refinement creates<=4096 immutable words, O(2^depth*(word_length+depth)) work/storage. Scalar/ordered transport invoke a trusted synchronous callback once per leaf, at most4096 times; callback execution cost is external to this bound. Exact scalar edges and every accumulation have<=4096-bit numerator/denominator; S3 operations use exactly three integer labels. Fixed fixture words have length<=3, scalar depths<=9, S3 depths<=6. Default14642 obligations =14336 scalar+306 noncommutative; no convergence search is performed."
+        },
+        "composite_grade": "B",
+        "evaluation_timestamp": "2026-11-03T09:46:22.907434+00:00",
+        "evidence": [
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-checker.md",
+            "sha256": "41af1774de2e8b36cc9f0652fe3e5956e911bc3de6a32ee2f3a59ca6c711acb6"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-initial-tests.py.txt",
+            "sha256": "d855b19b038c81e5dea19f8fba8d8e3ca313e91342ea6ac49d9a88edb7515313"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-mutations-closure.json",
+            "sha256": "47983ff917f673c21daba03d7c0e715d870a22c6bde7a854aad681d46bff93ec"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-mutations.json",
+            "sha256": "e34afdb9ca7db8bd9b5ce3464437a7f7a884b336cc6d74f198c5cbcd1c939f13"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-quality-initial.json",
+            "sha256": "a603637b35f6f76be66f6746be8054f86c76adee5ed271f8028deeb5adc455bc"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-quality.json",
+            "sha256": "30871fbd700f3da9bc6ca91cf54022c0035b016af46239fa1164bac3ba458810"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-refinement-limit-requirements.json",
+            "sha256": "2947eb71eb46a7cfdfd377c2d4275e1e8328ebba5547b8b226473c53025fb861"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-quality-complete.json",
+            "sha256": "3e517dd1efc76d31b8837ceae9140b8c0aee30c133e327f62ef15ea1f6fa451d"
+          },
+          {
+            "path": "reviews/repository_file_review/2026-11-03-support-mutations-adjudicated.json",
+            "sha256": "a39e3e60d6390a792e1f2e99327a6cbbd1562a6174f26e36eda4e3078423bcb5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "checks/tests/refinement_limit_mutations.json",
+            "sha256": "196d05f155757dbc7586ce7a8da95383d902d910765afa6cc10e9037483de608"
+          }
+        ],
+        "gates": {
+          "G1": "B",
+          "G2": "B",
+          "G3": "B",
+          "G4": "B",
+          "G5": "B"
+        },
+        "grade_ceiling": "B",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Bounded exact dyadic-cell transport verification application with an owned word value object, checked scalar/permutation callbacks, Railway operations and factored geometric/covariance controls. Explicit bounded API grain, invariant ownership, typed failure paths and independently tested composition supply production craft beyond fixed literal demonstrations.",
+        "open_findings": [],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L4B"
+      },
+      "sha256": "cc2d1de115ed20f06c9d15ada017e87fe7e59cb8111e2e5999029565cd3d7533"
+    }
+  ]
+}

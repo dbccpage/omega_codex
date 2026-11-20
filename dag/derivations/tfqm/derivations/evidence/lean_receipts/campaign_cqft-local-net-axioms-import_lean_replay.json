@@ -1,0 +1,56 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "637ed588908dd2848ea4c71af8f9c86480a90aeb",
+  "result": "Narrowed to one four-point strict order and four integer matrices. The 2026-10-24 lake build of LocalNetAxiomsImport exited 0. Every printed axiom list is empty, hence a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "The 64-triple scan holds, there are 3 ordered relations and 3 spacelike unordered pairs, the disjoint-site products equal A tensor B and sum to 260, and the same-site (0,2) entries are -1 and 1. No continuum region index and no Minkowski light cone are constructed. CausalOrder.lean is not imported. The node stays IMPORTED_ASSUMPTION.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "9aeb755f9cf461a23c7fc5753d334358c0dea1696c2989f2b414a8ced4f8a6ce",
+    "library": "LocalNetAxiomsImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to an existing Mathlib v4.35.0 checkout at the manifest rev, because C:\\lq\\l4 was absent. The junction target was not modified and was removed after the build. The module imports no Mathlib file.",
+    "command": "cd lean4 && lake build LocalNetAxiomsImport",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "LocalNetAxiomsImport",
+        "dag_node": "CQFT-LOCAL-NET-AXIOMS-IMPORT",
+        "source": "lean4/LocalNetAxiomsImport.lean",
+        "sha256": "cade284a0f39f47108de8560e72198cf3dec3fcf6836f065c64d54b53ef99645",
+        "sha256_after_build": "cade284a0f39f47108de8560e72198cf3dec3fcf6836f065c64d54b53ef99645",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "LocalNetAxiomsImport.n_poset_pair_counts",
+          "LocalNetAxiomsImport.disjoint_site_products",
+          "LocalNetAxiomsImport.same_site_and_star"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "LocalNetAxiomsImport.n_poset_pair_counts": [],
+          "LocalNetAxiomsImport.disjoint_site_products": [],
+          "LocalNetAxiomsImport.same_site_and_star": []
+        },
+        "output": "Build completed successfully (3 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

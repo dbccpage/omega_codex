@@ -1,0 +1,65 @@
+evidence/least_action/classical_action_counterexamples/mutations/m2.lean:121:2: error: `grind` failed
+case grind
+R : Type
+inst : Lean.Grind.CommRing R
+Dt Dx : Derivation R
+I h mi σ si x G : R
+hσ : σ * si = 1
+hsi : Dx.toFun si = 0
+hx : Dx.toFun x = 1
+hGt : Dt.toFun G = 0
+hG : 2 * Dx.toFun G = -(x * si * si) * G
+hG' : Dx.toFun G + Dx.toFun G = -(x * si * si) * G
+h2 : Dx.toFun (Dx.toFun G) + Dx.toFun (Dx.toFun G) = Dx.toFun (-(x * si * si)) * G + -(x * si * si) * Dx.toFun G
+hneg : Dx.toFun (-(x * si * si)) = -(si * si)
+hs : schrodingerResidual Dt Dx I h mi 0 G = h * h * mi * Dx.toFun (Dx.toFun G)
+h5 : Dx.toFun (Dx.toFun G) + Dx.toFun (Dx.toFun G) = -(si * si) * G - x * si * si * Dx.toFun G
+h_1 : ¬4 * (h * h * mi * Dx.toFun (Dx.toFun G)) = h * h * mi * si * si * si * si * (x * x - σ * σ) * G
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] σ * si = 1
+    [prop] Dx.toFun si = 0
+    [prop] Dx.toFun x = 1
+    [prop] Dt.toFun G = 0
+    [prop] 2 * Dx.toFun G = -(x * si * si) * G
+    [prop] Dx.toFun G + Dx.toFun G = -(x * si * si) * G
+    [prop] Dx.toFun (Dx.toFun G) + Dx.toFun (Dx.toFun G) = Dx.toFun (-(x * si * si)) * G + -(x * si * si) * Dx.toFun G
+    [prop] Dx.toFun (-(x * si * si)) = -(si * si)
+    [prop] schrodingerResidual Dt Dx I h mi 0 G = h * h * mi * Dx.toFun (Dx.toFun G)
+    [prop] Dx.toFun (Dx.toFun G) + Dx.toFun (Dx.toFun G) = -(si * si) * G - x * si * si * Dx.toFun G
+    [prop] ¬4 * (h * h * mi * Dx.toFun (Dx.toFun G)) = h * h * mi * si * si * si * si * (x * x - σ * σ) * G
+  [eqc] False propositions
+    [prop] 4 * (h * h * mi * Dx.toFun (Dx.toFun G)) = h * h * mi * si * si * si * si * (x * x - σ * σ) * G
+  [eqc] Equivalence classes
+    [eqc] {-(si * si), Dx.toFun (-(x * si * si))}
+    [eqc] {0, Dt.toFun G, Dx.toFun si}
+    [eqc] {1, Dx.toFun x, σ * si}
+    [eqc] {Dx.toFun G + Dx.toFun G, -(x * si * si) * G, 2 * Dx.toFun G}
+    [eqc] {Dx.toFun (Dx.toFun G) + Dx.toFun (Dx.toFun G),
+        Dx.toFun (-(x * si * si)) * G + -(x * si * si) * Dx.toFun G,
+        -(si * si) * G - x * si * si * Dx.toFun G}
+    [eqc] {-(si * si) * G, Dx.toFun (-(x * si * si)) * G}
+    [eqc] {h * h * mi * Dx.toFun (Dx.toFun G), schrodingerResidual Dt Dx I h mi 0 G}
+  [ring] Ring `R`
+    [basis] Basis
+      [_] 2 * (σ ^ 2 * Dx.toFun G) + x * G = 0
+      [_] 2 * (σ * Dx.toFun G ^ 2) + -1 * (si * G ^ 2) + -2 * (σ * G * Dx.toFun (Dx.toFun G)) = 0
+      [_] si * Dx.toFun G * x + si * G + 2 * (σ * Dx.toFun (Dx.toFun G)) = 0
+      [_] Dx.toFun G ^ 2 * x + -1 * (x * G * Dx.toFun (Dx.toFun G)) + Dx.toFun G * G = 0
+      [_] si * x * G + 2 * (σ * Dx.toFun G) = 0
+      [_] 2 * (σ ^ 2 * Dx.toFun (Dx.toFun G)) + Dx.toFun G * x + G = 0
+      [_] Dx.toFun G * x * Dx.toFun (-(x * si * si)) + G * Dx.toFun (-(x * si * si)) + -2 * Dx.toFun (Dx.toFun G) = 0
+      [_] x * G * Dx.toFun (-(x * si * si)) + -2 * Dx.toFun G = 0
+      [_] G ^ 2 * Dx.toFun (-(x * si * si)) + 2 * Dx.toFun G ^ 2 + -2 * (G * Dx.toFun (Dx.toFun G)) = 0
+      [_] σ * si + -1 = 0
+      [_] si ^ 2 + Dx.toFun (-(x * si * si)) = 0
+      [_] σ * Dx.toFun (-(x * si * si)) + si = 0
+    [diseqs] Disequalities
+      [_] ¬G * Dx.toFun (-(x * si * si)) * h ^ 2 * mi = 0
+evidence/least_action/classical_action_counterexamples/mutations/m2.lean:138:87: error: Type mismatch
+  key
+has type
+  4 * 0 = h * h * mi * si * si * si * si * (x * x - σ * σ) * G
+but is expected to have type
+  4 * 0 = h * h * mi * si * si * si * si * (x * x - 2 * σ * σ) * G

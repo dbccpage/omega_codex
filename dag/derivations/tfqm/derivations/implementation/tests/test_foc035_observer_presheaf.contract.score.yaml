@@ -1,0 +1,556 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "dag/test_foc035_observer_presheaf.py",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Python",
+      "path": "dag/test_foc035_observer_presheaf.py",
+      "sha256": "a6ef3d2de18f783960c87ac49fee3467ae4e5ef18ac598ee533c0fa907ada1c7"
+    },
+    "boundaries": [
+      "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+      "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+    ],
+    "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+    "contract_id": "pr-392-review-test_foc035_observer_presheaf",
+    "contract_urn": "urn:tfqm:pr208-repair:test_foc035_observer_presheaf",
+    "evidence": [
+      {
+        "path": "dag/research/pr_392_validator_regression.json",
+        "sha256": "c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a"
+      }
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "test/check entrypoints"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1064,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#review"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"27a52d7d08c7472387aa311df47c1974523addd994bc46191415e098b618ae1c\",\n    \"language\": \"Python\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"claim\": \"Independent finite exact regression evidence and LP certificate refusal, including optimized Python; no general theorem or imported Rust replay.\",\n  \"invariants\": [\n    \"LP primal feasibility, dual feasibility and equal objectives are explicitly checked.\",\n    \"The verifier refuses malformed dimensions and non-exact entries.\",\n    \"Replay receipt checks bind the two stated Lean nodes to current source bytes and declarations.\"\n  ],\n  \"nonclaims\": [\n    \"No certification of arbitrary nested observer systems or imported Rust code.\",\n    \"No completed full-PR contract assessment.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_observer_presheaf_review_validation.json\",\n      \"sha256\": \"deffbd36192cfee7922f6413322230ab9903c1da9c4c30ce397fb4a7c2d68d19\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "27a52d7d08c7472387aa311df47c1974523addd994bc46191415e098b618ae1c"
+        },
+        "claim": "Independent finite exact regression evidence and LP certificate refusal, including optimized Python; no general theorem or imported Rust replay.",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_observer_presheaf_review_validation.json",
+            "sha256": "deffbd36192cfee7922f6413322230ab9903c1da9c4c30ce397fb4a7c2d68d19"
+          }
+        ],
+        "invariants": [
+          "LP primal feasibility, dual feasibility and equal objectives are explicitly checked.",
+          "The verifier refuses malformed dimensions and non-exact entries.",
+          "Replay receipt checks bind the two stated Lean nodes to current source bytes and declarations."
+        ],
+        "nonclaims": [
+          "No certification of arbitrary nested observer systems or imported Rust code.",
+          "No completed full-PR contract assessment."
+        ],
+        "profile": "Non-Numeric",
+        "schema_version": "2.0.0"
+      },
+      "sha256": "3008a8e90f87af1a218d5f7cd12a53f03484c9d7f3aa39e2d513fbe43e2de060"
+    },
+    {
+      "bytes": 1628,
+      "original_paths": [
+        "dag\\test_foc035_observer_presheaf.contract.score.yaml#pr208-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"930d468f18d08a78eb5c6f1d17c1d5698199edef94a2ad6ff53d8e6eb5c8c74a\"\n  },\n  \"boundaries\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"claim\": \"Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:test_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"test/check entrypoints\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "930d468f18d08a78eb5c6f1d17c1d5698199edef94a2ad6ff53d8e6eb5c8c74a"
+        },
+        "boundaries": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+        "contract_urn": "urn:tfqm:pr208-repair:test_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "test/check entrypoints"
+        ]
+      },
+      "sha256": "cb7d30ee2d16be70b4cbe734f9b93d9d20bc44d475f6cbef89c5da377a3451a4"
+    },
+    {
+      "bytes": 1628,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#final-source-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee\"\n  },\n  \"boundaries\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"claim\": \"Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:test_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"test/check entrypoints\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee"
+        },
+        "boundaries": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+        "contract_urn": "urn:tfqm:pr208-repair:test_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "test/check entrypoints"
+        ]
+      },
+      "sha256": "da375896c599759957517adf74fb40b950653d86dd6c6674c67cb3ec07352f4a"
+    },
+    {
+      "bytes": 1076,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#pr-392-current-review-test_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"ba4dd7fb20a2c8f29b96ef7fc8f872d89fc50ff7f62ea657e55012382d5e8de6\"\n  },\n  \"boundaries\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"claim\": \"Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.\",\n  \"contract_id\": \"pr-392-review-test_foc035_observer_presheaf\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:test_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"test/check entrypoints\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "ba4dd7fb20a2c8f29b96ef7fc8f872d89fc50ff7f62ea657e55012382d5e8de6"
+        },
+        "boundaries": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+        "contract_id": "pr-392-review-test_foc035_observer_presheaf",
+        "contract_urn": "urn:tfqm:pr208-repair:test_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "test/check entrypoints"
+        ]
+      },
+      "sha256": "13cf78d7087c6fe4a448de22fdc096d77ef6d014f5a5308fdc02d1b419635b4a"
+    },
+    {
+      "bytes": 1076,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#pr-392-current-review-test_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"a6ef3d2de18f783960c87ac49fee3467ae4e5ef18ac598ee533c0fa907ada1c7\"\n  },\n  \"boundaries\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"claim\": \"Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.\",\n  \"contract_id\": \"pr-392-review-test_foc035_observer_presheaf\",\n  \"contract_urn\": \"urn:tfqm:pr208-repair:test_foc035_observer_presheaf\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"test/check entrypoints\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "a6ef3d2de18f783960c87ac49fee3467ae4e5ef18ac598ee533c0fa907ada1c7"
+        },
+        "boundaries": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "claim": "Independent regression support for finite examples, invalid-input refusals or selected semantic mutations; no general theorem or production API is certified.",
+        "contract_id": "pr-392-review-test_foc035_observer_presheaf",
+        "contract_urn": "urn:tfqm:pr208-repair:test_foc035_observer_presheaf",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "test/check entrypoints"
+        ]
+      },
+      "sha256": "9ff8a8d84bcf5b66114ce1e0c1da445e5837b18203fa33096543c3f9d812f3c8"
+    }
+  ],
+  "current_contract": "9ff8a8d84bcf5b66114ce1e0c1da445e5837b18203fa33096543c3f9d812f3c8",
+  "current_scoring": "fad2e3632c51eb3e60ae8f74f6d9e83c9bc9d445985b0610fab1c46e33968a42",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1581,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#review"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"27a52d7d08c7472387aa311df47c1974523addd994bc46191415e098b618ae1c\",\n    \"language\": \"Python\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L2\",\n  \"level_assessment\": \"Private subprocess and source-custody regressions\",\n  \"gates\": {\n    \"G1\": \"B\",\n    \"G2\": \"B\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"gate_rationale\": {\n    \"G1\": \"Explicit finite scope and exact source/replay bindings.\",\n    \"G2\": \"Fractions and integers only; positive and malformed certificate cases tested.\",\n    \"G3\": \"Critical checks survive -O; shape and numeric-domain refusals are explicit.\",\n    \"G4\": \"50 exact checks in both modes and 28 regressions pass; no full mutation campaign.\",\n    \"G5\": \"Existing monolithic finite checker remains; no scalability or arbitrary-input solver claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L2D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T05:55:44.580928+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_observer_presheaf_review_validation.json\",\n      \"sha256\": \"deffbd36192cfee7922f6413322230ab9903c1da9c4c30ce397fb4a7c2d68d19\"\n    }\n  ],\n  \"mutation_accounting\": {\n    \"killed\": 0,\n    \"survived\": 0,\n    \"demonstrably_equivalent\": 0,\n    \"invalid\": 0,\n    \"inconclusive\": 0,\n    \"unrun\": 0,\n    \"conservative_ratio\": null\n  },\n  \"support_exception\": \"User approved below-L4 regression support files; grade D and honesty gate retained.\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "27a52d7d08c7472387aa311df47c1974523addd994bc46191415e098b618ae1c"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T05:55:44.580928+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_observer_presheaf_review_validation.json",
+            "sha256": "deffbd36192cfee7922f6413322230ab9903c1da9c4c30ce397fb4a7c2d68d19"
+          }
+        ],
+        "gate_rationale": {
+          "G1": "Explicit finite scope and exact source/replay bindings.",
+          "G2": "Fractions and integers only; positive and malformed certificate cases tested.",
+          "G3": "Critical checks survive -O; shape and numeric-domain refusals are explicit.",
+          "G4": "50 exact checks in both modes and 28 regressions pass; no full mutation campaign.",
+          "G5": "Existing monolithic finite checker remains; no scalability or arbitrary-input solver claim."
+        },
+        "gates": {
+          "G1": "B",
+          "G2": "B",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_assessment": "Private subprocess and source-custody regressions",
+        "mutation_accounting": {
+          "conservative_ratio": null,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "profile": "Non-Numeric",
+        "schema_version": "2.0.0",
+        "score_token": "L2D",
+        "support_exception": "User approved below-L4 regression support files; grade D and honesty gate retained."
+      },
+      "sha256": "9c46b651e936e26f2380690eb6409c467e464f5bb4bcaac912a1a4aa0c551c78"
+    },
+    {
+      "bytes": 2853,
+      "original_paths": [
+        "dag\\test_foc035_observer_presheaf.contract.score.yaml#pr208-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"930d468f18d08a78eb5c6f1d17c1d5698199edef94a2ad6ff53d8e6eb5c8c74a\"\n  },\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.\",\n    \"G2\": \"Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.\",\n    \"G3\": \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"G4\": \"117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.\",\n    \"G5\": \"Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T16:31:30.202617+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Regression artifact under the user-authorized support exception.\",\n  \"metrics\": {\n    \"ccn_max\": 25,\n    \"cognitive_max\": 18,\n    \"sha256\": \"930d468f18d08a78eb5c6f1d17c1d5698199edef94a2ad6ff53d8e6eb5c8c74a\"\n  },\n  \"open_higher_grade_findings\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "930d468f18d08a78eb5c6f1d17c1d5698199edef94a2ad6ff53d8e6eb5c8c74a"
+        },
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.",
+          "G2": "Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.",
+          "G3": "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "G4": "117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.",
+          "G5": "Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T16:31:30.202617+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "c1ac4766319e9565ee3c88b6dee75f3100c57b6a8cb26ccc0ffc8445ebb8ae69"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Regression artifact under the user-authorized support exception.",
+        "metrics": {
+          "ccn_max": 25,
+          "cognitive_max": 18,
+          "sha256": "930d468f18d08a78eb5c6f1d17c1d5698199edef94a2ad6ff53d8e6eb5c8c74a"
+        },
+        "open_higher_grade_findings": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "27c168364bd2abafb030ee86b3cb92fcbb68aef29ba741ce77465ff9ebc0123e"
+    },
+    {
+      "bytes": 2853,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#final-source-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee\"\n  },\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.\",\n    \"G2\": \"Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.\",\n    \"G3\": \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"G4\": \"117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.\",\n    \"G5\": \"Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T16:31:30.202617+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/foc035_l4_refactor_equivalence.json\",\n      \"sha256\": \"c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_tests_retry.json\",\n      \"sha256\": \"683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_gate_replay.json\",\n      \"sha256\": \"99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_checker_refactor.json\",\n      \"sha256\": \"b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4\"\n    },\n    {\n      \"path\": \"dag/research/foc035_l4_metrics.json\",\n      \"sha256\": \"bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Regression artifact under the user-authorized support exception.\",\n  \"metrics\": {\n    \"ccn_max\": 25,\n    \"cognitive_max\": 18,\n    \"sha256\": \"17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee\"\n  },\n  \"open_higher_grade_findings\": [\n    \"User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.\",\n    \"Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee"
+        },
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Explicit current source digest, named consumer boundary and reproducible receipts; historical scores remain in history.",
+          "G2": "Exact regression and negative cases plus 440 unchanged generated-output hashes; no probabilistic or floating certificate claim.",
+          "G3": "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "G4": "117 integrated tests pass with one disclosed skip; 15 runtime gate tests; 50 independent checks in normal and optimized modes and 20 certificate subprocess cases. Three selected gate mutations are killed by the existing suite.",
+          "G5": "Measured CCN and cognitive complexity are below E ceilings; repository input size and multifile publication cost are not given a stronger global bound."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T16:31:30.202617+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/foc035_l4_refactor_equivalence.json",
+            "sha256": "c73649ebdff4adedfb451466583ce628d2b69df6f3ef5bd160be355be089c6c4"
+          },
+          {
+            "path": "dag/research/foc035_l4_tests_retry.json",
+            "sha256": "683fb1d437e14dc6be7275b0cb2ce89eb7bdcfe1166df2cee39670e7f6c49be1"
+          },
+          {
+            "path": "dag/research/foc035_l4_gate_replay.json",
+            "sha256": "99db4d238bf4cd2b3c08550e9cd900ec24c7bc64594f2f1bf598f1909fa4a6a0"
+          },
+          {
+            "path": "dag/research/foc035_l4_checker_refactor.json",
+            "sha256": "b024f8a8ad744efd6750a4058c41da2cd36cc53b57e61079e397dc01928b78f4"
+          },
+          {
+            "path": "dag/research/foc035_l4_metrics.json",
+            "sha256": "bc85714ae399bdd9acfc990d820dd737a392157e72202d2e9c3a23e0c0f9e8b6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Regression artifact under the user-authorized support exception.",
+        "metrics": {
+          "ccn_max": 25,
+          "cognitive_max": 18,
+          "sha256": "17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee"
+        },
+        "open_higher_grade_findings": [
+          "User-approved regression-support exception below L4; this file is not rated as a substantive runtime or proof module.",
+          "Finite cases and selected mutants do not establish a universal mathematical statement; unrun cases remain outside this assessment."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5d11c60cbd5d2a47858fdece74cc37a7dd78103e57b19f155d66205278404642"
+    },
+    {
+      "bytes": 2199,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#pr-392-current-review-test_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"ba4dd7fb20a2c8f29b96ef7fc8f872d89fc50ff7f62ea657e55012382d5e8de6\"\n  },\n  \"assessment_id\": \"pr-392-current-review-test_foc035_observer_presheaf\",\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Exact source and scoped ownership are bound to the current regression receipt.\",\n    \"G2\": \"The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.\",\n    \"G3\": \"Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.\",\n    \"G4\": \"Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.\",\n    \"G5\": \"The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-26T00:04:13.023847+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Regression artifact under the user-authorized support exception.\",\n  \"metrics\": {\n    \"ccn_max\": 25,\n    \"cognitive_max\": 18,\n    \"sha256\": \"17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee\"\n  },\n  \"open_higher_grade_findings\": [\n    \"Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "ba4dd7fb20a2c8f29b96ef7fc8f872d89fc50ff7f62ea657e55012382d5e8de6"
+        },
+        "assessment_id": "pr-392-current-review-test_foc035_observer_presheaf",
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Exact source and scoped ownership are bound to the current regression receipt.",
+          "G2": "The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.",
+          "G3": "Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.",
+          "G4": "Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.",
+          "G5": "The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-26T00:04:13.023847+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "a063d027092c38fc4526ec048847b2219f2b440c59aac73b5e6f39929dbb9268"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Regression artifact under the user-authorized support exception.",
+        "metrics": {
+          "ccn_max": 25,
+          "cognitive_max": 18,
+          "sha256": "17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee"
+        },
+        "open_higher_grade_findings": [
+          "Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d6fb5cb4faa036afc072b174cb31495b94499e31675002a4418639c6d9320c08"
+    },
+    {
+      "bytes": 2199,
+      "original_paths": [
+        "dag/test_foc035_observer_presheaf.py#pr-392-current-review-test_foc035_observer_presheaf"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Python\",\n    \"path\": \"dag/test_foc035_observer_presheaf.py\",\n    \"sha256\": \"a6ef3d2de18f783960c87ac49fee3467ae4e5ef18ac598ee533c0fa907ada1c7\"\n  },\n  \"assessment_id\": \"pr-392-current-review-test_foc035_observer_presheaf\",\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Exact source and scoped ownership are bound to the current regression receipt.\",\n    \"G2\": \"The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.\",\n    \"G3\": \"Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.\",\n    \"G4\": \"Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.\",\n    \"G5\": \"The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-26T00:07:40.371490+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_392_validator_regression.json\",\n      \"sha256\": \"c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"C\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Regression artifact under the user-authorized support exception.\",\n  \"metrics\": {\n    \"ccn_max\": 25,\n    \"cognitive_max\": 18,\n    \"sha256\": \"17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee\"\n  },\n  \"open_higher_grade_findings\": [\n    \"Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Python",
+          "path": "dag/test_foc035_observer_presheaf.py",
+          "sha256": "a6ef3d2de18f783960c87ac49fee3467ae4e5ef18ac598ee533c0fa907ada1c7"
+        },
+        "assessment_id": "pr-392-current-review-test_foc035_observer_presheaf",
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Exact source and scoped ownership are bound to the current regression receipt.",
+          "G2": "The named conditional ceiling node may cite only its campaign module. Four negative cases reject status promotion, OPEN status with these witnesses, another node and an unrelated valid module.",
+          "G3": "Repository-local metadata validation only; no Lean kernel or Rust receipt execution is implied by accepting a reference. Existing prepare/validate/publish boundaries remain.",
+          "G4": "Current focused observer-presheaf, L4 boundary, LP certificate, evidence, overclaim and policy tests pass; the full output is recorded. No exhaustive mutation or production coverage is claimed.",
+          "G5": "The change is one bounded node/status/module rule plus corresponding regression and receipt assertions, with no new dependency or external service."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-26T00:07:40.371490+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_392_validator_regression.json",
+            "sha256": "c2ac4ce7b4cff4a0c557c5869a13f11eba399f18bcded131d9a2e937f691509a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "C",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Regression artifact under the user-authorized support exception.",
+        "metrics": {
+          "ccn_max": 25,
+          "cognitive_max": 18,
+          "sha256": "17b962ed09fd6127e11d44e3bbc0524f076a9bd85a316992a4e2612ae66a15ee"
+        },
+        "open_higher_grade_findings": [
+          "Broader mathematical and Rust receipt obligations remain outside this metadata integration boundary."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fad2e3632c51eb3e60ae8f74f6d9e83c9bc9d445985b0610fab1c46e33968a42"
+    }
+  ]
+}

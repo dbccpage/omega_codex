@@ -1,0 +1,85 @@
+evidence/least_action/classical_action_counterexamples/mutations/m4.lean:239:2: error: `grind` failed
+case grind
+R : Type
+inst : Lean.Grind.CommRing R
+Dt Dx : Derivation R
+I h hi c lam t x u ui m mi V E : R
+hI : I * I = -1
+hh : h * hi = 1
+hIx : Dx.toFun I = 0
+hhix : Dx.toFun hi = 0
+hu : u = 1 + c * x * t * t
+hui : u * ui = 1
+S : R
+key : ui * S = h * h * mi * ui * (2 * c * c * t * t * t * t * ui * ui * ui) * E
+e1 : S = u * (ui * S)
+h_1 :
+  ¬u * (h * h * mi * ui * (2 * c * c * t * t * t * t * ui * ui * ui) * E) =
+      2 * h * h * mi * c * t * t * t * t * ui * ui * ui * E
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] I * I = -1
+    [prop] h * hi = 1
+    [prop] Dx.toFun I = 0
+    [prop] Dx.toFun hi = 0
+    [prop] u = 1 + c * x * t * t
+    [prop] u * ui = 1
+    [prop] ui * S = h * h * mi * ui * (2 * c * c * t * t * t * t * ui * ui * ui) * E
+    [prop] S = u * (ui * S)
+    [prop] ¬u * (h * h * mi * ui * (2 * c * c * t * t * t * t * ui * ui * ui) * E) =
+            2 * h * h * mi * c * t * t * t * t * ui * ui * ui * E
+  [eqc] False propositions
+    [prop] u * (h * h * mi * ui * (2 * c * c * t * t * t * t * ui * ui * ui) * E) =
+          2 * h * h * mi * c * t * t * t * t * ui * ui * ui * E
+  [eqc] Equivalence classes
+    [eqc] {u, 1 + c * x * t * t}
+    [eqc] {S, u * (ui * S), u * (h * h * mi * ui * (2 * c * c * t * t * t * t * ui * ui * ui) * E)}
+    [eqc] {-1, I * I}
+    [eqc] {0, Dx.toFun I, Dx.toFun hi}
+    [eqc] {1, h * hi, u * ui}
+    [eqc] {ui * S, h * h * mi * ui * (2 * c * c * t * t * t * t * ui * ui * ui) * E}
+  [ring] Ring `R`
+    [basis] Basis
+      [_] 2 * (c ^ 2 * t ^ 4 * mi * E) + -1 * (hi ^ 2 * u ^ 3 * S) = 0
+      [_] 2 * (h * c * t ^ 2 * u * mi * E) + 2 * (h * c * t ^ 2 * ui * mi * E) + -1 * (hi * x * u ^ 3 * S) +
+                -4 * (h * c * t ^ 2 * mi * E) +
+              hi * x * u ^ 2 * S =
+            0
+      [_] 2 * (h * c * t ^ 2 * ui * mi * E) + -2 * (h * c * t ^ 2 * mi * E) + hi * x * u ^ 2 * S = 0
+      [_] 2 * (c * t ^ 2 * ui ^ 2 * mi * E) + -1 * (hi ^ 2 * x * u ^ 2 * S) + -4 * (c * t ^ 2 * ui * mi * E) +
+                hi ^ 2 * x * u * S +
+              2 * (c * t ^ 2 * mi * E) =
+            0
+      [_] hi ^ 2 * x * u ^ 2 * S + 2 * (c * t ^ 2 * ui * mi * E) + -2 * (c * t ^ 2 * mi * E) = 0
+      [_] 2 * (h ^ 2 * ui ^ 2 * mi * E) + -4 * (h ^ 2 * ui * mi * E) + -1 * (x ^ 2 * u * S) + 2 * (h ^ 2 * mi * E) = 0
+      [_] 2 * (h * ui ^ 3 * mi * E) + -4 * (h * ui ^ 2 * mi * E) + -1 * (hi * x ^ 2 * S) + 2 * (h * ui * mi * E) = 0
+      [_] hi ^ 2 * x ^ 2 * S + -2 * (ui ^ 3 * mi * E) + 4 * (ui ^ 2 * mi * E) + -2 * (ui * mi * E) = 0
+      [_] hi * x ^ 2 * u * S + -2 * (h * ui ^ 2 * mi * E) + 4 * (h * ui * mi * E) + -2 * (h * mi * E) = 0
+      [_] x ^ 2 * u ^ 2 * S + -2 * (h ^ 2 * u * mi * E) + -2 * (h ^ 2 * ui * mi * E) + 4 * (h ^ 2 * mi * E) = 0
+      [_] c * x * t ^ 2 + -1 * u + 1 = 0
+      [_] I ^ 2 + 1 = 0
+      [_] h * hi + -1 = 0
+      [_] u * ui + -1 = 0
+    [diseqs] Disequalities
+      [_] ¬-2 * (h ^ 2 * c * t ^ 4 * mi * E) + x * t ^ 2 * u ^ 2 * S + x * t ^ 2 * u * S + x * t ^ 2 * S + S = 0
+evidence/least_action/classical_action_counterexamples/mutations/m4.lean:264:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 * h * h * mi * c * t * t * t * t * ui * ui * ui * E
+in the target expression
+  c * c * t * t * t * t + c * c * t * t * t * t =
+    hi * hi * m * u * u * u * Ei * (2 * h * h * mi * c * c * t * t * t * t * ui * ui * ui * E)
+
+R : Type
+inst✝ : Lean.Grind.CommRing R
+Dt Dx : Derivation R
+I h hi c lam t x u ui m mi V E Ei : R
+hh : h * hi = 1
+hui : u * ui = 1
+hm : m * mi = 1
+hE1 : E * Ei = 1
+h48 : 48 * c * c ≠ 0
+key : 0 = 2 * h * h * mi * c * t * t * t * t * ui * ui * ui * E
+e :
+  c * c * t * t * t * t + c * c * t * t * t * t =
+    hi * hi * m * u * u * u * Ei * (2 * h * h * mi * c * c * t * t * t * t * ui * ui * ui * E)
+⊢ c * c * t * t * t * t + c * c * t * t * t * t = 0

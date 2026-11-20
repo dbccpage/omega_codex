@@ -1,0 +1,89 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Lean module PregenesisContextFidelity compiles under Lean 4.35.0 with pinned Mathlib v4.35.0, built through lake from the PregenesisContextFidelity library registered in lean4/lakefile.lean. The module imports no Mathlib. Every printed axiom list is a subset of propext, Classical.choice and Quot.sound. There is no sorry, admit, axiom, native_decide, or unsafe. The node stays OPEN.",
+  "proof_boundary": "Narrowed two-value carrier only. Replay is the left fold of supplyDiamond and designateA from false. A one-step trace valid at s' is not valid at s when s differs from s'. A contract preserves trace validity at replay(H) if and only if it accepts a context only when the context equals replay(H). The history supplyDiamond replays to false and answers verified; supplyDiamond then designateA replays to true and answers retracted. There are 2 unequal state pairs and 7 histories of length at most 2. Trial 2, Result 15, Prompt 12, the Prompt 17 window, and the Rust certifies predicate are not this carrier.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "de81a1362d4bfe7ba124046cd5d5e2f2310fec06f65c507c7a4b7ae32354d737",
+    "library": "PregenesisContextFidelity (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to C:\\lq\\l4\\.lake\\packages, itself a junction to the existing Mathlib v4.35.0 checkout (removed after the run). Nothing was copied into C:\\lq\\l4.",
+    "command": "cd lean4 && lake build PregenesisContextFidelity",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "PregenesisContextFidelity",
+        "dag_node": "PGW-CONTEXT-FIDELITY",
+        "source": "lean4/PregenesisContextFidelity.lean",
+        "sha256": "1014a0c4622f95bfac19d876c5f31a22e13f26868d3763867d8a429a29d6afac",
+        "sha256_after_build": "1014a0c4622f95bfac19d876c5f31a22e13f26868d3763867d8a429a29d6afac",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "PregenesisContextFidelity.stale_not_transferred",
+          "PregenesisContextFidelity.sound_iff_only_replay",
+          "PregenesisContextFidelity.answers_follow_received_history",
+          "PregenesisContextFidelity.acceptEqual_sound",
+          "PregenesisContextFidelity.unequal_pair_count",
+          "PregenesisContextFidelity.history_count"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "PregenesisContextFidelity.separatingStep_valid": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.separatingStep_invalid": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.stale_not_transferred": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.acceptEqual_sound": [],
+          "PregenesisContextFidelity.sound_implies_equal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "PregenesisContextFidelity.equal_implies_sound": [],
+          "PregenesisContextFidelity.sound_iff_only_replay": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "PregenesisContextFidelity.replay_supply": [],
+          "PregenesisContextFidelity.replay_full": [],
+          "PregenesisContextFidelity.truncated_verified": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.full_retracted": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.answers_follow_received_history": [
+            "propext"
+          ],
+          "PregenesisContextFidelity.unequal_pair_count": [],
+          "PregenesisContextFidelity.history_count": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

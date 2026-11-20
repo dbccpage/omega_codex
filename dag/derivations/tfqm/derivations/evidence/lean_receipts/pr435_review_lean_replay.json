@@ -1,0 +1,121 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "AuthorityEffect": "None",
+  "checked_at": "2026-10-26T18:41:33.553720+00:00",
+  "source_base": "867c667201efccec701ce3d4e6a418aece5dde96",
+  "scope": "For residue pairs modulo 7, the norm-one solutions are exactly the eight distinct listed iterates of (2,2), whose next product is (1,0) with no earlier positive return. Their cardinality is 8 = 7 + 1 and differs from 4.",
+  "boundary": "Only the explicit modulo-7 carrier and its stated operations are covered. The Nat subtraction encoding agrees with integer subtraction only on the bounded residue domain. Selection of C or U(1), general prime or ring classification, cyclotomic fields, completion and continuity remain open; the older Gaussian-rational torsion result is retained separately.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "results": [
+      {
+        "module": "L1U1SelectorOtherSegment",
+        "dag_node": "L1-U1-SELECTOR-OTHER-SEGMENT",
+        "source": "lean4/L1U1SelectorOtherSegment.lean",
+        "sha256": "e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "L1U1SelectorOtherSegment.mul",
+          "L1U1SelectorOtherSegment.g",
+          "L1U1SelectorOtherSegment.step1",
+          "L1U1SelectorOtherSegment.step2",
+          "L1U1SelectorOtherSegment.step3",
+          "L1U1SelectorOtherSegment.step4",
+          "L1U1SelectorOtherSegment.step5",
+          "L1U1SelectorOtherSegment.step6",
+          "L1U1SelectorOtherSegment.step7",
+          "L1U1SelectorOtherSegment.step8",
+          "L1U1SelectorOtherSegment.norms",
+          "L1U1SelectorOtherSegment.isPower",
+          "L1U1SelectorOtherSegment.solutions_iff",
+          "L1U1SelectorOtherSegment.allDistinct",
+          "L1U1SelectorOtherSegment.eight_distinct",
+          "L1U1SelectorOtherSegment.eight",
+          "L1U1SelectorOtherSegment.earlier_ne_one",
+          "L1U1SelectorOtherSegment.not_axis"
+        ],
+        "axioms": {
+          "L1U1SelectorOtherSegment.mul": [],
+          "L1U1SelectorOtherSegment.g": [],
+          "L1U1SelectorOtherSegment.step1": [],
+          "L1U1SelectorOtherSegment.step2": [],
+          "L1U1SelectorOtherSegment.step3": [],
+          "L1U1SelectorOtherSegment.step4": [],
+          "L1U1SelectorOtherSegment.step5": [],
+          "L1U1SelectorOtherSegment.step6": [],
+          "L1U1SelectorOtherSegment.step7": [],
+          "L1U1SelectorOtherSegment.step8": [],
+          "L1U1SelectorOtherSegment.norms": [],
+          "L1U1SelectorOtherSegment.isPower": [],
+          "L1U1SelectorOtherSegment.solutions_iff": [],
+          "L1U1SelectorOtherSegment.allDistinct": [],
+          "L1U1SelectorOtherSegment.eight_distinct": [],
+          "L1U1SelectorOtherSegment.eight": [],
+          "L1U1SelectorOtherSegment.earlier_ne_one": [],
+          "L1U1SelectorOtherSegment.not_axis": []
+        },
+        "output": "'L1U1SelectorOtherSegment.mul' does not depend on any axioms\n'L1U1SelectorOtherSegment.g' does not depend on any axioms\n'L1U1SelectorOtherSegment.step1' does not depend on any axioms\n'L1U1SelectorOtherSegment.step2' does not depend on any axioms\n'L1U1SelectorOtherSegment.step3' does not depend on any axioms\n'L1U1SelectorOtherSegment.step4' does not depend on any axioms\n'L1U1SelectorOtherSegment.step5' does not depend on any axioms\n'L1U1SelectorOtherSegment.step6' does not depend on any axioms\n'L1U1SelectorOtherSegment.step7' does not depend on any axioms\n'L1U1SelectorOtherSegment.step8' does not depend on any axioms\n'L1U1SelectorOtherSegment.norms' does not depend on any axioms\n'L1U1SelectorOtherSegment.isPower' does not depend on any axioms\n'L1U1SelectorOtherSegment.solutions_iff' does not depend on any axioms\n'L1U1SelectorOtherSegment.allDistinct' does not depend on any axioms\n'L1U1SelectorOtherSegment.eight_distinct' does not depend on any axioms\n'L1U1SelectorOtherSegment.eight' does not depend on any axioms\n'L1U1SelectorOtherSegment.earlier_ne_one' does not depend on any axioms\n'L1U1SelectorOtherSegment.not_axis' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "L1U1SelectorOtherSegment"
+    ],
+    "exit_code": 0,
+    "seconds": 0.647,
+    "output": "ℹ [2/3] Built L1U1SelectorOtherSegment (567ms)\ninfo: L1U1SelectorOtherSegment.lean:69:0: 'L1U1SelectorOtherSegment.step1' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:70:0: 'L1U1SelectorOtherSegment.step2' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:71:0: 'L1U1SelectorOtherSegment.step3' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:72:0: 'L1U1SelectorOtherSegment.step4' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:73:0: 'L1U1SelectorOtherSegment.step5' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:74:0: 'L1U1SelectorOtherSegment.step6' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:75:0: 'L1U1SelectorOtherSegment.step7' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:76:0: 'L1U1SelectorOtherSegment.step8' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:77:0: 'L1U1SelectorOtherSegment.norms' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:78:0: 'L1U1SelectorOtherSegment.solutions_iff' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:79:0: 'L1U1SelectorOtherSegment.eight_distinct' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:80:0: 'L1U1SelectorOtherSegment.eight' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:81:0: 'L1U1SelectorOtherSegment.earlier_ne_one' does not depend on any axioms\ninfo: L1U1SelectorOtherSegment.lean:82:0: 'L1U1SelectorOtherSegment.not_axis' does not depend on any axioms\nBuild completed successfully (3 jobs).\ninfo: finite_review: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "exit_code": 0,
+    "seconds": 0.282,
+    "output": "'L1U1SelectorOtherSegment.mul' does not depend on any axioms\n'L1U1SelectorOtherSegment.g' does not depend on any axioms\n'L1U1SelectorOtherSegment.step1' does not depend on any axioms\n'L1U1SelectorOtherSegment.step2' does not depend on any axioms\n'L1U1SelectorOtherSegment.step3' does not depend on any axioms\n'L1U1SelectorOtherSegment.step4' does not depend on any axioms\n'L1U1SelectorOtherSegment.step5' does not depend on any axioms\n'L1U1SelectorOtherSegment.step6' does not depend on any axioms\n'L1U1SelectorOtherSegment.step7' does not depend on any axioms\n'L1U1SelectorOtherSegment.step8' does not depend on any axioms\n'L1U1SelectorOtherSegment.norms' does not depend on any axioms\n'L1U1SelectorOtherSegment.isPower' does not depend on any axioms\n'L1U1SelectorOtherSegment.solutions_iff' does not depend on any axioms\n'L1U1SelectorOtherSegment.allDistinct' does not depend on any axioms\n'L1U1SelectorOtherSegment.eight_distinct' does not depend on any axioms\n'L1U1SelectorOtherSegment.eight' does not depend on any axioms\n'L1U1SelectorOtherSegment.earlier_ne_one' does not depend on any axioms\n'L1U1SelectorOtherSegment.not_axis' does not depend on any axioms\n"
+  },
+  "independent_source_sha256": "c7f59f135fe8d796c916b685b02e5a68f2afac7a23f72a93d093e0b89ad1be56",
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/l1-u1-selector-other-segment.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.02,
+    "output": "{\n  \"status\": \"passed\",\n  \"checks\": 3005,\n  \"candidate_pairs\": 49,\n  \"solutions\": [\n    [\n      0,\n      1\n    ],\n    [\n      0,\n      6\n    ],\n    [\n      1,\n      0\n    ],\n    [\n      2,\n      2\n    ],\n    [\n      2,\n      5\n    ],\n    [\n      5,\n      2\n    ],\n    [\n      5,\n      5\n    ],\n    [\n      6,\n      0\n    ]\n  ],\n  \"powers\": [\n    [\n      1,\n      0\n    ],\n    [\n      2,\n      2\n    ],\n    [\n      0,\n      1\n    ],\n    [\n      5,\n      2\n    ],\n    [\n      6,\n      0\n    ],\n    [\n      5,\n      5\n    ],\n    [\n      0,\n      6\n    ],\n    [\n      2,\n      5\n    ]\n  ],\n  \"first_positive_return\": 8,\n  \"return_value\": [\n    1,\n    0\n  ],\n  \"cardinality\": 8,\n  \"negative_controls\": 4,\n  \"scope\": \"Modulo 7 only; no scalar-field or U(1) selection.\"\n}\n"
+  },
+  "independent_optimized_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-O",
+      "-X",
+      "utf8",
+      "checks/independent/l1-u1-selector-other-segment.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.063,
+    "output": "{\n  \"status\": \"passed\",\n  \"checks\": 3005,\n  \"candidate_pairs\": 49,\n  \"solutions\": [\n    [\n      0,\n      1\n    ],\n    [\n      0,\n      6\n    ],\n    [\n      1,\n      0\n    ],\n    [\n      2,\n      2\n    ],\n    [\n      2,\n      5\n    ],\n    [\n      5,\n      2\n    ],\n    [\n      5,\n      5\n    ],\n    [\n      6,\n      0\n    ]\n  ],\n  \"powers\": [\n    [\n      1,\n      0\n    ],\n    [\n      2,\n      2\n    ],\n    [\n      0,\n      1\n    ],\n    [\n      5,\n      2\n    ],\n    [\n      6,\n      0\n    ],\n    [\n      5,\n      5\n    ],\n    [\n      0,\n      6\n    ],\n    [\n      2,\n      5\n    ]\n  ],\n  \"first_positive_return\": 8,\n  \"return_value\": [\n    1,\n    0\n  ],\n  \"cardinality\": 8,\n  \"negative_controls\": 4,\n  \"scope\": \"Modulo 7 only; no scalar-field or U(1) selection.\"\n}\n"
+  },
+  "build_scope": "Fresh Lean 4.35 minimal package using only core imports, no Mathlib or full repository workspace build.",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "dag/test_pregenesis_to_wdp.py",
+  "contract": {
+    "schema_id": "finite-qm.code-companion.v1",
+    "subject": "dag/test_pregenesis_to_wdp.py",
+    "source_sha256": "3d679b5618faf61fbd4d9a6e6b3837c401ba0a387810afe77da1eb5b719b21ab",
+    "authority_effect": "None",
+    "contract_urn": "urn:finite-qm:pfp:pregenesis-to-wdp:3d679b5618faf61fbd4d",
+    "symbols": [
+      "manifest",
+      "records",
+      "test_generated_files_match_disk_for_both_generators",
+      "test_manifest_schema_and_uuid_namespace",
+      "test_jsonl_layout_keeps_upstream_lines_and_orders_blocks",
+      "test_new_papers_have_five_sections_and_no_pfp_receipt",
+      "_links",
+      "test_links_resolve_in_new_papers_owned_indices_and_patched_parents",
+      "test_section4_lists_children_of_new_and_unpinned_parents",
+      "test_pinned_papers_unchanged",
+      "test_chain_reaches_root_and_dag_stays_valid",
+      "test_citations_resolve_offline"
+    ],
+    "owned_invariants": [
+      "Only the literal definitions and the declared synchronization or check contract of this source are claimed.",
+      "Source bytes are retained; labels and statuses do not admit a mathematical or physical target."
+    ],
+    "boundaries": [
+      "Structural checks only; no derivation statement is tested for truth."
+    ],
+    "evidence": [
+      "dag/derivations/PREGENESIS_TO_WDP_ROUTE.md",
+      "dag/fragments/pregenesis_to_wdp.json"
+    ]
+  },
+  "current_contract": "4ebbf9b864e80d001da5c3274f54f798de688be82dc52860a12b9c42930bb495",
+  "current_scoring": "8601dd39952320acc52086846c75b3c3bb3de1685b1651e164a667fe0bcf0a8e",
+  "contract_history": [
+    {
+      "sha256": "9a819045c34083b394a2e47911c368b72c6dfa74b3c8cae63fa3ff8c3dd1a4dd",
+      "bytes": 1142,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "dag/test_pregenesis_to_wdp.py",
+        "source_sha256": "5963442c47d7ff0155083db4a6f93b10f7f08fda7bb57120a69ce116e3cd9ae9",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:pregenesis-to-wdp:5963442c47d7ff015508",
+        "symbols": [
+          "_links",
+          "manifest",
+          "records",
+          "test_chain_reaches_root_and_dag_stays_valid",
+          "test_citations_resolve_offline",
+          "test_generated_files_match_disk_for_both_generators",
+          "test_jsonl_layout_keeps_upstream_lines_and_orders_blocks",
+          "test_links_resolve_in_new_papers_owned_indices_and_patched_parents",
+          "test_manifest_schema_and_uuid_namespace",
+          "test_new_papers_have_five_sections_and_no_pfp_receipt",
+          "test_pinned_papers_unchanged",
+          "test_section4_lists_children_of_new_and_unpinned_parents"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared synchronization or check contract of this source are claimed.",
+          "Source bytes are retained; labels and statuses do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Structural checks only; no derivation statement is tested for truth."
+        ],
+        "evidence": [
+          "dag/derivations/PREGENESIS_TO_WDP_ROUTE.md",
+          "dag/fragments/pregenesis_to_wdp.json"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: dag/test_pregenesis_to_wdp.py\nsource_sha256: 5963442c47d7ff0155083db4a6f93b10f7f08fda7bb57120a69ce116e3cd9ae9\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:pregenesis-to-wdp:5963442c47d7ff015508\nsymbols:\n- _links\n- manifest\n- records\n- test_chain_reaches_root_and_dag_stays_valid\n- test_citations_resolve_offline\n- test_generated_files_match_disk_for_both_generators\n- test_jsonl_layout_keeps_upstream_lines_and_orders_blocks\n- test_links_resolve_in_new_papers_owned_indices_and_patched_parents\n- test_manifest_schema_and_uuid_namespace\n- test_new_papers_have_five_sections_and_no_pfp_receipt\n- test_pinned_papers_unchanged\n- test_section4_lists_children_of_new_and_unpinned_parents\nowned_invariants:\n- Only the literal definitions and the declared synchronization or check contract of this source are claimed.\n- Source bytes are retained; labels and statuses do not admit a mathematical or physical target.\nboundaries:\n- Structural checks only; no derivation statement is tested for truth.\nevidence:\n- dag/derivations/PREGENESIS_TO_WDP_ROUTE.md\n- dag/fragments/pregenesis_to_wdp.json\n",
+      "original_paths": [
+        "dag/test_pregenesis_to_wdp.py.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "4ebbf9b864e80d001da5c3274f54f798de688be82dc52860a12b9c42930bb495",
+      "bytes": 1142,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "dag/test_pregenesis_to_wdp.py",
+        "source_sha256": "3d679b5618faf61fbd4d9a6e6b3837c401ba0a387810afe77da1eb5b719b21ab",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:pregenesis-to-wdp:3d679b5618faf61fbd4d",
+        "symbols": [
+          "manifest",
+          "records",
+          "test_generated_files_match_disk_for_both_generators",
+          "test_manifest_schema_and_uuid_namespace",
+          "test_jsonl_layout_keeps_upstream_lines_and_orders_blocks",
+          "test_new_papers_have_five_sections_and_no_pfp_receipt",
+          "_links",
+          "test_links_resolve_in_new_papers_owned_indices_and_patched_parents",
+          "test_section4_lists_children_of_new_and_unpinned_parents",
+          "test_pinned_papers_unchanged",
+          "test_chain_reaches_root_and_dag_stays_valid",
+          "test_citations_resolve_offline"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared synchronization or check contract of this source are claimed.",
+          "Source bytes are retained; labels and statuses do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Structural checks only; no derivation statement is tested for truth."
+        ],
+        "evidence": [
+          "dag/derivations/PREGENESIS_TO_WDP_ROUTE.md",
+          "dag/fragments/pregenesis_to_wdp.json"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: dag/test_pregenesis_to_wdp.py\nsource_sha256: 3d679b5618faf61fbd4d9a6e6b3837c401ba0a387810afe77da1eb5b719b21ab\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:pregenesis-to-wdp:3d679b5618faf61fbd4d\nsymbols:\n- manifest\n- records\n- test_generated_files_match_disk_for_both_generators\n- test_manifest_schema_and_uuid_namespace\n- test_jsonl_layout_keeps_upstream_lines_and_orders_blocks\n- test_new_papers_have_five_sections_and_no_pfp_receipt\n- _links\n- test_links_resolve_in_new_papers_owned_indices_and_patched_parents\n- test_section4_lists_children_of_new_and_unpinned_parents\n- test_pinned_papers_unchanged\n- test_chain_reaches_root_and_dag_stays_valid\n- test_citations_resolve_offline\nowned_invariants:\n- Only the literal definitions and the declared synchronization or check contract of this source are claimed.\n- Source bytes are retained; labels and statuses do not admit a mathematical or physical target.\nboundaries:\n- Structural checks only; no derivation statement is tested for truth.\nevidence:\n- dag/derivations/PREGENESIS_TO_WDP_ROUTE.md\n- dag/fragments/pregenesis_to_wdp.json\n",
+      "original_paths": [
+        "dag/test_pregenesis_to_wdp.py.contract.yaml"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "bedbab277038b5ca9ceef60c3cf4a7f1646424761844b1d64606f1dbb9e5eee9",
+      "bytes": 883,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "dag/test_pregenesis_to_wdp.py",
+        "source_sha256": "5963442c47d7ff0155083db4a6f93b10f7f08fda7bb57120a69ce116e3cd9ae9",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; the tests support only their stated structural scope.",
+        "evidence": [
+          "dag/derivations/PREGENESIS_TO_WDP_ROUTE.md",
+          "dag/fragments/pregenesis_to_wdp.json"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: dag/test_pregenesis_to_wdp.py\nsource_sha256: 5963442c47d7ff0155083db4a6f93b10f7f08fda7bb57120a69ce116e3cd9ae9\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; the tests support only their\n  stated structural scope.\nevidence:\n- dag/derivations/PREGENESIS_TO_WDP_ROUTE.md\n- dag/fragments/pregenesis_to_wdp.json\n",
+      "original_paths": [
+        "dag/test_pregenesis_to_wdp.py.score.yaml"
+      ]
+    },
+    {
+      "sha256": "8601dd39952320acc52086846c75b3c3bb3de1685b1651e164a667fe0bcf0a8e",
+      "bytes": 883,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "dag/test_pregenesis_to_wdp.py",
+        "source_sha256": "3d679b5618faf61fbd4d9a6e6b3837c401ba0a387810afe77da1eb5b719b21ab",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; the tests support only their stated structural scope.",
+        "evidence": [
+          "dag/derivations/PREGENESIS_TO_WDP_ROUTE.md",
+          "dag/fragments/pregenesis_to_wdp.json"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: dag/test_pregenesis_to_wdp.py\nsource_sha256: 3d679b5618faf61fbd4d9a6e6b3837c401ba0a387810afe77da1eb5b719b21ab\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; the tests support only their\n  stated structural scope.\nevidence:\n- dag/derivations/PREGENESIS_TO_WDP_ROUTE.md\n- dag/fragments/pregenesis_to_wdp.json\n",
+      "original_paths": [
+        "dag/test_pregenesis_to_wdp.py.score.yaml"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "dag/test_pregenesis_to_wdp.py.contract.yaml": "4ebbf9b864e80d001da5c3274f54f798de688be82dc52860a12b9c42930bb495",
+    "dag/test_pregenesis_to_wdp.py.score.yaml": "8601dd39952320acc52086846c75b3c3bb3de1685b1651e164a667fe0bcf0a8e"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

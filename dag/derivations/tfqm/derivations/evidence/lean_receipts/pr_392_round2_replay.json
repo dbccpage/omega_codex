@@ -1,0 +1,114 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T00:00:01.987873+00:00",
+  "reviewed_pr": 392,
+  "reviewed_head": "bab26c55b5eba55bc10f890e412ac42ac092342b",
+  "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+  "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit392.lean"
+    ],
+    "cwd": "/workspace/review-pr392/core-replay",
+    "results": [
+      {
+        "module": "ObserverPresheafReceiptLimits",
+        "dag_node": "OPS-RUST-RECEIPTS-AND-LIMITS",
+        "source": "lean4/ObserverPresheafReceiptLimits.lean",
+        "sha256": "e7f9d80c2edcf7fa3b94ae44f0a345c42ad37a37d91ad0c09c2b34a0c4b96514",
+        "sha256_after_build": "e7f9d80c2edcf7fa3b94ae44f0a345c42ad37a37d91ad0c09c2b34a0c4b96514",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ObserverPresheafReceiptLimits.maxGlobal_eq_pow",
+          "ObserverPresheafReceiptLimits.maxGlobal_eq_decimal",
+          "ObserverPresheafReceiptLimits.maxLp_eq_pow",
+          "ObserverPresheafReceiptLimits.maxLp_eq_decimal",
+          "ObserverPresheafReceiptLimits.sixty_four_assignments_above",
+          "ObserverPresheafReceiptLimits.twenty_one_sections_eq",
+          "ObserverPresheafReceiptLimits.twenty_one_sections_above",
+          "ObserverPresheafReceiptLimits.ten_rows",
+          "ObserverPresheafReceiptLimits.ten_assignments",
+          "ObserverPresheafReceiptLimits.ten_entries",
+          "ObserverPresheafReceiptLimits.ten_assignments_inside",
+          "ObserverPresheafReceiptLimits.ten_entries_inside"
+        ],
+        "axioms": {
+          "ObserverPresheafReceiptLimits.maxGlobal": [],
+          "ObserverPresheafReceiptLimits.maxLp": [],
+          "ObserverPresheafReceiptLimits.maxGlobal_eq_pow": [],
+          "ObserverPresheafReceiptLimits.maxGlobal_eq_decimal": [],
+          "ObserverPresheafReceiptLimits.maxLp_eq_pow": [],
+          "ObserverPresheafReceiptLimits.maxLp_eq_decimal": [],
+          "ObserverPresheafReceiptLimits.sixty_four_assignments_above": [],
+          "ObserverPresheafReceiptLimits.twenty_one_sections_eq": [],
+          "ObserverPresheafReceiptLimits.twenty_one_sections_above": [],
+          "ObserverPresheafReceiptLimits.ten_rows": [],
+          "ObserverPresheafReceiptLimits.ten_assignments": [],
+          "ObserverPresheafReceiptLimits.ten_entries": [],
+          "ObserverPresheafReceiptLimits.ten_assignments_inside": [],
+          "ObserverPresheafReceiptLimits.ten_entries_inside": []
+        },
+        "output": "'ObserverPresheafReceiptLimits.maxGlobal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxGlobal_eq_pow' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxGlobal_eq_decimal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp_eq_pow' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp_eq_decimal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.sixty_four_assignments_above' does not depend on any axioms\n'ObserverPresheafReceiptLimits.twenty_one_sections_eq' does not depend on any axioms\n'ObserverPresheafReceiptLimits.twenty_one_sections_above' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_rows' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_assignments' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_entries' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_assignments_inside' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_entries_inside' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "ObserverPresheafReceiptLimits"
+    ],
+    "exit_code": 0,
+    "seconds": 0.339,
+    "output": "ℹ [2/3] Built ObserverPresheafReceiptLimits (240ms)\ninfo: ObserverPresheafReceiptLimits.lean:33:0: 'ObserverPresheafReceiptLimits.maxGlobal_eq_pow' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:34:0: 'ObserverPresheafReceiptLimits.maxGlobal_eq_decimal' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:35:0: 'ObserverPresheafReceiptLimits.maxLp_eq_pow' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:36:0: 'ObserverPresheafReceiptLimits.maxLp_eq_decimal' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:37:0: 'ObserverPresheafReceiptLimits.sixty_four_assignments_above' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:38:0: 'ObserverPresheafReceiptLimits.twenty_one_sections_eq' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:39:0: 'ObserverPresheafReceiptLimits.twenty_one_sections_above' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:40:0: 'ObserverPresheafReceiptLimits.ten_rows' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:41:0: 'ObserverPresheafReceiptLimits.ten_assignments' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:42:0: 'ObserverPresheafReceiptLimits.ten_entries' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:43:0: 'ObserverPresheafReceiptLimits.ten_assignments_inside' does not depend on any axioms\ninfo: ObserverPresheafReceiptLimits.lean:44:0: 'ObserverPresheafReceiptLimits.ten_entries_inside' does not depend on any axioms\nBuild completed successfully (3 jobs).\ninfo: review_pr392: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/review-round2/independent-venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/ops-rust-receipts-and-limits.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.019,
+    "output": "checks=12 failures=0 G=1048576 L=4194304 sections21=2097152 rows=20 cols=1024 entries=20480\n"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit392.lean"
+    ],
+    "cwd": "/workspace/review-pr392/core-replay",
+    "input_path": "Audit392.lean",
+    "input_contents": "import ObserverPresheafReceiptLimits\n#print axioms ObserverPresheafReceiptLimits.maxGlobal\n#print axioms ObserverPresheafReceiptLimits.maxLp\n#print axioms ObserverPresheafReceiptLimits.maxGlobal_eq_pow\n#print axioms ObserverPresheafReceiptLimits.maxGlobal_eq_decimal\n#print axioms ObserverPresheafReceiptLimits.maxLp_eq_pow\n#print axioms ObserverPresheafReceiptLimits.maxLp_eq_decimal\n#print axioms ObserverPresheafReceiptLimits.sixty_four_assignments_above\n#print axioms ObserverPresheafReceiptLimits.twenty_one_sections_eq\n#print axioms ObserverPresheafReceiptLimits.twenty_one_sections_above\n#print axioms ObserverPresheafReceiptLimits.ten_rows\n#print axioms ObserverPresheafReceiptLimits.ten_assignments\n#print axioms ObserverPresheafReceiptLimits.ten_entries\n#print axioms ObserverPresheafReceiptLimits.ten_assignments_inside\n#print axioms ObserverPresheafReceiptLimits.ten_entries_inside\n",
+    "input_sha256": "0b4d21c217171406a9d08e536c05f7216d783dc94c722d5db405ecb4d1e56a6f",
+    "exit_code": 0,
+    "output": "'ObserverPresheafReceiptLimits.maxGlobal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxGlobal_eq_pow' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxGlobal_eq_decimal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp_eq_pow' does not depend on any axioms\n'ObserverPresheafReceiptLimits.maxLp_eq_decimal' does not depend on any axioms\n'ObserverPresheafReceiptLimits.sixty_four_assignments_above' does not depend on any axioms\n'ObserverPresheafReceiptLimits.twenty_one_sections_eq' does not depend on any axioms\n'ObserverPresheafReceiptLimits.twenty_one_sections_above' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_rows' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_assignments' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_entries' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_assignments_inside' does not depend on any axioms\n'ObserverPresheafReceiptLimits.ten_entries_inside' does not depend on any axioms\n"
+  },
+  "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+  "scratch_package": {
+    "lakefile": "name = \"review_pr392\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"ObserverPresheafReceiptLimits\"\n",
+    "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

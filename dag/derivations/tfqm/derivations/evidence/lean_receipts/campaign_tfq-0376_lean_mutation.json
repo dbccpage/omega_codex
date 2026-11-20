@@ -1,0 +1,50 @@
+{
+  "schema_version": "campaign_lean_mutation.v1",
+  "node_id": "TFQ-0376",
+  "lean_file": "lean4/PregenesisLiftChecklist.lean",
+  "sha256": "7397817958d32ba30778a03315745130474e19cae4228c2abc286e0abcdd47d3",
+  "lean_mutation": {
+    "total": 6,
+    "killed": 6,
+    "survived": 0,
+    "all_killed": true,
+    "mutants": [
+      {
+        "id": "M1_conflate_successor_and_licensed_transition",
+        "target_theorem": "PregenesisLiftChecklist.section15_six_check_slots_and_stages_distinct",
+        "killed": true,
+        "exit_code": 1
+      },
+      {
+        "id": "M2_allow_budget_stop_to_close_six_checks",
+        "target_theorem": "PregenesisLiftChecklist.budget_stop_never_licenses_obstruction_or_minimal_lift",
+        "killed": true,
+        "exit_code": 1
+      },
+      {
+        "id": "M3_claim_uninspected_tail_cannot_beat_prefix_min",
+        "target_theorem": "PregenesisLiftChecklist.uninspected_tail_witness_refutes_budget_stop_claims",
+        "killed": true,
+        "exit_code": 1
+      },
+      {
+        "id": "M4_license_unique_minimal_extension_under_four_tied_minima",
+        "target_theorem": "PregenesisLiftChecklist.tied_minima_plurality_blocks_unique_minimal_extension",
+        "killed": true,
+        "exit_code": 1
+      },
+      {
+        "id": "M5_promote_proposed_lift_without_cost_or_exhaustive_census",
+        "target_theorem": "PregenesisLiftChecklist.stage_progression_fence_successor_proposed_licensed",
+        "killed": true,
+        "exit_code": 1
+      },
+      {
+        "id": "M6_certify_obstruction_on_budget_stopped_census",
+        "target_theorem": "PregenesisLiftChecklist.exhaustive_vs_budget_stopped_triangle_obstruction",
+        "killed": true,
+        "exit_code": 1
+      }
+    ]
+  }
+}

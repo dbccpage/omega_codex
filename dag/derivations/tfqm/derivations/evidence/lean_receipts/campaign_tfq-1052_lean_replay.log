@@ -1,0 +1,67 @@
+'FQCD.abelian_strong_coupling_area_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.finite_group_2d_character_decimation_area_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.center_protected_3d_strong_coupling_area_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.cubic_invariant_screening_perimeter_receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.s4_cubic_invariants_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.a5_cubic_invariants_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.d4_multi_plaquette_collar_contraction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.binary_icosahedral_2i_invariants_and_protection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.valentiner_sigma1080_invariants_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.petcher_weingarten_bhanot_rebbi_freezing_defect_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.su2_binary_polyhedral_ade_tower_defects_and_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.su3_subgroup_tower_defects_and_freezing_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.strong_coupling_to_freezing_regime_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.klein_sigma168_invariants_and_complete_su3_defect_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.quartic_character_invariants_and_su3_continuum_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.hessian_subgroups_and_quartic_adjoint_casimir_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.su2_higher_spin_casimir_obstruction_and_hessian_defect_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.complete_blichfeldt_ffk_su3_crystal_hierarchy_and_halving_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.baryon_vs_gluon_screening_casimir_ratios_and_mednykh_2d_towers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.higher_genus_mednykh_abelianization_asymptotics_and_genus3_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.finite_coupling_galois_conjugate_suppression_and_heat_kernel_damping' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.temporal_gauge_perron_frobenius_gap_and_2d_pachner_mednykh_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.wilson_dirac_gamma5_hermiticity_and_two_flavor_det_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.wilson_dirac_chemical_potential_asymmetry_and_nielsen_ninomiya_doublers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.ginsparg_wilson_overlap_relation_and_luscher_index_across_doubler_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.theta_vacuum_cp_symmetry_and_luscher_sector_partition_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.finite_lattice_wilson_dirac_operator_gamma5_hermiticity_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.finite_lattice_assembled_wilson_dirac_gamma5_hermiticity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.wilsonDirac2x2Det_unit_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.overlap_modified_chirality_matrix_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.overlap_modified_chirality_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FQCD.assembledWilsonDirac_composes_fermionSignWilsonDiracGamma5_det_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

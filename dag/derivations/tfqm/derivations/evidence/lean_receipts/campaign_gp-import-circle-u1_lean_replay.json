@@ -1,0 +1,182 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T23:35:18.882362+00:00",
+  "reviewed_pr": 391,
+  "reviewed_head": "9fd3656a5fde7d8664799f4eea46b29f4fc26296",
+  "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+  "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit391.lean"
+    ],
+    "cwd": "/workspace/review-pr391/core-replay",
+    "results": [
+      {
+        "module": "CircleU1Import",
+        "dag_node": "GP-IMPORT-CIRCLE-U1",
+        "source": "lean4/CircleU1Import.lean",
+        "sha256": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
+        "sha256_after_build": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "CircleU1Import.isSign",
+          "CircleU1Import.signSquare",
+          "CircleU1Import.pairsDiffer",
+          "CircleU1Import.pairCoordsAreSigns",
+          "CircleU1Import.gMul",
+          "CircleU1Import.gNorm",
+          "CircleU1Import.iNorm",
+          "CircleU1Import.iSquare",
+          "CircleU1Import.iSquareNeOne",
+          "CircleU1Import.cyc",
+          "CircleU1Import.cycTwice",
+          "CircleU1Import.cycThrice"
+        ],
+        "axioms": {
+          "CircleU1Import.isSign": [],
+          "CircleU1Import.signSquare": [],
+          "CircleU1Import.pairsDiffer": [],
+          "CircleU1Import.pairCoordsAreSigns": [],
+          "CircleU1Import.gMul": [],
+          "CircleU1Import.gNorm": [],
+          "CircleU1Import.iNorm": [],
+          "CircleU1Import.iSquare": [],
+          "CircleU1Import.iSquareNeOne": [],
+          "CircleU1Import.cyc": [],
+          "CircleU1Import.cycTwice": [],
+          "CircleU1Import.cycThrice": []
+        },
+        "output": "'CircleU1Import.isSign' does not depend on any axioms\n'CircleU1Import.signSquare' does not depend on any axioms\n'CircleU1Import.pairsDiffer' does not depend on any axioms\n'CircleU1Import.pairCoordsAreSigns' does not depend on any axioms\n'CircleU1Import.gMul' does not depend on any axioms\n'CircleU1Import.gNorm' does not depend on any axioms\n'CircleU1Import.iNorm' does not depend on any axioms\n'CircleU1Import.iSquare' does not depend on any axioms\n'CircleU1Import.iSquareNeOne' does not depend on any axioms\n'CircleU1Import.cyc' does not depend on any axioms\n'CircleU1Import.cycTwice' does not depend on any axioms\n'CircleU1Import.cycThrice' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "CircleU1Import"
+    ],
+    "exit_code": 0,
+    "seconds": 0.34,
+    "output": "ℹ [2/3] Built CircleU1Import (225ms)\ninfo: CircleU1Import.lean:44:0: 'CircleU1Import.signSquare' does not depend on any axioms\ninfo: CircleU1Import.lean:45:0: 'CircleU1Import.pairsDiffer' does not depend on any axioms\ninfo: CircleU1Import.lean:46:0: 'CircleU1Import.pairCoordsAreSigns' does not depend on any axioms\ninfo: CircleU1Import.lean:47:0: 'CircleU1Import.iNorm' does not depend on any axioms\ninfo: CircleU1Import.lean:48:0: 'CircleU1Import.iSquare' does not depend on any axioms\ninfo: CircleU1Import.lean:49:0: 'CircleU1Import.iSquareNeOne' does not depend on any axioms\ninfo: CircleU1Import.lean:50:0: 'CircleU1Import.cycTwice' does not depend on any axioms\ninfo: CircleU1Import.lean:51:0: 'CircleU1Import.cycThrice' does not depend on any axioms\nBuild completed successfully (3 jobs).\ninfo: review_pr391: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/review-round2/independent-venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/gp-import-circle-u1.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.016,
+    "output": "sign_cases=2 pairs=((1, 1), (1, -1)) norm=1 square=(-1, 0)\ncycle_cases=3 orbit_from_zero=(1, 2, 0) failures=0\n"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit391.lean"
+    ],
+    "cwd": "/workspace/review-pr391/core-replay",
+    "input_path": "Audit391.lean",
+    "input_contents": "import CircleU1Import\n#print axioms CircleU1Import.isSign\n#print axioms CircleU1Import.signSquare\n#print axioms CircleU1Import.pairsDiffer\n#print axioms CircleU1Import.pairCoordsAreSigns\n#print axioms CircleU1Import.gMul\n#print axioms CircleU1Import.gNorm\n#print axioms CircleU1Import.iNorm\n#print axioms CircleU1Import.iSquare\n#print axioms CircleU1Import.iSquareNeOne\n#print axioms CircleU1Import.cyc\n#print axioms CircleU1Import.cycTwice\n#print axioms CircleU1Import.cycThrice\n",
+    "input_sha256": "9fbd914c7224552c878f0a7ec47f39ebafd01b75e4a70d2e2fcea34d19d3f553",
+    "exit_code": 0,
+    "output": "'CircleU1Import.isSign' does not depend on any axioms\n'CircleU1Import.signSquare' does not depend on any axioms\n'CircleU1Import.pairsDiffer' does not depend on any axioms\n'CircleU1Import.pairCoordsAreSigns' does not depend on any axioms\n'CircleU1Import.gMul' does not depend on any axioms\n'CircleU1Import.gNorm' does not depend on any axioms\n'CircleU1Import.iNorm' does not depend on any axioms\n'CircleU1Import.iSquare' does not depend on any axioms\n'CircleU1Import.iSquareNeOne' does not depend on any axioms\n'CircleU1Import.cyc' does not depend on any axioms\n'CircleU1Import.cycTwice' does not depend on any axioms\n'CircleU1Import.cycThrice' does not depend on any axioms\n"
+  },
+  "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+  "scratch_package": {
+    "lakefile": "name = \"review_pr391\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"CircleU1Import\"\n",
+    "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+  },
+  "superseded_receipt": {
+    "schema_version": "campaign_lean_replay.v1",
+    "authority_effect": "None",
+    "checked_at": "2026-10-25",
+    "source_base": "2064d71f81813cb90f819bb123db7152124b0e09",
+    "result": "Narrowed to sign squares, the pairs (1, 1) and (1, -1), the unit-norm product of the pair 0, 1, and one three-step cycle. The 2026-10-25 lake build of CircleU1Import exited 0 in 18675 ms, with the module job at 782 ms. Each printed axiom list is empty. The node stays IMPORTED_ASSUMPTION.",
+    "proof_boundary": "This receipt records that lean4/CircleU1Import.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is sign squares to 1, the pairs (1, 1) and (1, -1), the square norm and product of the pair 0, 1, and the cycle 0 to 1 to 2 to 0. The circle group and continuity of a one-parameter phase group stay outside this module. The node stays IMPORTED_ASSUMPTION.",
+    "lean_replay": {
+      "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+      "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "lakefile_sha256": "1912e5ec3e3e724b58a3d5b9d616feae7ad2f1cd3112d65098f6f2827213ef4d",
+      "library": "CircleU1Import (lean_lib in lean4/lakefile.lean; not a default target)",
+      "build_directory": "lean4/b (lakefile buildDir)",
+      "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+      "command": "cd lean4 && lake build CircleU1Import",
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "results": [
+        {
+          "module": "CircleU1Import",
+          "dag_node": "GP-IMPORT-CIRCLE-U1",
+          "source": "lean4/CircleU1Import.lean",
+          "sha256": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
+          "sha256_after_build": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
+          "source_unchanged_during_build": true,
+          "exit_code": 0,
+          "module_job_ms": 782,
+          "admission_scan_passed": true,
+          "axiom_audit_passed": true,
+          "built_successfully": true,
+          "anchors": [
+            "CircleU1Import.signSquare",
+            "CircleU1Import.pairsDiffer",
+            "CircleU1Import.pairCoordsAreSigns",
+            "CircleU1Import.iNorm",
+            "CircleU1Import.iSquare",
+            "CircleU1Import.iSquareNeOne",
+            "CircleU1Import.cycTwice",
+            "CircleU1Import.cycThrice"
+          ],
+          "axioms": {
+            "CircleU1Import.signSquare": [],
+            "CircleU1Import.pairsDiffer": [],
+            "CircleU1Import.pairCoordsAreSigns": [],
+            "CircleU1Import.iNorm": [],
+            "CircleU1Import.iSquare": [],
+            "CircleU1Import.iSquareNeOne": [],
+            "CircleU1Import.cycTwice": [],
+            "CircleU1Import.cycThrice": []
+          },
+          "output": "'CircleU1Import.signSquare' does not depend on any axioms\n'CircleU1Import.pairsDiffer' does not depend on any axioms\n'CircleU1Import.pairCoordsAreSigns' does not depend on any axioms\n'CircleU1Import.iNorm' does not depend on any axioms\n'CircleU1Import.iSquare' does not depend on any axioms\n'CircleU1Import.iSquareNeOne' does not depend on any axioms\n'CircleU1Import.cycTwice' does not depend on any axioms\n'CircleU1Import.cycThrice' does not depend on any axioms\n"
+        }
+      ]
+    },
+    "independent_check": {
+      "command": [
+        "python",
+        "-I",
+        "-X",
+        "utf8",
+        "checks/independent/gp-import-circle-u1.py"
+      ],
+      "exit_code": 0,
+      "output": "sign_squares: 1 1\npairs: (1, 1) (1, -1)\nnorm: 1\nproduct: (-1, 0)\ncycle: 1 2 0\nfailures=0\n"
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 2,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

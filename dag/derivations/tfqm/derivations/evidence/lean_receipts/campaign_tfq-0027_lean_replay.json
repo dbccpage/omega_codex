@@ -1,0 +1,80 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0027",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "WilsonSpeciesCount",
+        "dag_node": "TFQ-0027",
+        "source": "lean4/WilsonSpeciesCount.lean",
+        "sha256": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa",
+        "sha256_after_build": "0fa88c88638730fee50e67d23d5639da4a3d8e6da00816caebcd60b69f76c3aa",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "WilsonSpeciesCount.wilson_species_count_shell_selection",
+          "WilsonSpeciesCount.wilson_term_vanishes_only_at_origin_corner",
+          "WilsonSpeciesCount.wilson_scalar_term_anticommutes_with_no_gamma_generator",
+          "WilsonSpeciesCount.zero_mode_count_rank_nullity_formula",
+          "WilsonSpeciesCount.antiperiodic_twist_excludes_zero_and_pi_corners",
+          "WilsonSpeciesCount.even_n_periodic_vs_antiperiodic_species_contrast",
+          "WilsonSpeciesCount.c3_to_c6_naive_duplication_vs_block_last_refinement",
+          "WilsonSpeciesCount.c3_c6_charge_refinement_not_lattice_dirac_obstruction_fence",
+          "WilsonSpeciesCount.max_carrier_dimension_128_dense_operator_fence",
+          "WilsonSpeciesCount.tfq0027_scope_and_citation_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "WilsonSpeciesCount.wilson_species_count_shell_selection": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WilsonSpeciesCount.wilson_term_vanishes_only_at_origin_corner": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WilsonSpeciesCount.wilson_scalar_term_anticommutes_with_no_gamma_generator": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WilsonSpeciesCount.zero_mode_count_rank_nullity_formula": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WilsonSpeciesCount.antiperiodic_twist_excludes_zero_and_pi_corners": [
+            "propext",
+            "Quot.sound"
+          ],
+          "WilsonSpeciesCount.even_n_periodic_vs_antiperiodic_species_contrast": [
+            "propext"
+          ],
+          "WilsonSpeciesCount.c3_to_c6_naive_duplication_vs_block_last_refinement": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "WilsonSpeciesCount.c3_c6_charge_refinement_not_lattice_dirac_obstruction_fence": [
+            "propext"
+          ],
+          "WilsonSpeciesCount.max_carrier_dimension_128_dense_operator_fence": [
+            "propext"
+          ],
+          "WilsonSpeciesCount.tfq0027_scope_and_citation_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

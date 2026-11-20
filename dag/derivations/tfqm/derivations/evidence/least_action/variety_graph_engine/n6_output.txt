@@ -1,0 +1,6 @@
+N=2: labelled Leibnizian=0 unlabelled=0 max V'=None
+N=3: labelled Leibnizian=0 unlabelled=0 max V'=None
+N=4: labelled Leibnizian=0 unlabelled=0 max V'=None
+N=5: labelled Leibnizian=0 unlabelled=0 max V'=None
+N=6: labelled Leibnizian=5760 unlabelled=8 max V'=6
+PASS

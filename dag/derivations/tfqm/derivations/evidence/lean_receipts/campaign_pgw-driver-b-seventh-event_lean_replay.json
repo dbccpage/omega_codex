@@ -1,0 +1,68 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to a six-label guard. The 2026-10-25 lake build of PregenesisDriverBSeventhEvent exited 0. Printed axioms are propext and Quot.sound, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/PregenesisDriverBSeventhEvent.lean type-checks with no imports. Supply, AdmitDatum, AdmitForm, AdmitInst, AdmitRuleAll and Impose are indices 0 through 5, and each index returns its label. The guard label < 6 accepts those indices and refuses 6. The guard label < 7 accepts 6. The Alpha harness, a seventh sealed constructor, a seal amendment, and a theorem that every lift factors through the six kinds stay open. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "6de36525db02c1998d3a0d6db8f649d4c9a43b835b3010ef7680828f45db8945",
+    "library": "PregenesisDriverBSeventhEvent (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PregenesisDriverBSeventhEvent",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 1100,
+    "module_job_ms": 1100,
+    "results": [
+      {
+        "module": "PregenesisDriverBSeventhEvent",
+        "dag_node": "PGW-DRIVER-B-SEVENTH-EVENT",
+        "source": "lean4/PregenesisDriverBSeventhEvent.lean",
+        "sha256": "a092f60ccc0db4a1a779de44480c0613c5573c749e3ddd49e393b48d21a5b222",
+        "sha256_after_build": "a092f60ccc0db4a1a779de44480c0613c5573c749e3ddd49e393b48d21a5b222",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "sealedIndex_supply",
+          "sealedIndex_admitDatum",
+          "sealedIndex_admitForm",
+          "sealedIndex_admitInst",
+          "sealedIndex_admitRuleAll",
+          "sealedIndex_impose",
+          "ofIndex_roundtrip",
+          "index_roundtrip",
+          "six_labels_admitted",
+          "seventh_label_refused",
+          "amended_bound_accepts_seventh",
+          "seventh_label_not_a_sealed_index"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "sealedIndex_supply": ["propext"],
+          "sealedIndex_admitDatum": ["propext"],
+          "sealedIndex_admitForm": ["propext"],
+          "sealedIndex_admitInst": ["propext"],
+          "sealedIndex_admitRuleAll": ["propext"],
+          "sealedIndex_impose": ["propext"],
+          "ofIndex_roundtrip": ["propext"],
+          "index_roundtrip": ["propext", "Quot.sound"],
+          "six_labels_admitted": ["propext"],
+          "seventh_label_refused": [],
+          "amended_bound_accepts_seventh": [],
+          "seventh_label_not_a_sealed_index": ["propext"]
+        },
+        "output": "info: PregenesisDriverBSeventhEvent.lean:87:0: 'sealedIndex_supply' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:88:0: 'sealedIndex_admitDatum' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:89:0: 'sealedIndex_admitForm' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:90:0: 'sealedIndex_admitInst' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:91:0: 'sealedIndex_admitRuleAll' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:92:0: 'sealedIndex_impose' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:93:0: 'ofIndex_roundtrip' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:94:0: 'index_roundtrip' depends on axioms: [propext, Quot.sound]\ninfo: PregenesisDriverBSeventhEvent.lean:95:0: 'six_labels_admitted' depends on axioms: [propext]\ninfo: PregenesisDriverBSeventhEvent.lean:96:0: 'seventh_label_refused' does not depend on any axioms\ninfo: PregenesisDriverBSeventhEvent.lean:97:0: 'amended_bound_accepts_seventh' does not depend on any axioms\ninfo: PregenesisDriverBSeventhEvent.lean:98:0: 'seventh_label_not_a_sealed_index' depends on axioms: [propext]\n"
+      }
+    ]
+  }
+}

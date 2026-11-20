@@ -1,0 +1,68 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-24",
+  "source_base": "1fa451fe1eac640d84f0c34ba88a71dcdd32dfb6",
+  "result": "Narrowed to two sealed Lean replays: a history of length 7 reaches R2L and a history of length 8 reaches R2F. The 2026-10-24 lake build of PregenesisPythonLeanCarrierBridge exited 0. Printed axioms are propext or empty, inside propext, Classical.choice, and Quot.sound. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/PregenesisPythonLeanCarrierBridge.lean type-checks against the sealed kernel. The recorded arithmetic is the two histories, data counts 2 and 3, requirement lists (0, 1) and (1, 2), empty form, instance, and rule lists, and the inequality of the two regimes. No Python computation is joined to a Lean statement. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "b21fbb83c7a4bc6af170a6b13b87ecc961e7a3f25ee1ad0306eb6881df6d5543",
+    "library": "PregenesisPythonLeanCarrierBridge (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PregenesisPythonLeanCarrierBridge",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 31812,
+    "module_job_ms": 1300,
+    "results": [
+      {
+        "module": "PregenesisPythonLeanCarrierBridge",
+        "dag_node": "PGW-PYTHON-LEAN-CARRIER-BRIDGE",
+        "source": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+        "sha256": "e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce",
+        "sha256_after_build": "e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "pgwHistoryL_replays",
+          "pgwHistoryF_replays",
+          "pgwR2L_ne_R2F",
+          "pgwReplay_ne",
+          "pgwData_counts",
+          "pgwReqs",
+          "pgwEmpty_carriers",
+          "pgwHistory_lengths"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "pgwHistoryL_replays": ["propext"],
+          "pgwHistoryF_replays": ["propext"],
+          "pgwR2L_ne_R2F": [],
+          "pgwReplay_ne": ["propext"],
+          "pgwData_counts": [],
+          "pgwReqs": [],
+          "pgwEmpty_carriers": [],
+          "pgwHistory_lengths": []
+        },
+        "output": "info: PregenesisPythonLeanCarrierBridge.lean:50:0: 'pgwHistoryL_replays' depends on axioms: [propext]\ninfo: PregenesisPythonLeanCarrierBridge.lean:51:0: 'pgwHistoryF_replays' depends on axioms: [propext]\ninfo: PregenesisPythonLeanCarrierBridge.lean:52:0: 'pgwR2L_ne_R2F' does not depend on any axioms\ninfo: PregenesisPythonLeanCarrierBridge.lean:53:0: 'pgwReplay_ne' depends on axioms: [propext]\ninfo: PregenesisPythonLeanCarrierBridge.lean:54:0: 'pgwData_counts' does not depend on any axioms\ninfo: PregenesisPythonLeanCarrierBridge.lean:55:0: 'pgwReqs' does not depend on any axioms\ninfo: PregenesisPythonLeanCarrierBridge.lean:56:0: 'pgwEmpty_carriers' does not depend on any axioms\ninfo: PregenesisPythonLeanCarrierBridge.lean:57:0: 'pgwHistory_lengths' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_imported_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "lean4/Imported directories, namespaces and source headers renamed on 2026-10-27 (old to new names in the imported section of lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "acd7f4a94e5fa662cd14b8311801039123dc6224297c6b96a6892fac28a7cd77"
+  }
+}

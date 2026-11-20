@@ -1,0 +1,30 @@
+{
+  "AuthorityEffect": "None",
+  "inputs": [
+    {
+      "source": "dag/derivations/implementation/checker_tests/test_inert_prime_geometry.py",
+      "archive": "reviews/repository_file_review/2026-11-03-tomography-initial-test_inert_prime_geometry.py.txt",
+      "sha256": "0d7906c60ef3599cf97dce6b49858f8456093a699ea0421b5ed31424b501bfed"
+    },
+    {
+      "source": "dag/derivations/implementation/checker_tests/test_tomography_geometry.py",
+      "archive": "reviews/repository_file_review/2026-11-03-tomography-initial-test_tomography_geometry.py.txt",
+      "sha256": "efa36f4f4c5af636ee77918054cb6e756023a0a1fe47a19967696405cf8b8655"
+    },
+    {
+      "source": "dag/derivations/implementation/checker_tests/test_gaussian_tomography_controls.py",
+      "archive": "reviews/repository_file_review/2026-11-03-tomography-initial-test_gaussian_tomography_controls.py.txt",
+      "sha256": "96b9e7793e7539a1d27605919af905e02829f4879dfc87af7d4a4c6f11c2b4cc"
+    },
+    {
+      "source": "dag/derivations/implementation/checker_tests/tomography_mutations.json",
+      "archive": "reviews/repository_file_review/2026-11-03-tomography-initial-tomography_mutations.json.txt",
+      "sha256": "ab4fceedf6ea1a485f2358bc251caac6b686fc1b46cb6f9aedb8b09f4722a630"
+    },
+    {
+      "source": "reviews/repository_file_review/2026-11-03-tomography-quality.json",
+      "archive": "reviews/repository_file_review/2026-11-03-tomography-initial-2026-11-03-tomography-quality.json.txt",
+      "sha256": "33a559f6654f5c00d64b190b09a6eeb9f6a9628f4d338dafe64acb4b639c1948"
+    }
+  ]
+}

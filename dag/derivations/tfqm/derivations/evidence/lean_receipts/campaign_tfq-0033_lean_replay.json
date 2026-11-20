@@ -1,0 +1,81 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0033",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "DiquarkAntitripletChannel",
+        "dag_node": "TFQ-0033",
+        "source": "lean4/DiquarkAntitripletChannel.lean",
+        "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
+        "sha256_after_build": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DiquarkAntitripletChannel.su3_qq_diquark_casimir_channels",
+          "DiquarkAntitripletChannel.diquark_to_qqbar_singlet_half_strength_rule",
+          "DiquarkAntitripletChannel.su3_three_quark_dimension_decomposition",
+          "DiquarkAntitripletChannel.levi_civita_3d_antisymmetry_and_six_nonzero_permutations",
+          "DiquarkAntitripletChannel.levi_civita_contracted_square_and_norm_six",
+          "DiquarkAntitripletChannel.three_index_epsilon_contraction_equals_det3",
+          "DiquarkAntitripletChannel.baryon_contraction_vanishes_on_identical_color_states",
+          "DiquarkAntitripletChannel.baryon_singlet_total_pairwise_casimir_equals_minus_two",
+          "DiquarkAntitripletChannel.two_index_diquark_not_three_index_baryon_singlet_fence",
+          "DiquarkAntitripletChannel.tfq0033_baryon_contraction_scope_ledger_fence"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DiquarkAntitripletChannel.su3_qq_diquark_casimir_channels": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DiquarkAntitripletChannel.diquark_to_qqbar_singlet_half_strength_rule": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DiquarkAntitripletChannel.su3_three_quark_dimension_decomposition": [],
+          "DiquarkAntitripletChannel.levi_civita_3d_antisymmetry_and_six_nonzero_permutations": [
+            "propext"
+          ],
+          "DiquarkAntitripletChannel.levi_civita_contracted_square_and_norm_six": [
+            "propext"
+          ],
+          "DiquarkAntitripletChannel.three_index_epsilon_contraction_equals_det3": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DiquarkAntitripletChannel.baryon_contraction_vanishes_on_identical_color_states": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DiquarkAntitripletChannel.baryon_singlet_total_pairwise_casimir_equals_minus_two": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DiquarkAntitripletChannel.two_index_diquark_not_three_index_baryon_singlet_fence": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DiquarkAntitripletChannel.tfq0033_baryon_contraction_scope_ledger_fence": []
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

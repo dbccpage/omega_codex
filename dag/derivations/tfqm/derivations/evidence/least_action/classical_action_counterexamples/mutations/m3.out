@@ -1,0 +1,65 @@
+evidence/least_action/classical_action_counterexamples/mutations/m3.lean:150:2: error: `grind` failed
+case grind
+R : Type
+inst : Lean.Grind.CommRing R
+Dt Dx : Derivation R
+I h hi m mi σ si x G Gi : R
+hh : h * hi = 1
+hm : m * mi = 1
+hσ : σ * si = 1
+hG1 : G * Gi = 1
+hsi : Dx.toFun si = 0
+hx : Dx.toFun x = 1
+hGt : Dt.toFun G = 0
+hG : 2 * Dx.toFun G = -(x * si * si) * G
+h2 : True
+hS : schrodingerResidual Dt Dx I h mi 0 G = 0
+key : 4 * 0 = h * h * mi * si * si * si * si * (x * x - 2 * σ * σ) * G
+hq : x * x = σ * σ + σ * σ
+hσx : Dx.toFun σ = 0
+d1 : 1 * x + x * 1 = 0 * σ + σ * 0 + (0 * σ + σ * 0)
+d2 :
+  Dx.toFun 1 * x + 1 * 1 + (1 * 1 + x * Dx.toFun 1) =
+    0 * σ + 0 * 0 + (0 * 0 + σ * 0) + (0 * σ + 0 * 0 + (0 * 0 + σ * 0))
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] h * hi = 1
+    [prop] m * mi = 1
+    [prop] σ * si = 1
+    [prop] G * Gi = 1
+    [prop] Dx.toFun si = 0
+    [prop] Dx.toFun x = 1
+    [prop] Dt.toFun G = 0
+    [prop] 2 * Dx.toFun G = -(x * si * si) * G
+    [prop] schrodingerResidual Dt Dx I h mi 0 G = 0
+    [prop] 0 = h * h * mi * si * si * si * si * (x * x - 2 * σ * σ) * G
+    [prop] x * x = σ * σ + σ * σ
+    [prop] Dx.toFun σ = 0
+    [prop] x + x = 0 + 0 + (0 + 0)
+    [prop] Dx.toFun 1 * x + 1 + (1 + x * Dx.toFun 1) = 0 + 0 + (0 + 0) + (0 + 0 + (0 + 0))
+  [eqc] Equivalence classes
+    [eqc] {x,
+        0,
+        Dt.toFun G,
+        Dx.toFun σ,
+        Dx.toFun si,
+        x + x,
+        0 + 0,
+        0 + 0 + (0 + 0),
+        0 + 0 + (0 + 0) + (0 + 0 + (0 + 0)),
+        Dx.toFun 1 * x + 1 + (1 + x * Dx.toFun 1),
+        σ * σ + σ * σ,
+        x * x,
+        -(x * si * si) * G,
+        2 * Dx.toFun G,
+        h * h * mi * si * si * si * si * (x * x - 2 * σ * σ) * G,
+        schrodingerResidual Dt Dx I h mi 0 G}
+    [eqc] {1, Dx.toFun x, h * hi, m * mi, σ * si, G * Gi}
+  [ring] Ring `R`
+    [basis] Basis
+      [_] h * hi + -1 = 0
+      [_] m * mi + -1 = 0
+      [_] σ * si + -1 = 0
+      [_] G * Gi + -1 = 0
+      [_] x = 0

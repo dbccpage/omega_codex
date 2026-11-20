@@ -1,0 +1,65 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to one triangle and one reach map. The edges (0, 1), (0, 2) and (1, 2) satisfy the three face identities. The reach map sends 0 and 1 to 0, and (0, 0) differs from (0, 1). Two parallel edges agree on source 0 and on target 1. The 2026-10-25 lake build of GenesisToHigherShadow exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node lean list stays empty. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/GenesisToHigherShadow.lean type-checks with no Mathlib import. The proved arithmetic is one triangle, one reach map, and one pair of parallel edges. No construction from the admission gate is in the module. The genesis-to-higher fragment rejects a Lean citation on the node, so the node lean list stays empty. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "08bc528ba57aa071a7f08d2e6b6193f5c6491bca36208f10e081d96ad9f40bd0",
+    "library": "GenesisToHigherShadow (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build GenesisToHigherShadow",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 3815,
+    "module_job_ms": 727,
+    "results": [
+      {
+        "module": "GenesisToHigherShadow",
+        "dag_node": "GTH-SHADOW",
+        "source": "lean4/GenesisToHigherShadow.lean",
+        "sha256": "cbad9678093f3a25d85cd823e16b4aa521350e1a61c798ada1aa3628f8c884a7",
+        "sha256_after_build": "cbad9678093f3a25d85cd823e16b4aa521350e1a61c798ada1aa3628f8c884a7",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "face_id_01",
+          "face_id_02",
+          "face_id_12",
+          "reach_collapses",
+          "reach_pair_differs",
+          "parallel_edges"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "face_id_01": [],
+          "face_id_02": [],
+          "face_id_12": [],
+          "reach_collapses": [],
+          "reach_pair_differs": [],
+          "parallel_edges": []
+        },
+        "output": "info: GenesisToHigherShadow.lean:40:0: 'face_id_01' does not depend on any axioms\ninfo: GenesisToHigherShadow.lean:41:0: 'face_id_02' does not depend on any axioms\ninfo: GenesisToHigherShadow.lean:42:0: 'face_id_12' does not depend on any axioms\ninfo: GenesisToHigherShadow.lean:43:0: 'reach_collapses' does not depend on any axioms\ninfo: GenesisToHigherShadow.lean:44:0: 'reach_pair_differs' does not depend on any axioms\ninfo: GenesisToHigherShadow.lean:45:0: 'parallel_edges' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

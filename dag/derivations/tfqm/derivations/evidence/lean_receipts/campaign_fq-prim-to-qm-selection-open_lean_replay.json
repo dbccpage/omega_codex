@@ -1,0 +1,60 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to amplitudes 1 and 2. Quadratic numerators are 1 and 4 with sum 5. Quartic numerators are 1 and 16 with sum 17. The products 1*17 and 1*5 differ, so the normalized first weights 1/5 and 1/17 differ. Equal amplitudes 1 and 1 give numerators 1 and 1 with sum 2 for both rules. The 2026-10-25 lake build of PrimToQmSelection exited 0. Printed axioms are empty, inside propext, Classical.choice, and Quot.sound. The node stays CONDITIONAL.",
+  "proof_boundary": "This receipt records that lean4/PrimToQmSelection.lean type-checks against the sealed kernel. The recorded arithmetic is the pair of amplitudes 1 and 2, the equal pair 1 and 1, and the two monomial numerators. No primitive-difference selector, packet walk, Cayley parameter, cyclotomic weight, detector, or continuum Gleason theorem is joined to these identities. The node stays CONDITIONAL.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "5bb8e6a4ecf914eaec0900729b8200f26ee99cd815c4362801bdc29564f580c3",
+    "library": "PrimToQmSelection (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir; removed with the worktree)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build PrimToQmSelection",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wall_clock_ms": 802,
+    "module_job_ms": 802,
+    "results": [
+      {
+        "module": "PrimToQmSelection",
+        "dag_node": "FQ-PRIM-TO-QM-SELECTION-OPEN",
+        "source": "lean4/PrimToQmSelection.lean",
+        "sha256": "d82e237575aa64b9e2816bab66d47842137f13faaca2adb13ba259e6bf452371",
+        "sha256_after_build": "d82e237575aa64b9e2816bab66d47842137f13faaca2adb13ba259e6bf452371",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "quad_weights",
+          "quart_weights",
+          "normalized_first_weights_differ",
+          "symmetric_agreement"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "quad_weights": [],
+          "quart_weights": [],
+          "normalized_first_weights_differ": [],
+          "symmetric_agreement": []
+        },
+        "output": "info: PrimToQmSelection.lean:36:0: 'quad_weights' does not depend on any axioms\ninfo: PrimToQmSelection.lean:37:0: 'quart_weights' does not depend on any axioms\ninfo: PrimToQmSelection.lean:38:0: 'normalized_first_weights_differ' does not depend on any axioms\ninfo: PrimToQmSelection.lean:39:0: 'symmetric_agreement' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

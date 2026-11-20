@@ -1,0 +1,76 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T17:32:39.280619+00:00",
+  "review_base": "1c04d1398cf39a310a0b04a7d744cc2a00e932cf",
+  "source_state": "Working tree including review repairs; source identity is bound by SHA-256.",
+  "proof_boundary": "Campaign: COMP-C2-STEP3-NOT-WORD-STEP — Narrowed: three list moves are word steps; status is not promoted. Standalone Lean replay; no Mathlib dependency is imported by this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "lean lean4/ComputationC2Step3NotWordStep.lean",
+    "cwd": ".",
+    "results": [
+      {
+        "module": "ComputationC2Step3NotWordStep",
+        "dag_node": "COMP-C2-STEP3-NOT-WORD-STEP",
+        "source": "lean4/ComputationC2Step3NotWordStep.lean",
+        "sha256": "5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560",
+        "sha256_after_build": "5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "merge01FixesOther",
+          "addTermWordStep",
+          "addAssertionWordStep",
+          "identifyWordStep",
+          "merge01SendsBothToZero"
+        ],
+        "axioms": {
+          "merge01FixesOther": [
+            "propext"
+          ],
+          "addTermWordStep": [],
+          "addAssertionWordStep": [],
+          "identifyWordStep": [],
+          "merge01SendsBothToZero": []
+        },
+        "output": "'addTermWordStep' does not depend on any axioms\n'addAssertionWordStep' does not depend on any axioms\n'identifyWordStep' does not depend on any axioms\n'merge01SendsBothToZero' does not depend on any axioms\n'merge01FixesOther' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/comp-c2-step3-not-word-step.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.012,
+    "output": "checked [0] -> [0, 1] by replacing an empty block with [1]; [0, 1] -> [0, 1, 0, 1] by replacing an empty block with [0, 1]; [0, 1] -> [0] by replacing [1] with an empty block; merge01 sends 0 and 1 to 0 and fixes 2\nfailures=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pr-review/367/lakefile-reviewed.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 3.18,
+    "output": ""
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

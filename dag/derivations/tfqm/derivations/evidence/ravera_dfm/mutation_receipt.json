@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-13",
+  "mutants": [
+    {
+      "name": "spanning tree size off by one",
+      "killed": true
+    },
+    {
+      "name": "fundamental cycle drops backward orientation",
+      "killed": true
+    },
+    {
+      "name": "gauged dressing reads the ungauged connection",
+      "killed": true
+    },
+    {
+      "name": "Borel inverse off-diagonal sign",
+      "killed": true
+    },
+    {
+      "name": "2-forest weight uses only two cut edges",
+      "killed": true
+    },
+    {
+      "name": "loop correction cross term factor 1",
+      "killed": true
+    },
+    {
+      "name": "Clifford metric sign dropped",
+      "killed": true
+    },
+    {
+      "name": "clock step order 3",
+      "killed": true
+    },
+    {
+      "name": "Weinberg angle swapped",
+      "killed": true
+    },
+    {
+      "name": "Jarlskog plaquette without conjugate",
+      "killed": true
+    },
+    {
+      "name": "SU(3) dressing uses link instead of its inverse",
+      "killed": true
+    },
+    {
+      "name": "Gribov loop skips last Klein element",
+      "killed": true
+    },
+    {
+      "name": "boost rapidity doubling dropped",
+      "killed": true
+    },
+    {
+      "name": "Gauss-Jordan elimination subtracts with wrong sign",
+      "killed": true
+    },
+    {
+      "name": "Bianchi product drops the third hinge",
+      "killed": true
+    }
+  ],
+  "killed": 15,
+  "survived": 0,
+  "total": 15,
+  "R": "15/15"
+}

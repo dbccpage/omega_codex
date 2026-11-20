@@ -1,0 +1,70 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T17:33:41.931626+00:00",
+  "review_base": "91845d81d8b81ac26b2ce49d1c247c3274264bc0",
+  "source_state": "Working tree including review repairs; source identity is bound by SHA-256.",
+  "proof_boundary": "Campaign: COMP-C6-TM0-OUTPUT-FORM-OPEN — Narrowed: one blank cell writes v; status is not promoted. Standalone Lean replay; no Mathlib dependency is imported by this module.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": "lean lean4/ComputationC6Tm0OutputFormOpen.lean",
+    "cwd": ".",
+    "results": [
+      {
+        "module": "ComputationC6Tm0OutputFormOpen",
+        "dag_node": "COMP-C6-TM0-OUTPUT-FORM-OPEN",
+        "source": "lean4/ComputationC6Tm0OutputFormOpen.lean",
+        "sha256": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
+        "sha256_after_build": "df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "writeHaltFromBlank",
+          "evalConstReturns",
+          "constAgrees"
+        ],
+        "axioms": {
+          "writeHaltFromBlank": [],
+          "evalConstReturns": [],
+          "constAgrees": []
+        },
+        "output": "'writeHaltFromBlank' does not depend on any axioms\n'evalConstReturns' does not depend on any axioms\n'constAgrees' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/comp-c6-tm0-output-form-open.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.012,
+    "output": "checked writeHalt of v in 0..4 from a blank cell halts with value v; evalConst(v, n) equals that value for n in 0..3\nfailures=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/pr-review/368/lakefile-reviewed.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 3.303,
+    "output": ""
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

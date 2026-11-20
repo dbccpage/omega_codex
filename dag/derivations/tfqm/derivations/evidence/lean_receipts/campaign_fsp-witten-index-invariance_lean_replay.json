@@ -1,0 +1,153 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T18:56:17.877532+00:00",
+  "source_base": "c50dc1b472596d1b5934408b00b9fbb72db91345",
+  "result": "Narrowed; original node status retained. For every natural-number energy list P, every integer weight function w with w(0)=1, and all zero-mode multiplicities b and f, the difference of weighted sums over b zeros followed by P and f zeros followed by P equals b-f. It is independent of w. A zero difference does not imply absence of zero modes.",
+  "proof_boundary": "Pairing is supplied by the shared spectral list; this does not derive that pairing from an arbitrary supercharge, spectral decomposition on a Hilbert space, the analytic exponential trace, or the ground-energy theorem. The full imported Witten-index statement remains open here. The zero_index_with_ground_modes statement has no explicit list-membership or count proposition and is not counted as node-level evidence; zero-mode occupancy in fifteen constructed examples is checked independently.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "mathlib_note": "Only Std is imported. Lake built an exact source copy in a minimal scratch package with no Mathlib dependency; the full repository Mathlib workspace was not built.",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five/fsp-witten-index-invariance/lake",
+    "results": [
+      {
+        "module": "WittenPairing",
+        "dag_node": "FSP-WITTEN-INDEX-INVARIANCE",
+        "source": "lean4/WittenPairing.lean",
+        "sha256": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
+        "sha256_after_build": "8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "WittenPairing.trace_append",
+          "WittenPairing.trace_zero_modes",
+          "WittenPairing.paired_trace",
+          "WittenPairing.weight_independent",
+          "WittenPairing.zero_index_with_ground_modes",
+          "WittenPairing.traceWeight"
+        ],
+        "axioms": {
+          "WittenPairing.trace_append": [
+            "propext"
+          ],
+          "WittenPairing.trace_zero_modes": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.paired_trace": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.weight_independent": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.zero_index_with_ground_modes": [
+            "Quot.sound",
+            "propext"
+          ],
+          "WittenPairing.traceWeight": []
+        },
+        "output": "'WittenPairing.traceWeight' does not depend on any axioms\n'WittenPairing.trace_append' depends on axioms: [propext]\n'WittenPairing.trace_zero_modes' depends on axioms: [propext, Quot.sound]\n'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\n'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\n'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\n"
+      }
+    ]
+  },
+  "standalone_lean": {
+    "command": [
+      "lean",
+      "lean4/WittenPairing.lean"
+    ],
+    "exit_code": 0,
+    "seconds": 0.399,
+    "output": "'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\n'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\n'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\n"
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "WittenPairing"
+    ],
+    "exit_code": 0,
+    "seconds": 0.443,
+    "output": "ℹ [2/3] Built WittenPairing (374ms)\ninfo: WittenPairing.lean:40:0: 'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\ninfo: WittenPairing.lean:41:0: 'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\ninfo: WittenPairing.lean:42:0: 'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (3 jobs).\ninfo: campaign_replay: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/review-round2/independent-venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-witten-index-invariance.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.316,
+    "output": "80 independently constructed spectral pairs: symbolic polynomial and four exact weights pass; 15 zero-index pairs have explicitly counted ground modes\n",
+    "source": "checks/independent/fsp-witten-index-invariance.py",
+    "sha256": "e61e0ba0575adfe8eeb6ee651d947c1dc1cfe0428a841d33351bd6beb78a0d20"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/next-five/fsp-witten-index-invariance/lakefile-registered.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 4.052,
+    "output": ""
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five/fsp-witten-index-invariance/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import WittenPairing\n#print axioms WittenPairing.traceWeight\n#print axioms WittenPairing.trace_append\n#print axioms WittenPairing.trace_zero_modes\n#print axioms WittenPairing.paired_trace\n#print axioms WittenPairing.weight_independent\n#print axioms WittenPairing.zero_index_with_ground_modes\n",
+    "input_sha256": "33b5d3a0c0a72ac20ee6cbf31641249b5da27329f1cba86412b855c2ca7adf35",
+    "module_source_sha256": "daf7755630c62ceac5984345d2d6cece20a53ffe21fa3d217eebf6e0179fdab1",
+    "exit_code": 0,
+    "output": "'WittenPairing.traceWeight' does not depend on any axioms\n'WittenPairing.trace_append' depends on axioms: [propext]\n'WittenPairing.trace_zero_modes' depends on axioms: [propext, Quot.sound]\n'WittenPairing.paired_trace' depends on axioms: [propext, Quot.sound]\n'WittenPairing.weight_independent' depends on axioms: [propext, Quot.sound]\n'WittenPairing.zero_index_with_ground_modes' depends on axioms: [propext, Quot.sound]\n",
+    "scratch_package": {
+      "lakefile.toml": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"WittenPairing\"\n",
+      "lean-toolchain": "leanprover/lean4:v4.35.0\n",
+      "module_copy": {
+        "from": "lean4/WittenPairing.lean",
+        "to": "WittenPairing.lean",
+        "sha256": "daf7755630c62ceac5984345d2d6cece20a53ffe21fa3d217eebf6e0179fdab1"
+      }
+    }
+  },
+  "superseded_independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-witten-index-invariance.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.367,
+    "output": "80 independently constructed spectral pairs: symbolic polynomial and four exact weights pass; zero index can coexist with ground modes\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

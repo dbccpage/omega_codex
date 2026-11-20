@@ -1,0 +1,16 @@
+{
+  "AuthorityEffect": "None",
+  "task_id": "L1-IMP-ORTHOGONAL-ADDITIVITY",
+  "status": "scoped_result_or_obstruction_reviewed",
+  "reviewer": "Codex source-level AI review; independent human review pending",
+  "reviewed_original_head": "ba2227127a1e8db8dcbb9ca36520ac1bfca5de85",
+  "source": "lean4/L1OrthogonalAdditivity.lean",
+  "sha256": "50db47282d0bc3fedfe87161c63890be81b0c21a5708f1fc9f2514e6fa6370d2",
+  "claim_boundary": {
+    "narrowest_claim": "The integer coefficient matrix [[1,1],[-1,1]] has nonzero off-diagonal entries whose sum is zero, and its quadratic form equals a*a+b*b and the sum of its two axis readouts for every integer a,b.",
+    "supports": "The integer coefficient matrix [[1,1],[-1,1]] has nonzero off-diagonal entries whose sum is zero, and its quadratic form equals a*a+b*b and the sum of its two axis readouts for every integer a,b.",
+    "does_not_support": "One nonsymmetric coefficient matrix; no Gram-matrix or arbitrary orthogonal-frame/projection-measure theorem. General sector additivity remains supplied. Entrywise off-diagonal zero needs symmetry (and in the Hermitian setting the stated real/imaginary sector hypotheses).",
+    "next_test": "Derive rather than assume arbitrary-frame probability additivity and the projection-measure hypotheses."
+  },
+  "prior_review": "dag/results/L1-IMP-ORTHOGONAL-ADDITIVITY/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23T19:31:03.098596+00:00",
+  "source_base": "448d20ead88344ac8b3d545f5451fa03cbcb7a9d",
+  "result": "Targeted Lake build and direct Lean check exited zero; four printed axiom lists contain only the permitted three. Scientific scope remains OPEN.",
+  "proof_boundary": "This receipt records that lean4/DressingFieldReggeGravityFence.lean type-checks and which axioms its #print axioms lines report. The recorded arithmetic is the numerator identity for every rational triple, the values 0, 32, 18, 0, 4/5, 3/5 and 7/5 at lengths 3, 4 and 5, and the scalar block trace 16/3 at beta = 1/2 together with the gaps from 4 and from 7/5. No 4D complex, deficit angle, spin-frame dressing, or continuum equation is constructed. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "45c635895df023e5b0feef06e1b7093d9491f92f2dc9dbeb28fddaf3118003dd",
+    "library": "DressingFieldReggeGravityFence (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "Read-only consumer junction to C:/lq/l4/.lake/packages; removed during final cleanup.",
+    "command": "lake build DressingFieldReggeGravityFence",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DressingFieldReggeGravityFence",
+        "dag_node": "DFM-REGGE-GRAVITY-FENCE",
+        "source": "lean4/DressingFieldReggeGravityFence.lean",
+        "sha256": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80",
+        "sha256_after_build": "09c0b7b66c1a4b90a66f96dc648c22a64ce5519a7a1f1401a217e0f05b6a6d80",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "DressingFieldReggeGravityFence.numerator_sum",
+          "DressingFieldReggeGravityFence.lengths_345",
+          "DressingFieldReggeGravityFence.block_trace_half",
+          "DressingFieldReggeGravityFence.cosine_sum_ne_block_trace"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "DressingFieldReggeGravityFence.numerator_sum": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldReggeGravityFence.lengths_345": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldReggeGravityFence.block_trace_half": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "DressingFieldReggeGravityFence.cosine_sum_ne_block_trace": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "'DressingFieldReggeGravityFence.numerator_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DressingFieldReggeGravityFence.lengths_345' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DressingFieldReggeGravityFence.block_trace_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DressingFieldReggeGravityFence.cosine_sum_ne_block_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "hash_basis": "Committed LF blob bytes at source_commit, identical to checked working source."
+      }
+    ]
+  },
+  "source_commit": "87f5fde06c3e6094da561c6e8f95760d1b5aadfd",
+  "replay_commands": [
+    {
+      "command": "lake build DressingFieldReggeGravityFence",
+      "cwd": "lean4",
+      "exit_code": 0,
+      "stdout": "\u26a0 [841/842] Replayed DressingFieldReggeGravityFence\nwarning: DressingFieldReggeGravityFence.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldReggeGravityFence.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: DressingFieldReggeGravityFence.lean:60:0: 'DressingFieldReggeGravityFence.numerator_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldReggeGravityFence.lean:61:0: 'DressingFieldReggeGravityFence.lengths_345' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldReggeGravityFence.lean:62:0: 'DressingFieldReggeGravityFence.block_trace_half' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldReggeGravityFence.lean:63:0: 'DressingFieldReggeGravityFence.cosine_sum_ne_block_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (842 jobs).\n",
+      "stderr": ""
+    },
+    {
+      "command": "lake env lean DressingFieldReggeGravityFence.lean",
+      "cwd": "lean4",
+      "exit_code": 0,
+      "stdout": "'DressingFieldReggeGravityFence.numerator_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DressingFieldReggeGravityFence.lengths_345' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DressingFieldReggeGravityFence.block_trace_half' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DressingFieldReggeGravityFence.cosine_sum_ne_block_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    }
+  ],
+  "axiom_audit": {
+    "passed": true,
+    "declaration_count": 4,
+    "expected_declarations": [
+      "DressingFieldReggeGravityFence.numerator_sum",
+      "DressingFieldReggeGravityFence.lengths_345",
+      "DressingFieldReggeGravityFence.block_trace_half",
+      "DressingFieldReggeGravityFence.cosine_sum_ne_block_trace"
+    ],
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": {
+      "DressingFieldReggeGravityFence.numerator_sum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "DressingFieldReggeGravityFence.lengths_345": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "DressingFieldReggeGravityFence.block_trace_half": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "DressingFieldReggeGravityFence.cosine_sum_ne_block_trace": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

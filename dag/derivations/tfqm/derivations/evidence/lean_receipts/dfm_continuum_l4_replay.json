@@ -1,0 +1,59 @@
+{
+  "AuthorityEffect": "None",
+  "sources": {
+    "lean4/DressingFieldContinuumInterface.lean": "c6fafdba1b47375722f5c8f537a089156dcc0a4fc739f5c2b0e2dea36cbf90e4",
+    "checks/independent/dfm-continuum-interface.py": "17f37543b78c25ba4f84e40ffb904c0df8a0e37cb16436302d7ec7e4b5aa19de"
+  },
+  "steps": [
+    {
+      "argv": [
+        "C:/Users/a343o/.elan/bin/lake.exe",
+        "--no-cache",
+        "-d",
+        "lean4",
+        "build",
+        "DressingFieldContinuumInterface"
+      ],
+      "exit_code": 0,
+      "stdout": "\u26a0 [766/768] Built FiniteGraphDressing (19s)\nwarning: FiniteGraphDressing.lean: imports `Mathlib.Algebra.Group.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: FiniteGraphDressing.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: FiniteGraphDressing.lean:134:0: 'FiniteGraphDressing.neutralizable_iff_closed_walks' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:135:0: 'FiniteGraphDressing.neutralizable_iff_closed_walks_forest' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:136:0: 'FiniteGraphDressing.tree_dressing_iff' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:137:0: 'FiniteGraphDressing.change_dressing' depends on axioms: [propext]\ninfo: FiniteGraphDressing.lean:138:0: 'FiniteGraphDressing.neutralizers_constant' depends on axioms: [propext]\n\u26a0 [767/768] Built DressingFieldContinuumInterface (9.0s)\nwarning: DressingFieldContinuumInterface.lean: imports `Mathlib.Algebra.Group.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldContinuumInterface.lean: imports `Mathlib.Algebra.Group.TypeTags.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldContinuumInterface.lean: imports `Mathlib.Tactic.Group` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DressingFieldContinuumInterface.lean:83:2: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\ninfo: DressingFieldContinuumInterface.lean:237:0: 'DressingFieldContinuumInterface.Dependency.transport_agrees' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:238:0: 'DressingFieldContinuumInterface.Dependency.Plan.evaluate_formula' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:239:0: 'DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:240:0: 'DressingFieldContinuumInterface.Dependency.Plan.changed_label' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DressingFieldContinuumInterface.lean:241:0: 'DressingFieldContinuumInterface.Dependency.Plan.evaluate_agrees_on_superset' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:242:0: 'DressingFieldContinuumInterface.witness_plan_evaluate' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:243:0: 'DressingFieldContinuumInterface.outer_in_footprint' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:244:0: 'DressingFieldContinuumInterface.dressed_chord_formula' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:245:0: 'DressingFieldContinuumInterface.dressed_chord_witness' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:246:0: 'DressingFieldContinuumInterface.not_star_local' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:247:0: 'DressingFieldContinuumInterface.witness_star_agrees' depends on axioms: [propext]\ninfo: DressingFieldContinuumInterface.lean:248:0: 'DressingFieldContinuumInterface.outer_misses_star' does not depend on any axioms\ninfo: DressingFieldContinuumInterface.lean:249:0: 'DressingFieldContinuumInterface.witness_two_five' depends on axioms: [propext, Quot.sound]\ninfo: DressingFieldContinuumInterface.lean:250:0: 'DressingFieldContinuumInterface.witness_two_ne_five' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (768 jobs).\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\.codex\\worktrees\\pr209-review\\theory_of_finite_quantum_mechanics\\.venv-l4-review\\Scripts\\python.exe",
+        "-I",
+        "-X",
+        "utf8",
+        "checks/independent/dfm-continuum-interface.py"
+      ],
+      "exit_code": 0,
+      "stdout": "dependency API: 85 loop words, 255 append cases; 3 invalid paths refused\n[1/4] Additive witness: outer labels 2 and 5, other labels 0.\n  dressed chords: 2 and 5\n[2/4] Matrix witness with trivial star labels.\n  dressed eAB: [[1, 1], [0, 1]] and [[1, 2], [0, 1]]\n  incident edges ePA, eRB, eAB agree; eRP does not meet {a, b}\n[3/4] Noncommutative path product, later factor on the left.\n  dressed eAB: [[-4, -5], [1, 1]]\n  after changing only eRP: [[-4, -9], [1, 2]]\n  reversed product, not the dressing: [[1, -5], [1, -4]]\n[4/4] Closed star of a\u2192b is {ePA, eRB, eAB}.\n  star: ('ePA', 'eRB', 'eAB')\nchecked: dressed chords 2 and 5; matrices [[1,1],[0,1]] vs [[1,2],[0,1]];\nchecked: noncommutative dressed [[-4,-5],[1,1]] vs [[-4,-9],[1,2]];\nchecked: eRP lies outside the closed star of a\u2192b.\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\.codex\\worktrees\\pr209-review\\theory_of_finite_quantum_mechanics\\.venv-l4-review\\Scripts\\python.exe",
+        "-I",
+        "-X",
+        "utf8",
+        "-O",
+        "checks/independent/dfm-continuum-interface.py"
+      ],
+      "exit_code": 0,
+      "stdout": "dependency API: 85 loop words, 255 append cases; 3 invalid paths refused\n[1/4] Additive witness: outer labels 2 and 5, other labels 0.\n  dressed chords: 2 and 5\n[2/4] Matrix witness with trivial star labels.\n  dressed eAB: [[1, 1], [0, 1]] and [[1, 2], [0, 1]]\n  incident edges ePA, eRB, eAB agree; eRP does not meet {a, b}\n[3/4] Noncommutative path product, later factor on the left.\n  dressed eAB: [[-4, -5], [1, 1]]\n  after changing only eRP: [[-4, -9], [1, 2]]\n  reversed product, not the dressing: [[1, -5], [1, -4]]\n[4/4] Closed star of a\u2192b is {ePA, eRB, eAB}.\n  star: ('ePA', 'eRB', 'eAB')\nchecked: dressed chords 2 and 5; matrices [[1,1],[0,1]] vs [[1,2],[0,1]];\nchecked: noncommutative dressed [[-4,-5],[1,1]] vs [[-4,-9],[1,2]];\nchecked: eRP lies outside the closed star of a\u2192b.\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\.codex\\worktrees\\pr209-review\\theory_of_finite_quantum_mechanics\\.venv-l4-review\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "--strict",
+        "checks/independent/dfm-continuum-interface.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Success: no issues found in 1 source file\n",
+      "stderr": ""
+    }
+  ]
+}

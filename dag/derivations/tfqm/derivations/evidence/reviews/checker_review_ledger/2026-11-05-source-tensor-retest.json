@@ -1,0 +1,94 @@
+{
+  "AuthorityEffect": "None",
+  "writes": [
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/fq-gap-tensor-uniqueness.py",
+      "before_sha256": "594234df43a5586a86eb7032972338e3111d6f7bb0d628668a905bf0aa6786b4",
+      "after_sha256": "fded76824431e769c3f0cca69fadee778b946347ff5dfa0e1155f446c70a8fb5"
+    },
+    {
+      "path": "dag/derivations/10_finite_qm_core/checks/fq-gap-tensor-uniqueness.contract.score.yaml",
+      "before_sha256": "98a3b75c1ddbfd88a4aefe2d21a126ac4aafc2a1002cacd32070945e6211a763",
+      "after_sha256": "f55ffc3f8f18330046140685370d31ddddf3493b65f5404228ec97f562ba4c22"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_tensor_outer_controls.py",
+      "before_sha256": null,
+      "after_sha256": "62e5d9d53414354aab5f1d7621f87f3fce489d80cae0de22c7f6a6509ea74119"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/test_tensor_outer_controls.contract.score.yaml",
+      "before_sha256": null,
+      "after_sha256": "acd9604e0ae3fdf9c76a5250284385e8fdf94653aa3ea8731b0aea0cc77a529a"
+    },
+    {
+      "path": "dag/derivations/implementation/checker_tests/tensor_outer_mutations.json",
+      "before_sha256": null,
+      "after_sha256": "8ebd1bd9c3248175554d4cc4317bcfee812efe9e2b2e8c7656d6e50ca06fe4dd"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-domain-closure-quality.json",
+      "before_sha256": null,
+      "after_sha256": "41b7e28e9df921a7b7049a369a181f1d0bcb5db8457f32e7ac1ee6dbfc15c556"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-initial-quality.json",
+      "before_sha256": null,
+      "after_sha256": "17ff2633179d8be80860c8cb80a0e38dc8b5effbdf848374611de783323d889b"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-initial-tests.py.txt",
+      "before_sha256": null,
+      "after_sha256": "4fbce0b65db8dcc8f448c0f9091cfb77850537440bd357345c003453f43dce18"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-original-fq-gap-tensor-uniqueness.contract.score.yaml.txt",
+      "before_sha256": null,
+      "after_sha256": "98a3b75c1ddbfd88a4aefe2d21a126ac4aafc2a1002cacd32070945e6211a763"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-original-fq-gap-tensor-uniqueness.py.txt",
+      "before_sha256": null,
+      "after_sha256": "594234df43a5586a86eb7032972338e3111d6f7bb0d628668a905bf0aa6786b4"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-quality.json",
+      "before_sha256": null,
+      "after_sha256": "8e6a35fc5e6d344a963ea82af5c7a0d26e5808456d0e31aa6627dcb1e745f8a9"
+    },
+    {
+      "path": "reviews/repository_file_review/2026-11-05-tensor-requirements.json",
+      "before_sha256": null,
+      "after_sha256": "e23ee00ba2a79d00d835cacf7fe13c573bfe5a9fbf2b9e30330bcd9c266e8ea7"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\checks\\tests\\test_tensor_outer_controls.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 1.761s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\checks\\tests\\test_tensor_outer_controls.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 2.862s\n\nOK\n"
+    }
+  ]
+}

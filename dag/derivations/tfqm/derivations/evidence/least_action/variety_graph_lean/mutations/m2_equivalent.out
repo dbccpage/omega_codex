@@ -1,0 +1,6 @@
+evidence/least_action/variety_graph_lean/mutations/m2_equivalent.lean:257:64: error: unsolved goals
+n : Nat
+g : Graph n
+i j : Fin n
+h : ∀ (m : Nat), Indiff g m i j
+⊢ Connected g

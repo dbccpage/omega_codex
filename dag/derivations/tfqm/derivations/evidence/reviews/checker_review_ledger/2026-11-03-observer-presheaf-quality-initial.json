@@ -1,0 +1,324 @@
+{
+  "AuthorityEffect": "None",
+  "timestamp": "2026-11-03T12:24:32.940550+00:00",
+  "python": "3.14.7 (main, Aug  7 2026, 02:26:22) [MSC v.1944 64 bit (AMD64)]",
+  "tools": {
+    "mypy": "1.18.2",
+    "hypothesis": "6.170.8",
+    "radon": "6.0.1",
+    "cognitive-complexity": "1.3.0",
+    "sympy": "1.14.0",
+    "pytest": "9.1.1"
+  },
+  "source_sha256": {
+    "dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py": "a643716c6583a35fa31c1c2567beae880a95eff4f956adf5cd44b77572ea2609",
+    "dag/derivations/implementation/checker_support/exact_linear_program.py": "c771280ccd6473deaa011e37ca22c3e1856ccb9fbd2025580c81b87a0513f65f",
+    "dag/derivations/implementation/checker_support/linear_program_certificate.py": "cfe2167737de71125118fb749a6e9ba5a2501cbee49ebc7828d2d55cc81636dc",
+    "dag/derivations/implementation/checker_support/simplex_tableau.py": "c5254540e60b3bd68f8bd7776162878d6a919724f88b2098f9874bb980d2c145",
+    "dag/derivations/implementation/checker_support/measurement_scenario.py": "c441ba2036eca8083869d4b0fb4a49fdbc84638ca29b3cd2e90f8a07b5d71a3c",
+    "dag/derivations/implementation/checker_support/empirical_model.py": "612562ec192efe40b5b9a0bb151486d4e77caf399bd853d2da712f5ca465172c",
+    "dag/derivations/implementation/checker_support/cech_complex.py": "6f973fc65d6fa66ebb9078c6cc1af60683a5150b97b5510ca853517b650227dd",
+    "dag/derivations/implementation/checker_tests/test_exact_linear_program.py": "e507a1f559be57af5252a2d6bfb9bd81305dc70f348eb003c1d46d0780801e71",
+    "dag/derivations/implementation/checker_tests/test_empirical_model.py": "efcebbc051d30426ae7b41704db17ce7ea2fff9f434cbc9b074cd1dde797a262",
+    "dag/derivations/implementation/checker_tests/test_cech_complex.py": "843003ea90f873df2aa0445a879c13cfc70b09c591aea82a70cd310510202e8a",
+    "dag/derivations/implementation/checker_tests/test_observer_presheaf.py": "0ca9db4e554f1f99489fa362050f3387930341cb8c0deecccf95055794dd69f7"
+  },
+  "structure": {
+    "dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py": {
+      "max_ccn": 15,
+      "max_cognitive": 13,
+      "max_control_nesting": 4,
+      "class_count": 0,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/exact_linear_program.py": {
+      "max_ccn": 6,
+      "max_cognitive": 4,
+      "max_control_nesting": 1,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/linear_program_certificate.py": {
+      "max_ccn": 11,
+      "max_cognitive": 6,
+      "max_control_nesting": 1,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/simplex_tableau.py": {
+      "max_ccn": 8,
+      "max_cognitive": 6,
+      "max_control_nesting": 3,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/measurement_scenario.py": {
+      "max_ccn": 11,
+      "max_cognitive": 6,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/empirical_model.py": {
+      "max_ccn": 10,
+      "max_cognitive": 7,
+      "max_control_nesting": 3,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_support/cech_complex.py": {
+      "max_ccn": 9,
+      "max_cognitive": 18,
+      "max_control_nesting": 4,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/test_exact_linear_program.py": {
+      "max_ccn": 9,
+      "max_cognitive": 10,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/test_empirical_model.py": {
+      "max_ccn": 10,
+      "max_cognitive": 8,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/test_cech_complex.py": {
+      "max_ccn": 7,
+      "max_cognitive": 2,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    },
+    "dag/derivations/implementation/checker_tests/test_observer_presheaf.py": {
+      "max_ccn": 13,
+      "max_cognitive": 3,
+      "max_control_nesting": 2,
+      "class_count": 1,
+      "production_assert_count": 0
+    }
+  },
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "mypy",
+        "--config-file",
+        "dag/derivations/implementation/mypy.ini",
+        "--no-incremental",
+        "dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py",
+        "dag/derivations/implementation/checker_support/exact_linear_program.py",
+        "dag/derivations/implementation/checker_support/linear_program_certificate.py",
+        "dag/derivations/implementation/checker_support/simplex_tableau.py",
+        "dag/derivations/implementation/checker_support/measurement_scenario.py",
+        "dag/derivations/implementation/checker_support/empirical_model.py",
+        "dag/derivations/implementation/checker_support/cech_complex.py",
+        "dag/derivations/implementation/checker_tests/test_exact_linear_program.py",
+        "dag/derivations/implementation/checker_tests/test_empirical_model.py",
+        "dag/derivations/implementation/checker_tests/test_cech_complex.py",
+        "dag/derivations/implementation/checker_tests/test_observer_presheaf.py"
+      ],
+      "returncode": 0,
+      "stdout": "Success: no issues found in 11 source files\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_exact_linear_program.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_certificate_tampering_and_wrong_program (__main__.ExactLinearProgramTests.test_certificate_tampering_and_wrong_program) ... ok\ntest_exact_admission_shapes_and_certificate_variants (__main__.ExactLinearProgramTests.test_exact_admission_shapes_and_certificate_variants) ... ok\ntest_generated_one_row_minimum (__main__.ExactLinearProgramTests.test_generated_one_row_minimum) ... ok\ntest_generated_two_row_minimum_against_vertices (__main__.ExactLinearProgramTests.test_generated_two_row_minimum_against_vertices) ... ok\ntest_oracle_and_three_certificate_kinds (__main__.ExactLinearProgramTests.test_oracle_and_three_certificate_kinds) ... ok\ntest_ownership_reentrancy_and_eager_admission (__main__.ExactLinearProgramTests.test_ownership_reentrancy_and_eager_admission) ... ok\ntest_sizes_bits_and_pivot_exhaustion_are_resource_refusals (__main__.ExactLinearProgramTests.test_sizes_bits_and_pivot_exhaustion_are_resource_refusals) ... ok\ntest_solver_must_replay_certificate_and_propagate_interruptions (__main__.ExactLinearProgramTests.test_solver_must_replay_certificate_and_propagate_interruptions) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.522s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_empirical_model.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_all_small_parity_cycles_and_assignment_projection (__main__.EmpiricalModelTests.test_all_small_parity_cycles_and_assignment_projection) ... ok\ntest_cochain_whole_shape_and_probability_refusals (__main__.EmpiricalModelTests.test_cochain_whole_shape_and_probability_refusals) ... ok\ntest_cover_preflight_and_runtime_error_propagation (__main__.EmpiricalModelTests.test_cover_preflight_and_runtime_error_propagation) ... ok\ntest_generated_marginals_incidence_and_mixtures (__main__.EmpiricalModelTests.test_generated_marginals_incidence_and_mixtures) ... ok\ntest_incidence_family_and_rational_resource_boundaries (__main__.EmpiricalModelTests.test_incidence_family_and_rational_resource_boundaries) ... ok\ntest_oracles_and_fixed_contextual_descent (__main__.EmpiricalModelTests.test_oracles_and_fixed_contextual_descent) ... ok\ntest_scenario_exact_domains_and_context_invariants (__main__.EmpiricalModelTests.test_scenario_exact_domains_and_context_invariants) ... ok\ntest_snapshot_ownership_and_detached_exports (__main__.EmpiricalModelTests.test_snapshot_ownership_and_detached_exports) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.256s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_cech_complex.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_different_edge_and_triangle_overlap_dimensions (__main__.CechComplexTests.test_different_edge_and_triangle_overlap_dimensions) ... ok\ntest_dual_norm_annihilation_and_gap_are_independent_conditions (__main__.CechComplexTests.test_dual_norm_annihilation_and_gap_are_independent_conditions) ... ok\ntest_generated_coboundary_against_direct_shared_coordinate_sums (__main__.CechComplexTests.test_generated_coboundary_against_direct_shared_coordinate_sums) ... ok\ntest_generated_quotient_bound_and_gauge_shift (__main__.CechComplexTests.test_generated_quotient_bound_and_gauge_shift) ... ok\ntest_oracle_orientation_non_cocycle_and_nerves (__main__.CechComplexTests.test_oracle_orientation_non_cocycle_and_nerves) ... ok\ntest_resource_limits_and_preflight_before_incidence (__main__.CechComplexTests.test_resource_limits_and_preflight_before_incidence) ... ok\ntest_whole_shape_validation_even_without_incidence (__main__.CechComplexTests.test_whole_shape_validation_even_without_incidence) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.359s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_observer_presheaf.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_bell_ncf_distance_and_signed_section_oracles (__main__.ObserverPresheafTests.test_bell_ncf_distance_and_signed_section_oracles) ... ok\ntest_executable_groups_and_failure_exit (__main__.ObserverPresheafTests.test_executable_groups_and_failure_exit) ... ok\ntest_generated_single_context_models_are_noncontextual (__main__.ObserverPresheafTests.test_generated_single_context_models_are_noncontextual) ... ok\ntest_gluing_zero_overlap_mismatch_and_lp_size_preflight (__main__.ObserverPresheafTests.test_gluing_zero_overlap_mismatch_and_lp_size_preflight) ... ok\ntest_gyo_exhaustive_graph_oracle_and_domains (__main__.ObserverPresheafTests.test_gyo_exhaustive_graph_oracle_and_domains) ... ok\ntest_import_oracles_and_per_run_recorder (__main__.ObserverPresheafTests.test_import_oracles_and_per_run_recorder) ... ok\ntest_legacy_lp_adapter_and_probability_input_refusals (__main__.ObserverPresheafTests.test_legacy_lp_adapter_and_probability_input_refusals) ... ok\ntest_path_gluing_against_independent_marginals (__main__.ObserverPresheafTests.test_path_gluing_against_independent_marginals) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 9.971s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 16.238s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_exact_linear_program.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_certificate_tampering_and_wrong_program (__main__.ExactLinearProgramTests.test_certificate_tampering_and_wrong_program) ... ok\ntest_exact_admission_shapes_and_certificate_variants (__main__.ExactLinearProgramTests.test_exact_admission_shapes_and_certificate_variants) ... ok\ntest_generated_one_row_minimum (__main__.ExactLinearProgramTests.test_generated_one_row_minimum) ... ok\ntest_generated_two_row_minimum_against_vertices (__main__.ExactLinearProgramTests.test_generated_two_row_minimum_against_vertices) ... ok\ntest_oracle_and_three_certificate_kinds (__main__.ExactLinearProgramTests.test_oracle_and_three_certificate_kinds) ... ok\ntest_ownership_reentrancy_and_eager_admission (__main__.ExactLinearProgramTests.test_ownership_reentrancy_and_eager_admission) ... ok\ntest_sizes_bits_and_pivot_exhaustion_are_resource_refusals (__main__.ExactLinearProgramTests.test_sizes_bits_and_pivot_exhaustion_are_resource_refusals) ... ok\ntest_solver_must_replay_certificate_and_propagate_interruptions (__main__.ExactLinearProgramTests.test_solver_must_replay_certificate_and_propagate_interruptions) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.728s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_empirical_model.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_all_small_parity_cycles_and_assignment_projection (__main__.EmpiricalModelTests.test_all_small_parity_cycles_and_assignment_projection) ... ok\ntest_cochain_whole_shape_and_probability_refusals (__main__.EmpiricalModelTests.test_cochain_whole_shape_and_probability_refusals) ... ok\ntest_cover_preflight_and_runtime_error_propagation (__main__.EmpiricalModelTests.test_cover_preflight_and_runtime_error_propagation) ... ok\ntest_generated_marginals_incidence_and_mixtures (__main__.EmpiricalModelTests.test_generated_marginals_incidence_and_mixtures) ... ok\ntest_incidence_family_and_rational_resource_boundaries (__main__.EmpiricalModelTests.test_incidence_family_and_rational_resource_boundaries) ... ok\ntest_oracles_and_fixed_contextual_descent (__main__.EmpiricalModelTests.test_oracles_and_fixed_contextual_descent) ... ok\ntest_scenario_exact_domains_and_context_invariants (__main__.EmpiricalModelTests.test_scenario_exact_domains_and_context_invariants) ... ok\ntest_snapshot_ownership_and_detached_exports (__main__.EmpiricalModelTests.test_snapshot_ownership_and_detached_exports) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.264s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_cech_complex.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_different_edge_and_triangle_overlap_dimensions (__main__.CechComplexTests.test_different_edge_and_triangle_overlap_dimensions) ... ok\ntest_dual_norm_annihilation_and_gap_are_independent_conditions (__main__.CechComplexTests.test_dual_norm_annihilation_and_gap_are_independent_conditions) ... ok\ntest_generated_coboundary_against_direct_shared_coordinate_sums (__main__.CechComplexTests.test_generated_coboundary_against_direct_shared_coordinate_sums) ... ok\ntest_generated_quotient_bound_and_gauge_shift (__main__.CechComplexTests.test_generated_quotient_bound_and_gauge_shift) ... ok\ntest_oracle_orientation_non_cocycle_and_nerves (__main__.CechComplexTests.test_oracle_orientation_non_cocycle_and_nerves) ... ok\ntest_resource_limits_and_preflight_before_incidence (__main__.CechComplexTests.test_resource_limits_and_preflight_before_incidence) ... ok\ntest_whole_shape_validation_even_without_incidence (__main__.CechComplexTests.test_whole_shape_validation_even_without_incidence) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.347s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_observer_presheaf.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_bell_ncf_distance_and_signed_section_oracles (__main__.ObserverPresheafTests.test_bell_ncf_distance_and_signed_section_oracles) ... ok\ntest_executable_groups_and_failure_exit (__main__.ObserverPresheafTests.test_executable_groups_and_failure_exit) ... ok\ntest_generated_single_context_models_are_noncontextual (__main__.ObserverPresheafTests.test_generated_single_context_models_are_noncontextual) ... ok\ntest_gluing_zero_overlap_mismatch_and_lp_size_preflight (__main__.ObserverPresheafTests.test_gluing_zero_overlap_mismatch_and_lp_size_preflight) ... ok\ntest_gyo_exhaustive_graph_oracle_and_domains (__main__.ObserverPresheafTests.test_gyo_exhaustive_graph_oracle_and_domains) ... ok\ntest_import_oracles_and_per_run_recorder (__main__.ObserverPresheafTests.test_import_oracles_and_per_run_recorder) ... ok\ntest_legacy_lp_adapter_and_probability_input_refusals (__main__.ObserverPresheafTests.test_legacy_lp_adapter_and_probability_input_refusals) ... ok\ntest_path_gluing_against_independent_marginals (__main__.ObserverPresheafTests.test_path_gluing_against_independent_marginals) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 9.747s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-O",
+        "-X",
+        "utf8",
+        "dag/derivations/implementation/checker_tests/test_review_repairs.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "test_assertion_stripping_mutants_are_killed (__main__.ReviewedCheckerRegressionTests.test_assertion_stripping_mutants_are_killed) ... ok\ntest_bphz_joint_kernel_converse_1925_cases (__main__.ReviewedCheckerRegressionTests.test_bphz_joint_kernel_converse_1925_cases) ... ok\ntest_bphz_shape_and_forest_boundaries (__main__.ReviewedCheckerRegressionTests.test_bphz_shape_and_forest_boundaries) ... ok\ntest_causal_matrix_inverse_boundary (__main__.ReviewedCheckerRegressionTests.test_causal_matrix_inverse_boundary) ... ok\ntest_checker_structure_stays_within_reviewed_bounds (__main__.ReviewedCheckerRegressionTests.test_checker_structure_stays_within_reviewed_bounds) ... ok\ntest_chirality_mutant_is_killed (__main__.ReviewedCheckerRegressionTests.test_chirality_mutant_is_killed) ... ok\ntest_ckm_immutable_exact_labels_and_budget (__main__.ReviewedCheckerRegressionTests.test_ckm_immutable_exact_labels_and_budget) ... ok\ntest_continuum_matrix_bypass_is_refused (__main__.ReviewedCheckerRegressionTests.test_continuum_matrix_bypass_is_refused) ... ok\ntest_duplicate_case_ids_are_refused (__main__.ReviewedCheckerRegressionTests.test_duplicate_case_ids_are_refused) ... ok\ntest_every_checker_cli (__main__.ReviewedCheckerRegressionTests.test_every_checker_cli) ... ok\ntest_happy_mincut_independent_graph_enumeration (__main__.ReviewedCheckerRegressionTests.test_happy_mincut_independent_graph_enumeration) ... ok\ntest_happy_regions_and_independent_rank (__main__.ReviewedCheckerRegressionTests.test_happy_regions_and_independent_rank) ... ok\ntest_imports_do_not_execute_checks (__main__.ReviewedCheckerRegressionTests.test_imports_do_not_execute_checks) ... ok\ntest_lineon_8200_paths_against_collision_oracle (__main__.ReviewedCheckerRegressionTests.test_lineon_8200_paths_against_collision_oracle) ... ok\ntest_lineon_invalid_domains_and_exact_curvature (__main__.ReviewedCheckerRegressionTests.test_lineon_invalid_domains_and_exact_curvature) ... ok\ntest_local_net_boundaries (__main__.ReviewedCheckerRegressionTests.test_local_net_boundaries) ... ok\ntest_normalized_concurrence_off_unit_circle (__main__.ReviewedCheckerRegressionTests.test_normalized_concurrence_off_unit_circle) ... ok\ntest_railway_result_short_circuits (__main__.ReviewedCheckerRegressionTests.test_railway_result_short_circuits) ... ok\ntest_reeh_matrix_and_site_boundaries (__main__.ReviewedCheckerRegressionTests.test_reeh_matrix_and_site_boundaries) ... ok\ntest_refinement_bounds_group_and_repeatability (__main__.ReviewedCheckerRegressionTests.test_refinement_bounds_group_and_repeatability) ... ok\ntest_rice_and_rewrite_invalid_inputs (__main__.ReviewedCheckerRegressionTests.test_rice_and_rewrite_invalid_inputs) ... ok\ntest_rt_exact_certificates_and_subdivision (__main__.ReviewedCheckerRegressionTests.test_rt_exact_certificates_and_subdivision) ... ok\ntest_strong_coupling_phase_and_domains (__main__.ReviewedCheckerRegressionTests.test_strong_coupling_phase_and_domains) ... ok\ntest_wilson_determinant_against_bareiss (__main__.ReviewedCheckerRegressionTests.test_wilson_determinant_against_bareiss) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 27.767s\n\nOK\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "dag/derivations/implementation/tests/test_foc035_lp_certificates.py"
+      ],
+      "returncode": 0,
+      "stdout": "....................                                                     [100%]\n20 passed in 5.73s\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "dag/derivations/implementation/tests/test_foc035_observer_presheaf.py::test_independent_check_recomputes_the_numbers"
+      ],
+      "returncode": 0,
+      "stdout": ".                                                                        [100%]\n1 passed in 6.76s\n",
+      "stderr": ""
+    }
+  ],
+  "dependency_sha256": {
+    "dag/derivations/implementation/checker_support/boundary.py": "80bc02d14a92fded8dffdecee50e5cafb8eebe5ac34b11c56197950f8442c708",
+    "dag/derivations/implementation/checker_support/cases.py": "0b49d210e9c6a80c4ec3f513a4ec75c5f9df47e407c4e7e150b228b243a3210b",
+    "dag/derivations/implementation/checker_support/cech_complex.py": "6f973fc65d6fa66ebb9078c6cc1af60683a5150b97b5510ca853517b650227dd",
+    "dag/derivations/implementation/checker_support/domains.py": "eda1a8c3119462269574e2045d1af908061db2df23a9d1dc9e8f25aa17b33c73",
+    "dag/derivations/implementation/checker_support/empirical_model.py": "612562ec192efe40b5b9a0bb151486d4e77caf399bd853d2da712f5ca465172c",
+    "dag/derivations/implementation/checker_support/exact_linear_program.py": "c771280ccd6473deaa011e37ca22c3e1856ccb9fbd2025580c81b87a0513f65f",
+    "dag/derivations/implementation/checker_support/gaussian_matrix2.py": "df37dd6ab6204096f9bd154340591fc859ded52a5566ad228ec71063e12f5693",
+    "dag/derivations/implementation/checker_support/gaussian_rational.py": "82d19219de482a89cf5ad17b5b5d3a13dde8589705c4e8beacd6eaa083d40b76",
+    "dag/derivations/implementation/checker_support/happy_boundary.py": "5b5d7a13c37cdadc7272e2255c71355b0d58a69b8c94fc7fa8079746b3c7190b",
+    "dag/derivations/implementation/checker_support/linear_program_certificate.py": "cfe2167737de71125118fb749a6e9ba5a2501cbee49ebc7828d2d55cc81636dc",
+    "dag/derivations/implementation/checker_support/measurement_scenario.py": "c441ba2036eca8083869d4b0fb4a49fdbc84638ca29b3cd2e90f8a07b5d71a3c",
+    "dag/derivations/implementation/checker_support/mutation_case.py": "b9e2e9e560a42cad70c9d61611d17279e5ceac7bd08d529c79f4363324d59d3a",
+    "dag/derivations/implementation/checker_support/outcome.py": "b9aec1bf9505b6deb48be3bde206c8466b129dc939abe7f430830e43126bc42d",
+    "dag/derivations/implementation/checker_support/rational_matrix.py": "91a6d2d7ac3cdf7693ff863075046fc8dc9a6843fcc9c564a890b942c076b1ce",
+    "dag/derivations/implementation/checker_support/simplex_tableau.py": "c5254540e60b3bd68f8bd7776162878d6a919724f88b2098f9874bb980d2c145",
+    "dag/derivations/implementation/checker_support/wilson_operator.py": "6f0778a64a1fbb68e179005643278b3322d313de98c26659d180cba1fa340015",
+    "dag/derivations/implementation/mypy.ini": "5165f5293fae5f397d99c840184e5a118ce2a0559c178865285082fa91c05bb0",
+    "dag/derivations/implementation/checker_tests/requirements.txt": "d3e1ca5603559ea4d8a3c7bae2002e4c7232673dd81fad7281d3bd6f877946fa",
+    ".github/workflows/reviewed-checkers.yml": "df43fb4d1f7b407d4186900a33564894cad687079e1f1d9de00f3d2069f86b8a",
+    "lean4/LggrFiniteResults.lean": "ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de",
+    "dag/derivations/implementation/tests/test_foc035_lp_certificates.py": "27173d70314e05d9762b4b180d6ceb9ccf3c7e5c55dc40a5c965cfbd9811fb79",
+    "dag/derivations/implementation/tests/test_foc035_observer_presheaf.py": "66148a006577647bc2bd17c8f113a125215d40d946a9be29ba9325051e04828b"
+  }
+}

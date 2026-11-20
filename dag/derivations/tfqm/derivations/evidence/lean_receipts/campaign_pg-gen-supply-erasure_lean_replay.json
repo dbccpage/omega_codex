@@ -1,0 +1,288 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "source_base": "7a666b26da10a2ea6daf5e4309a4d6799a6bb1e5",
+  "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e",
+  "checked_at": "2026-10-23T05:36:43.389045+00:00",
+  "proof_boundary": "Five-field array/copy/sealed-source mathematical interpreter representation for every event and finite history, including optional failure and token-aware state-dependent erasure; no CPython/Rust runtime or Alpha responder refinement.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "093bd61cd0fb055ee2e9a35171e09cb1b199b61f11def6b074620f5b5debcbb3",
+    "command": "lake build GenesisReplayRefinement",
+    "cwd": "lean4",
+    "library": "GenesisReplayRefinement (non-default lean_lib)",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "results": [
+      {
+        "module": "GenesisReplayRefinement",
+        "dag_node": "PG-GEN-SUPPLY-ERASURE",
+        "source": "lean4/GenesisReplayRefinement.lean",
+        "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e",
+        "sha256": "1fd113d89dc5cb36bf2638cd761c5fb02043d1f4f5476a0f6ffc5b6cc6f24c2c",
+        "exit_code": 0,
+        "anchors": [
+          "GenesisReplayRefinement.source_copy",
+          "GenesisReplayRefinement.copy_source",
+          "GenesisReplayRefinement.source_copy_event",
+          "GenesisReplayRefinement.copy_source_event",
+          "GenesisReplayRefinement.sourceRegime_injective",
+          "GenesisReplayRefinement.copy_step_commutes",
+          "GenesisReplayRefinement.copy_replay_commutes",
+          "GenesisReplayRefinement.decode_encode",
+          "GenesisReplayRefinement.encode_decode",
+          "GenesisReplayRefinement.decode_injective",
+          "GenesisReplayRefinement.arrayInsert_toList",
+          "GenesisReplayRefinement.array_step_commutes",
+          "GenesisReplayRefinement.array_replay_commutes",
+          "GenesisReplayRefinement.array_replay_exact",
+          "GenesisReplayRefinement.array_failure_exact",
+          "GenesisReplayRefinement.source_supply_no_op",
+          "GenesisReplayRefinement.array_supply_no_op",
+          "GenesisReplayRefinement.source_supply_erasure",
+          "GenesisReplayRefinement.array_supply_erasure",
+          "GenesisReplayRefinement.token_array_replay",
+          "GenesisReplayRefinement.secondRegime_injective",
+          "GenesisReplayRefinement.second_step_commutes",
+          "GenesisReplayRefinement.source_step_nondecreasing",
+          "GenesisReplayRefinement.source_change_strict",
+          "GenesisReplayRefinement.reading_arrays",
+          "GenesisReplayRefinement.invalid_after_supply"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "GenesisReplayRefinement.source_copy": [],
+          "GenesisReplayRefinement.copy_source": [],
+          "GenesisReplayRefinement.source_copy_event": [],
+          "GenesisReplayRefinement.copy_source_event": [],
+          "GenesisReplayRefinement.sourceRegime_injective": [],
+          "GenesisReplayRefinement.copy_step_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.copy_replay_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.decode_encode": [
+            "propext"
+          ],
+          "GenesisReplayRefinement.encode_decode": [
+            "propext"
+          ],
+          "GenesisReplayRefinement.decode_injective": [
+            "propext"
+          ],
+          "GenesisReplayRefinement.arrayInsert_toList": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.array_step_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.array_replay_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.array_replay_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.array_failure_exact": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.source_supply_no_op": [
+            "propext"
+          ],
+          "GenesisReplayRefinement.array_supply_no_op": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.source_supply_erasure": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.array_supply_erasure": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.token_array_replay": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.secondRegime_injective": [
+            "propext"
+          ],
+          "GenesisReplayRefinement.second_step_commutes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.source_step_nondecreasing": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.source_change_strict": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.reading_arrays": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GenesisReplayRefinement.invalid_after_supply": [
+            "propext"
+          ]
+        },
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "hash_basis": "COMMITTED LF blob bytes, equal to the compiled source",
+        "output": "warning: mathlib: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\mathlib\nwarning: plausible: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\plausible\nwarning: LeanSearchClient: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\LeanSearchClient\nwarning: importGraph: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\importGraph\nwarning: proofwidgets: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\proofwidgets\nwarning: aesop: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\aesop\nwarning: Qq: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Qq\nwarning: batteries: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\batteries\nwarning: Cli: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Cli\n⚠ [1027/1039] Replayed Derivation.Erasure\nwarning: ../atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Erasure.lean:96:33: This simp argument is unused:\n  h\n\nHint: Omit it from the simp argument list.\n  [apply] simp [stepT, eraseEvent, stepE, TRegime.erase]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n⚠ [1037/1039] Replayed GenesisComputation\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.List.Infix` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisComputation.lean:383:19: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [List.countP_cons]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nwarning: GenesisComputation.lean:395:29: This simp argument is unused:\n  List.countP_cons\n\nHint: Omit it from the simp argument list.\n  [apply] simp [holes] at h\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:623:0: automatically included section variable(s) unused in theorem `GenesisComputation.mem_succList`:\n  [Fintype α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:647:10: This simp argument is unused:\n  h1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h2, h3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:647:14: This simp argument is unused:\n  h2\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h1, h3]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:647:18: This simp argument is unused:\n  h3\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h1, h2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisComputation.lean:723:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.reach`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:729:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.mono_bound`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:735:0: automatically included section variable(s) unused in theorem `GenesisComputation.ReachB.length_le`:\n  [Fintype α]\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype α] [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:906:0: automatically included section variable(s) unused in theorem `GenesisComputation.card_lt_two_pow_codeWidth`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:932:0: automatically included section variable(s) unused in theorem `GenesisComputation.enc_length`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nwarning: GenesisComputation.lean:944:0: automatically included section variable(s) unused in theorem `GenesisComputation.encodeWord_append`:\n  [DecidableEq α]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq α] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\ninfo: GenesisComputation.lean:1072:0: 'GenesisComputation.first_separation_replay' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1073:0: 'GenesisComputation.first_separation_pairwise' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1074:0: 'GenesisComputation.canonicalRegime_pairwise' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1075:0: 'GenesisComputation.Mark2.toDatum_bijective' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1076:0: 'GenesisComputation.separated_marks_not_collapsed' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1077:0: 'GenesisComputation.unarySep_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1078:0: 'GenesisComputation.pairwiseSeparated_iff' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1079:0: 'GenesisComputation.canonicalRegime_four_pairwise_decide' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1080:0: 'GenesisComputation.two_marks_without_forms_collapsed' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1081:0: 'GenesisComputation.Step.context' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1082:0: 'GenesisComputation.Reach.context' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1083:0: 'GenesisComputation.Reach.map' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1084:0: 'GenesisComputation.Reach.of_map' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1085:0: 'GenesisComputation.Step.exists_of_map' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1086:0: 'GenesisComputation.plug1_ofSplit' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1087:0: 'GenesisComputation.holes_ofSplit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1088:0: 'GenesisComputation.oneHole_iff_split' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1089:0: 'GenesisComputation.ofSplit_injective' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1090:0: 'GenesisComputation.genesis_context_count_n2_a3' does not depend on any axioms\ninfo: GenesisComputation.lean:1091:0: 'GenesisComputation.genesis_one_hole_count_n2_a3' does not depend on any axioms\ninfo: GenesisComputation.lean:1092:0: 'GenesisComputation.rtg_iff_mem_reachN_card' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1093:0: 'GenesisComputation.card_wordsLE' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1094:0: 'GenesisComputation.mem_succList' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1095:0: 'GenesisComputation.reachB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1096:0: 'GenesisComputation.decideReachB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1097:0: 'GenesisComputation.reachSet_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1098:0: 'GenesisComputation.ReachB.reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1099:0: 'GenesisComputation.Reach.exists_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1100:0: 'GenesisComputation.reach_iff_reachB_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1101:0: 'GenesisComputation.verdict_reachable_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1102:0: 'GenesisComputation.verdict_unreachable_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1103:0: 'GenesisComputation.verdict_boundExceeded_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1104:0: 'GenesisComputation.not_closed_of_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1105:0: 'GenesisComputation.closed_bounds_reach' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1106:0: 'GenesisComputation.replay_admitDatum_replicate' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1107:0: 'GenesisComputation.genesis_unbounded_admission' depends on axioms: [propext]\ninfo: GenesisComputation.lean:1108:0: 'GenesisComputation.stepE_data_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1109:0: 'GenesisComputation.supply_growth' depends on axioms: [propext, Quot.sound]\ninfo: GenesisComputation.lean:1110:0: 'GenesisComputation.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1111:0: 'GenesisComputation.encodeWord_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1112:0: 'GenesisComputation.decodeMarks_encodeMarks' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1113:0: 'GenesisComputation.encodeMarks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: GenesisComputation.lean:1114:0: 'GenesisComputation.encodeMarks_append' depends on axioms: [propext, Classical.choice, Quot.sound]\n⚠ [1038/1039] Replayed GenesisReplayRefinement\nwarning: GenesisReplayRefinement.lean: imports `Mathlib.Tactic.SplitIfs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: GenesisReplayRefinement.lean:63:105: This simp argument is unused:\n  GenesisComputation.GenesisCopy.insertNew\n\nHint: Omit it from the simp argument list.\n  [apply] simp [GenesisComputation.GenesisCopy.stepE, Derivation.stepE, sourceRegime, sourceEvent, Derivation.insertNew,\n    h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisReplayRefinement.lean:63:147: This simp argument is unused:\n  Derivation.insertNew\n\nHint: Omit it from the simp argument list.\n  [apply] simp [GenesisComputation.GenesisCopy.stepE, Derivation.stepE, sourceRegime, sourceEvent,\n    GenesisComputation.GenesisCopy.insertNew, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisReplayRefinement.lean:63:172: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:63:176: Unused tactic linter: `split_ifs` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:63:186: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:63:190: Unused tactic linter: `simp_all` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:66:172: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:69:172: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:72:172: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:63:176: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nwarning: GenesisReplayRefinement.lean:63:190: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nwarning: GenesisReplayRefinement.lean:66:172: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nwarning: GenesisReplayRefinement.lean:86:39: This simp argument is unused:\n  hx\n\nHint: Omit it from the simp argument list.\n  [apply] simp [← hs]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisReplayRefinement.lean:144:59: This simp argument is unused:\n  arrayInsert_toList\n\nHint: Omit it from the simp argument list.\n  [apply] simp [arrayStep, Derivation.stepE, decode, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisReplayRefinement.lean:167:39: This simp argument is unused:\n  hx\n\nHint: Omit it from the simp argument list.\n  [apply] simp [← hs]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisReplayRefinement.lean:251:91: This simp argument is unused:\n  Derivation.insertNew\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Derivation.stepE, SecondRun.Sealed.stepE, secondRegime, secondEvent, SecondRun.Sealed.insertNew, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisReplayRefinement.lean:251:113: This simp argument is unused:\n  SecondRun.Sealed.insertNew\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Derivation.stepE, SecondRun.Sealed.stepE, secondRegime, secondEvent, Derivation.insertNew, h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: GenesisReplayRefinement.lean:251:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:251:148: Unused tactic linter: `split_ifs` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:251:158: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:251:162: Unused tactic linter: `simp_all` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:254:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:257:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:260:144: Unused tactic linter: `<;>` should be replaced with `;` or be removed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: GenesisReplayRefinement.lean:251:148: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nwarning: GenesisReplayRefinement.lean:251:162: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nwarning: GenesisReplayRefinement.lean:254:144: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\ninfo: GenesisReplayRefinement.lean:287:0: 'GenesisReplayRefinement.source_copy' does not depend on any axioms\ninfo: GenesisReplayRefinement.lean:288:0: 'GenesisReplayRefinement.copy_source' does not depend on any axioms\ninfo: GenesisReplayRefinement.lean:289:0: 'GenesisReplayRefinement.source_copy_event' does not depend on any axioms\ninfo: GenesisReplayRefinement.lean:290:0: 'GenesisReplayRefinement.copy_source_event' does not depend on any axioms\ninfo: GenesisReplayRefinement.lean:291:0: 'GenesisReplayRefinement.sourceRegime_injective' does not depend on any axioms\ninfo: GenesisReplayRefinement.lean:292:0: 'GenesisReplayRefinement.copy_step_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:293:0: 'GenesisReplayRefinement.copy_replay_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:294:0: 'GenesisReplayRefinement.decode_encode' depends on axioms: [propext]\ninfo: GenesisReplayRefinement.lean:295:0: 'GenesisReplayRefinement.encode_decode' depends on axioms: [propext]\ninfo: GenesisReplayRefinement.lean:296:0: 'GenesisReplayRefinement.decode_injective' depends on axioms: [propext]\ninfo: GenesisReplayRefinement.lean:297:0: 'GenesisReplayRefinement.arrayInsert_toList' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:298:0: 'GenesisReplayRefinement.array_step_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:299:0: 'GenesisReplayRefinement.array_replay_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:300:0: 'GenesisReplayRefinement.array_replay_exact' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:301:0: 'GenesisReplayRefinement.array_failure_exact' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:302:0: 'GenesisReplayRefinement.source_supply_no_op' depends on axioms: [propext]\ninfo: GenesisReplayRefinement.lean:303:0: 'GenesisReplayRefinement.array_supply_no_op' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:304:0: 'GenesisReplayRefinement.source_supply_erasure' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:305:0: 'GenesisReplayRefinement.array_supply_erasure' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:306:0: 'GenesisReplayRefinement.token_array_replay' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:307:0: 'GenesisReplayRefinement.secondRegime_injective' depends on axioms: [propext]\ninfo: GenesisReplayRefinement.lean:308:0: 'GenesisReplayRefinement.second_step_commutes' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:309:0: 'GenesisReplayRefinement.source_step_nondecreasing' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:310:0: 'GenesisReplayRefinement.source_change_strict' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:311:0: 'GenesisReplayRefinement.reading_arrays' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:312:0: 'GenesisReplayRefinement.invalid_after_supply' depends on axioms: [propext]\ninfo: GenesisReplayRefinement.lean:313:0: 'Derivation.erase_step' depends on axioms: [propext, Quot.sound]\ninfo: GenesisReplayRefinement.lean:314:0: 'Derivation.erase_replay' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (1039 jobs).\n"
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "expected_declarations": [
+      "GenesisReplayRefinement.source_copy",
+      "GenesisReplayRefinement.copy_source",
+      "GenesisReplayRefinement.source_copy_event",
+      "GenesisReplayRefinement.copy_source_event",
+      "GenesisReplayRefinement.sourceRegime_injective",
+      "GenesisReplayRefinement.copy_step_commutes",
+      "GenesisReplayRefinement.copy_replay_commutes",
+      "GenesisReplayRefinement.decode_encode",
+      "GenesisReplayRefinement.encode_decode",
+      "GenesisReplayRefinement.decode_injective",
+      "GenesisReplayRefinement.arrayInsert_toList",
+      "GenesisReplayRefinement.array_step_commutes",
+      "GenesisReplayRefinement.array_replay_commutes",
+      "GenesisReplayRefinement.array_replay_exact",
+      "GenesisReplayRefinement.array_failure_exact",
+      "GenesisReplayRefinement.source_supply_no_op",
+      "GenesisReplayRefinement.array_supply_no_op",
+      "GenesisReplayRefinement.source_supply_erasure",
+      "GenesisReplayRefinement.array_supply_erasure",
+      "GenesisReplayRefinement.token_array_replay",
+      "GenesisReplayRefinement.secondRegime_injective",
+      "GenesisReplayRefinement.second_step_commutes",
+      "GenesisReplayRefinement.source_step_nondecreasing",
+      "GenesisReplayRefinement.source_change_strict",
+      "GenesisReplayRefinement.reading_arrays",
+      "GenesisReplayRefinement.invalid_after_supply",
+      "Derivation.erase_step",
+      "Derivation.erase_replay"
+    ],
+    "reported_declarations": [
+      "GenesisReplayRefinement.source_copy",
+      "GenesisReplayRefinement.copy_source",
+      "GenesisReplayRefinement.source_copy_event",
+      "GenesisReplayRefinement.copy_source_event",
+      "GenesisReplayRefinement.sourceRegime_injective",
+      "GenesisReplayRefinement.copy_step_commutes",
+      "GenesisReplayRefinement.copy_replay_commutes",
+      "GenesisReplayRefinement.decode_encode",
+      "GenesisReplayRefinement.encode_decode",
+      "GenesisReplayRefinement.decode_injective",
+      "GenesisReplayRefinement.arrayInsert_toList",
+      "GenesisReplayRefinement.array_step_commutes",
+      "GenesisReplayRefinement.array_replay_commutes",
+      "GenesisReplayRefinement.array_replay_exact",
+      "GenesisReplayRefinement.array_failure_exact",
+      "GenesisReplayRefinement.source_supply_no_op",
+      "GenesisReplayRefinement.array_supply_no_op",
+      "GenesisReplayRefinement.source_supply_erasure",
+      "GenesisReplayRefinement.array_supply_erasure",
+      "GenesisReplayRefinement.token_array_replay",
+      "GenesisReplayRefinement.secondRegime_injective",
+      "GenesisReplayRefinement.second_step_commutes",
+      "GenesisReplayRefinement.source_step_nondecreasing",
+      "GenesisReplayRefinement.source_change_strict",
+      "GenesisReplayRefinement.reading_arrays",
+      "GenesisReplayRefinement.invalid_after_supply",
+      "Derivation.erase_step",
+      "Derivation.erase_replay"
+    ],
+    "declaration_count": 28,
+    "new_declaration_count": 26,
+    "unexpected_axioms": []
+  },
+  "source_dependencies": [
+    {
+      "source": "lean4/GenesisComputation.lean",
+      "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
+      "hash_basis": "committed raw blob bytes",
+      "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Basic.lean",
+      "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "hash_basis": "committed raw blob bytes",
+      "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Erasure.lean",
+      "sha256": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+      "hash_basis": "committed raw blob bytes",
+      "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/Derivation/Inertia.lean",
+      "sha256": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+      "hash_basis": "committed raw blob bytes",
+      "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/SecondRun/Kernel.lean",
+      "sha256": "274e62062c31cc5f1244183f44b29db12b44e9808287f4669e4c530686211490",
+      "hash_basis": "committed raw blob bytes",
+      "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e"
+    },
+    {
+      "source": "atlas/papers/finite_obstruction_calculus/genesis/lean4/SecondRun/Run.lean",
+      "sha256": "bf29bf397be25c76b7f1c0173fe4cec06f932d900d9021ad3eb5f0a08c0b5c15",
+      "hash_basis": "committed raw blob bytes",
+      "source_commit": "4f9c4599b08464d1b855bf7eefbc0f19f3d0f39e"
+    }
+  ],
+  "sealed_source": {
+    "repository": "dbccpage/19L57G1",
+    "commit": "3100c4ed5ce70d2b6cff6d2ccd3b0251cf918d0a",
+    "path": "lean4/Derivation/Basic.lean",
+    "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1",
+    "sha256": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "local_bytes_equal_fetched_blob": true
+  },
+  "compilation_scope": {
+    "compiled": [
+      "GenesisComputation",
+      "Derivation.Basic",
+      "Derivation.Erasure",
+      "Derivation.Inertia",
+      "SecondRun.Kernel",
+      "SecondRun.Run",
+      "GenesisReplayRefinement",
+      "Lake configuration"
+    ],
+    "not_rebuilt": [
+      "default FiniteQuantum library",
+      "Mathlib dependencies",
+      "any PR #203 or #207 module"
+    ],
+    "warnings": "Legacy/module import and unused-tactic/simp warnings retained. No admission or custom axiom in the successful build.",
+    "initial_attempts": "Namespace aliases and guard-normalization proof attempts failed before the successful build; no failed output certifies a theorem."
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

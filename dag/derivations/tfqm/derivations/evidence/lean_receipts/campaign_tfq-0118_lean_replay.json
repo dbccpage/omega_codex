@@ -1,0 +1,86 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "TFQ-0118",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "CyclicInclusionCharacterSums",
+        "dag_node": "TFQ-0118",
+        "source": "lean4/CyclicInclusionCharacterSums.lean",
+        "sha256": "df0383231da037f8b47a08db8e33d7afd0c46ffda4d6c8fd365e61512e69f761",
+        "sha256_after_build": "df0383231da037f8b47a08db8e33d7afd0c46ffda4d6c8fd365e61512e69f761",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "CyclicInclusionCharacterSums.dyadicInclude_injective",
+          "CyclicInclusionCharacterSums.dyadicInclude_add_mod_hom",
+          "CyclicInclusionCharacterSums.dyadicInclude_misses_odd_residue",
+          "CyclicInclusionCharacterSums.z4_character_point_projector_exact",
+          "CyclicInclusionCharacterSums.z4_characters_separate_distinct_points",
+          "CyclicInclusionCharacterSums.discretization_defect_closed_form",
+          "CyclicInclusionCharacterSums.discretization_defect_strictly_positive_for_all_finite_N",
+          "CyclicInclusionCharacterSums.discretization_defect_dyadic_budget_table",
+          "CyclicInclusionCharacterSums.quartic_superposition_defect_identity",
+          "CyclicInclusionCharacterSums.quartic_superposition_at_unit_iff_free"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "CyclicInclusionCharacterSums.dyadicInclude_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CyclicInclusionCharacterSums.dyadicInclude_add_mod_hom": [
+            "propext"
+          ],
+          "CyclicInclusionCharacterSums.dyadicInclude_misses_odd_residue": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CyclicInclusionCharacterSums.z4_character_point_projector_exact": [
+            "propext"
+          ],
+          "CyclicInclusionCharacterSums.z4_characters_separate_distinct_points": [
+            "propext",
+            "Quot.sound"
+          ],
+          "CyclicInclusionCharacterSums.discretization_defect_closed_form": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CyclicInclusionCharacterSums.discretization_defect_strictly_positive_for_all_finite_N": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CyclicInclusionCharacterSums.discretization_defect_dyadic_budget_table": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CyclicInclusionCharacterSums.quartic_superposition_defect_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CyclicInclusionCharacterSums.quartic_superposition_at_unit_iff_free": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
