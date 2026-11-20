@@ -153,6 +153,7 @@ def align_paper_package(paper_dir: Path) -> list[str]:
     replacements = {
         "{{PAPER_TITLE}}": title,
         "{{LAYER}}": "FOC",
+        "{{PUBLICATION_DATE}}": datetime.date.today().isoformat(),
         "{{PAPER_DESCRIPTION_HTML}}": f"Preprint and mechanized formal proofs for {title}.",
     }
     added = []

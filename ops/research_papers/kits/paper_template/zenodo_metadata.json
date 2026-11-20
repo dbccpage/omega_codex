@@ -2,6 +2,7 @@
   "title": "{{PAPER_TITLE}}",
   "upload_type": "publication",
   "publication_type": "preprint",
+  "publication_date": "{{PUBLICATION_DATE}}",
   "description": "<p>{{PAPER_DESCRIPTION_HTML}}</p>",
   "creators": [
     {

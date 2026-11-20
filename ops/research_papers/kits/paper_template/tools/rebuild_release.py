@@ -21,7 +21,6 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 LINE = re.compile(r"^([0-9a-f]{64})  (.+)$")
-ZIP_DATE = (*datetime.date.today().timetuple()[:3], 12, 0, 0)
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -145,11 +144,20 @@ def archive_path(package: Path) -> Path:
         return archives[0]
     if archives:
         raise ValueError(f"expected one regular release ZIP, found {[p.name for p in archives]}")
-    return package / f"{package.name}_{datetime.date.today().isoformat()}.zip"
+    return dated_archive_path(package)
 
 
 def dated_archive_path(package: Path) -> Path:
-    return package / f"{package.name}_{datetime.date.today().isoformat()}.zip"
+    metadata = package / "zenodo_metadata.json"
+    day = datetime.date.today()
+    if metadata.exists():
+        raw = json.loads(metadata.read_text(encoding="utf-8")).get("publication_date")
+        if not isinstance(raw, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+            raise ValueError("zenodo_metadata.json requires an ISO publication_date (YYYY-MM-DD)")
+        day = datetime.date.fromisoformat(raw)
+    if not 1980 <= day.year <= 2107:
+        raise ValueError("publication_date is outside the ZIP timestamp range (1980–2107)")
+    return package / f"{package.name}_{day.isoformat()}.zip"
 
 
 def zip_date_from_name(package: Path, archive: Path) -> tuple[int, int, int, int, int, int]:
@@ -166,6 +174,7 @@ def refresh(package: Path, includes: tuple[str, ...] = ()) -> None:
         raise ValueError("expected at most one regular release ZIP before refresh")
     for old in old_archives:
         zip_date_from_name(package, old)
+    target_archive = dated_archive_path(package)
     manifest = package / "MANIFEST.sha256"
     sums = package / "SHA256SUMS"
     for control in (manifest, sums):
@@ -179,7 +188,6 @@ def refresh(package: Path, includes: tuple[str, ...] = ()) -> None:
     archive_entries = list(sums_entries)
     archive_entries.append((sums.name, sha256_file(sums)))
     archive_entries.sort(key=lambda item: item[0])
-    target_archive = dated_archive_path(package)
     build_archive(package, target_archive, archive_entries)
     for old in old_archives:
         if old != target_archive:
@@ -197,7 +205,7 @@ def build_archive(
         with zipfile.ZipFile(
             temporary, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9
         ) as archive:
-            _write_archive_entries(archive, package, entries, ZIP_DATE)
+            _write_archive_entries(archive, package, entries, zip_date_from_name(package, archive_path_))
         temporary.replace(archive_path_)
     finally:
         temporary.unlink(missing_ok=True)

@@ -10,6 +10,7 @@ import sys
 import tempfile
 import tomllib
 import unittest
+import zipfile
 from pathlib import Path
 from unittest.mock import patch
 
@@ -55,6 +56,23 @@ class PaperAuthoringTests(unittest.TestCase):
         )
         self.assertEqual(status, 1, output)
         self.assertFalse((destination / "another_monograph.md").exists())
+
+    def test_backdated_release_is_reproducible(self):
+        package = self.root / "backdated"
+        status, output = self.cli(
+            "edition", "scaffold", "--dest", package, "--slug", "backdated",
+            "--title", "Backdated", "--date", "2020-02-29",
+        )
+        self.assertEqual(status, 0, output)
+        command = [sys.executable, str(package / "tools/rebuild_release.py"), str(package)]
+        subprocess.run(command, check=True, capture_output=True)
+        path = package / "backdated_2020-02-29.zip"
+        first = path.read_bytes()
+        with zipfile.ZipFile(path) as archive:
+            self.assertTrue(all(member.date_time[:3] == (2020, 2, 29) for member in archive.infolist()))
+        subprocess.run(command, check=True, capture_output=True)
+        self.assertEqual(path.read_bytes(), first)
+        subprocess.run([*command, "--check"], check=True, capture_output=True)
 
     def test_path_like_slug_is_refused_before_writing(self):
         destination = self.root / "new"
