@@ -16,7 +16,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Derivation DAG Nodes Audited | 3646 | 100.0% |
 | Unconditionally Perfected Nodes | 768 | 21.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 23 | 0.6% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2854 | 78.3% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2855 | 78.3% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -25,7 +25,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Total Missing Mutation Test Prescriptions | 2018 | N/A |
 | **Grand Total Cataloged Test Prescriptions** | **8366** | **100.0%** |
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 232 | not missing |
-| Existing Tests, Execution Evidence Insufficient | 212 | not missing |
+| Existing Tests, Execution Evidence Insufficient | 213 | not missing |
 
 Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
@@ -42,7 +42,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 ### VULN-02: Mechanization Facet Inflation in WDP Layer 6 and Host Admissions
 
 - **Severity**: `HIGH`
-- **Affected Files**: `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs, code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs, dag/derivation_dag.json`
+- **Affected Files**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs, code/rust/checks/checks_g07/src/bin/check_admission_replay.rs, dag/derivation_dag.json`
 - **Description**: Exactly 26 nodes (host admission OWE-01 and 25 derived nodes in WDP Layer 6: DER-31, DER-32, DER-34 through DER-56) declare python_checks restricted to scripts/check_primitive_difference.py and scripts/check_admission_replay.py. These scripts only verify Lean toolchain compilation hashes and inspect #print axioms. There is zero executable Python code performing numerical simulation or runtime property testing for discrete Gauss-Bonnet splits (DER-53), cochain window trichotomy (DER-54), pentachoron monopoles (DER-55), rooted tree gauge normalization (DER-47), sparse chain transport norms (DER-48), or primal-dual repair quotients (DER-50, DER-51).
 - **Epistemic Impact**: 24 of the 52 nodes classified as PERFECTED in the tri-partite correspondence audit have never been executed or tested in Python; their mechanization facet is administrative meta-validation rather than behavioral execution.
 - **Remediation**: Author dedicated Python calculation modules and property-based test suites in tests/ covering each mathematical structure in WDP Layer 6.
@@ -5069,7 +5069,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (36 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (37 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -6044,6 +6044,16 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-15051` — HYPOTHESIS-H-CERTIFICATE-BOUNDARY: Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g07/tests/test_engine_obstruction_gate.rs', 'code/rust/src/checks/checks_g09/tests/test_engine_certificate_boundary.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 0_HOST_AND_ADMISSIONS (6 Nodes)
 
 #### `OWE-01` — S0-HOST-SUBSTRATE: Constructive Type-Theoretic Host Substrate (S0)
@@ -6063,7 +6073,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
-- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1074.
+- *Integration Seams*: Incoming edges: 0, Outgoing edges: 1075.
 - *Admission Traceability*: Declared unpriced admissions: ['S0_lean_core_host'].
 
 **Missing Unit Tests**:
@@ -9647,7 +9657,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
-- [Adversary 1 - Formal Soundness] (1) weakening mutants that keep the statement true, to show which OWE-41 hypotheses the refutation needs; the five falsifying mutants of code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs exist.
+- [Adversary 1 - Formal Soundness] (1) weakening mutants that keep the statement true, to show which OWE-41 hypotheses the refutation needs; the five falsifying mutants of code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs exist.
 - [Adversary 2 - Mechanization] Weakening mutants that keep the statement true (for example dropping the LoopFree hypothesis) to show which hypotheses the refutation uses.
 
 **Existing Tests: Execution Evidence**:
@@ -19544,7 +19554,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-3485` — INTAKE-3485: Complete MUB set in d=9: 10 bases with 450 orthonormality checks and 3646 cross checks pass exactly; d=8 …
+#### `OWE-3485` — INTAKE-3485: Complete MUB set in d=9: 10 bases with 450 orthonormality checks and 3645 cross checks pass exactly; d=8 …
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -21330,7 +21340,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `OWE-3646` — INTAKE-3646: Some optimal residual is supported on at most |E|-rank B edges (basic feasible solution); other optima may …
+#### `OWE-3645` — INTAKE-3645: Some optimal residual is supported on at most |E|-rank B edges (basic feasible solution); other optima may …
 
 - **Layer**: `6_OWED_BRIDGES` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -56519,7 +56529,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Mutants of bump and of rho_step
-- [Adversary 1 - Formal Soundness] enumeration mutants of the finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py). The density-coefficient theorems have statement mutants M10 to M15 in code/rust/src/checks/checks_g09/tests/test_discrete_fisher_mutations.rs.
+- [Adversary 1 - Formal Soundness] enumeration mutants of the finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py). The density-coefficient theorems have statement mutants M10 to M15 in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs.
 - [Adversary 2 - Mechanization] Mutants of bump and of rho_step.
 - [Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_discrete_fisher.py.
 
@@ -56693,7 +56703,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 #### `DER-9127` — LGGR-F2-INTERVAL-DOMAIN: LGGR F2: interval curves and extension-independent interior derivatives
 
-- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Layer**: `3_FINITE_OBSTRUCTION_AND_GAUGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 24 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g09/tests/test_f2_interval_domain.rs', 'code/rust/src/checks/checks_g09/tests/test_f2_registration.rs']`
 
 **Key Adversarial Vulnerabilities**:
@@ -56729,7 +56739,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Existing Tests: Execution Evidence**:
 - `code/rust/src/checks/checks_g09/tests/test_f2_interval_domain.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
-- `code/rust/src/checks/checks_g09/tests/test_f2_registration.rs`: `MUTATION_EXECUTION_VERIFIED` (sufficient)
+- `code/rust/src/checks/checks_g09/tests/test_f2_registration.rs`: `GATED_RECEIPT_STALE` (insufficient)
 
 ---
 
@@ -60743,7 +60753,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-380` | `ENGINE-ATTESTATION-EXPIRY` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-381` | `ENGINE-FPR-NONIDENTIFICATION` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-382` | `ENGINE-FDP-POOLING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-9127` | `LGGR-F2-INTERVAL-DOMAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 24 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-9127` | `LGGR-F2-INTERVAL-DOMAIN` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `NON_PERFECTED` | 24 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-383` | `ENGINE-EFFECT-ACK-CRASH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-9132` | `LGGR-F3-CONDITIONAL-SINGLE-CROSSING` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `CONDITIONALLY_PERFECTED` | 20 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-204` | `LGGR-F3-MEAN-VALUE-HOST` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
@@ -61478,7 +61488,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `OWE-3642` | `INTAKE-3642` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3643` | `INTAKE-3643` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3644` | `INTAKE-3644` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
-| `OWE-3646` | `INTAKE-3646` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
+| `OWE-3645` | `INTAKE-3645` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3646` | `INTAKE-3646` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3647` | `INTAKE-3647` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `OWE-3648` | `INTAKE-3648` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -63718,6 +63728,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-15041` | `HYPOTHESIS-H-T3-HAPPY-JOINT-AUDIT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 138 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-15042` | `HYPOTHESIS-H-T3-HAPPY-MECHANISMS-ORBITS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `PERFECTED` | 44 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-15050` | `HYPOTHESIS-H-T4-ENGINE-OBSTRUCTION-GATE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-15051` | `HYPOTHESIS-H-CERTIFICATE-BOUNDARY` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16001` | `LGGR-C01-A-COLLISION-REFUTES-EVERY-DECODER` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16002` | `LGGR-C02-DECODER-OR-COLLISION-DICHOTOMY-ON-A-FINI` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16003` | `LGGR-C03-POSTPROCESSING-PRESERVES-COLLISIONS` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 0 | NO | 0 | 0 | 0 | 0 | **0** |
@@ -63817,8 +63828,3 @@ To systematically address the test gap without premature test suites during Mile
 4. **Phase 4: Admission Closure and Graph Re-wiring**
    - Explicitly wire open bridges `OWE-05`, `OWE-06`, and `OWE-10` to downstream consumers.
    - Propagate conditional bridge debt `OWE-08` from `DER-22` into `DER-49`.
-
-
-## H integration supplement
-
-DER-15051: bounded independent certificate checks; clean H replay retained. DER-9127: corrected historical lookup; older execution receipt stale. Lean execution is deferred. Current counts and complete node rows are in test_gap_catalog.json.

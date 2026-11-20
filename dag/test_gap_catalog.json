@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3646 Derivation DAG Nodes",
-  "generated_at": "2026-11-20T08:04:50.599596+00:00",
+  "generated_at": "2026-11-20T13:36:38.179779+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3645 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3646 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -39,8 +39,8 @@
       "title": "Mechanization Facet Inflation in WDP Layer 6 and Host Admissions",
       "severity": "HIGH",
       "affected_files": [
-        "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
-        "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+        "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+        "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
         "dag/derivation_dag.json"
       ],
       "description": "Exactly 26 nodes (host admission OWE-01 and 25 derived nodes in WDP Layer 6: DER-31, DER-32, DER-34 through DER-56) declare python_checks restricted to scripts/check_primitive_difference.py and scripts/check_admission_replay.py. These scripts only verify Lean toolchain compilation hashes and inspect #print axioms. There is zero executable Python code performing numerical simulation or runtime property testing for discrete Gauss-Bonnet splits (DER-53), cochain window trichotomy (DER-54), pentachoron monopoles (DER-55), rooted tree gauge normalization (DER-47), sparse chain transport norms (DER-48), or primal-dual repair quotients (DER-50, DER-51).",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 1074.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 1075.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -31340,7 +31340,7 @@
       ],
       "missing_mutation_tests": [
         "[Adversary 1 - Formal Soundness] Mutants of bump and of rho_step",
-        "[Adversary 1 - Formal Soundness] enumeration mutants of the finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py). The density-coefficient theorems have statement mutants M10 to M15 in code/rust/src/checks/checks_g09/tests/test_discrete_fisher_mutations.rs.",
+        "[Adversary 1 - Formal Soundness] enumeration mutants of the finite check checks_g07::check_discrete_fisher (formerly scripts/check_discrete_fisher.py). The density-coefficient theorems have statement mutants M10 to M15 in code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs.",
         "[Adversary 2 - Mechanization] Mutants of bump and of rho_step.",
         "[Adversary 2 - Mechanization] Enumeration mutation tests of scripts/check_discrete_fisher.py."
       ],
@@ -31888,7 +31888,7 @@
         "[Adversary 2 - Mechanization] End-to-end receipt regeneration and verification."
       ],
       "missing_mutation_tests": [
-        "[Adversary 1 - Formal Soundness] (1) weakening mutants that keep the statement true, to show which OWE-41 hypotheses the refutation needs; the five falsifying mutants of code/rust/src/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs exist.",
+        "[Adversary 1 - Formal Soundness] (1) weakening mutants that keep the statement true, to show which OWE-41 hypotheses the refutation needs; the five falsifying mutants of code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs exist.",
         "[Adversary 2 - Mechanization] Weakening mutants that keep the statement true (for example dropping the LoopFree hypothesis) to show which hypotheses the refutation uses."
       ],
       "existing_tests_execution_evidence": [
@@ -33781,49 +33781,49 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
@@ -33872,49 +33872,49 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_five_trace.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
@@ -34310,49 +34310,49 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
@@ -34414,25 +34414,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
@@ -34488,25 +34488,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_full_residual.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
@@ -34562,25 +34562,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -34636,25 +34636,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -34710,25 +34710,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -34784,25 +34784,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -34858,25 +34858,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -34932,25 +34932,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35006,25 +35006,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35080,25 +35080,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35154,25 +35154,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35228,25 +35228,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35302,25 +35302,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35376,25 +35376,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35450,25 +35450,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35524,25 +35524,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35598,25 +35598,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35672,25 +35672,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35746,25 +35746,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35820,25 +35820,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -35894,25 +35894,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
           "execution_status": "GATED_RECEIPT_STALE",
           "sufficient": false
         }
@@ -36075,25 +36075,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
@@ -36148,25 +36148,25 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs",
-          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs.",
+          "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs.",
           "execution_status": "MUTATION_EXECUTION_VERIFIED",
           "sufficient": true
         }
@@ -37954,31 +37954,31 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         }
@@ -38028,31 +38028,31 @@
       "existing_tests_execution_evidence": [
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs",
-          "item": "[Adversary 2 - Mechanization] Run code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs.",
+          "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs",
-          "item": "[Adversary 1 - Formal Soundness] Run code/rust/src/checks/checks_g09/tests/test_lggr_epk.rs.",
+          "item": "[Adversary 1 - Formal Soundness] Run code/rust/checks/checks_g09/tests/test_lggr_epk.rs.",
           "execution_status": "UNGATED_NOT_EXECUTED_BY_AUDIT",
           "sufficient": false
         }
@@ -155322,6 +155322,54 @@
       ],
       "adversarial_review": "PENDING"
     },
+    "DER-15051": {
+      "id": "DER-15051",
+      "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
+      "layer": "5_INTERNAL_METATHEORY",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)",
+      "current_coverage": {
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/rust/src/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+          "code/rust/src/checks/checks_g09/tests/test_engine_certificate_boundary.rs"
+        ],
+        "standalone_rust_mechanization": true,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 0
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [
+        {
+          "check": "code/rust/src/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
+          "item": "Gated suite execution evidence.",
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
+        }
+      ],
+      "adversarial_review": "PENDING"
+    },
     "DER-16001": {
       "id": "DER-16001",
       "code": "LGGR-C01-A-COLLISION-REFUTES-EVERY-DECODER",
@@ -158435,54 +158483,6 @@
       "missing_end_to_end_tests": [],
       "missing_mutation_tests": [],
       "existing_tests_execution_evidence": [],
-      "adversarial_review": "PENDING"
-    },
-    "DER-15051": {
-      "id": "DER-15051",
-      "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
-      "layer": "5_INTERNAL_METATHEORY",
-      "bucket": "DERIVED",
-      "tripartite_status": "PERFECTED",
-      "status_detail": "LEAN4_AND_RUST_VERIFIED",
-      "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)",
-      "current_coverage": {
-        "lean_theorems_count": 9,
-        "rust_checks": [
-          "code/rust/src/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
-          "code/rust/src/checks/checks_g09/tests/test_engine_certificate_boundary.rs"
-        ],
-        "standalone_rust_mechanization": true,
-        "meta_validation_only": false,
-        "incoming_edge_count": 2,
-        "outgoing_edge_count": 0
-      },
-      "adversary_1_findings": {
-        "role": "Formal Soundness and Mathematical Prose",
-        "soundness_critique": "",
-        "prose_vs_code": "",
-        "boundaries_and_assumptions": ""
-      },
-      "adversary_2_findings": {
-        "role": "Mechanization and Integration Architecture",
-        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
-      },
-      "key_adversarial_vulnerabilities": [
-        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
-      ],
-      "missing_unit_tests": [],
-      "missing_integration_tests": [],
-      "missing_end_to_end_tests": [],
-      "missing_mutation_tests": [],
-      "existing_tests_execution_evidence": [
-        {
-          "check": "code/rust/src/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
-          "item": "Gated suite execution evidence.",
-          "execution_status": "MUTATION_EXECUTION_VERIFIED",
-          "sufficient": true
-        }
-      ],
       "adversarial_review": "PENDING"
     }
   }
