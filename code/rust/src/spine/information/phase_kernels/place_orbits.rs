@@ -34,7 +34,7 @@ fn normalize(table: &Table, order: &[usize]) -> Table {
         .collect()
 }
 
-/// Least table in the gauge, global-phase and simultaneous site-permutation orbit.
+/// Lexicographically least first-column-zero normalized table over all simultaneous site permutations.
 /// Invalid shapes, composite orders, and out-of-range exponents return None.
 pub fn representative(table: &Table) -> Option<Table> {
     let p = table.len();
