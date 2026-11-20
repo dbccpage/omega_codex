@@ -1,0 +1,285 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+      "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Fixed small dimensions (d <= 4, n m <= 15) only; the all-dimension result is the proof in TFQ-0410 to TFQ-0413, not this code.",
+      "Exact Q(i) arithmetic; no floating point, no SVD.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-tensor-composition-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+        "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+      },
+      {
+        "path": "dag/derivations/evidence/tensor_composition/mutation_receipt.json",
+        "sha256": "ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624"
+      },
+      {
+        "path": "governance/tfqm/SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).",
+    "role": "Integration tests",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac",
+    "subject": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+    "rebind_note": "Relocated package. Existing evidence and assessment retained."
+  },
+  "contract_history": [
+    {
+      "bytes": 1846,
+      "original_paths": [
+        "code/rust/src/tensor_composition/tests/witnesses.contract.score.yaml#tensor-composition-2026-11-13-witnesses.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tensor_composition/tests/witnesses.rs\",\n    \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed small dimensions (d <= 4, n m <= 15) only; the all-dimension result is the proof in TFQ-0410 to TFQ-0413, not this code.\",\n    \"Exact Q(i) arithmetic; no floating point, no SVD.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-tensor-composition-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/tensor_composition/tests/witnesses.rs\",\n      \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n    },\n    {\n      \"path\": \"evidence/tensor_composition/mutation_receipt.json\",\n      \"sha256\": \"ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\",\n  \"subject\": \"code/rust/src/tensor_composition/tests/witnesses.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tensor_composition/tests/witnesses.rs",
+          "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed small dimensions (d <= 4, n m <= 15) only; the all-dimension result is the proof in TFQ-0410 to TFQ-0413, not this code.",
+          "Exact Q(i) arithmetic; no floating point, no SVD.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-tensor-composition-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/tensor_composition/tests/witnesses.rs",
+            "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+          },
+          {
+            "path": "evidence/tensor_composition/mutation_receipt.json",
+            "sha256": "ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac",
+        "subject": "code/rust/src/tensor_composition/tests/witnesses.rs"
+      },
+      "sha256": "f5f82889322674d7e147eb011062789bb1bdf01ab1a62b8dff8edd5ca3b3f541"
+    },
+    {
+      "bytes": 1975,
+      "original_paths": [
+        "code/rust/src/tfqm_tensor_composition/tests/witnesses.contract.score.yaml#omega-math-relocation"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tfqm_tensor_composition/tests/witnesses.rs\",\n    \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed small dimensions (d <= 4, n m <= 15) only; the all-dimension result is the proof in TFQ-0410 to TFQ-0413, not this code.\",\n    \"Exact Q(i) arithmetic; no floating point, no SVD.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-tensor-composition-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/tfqm_tensor_composition/tests/witnesses.rs\",\n      \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/tensor_composition/mutation_receipt.json\",\n      \"sha256\": \"ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\",\n  \"subject\": \"code/rust/src/tfqm_tensor_composition/tests/witnesses.rs\",\n  \"rebind_note\": \"Relocated package. Existing evidence and assessment retained.\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+          "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed small dimensions (d <= 4, n m <= 15) only; the all-dimension result is the proof in TFQ-0410 to TFQ-0413, not this code.",
+          "Exact Q(i) arithmetic; no floating point, no SVD.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-tensor-composition-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+            "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+          },
+          {
+            "path": "dag/derivations/evidence/tensor_composition/mutation_receipt.json",
+            "sha256": "ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Formula, separation and calibration-mutation checks for tfqm_tensor_composition (port of the retired Python suite).",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac",
+        "subject": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+      },
+      "sha256": "65a0b633fa7dda191cf03dd45fc70b8b2405912d64f5ec0d0328e4b958456015"
+    }
+  ],
+  "current_contract": "65a0b633fa7dda191cf03dd45fc70b8b2405912d64f5ec0d0328e4b958456015",
+  "current_scoring": "2268f9348dae8073f47d82699790aaa389df756e221dff679879af34066e04ca",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1813,
+      "original_paths": [
+        "code/rust/src/tensor_composition/tests/witnesses.contract.score.yaml#tensor-composition-2026-11-13-witnesses.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tensor_composition/tests/witnesses.rs\",\n    \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n  },\n  \"assessment_id\": \"tensor-composition-2026-11-13-witnesses.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Each test is named for what it checks.\",\n    \"G2\": \"Exact comparisons only.\",\n    \"G3\": \"Assertions fail loudly.\",\n    \"G4\": \"Killed all 15 recorded mutants.\",\n    \"G5\": \"Ten short tests.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T09:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/tensor_composition/tests/witnesses.rs\",\n      \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n    },\n    {\n      \"path\": \"evidence/tensor_composition/mutation_receipt.json\",\n      \"sha256\": \"ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Test harness whose sensitivity is measured by the recorded mutation campaign (15/15).\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"No property tests over random Q(i) matrices.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tensor_composition/tests/witnesses.rs",
+          "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+        },
+        "assessment_id": "tensor-composition-2026-11-13-witnesses.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Each test is named for what it checks.",
+          "G2": "Exact comparisons only.",
+          "G3": "Assertions fail loudly.",
+          "G4": "Killed all 15 recorded mutants.",
+          "G5": "Ten short tests."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T09:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/tensor_composition/tests/witnesses.rs",
+            "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+          },
+          {
+            "path": "evidence/tensor_composition/mutation_receipt.json",
+            "sha256": "ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Test harness whose sensitivity is measured by the recorded mutation campaign (15/15).",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "No property tests over random Q(i) matrices."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "cba70ebf3fdac422d6300bfb03f611b0faefc391fdf37234d77d4aa75761783f"
+    },
+    {
+      "bytes": 2075,
+      "original_paths": [
+        "code/rust/src/tfqm_tensor_composition/tests/witnesses.contract.score.yaml#omega-math-relocation"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tfqm_tensor_composition/tests/witnesses.rs\",\n    \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n  },\n  \"assessment_id\": \"tensor-composition-2026-11-13-witnesses.rs-omega-math-relocation\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Each test is named for what it checks.\",\n    \"G2\": \"Exact comparisons only.\",\n    \"G3\": \"Assertions fail loudly.\",\n    \"G4\": \"Killed all 15 recorded mutants.\",\n    \"G5\": \"Ten short tests.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T09:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/tfqm_tensor_composition/tests/witnesses.rs\",\n      \"sha256\": \"5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/tensor_composition/mutation_receipt.json\",\n      \"sha256\": \"ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Test harness whose sensitivity is measured by the recorded mutation campaign (15/15).\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"No property tests over random Q(i) matrices.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"governance/tfqm/SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"rebind_note\": \"Relocated package. Existing evidence and assessment retained.\",\n  \"previous_assessment_sha256\": \"cba70ebf3fdac422d6300bfb03f611b0faefc391fdf37234d77d4aa75761783f\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+          "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+        },
+        "assessment_id": "tensor-composition-2026-11-13-witnesses.rs-omega-math-relocation",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Each test is named for what it checks.",
+          "G2": "Exact comparisons only.",
+          "G3": "Assertions fail loudly.",
+          "G4": "Killed all 15 recorded mutants.",
+          "G5": "Ten short tests."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T09:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+            "sha256": "5e9df10c50d92e923460f050562307266be165b9a12dcd8d383aa339e7c028ac"
+          },
+          {
+            "path": "dag/derivations/evidence/tensor_composition/mutation_receipt.json",
+            "sha256": "ea987d0e41ff7849edc13cfbceba026345b204fb74a14ce7e5d2fa617e9d7624"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Test harness whose sensitivity is measured by the recorded mutation campaign (15/15).",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "No property tests over random Q(i) matrices."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "governance/tfqm/SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
+        "previous_assessment_sha256": "cba70ebf3fdac422d6300bfb03f611b0faefc391fdf37234d77d4aa75761783f"
+      },
+      "sha256": "2268f9348dae8073f47d82699790aaa389df756e221dff679879af34066e04ca"
+    }
+  ]
+}

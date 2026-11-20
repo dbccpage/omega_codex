@@ -1,0 +1,23 @@
+[package]
+name = "tfqm_chsh_norm_admission"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[lib]
+name = "tfqm_chsh_norm_admission"
+path = "lib.rs"
+
+[[bin]]
+name = "chsh_norm_admission_replay"
+path = "main.rs"
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+serde_json = "1.0"
+
+# Contract governance hook (build.rs); see governance/README.md.
+[build-dependencies]
+governance = { path = "../tfqm_import/governance" }

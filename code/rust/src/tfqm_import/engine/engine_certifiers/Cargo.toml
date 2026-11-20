@@ -19,7 +19,7 @@ serde = { version = "1.0", features = ["derive"] }
 thiserror = "2"
 nalgebra = "0.33"
 engine_contracts = { path = "../engine_contracts" }
-engine_functional = { path = "../engine_functional" }
+engine_functional = { path = "../../../engine_functional" }
 engine_types = { path = "../engine_types" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }

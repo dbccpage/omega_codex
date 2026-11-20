@@ -15,8 +15,8 @@ test = false
 doctest = false
 
 [dependencies]
-engine_functional = { path = "../engine_functional" }
-linear_algebra = { path = "../linear_algebra" }
+engine_functional = { path = "../../../engine_functional" }
+linear_algebra = { path = "../../../linear_algebra" }
 engine_types = { path = "../engine_types" }
 blake3 = { version = "1.8", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }

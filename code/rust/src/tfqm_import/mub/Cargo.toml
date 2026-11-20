@@ -27,13 +27,13 @@ serde_json = { version = "1", features = ["raw_value"] }
 flate2 = "1"
 sha2 = "0.10"
 thiserror = "2"
-linear_algebra = { path = "../engine/linear_algebra" }
-engine_functional = { path = "../engine/engine_functional" }
-engine_number_theory = { path = "../engine/engine_number_theory" }
+linear_algebra = { path = "../../linear_algebra" }
+engine_functional = { path = "../../engine_functional" }
+engine_number_theory = { path = "../../engine_number_theory" }
 tfqm_wdp = { path = "../wdp" }
 engine_types = { path = "../engine/engine_types" }
 engine_contracts = { path = "../engine/engine_contracts" }
-engine_homotopy_type_theory = { path = "../engine/engine_homotopy_type_theory" }
+engine_homotopy_type_theory = { path = "../../engine_homotopy_type_theory" }
 engine_pipelines = { path = "../engine/engine_pipelines" }
 engine_state = { path = "../engine/engine_state" }
 engine_quantum_physics = { path = "../engine/engine_quantum_physics" }

@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0.0",
+  "authority_effect": "None",
+  "phase": "Phase 5 - 8-Stage Inherited Continuum Derivation Spine",
+  "lean_module": {
+    "path": "lean4/ContinuumDerivationSpine.lean",
+    "sha256": "f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068"
+  },
+  "stages": {
+    "stage_1_scalar_field_emergence": {
+      "verified": true,
+      "pairs_checked": 2
+    },
+    "stage_2_inner_product_and_parallelogram": {
+      "verified": true,
+      "parallelogram_lhs_rhs": "54",
+      "polarized_inner_re": "1",
+      "polarized_inner_im": "-6"
+    },
+    "stage_3_state_effect_cone_duality": {
+      "verified": true,
+      "frame_probabilities": [
+        "5/16",
+        "5/16",
+        "3/8"
+      ],
+      "frame_sum": "1"
+    },
+    "stage_4_composite_tensor_local_tomography": {
+      "verified": true,
+      "two_qubit_complex_dim": 16,
+      "two_rebit_symmetric_composite_dim": 10,
+      "two_rebit_symmetric_product_dim": 9,
+      "two_rebit_deficit": 1
+    },
+    "stage_5_wigner_stone_unitary_dynamics": {
+      "verified": true,
+      "unitary_norm_preserved": "16",
+      "skew_hermitian_re_quad": "0",
+      "cayley_norm_lhs_rhs": "211"
+    },
+    "stage_6_kraus_cptp_and_luders_update": {
+      "verified": true,
+      "kraus_branch_norm_sum": "20",
+      "input_norm_sq": "20"
+    },
+    "stage_7_directed_continuum_limit": {
+      "verified": true,
+      "cutoff_N": 6,
+      "window_M": 6,
+      "abs_tail_expectation": "538339/56770560",
+      "tightness_bound_C_eps": "1/32"
+    },
+    "stage_8_discrete_lattice_hamiltonian_bridge": {
+      "verified": true,
+      "quadratic_laplacian_exact": "10/3",
+      "quartic_second_deriv": "-271/105",
+      "quartic_O_a2_remainder": "-1/28"
+    }
+  },
+  "tfq_0307_operational_noncontextuality_bridge": {
+    "verified": true,
+    "ks_no_colouring_certificate": {
+      "lean_file": "lean4/BornGaussianRationalNoColouring.lean",
+      "box_rays_count": 49,
+      "pair_completion_frames_count": 82,
+      "pair_completions_outside_box_count": 54,
+      "internal_triple_frames_count": 26,
+      "total_frame_declarations": 108,
+      "distinct_ordered_frames": 103,
+      "distinct_unordered_frames": 98,
+      "distinct_canonical_w_ordered_frames": 96,
+      "distinct_sign_normalized_unordered_frames": 86,
+      "distinct_canonical_projective_frames": 76,
+      "distinct_raw_vectors": 121,
+      "distinct_canonical_projective_rays": 99,
+      "active_unsat_core": {
+        "active_pair_frames_count": 40,
+        "active_triple_frames_count": 22,
+        "active_nonneg_rays_count": 35,
+        "active_total_frame_declarations": 62,
+        "active_distinct_ordered_frames": 59,
+        "active_distinct_unordered_frames": 56,
+        "active_distinct_raw_vectors": 71,
+        "active_distinct_canonical_rays": 61,
+        "branching_rays": [
+          "n0=(0,0,1)",
+          "n2=(0,1,-1)",
+          "n3=(0,1,0)",
+          "n15=(1,-1,0)"
+        ],
+        "branches_verified": 6,
+        "branches": [
+          {
+            "branch_index": 0,
+            "closing_line": 350,
+            "branch_decisions": {
+              "a0": 0,
+              "a2": 0,
+              "a3": 0,
+              "a15": 0
+            },
+            "closing_triple": "t_3_19_21",
+            "closing_triple_sum": 0,
+            "active_p_count": 6,
+            "active_t_count": 12,
+            "active_n_count": 19
+          },
+          {
+            "branch_index": 1,
+            "closing_line": 383,
+            "branch_decisions": {
+              "a0": 0,
+              "a2": 0,
+              "a3": 0,
+              "a15": 1
+            },
+            "closing_triple": "t_3_19_21",
+            "closing_triple_sum": 0,
+            "active_p_count": 10,
+            "active_t_count": 12,
+            "active_n_count": 21
+          },
+          {
+            "branch_index": 2,
+            "closing_line": 425,
+            "branch_decisions": {
+              "a0": 0,
+              "a2": 0,
+              "a3": 1
+            },
+            "closing_triple": "t_0_15_25",
+            "closing_triple_sum": 0,
+            "active_p_count": 10,
+            "active_t_count": 13,
+            "active_n_count": 24
+          },
+          {
+            "branch_index": 3,
+            "closing_line": 468,
+            "branch_decisions": {
+              "a0": 0,
+              "a2": 1
+            },
+            "closing_triple": "t_0_15_25",
+            "closing_triple_sum": 0,
+            "active_p_count": 11,
+            "active_t_count": 12,
+            "active_n_count": 23
+          },
+          {
+            "branch_index": 4,
+            "closing_line": 514,
+            "branch_decisions": {
+              "a0": 1,
+              "a2": 0
+            },
+            "closing_triple": "t_3_19_21",
+            "closing_triple_sum": 0,
+            "active_p_count": 11,
+            "active_t_count": 13,
+            "active_n_count": 25
+          },
+          {
+            "branch_index": 5,
+            "closing_line": 549,
+            "branch_decisions": {
+              "a0": 1,
+              "a2": 1
+            },
+            "closing_triple": "t_3_19_21",
+            "closing_triple_sum": 0,
+            "active_p_count": 14,
+            "active_t_count": 10,
+            "active_n_count": 23
+          }
+        ],
+        "zero_one_valuations_count": 0,
+        "admits_exotic_qi3_nonneg_valuation": true
+      },
+      "full_ks_scenario": {
+        "scenario_name": "ksFiniteScenario",
+        "rays_count": 121,
+        "frames_count": 103,
+        "zero_one_valuations_count": 0,
+        "admits_exotic_qi3_nonneg_valuation": true,
+        "latitude_symmetry_assumed": false
+      }
+    },
+    "tfq_0307_four_tier_classification": {
+      "tier1_zero_one_kochen_specker": {
+        "nine_anchor_single_frame_zero_one_valuations": 192,
+        "fifteen_anchor_bisector_zero_one_valuations": 48,
+        "tomo_positive_x_anchor_val_verified": true,
+        "ks_active_core_zero_one_valuations": 0,
+        "ks_full_scenario_zero_one_valuations": 0,
+        "latitude_symmetry_assumed": false
+      },
+      "tier2_rational_nonquadratic_frame_functions": {
+        "exotic_qi3_values": [
+          "0",
+          "1/3",
+          "2/3"
+        ],
+        "exotic_qi3_on_15_anchor_bisectors": "1/3",
+        "exotic_qi3_witness_111": "2/3",
+        "exotic_qi3_witness_neg211": "0",
+        "ks_scenario_inhabited_by_exotic_qi3": true
+      },
+      "tier3_operator_effect_valuation_algebraic_born": {
+        "nine_anchor_projector_span_dimension": 9,
+        "tomography_form_of_exotic_qi3": "I_3 / 3",
+        "operator_linear_value_at_witness_111": "1/3",
+        "exotic_qi3_value_at_witness_111": "2/3",
+        "algebraic_residual_discrepancy_at_witness_111": "1/3",
+        "excludes_exotic_qi3_without_topology": true
+      },
+      "tier4_topological_and_continuum_gleason_closure": {
+        "pointwise_ray_continuity_excludes_exotic_qi3_via_crt": true,
+        "dedekind_ray_cut_pointwise_continuous_on_qi3": true,
+        "dedekind_ray_cut_refuted_by_bisector_frame": true,
+        "bounded_anchor_amplification_closes_born_uniquely": true
+      }
+    }
+  },
+  "five_node_gleason_and_born_spine_synthesis": {
+    "verified": true,
+    "stage_10_lean_declarations": [
+      "tfq1057_collar_chain_and_drift_synthesis",
+      "tfq1059_real_and_complex_sphere_spectral_synthesis",
+      "five_node_gleason_and_born_spine_synthesis"
+    ],
+    "tfq_1057_collar_step_scaling_and_drift": {
+      "uniform_step_bound_k0_excluded_as_delta_to_zero": true,
+      "witness_111_min_ray_sin_sq_t9": "1/3",
+      "witness_111_min_ray_sin_sq_t15": "1/3",
+      "witness_123_min_ray_sin_sq_t15": "3/28",
+      "sublinear_drift_forces_zero_verified": true,
+      "inv_k_step_error_preserves_constant_gap_verified": true
+    },
+    "tfq_1059_sphere3_and_sphereC_spectral_synthesis": {
+      "tfq1059_declarations_count": 36,
+      "sphere3_sInf_sSup_sandwich_verified": true,
+      "sphereC_sInf_sSup_sandwich_verified": true,
+      "real_triaxial_spectral_ordering_verified": true,
+      "complex_triaxial_spectral_ordering_verified": true,
+      "spectral_families_tested": 5
+    }
+  }
+}

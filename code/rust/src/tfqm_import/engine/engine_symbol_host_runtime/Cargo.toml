@@ -15,15 +15,15 @@ test = false
 doctest = false
 
 [dependencies]
-linear_algebra = { path = "../linear_algebra" }
+linear_algebra = { path = "../../../linear_algebra" }
 engine_kernel = { path = "../engine_kernel" }
-engine_operad_theory = { path = "../engine_operad_theory" }
+engine_operad_theory = { path = "../../../engine_operad_theory" }
 engine_prompt_evolution = { path = "../engine_prompt_evolution" }
 engine_wdp = { path = "../engine_wdp" }
-engine_functional = { path = "../engine_functional" }
+engine_functional = { path = "../../../engine_functional" }
 engine_quantum_physics = { path = "../engine_quantum_physics" }
-engine_homology = { path = "../engine_homology" }
-engine_holonomy = { path = "../engine_holonomy" }
+engine_homology = { path = "../../../engine_homology" }
+engine_holonomy = { path = "../../../engine_holonomy" }
 engine_runtime = { path = "../engine_runtime" }
 num-bigint = "0.4"
 num-rational = { version = "0.4", features = ["num-bigint"] }

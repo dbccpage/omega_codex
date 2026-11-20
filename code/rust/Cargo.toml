@@ -72,7 +72,40 @@ name = "spine_supply"
 path = "tests/spine/supply.rs"
 
 [workspace]
-members = [".", "src/checks/*", "src/autop/autop_s1", "src/autop/autop_s2", "src/atpu/atpu_c5_protocol", "src/atpu/atpu_c5", "src/atpu/atpu_c5_firmware", "src/tfqm_tensor_composition", "src/variety_graph", "src/classical_action_wave", "src/lggr"]
+members = [
+    ".",
+    "src/engine_combinatorics",
+    "src/engine_category_theory",
+    "src/linear_algebra",
+    "src/engine_number_theory",
+    "src/engine_homotopy_type_theory",
+    "src/engine_fusion_categories",
+    "src/engine_finite_probability",
+    "src/engine_functional",
+    "src/engine_lie_theory",
+    "src/engine_higher_category_theory",
+    "src/engine_operad_theory",
+    "src/engine_homology",
+    "src/engine_holonomy",
+    "src/engine_sheaf_theory",
+    "src/genesis_tm",
+    "src/gleason_checks",
+    "src/chsh_norm_admission",
+    "src/local_green_global_red_lggr",
+    "src/finite_probability",
+    "src/holonomy",
+    "src/variety_fisher",
+    "src/checks/*",
+    "src/autop/autop_s1",
+    "src/autop/autop_s2",
+    "src/atpu/atpu_c5_protocol",
+    "src/atpu/atpu_c5",
+    "src/atpu/atpu_c5_firmware",
+    "src/tfqm_tensor_composition",
+    "src/variety_graph",
+    "src/classical_action_wave",
+    "src/lggr",
+]
 resolver = "2"
 
 # One profile for the whole workspace (member crates cannot set their own). The exact-rational

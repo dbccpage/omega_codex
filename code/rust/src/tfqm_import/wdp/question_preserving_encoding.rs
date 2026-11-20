@@ -30,11 +30,11 @@ pub fn compiled_source_sha256() -> BTreeMap<&'static str, String> {
         ),
         (
             "omega_engine/crates_rs/omega_category_theory/src/finite_report_query.rs",
-            include_bytes!("../engine/engine_category_theory/src/finite_report_query.rs"),
+            include_bytes!("../../engine_category_theory/src/finite_report_query.rs"),
         ),
         (
             "omega_engine/crates_rs/omega_functional/src/gamma2.rs",
-            include_bytes!("../engine/engine_functional/src/gamma2.rs"),
+            include_bytes!("../../engine_functional/src/gamma2.rs"),
         ),
         (
             "omega_engine/crates_rs/Cargo.lock",

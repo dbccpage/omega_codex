@@ -7,8 +7,8 @@ The historical verification receipt binds the Lean module by SHA-256. It records
 The Rust library computes the finite witnesses over ℚ(√2). Its integration suite checks the response tables, signed-weight and signalling counterexamples, and equality with the entire historical finite replay. Run the following commands from the repository root with `TFQM_GOVERNANCE=enforce` set in the environment.
 
 ```text
-cargo test --locked --offline --jobs 1 --manifest-path code/rust/src/tfqm_import/chsh_norm_admission/Cargo.toml
-cargo run --locked --offline --jobs 1 --manifest-path code/rust/src/tfqm_import/chsh_norm_admission/Cargo.toml --bin chsh_norm_admission_replay
+cargo test --locked --offline --jobs 1 --manifest-path code/rust/src/chsh_norm_admission/Cargo.toml
+cargo run --locked --offline --jobs 1 --manifest-path code/rust/src/chsh_norm_admission/Cargo.toml --bin chsh_norm_admission_replay
 ```
 
-The library and CLI have their original TFQM bytes. The test changes one fixture path. Each companion retains the earlier assessment records and adds a current entry binding the Omega path, source digest, and evidence. The original mutation receipt records 22 of 22 hand-written mutants killed. That campaign was run in TFQM. [Rust integration tests](../../../../code/rust/src/tfqm_import/chsh_norm_admission/tests/replay.rs) · [Historical mutation receipt](../../evidence/chsh_norm_admission_rust/mutation_receipt.json) · [TFQM scoring rubric](../../../../governance/tfqm/SCORING.md)
+The library and CLI have their original TFQM bytes. The test changes one fixture path. Each companion retains the earlier assessment records and adds a current entry binding the Omega path, source digest, and evidence. The original mutation receipt records 22 of 22 hand-written mutants killed. That campaign was run in TFQM. [Rust integration tests](../../../../code/rust/src/chsh_norm_admission/tests/replay.rs) · [Historical mutation receipt](../../evidence/chsh_norm_admission_rust/mutation_receipt.json) · [TFQM scoring rubric](../../../../governance/tfqm/SCORING.md)

@@ -1,0 +1,404 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+  "assurance": "Score written by the assessor against the current source bytes; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+      "sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Text checks of the 19 pinned Lean modules, the three pinned Lake files and a Lean output file; it does not run Lean or replay the kernel, and it has been checked against synthetic Lean output only.",
+      "No f32 or f64 in this file; text, regular expressions and sha256 only.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-gleason-checks-tests-lean-audit-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+        "sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6"
+      },
+      {
+        "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+        "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+      },
+      {
+        "path": "governance/tfqm/SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+    "role": "Integration tests",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6",
+    "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+    "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment."
+  },
+  "contract_history": [
+    {
+      "bytes": 1981,
+      "original_paths": [
+        "code/rust/src/gleason_checks/tests/lean_audit.contract.score.yaml#gleason-checks-2026-11-17b-tests-lean_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n    \"sha256\": \"cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Fixed finite witnesses, frames, rays and grids only; the general statements are the Lean modules and DAG nodes the receipts cite, not this code.\",\n    \"Exact BigRational and Gaussian-rational arithmetic; no floating point.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-gleason-checks-tests-lean-audit-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed. Ported one for one from the Python test suite of the audit it replaces.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed. Ported one for one from the Python test suite of the audit it replaces.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585\",\n  \"subject\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+          "sha256": "cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Fixed finite witnesses, frames, rays and grids only; the general statements are the Lean modules and DAG nodes the receipts cite, not this code.",
+          "Exact BigRational and Gaussian-rational arithmetic; no floating point.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-gleason-checks-tests-lean-audit-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+            "sha256": "cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed. Ported one for one from the Python test suite of the audit it replaces.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed. Ported one for one from the Python test suite of the audit it replaces.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585",
+        "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs"
+      },
+      "sha256": "4dae37f6859ed45be1fa27b713ea92a47b85744595f6340b06b442f3ffc11b89"
+    },
+    {
+      "bytes": 1890,
+      "original_paths": [
+        "code/rust/src/gleason_checks/tests/lean_audit.contract.score.yaml#gleason-checks-2026-11-17c-tests-lean_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n    \"sha256\": \"8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Text checks of the 19 pinned Lean modules, the three pinned Lake files and a Lean output file; it does not run Lean or replay the kernel, and it has been checked against synthetic Lean output only.\",\n    \"No f32 or f64 in this file; text, regular expressions and sha256 only.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-gleason-checks-tests-lean-audit-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1\",\n  \"subject\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+          "sha256": "8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Text checks of the 19 pinned Lean modules, the three pinned Lake files and a Lean output file; it does not run Lean or replay the kernel, and it has been checked against synthetic Lean output only.",
+          "No f32 or f64 in this file; text, regular expressions and sha256 only.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-gleason-checks-tests-lean-audit-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+            "sha256": "8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1",
+        "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs"
+      },
+      "sha256": "ae3fcdd275e69796b6df12e56245451338593ea1ad99ce2558451b4ad6e9deaa"
+    },
+    {
+      "bytes": 2100,
+      "original_paths": [
+        "code/rust/src/gleason_checks/tests/lean_audit.contract.score.yaml#omega-active-lake-project"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n    \"sha256\": \"dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Text checks of the 19 pinned Lean modules, the three pinned Lake files and a Lean output file; it does not run Lean or replay the kernel, and it has been checked against synthetic Lean output only.\",\n    \"No f32 or f64 in this file; text, regular expressions and sha256 only.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-gleason-checks-tests-lean-audit-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6\",\n  \"subject\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n  \"rebind_note\": \"Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+          "sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Text checks of the 19 pinned Lean modules, the three pinned Lake files and a Lean output file; it does not run Lean or replay the kernel, and it has been checked against synthetic Lean output only.",
+          "No f32 or f64 in this file; text, regular expressions and sha256 only.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-gleason-checks-tests-lean-audit-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+            "sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6",
+        "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment."
+      },
+      "sha256": "8fc435687d9274be033025e30ce08372bca838f20113bb0da33723f40dab9c51"
+    }
+  ],
+  "current_contract": "8fc435687d9274be033025e30ce08372bca838f20113bb0da33723f40dab9c51",
+  "current_scoring": "7c8b3fe6ff05ef02f40ad684f78f2c2de643dd29aac95130c1ad8512eb67de0b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 3126,
+      "original_paths": [
+        "code/rust/src/gleason_checks/tests/lean_audit.contract.score.yaml#gleason-checks-2026-11-17b-tests-lean_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n    \"sha256\": \"cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585\"\n  },\n  \"assessment_id\": \"gleason-checks-2026-11-17b-tests-lean_audit.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module header states scope and AuthorityEffect None; the crate root lists the four receipts and their checkers.\",\n    \"G2\": \"BigRational and Gaussian rationals only; receipt text is written by an ordered JSON writer that reproduces the committed bytes.\",\n    \"G3\": \"Every checker returns Check<T> = Result<T, CheckError>; no unwrap, expect or panic outside tests. Slice indexing on fixed-size witnesses remains.\",\n    \"G4\": \"77 tests (37 unit, 23 Lean audit ported from the Python suite, 12 negative controls, 5 receipt parity, each receipt byte-identical to the committed file). 45 hand mutants across the crate, 45 killed (dag/derivations/evidence/gleason_checks/mutation_receipt.json). The first campaign of 30 left 5 survivors and 2 mutants that did not apply; the Lean audit campaign of 15 left 1 survivor; a test was added for each before the rerun. The Lean audit reproduces the Python inventory, emitted file, verify summaries and 27 inventory error messages byte for byte.\",\n    \"G5\": \"Small pure functions per module; `gleason-checks all --check` checks all four receipts in about 0.5 s (release build).\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-17T16:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed CheckError on every checker, exact arithmetic, a byte-for-byte parity test against each committed receipt and the Lean audit expectation file, tests ported from the Python suites, and a hand mutation campaign of 45 named mutants, 45 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"No property tests over random Q(i) inputs.\",\n    \"Lean text checks are string checks on source files; they do not replay the Lean kernel.\",\n    \"The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+          "sha256": "cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585"
+        },
+        "assessment_id": "gleason-checks-2026-11-17b-tests-lean_audit.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module header states scope and AuthorityEffect None; the crate root lists the four receipts and their checkers.",
+          "G2": "BigRational and Gaussian rationals only; receipt text is written by an ordered JSON writer that reproduces the committed bytes.",
+          "G3": "Every checker returns Check<T> = Result<T, CheckError>; no unwrap, expect or panic outside tests. Slice indexing on fixed-size witnesses remains.",
+          "G4": "77 tests (37 unit, 23 Lean audit ported from the Python suite, 12 negative controls, 5 receipt parity, each receipt byte-identical to the committed file). 45 hand mutants across the crate, 45 killed (dag/derivations/evidence/gleason_checks/mutation_receipt.json). The first campaign of 30 left 5 survivors and 2 mutants that did not apply; the Lean audit campaign of 15 left 1 survivor; a test was added for each before the rerun. The Lean audit reproduces the Python inventory, emitted file, verify summaries and 27 inventory error messages byte for byte.",
+          "G5": "Small pure functions per module; `gleason-checks all --check` checks all four receipts in about 0.5 s (release build)."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-17T16:30:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+            "sha256": "cb42b44a9ed528d09af9acb2b99f905cc966988ef893bcfc81f87a360bc59585"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed CheckError on every checker, exact arithmetic, a byte-for-byte parity test against each committed receipt and the Lean audit expectation file, tests ported from the Python suites, and a hand mutation campaign of 45 named mutants, 45 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "No property tests over random Q(i) inputs.",
+          "Lean text checks are string checks on source files; they do not replay the Lean kernel.",
+          "The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "46f544ec37202be45361fe90d096c77e381589a14451ae27ad65fcef8ebd8896"
+    },
+    {
+      "bytes": 4574,
+      "original_paths": [
+        "code/rust/src/gleason_checks/tests/lean_audit.contract.score.yaml#gleason-checks-2026-11-17c-tests-lean_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n    \"sha256\": \"8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1\"\n  },\n  \"assessment_id\": \"gleason-checks-2026-11-17c-tests-lean_audit.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"File header states what the tests cover; each test names the behaviour it pins.\",\n    \"G2\": \"No f32 or f64 in this file; text, regular expressions and sha256 only. serde_json reads a non-integer or over-64-bit JSON number in the expectation as f64, and a message that quotes one prints its shortest digits as text. Messages quote text with a Python-repr writer unit-tested against Python 3.13 output; the ordered JSON writer reproduces the committed expectation bytes.\",\n    \"G3\": \"Test code; unwrap is used on fixture setup only.\",\n    \"G4\": \"88 tests in the crate, 87 run by default (41 unit, 29 of the 30 Lean audit tests, 12 negative controls, 5 receipt parity: 4 receipts byte-identical to the committed files and 1 negative). Of the 30 Lean audit tests, 20 port the 20 test functions of the Python suite and 10 are new: the format of the committed expectation, the committed expectation byte for byte against the current sources (ignored by default, because it fails after any edit to a pinned file until update is rerun with real Lean output), update refusal, dotted identifiers, two tables with output recorded from the Python audit (57 sources, 24 verify inputs), universal newlines (2 outputs), the expectation checks this port adds, argument parsing, and exit codes through the binary. On the committed tree and the listed inputs the audit reproduces the Python inventory, emitted file and verify summaries byte for byte; verify differs by design where the expectation widens the allowlist, changes the module or dependency lists or is not plain JSON, and characters assigned after the Python's Unicode tables can be classified differently. 45 hand mutants across the crate, 45 killed, rerun by ops/mutation/gleason_checks_mutants.py --check (receipt reproduced: 45/45).\",\n    \"G5\": \"inventory_of is a line scanner with one method per command kind, and verify is a source read (Sources::read, which does the file IO) followed by separate checks over the read data; the longest functions are parse_args (55 lines), the emitted-file template emit_text (53) and the line scanner line (50). On a 4-core container (release build), lean-audit verify on the committed tree takes about 0.07 s and gleason-checks all --check 0.79 to 0.82 s (three runs).\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-17T21:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed CheckError on every function, text checks that use Python's character classes and repr, a byte-for-byte check of the committed expectation file's format (and an ignored one of its pins), parity cases recorded from the Python audit, 20 tests ported from the Python suite plus 10 new, and a rerunnable hand mutation campaign of 45 named mutants, 45 killed. No exact arithmetic: this file does text, regular expressions and sha256 only.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"Parity with the Python audit is tested on listed inputs, not proved; a random differential run was done in a scratch harness that is not in the repository.\",\n    \"Lean text checks are string checks on source files; they do not replay the Lean kernel.\",\n    \"The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+          "sha256": "8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1"
+        },
+        "assessment_id": "gleason-checks-2026-11-17c-tests-lean_audit.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "File header states what the tests cover; each test names the behaviour it pins.",
+          "G2": "No f32 or f64 in this file; text, regular expressions and sha256 only. serde_json reads a non-integer or over-64-bit JSON number in the expectation as f64, and a message that quotes one prints its shortest digits as text. Messages quote text with a Python-repr writer unit-tested against Python 3.13 output; the ordered JSON writer reproduces the committed expectation bytes.",
+          "G3": "Test code; unwrap is used on fixture setup only.",
+          "G4": "88 tests in the crate, 87 run by default (41 unit, 29 of the 30 Lean audit tests, 12 negative controls, 5 receipt parity: 4 receipts byte-identical to the committed files and 1 negative). Of the 30 Lean audit tests, 20 port the 20 test functions of the Python suite and 10 are new: the format of the committed expectation, the committed expectation byte for byte against the current sources (ignored by default, because it fails after any edit to a pinned file until update is rerun with real Lean output), update refusal, dotted identifiers, two tables with output recorded from the Python audit (57 sources, 24 verify inputs), universal newlines (2 outputs), the expectation checks this port adds, argument parsing, and exit codes through the binary. On the committed tree and the listed inputs the audit reproduces the Python inventory, emitted file and verify summaries byte for byte; verify differs by design where the expectation widens the allowlist, changes the module or dependency lists or is not plain JSON, and characters assigned after the Python's Unicode tables can be classified differently. 45 hand mutants across the crate, 45 killed, rerun by ops/mutation/gleason_checks_mutants.py --check (receipt reproduced: 45/45).",
+          "G5": "inventory_of is a line scanner with one method per command kind, and verify is a source read (Sources::read, which does the file IO) followed by separate checks over the read data; the longest functions are parse_args (55 lines), the emitted-file template emit_text (53) and the line scanner line (50). On a 4-core container (release build), lean-audit verify on the committed tree takes about 0.07 s and gleason-checks all --check 0.79 to 0.82 s (three runs)."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-17T21:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+            "sha256": "8b4bc44d72c509005e7694274dd6bb7a44d43e83c8d7daeaea5c72226fb4e2d1"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed CheckError on every function, text checks that use Python's character classes and repr, a byte-for-byte check of the committed expectation file's format (and an ignored one of its pins), parity cases recorded from the Python audit, 20 tests ported from the Python suite plus 10 new, and a rerunnable hand mutation campaign of 45 named mutants, 45 killed. No exact arithmetic: this file does text, regular expressions and sha256 only.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "Parity with the Python audit is tested on listed inputs, not proved; a random differential run was done in a scratch harness that is not in the repository.",
+          "Lean text checks are string checks on source files; they do not replay the Lean kernel.",
+          "The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a05ce16cbcc33494cece09443c66f12e80616e08e046b091d15913e90f0b80a3"
+    },
+    {
+      "bytes": 4884,
+      "original_paths": [
+        "code/rust/src/gleason_checks/tests/lean_audit.contract.score.yaml#omega-active-lake-project"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n    \"sha256\": \"dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6\"\n  },\n  \"assessment_id\": \"gleason-checks-2026-11-17c-tests-lean_audit.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"File header states what the tests cover; each test names the behaviour it pins.\",\n    \"G2\": \"No f32 or f64 in this file; text, regular expressions and sha256 only. serde_json reads a non-integer or over-64-bit JSON number in the expectation as f64, and a message that quotes one prints its shortest digits as text. Messages quote text with a Python-repr writer unit-tested against Python 3.13 output; the ordered JSON writer reproduces the committed expectation bytes.\",\n    \"G3\": \"Test code; unwrap is used on fixture setup only.\",\n    \"G4\": \"88 tests in the crate, 87 run by default (41 unit, 29 of the 30 Lean audit tests, 12 negative controls, 5 receipt parity: 4 receipts byte-identical to the committed files and 1 negative). Of the 30 Lean audit tests, 20 port the 20 test functions of the Python suite and 10 are new: the format of the committed expectation, the committed expectation byte for byte against the current sources (ignored by default, because it fails after any edit to a pinned file until update is rerun with real Lean output), update refusal, dotted identifiers, two tables with output recorded from the Python audit (57 sources, 24 verify inputs), universal newlines (2 outputs), the expectation checks this port adds, argument parsing, and exit codes through the binary. On the committed tree and the listed inputs the audit reproduces the Python inventory, emitted file and verify summaries byte for byte; verify differs by design where the expectation widens the allowlist, changes the module or dependency lists or is not plain JSON, and characters assigned after the Python's Unicode tables can be classified differently. 45 hand mutants across the crate, 45 killed, rerun by ops/mutation/gleason_checks_mutants.py --check (receipt reproduced: 45/45).\",\n    \"G5\": \"inventory_of is a line scanner with one method per command kind, and verify is a source read (Sources::read, which does the file IO) followed by separate checks over the read data; the longest functions are parse_args (55 lines), the emitted-file template emit_text (53) and the line scanner line (50). On a 4-core container (release build), lean-audit verify on the committed tree takes about 0.07 s and gleason-checks all --check 0.79 to 0.82 s (three runs).\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-17T21:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/tests/lean_audit.rs\",\n      \"sha256\": \"dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f\"\n    },\n    {\n      \"path\": \"governance/tfqm/SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed CheckError on every function, text checks that use Python's character classes and repr, a byte-for-byte check of the committed expectation file's format (and an ignored one of its pins), parity cases recorded from the Python audit, 20 tests ported from the Python suite plus 10 new, and a rerunnable hand mutation campaign of 45 named mutants, 45 killed. No exact arithmetic: this file does text, regular expressions and sha256 only.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"Parity with the Python audit is tested on listed inputs, not proved; a random differential run was done in a scratch harness that is not in the repository.\",\n    \"Lean text checks are string checks on source files; they do not replay the Lean kernel.\",\n    \"The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"rebind_note\": \"Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.\",\n  \"previous_assessment_sha256\": \"a05ce16cbcc33494cece09443c66f12e80616e08e046b091d15913e90f0b80a3\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+          "sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6"
+        },
+        "assessment_id": "gleason-checks-2026-11-17c-tests-lean_audit.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "File header states what the tests cover; each test names the behaviour it pins.",
+          "G2": "No f32 or f64 in this file; text, regular expressions and sha256 only. serde_json reads a non-integer or over-64-bit JSON number in the expectation as f64, and a message that quotes one prints its shortest digits as text. Messages quote text with a Python-repr writer unit-tested against Python 3.13 output; the ordered JSON writer reproduces the committed expectation bytes.",
+          "G3": "Test code; unwrap is used on fixture setup only.",
+          "G4": "88 tests in the crate, 87 run by default (41 unit, 29 of the 30 Lean audit tests, 12 negative controls, 5 receipt parity: 4 receipts byte-identical to the committed files and 1 negative). Of the 30 Lean audit tests, 20 port the 20 test functions of the Python suite and 10 are new: the format of the committed expectation, the committed expectation byte for byte against the current sources (ignored by default, because it fails after any edit to a pinned file until update is rerun with real Lean output), update refusal, dotted identifiers, two tables with output recorded from the Python audit (57 sources, 24 verify inputs), universal newlines (2 outputs), the expectation checks this port adds, argument parsing, and exit codes through the binary. On the committed tree and the listed inputs the audit reproduces the Python inventory, emitted file and verify summaries byte for byte; verify differs by design where the expectation widens the allowlist, changes the module or dependency lists or is not plain JSON, and characters assigned after the Python's Unicode tables can be classified differently. 45 hand mutants across the crate, 45 killed, rerun by ops/mutation/gleason_checks_mutants.py --check (receipt reproduced: 45/45).",
+          "G5": "inventory_of is a line scanner with one method per command kind, and verify is a source read (Sources::read, which does the file IO) followed by separate checks over the read data; the longest functions are parse_args (55 lines), the emitted-file template emit_text (53) and the line scanner line (50). On a 4-core container (release build), lean-audit verify on the committed tree takes about 0.07 s and gleason-checks all --check 0.79 to 0.82 s (three runs)."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-17T21:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
+            "sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+          },
+          {
+            "path": "governance/tfqm/SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed CheckError on every function, text checks that use Python's character classes and repr, a byte-for-byte check of the committed expectation file's format (and an ignored one of its pins), parity cases recorded from the Python audit, 20 tests ported from the Python suite plus 10 new, and a rerunnable hand mutation campaign of 45 named mutants, 45 killed. No exact arithmetic: this file does text, regular expressions and sha256 only.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "Parity with the Python audit is tested on listed inputs, not proved; a random differential run was done in a scratch harness that is not in the repository.",
+          "Lean text checks are string checks on source files; they do not replay the Lean kernel.",
+          "The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
+        "previous_assessment_sha256": "a05ce16cbcc33494cece09443c66f12e80616e08e046b091d15913e90f0b80a3"
+      },
+      "sha256": "7c8b3fe6ff05ef02f40ad684f78f2c2de643dd29aac95130c1ad8512eb67de0b"
+    }
+  ]
+}

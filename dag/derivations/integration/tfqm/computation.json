@@ -3273,7 +3273,7 @@
       "source_blob": null
     },
     "code/rust/src/wdp/genesis_tm.rs": {
-      "destination": "code/rust/src/tfqm_import/wdp/genesis_tm.rs",
+      "destination": "code/rust/src/genesis_tm/genesis_tm.rs",
       "source_blob": "897fae7de4f1801d77a8933e0cc0722a21be69d8"
     },
     "code/rust/tests/genesis_tm_census.rs": {

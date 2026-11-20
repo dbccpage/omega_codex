@@ -14,18 +14,18 @@ test = false
 doctest = false
 
 [dependencies]
-engine_category_theory = { path = "../engine_category_theory" }
+engine_category_theory = { path = "../../../engine_category_theory" }
 engine_policy = { path = "../engine_policy" }
 
 engine_types = { path = "../engine_types" }
-linear_algebra = { path = "../linear_algebra" }
-engine_homology = { path = "../engine_homology" }
-engine_functional = { path = "../engine_functional" }
+linear_algebra = { path = "../../../linear_algebra" }
+engine_homology = { path = "../../../engine_homology" }
+engine_functional = { path = "../../../engine_functional" }
 engine_kernel = { path = "../engine_kernel" }
-engine_combinatorics = { path = "../engine_combinatorics" }
-engine_holonomy = { path = "../engine_holonomy" }
-engine_number_theory = { path = "../engine_number_theory" }
-engine_homotopy_type_theory = { path = "../engine_homotopy_type_theory" }
+engine_combinatorics = { path = "../../../engine_combinatorics" }
+engine_holonomy = { path = "../../../engine_holonomy" }
+engine_number_theory = { path = "../../../engine_number_theory" }
+engine_homotopy_type_theory = { path = "../../../engine_homotopy_type_theory" }
 # hodge_global_evaluator implements engine_epk::v2::GlobalEvaluatorReplay in the lib
 # target. engine_epk must never depend on engine_solvers (that WOULD cycle).
 engine_epk = { path = "../engine_local_green_global_red_lggr" }

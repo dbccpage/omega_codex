@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-11",
+  "mutants": [
+    {"id": "M01", "name": "K1 skips only k = i (keeps k = j with the view set to 0)", "status": "killed", "first_failing_check": "n2_hand_values"},
+    {"id": "M02", "name": "cutoff comparison < replaced by <=", "status": "killed", "first_failing_check": "n2_tie_c0_c1"},
+    {"id": "M03", "name": "cutoff reversed (views kept beyond R, cut below R)", "status": "killed", "first_failing_check": "view_sign"},
+    {"id": "M04", "name": "triple-sum term without the square", "status": "killed", "first_failing_check": "n2_hand_values"},
+    {"id": "M05", "name": "normalisation N^3 replaced by N^2", "status": "killed", "first_failing_check": "n2_hand_values"},
+    {"id": "M06", "name": "view sign reversed (-1/(x_i - x_k))", "status": "killed", "first_failing_check": "view_sign"},
+    {"id": "M07", "name": "value of Theta at distance R swapped (C0 and C1)", "status": "killed", "first_failing_check": "n2_tie_c0_c1"},
+    {"id": "M08", "name": "fast K1 uses N members instead of N-1", "status": "killed", "first_failing_check": "triple_equals_fast"},
+    {"id": "M09", "name": "fast K3 uses N-1 members instead of N", "status": "killed", "first_failing_check": "triple_equals_fast"},
+    {"id": "M10", "name": "fast K2 omits the k = i, j terms", "status": "killed", "first_failing_check": "triple_equals_fast"},
+    {"id": "M11", "name": "family F1 uses 2k+2 instead of 2k+1", "status": "killed", "first_failing_check": "family_f1"},
+    {"id": "M12", "name": "continuum_leading sign reversed", "status": "killed", "first_failing_check": "continuum_leading"},
+    {"id": "M13", "name": "fisher_integral_f0 returns 1", "status": "killed", "first_failing_check": "fisher_f0_zero"},
+    {"id": "M14", "name": "eq. (56) E-A first term sign reversed", "status": "killed", "first_failing_check": "eq56_literal"}
+  ],
+  "killed": 14,
+  "survived": 0,
+  "demonstrably_equivalent": 0,
+  "invalid": 0,
+  "inconclusive": 0,
+  "unrun": 0,
+  "R": "14/14"
+}

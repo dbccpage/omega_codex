@@ -469,6 +469,28 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # Preserve the imported TFQM source bytes.
 /code/rust/src/tfqm_import/** -text
+/code/rust/src/engine_combinatorics/** -text
+/code/rust/src/engine_category_theory/** -text
+/code/rust/src/linear_algebra/** -text
+/code/rust/src/engine_number_theory/** -text
+/code/rust/src/engine_homotopy_type_theory/** -text
+/code/rust/src/engine_fusion_categories/** -text
+/code/rust/src/engine_finite_probability/** -text
+/code/rust/src/engine_functional/** -text
+/code/rust/src/engine_lie_theory/** -text
+/code/rust/src/engine_operad_theory/** -text
+/code/rust/src/engine_homology/** -text
+/code/rust/src/engine_holonomy/** -text
+/code/rust/src/engine_sheaf_theory/** -text
+/code/rust/src/genesis_tm/** -text
+/code/rust/src/chsh_norm_admission/** -text
+/code/rust/src/local_green_global_red_lggr/** -text
+/code/rust/src/tfqm_tensor_composition/** -text
+/code/rust/src/variety_graph/** -text
+/code/rust/src/finite_probability/** -text
+/code/rust/src/holonomy/** -text
+/code/rust/src/variety_fisher/** -text
+/code/rust/src/engine_higher_category_theory/** -text
 
 # Preserve the imported Anomalon files and kit evidence at their recorded hashes.
 /.agents/** -text -whitespace
@@ -481,3 +503,25 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/evidence/chsh_norm_admission/verification.json -text
 /dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json -text
 /governance/tfqm/SCORING.md -text
+
+# Pinned TFQM inputs for the finite probability and variety tests.
+/dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt -text
+/dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json -text
+/dag/derivations/evidence/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T174216Z_operational_tomography/p1/candidate.json -text
+/dag/derivations/evidence/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T185210Z_filter_family/candidate.json -text
+/dag/derivations/evidence/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/candidate.json -text
+/dag/derivations/evidence/tensor_composition/mutation_receipt.json -text
+
+# Gleason replay sources and recorded build inputs.
+/code/rust/src/gleason_checks/** -text
+/lean4/GleasonContinuumShadow.lean -text
+/lean4/GleasonContinuumDevelopment.lean -text
+/lean4/ContinuumDerivationSpine.lean -text
+/dag/derivations/integration/tfqm/gleason_build_inputs/lean-toolchain -text
+/dag/derivations/integration/tfqm/gleason_build_inputs/lake-manifest.json -text
+/dag/derivations/integration/tfqm/gleason_build_inputs/lakefile.lean -text
+/dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json -text
+/dag/derivations/evidence/lean_receipts/gleason_continuum_shadow_receipt.json -text
+/dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json -text
+/dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json -text
+/dag/derivations/evidence/gleason_checks/mutation_receipt.json -text
