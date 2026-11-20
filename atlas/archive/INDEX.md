@@ -2,7 +2,7 @@
 
 Order and path map: [RENAME_MAP.md](RENAME_MAP.md). Foundations come first, then what uses them, then applications, then stale holdings, then other people's papers. Numbers leave gaps of 10.
 
-This pass inspected one paper. Every other row is not inspected. A zero in a count column would mean the claims were read and none had that status. "Not inspected" means the count is not known.
+The claim counts below come from the Mark I / Mark II inspection. The cognitive warfare reading editions have separate verification receipts. A zero in a count column would mean the claims were read and none had that status. "Not inspected" means the count is not known.
 
 `GENESIS.md` sits beside the programmes. It is a prose spine with its own node citations. It was not inspected and not deleted.
 
@@ -15,6 +15,10 @@ The programme folder is the paper.
 | [010_mark_i_mark_ii_witness](010_mark_i_mark_ii_witness/README.md) | 51 | 13 | 0 | 32 | 6 |
 
 Checked on scope is 0 as a strongest status. Each of the 13 proved statements was also checked in Rust on its stated finite carrier. Six original sentences are refuted by those theorems. Thirty-two claims have no finite statement or no counterexample. No DAG node was added. The received files are in `original/` with their bytes unchanged.
+
+## Cognitive warfare reading editions
+
+The [reading guide](100_cognitive_warfare/reading_guide.md) links Papers 009 and 010, their verification receipts, and the companion papers, teaching materials and source records that support their use.
 
 ## Not inspected
 
