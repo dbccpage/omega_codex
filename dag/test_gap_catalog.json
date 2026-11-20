@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3645 Derivation DAG Nodes",
-  "generated_at": "2026-11-20T06:48:32.608210+00:00",
+  "generated_at": "2026-11-20T08:04:50.599596+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 3645,
-    "perfected_nodes": 763,
+    "perfected_nodes": 768,
     "conditionally_perfected_nodes": 23,
-    "non_perfected_nodes": 2859,
+    "non_perfected_nodes": 2854,
     "nodes_missing_standalone_rust_mechanization": 7,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 1072.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 1074.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -146829,14 +146829,16 @@
       "id": "DER-10582",
       "code": "CW-M31-REPLAY-INS",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Institution replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Institution replay: 90 copied files pinned, with selected warrant and recovery checks",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 20,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m31_replay_institution.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146854,7 +146856,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146868,14 +146869,16 @@
       "id": "DER-10583",
       "code": "CW-M32-REPLAY-DEC",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Deception-correction replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Deception-correction replay: 90 host byte pins and finite checks",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 24,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m32_replay_deception_correction.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146893,7 +146896,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146907,14 +146909,16 @@
       "id": "DER-10584",
       "code": "CW-M33-REPLAY-SIT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Situated-practice replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Situated-practice replay: manifest and byte check for 30 copied triplets",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 25,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m33_replay_situated_practice.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146932,7 +146936,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146946,14 +146949,16 @@
       "id": "DER-10585",
       "code": "CW-M34-REPLAY-MAT",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Finite-cover replay fixtures copied, no check binds them yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Finite-cover replay: 90 host byte pins and local-overlap models",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 27,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m34_replay_finite_cover.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -146971,7 +146976,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -146985,14 +146989,16 @@
       "id": "DER-10586",
       "code": "CW-M35-ARCHIVE",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "bucket": "OWED",
-      "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "title": "Archive reading and owed-node census copied, no check binds it yet",
+      "bucket": "DERIVED",
+      "tripartite_status": "PERFECTED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "title": "Archive reading and owed-node census: five pinned snapshot files",
       "current_coverage": {
-        "lean_theorems_count": 0,
-        "rust_checks": [],
-        "standalone_rust_mechanization": false,
+        "lean_theorems_count": 9,
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m35_archive_owed_census.rs"
+        ],
+        "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
@@ -147010,7 +147016,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],

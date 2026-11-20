@@ -1,0 +1,2144 @@
+{
+  "created_at": "2026-11-20T04:30:25.119406+00:00",
+  "response_id": "resp_074df540d58da829006affca060b3c87d2ab070615ce7fb92e",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "max_output_tokens": 64000,
+  "usage": {
+    "input_tokens": 95757,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 14318,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 14318
+      }
+    },
+    "output_tokens": 36535,
+    "output_tokens_details": {
+      "reasoning_tokens": 21593
+    },
+    "total_tokens": 132292
+  },
+  "store_ids": [
+    "vs_6afe8c5b70008191b26eb42c46186f49",
+    "vs_6aff20e304608191aae6483eab1d590b"
+  ],
+  "corpus": "all",
+  "section": null,
+  "balanced": true,
+  "filters": null,
+  "pre_retrieval": {
+    "query": "Complete DER-10582 CW-M31-REPLAY-INS replay institution fixture verification Lean 4.33.0 core module, zero-float Rust test, derivation Markdown, and DAG statement.",
+    "literature_hits": [
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+        "filename": "LIB-012582_canonical_omega_math.md",
+        "score": 0.7716274760425988,
+        "attributes": {
+          "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+          "source_name": "LIB-012582_canonical_omega_math.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-SLto5CjDt3AKpDwgKRHrsQ",
+        "filename": "LIB-001136_2111________________.md",
+        "score": 0.7672499555805432,
+        "attributes": {
+          "sha256": "5eb9a0c96558cbd774a845be50b3a85e9267b1995fe169ae6345258bd2ba2fbf",
+          "source_name": "LIB-001136_2111________________.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+        "filename": "LIB-012589_proof_obligations_ca.md",
+        "score": 0.7510649586288584,
+        "attributes": {
+          "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+          "source_name": "LIB-012589_proof_obligations_ca.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+        "filename": "LIB-012589_proof_obligations_ca.md",
+        "score": 0.7484939187264058,
+        "attributes": {
+          "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+          "source_name": "LIB-012589_proof_obligations_ca.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+        "filename": "LIB-012589_proof_obligations_ca.md",
+        "score": 0.7438974712577865,
+        "attributes": {
+          "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+          "source_name": "LIB-012589_proof_obligations_ca.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+        "filename": "LIB-012589_proof_obligations_ca.md",
+        "score": 0.7282665583538425,
+        "attributes": {
+          "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+          "source_name": "LIB-012589_proof_obligations_ca.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      }
+    ],
+    "repo_hits": [
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+        "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+        "score": 0.850153138222972,
+        "attributes": {
+          "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+          "orig_ext": ".md",
+          "section": "atlas",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "atlas/atlas_claim_ledger.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.8467045241963403,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.8434318127560334,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.8404569934229436,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.8379747013561644,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.8375369006456642,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      }
+    ]
+  },
+  "file_search_calls": [
+    {
+      "call_index": 0,
+      "output_index": 1,
+      "id": "fs_074df540d58da829006affca0ae7a887d28c90c0c9917f412b",
+      "status": "completed",
+      "queries": [
+        "How can DER-10582 (CW-M31-REPLAY-INS) bind the 30 N-INS-01..15 and U-INS-01..15 institution attempts and 90 copied files in Lean and Rust, including N-INS-12, while distinguishing DER-10525 and replay_observer_context?",
+        "DER-10582 CW-M31-REPLAY-INS institution replay Lean Rust claim hygiene terms forbidden words dag derivations cw_migration",
+        "N-INS-01 U-INS-01 indifferent truth counterfactual sensitivity positive negative JSON fields mechanism observer_context 2026-11-15",
+        "N-INS-12 prior obligation U-INS-11 reopening N-INS-02 nonconstant faithful paths observer_context 2026-11-15 manuscript fixtures",
+        "DER-10525 replay_observer_context papers 009 014 warrant numerals inputs binary institution corpus"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4591,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 8f1387e94fc6b59517e4c86ac6e8ee1eea615114c49d1f18a9b804fefed28543 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-05/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-05/positive.json | 9214b626cd5b202d61e413c6ee9a41d8d9c2cc4552a41d"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.4544,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))\n\n<a id=\"der-10582\"></a>\n\n## DER-10582 \u00b7 Institution replay fixtures copied, no check binds them yet\n\n**OWED** \u00b7 `OPEN_PROOF_OBLIGATION`\n\nThe institution replay attempts N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4515,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 67abecbea4d65084a71bee39fcb101a2f65e32cca13fd8f47795d233c1043306 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: c | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-02/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-02/positive.json | 9bed683a77294eaa7ea0eb452f1f42c496bace8edbb83bdb4313f41fd"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-FanHu6JtgoyAk9ZBBx9DPh",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.4473,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md` | **SHA-256:** `cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f`\n\nClaim: Frankfurtian indifference, counterfactual invariance of the report to the target, is neither error nor deceptio"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.4293,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "On two triangles that share the edge 0 to 1, with claim 4c on that edge, the potential (0, 2c, c, c) leaves the balanced residual (2c, c, c, c, c) (two_harmonic_residual, two_harmonic_balanced), every balanced residual of that claim equals it (two_balanced_unique) and it costs 6|c| (two_harmonic_cost), while every potential costs at least 4|c| (two_lower_bound) and the zero potential costs exactly"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.361,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))\n\n<a id=\"der-10584\"></a>\n\n## DER-10584 \u00b7 Situated-practice replay fixtures copied, no check binds them yet\n\n**OWED** \u00b7 `OPEN_PROOF_OBLIGATION`\n\nThe situated-practice replay attempts N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_con"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3598,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-02/positive.json | fa91fde523a23dd12c23cc3198fcfc11891e05e0df73687110df37b09000f91f | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | name: d | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-02/positive.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3533,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-11/positive.json | 7ff8ae2d3f202adc1024f49a15b8befce0b18d89763760858ff55dfc5470b06f | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | name: pair_parity_total_xor | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-11/positive.json (M31) |\n| runs/observer_context_2026-11-"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-A5vAC6pnJ1wz5Q4zMTJT6Q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.343,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md` | **SHA-256:** `3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0`\n\nClaim: a reporter whose output matches the target but who would have issued the same report whether or not it was true"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3421,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "sen,tar):return. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md | cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: Frankfurtian indifference, counterfactual invariance of the report to the target, is neit"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-6wZNL7G3HwBXpxy1en9AAd",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10525_papers009to014.md",
+          "store_id": null,
+          "score": 0.338,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10525_papers009to014.md` | **SHA-256:** `eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3`\n\n# Papers 009-014 warrant, inquiry, correction, and evaluation drafts\n\nSide branch for papers 009 through 014, anchored to existing nodes. The checked statements live in "
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-PDo9LKYcURBRiHPULUeMPp",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10509_paper001_contextual.md",
+          "store_id": null,
+          "score": 0.336,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10509_paper001_contextual.md` | **SHA-256:** `ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb`\n\n# Paper 001 contextual prediction and self-certification\n\nSide branch for the contextual-prediction archive, anchored to existing nodes. The checked statements live"
+        }
+      ]
+    },
+    {
+      "call_index": 1,
+      "output_index": 3,
+      "id": "fs_074df540d58da829006affca131e4c87d283ff0e126e6da473",
+      "status": "completed",
+      "queries": [
+        "\"N-INS-01\" \"mechanism\" positive.json negative.json target report sensitivity fixture content would warrant copied omega_codex json observer_context",
+        "\"U-INS-01\" \"would_issue_same_report\" \"mechanism\" target reports positive.json negative.json voices fixtures omega_codex JSON",
+        "\"N-INS-03\" \"mechanism\" target honest voices majority positive.json negative.json report tiebreak fixture JSON",
+        "\"U-INS-15\" \"mechanism\" positive.json negative.json indifferent prior obligation timing U-INS-11 declared reopen fields",
+        "\"replay_observer_context.rs\" include_str! source edition replay binary cognitive_warfare scope \"Claim Hygiene\" terms forbidden words"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4553,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M22) |\n| dag/derivations/bag_decomposed_probabilistic_repair/README.md | bd96559661a6a57a951ea439d6e09a1f1c2ae2ad21af2ff16b21e2e420b05c05 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact repair on a supplied decomposition into bags | copied to dag/derivations/cw_migration/source/bag_decomposed_probabilistic_repair/README.md (M22) |\n| dag/derivations/balanced_erasure_recovery/REA"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-TzHortvqJAEitcCVuE4vud",
+          "filename": "omega_codex__dag__derivations__06_wdp__tfq_0549_wdp_degree_k_torsion_balance.md",
+          "store_id": null,
+          "score": 0.4545,
+          "attributes": {
+            "repo_path": "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8cd884e074cff340e7bf68231280f59a4beef2a6d01568d43490a850c7a58511",
+            "orig_ext": ".md"
+          },
+          "text_preview": "rs\"\nclaim_hygiene: \"STRICT_COMPLIANT\"\n---\n\n# [TFQ-0549] wdp-degree-k-torsion-balance\n\n> **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  \n> **UUID**: `efae4646-2dbd-5c7a-8e23-071f2c56783b`  \n> **Parent Derivation(s)**: TFQ-0004  \n> **Lean 4 Correspondence**: `WitnessedDifference.WdpBatch2` (`lean4/WitnessedDifference/WdpBatch2.lean`)  \n> **Python Mechanization**: `code/python/src/wdp/cochains.py"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-QGDYja9D4b9Wb8kFxmnf3t",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-06__manuscript.md",
+          "store_id": null,
+          "score": 0.454,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-06/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "b344408259f88bb3cae34658fee566a5e4cc49007f97daa7dce04b2aa42b99a7",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-06/manuscript.md` | **SHA-256:** `b344408259f88bb3cae34658fee566a5e4cc49007f97daa7dce04b2aa42b99a7`\n\nClaim: retained dissent enables reopen only when the institution declares an accountable route, a role paired with an "
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-EWmsZsDYEwx7yQXE4wJv2q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-03__manuscript.md",
+          "store_id": null,
+          "score": 0.4487,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md` | **SHA-256:** `4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666`\n\nClaim: an external observer can recover a single-bit target by majority vote when honest voices exceed half the total;"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.383,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M32) |\n| runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/negative.json | 09d9f78cd73968459c9f2006f3e5c7c52b1d61010f333af572f8895a11cc0938 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/negative.json (M32) |\n| runs/observer_context_2026-11-15/attempt"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-2FTqV35r1iQSyZ7jxFLEXa",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-03__manuscript.md",
+          "store_id": null,
+          "score": 0.379,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "93f75a0b6f7e48012138585862b5ca7695c88f96b565155f836887e327d0cc77",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-03/manuscript.md` | **SHA-256:** `93f75a0b6f7e48012138585862b5ca7695c88f96b565155f836887e327d0cc77`\n\nClaim: suppression by an indifferent leader prevents reopen exactly as deliberate suppression does, but leaves no reco"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3747,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-11/positive.json | 7ff8ae2d3f202adc1024f49a15b8befce0b18d89763760858ff55dfc5470b06f | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | name: pair_parity_total_xor | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-11/positive.json (M31) |\n| runs/observer_context_2026-11-"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3417,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "sen,tar):return. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md | cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: Frankfurtian indifference, counterfactual invariance of the report to the target, is neit"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-A5vAC6pnJ1wz5Q4zMTJT6Q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.3383,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md` | **SHA-256:** `3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0`\n\nClaim: a reporter whose output matches the target but who would have issued the same report whether or not it was true"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3356,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | 4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: an external observer can recover a single-bit target by majority vote when honest voices exceed half the total; at exactly half a tiebreaker is needed, and below half no ... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/r"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-Y6ZgXoySaoUt3uFvr5GGhV",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__and_baker_transcendence_claude-fable-5-1_51839757b9.md",
+          "store_id": null,
+          "score": 0.3355,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004159_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a9a8a4ed1675bd002b096c32b3563930e5cef14a8899379a90adddcd8677f2ec",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004159_round_2_round_2_purity_dissipation_and_baker_transcendence_claude-fable-5-1.md` | **SHA-256:** `a9a8a4ed1675bd002b096c32b3563930e5cef14a8899379a90adddcd8677f2ec`\n\n# Output: round_2_purity_dissip"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-DKtozAEtjfpkQzAq41JGHj",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-SIT-05__manuscript.md",
+          "store_id": null,
+          "score": 0.3344,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-SIT-05/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "96b2503885fc550b501feedd126206511bd0535b8c8f360686c958e01b4eff3b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-SIT-05/manuscript.md` | **SHA-256:** `96b2503885fc550b501feedd126206511bd0535b8c8f360686c958e01b4eff3b`\n\nClaim: in a discrete coupling model with zero friction, the trajectory differs from the geodesic by a nonzero forcing "
+        }
+      ]
+    },
+    {
+      "call_index": 2,
+      "output_index": 4,
+      "id": "fs_074df540d58da829006affca223f6c87d288915f35f2118af4",
+      "status": "completed",
+      "queries": [
+        "\"U-INS-15\" manuscript.md dilution indifferent headcount recovery rule exhaustive counts threshold carrier under both targets",
+        "\"U-INS-11\" manuscript.md obligation prior time probe authority reopen timestamp declared",
+        "\"N-INS-08\" manuscript.md overlap gap \"N-INS-06\" correction history reachability disjoint",
+        "\"N-INS-02\" manuscript.md evidence DAG nonconstant faithful path \"N-INS-12\" manuscript.md refinement",
+        "\"claim hygiene\" \"forbidden\" omega_codex terms unsupported presupposition admission words CLAUDE AGENTS claim hygiene rules"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-EwuNGFqdeBMMYPYQcctH9P",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-02__manuscript.md",
+          "store_id": null,
+          "score": 0.4509,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-02/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e22c57226d9a65a8209e65d444bc784dfac267a8684750fa3ca2c583c4676c71",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-02/manuscript.md` | **SHA-256:** `e22c57226d9a65a8209e65d444bc784dfac267a8684750fa3ca2c583c4676c71`\n\nClaim: institutional warrant is reachability in an evidence DAG whose nodes are not constant-valued. Admitted evidence"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-QGDYja9D4b9Wb8kFxmnf3t",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-06__manuscript.md",
+          "store_id": null,
+          "score": 0.4324,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-06/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "b344408259f88bb3cae34658fee566a5e4cc49007f97daa7dce04b2aa42b99a7",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-06/manuscript.md` | **SHA-256:** `b344408259f88bb3cae34658fee566a5e4cc49007f97daa7dce04b2aa42b99a7`\n\nClaim: retained dissent enables reopen only when the institution declares an accountable route, a role paired with an "
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-K1CLpRQca46k7f8yvDeSxZ",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-12__manuscript.md",
+          "store_id": null,
+          "score": 0.4175,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-12/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8784665d41c219e6bf62761873b15aa85c55c58e96095b7f921c4d599d27d6f1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-12/manuscript.md` | **SHA-256:** `8784665d41c219e6bf62761873b15aa85c55c58e96095b7f921c4d599d27d6f1`\n\nClaim: voices are observers on a shared carrier; error, deception and indifference are relations among report kernels,"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-XdQvhQopdZGhC2hLr93Shj",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-08__manuscript.md",
+          "store_id": null,
+          "score": 0.3914,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-08/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1395c115f3cba7973d5f8bb1bb7829a5ddd9aaed854d6c8b9a2664f353b528bb",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-08/manuscript.md` | **SHA-256:** `1395c115f3cba7973d5f8bb1bb7829a5ddd9aaed854d6c8b9a2664f353b528bb`\n\nClaim: joint refinement recovers the target when at least one truth-sensitive voice has error within threshold epsilon"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-BxmjdAs8HSuPNu5b3BJSn5",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-09__manuscript.md",
+          "store_id": null,
+          "score": 0.3428,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-09/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8691cd3c5d138e3b25941062cca1e3eb670b40e500946ecedeafbf27b0e7c053",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-09/manuscript.md` | **SHA-256:** `8691cd3c5d138e3b25941062cca1e3eb670b40e500946ecedeafbf27b0e7c053`\n\nClaim: the declared evidence rule R in the institution triple (W,R,A) is the locus where honest, erroneous, deceptive "
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-EWmsZsDYEwx7yQXE4wJv2q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-03__manuscript.md",
+          "store_id": null,
+          "score": 0.339,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md` | **SHA-256:** `4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666`\n\nClaim: an external observer can recover a single-bit target by majority vote when honest voices exceed half the total;"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-WferD5EYS5fXQP8J6nKU2P",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-15__manuscript.md",
+          "store_id": null,
+          "score": 0.335,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md` | **SHA-256:** `1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1`\n\nClaim: an adversary who injects indifferent voices into a shared record can turn a recoverable institution into an unr"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-JbFYwfC386JTeo7JAzxTYX",
+          "filename": "tfqm__dag__derivations__23_engine_custody__tfq_0216_replay_custody_keeps_the_run_folder_sealed.md",
+          "store_id": null,
+          "score": 0.3271,
+          "attributes": {
+            "repo_path": "dag/derivations/23_engine_custody/tfq_0216_replay_custody_keeps_the_run_folder_sealed.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "a98cada4183e3f1fd25222d511a52a17e8f41c3b16e548d9a65acc7fdc64b696",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `theory_of_finite_quantum_mechanics` (`f80d98a507de34edfb3e77527ffd59ffc73ae73b`) | **Path:** `dag/derivations/23_engine_custody/tfq_0216_replay_custody_keeps_the_run_folder_sealed.md` | **SHA-256:** `a98cada4183e3f1fd25222d511a52a17e8f41c3b16e548d9a65acc7fdc64b696`\n\n# [TFQ-0216] Replay custody keeps the run folder sealed\r\n\r\n> **Stage**: `ENGINE_CUSTODY` | **Status**: `SOURCE_REC"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-CvDDZRfnC5iUFX6N3uY9JJ",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__nessed_difference_programme_claim_ledger_460921adc4.md",
+          "store_id": null,
+          "score": 0.3127,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1596c27b09af32aec26710dacafcbe1dcb5081bc06d35d094b4c0b0353932e64",
+            "orig_ext": ".md"
+          },
+          "text_preview": "&#124; |\n| 004_nonlocality_contextuality_finite_commutator_obstructions/paper_claim_ledger.md::CL-P4-06 | CL-P4-06 | 004_nonlocality_contextuality_finite_commutator_obstructions/paper_claim_ledger.md:12 | \u2014 | \u2014 | NOT_CARRIED | \u2014 | A Kronecker mixed-product identity; CH19-O02 gives conditional tensor and Tsirelson results under declared Hilbert assumptions, while microcausality remains an additiona"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-LBxCpSmuZPoZE3iHtcpyux",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-11__manuscript.md",
+          "store_id": null,
+          "score": 0.305,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-11/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "727344e93fab92ead45ef51784a9d826ec7d6143ade60b76de184547eda3f319",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-11/manuscript.md` | **SHA-256:** `727344e93fab92ead45ef51784a9d826ec7d6143ade60b76de184547eda3f319`\n\nClaim: an institution is accountable for an error at time t only if an obligation covering that error class existed at"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-2FTqV35r1iQSyZ7jxFLEXa",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-03__manuscript.md",
+          "store_id": null,
+          "score": 0.3021,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "93f75a0b6f7e48012138585862b5ca7695c88f96b565155f836887e327d0cc77",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-03/manuscript.md` | **SHA-256:** `93f75a0b6f7e48012138585862b5ca7695c88f96b565155f836887e327d0cc77`\n\nClaim: suppression by an indifferent leader prevents reopen exactly as deliberate suppression does, but leaves no reco"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-A5vAC6pnJ1wz5Q4zMTJT6Q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.3014,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md` | **SHA-256:** `3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0`\n\nClaim: a reporter whose output matches the target but who would have issued the same report whether or not it was true"
+        }
+      ]
+    },
+    {
+      "call_index": 3,
+      "output_index": 6,
+      "id": "fs_074df540d58da829006affca2c6d9c87d28377b02987d72759",
+      "status": "completed",
+      "queries": [
+        "\"U-INS-15/positive.json\" \"U-INS-15/negative.json\" 5 inject independent evidence pos neg fields observer_context",
+        "\"U-INS-11/positive.json\" \"U-INS-11/negative.json\" t review obligation declared governing fixture short",
+        "\"N-INS-08/manuscript.md\" joint composition locally passing target gap overlap observer_context and \"N-INS-06/manuscript.md\"",
+        "\"replay_observer_context\" code/cognitive_warfare replay edition fixture path Rust replay_observer_context.rs positive negative DER-10525",
+        "observer_context attempts replay institution N-INS-01 counterfactual JSON field names sensitive truth_only report rule would_issue_same_report N-INS-03 under both targets votes U-INS-15 injection positive negative stored JSON schema"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-RoWEj6WwafvhGugu6FkQza",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-08__manuscript.md",
+          "store_id": null,
+          "score": 0.4643,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-08/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "ffa93468d66ee8a71debd82dbe776b49024d3aa569e2054da7f24514bee49d49",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-08/manuscript.md` | **SHA-256:** `ffa93468d66ee8a71debd82dbe776b49024d3aa569e2054da7f24514bee49d49`\n\nClaim: institutional warrant is fixed by the joint acceptance pattern across voices; every voice passing locally is ne"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4546,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 67abecbea4d65084a71bee39fcb101a2f65e32cca13fd8f47795d233c1043306 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: c | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-02/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-02/positive.json | 9bed683a77294eaa7ea0eb452f1f42c496bace8edbb83bdb4313f41fd"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-PgPV8pEKSzRPGzEwMtptjU",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__oadmap_and_gaps__genesis_bridge_register_9ccc5cc1a1.md",
+          "store_id": null,
+          "score": 0.4477,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e411f9eace9de18c2583922d16d85be03fcbe4c35976ca3d7a33a0c3cfdea143",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The [raising-result supplement](gauge_result_refinement.md) advances\nO02/O03 for the actual source-23 result relation. It retains loops, normalizes\nafter each renaming and preserves original raw states through alignment.\nThe universal gradient/obstruction proof, written finite-orbit and raw\ncorrespondence proofs, and finite original/native oracle have distinct\nscopes. Pullback normalization cohere"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-A5vAC6pnJ1wz5Q4zMTJT6Q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.443,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md` | **SHA-256:** `3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0`\n\nClaim: a reporter whose output matches the target but who would have issued the same report whether or not it was true"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3522,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "and suppressing correction removes the enactive loop, leaving an embedded-only mode w... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-07/manuscript.md (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-07/negative.json | 970675cad5cb770113ea48f1d9e292109ffb42d393807bfad9ec9b7f3b41caff | c1ad2190daeaf923836d44724228300adb59d933"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3394,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Admitted evidence: each institution's own witnesses and per-v... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-14/manuscript.md (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-14/negative.json | 539368045a06edaeea890adcbf5c0415a72c5b9e883ddbd3c59159561c98f07f | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": "
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-Vhe8PtY3ijkDg3AzWLjiS6",
+          "filename": "tfqm__dag__derivations__25_mub__sources__mub6_proofs.md",
+          "store_id": null,
+          "score": 0.3337,
+          "attributes": {
+            "repo_path": "dag/derivations/25_mub/sources/mub6_proofs.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "c289b0b0768c9a2bf33db308fb0731b3735c924500d4557195cb79d811edb775",
+            "orig_ext": ".md"
+          },
+          "text_preview": "*Proof.* The product is $\\omega^{t_j}$ with $t_j=\\sum_rg_re_{rj}\\bmod3$. Every column of the\nexponent table $e$ sums to $0\\bmod3$ (column $0$ is zero and each other column contains each\nresidue twice), and $g_r\\equiv2\\cdot[r\\in P]-1\\pmod 3$ where $P$ is the set of positive entries,\nso $t\\equiv-\\sum_{r\\in P}e_r$. Replacing $P$ by its complement replaces $t$ by $-t$ and leaves\n$|\\sum_j\\omega^{t_j}|$"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3312,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 5a61749134e902ebc21eb62cef5b28b7cd8e500a09ef2ccdf7ce99afd9c10881 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-06/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-06/positive.json | dd49630408ec5a533abd120016c9f706d310720ecbb715"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3256,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M32) |\n| runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/negative.json | 09d9f78cd73968459c9f2006f3e5c7c52b1d61010f333af572f8895a11cc0938 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-DEC-15/negative.json (M32) |\n| runs/observer_context_2026-11-15/attempt"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3226,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-13/negative.json | 058f2ce872f59fb89acbc7b269d7f026af218ffbd0b5db9a3e973b8656767bdb | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-13/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempt"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.322,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M32) |\n| runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/negative.json | a67cf63dc6fc22b9f6073147b67fa07409ddd6fd2ef8957cd9542581138806b3 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/negative.json (M32) |\n| runs/observer_context_2026-11-15/attempt"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3203,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-09/negative.json | 084c1c350b8587ace24b261574b9b8de6d9925b88997537b4506d9030ed3cd19 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-09/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempt"
+        }
+      ]
+    },
+    {
+      "call_index": 4,
+      "output_index": 8,
+      "id": "fs_074df540d58da829006affca383a8487d2bc48817f3dab14d7",
+      "status": "completed",
+      "queries": [
+        "\"N-INS-06\" correction chain witness sets static inclusion correction-history disjoint snapshot preorder directed transcript edits manuscript.md",
+        "\"U-INS-15__positive\" OR \"U-INS-15/positive.json\" \"base\" \"injected\" mechanism fixture report truth sensitivity counts records exported",
+        "\"N-INS-03/positive.json\" reports_if target_0 target_1 records N-INS-03 majority mechanism negative target honest bit counterfactual reports under both targets",
+        "\"replay_observer_context.rs\" edition fixtures include_str command observer_context edition test cognitive_warfare::",
+        "omega_codex claim_hygiene forbidden_words terms never use forbidden vocabulary claim hygiene what it supports narrowest defensible"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-4cn9gPPECVXDFa6gEHXYbi",
+          "filename": "omega_codex__lean4__WitnessedDifference__HarmonicResidualL1.lean.md",
+          "store_id": null,
+          "score": 0.5015,
+          "attributes": {
+            "repo_path": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "lean4",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "/-- Balanced at the four vertices: residual in equals residual out. -/\ndef TwoBalanced (r : R5) : Prop :=\n  r.2.2.1 + r.2.2.2.2 = r.1 \u2227          -- vertex 0\n  r.1 = r.2.1 + r.2.2.2.1 \u2227            -- vertex 1\n  r.2.1 = r.2.2.1 \u2227                    -- vertex 2\n  r.2.2.2.1 = r.2.2.2.2                -- vertex 3\n\ndef twoCost (r : R5) : Nat :=\n  r.1.natAbs + r.2.1.natAbs + r.2.2.1.natAbs + r.2.2.2.1.na"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-EWmsZsDYEwx7yQXE4wJv2q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-03__manuscript.md",
+          "store_id": null,
+          "score": 0.4533,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md` | **SHA-256:** `4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666`\n\nClaim: an external observer can recover a single-bit target by majority vote when honest voices exceed half the total;"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4474,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | 4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: an external observer can recover a single-bit target by majority vote when honest voices exceed half the total; at exactly half a tiebreaker is needed, and below half no ... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/r"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-XErfbeDoJLz7tTs1io5ank",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__ntextuality_simplicial_coboundary_defect_65c5c1397c.md",
+          "store_id": null,
+          "score": 0.4347,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/round_3_contextuality_simplicial_coboundary_defect.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3436fed926e2b88784ae7ae4cde792798c589d64cb7d2221071e05d6fd7ee36e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/round_3_contextuality_simplicial_coboundary_defect.md` | **SHA-256:** `3436fed926e2b88784ae7ae4cde792798c589d64cb7d2221071e05d6fd7ee36e`\n\n# Prompt \u2014 Round 3: Sheaf Contextuality, Simplicial Coboundary Defect & No-Self-"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3944,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 67abecbea4d65084a71bee39fcb101a2f65e32cca13fd8f47795d233c1043306 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: c | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-02/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-02/positive.json | 9bed683a77294eaa7ea0eb452f1f42c496bace8edbb83bdb4313f41fd"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3435,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 8f1387e94fc6b59517e4c86ac6e8ee1eea615114c49d1f18a9b804fefed28543 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-05/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-05/positive.json | 9214b626cd5b202d61e413c6ee9a41d8d9c2cc4552a41d"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-WferD5EYS5fXQP8J6nKU2P",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-15__manuscript.md",
+          "store_id": null,
+          "score": 0.3378,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md` | **SHA-256:** `1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1`\n\nClaim: an adversary who injects indifferent voices into a shared record can turn a recoverable institution into an unr"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-6Uw6vZS7P7Gz24CXHy5qsH",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-14__manuscript.md",
+          "store_id": null,
+          "score": 0.3294,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-14/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "29b7fc523d5086ad9b184e41a8e3252d6fb00ee9225c0701e87784552d4fc828",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-14/manuscript.md` | **SHA-256:** `29b7fc523d5086ad9b184e41a8e3252d6fb00ee9225c0701e87784552d4fc828`\n\nClaim: two finite institutions with disjoint witness sets can be compared without constructing a union state space. Ad"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-4u2BTqcHXLZntMiD7n5TJz",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-06__manuscript.md",
+          "store_id": null,
+          "score": 0.3292,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-06/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a60a799ef8b021a080f2815b63b0a2e6e9bfa1bf1cf75c892e4c84d35b499f66",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-06/manuscript.md` | **SHA-256:** `a60a799ef8b021a080f2815b63b0a2e6e9bfa1bf1cf75c892e4c84d35b499f66`\n\nClaim: an institution that corrects its shared record remains the same institution even when its witness set, evidence"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-NHWa59AWorbtZs1fWdCX9A",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0614_po001_coboundary_curvature_duality_prime_triad.md",
+          "store_id": null,
+          "score": 0.3239,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0614_po001_coboundary_curvature_duality_prime_triad.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a8f5744c2f9a56abdf11e14b434006d8362133a9eba69337e041ce1cbb62f96d",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0614_po001_coboundary_curvature_duality_prime_triad.md` | **SHA-256:** `a8f5744c2f9a56abdf11e14b434006d8362133a9eba69337e041ce1cbb62f96d`\n\n---\nid: \"TFQ-0614\"\ncode: \"PGW-PO-001-PRIME-TRIAD-DUALITY\"\ntitle: \"po001-coboundary-curvature-duality-prime-triad\"\nstage: \"03_fini"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-NSv5nLDkeNQ55FbiCKWgqc",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
+          "store_id": null,
+          "score": 0.3237,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "629eb75c4c6519be520ab94462fb2808b86535e3b14f92894083a0ddf082c8f5",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md` | **SHA-256:** `629eb75c4c6519be520ab94462fb2808b86535e3b14f92894083a0ddf082c8f5`\n\n---\nid: \"TFQ-0324\"\ncode: \"PGW-FO-FIBER-PRESERVING-MAP\"\ntitle: \"fiber-preserving-descended-map-vs-selected-representati"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-P4UQ8L1uuJfssnoRYMwB8q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-07__manuscript.md",
+          "store_id": null,
+          "score": 0.3217,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-07/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "be6e2ed4c3dc4fcf7afcb226aa0c279bd4555726df832267a526f4bde717683d",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-07/manuscript.md` | **SHA-256:** `be6e2ed4c3dc4fcf7afcb226aa0c279bd4555726df832267a526f4bde717683d`\n\nClaim: an institution is a form of extended cognition whose extension is the shared record, and suppressing correction"
+        }
+      ]
+    },
+    {
+      "call_index": 5,
+      "output_index": 11,
+      "id": "fs_074df540d58da829006affca4b914c87d2b5570cfd64059f59",
+      "status": "completed",
+      "queries": [
+        "\"src/bin/replay_observer_context.rs\" replay_observer_context include_str read_to_string editions fixture_dir --edition source code header main",
+        "\"attempts__replay__N-INS-01__positive.json\" positive target report sensitive N-INS-01 counterfactual independent v1 would_issue_same_report (JSON file)",
+        "\"attempts/replay/U-INS-15\" \"fixed\" \"mechanism\" JSON \"injected\" base_voices record U-INS-15 attempts institution \"U-INS-11\" JSON fields t=0 t=1 t=2 override",
+        "\"Claim Hygiene\" \"terms\" \"presupposition\" forbidden words omega_codex claim_hygiene.md supported unsupported terms next test"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-QKnKVp8URUaBkbw3r5s4bU",
+          "filename": "omega_codex__code__rust__checks__checks_g05__src__bin__check_cycle_balance_phi1.rs.md",
+          "store_id": null,
+          "score": 0.4252,
+          "attributes": {
+            "repo_path": "code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "code",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657",
+            "orig_ext": ".rs"
+          },
+          "text_preview": "# `code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657`\n\n```rust\n//! `check_cycle_balance_"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-NHWa59AWorbtZs1fWdCX9A",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0614_po001_coboundary_curvature_duality_prime_triad.md",
+          "store_id": null,
+          "score": 0.4168,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0614_po001_coboundary_curvature_duality_prime_triad.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a8f5744c2f9a56abdf11e14b434006d8362133a9eba69337e041ce1cbb62f96d",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0614_po001_coboundary_curvature_duality_prime_triad.md` | **SHA-256:** `a8f5744c2f9a56abdf11e14b434006d8362133a9eba69337e041ce1cbb62f96d`\n\n---\nid: \"TFQ-0614\"\ncode: \"PGW-PO-001-PRIME-TRIAD-DUALITY\"\ntitle: \"po001-coboundary-curvature-duality-prime-triad\"\nstage: \"03_fini"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-LreR7uoXNZpz4BXtT5szNy",
+          "filename": "omega_codex__dag__derivations__architecture_review__2026-11-13__architecture_foundations_review_2026-11-13.md",
+          "store_id": null,
+          "score": 0.3348,
+          "attributes": {
+            "repo_path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "685fce2befa7608f586e856a7828d7d7f58386ef8a5eb11dec6af9d3f87e6dc7",
+            "orig_ext": ".md"
+          },
+          "text_preview": "These are wire and accounting controls with different coverage. [Benchmark header](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/dag/benchmark/anthropic_provider.py#L105) [Benchmark usage](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/0e47e7fe9bdfa39815ee2a73e553f50a224f763f/dag/benchmark/anthropic_provider.py#L261) [Anom"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-FanHu6JtgoyAk9ZBBx9DPh",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.3293,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md` | **SHA-256:** `cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f`\n\nClaim: Frankfurtian indifference, counterfactual invariance of the report to the target, is neither error nor deceptio"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3185,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md section Observer-context editions\", | copied to dag/derivations/cw_migration/source/observer_context_2026_11_15/change_set.json (M18) |\n| dag/derivations/observer_context_2026_11_15/README.md | f4dc5ea9b0abc23c1f33b8d5a507979bf95917fd0831fc58c8d35d3ff9d99cbd | f87acdfcb4b196188713fa72bcbe9a1fac3388ca | 2026-11-16 | Observer-context editions | copied to dag/derivations/cw_migration/source/observ"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3146,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| copied to code/cognitive_warfare/src/bin/longitudinal.rs (M16) |\n| code/rust/src/bin/proof_knowledge_obligations.rs | f6164190a404671c0a1bb93975e67d88ae6be6126306134b328821d34d814300 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Rust fn run(). | copied to code/cognitive_warfare/src/bin/proof_knowledge_obligations.rs (M16) |\n| code/rust/src/bin/ranking_experiment.rs | 10957c6349e3b1a6"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3117,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 67abecbea4d65084a71bee39fcb101a2f65e32cca13fd8f47795d233c1043306 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: c | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-02/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-02/positive.json | 9bed683a77294eaa7ea0eb452f1f42c496bace8edbb83bdb4313f41fd"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3112,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M21) |\n| dag/derivations/minimum_rsi/README.md | 35d29b3a3716d2b7ecc130a9dfd3256fd958528b82f431f05c45040549e56208 | 126b0ca97c5382e1d760897652682fb21889e6cf | 2026-11-16 | The minimum recursive improvement trace | copied to dag/derivations/cw_migration/source/minimum_rsi/README.md (M19) |\n| dag/derivations/mixed_admission_budget/README.md | 381acb67e827ccd94a5eba7ea8e4489243b336b15e9d37a4b3286"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-A5vAC6pnJ1wz5Q4zMTJT6Q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.3087,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md` | **SHA-256:** `3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0`\n\nClaim: a reporter whose output matches the target but who would have issued the same report whether or not it was true"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3083,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 8f1387e94fc6b59517e4c86ac6e8ee1eea615114c49d1f18a9b804fefed28543 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-05/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-05/positive.json | 9214b626cd5b202d61e413c6ee9a41d8d9c2cc4552a41d"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-KH4A8EQW56eSTrSu2gHxww",
+          "filename": "omega_codex__dag__derivations__09_information__der_9108_lggr_i_e4_local_quotient.md",
+          "store_id": null,
+          "score": 0.3033,
+          "attributes": {
+            "repo_path": "dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "bfc771905b361cb4958a0b7e851288f5bd7820d25724f0e5f5cb15e3943dfee6",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md` | **SHA-256:** `bfc771905b361cb4958a0b7e851288f5bd7820d25724f0e5f5cb15e3943dfee6`\n\n---\nid: \"DER-9108\"\ncode: \"LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION\"\ntitle: \"LGGR I E4: the local-only quotient cannot carry global verdict or signed defect\""
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-NSv5nLDkeNQ55FbiCKWgqc",
+          "filename": "omega_codex__dag__derivations__03_finite_obstruction__tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
+          "store_id": null,
+          "score": 0.3018,
+          "attributes": {
+            "repo_path": "dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "629eb75c4c6519be520ab94462fb2808b86535e3b14f92894083a0ddf082c8f5",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md` | **SHA-256:** `629eb75c4c6519be520ab94462fb2808b86535e3b14f92894083a0ddf082c8f5`\n\n---\nid: \"TFQ-0324\"\ncode: \"PGW-FO-FIBER-PRESERVING-MAP\"\ntitle: \"fiber-preserving-descended-map-vs-selected-representati"
+        }
+      ]
+    },
+    {
+      "call_index": 6,
+      "output_index": 13,
+      "id": "fs_074df540d58da829006affca58a2cc87d28c6abdef27d48f0f",
+      "status": "completed",
+      "queries": [
+        "\"would_issue_same_report\" \"report\" \"voices\" target \"mechanism\" honest indifferent N-INS-01 U-INS-01 fixtures fields JSON attempt.py check(f) cognitive warfare archive",
+        "\"U-INS-15\" \"injections\" sweep \"base\" counterfactual same report injected threshold replay fixture.json source_inputs observer context",
+        "\"U-INS-11\" \"review_time\" \"error_time\" obligation governing override positive.json negative.json observer_context U-INS-11 payload",
+        "\"N-INS-03\" \"if0\" \"if1\" majority honest five votes under target bits JSON mechanism labels schema",
+        "\"N-INS-01\" \"sensitivity\" report target truthful_indifferent truth_only \"mechanism\" JSON counterfactual sweep two-bit reports sensitive quadrant positive fixture fields"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-EWmsZsDYEwx7yQXE4wJv2q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-03__manuscript.md",
+          "store_id": null,
+          "score": 0.4393,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-03/manuscript.md` | **SHA-256:** `4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666`\n\nClaim: an external observer can recover a single-bit target by majority vote when honest voices exceed half the total;"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-WferD5EYS5fXQP8J6nKU2P",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-15__manuscript.md",
+          "store_id": null,
+          "score": 0.4237,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md` | **SHA-256:** `1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1`\n\nClaim: an adversary who injects indifferent voices into a shared record can turn a recoverable institution into an unr"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-XdQvhQopdZGhC2hLr93Shj",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-08__manuscript.md",
+          "store_id": null,
+          "score": 0.4216,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-08/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "1395c115f3cba7973d5f8bb1bb7829a5ddd9aaed854d6c8b9a2664f353b528bb",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-08/manuscript.md` | **SHA-256:** `1395c115f3cba7973d5f8bb1bb7829a5ddd9aaed854d6c8b9a2664f353b528bb`\n\nClaim: joint refinement recovers the target when at least one truth-sensitive voice has error within threshold epsilon"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-BxmjdAs8HSuPNu5b3BJSn5",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-09__manuscript.md",
+          "store_id": null,
+          "score": 0.4209,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-09/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8691cd3c5d138e3b25941062cca1e3eb670b40e500946ecedeafbf27b0e7c053",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-09/manuscript.md` | **SHA-256:** `8691cd3c5d138e3b25941062cca1e3eb670b40e500946ecedeafbf27b0e7c053`\n\nClaim: the declared evidence rule R in the institution triple (W,R,A) is the locus where honest, erroneous, deceptive "
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-FanHu6JtgoyAk9ZBBx9DPh",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.3869,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md` | **SHA-256:** `cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f`\n\nClaim: Frankfurtian indifference, counterfactual invariance of the report to the target, is neither error nor deceptio"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-K1CLpRQca46k7f8yvDeSxZ",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-12__manuscript.md",
+          "store_id": null,
+          "score": 0.3485,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-12/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8784665d41c219e6bf62761873b15aa85c55c58e96095b7f921c4d599d27d6f1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-12/manuscript.md` | **SHA-256:** `8784665d41c219e6bf62761873b15aa85c55c58e96095b7f921c4d599d27d6f1`\n\nClaim: voices are observers on a shared carrier; error, deception and indifference are relations among report kernels,"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3289,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | 67abecbea4d65084a71bee39fcb101a2f65e32cca13fd8f47795d233c1043306 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: c | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-02/negative.json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-02/positive.json | 9bed683a77294eaa7ea0eb452f1f42c496bace8edbb83bdb4313f41fd"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-GVkJkf5GmdySeAR4X1i7Ca",
+          "filename": "tfqm__atlas__archive__papers__core__mub6__research__balanced_coefficients_20261011.md",
+          "store_id": null,
+          "score": 0.3265,
+          "attributes": {
+            "repo_path": "atlas/archive/papers/core/mub6/research/balanced_coefficients_20261011.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "053273446f43953c35cd123b18ba4074cc32c829095918e63f4b63d42e366353",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The first 324 exported rows, including their probe values, are identical.\nThe size comparison is in `artifacts/balanced_quadratic_density_20261011.json`.\nThe reduced JSONL has SHA-256\n`cb552359467ede318508279b62b7203e65b3c510abf77b5492d3d3f4a49c217d`.\n\nThe completed corner has 25 free complex summands. Expanding its squared norm\ncreates the largest rows; all 66 eliminated real coordinates do not t"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-A5vAC6pnJ1wz5Q4zMTJT6Q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-01__manuscript.md",
+          "store_id": null,
+          "score": 0.3201,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-INS-01/manuscript.md` | **SHA-256:** `3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0`\n\nClaim: a reporter whose output matches the target but who would have issued the same report whether or not it was true"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-VAWkBPYTYCwEvLDLxEwTMw",
+          "filename": "omega_codex__atlas__archive__040_lggr__papers__010_lggr_i_evaluated_path_kernels__docs__mutation_audit.md",
+          "store_id": null,
+          "score": 0.3182,
+          "attributes": {
+            "repo_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md` | **SHA-256:** `e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce`\n\n# Mutation and falsifier audit\n\nVersion 1.2.4 \u2014 2026-10-15\n\nThe tests do more than replay successful examples. They first inject an invalid"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3151,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-INS-11/positive.json | 7ff8ae2d3f202adc1024f49a15b8befce0b18d89763760858ff55dfc5470b06f | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | name: pair_parity_total_xor | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-11/positive.json (M31) |\n| runs/observer_context_2026-11-"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3119,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-02/attempt.py | 93fdef5ea474a975bd8dc51d24b82b5b552076fbaf39740de3d40b5d4f5dd37d | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Python def rep(v,t):. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-02/manuscript.md | 08242"
+        }
+      ]
+    },
+    {
+      "call_index": 7,
+      "output_index": 33,
+      "id": "fs_074df540d58da829006affcb303f4487d2ba9d67b61713f924",
+      "status": "completed",
+      "queries": [
+        "LIB-012589_proof_obligations_ca.md GTFOC-CHECK-01 finite \u010cech contextual-obstruction gate local-section replay checked first ContextuallyGlueable non-claim fence conditional comparison; replay does not mint authority"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-MSVV4tnsnSShpS481Jwb4W",
+          "filename": "tfqm__atlas__archive__papers__core__mub6__zenodo__preprint__mub6.md",
+          "store_id": null,
+          "score": 0.4587,
+          "attributes": {
+            "repo_path": "atlas/archive/papers/core/mub6/zenodo/preprint/mub6.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "31ddd89d2594bb5ad401aadb99a3a91edb6ea8e33158386031a40b1dc36f7223",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The polynomial companion substitutes these affine formulas into all 648\noriginal equations and checks that every resulting degree is at most two.\n`exists_quartet_iff_balanced_polynomials` is the resulting global existence\nequivalence. The recovered coordinate bounds hold on solutions; an arbitrary\nreduced-box point need not expand into the old box. A checked counterexample\nuses the all-zero free a"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+          "filename": "LIB-012589_proof_obligations_ca.md",
+          "store_id": null,
+          "score": 0.3462,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012589_proof_obligations_ca.md",
+            "section": "markdown",
+            "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "* **GTFOC-20:** Theorem A (exact finite packet classifier landing in\n  `ExactRepair` / `StabilizedSurvivor` / `OpenObstruction` / `Refusal_dec`) has\n  a **MACHINE-CHECKED** Rust core; Theorem B (native\n  \\(\\tau_\\partial\\circ V_\\partial\\) exhaustiveness into that codomain) is\n  **PROVED-PROSE** rel (H\\(_\\tau\\)), GTFOC-8, L20A, and PO-D3.\n  Cohomological-invariant meaning is PROVED-PROSE rel (P1)/(P"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-V9rhHygBuA5kapLC3EmLT4",
+          "filename": "tfqm__dag__derivations__04_authorization__sources__qm_008_finite_descent_to_gtfoc_projection.md",
+          "store_id": null,
+          "score": 0.341,
+          "attributes": {
+            "repo_path": "dag/derivations/04_authorization/sources/qm_008_finite_descent_to_gtfoc_projection.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "ef86f8c602d5271585920380722d6a8859515edd461a6a84aac96b795e86833b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> - It states no new theorem; the formal content is owned by the cited papers and their\n>   encyclopedia entries, not by this map.\n\n\n1. The descent contract \u2014 what \"descends to CODA-FOC\" means\n\n\nThe Omega Tower bottoms out at **CODA-FOC = \u03a9\u2202**, the finite obstruction calculus\n(published `theorem_ledger`; primitive axiomatics\n`000_*`, `000a_*`, `000b_*`). The compressed CODA-FOC kernel is\n**Differe"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-5PiM2qvn4ZR4JYeDgCSSTT",
+          "filename": "tfqm__dag__derivations__10_finite_qm_core__sources__finite_quantum_mechanics_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3313,
+          "attributes": {
+            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "efcf84225ed4cc87f038fb5a78a86a265ab1fc75f167ae7966529cbf3820e411",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| ID | Claim | Type | Evidence | Historical source status |\n| --- | --- | --- | --- | --- |\n| 011:QM-011-C1 | The local\u2192global gluing layer (finite local packets + certified transport + terminal agreement + coherent cone/projection replay \u2192 lawful global terminal) rests on GTOR-21 (Coherent Limit Authority Gluing, sufficiency) and GTTC-7 (Cofinal Shadow Introduction); these **read** a declared ter"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.327,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "\\[\n\\check\\delta_{ij}\n\\in\n\\mathcal F(U_i\\cap U_j).\n\\]\n\nThe verifier must certify that \\(\\check\\delta_{ij}\\) is the declared overlap\nmismatch of the local repairs after restriction to \\(U_i\\cap U_j\\). In the\nspecial case where \\(\\check\\delta=\\check d^0(s_i)\\) is literally the coboundary\nof one declared \\(0\\)-cochain, its \u010cech class is zero; a nonzero contextual\nobstruction requires a replayed closed"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-Spyi55Sy5rdGnJ8grkhHRB",
+          "filename": "tfqm__dag__derivations__04_authorization__sources__qm_093_from_q_to_gtfoc_finite_descent_of_quantum_structure.md",
+          "store_id": null,
+          "score": 0.3232,
+          "attributes": {
+            "repo_path": "dag/derivations/04_authorization/sources/qm_093_from_q_to_gtfoc_finite_descent_of_quantum_structure.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "48d232ef44b3f2af78a1c814366a2da03a5fa7dfec1de75060588f068febe7bc",
+            "orig_ext": ".md"
+          },
+          "text_preview": "**Why this matters.** Without GTLA, a sufficiently structured quantum system\ncould claim: \"I have a Hilbert space, a Born rule, CPTP channels, and\ncontextual obstruction \u2014 therefore I have authority.\" GTLA's non-promotion result blocks this inference. Structure is not sufficient for authority.\n\n**The global routing.** GTLA routes every quantum interface through the five-\nprimitive spine:\n$$\\text{D"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-XzLoy1imcevUVz6xcUuwYD",
+          "filename": "tfqm__atlas__archive__finite_quantum_mechanics__finite_quantum_mechanics_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3191,
+          "attributes": {
+            "repo_path": "atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "0ec068458cb98411a43fd5ca8f50797bfcf3563185b7a1fbe8348b1a9616fa44",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| ID | Claim | Type | Evidence | Historical source status |\n| --- | --- | --- | --- | --- |\n| 011:QM-011-C1 | The local\u2192global gluing layer (finite local packets + certified transport + terminal agreement + coherent cone/projection replay \u2192 lawful global terminal) rests on GTOR-21 (Coherent Limit Authority Gluing, sufficiency) and GTTC-7 (Cofinal Shadow Introduction); these **read** a declared ter"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-Spyi55Sy5rdGnJ8grkhHRB",
+          "filename": "tfqm__dag__derivations__04_authorization__sources__qm_093_from_q_to_gtfoc_finite_descent_of_quantum_structure.md",
+          "store_id": null,
+          "score": 0.3189,
+          "attributes": {
+            "repo_path": "dag/derivations/04_authorization/sources/qm_093_from_q_to_gtfoc_finite_descent_of_quantum_structure.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "48d232ef44b3f2af78a1c814366a2da03a5fa7dfec1de75060588f068febe7bc",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The Lean identifiers $\\mathbb T_{\\mathsf{auth},Q}$ and\n$\\mathbb T_{\\mathsf{scoped\\_neg},Q}$ remain historical/local spellings for\nthese sets. They are not current `GtocTerminal` or `AuthorityStatus` values and\ncannot construct either domain. Physical experiments may contribute scoped\nevidence; exact symbolic replay may contribute exact evidence. Both remain\n`AuthorityEffect::None`.\n\nEvery claim th"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.3172,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "*Proof.* GTFOC-8 gives termination of \\(V_\\partial\\) on finite packets. The\ndeclared terminalizer contract orders invalid-evidence rows before\nclassification rows, so any missing or non-replayable exact packet field lands\nin \\(\\mathsf{Refusal}_{\\mathrm{dec}}\\). Otherwise the evaluator supplies exact\n\\(\\Phi_1(q)\\) and \\(\\Gamma_2(q)\\) for one quotient class \\(q\\). Theorem III.3.3\nthen gives exactly "
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.3148,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "**Theorem III.3.4.2 (Finite \u010cech Gate Soundness).** [PROVED-PROSE]\nAssume \\(\\mathcal U\\) is finite, \\(\\mathcal F\\) is an additive local-repair\npresheaf with finite replayable restriction maps, and the packet supplies the\nrequired local-section declarations and overlap discrepancy cochain\n\\(\\check\\delta\\). Then the finite \u010cech contextual check is total and sound:\n\n1. if a required local section is "
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "store_id": null,
+          "score": 0.314,
+          "attributes": {
+            "repo_path": "atlas/atlas_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json)\n- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)\n- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenes"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-5PiM2qvn4ZR4JYeDgCSSTT",
+          "filename": "tfqm__dag__derivations__10_finite_qm_core__sources__finite_quantum_mechanics_claim_ledger.md",
+          "store_id": null,
+          "score": 0.309,
+          "attributes": {
+            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "efcf84225ed4cc87f038fb5a78a86a265ab1fc75f167ae7966529cbf3820e411",
+            "orig_ext": ".md"
+          },
+          "text_preview": "rs`; `omega_engine/crates_rs/tests/omega_quantum_physics/dynamics/weighted_transport_calculus.rs::gauge_triviality_is_decided_with_a_gauge_or_a_closed_walk`; `omega_engine/crates_rs/tests/omega_quantum_physics/dynamics/weighted_transport_calculus.rs::a_periodic_scale_makes_a_non_coboundary_pure_gauge` -- the iff holds for integer cochains under a unit of infinite order; a periodic scale makes a no"
+        }
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+      "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__der_10525_papers009to014.md",
+      "file_id": "file-6wZNL7G3HwBXpxy1en9AAd",
+      "store_id": null
+    },
+    {
+      "filename": "LIB-012589_proof_obligations_ca.md",
+      "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+      "store_id": null
+    }
+  ],
+  "turn_file_markers": [
+    {
+      "token": "turn0file9",
+      "turn_index": 0,
+      "file_index": 9,
+      "resolved_via_call_index": {
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn5file4",
+      "turn_index": 5,
+      "file_index": 4,
+      "resolved_via_call_index": {
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn0file3",
+      "turn_index": 0,
+      "file_index": 3,
+      "resolved_via_call_index": {
+        "file_id": "file-FanHu6JtgoyAk9ZBBx9DPh",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-01__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn0file8",
+      "turn_index": 0,
+      "file_index": 8,
+      "resolved_via_call_index": {
+        "file_id": "file-A5vAC6pnJ1wz5Q4zMTJT6Q",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-01__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn1file3",
+      "turn_index": 1,
+      "file_index": 3,
+      "resolved_via_call_index": {
+        "file_id": "file-EWmsZsDYEwx7yQXE4wJv2q",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-03__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-FanHu6JtgoyAk9ZBBx9DPh",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-01__manuscript.md",
+        "store_id": null
+      }
+    },
+    {
+      "token": "turn2file6",
+      "turn_index": 2,
+      "file_index": 6,
+      "resolved_via_call_index": {
+        "file_id": "file-WferD5EYS5fXQP8J6nKU2P",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-15__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn2file3",
+      "turn_index": 2,
+      "file_index": 3,
+      "resolved_via_call_index": {
+        "file_id": "file-XdQvhQopdZGhC2hLr93Shj",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-08__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn3file0",
+      "turn_index": 3,
+      "file_index": 0,
+      "resolved_via_call_index": {
+        "file_id": "file-RoWEj6WwafvhGugu6FkQza",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-08__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "store_id": null
+      }
+    },
+    {
+      "token": "turn2file2",
+      "turn_index": 2,
+      "file_index": 2,
+      "resolved_via_call_index": {
+        "file_id": "file-K1CLpRQca46k7f8yvDeSxZ",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-12__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn4file8",
+      "turn_index": 4,
+      "file_index": 8,
+      "resolved_via_call_index": {
+        "file_id": "file-4u2BTqcHXLZntMiD7n5TJz",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-06__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-CvDDZRfnC5iUFX6N3uY9JJ",
+        "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__nessed_difference_programme_claim_ledger_460921adc4.md",
+        "store_id": null
+      }
+    },
+    {
+      "token": "turn2file0",
+      "turn_index": 2,
+      "file_index": 0,
+      "resolved_via_call_index": {
+        "file_id": "file-EwuNGFqdeBMMYPYQcctH9P",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-INS-02__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn2file9",
+      "turn_index": 2,
+      "file_index": 9,
+      "resolved_via_call_index": {
+        "file_id": "file-LBxCpSmuZPoZE3iHtcpyux",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-11__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": null
+    },
+    {
+      "token": "turn1file2",
+      "turn_index": 1,
+      "file_index": 2,
+      "resolved_via_call_index": {
+        "file_id": "file-QGDYja9D4b9Wb8kFxmnf3t",
+        "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-INS-06__manuscript.md",
+        "store_id": null
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "store_id": null
+      }
+    }
+  ],
+  "output_text": "**Status: proposed binding, not a verification receipt.** `omega_codex__atlas__atlas_claim_ledger.md` (`file_id=file-RuFRCgPM5xSJwqBmrAAsDw`) records DER-10582 as owed.  I used the **destination-byte pins in your host inventory**, not the historical source hashes. For example, `omega_codex__dag__derivations__cw_migration__source_receipts.md` (`file_id=file-1qakCXfcH3nFwye6uTH4vS`) lists `0ca8ee10\u2026` for the source `N-INS-01/positive.json`; your pin for the copy is `3cf36c3b\u2026`. The same receipts file identifies the separate edition replay. \ue200filecite\ue202turn0file9\ue202turn5file4\ue201 `omega_codex__dag__derivations__cw_migration__der_10525_papers009to014.md` (`file_id=file-6wZNL7G3HwBXpxy1en9AAd`) identifies the separate paper checks. \n\nThree distinctions matter for the derivation:\n\n- **Correct, sensitive, and truth-tracking are different predicates.** `N-INS-01/manuscript.md` (`file_id=file-FanHu6JtgoyAk9ZBBx9DPh`) and `U-INS-01/manuscript.md` (`file_id=file-A5vAC6pnJ1wz5Q4zMTJT6Q`) distinguish a correct constant report from a warranted one. \ue200filecite\ue202turn0file3\ue202turn0file8\ue201 `N-INS-03/manuscript.md` (`file_id=file-EWmsZsDYEwx7yQXE4wJv2q`) counts voices that **track** the target, not all nonconstant voices. `U-INS-15/manuscript.md` (`file_id=file-WferD5EYS5fXQP8J6nKU2P`) puts the five-voice strict-majority boundary at **five** injections, not three. `U-INS-08/manuscript.md` (`file_id=file-XdQvhQopdZGhC2hLr93Shj`) instead uses a sensitive voice within an error threshold; it is not another majority theorem. \ue200filecite\ue202turn1file3\ue202turn2file6\ue202turn2file3\ue201\n- **Local passage, joint coverage, and kernel inclusion are different checks.** The overlap and gap examples adapt `N-INS-08/manuscript.md` (`file_id=file-RoWEj6WwafvhGugu6FkQza`); the constant-coordinate result adapts `N-INS-12/manuscript.md` (`file_id=file-K1CLpRQca46k7f8yvDeSxZ`), which specifies *inclusion*, not nonempty intersection. \ue200filecite\ue202turn3file0\ue202turn2file2\ue201 This also respects the local/global distinction in `LIB-012589_proof_obligations_ca.md` (`file_id=file-26xeBXfdRAcPUgMYCvvbJv`), without claiming a \u010cech calculation for these fixtures. \n- **A recorded path and a timely obligation supply different evidence.** The path examples adapt `N-INS-06/manuscript.md` (`file_id=file-4u2BTqcHXLZntMiD7n5TJz`) and `N-INS-02/manuscript.md` (`file_id=file-EwuNGFqdeBMMYPYQcctH9P`). \ue200filecite\ue202turn4file8\ue202turn2file0\ue201 The clock comes from **`U-INS-11/manuscript.md`** (`file_id=file-LBxCpSmuZPoZE3iHtcpyux`): at or before the **event**, with a separate governing override. The retained-record and role conditions come from `U-INS-06/manuscript.md` (`file_id=file-QGDYja9D4b9Wb8kFxmnf3t`). Combining these into one reopening predicate is a proposed model, not a quotation of either theorem. \ue200filecite\ue202turn2file9\ue202turn1file2\ue201\n\nI did not run Lean or Cargo. The retrieved passages give the manuscript parameters but not complete JSON payload schemas. The test therefore makes its semantic inputs explicit: it reads the two `01` record pairs through checked projections, and reads the finite sweep and clock parameters from the pinned manuscripts. A missing required projection fails the test; a filename, digest, or `\"positive\"` tag is never used as a warrant verdict.\n\n**1. `lean4/CognitiveWarfare/Source/ReplayInstitution.lean`**\n\n```lean4\nnamespace ReplayInstitution\n\nset_option autoImplicit false\nset_option maxRecDepth 32768\nset_option maxHeartbeats 0\n\ndef suffixes : List String :=\n  [\"01\",\"02\",\"03\",\"04\",\"05\",\"06\",\"07\",\"08\",\"09\",\"10\",\"11\",\"12\",\"13\",\"14\",\"15\"]\n\ndef nDirs := suffixes.map (fun s => \"N-INS-\" ++ s)\ndef uDirs := suffixes.map (fun s => \"U-INS-\" ++ s)\ndef leaves : List String := [\"manuscript.md\", \"positive.json\", \"negative.json\"]\n\ndef filesOf (ds : List String) : List (String \u00d7 String) :=\n  ds.flatMap (fun d => leaves.map (fun f => (d, f)))\n\ndef manifest := filesOf (nDirs ++ uDirs)\n\ntheorem manifest_counts :\n    nDirs.length = 15 \u2227 uDirs.length = 15 \u2227\n    (nDirs ++ uDirs).length = 30 \u2227 (nDirs ++ uDirs).Nodup \u2227\n    leaves.length = 3 \u2227 (filesOf nDirs).length = 45 \u2227\n    (filesOf uDirs).length = 45 \u2227 manifest.length = 90 \u2227 manifest.Nodup := by\n  decide\n#print axioms manifest_counts\n\ntheorem manifest_iff (d f : String) :\n    (d, f) \u2208 manifest \u2194 (d \u2208 nDirs \u2228 d \u2208 uDirs) \u2227 f \u2208 leaves := by\n  constructor\n  \u00b7 intro h\n    obtain \u27e8a, ha, hrow\u27e9 := List.mem_flatMap.mp\n      (show (d, f) \u2208 (nDirs ++ uDirs).flatMap\n        (fun a => leaves.map (fun b => (a, b))) from h)\n    obtain \u27e8b, hb, e\u27e9 := List.mem_map.mp hrow\n    have ea : a = d := congrArg Prod.fst e\n    have eb : b = f := congrArg Prod.snd e\n    exact \u27e8List.mem_append.mp (ea \u25b8 ha), eb \u25b8 hb\u27e9\n  \u00b7 intro h\n    exact List.mem_flatMap.mpr\n      \u27e8d, List.mem_append.mpr h.1, List.mem_map.mpr \u27e8f, h.2, rfl\u27e9\u27e9\n#print axioms manifest_iff\n\n-- A voice is its outputs at the two possible target values.\nstructure Voice where\n  zero : Bool\n  one : Bool\n\ndef says (v : Voice) : Bool \u2192 Bool\n  | false => v.zero\n  | true => v.one\n\ndef sensitive (v : Voice) : Bool := v.zero != v.one\ndef tracks (v : Voice) : Bool := (!v.zero) && v.one\ndef right (t : Bool) (v : Voice) : Bool := says v t == t\ndef warrant (v : Voice) (t : Bool) : Bool := right t v && sensitive v\ndef echo (b : Bool) : Voice := \u27e8b, b\u27e9\ndef tracker : Voice := \u27e8false, true\u27e9\n\ntheorem warrant_iff (v : Voice) (t : Bool) :\n    warrant v t = true \u2194 says v t = t \u2227 says v false \u2260 says v true := by\n  cases v with\n  | mk a b => cases a <;> cases b <;> cases t <;> decide\n#print axioms warrant_iff\n\ntheorem truth_only_control (t : Bool) :\n    says (echo t) t = says tracker t \u2227 right t (echo t) = true \u2227\n    warrant (echo t) t = false \u2227 warrant tracker t = true := by\n  cases t <;> decide\n#print axioms truth_only_control\n\ndef tally (p : Voice \u2192 Bool) : List Voice \u2192 Nat\n  | [] => 0\n  | v :: vs => if p v then (tally p vs).succ else tally p vs\n\ntheorem tracking_le_correct (t : Bool) (vs : List Voice) :\n    tally tracks vs \u2264 tally (right t) vs := by\n  induction vs with\n  | nil => exact Nat.le_refl 0\n  | cons v vs ih =>\n    cases v with\n    | mk a b =>\n      cases a <;> cases b <;> cases t <;>\n        first\n        | exact ih\n        | exact Nat.succ_le_succ ih\n        | exact Nat.le_trans ih (Nat.le_succ _)\n#print axioms tracking_le_correct\n\ntheorem tracking_majority (t : Bool) (vs : List Voice)\n    (h : vs.length < tally tracks vs + tally tracks vs) :\n    vs.length < tally (right t) vs + tally (right t) vs :=\n  Nat.lt_of_lt_of_le h (Nat.add_le_add (tracking_le_correct t vs)\n    (tracking_le_correct t vs))\n#print axioms tracking_majority\n\ndef inject (b : Bool) (vs : List Voice) : Nat \u2192 List Voice\n  | 0 => vs\n  | k+1 => echo b :: inject b vs k\n\ntheorem echo_counts (b : Bool) (vs : List Voice) (k : Nat) :\n    tally sensitive (inject b vs k) = tally sensitive vs \u2227\n    (inject b vs k).length = vs.length + k := by\n  induction k with\n  | zero => exact \u27e8rfl, rfl\u27e9\n  | succ k ih =>\n    constructor\n    \u00b7 cases b <;> exact ih.1\n    \u00b7 exact congrArg Nat.succ ih.2\n#print axioms echo_counts\n\ndef five : List Voice := [tracker, tracker, tracker, tracker, tracker]\n\ntheorem five_threshold (b : Bool) (k : Nat) :\n    ((inject b five k).length <\n      tally sensitive (inject b five k) + tally sensitive (inject b five k)) \u2194\n      k < 5 := by\n  have h := echo_counts b five k\n  simp only [h.1, h.2]\n  change (5 + k < 10) \u2194 k < 5\n  omega\n#print axioms five_threshold\n\ntheorem tie_and_wrong_majority :\n    (inject false five 5).length = 2 * tally (right true) (inject false five 5) \u2227\n    tally (right true) (inject false five 6) = 5 \u2227\n    tally (right false) (inject false five 6) = 11 \u2227\n    2 * tally (right true) (inject false five 6) < (inject false five 6).length := by\n  decide\n#print axioms tie_and_wrong_majority\n\n-- Error and threshold use the same integer units.\ndef within (eps : Nat) : List (Voice \u00d7 Nat) \u2192 Bool\n  | [] => false\n  | (v, e) :: xs => (sensitive v && decide (e \u2264 eps)) || within eps xs\n\ntheorem echo_threshold_neutral (b : Bool) (e eps : Nat) (xs : List (Voice \u00d7 Nat)) :\n    within eps ((echo b, e) :: xs) = within eps xs := by\n  cases b <;> rfl\n#print axioms echo_threshold_neutral\n\n-- Two required queries. A missing report is different from a negative report.\nstructure Section where\n  pass : Bool\n  q0 : Option Bool\n  q1 : Option Bool\n\ndef compatible : Option Bool \u2192 Option Bool \u2192 Bool\n  | some x, some y => x == y\n  | _, _ => true\n\ndef agree (a b : Section) :=\n  compatible a.q0 b.q0 && compatible a.q1 b.q1\ndef cover (a b : Section) :=\n  (a.q0.isSome || b.q0.isSome) && (a.q1.isSome || b.q1.isSome)\ndef joint (a b : Section) := a.pass && b.pass && agree a b && cover a b\n\ndef leftS : Section := \u27e8true, some false, none\u27e9\ndef conflictS : Section := \u27e8true, some true, some false\u27e9\ndef complementS : Section := \u27e8true, none, some false\u27e9\n\ntheorem joint_controls :\n    leftS.pass = true \u2227 conflictS.pass = true \u2227\n    cover leftS conflictS = true \u2227 agree leftS conflictS = false \u2227\n    joint leftS conflictS = false \u2227\n    agree leftS leftS = true \u2227 cover leftS leftS = false \u2227\n    joint leftS leftS = false \u2227 joint leftS complementS = true := by\n  decide\n#print axioms joint_controls\n\ndef Refines {X A B : Type} (r : X \u2192 A) (g : X \u2192 B) : Prop :=\n  \u2200 x y, r x = r y \u2192 g x = g y\n\ntheorem joint_kernel {X A B C : Type} (r : X \u2192 A) (s : X \u2192 B) (g : X \u2192 C) :\n    Refines (fun x => (r x, s x)) g \u2194\n    \u2200 x y, r x = r y \u2192 s x = s y \u2192 g x = g y := by\n  constructor\n  \u00b7 intro h x y hr hs\n    exact h x y (Prod.ext hr hs)\n  \u00b7 intro h x y e\n    exact h x y (congrArg Prod.fst e) (congrArg Prod.snd e)\n#print axioms joint_kernel\n\ntheorem constant_coordinate {X A B C : Type} (r : X \u2192 A) (g : X \u2192 B) (c : C) :\n    Refines (fun x => (r x, c)) g \u2194 Refines r g := by\n  constructor\n  \u00b7 intro h x y e\n    exact h x y (congrArg (fun a => (a, c)) e)\n  \u00b7 intro h x y e\n    exact h x y (congrArg Prod.fst e)\n#print axioms constant_coordinate\n\ntheorem diagonal_not_enough :\n    (\u2203 x y : Bool, (fun _ : Bool => false) x = (fun _ : Bool => false) y) \u2227\n    \u00ac Refines (fun _ : Bool => false) (fun b : Bool => b) := by\n  refine \u27e8\u27e8false, false, rfl\u27e9, ?_\u27e9\n  intro h\n  have bad : false = true := h false true rfl\n  cases bad\n#print axioms diagonal_not_enough\n\ninductive Walk {X : Type} (live : X \u2192 Prop) (edge : X \u2192 X \u2192 Prop)\n    (src : X) : X \u2192 Prop where\n  | start : live src \u2192 Walk live edge src src\n  | next {x y : X} : Walk live edge src x \u2192 edge x y \u2192 live y \u2192 Walk live edge src y\n\n-- Two versions; each has a different singleton witness set.\ndef owns (version witness : Bool) : Prop := witness = version\ndef correction (x y : Bool) : Prop := x = false \u2227 y = true\n\ntheorem history_not_subset :\n    Walk (fun _ => True) correction false true \u2227\n    (\u2200 w, owns false w \u2192 \u00ac owns true w) \u2227\n    \u00ac (\u2200 w, owns false w \u2192 owns true w) := by\n  refine \u27e8.next (.start True.intro) \u27e8rfl, rfl\u27e9 True.intro, ?_, ?_\u27e9\n  \u00b7 intro w h k\n    change w = false at h\n    change w = true at k\n    have bad : false = true := h.symm.trans k\n    cases bad\n  \u00b7 intro h\n    have bad : false = true := h false rfl\n    cases bad\n#print axioms history_not_subset\n\ninductive Vertex where | w | m | c\n\n-- p and q mean that the corresponding recorded edges are present and faithful.\ninductive Links (p q : Prop) : Vertex \u2192 Vertex \u2192 Prop where\n  | wm : p \u2192 Links p q .w .m\n  | mc : q \u2192 Links p q .m .c\n\ndef liveAt (mid : Voice) : Vertex \u2192 Prop\n  | .w => sensitive tracker = true\n  | .m => sensitive mid = true\n  | .c => sensitive tracker = true\n\ntheorem path_gate (mid : Voice) (p q : Prop) :\n    Walk (liveAt mid) (Links p q) .w .c \u2194 sensitive mid = true \u2227 p \u2227 q := by\n  constructor\n  \u00b7 intro h\n    cases h with\n    | next h1 e2 _ =>\n      cases e2 with\n      | mc hq =>\n        cases h1 with\n        | next _ e1 hm =>\n          cases e1 with\n          | wm hp => exact \u27e8hm, hp, hq\u27e9\n  \u00b7 intro h\n    exact .next (.next (.start rfl) (.wm h.2.1) h.1) (.mc h.2.2) rfl\n#print axioms path_gate\n\ntheorem connected_but_constant :\n    Walk (fun _ => True) (Links True True) .w .c \u2227\n    \u00ac Walk (liveAt (echo false)) (Links True True) .w .c := by\n  refine \u27e8.next (.next (.start True.intro) (.wm True.intro) True.intro)\n    (.mc True.intro) True.intro, ?_\u27e9\n  intro h\n  have bad : false = true := ((path_gate (echo false) True True).mp h).1\n  cases bad\n#print axioms connected_but_constant\n\ndef Due (coversClass : Prop) (decl : Option Nat) (event : Nat) : Prop :=\n  match decl with\n  | none => False\n  | some d => coversClass \u2227 d \u2264 event\n\ndef Reopen (kept role coversClass higher : Prop) (decl : Option Nat) (event : Nat)\n    (mid : Voice) (p q : Prop) : Prop :=\n  kept \u2227 role \u2227 Walk (liveAt mid) (Links p q) .w .c \u2227\n    (higher \u2228 Due coversClass decl event)\n\ntheorem reopen_local_iff (kept role coversClass : Prop) (decl : Option Nat)\n    (event : Nat) (mid : Voice) (p q : Prop) :\n    Reopen kept role coversClass False decl event mid p q \u2194\n    kept \u2227 role \u2227 sensitive mid = true \u2227 p \u2227 q \u2227 Due coversClass decl event := by\n  constructor\n  \u00b7 intro h\n    obtain \u27e8hk, hr, hw, hd\u27e9 := h\n    obtain \u27e8hm, hp, hq\u27e9 := (path_gate mid p q).mp hw\n    exact \u27e8hk, hr, hm, hp, hq, hd.elim False.elim id\u27e9\n  \u00b7 intro h\n    obtain \u27e8hk, hr, hm, hp, hq, hd\u27e9 := h\n    exact \u27e8hk, hr, (path_gate mid p q).mpr \u27e8hm, hp, hq\u27e9, Or.inr hd\u27e9\n#print axioms reopen_local_iff\n\ntheorem clock_controls :\n    \u00ac Due True (some 1) 0 \u2227 Due True (some 1) 2 \u2227\n    Due True (some 0) 0 \u2227 \u00ac Due True none 2 \u2227 \u00ac Due False (some 0) 2 := by\n  simp [Due]\n#print axioms clock_controls\n\n-- A scope specification, not a theorem about the operating system.\ninductive Job where | editionBinary | copyTest | paper10525\ninductive Input where | editions | copied (dir leaf : String) | paperNumerals\n\ndef Uses : Job \u2192 Input \u2192 Prop\n  | .editionBinary, .editions => True\n  | .copyTest, .copied d f => (d, f) \u2208 manifest\n  | .paper10525, .paperNumerals => True\n  | _, _ => False\n\ntheorem replay_scope (d f : String) :\n    (Uses .copyTest (.copied d f) \u2194 (d \u2208 nDirs \u2228 d \u2208 uDirs) \u2227 f \u2208 leaves) \u2227\n    \u00ac Uses .editionBinary (.copied d f) \u2227 \u00ac Uses .paper10525 (.copied d f) \u2227\n    \u00ac Uses .copyTest .paperNumerals \u2227 \u00ac Uses .copyTest .editions \u2227\n    Uses .editionBinary .editions \u2227 Uses .paper10525 .paperNumerals :=\n  \u27e8manifest_iff d f, (fun h => h), (fun h => h), (fun h => h),\n    (fun h => h), True.intro, True.intro\u27e9\n#print axioms replay_scope\n\nend ReplayInstitution\n```\n\n**2. `code/cognitive_warfare/tests/m31_replay_institution.rs`**  \nThe Markdown table in block 3 is the compile-time pin manifest. This avoids maintaining two copies of the 90 hashes. Use `sha2` and `serde_json` as crate or dev dependencies; enable `serde_json/arbitrary_precision` to retain opaque decimal tokens without binary floating-point conversion.\n\n```rust\n#![forbid(unsafe_code)]\n\nuse serde_json::{Map, Value};\nuse sha2::{Digest, Sha256};\nuse std::cmp::Ordering;\nuse std::collections::{BTreeMap, BTreeSet};\nuse std::fs;\nuse std::path::{Path, PathBuf};\n\nconst DOC: &str = include_str!(concat!(\n    env!(\"CARGO_MANIFEST_DIR\"),\n    \"/../../dag/derivations/cw_migration/der_10582_replay_institution.md\"\n));\nconst BASE: &str = \"dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay\";\nconst FILES: [&str; 3] = [\"manuscript.md\", \"positive.json\", \"negative.json\"];\n\n#[derive(Clone, Copy, Debug)]\nstruct Pin {\n    len: usize,\n    sha: &'static str,\n}\ntype Pins = BTreeMap<String, [Pin; 3]>;\n\nfn root() -> PathBuf {\n    Path::new(env!(\"CARGO_MANIFEST_DIR\")).join(\"../..\").join(BASE)\n}\n\nfn expected_dirs() -> BTreeSet<String> {\n    let mut s = BTreeSet::new();\n    for side in [\"N\", \"U\"] {\n        for i in 1..=15 {\n            assert!(s.insert(format!(\"{side}-INS-{i:02}\")));\n        }\n    }\n    s\n}\n\nfn pin(cell: &'static str) -> Pin {\n    let mut w = cell.split_whitespace();\n    let len = w.next().expect(\"byte length\").parse::<usize>().unwrap();\n    let sha = w.next().expect(\"digest\");\n    assert!(len > 0 && w.next().is_none());\n    assert_eq!(sha.len(), 64);\n    assert!(sha.bytes().all(|c| c.is_ascii_digit() || (b'a'..=b'f').contains(&c)));\n    Pin { len, sha }\n}\n\nfn pins() -> Pins {\n    let body = DOC.split_once(\"<!-- M31-PINS-BEGIN -->\").unwrap().1\n        .split_once(\"<!-- M31-PINS-END -->\").unwrap().0;\n    let mut lines = body.trim().lines().map(str::trim);\n    assert_eq!(lines.next(), Some(\"| attempt | manuscript.md | positive.json | negative.json |\"));\n    assert_eq!(lines.next(), Some(\"|---|---|---|---|\"));\n    let mut m = Pins::new();\n    for l in lines {\n        let c: Vec<_> = l.strip_prefix('|').unwrap().strip_suffix('|').unwrap()\n            .split('|').map(str::trim).collect();\n        assert_eq!(c.len(), 4, \"{l}\");\n        assert!(m.insert(c[0].to_owned(), [pin(c[1]), pin(c[2]), pin(c[3])]).is_none(),\n                \"duplicate attempt: {}\", c[0]);\n    }\n    assert_eq!(m.keys().cloned().collect::<BTreeSet<_>>(), expected_dirs());\n    m\n}\n\nfn identity(raw: &[u8], p: Pin) -> Result<(), &'static str> {\n    if raw.len() != p.len { return Err(\"length\"); }\n    if format!(\"{:x}\", Sha256::digest(raw)) != p.sha { return Err(\"digest\"); }\n    Ok(())\n}\n\nfn checked_bytes(id: &str, i: usize, p: Pin) -> Vec<u8> {\n    let path = root().join(id).join(FILES[i]);\n    assert!(fs::symlink_metadata(&path).unwrap().file_type().is_file(),\n            \"not a regular file: {}\", path.display());\n    let raw = fs::read(&path).unwrap();\n    identity(&raw, p).unwrap_or_else(|e| panic!(\"{}: {e}\", path.display()));\n    raw\n}\n\nfn manuscript(raw: &[u8]) -> Result<&str, &'static str> {\n    let s = std::str::from_utf8(raw).map_err(|_| \"utf8\")?;\n    if !s.starts_with(\"Claim: \") { return Err(\"claim\"); }\n    for marker in [\"Admitted evidence:\", \"Interpretation:\", \"Confidence:\", \"Authority\"] {\n        if !s.contains(marker) { return Err(marker); }\n    }\n    Ok(s)\n}\n\nfn record(raw: &[u8], role: &str) -> Result<Value, &'static str> {\n    let v: Value = serde_json::from_slice(raw).map_err(|_| \"json\")?;\n    if v.get(\"role\").and_then(Value::as_str) != Some(role) { return Err(\"role\"); }\n    if v.get(\"mechanism\").and_then(Value::as_str).unwrap_or(\"\").trim().is_empty() {\n        return Err(\"mechanism\");\n    }\n    Ok(v)\n}\n\n#[test]\nfn exact_tree_and_bytes() {\n    let m = pins();\n    let mut dirs = BTreeSet::new();\n    // Other replay families share this parent and are not INS inputs.\n    for entry in fs::read_dir(root()).unwrap() {\n        let e = entry.unwrap();\n        let name = e.file_name().into_string().unwrap();\n        if name.starts_with(\"N-INS\") || name.starts_with(\"U-INS\") {\n            assert!(e.file_type().unwrap().is_dir(), \"{name}: not a regular directory\");\n            assert!(dirs.insert(name));\n        }\n    }\n    assert_eq!(dirs, expected_dirs());\n\n    let names: BTreeSet<_> = FILES.iter().map(|f| f.to_string()).collect();\n    let mut counts = [0usize; 3];\n    for (id, row) in &m {\n        let mut seen = BTreeSet::new();\n        for entry in fs::read_dir(root().join(id)).unwrap() {\n            let e = entry.unwrap();\n            assert!(e.file_type().unwrap().is_file(), \"{id}: non-regular entry\");\n            assert!(seen.insert(e.file_name().into_string().unwrap()));\n        }\n        assert_eq!(seen, names, \"{id}\");\n        for i in 0..3 {\n            let raw = checked_bytes(id, i, row[i]);\n            if i == 0 {\n                manuscript(&raw).unwrap_or_else(|e| panic!(\"{id}/{}: {e}\", FILES[i]));\n            } else {\n                record(&raw, if i == 1 { \"positive\" } else { \"negative\" })\n                    .unwrap_or_else(|e| panic!(\"{id}/{}: {e}\", FILES[i]));\n            }\n            counts[i] += 1;\n        }\n    }\n    assert_eq!(counts, [30, 30, 30]);\n}\n\n#[test]\nfn edition_binary_source_boundary() {\n    let p = Path::new(env!(\"CARGO_MANIFEST_DIR\")).join(\"src/bin/replay_observer_context.rs\");\n    let source = fs::read_to_string(p).unwrap();\n    assert!(!source.trim().is_empty());\n    assert!(!source.replace('\\\\', \"/\").contains(\"attempts/replay\"));\n    // A source-text guard, not a transitive I/O analysis. Do not invoke the binary.\n}\n\nstruct Case {\n    text: String,\n    pair: [Value; 2],\n}\n\nfn case(m: &Pins, id: &str) -> Case {\n    let p = m[id];\n    let raw = checked_bytes(id, 0, p[0]);\n    let text = manuscript(&raw).unwrap().split_whitespace().collect::<Vec<_>>()\n        .join(\" \").to_ascii_lowercase();\n    Case {\n        text,\n        pair: [\n            record(&checked_bytes(id, 1, p[1]), \"positive\").unwrap(),\n            record(&checked_bytes(id, 2, p[2]), \"negative\").unwrap(),\n        ],\n    }\n}\n\n// Narrow parsers for quantities in these byte-pinned manuscripts.\nfn nat(s: &str) -> usize {\n    match s {\n        \"two\" => 2, \"three\" => 3, \"five\" => 5, \"sixteen\" => 16,\n        _ => s.parse().unwrap_or_else(|_| panic!(\"not a count: {s}\")),\n    }\n}\nfn before(s: &str, anchor: &str) -> usize {\n    let left = s.split_once(anchor).unwrap_or_else(|| panic!(\"missing: {anchor}\")).0;\n    nat(left.split_whitespace().last().unwrap())\n}\nfn after(s: &str, anchor: &str) -> usize {\n    let right = s.split_once(anchor).unwrap_or_else(|| panic!(\"missing: {anchor}\")).1;\n    nat(right.split(|c: char| !c.is_ascii_alphanumeric()).find(|w| !w.is_empty()).unwrap())\n}\n\ntype Voice = [bool; 2];\nconst TRACK: Voice = [false, true];\nfn sensitive(v: Voice) -> bool { v[0] != v[1] }\nfn warranted(v: Voice, t: bool) -> bool { v[t as usize] == t && sensitive(v) }\n\nfn vote(vs: &[Voice], t: bool) -> Option<bool> {\n    let ones = vs.iter().filter(|v| v[t as usize]).count();\n    match ones.cmp(&(vs.len() - ones)) {\n        Ordering::Less => Some(false),\n        Ordering::Greater => Some(true),\n        Ordering::Equal => None,\n    }\n}\n\nfn field<'a>(o: &'a Map<String, Value>, keys: &[&str]) -> Option<&'a Value> {\n    keys.iter().find_map(|k| o.get(*k))\n}\nfn bit(v: &Value) -> Option<bool> {\n    match v {\n        Value::Bool(b) => Some(*b),\n        _ => match v.as_u64() {\n            Some(0) => Some(false), Some(1) => Some(true), _ => None,\n        },\n    }\n}\n\n// Most-significant position first; the same convention applies to all three words.\nfn word(v: &Value, n: usize) -> usize {\n    if let Some(a) = v.as_array() {\n        assert_eq!(a.len(), n, \"bit-vector width: {v}\");\n        return a.iter().fold(0, |w, x| (w << 1) | bit(x).expect(\"bit\") as usize);\n    }\n    if let Some(s) = v.as_str() {\n        assert_eq!(s.len(), n, \"bit-string width\");\n        assert!(s.bytes().all(|b| b == b'0' || b == b'1'));\n        return usize::from_str_radix(s, 2).unwrap();\n    }\n    let w = usize::try_from(v.as_u64().expect(\"nonnegative bit word\")).unwrap();\n    assert!(w < 1usize << n);\n    w\n}\n\n// Do not turn absent sensitivity into either true or false.\nfn n01_rows<'a>(v: &'a Value, inherited: Option<&'a Value>, n: usize,\n                rows: &mut Vec<(usize, usize, usize)>) {\n    match v {\n        Value::Object(o) => {\n            let t = field(o, &[\"target\", \"target_bits\", \"tar\"]).or(inherited);\n            let r = field(o, &[\"report\", \"report_bits\", \"rep\"]);\n            let s = field(o, &[\"sensitivity\", \"sensitive\", \"sensitivity_flags\",\n                               \"sensitivity_bits\", \"sensitive_bits\", \"sensitivity_mask\", \"sen\"]);\n            if let (Some(r), Some(s)) = (r, s) {\n                rows.push((word(t.expect(\"N-INS-01 target\"), n), word(r, n), word(s, n)));\n            }\n            for x in o.values() { n01_rows(x, t, n, rows); }\n        }\n        Value::Array(a) => for x in a { n01_rows(x, inherited, n, rows); },\n        _ => {}\n    }\n}\n\nfn warrants_word(n: usize, t: usize, r: usize, mask: usize) -> usize {\n    let mut result = 0;\n    for i in 0..n {\n        let actual = ((t >> i) & 1) != 0;\n        let observed = ((r >> i) & 1) != 0;\n        let other = (((r ^ mask) >> i) & 1) != 0;\n        let mut table = [observed; 2];\n        table[(!actual) as usize] = other;\n        if warranted(table, actual) { result |= 1usize << i; }\n    }\n    result\n}\n\n#[test]\nfn n01_two_bit_counterfactuals() {\n    let c = case(&pins(), \"N-INS-01\");\n    let n = before(&c.text, \"-bit report and sensitivity combinations\");\n    assert_eq!(n, 2);\n    let size = 1usize << n;\n    let all = size - 1;\n    assert_eq!(size * size, after(&c.text, \"script sweeps all \"));\n    let mut truth_only_counterexample = false;\n    for v in &c.pair {\n        let mut rows = Vec::new();\n        n01_rows(v, None, n, &mut rows);\n        assert!(!rows.is_empty(), \"N-INS-01 needs a target/report/sensitivity projection: {v}\");\n        for (t, r, mask) in rows {\n            let correct = (!(r ^ t)) & all;\n            assert_eq!(warrants_word(n, t, r, mask), correct & mask);\n            truth_only_counterexample |= (correct & !mask) != 0;\n        }\n    }\n    assert!(truth_only_counterexample, \"no correct indifferent bit in record pair\");\n    for t in 0..size {\n        for r in 0..size {\n            for mask in 0..size {\n                assert_eq!(warrants_word(n, t, r, mask), (!(r ^ t)) & mask & all);\n            }\n        }\n        assert_eq!(warrants_word(n, t, t, 0), 0);\n        assert_eq!(warrants_word(n, t, t, all), all);\n    }\n}\n\nfn u01_rows<'a>(v: &'a Value, inherited: Option<&'a Value>, rows: &mut Vec<(bool, bool)>) {\n    match v {\n        Value::Object(o) => {\n            let t = field(o, &[\"target\", \"target_bits\"]).or(inherited);\n            if let Some(f) = o.get(\"would_issue_same_report\") {\n                let r = field(o, &[\"report\", \"report_bits\"]).expect(\"U-INS-01 report\");\n                let t = t.expect(\"U-INS-01 target\");\n                assert!(!r.is_null() && !t.is_null());\n                rows.push((r == t, bit(f).expect(\"would_issue_same_report bit\")));\n            }\n            for x in o.values() { u01_rows(x, t, rows); }\n        }\n        Value::Array(a) => for x in a { u01_rows(x, inherited, rows); },\n        _ => {}\n    }\n}\n\n#[test]\nfn u01_equal_reports_different_warrant() {\n    let c = case(&pins(), \"U-INS-01\");\n    let n = before(&c.text, \" voices all report the target\");\n    let mut categories = BTreeSet::new();\n    for (i, v) in c.pair.iter().enumerate() {\n        let mut rows = Vec::new();\n        u01_rows(v, None, &mut rows);\n        assert!(!rows.is_empty(), \"U-INS-01 needs explicit voice flags: {v}\");\n        if i == 0 {\n            assert_eq!(rows.len(), n);\n            assert!(rows.iter().all(|r| r.0));\n        }\n        for (correct, same) in rows {\n            // Encode \"matches the target\" as true in the current world.\n            let table = [if same { correct } else { !correct }, correct];\n            let w = warranted(table, true);\n            assert_eq!(w, correct && !same);\n            categories.insert((correct, same, w));\n        }\n    }\n    assert!(categories.contains(&(true, true, false)));\n    assert!(categories.contains(&(true, false, true)));\n}\n\n#[test]\nfn n03_tracking_majority_not_labels() {\n    let c = case(&pins(), \"N-INS-03\");\n    let h = before(&c.text, \" honest voices among \");\n    let n = after(&c.text, \" honest voices among \");\n    assert_eq!((h, n), (3, 5));\n    let mut good_profiles = 0;\n    let mut misleading_profiles = 0;\n    for code in 0..(1usize << (2 * n)) {\n        let vs: Vec<Voice> = (0..n).map(|i| {\n            let pair = (code >> (2 * i)) & 3;\n            [pair & 1 != 0, pair & 2 != 0]\n        }).collect();\n        let honest = vs.iter().filter(|&&v| v == TRACK).count();\n        if honest >= h {\n            good_profiles += 1;\n            for t in [false, true] { assert_eq!(vote(&vs, t), Some(t)); }\n        }\n        // Unanimous and right at zero; strictly wrong at one despite a tracker.\n        if honest > 0 && vs.iter().all(|v| !v[0]) && vote(&vs, true) == Some(false) {\n            misleading_profiles += 1;\n            assert!(honest < h);\n        }\n    }\n    assert_eq!(good_profiles, 106); // 10*9 + 5*3 + 1\n    assert!(misleading_profiles > 0);\n}\n\n#[test]\nfn u15_fixed_echo_sweep() {\n    let c = case(&pins(), \"U-INS-15\");\n    let base = before(&c.text, \" truth-sensitive voices plus injected voices\");\n    let sweep = c.text.split_once(\"sweeping \").unwrap().1.split_once(\" injections\").unwrap().0;\n    let (lo, hi) = sweep.split_once(\" to \").unwrap();\n    let (lo, hi, first_failure) = (nat(lo), nat(hi), after(&c.text, \"it fails from \"));\n    assert_eq!((base, lo, hi, first_failure), (5, 0, 10, 5));\n    for fixed in [false, true] {\n        let mut failures = Vec::new();\n        for k in lo..=hi {\n            let mut vs = vec![TRACK; base];\n            vs.extend(std::iter::repeat([fixed; 2]).take(k));\n            let s = vs.iter().filter(|&&v| sensitive(v)).count();\n            assert_eq!(s, base);\n            let recovers_both = [false, true].iter().all(|&t| vote(&vs, t) == Some(t));\n            assert_eq!(recovers_both, s > vs.len() - s);\n            if !recovers_both { failures.push(k); }\n            if k == base { assert_eq!(vote(&vs, !fixed), None); }\n            if k > base { assert_eq!(vote(&vs, !fixed), Some(fixed)); }\n        }\n        assert_eq!(failures, (first_failure..=hi).collect::<Vec<_>>());\n    }\n}\n\nfn due(covers: bool, higher: bool, decl: Option<usize>, at: usize) -> bool {\n    higher || (covers && decl.is_some_and(|d| d <= at))\n}\n\n#[test]\nfn u11_event_clock_not_review_clock() {\n    let c = case(&pins(), \"U-INS-11\");\n    let event = after(&c.text, \"indifferent voice at t=\");\n    let decl = after(&c.text, \"obligation declared at t=\");\n    let review = after(&c.text, \"review at t=\");\n    assert!(c.text.contains(\"no governing override\"));\n    assert_eq!((event, decl, review), (0, 1, 2));\n    assert!(!due(true, false, Some(decl), event));\n    assert!(due(true, false, Some(decl), review)); // wrong clock would charge it\n    assert!(due(true, false, Some(event), event));\n    assert!(due(true, true, Some(decl), event));\n    assert!(!due(false, false, Some(event), event));\n    assert!(!due(true, false, None, review));\n}\n\n#[test]\nfn truncation_and_equal_length_corruption() {\n    let p = pins()[\"N-INS-01\"][0];\n    let mut b = checked_bytes(\"N-INS-01\", 0, p);\n    assert_eq!(identity(&b[..b.len()-1], p), Err(\"length\"));\n    b[0] ^= 1;\n    assert_eq!(identity(&b, p), Err(\"digest\"));\n}\n\n#[test]\nfn swapped_roles_and_removed_mechanism() {\n    let row = pins()[\"N-INS-01\"];\n    let pos = checked_bytes(\"N-INS-01\", 1, row[1]);\n    let neg = checked_bytes(\"N-INS-01\", 2, row[2]);\n    let mut v = record(&pos, \"positive\").unwrap();\n    record(&neg, \"negative\").unwrap();\n    // Invoke the record validator directly: a hash failure cannot mask these controls.\n    assert_eq!(record(&neg, \"positive\").unwrap_err(), \"role\");\n    assert_eq!(record(&pos, \"negative\").unwrap_err(), \"role\");\n    assert!(v.as_object_mut().unwrap().remove(\"mechanism\").is_some());\n    let mutated = serde_json::to_vec(&v).unwrap();\n    assert_eq!(record(&mutated, \"positive\").unwrap_err(), \"mechanism\");\n}\n```\n\n**3. `dag/derivations/cw_migration/der_10582_replay_institution.md`**\n\n```markdown\n# DER-10582 \u00b7 Institution replay: 30 attempts, 90 copied files\n\nCode: `CW-M31-REPLAY-INS`. Layer: `3_POST_SEAL_SEPARATION_AND_RETENTION`.\nMap: `N15`. Terms: `S0_lean_core_host`. Run: `observer_context_2026-11-15`.\nState: proposed binding; local Lean and Rust run records pending.\n\n## What is bound\n\nThe root is `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/`.\nOnly the N-INS and U-INS directories are in scope. Each side has 15\ndirectories and 45 files. Each row below names one directory. A cell\ngives the byte length and full SHA-256 of the file named by its column.\nThe pins come from the supplied host inventory of the copies. Do not\nregenerate expected pins from the tree during a test.\n\n<!-- M31-PINS-BEGIN -->\n| attempt | manuscript.md | positive.json | negative.json |\n|---|---|---|---|\n| N-INS-01 | 845 cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f | 298 3cf36c3b86a5831916a4e5bc674058e25b8951f84d5b951333c55131be4f79da | 251 985b4c5b92d39ac5414934c7b0717ed3e6769114dbf58a60a2d6f47efac193e7 |\n| N-INS-02 | 754 e22c57226d9a65a8209e65d444bc784dfac267a8684750fa3ca2c583c4676c71 | 536 377c867ac8bf617430fcb0fc71c815a1cb5c5404ee572ab6cf2fe182e13e8539 | 522 fc1c7a85323881686e55b07eb235598f63cb8d40f90605da726ba3e5d9c6dbb2 |\n| N-INS-03 | 762 4e5f75abaa7d598d26dc873deca42f2743d2702e681837ae8a1d38fb840e9666 | 482 b040a1550eb4d99952895bc4411c05777c503a1eeb26fd4208a76d62c1649068 | 492 b79601d11c015d2b0eb0332df1a59fe62350df304ab8d027de9f428a0f609d2f |\n| N-INS-04 | 744 987d89e9c5667f55883d14146f8acdfa3c91ee08e4e8e0c47b3e60c628e545c7 | 288 4b2da6137f13b29d984775293c411e38375c8bf1653b3c8bb6e6a6210f380482 | 305 da215c7a4b4efab6f37223c3ac228f4f29f089fb3f283d9efdc5c3ff97c86622 |\n| N-INS-05 | 729 801c2e59c03064af620a321a1b1a6f1c49b2c2d107c71a1f09e66058419481b8 | 297 3d74b8c8f1424e47c4fcfbf6eaee8023ca3c71c936dffdfb33b909fdb71f9edd | 293 570b3c46d5857a86feae60b2bc9c6f985f963b41b02616597034b51012c72352 |\n| N-INS-06 | 821 a60a799ef8b021a080f2815b63b0a2e6e9bfa1bf1cf75c892e4c84d35b499f66 | 2277 e67da9647bf8a716aed3249a624f68f05a73fcd629904652af89ae2882423bcb | 583 e9e24dea2e0fcd7a0b55d1caf496013374895daf1ffc7ad2ed2b835481017e30 |\n| N-INS-07 | 770 be6e2ed4c3dc4fcf7afcb226aa0c279bd4555726df832267a526f4bde717683d | 1727 8e06374b850858985da978d8ab4ed55245ebf2a26f5f9c65f45bcb476edb0f0b | 1082 4fb0a03228bdd2108eef9b1447c9590ccb4054f7d34fb14bed333f3aef588b00 |\n| N-INS-08 | 712 ffa93468d66ee8a71debd82dbe776b49024d3aa569e2054da7f24514bee49d49 | 3063 958203f7b799679d24a6567c5ed1cef7dab65cec2938846a98f01e06d22ed001 | 1159 2b071e61a72a2bbc3b292169ed46cef9243396eb9715787460fd9c651ea583c3 |\n| N-INS-09 | 755 e17df38d74976cfa5efb19d9592728b7bb53d17d8fce6cbe56eeb1af837a7042 | 804 8b1c7d48212e4198a1163b895ea2110bd7c817ee18987463fc5ca0ba2ccee9f4 | 385 9e287218e92c039739475ff5798c64e14f6a1518f5be8cd114f0787105c66587 |\n| N-INS-10 | 748 fb7fbd8f375f51a310d3be5b17fae8c01184f535bce1e2dc66e817a338b8bb605 | 1163 e81c3fa108471c4b33a81cd7dcf92908e9f77fcb0f9ee4b0379f2f3299294621 | 764 d108540e1c9ca2fcbe22680e640fcb852568dde5892e6c428b817f8a53c5d46d |\n| N-INS-11 | 724 bdc8817e5bf90baad3adef5681d30e921fff65a3afec28fb51cd5b2c1e4d6fb6 | 2134 a435c7aae613c1f170767bee701fe01b91ab8a158bd8b6700ca39cf794e7f9b3 | 466 66946acd1becbd8c5941d73cb14820e4f465d6d9b27cb9537fe5e99a3726794f |\n| N-INS-12 | 731 8784665d41c219e6bf62761873b15aa85c55c58e96095b7f921c4d599d27d6f1 | 317 e38af8fbdffe7cc701357dc941acda319555bf32689144137c5d076b5a620b1e | 303 06db50be87b1102131522db4bfd8547a3954accd6649fc729fb0223f6a7f89bb |\n| N-INS-13 | 775 5bbc4d21039572c196b3d86398d517745831986393ea8e46d1e9efcca9a875ee | 1429 b6b948942937afad33c2f9b1c9b526b9426e6f58a1639ac75cbf7739e81229f5 | 483 0ffeab4dedc91d2b34eac1fd199537e0717e5b00d0114cc1693c3580dcd2bf78 |\n| N-INS-14 | 743 d4dd09677835b84723529dde37a2b090c8851370e7daa53600f8b2d21a5d499a | 1115 4ad7bca439d4b8a5039e66a2b0648c56d1ac690002d25bc2b971d36c1fc8d005 | 604 5bcab30155d649b5e757a573c7cd083a5c37eb9b7676dcb9634772a62790a6f7 |\n| N-INS-15 | 758 12874e25b815f4c50550c05c77f81da186e1aeaf75457476c41d1129dc2d8b9a | 3791 8fa3b100093b2bb2c9ce5550605647c958527c9e42c872f09a05d184827b6bf3 | 909 d3219fdd6d103cdd3e72b000a59520b0891f3bb38e27af373197722cbc767525 |\n| U-INS-01 | 778 3a60d39cbb5d5712099245b1860472facb9f3e5d130bc0ec7ef35953caa691b0 | 482 acd7aa86eed63d48cab2ef7ff8f792cc87049a8ba58595f4bee6f81d3f37ea71 | 436 13e07fb556a8e457ded64c4b2e856ffebf7c0466e3ab4354ef15c1c639dd0f90 |\n| U-INS-02 | 742 082422311d08ab82279fd15ed2bbde42d082c99a306c06691e16d53a8df6582d | 408 180a12c6decc1f5acd40f246fadbc3173b97ee4aae5d4ea75deaf0a440b7550d | 456 07f874cf38fb4135346e1ec5c6db84e9b3a1685e3984436a0906a7d01c5e27e5 |\n| U-INS-03 | 758 93f75a0b6f7e48012138585862b5ca7695c88f96b565155f836887e327d0cc77 | 560 b359791b58751ac5b2431d354afc05e2d89249b19554d84e537ee3159c86d3d8 | 522 93120d354c78b3598ace71e562f45fedea73f08c3449de65aaa79f29048a9a6c |\n| U-INS-04 | 807 1625dce1d901613f21133b5326fbde7695722763604653867336d7a33860d529 | 781 2979dab413caa8b0001087ffe91bf3beea0037d117c92eb76c5ec91aa607d345 | 795 67fb8d5cb81c25fe58511435152982c9a1bb2c1e42a685368516c275fa0fd875 |\n| U-INS-05 | 770 f53860f5d166d41c5759c1a5e67b94c50d930396ee597ea202a42886e88e2726 | 282 fecb7d3a2279134e7c86f29f1abf813da3ac0bd8737f4dfb23913d1120f61406 | 264 e0c4610d33713b706848f0b0751b40546611041990c0cf39665825a803821ab7 |\n| U-INS-06 | 759 b344408259f88bb3cae34658fee566a5e4cc49007f97daa7dce04b2aa42b99a7 | 395 3709e79aec8716935b3369060bc4e45a8785be71169ac30f662fdf60c95a39af | 353 8c4dd2cd54e73dc3f0128f4b8f940ed5b194cc4706d300080b281501a85aa26e |\n| U-INS-07 | 754 b61155b183a1a8033f6529d08e715225dac985bef9c4e26ba4563dfab3220ad5 | 430 a37fcbe430fafaef17dc900141aee3970cd8ec86474cf37062229179fa42cc54 | 418 7a00191f1c5c68bde89af1532f8835b8f70f4377acb78eb5d87fab5892df47b4 |\n| U-INS-08 | 745 1395c115f3cba7973d5f8bb1bb7829a5ddd9aaed854d6c8b9a2664f353b528bb | 476 de23c5a9f46a192757745a5223e89149ef17d574ef7734d0ef027d4a24572e1d | 485 b1146e876ab96b5a3e6a90f6a74d7e1309402817d212dda50c4786e835b9bfa0 |\n| U-INS-09 | 667 8691cd3c5d138e3b25941062cca1e3eb670b40e500946ecedeafbf27b0e7c053 | 547 b25bbf30a6513df8e278bc60eca274ac80a039d0467064cb54fa2dfb421c8ab6 | 534 d3a4bdc913aff0535332f5e76e924967c41ff3a5e57e2f3db857989a5556ab64 |\n| U-INS-10 | 747 ce8b95a4653d0445b3b261304dbb63df27bdf387d6e38bfff7d30a3798ce4b3d | 283 d9e517cede4870fded76216a694be17f491facd175cf4c163a8d8d690b156cb4 | 236 dccd309d64d2ca5adec3fe5e171c93d04c01fb7bbd4bb2e85ba3f98b55379d74 |\n| U-INS-11 | 753 727344e93fab92ead45ef51784a9d826ec7d6143ade60b76de184547eda3f319 | 274 1bc9baa6ff679685ed99ede481e21187481757584306dbf8d68740fd4443e1b2 | 274 04b50b5211a1238a62d7747471fe06cfb5369ac1638661427e072e2b52024f8f |\n| U-INS-12 | 822 dc71c81250b8bb1d5974c2a2c2a9767f3dc6e760eaa05dc76be5f3d8dd082712 | 616 5d2b8f3b645650ce6dd231beefcaad5241bd826060449bd9bccb31ef053db5ca | 648 44851f07030529a54cf9f4e1f11fe13daed70e63f10a18519cc41c92344bd711 |\n| U-INS-13 | 717 2e0bfe90b882761c8b4e25e8f34b7de04b295b17318f0786fb5213836423bd66 | 621 1a612676d3c35a3c40f9ec0cf10301c322ced06ebc5d935a8eea8d15e4d466eb | 583 ffa5049cb4fe6c295fd475a4310a128f6fae9a91f5cdfa11d5c6f8e409152e56 |\n| U-INS-14 | 752 29b7fc523d5086ad9b184e41a8e3252d6fb00ee9225c0701e87784552d4fc828 | 632 ee40a0f5b20d1fe41ffe29be9bf6249bb6253169d2e9cc642497a565f17d7312 | 631 a3744f4ae7f5be075c1628cfaf55e933515d6eb934212aa0f2cf9451e3ad4866 |\n| U-INS-15 | 806 1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1 | 261 3ba43dc2abeb3d244fbae9e5de92df68363278c84e02b8e5306cedf0593f824d | 242 f017ee8702a4f3ea849074fe5823e13f2daef0541dfd84dcf37bfdd92d59bdbf |\n<!-- M31-PINS-END -->\n\n## Formal statements\n\n`lean4/CognitiveWarfare/Source/ReplayInstitution.lean` gives the following terms and bounds.\n\n| Declarations | Statement in the model |\n|---|---|\n| `manifest_counts`, `manifest_iff` | No repeated path. Membership is directory membership on one of the two sides and leaf membership among the three names. |\n| `warrant_iff`, `truth_only_control` | A bit report has warrant when it is right and changes under a target flip. A tracker and a constant reporter can give the same right answer. |\n| `tracking_le_correct`, `tracking_majority` | At either target the number right is at least the number of trackers. A strict tracker majority suffices. An inverting voice is sensitive but is not a tracker. |\n| `echo_counts`, `five_threshold`, `tie_and_wrong_majority` | Adding `k` fixed reporters adds `k` to headcount and zero to sensitive count. Against five trackers, five equal echoes can tie the vote; six can give a wrong majority. |\n| `echo_threshold_neutral` | In the separate error-threshold rule, a constant reporter cannot supply a sensitive voice within threshold. |\n| `joint_controls` | A locally passing pair can cover both queries yet conflict, or agree yet miss a query. A compatible covering pair passes. |\n| `joint_kernel`, `constant_coordinate`, `diagonal_not_enough` | Joint equality tests both coordinates. A constant coordinate adds no restriction. A diagonal pair does not establish inclusion in the target kernel. |\n| `history_not_subset` | A declared correction connects versions with disjoint singleton witness sets. The earlier set is not included in the later set. |\n| `path_gate`, `connected_but_constant` | On the displayed chain both links must be present and faithful, and the middle node must change under the target flip. Connectivity alone fails. |\n| `reopen_local_iff`, `clock_controls` | Without a governing override, the proposed reopening rule needs retention, a role, a valid path, and a covering obligation dated at or before the event. A later review does not change the event date. |\n| `replay_scope` | Edition inputs, copied paths, and paper numerals have distinct consumers in the specification. |\n\n## Byte check and semantic coverage\n\n`code/cognitive_warfare/tests/m31_replay_institution.rs` reads the table above,\nchecks the directory and leaf sets, and checks the bytes before parsing them.\nIt checks the manuscript markers and the role and mechanism of both records.\nThe two 01 projections consume record data. The N-INS-03 and U-INS-15 sweeps\nand U-INS-11 clock comparison consume parameters from the copied manuscripts.\nThese are finite tests of specified rules, not executions of the source scripts.\nThe other record pairs have byte and format coverage, not a verdict on each\nof their research claims.\n\nThe independent controls cut a file short, change one byte at the same\nlength, interchange record roles, and remove a mechanism. The last two run\nthe record check directly so the digest check cannot hide a parser error.\n\nThe source-text guard on `replay_observer_context.rs` checks for the literal\nreplay path. It neither calls the edition binary nor analyzes its callees.\nPaper 009 to 014 warrant numerals stay at DER-10525.\n\n## Claim Hygiene\n\n1. **What it supports:** a finite manifest, the model statements above, and a test of the specified copies against external pins.\n2. **What it does not support:** a field result about institutions, a mandate to act, a semantic replay of all 30 attempts, or a new run of DER-10525.\n3. **Narrowest defensible claim:** the host inventory supplies 90 pins; the proposed code separates byte identity, record format, selected rule checks, and paper results. No passing local run is recorded here.\n4. **Next test:** with Lean 4.33.0 run `lake env lean CognitiveWarfare/Source/ReplayInstitution.lean` from `lean4`. Inspect each dependency report for the allowed set `{propext, Quot.sound}` or a subset. From the repository root run `cargo test --manifest-path code/cognitive_warfare/Cargo.toml --features serde_json/arbitrary_precision --test m31_replay_institution`. Retain both outputs at the tested revision. If a payload projection fails, inspect the pinned record before changing the reader; do not replace missing evidence with a default.\n```\n\n**4. `dag/derivation_dag.json` \u2014 field update for the existing node**  \nMerge these fields into DER-10582; retain its existing bucket, status, layer, map reference, and terms until the run records are available.\n\n```json\n{\n  \"id\": \"DER-10582\",\n  \"title\": \"Institution replay: 90 copied files pinned, with selected warrant and recovery checks\",\n  \"statement\": \"For the observer-context run of 2026-11-15, the proposed binding covers N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 under dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/: 30 directories, each with manuscript.md, positive.json and negative.json. ReplayInstitution.lean specifies the exact manifest and the finite warrant, dilution, composition, correction-path and event-time results. m31_replay_institution.rs checks directory and leaf sets, destination byte lengths and SHA-256 pins, manuscript markers, JSON roles and mechanisms, selected finite rules, and independent negative controls. The test is separate from replay_observer_context.rs, which reads edition fixtures. This is not a semantic replay of every record pair. Paper 009 to 014 warrant numerals remain at DER-10525. Verification status remains open pending the Lean dependency reports and the Rust test run at the pinned revision.\"\n}\n```"
+}

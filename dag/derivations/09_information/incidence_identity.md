@@ -14,8 +14,8 @@ The two supplied Fugu findings are preserved at the following source locations. 
 
 | Source | SHA-256 |
 | --- | --- |
-| [Local exclusion and the sameness commitment](../../../atlas/archive/010_mark_i_mark_ii_witness/original/fugu_local_noncollapse.txt) | `3b8dc13bafbbcd4ced028906c275d88a8c857f987675f1fd723aafac8bea918e` |
-| [Local sameness and cross-incidence scope](../../../atlas/archive/010_mark_i_mark_ii_witness/original/fugu_cross_incidence_identity.txt) | `50ce4786f1e98511b3072c76c9b04f36a7f91599d7fc0d4aed12160a7d87f034` |
+| [Local exclusion and the sameness commitment](../integration/mark_i_mark_ii_witness/original/fugu_local_noncollapse.txt) | `3b8dc13bafbbcd4ced028906c275d88a8c857f987675f1fd723aafac8bea918e` |
+| [Local sameness and cross-incidence scope](../integration/mark_i_mark_ii_witness/original/fugu_cross_incidence_identity.txt) | `50ce4786f1e98511b3072c76c9b04f36a7f91599d7fc0d4aed12160a7d87f034` |
 
 ## 1. Which occupants can recur across two incidences?
 
@@ -74,4 +74,4 @@ The table lists the axiom dependencies of the main statements.
 
 The Rust checker compares closure against enumeration of equality partitions. Of the 15 partitions of four poles, 7 satisfy both local exclusions. Of the 203 partitions of six poles, 87 satisfy all three local exclusions. The two methods agree on all 4,096 subsets of the 12 possible unordered cross-incidence links for three incidences. Exactly 243 link sets admit a completion and 3,853 force local collapse. The checker also verified 2,916 forced-identity queries in consistent cases, 49,152 possible-identity queries, and all seven proper subsets of the displayed obstruction. [Rust census](../code/rust/tests/spine/distinction.rs)
 
-The counts are finite computations over the declared incidence and link sets. The two general existence criteria are Lean proofs. Both concern what follows after the stated assumptions on incidences and local nonidentity. The question of witness before these admissions remains open in the earlier discussion. [Conceptual provenance](../../../atlas/archive/010_mark_i_mark_ii_witness/original/contrast_and_reciprocity_discussion.md)
+The counts are finite computations over the declared incidence and link sets. The two general existence criteria are Lean proofs. Both concern what follows after the stated assumptions on incidences and local nonidentity. The question of witness before these admissions remains open in the earlier discussion. [Conceptual provenance](../integration/mark_i_mark_ii_witness/original/contrast_and_reciprocity_discussion.md)

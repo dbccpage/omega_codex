@@ -92,7 +92,7 @@ fn every_archived_file_retains_its_bytes_and_path() {
             retired_seen = true;
             assert!(
                 !lggr_derivations::repo::omega_root()
-                    .join("atlas/archive/040_lggr/source")
+                    .join("atlas/archive/100_lggr/source")
                     .exists()
             );
             continue;

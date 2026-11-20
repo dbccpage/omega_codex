@@ -1,0 +1,66 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+  "source_sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 25,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "manifest_partition": [
+      "propext"
+    ],
+    "manifest_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cadence_value_square": [],
+    "hidden_sign": [],
+    "proxy_exit_blind": [],
+    "disclosed_sign_control": [],
+    "rehearsal_frame": [
+      "propext"
+    ],
+    "context_leak": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shared_question": [
+      "propext",
+      "Quot.sound"
+    ],
+    "positional_transfer_control": [],
+    "account_table": [],
+    "singleton_role": [],
+    "joint_not_single": [],
+    "removal_iff_private": [],
+    "each_implies_joint": [],
+    "triangle_kernel_gap": [
+      "propext"
+    ],
+    "nonredundant_pairs": [
+      "propext"
+    ],
+    "normalized_overlaps": [],
+    "deterministic_corners": [],
+    "chsh_gap": [],
+    "support_test": [],
+    "forcing_control": [],
+    "citations_grounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_receipt_not_higher": [
+      "propext"
+    ],
+    "scope_separation": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

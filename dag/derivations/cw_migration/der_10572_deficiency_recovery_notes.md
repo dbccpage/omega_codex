@@ -134,8 +134,7 @@ Count each suite's historical cases once, not once per link.
 ## Replay from the repository root
 
 ```powershell
-$env:OMEGA_CODEX_ROOT = "c:\Users\a343o\source\repos\omega_codex"
-.\code\rust\target\debug\check_primitive_difference.exe --module CognitiveWarfare.Source.DeficiencyRecoveryNotes --receipt dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.DeficiencyRecoveryNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m21_deficiency_recovery_notes
 ```

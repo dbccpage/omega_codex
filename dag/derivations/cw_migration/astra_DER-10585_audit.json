@@ -1,0 +1,2000 @@
+{
+  "created_at": "2026-11-20T05:46:33.217077+00:00",
+  "response_id": "resp_027fb683f4f61a63006affdc15fde087d28037b061fe64c8d8",
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "max_output_tokens": 64000,
+  "usage": {
+    "input_tokens": 99781,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 14474,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 14474
+      }
+    },
+    "output_tokens": 33552,
+    "output_tokens_details": {
+      "reasoning_tokens": 20096
+    },
+    "total_tokens": 133333
+  },
+  "store_ids": [
+    "vs_6afe8c5b70008191b26eb42c46186f49",
+    "vs_6aff20e304608191aae6483eab1d590b"
+  ],
+  "corpus": "all",
+  "section": null,
+  "balanced": true,
+  "filters": null,
+  "pre_retrieval": {
+    "query": "Complete DER-10585 CW-M34-REPLAY-MAT replay finite-cover fixture verification Lean 4.33.0 core module, zero-float Rust test, derivation Markdown, and DAG statement.",
+    "literature_hits": [
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+        "filename": "LIB-012582_canonical_omega_math.md",
+        "score": 0.7802348703436824,
+        "attributes": {
+          "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+          "source_name": "LIB-012582_canonical_omega_math.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+        "filename": "LIB-012582_canonical_omega_math.md",
+        "score": 0.7790130894131876,
+        "attributes": {
+          "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+          "source_name": "LIB-012582_canonical_omega_math.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+        "filename": "LIB-012589_proof_obligations_ca.md",
+        "score": 0.7671563113889602,
+        "attributes": {
+          "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+          "source_name": "LIB-012589_proof_obligations_ca.md",
+          "section": "markdown",
+          "orig_ext": ".md",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-4peD1VeXVT5JeY1WqvzYqK",
+        "filename": "arxiv_2506.11741.md",
+        "score": 0.7579311108323484,
+        "attributes": {}
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-P7Hp64Bc6KkoheRpdiVyv3",
+        "filename": "LIB-020839_a_lean_certified_proof_of.md",
+        "score": 0.7507331112289534,
+        "attributes": {}
+      },
+      {
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+        "file_id": "file-UqfJhJRpv5AE8rdWMzbL2g",
+        "filename": "LIB-018801_arxiv190205055v1_mathco_1.md",
+        "score": 0.7457135817422302,
+        "attributes": {
+          "source_name": "08_general_foundations/LIB-018801_arxiv190205055v1_mathco_1.md",
+          "orig_ext": ".md",
+          "section": "08_general_foundations",
+          "sha256": "396983f0ef06a219245a007d2eab299a2da8740d27f82ca42a907444c7b9bfa8",
+          "corpus": "ana_library",
+          "converted_to_md": false
+        }
+      }
+    ],
+    "repo_hits": [
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.8066270069204471,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.7959453100658216,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.7945743627516006,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.7933500724208328,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.7932418458459457,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      },
+      {
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+        "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+        "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+        "score": 0.7919705385312269,
+        "attributes": {
+          "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+          "orig_ext": ".md",
+          "section": "dag_derivations",
+          "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+          "corpus": "omega_codex",
+          "converted_to_md": false,
+          "repo_path": "dag/derivations/cw_migration/source_receipts.md"
+        }
+      }
+    ]
+  },
+  "file_search_calls": [
+    {
+      "call_index": 0,
+      "output_index": 1,
+      "id": "fs_027fb683f4f61a63006affdc18e73487d28baa85a0b65330e6",
+      "status": "completed",
+      "queries": [
+        "What evidence supports DER-10585 (CW-M34-REPLAY-MAT), N-MAT-01, U-MAT-01, DER-10525, and the scope of replay_observer_context.rs in the finite-cover replay derivation?",
+        "DER-10585 CW-M34-REPLAY-MAT no check binds them yet 90 files DER-10525 warrant numerals cognitive warfare strict claim hygiene forbidden words terms",
+        "N-MAT-01 N-MAT-14 positive negative mechanism role salience observer_context attempts/replay finite cover 396 pairs",
+        "U-MAT-01 U-MAT-02 U-MAT-03 U-MAT-04 U-MAT-05 positive negative JSON mechanism overlap PR Hardy CHSH depolarizing deterministic assignment coboundary defect",
+        "replay_observer_context.rs DER-10525 paper 009 to 014 warrant editions fixtures cognitive_warfare include_str crate manifest paths"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4837,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-08/manuscript.md | 23d17d37dd7aff3835e7da93d3ae0be683117c5d26069d01db645465759f4724 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: the Peres\u2013Mermin cover admits no global section, so no noncontextual deterministic \u00b11 assignment exists. T"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-5vmYE5BTrm3yQLkEf2R8qq",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-MAT-01__manuscript.md",
+          "store_id": null,
+          "score": 0.4755,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "52a2cf8c1ee65b227c2289d4cb5a6e77cf91c97b0ea4bbda222075bb7e2b2a7f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md` | **SHA-256:** `52a2cf8c1ee65b227c2289d4cb5a6e77cf91c97b0ea4bbda222075bb7e2b2a7f`\n\nClaim: a report/target pair is obstructed exactly when the report kernel is not contained in the target kernel, so any"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4719,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Admitted evidence: the triangle K3 with its 2-simplex filled, Q merging n... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/manuscript.md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/negative.json | 51440333f75a77c55a7cbfaf03dfcb8bebd1c064efd22196f4e043ddef4c5ab9 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-1"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4684,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/positive.json | bd2cdf7c5c48b590c88c48bf209c24f757073d155318472cd57394e7680c1d4c | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: At size 3 there are 396 obstructed pairs and none that is explaine"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4626,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | f2efd19c3057850f6d23390975e0860b5613fee0ad819fbaaa930575fa04ec13 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: the classical CHSH marginals admit a global section | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/positive.json | 70dfb62"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4619,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-15/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/N-MAT-15/positive.json | 531058f1fb3ebf550825b38b21c61cefc90804bbccfb34abc6fdf67aef4618fe | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: In the 4-state repair graph, reachable-and-satisfying differs from"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4591,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M31) |\n| runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/attempt.py | 84425f8b50271d1763fb715665e229849b3f306cedf29b51f83c0ed18598250b | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Python def leak(f):. | none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md | 52a2cf"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4535,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/positive.json | a1c8d7bb16a8d250407648bd6161120cbe55d8422bc762e2f721146d01f1631b | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: No decoder recovers the u/v orientation from the merged report Q=["
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-SQgaZewebLEb2Hvi1V7yoF",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-01__manuscript.md",
+          "store_id": null,
+          "score": 0.4534,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "2c2ece3c16c8e5592dcd414628ce13ee1b7789ea2a275be724c9a28c6d0f9c04",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/manuscript.md` | **SHA-256:** `2c2ece3c16c8e5592dcd414628ce13ee1b7789ea2a275be724c9a28c6d0f9c04`\n\nClaim: the cochain exactness derivation should state its measurement cover, overlaps, and global-section test. Admitte"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4459,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md | 1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: an adversary who injects indifferent voices into a shared record can turn a recoverable institution into a"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-BKyUFct18SnmTX5PJg7b19",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-04__manuscript.md",
+          "store_id": null,
+          "score": 0.4335,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md` | **SHA-256:** `51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9`\n\nClaim: the PR box on CHSH is a minimal pairwise-consistent but globally obstructed distribution, certified by an exact"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4329,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/manuscript.md | 61d88a9eabef3a3cab5ab39bd338189d542d20a8522730fb49355b16bf7c96c6 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: Paper 009 cites Omega Codex chapters 04 (warrant test), 05 (deception boundary) and 10 (epistemic witness "
+        }
+      ]
+    },
+    {
+      "call_index": 1,
+      "output_index": 2,
+      "id": "fs_027fb683f4f61a63006affdc22170087d2b03fc493408aab7f",
+      "status": "completed",
+      "queries": [
+        "\"DER-10585\" \"CW-M34-REPLAY-MAT\" finite-cover replay fixtures copied no check binds them yet",
+        "\"DER-10525\" \"replay_observer_context\" paper 009 014 warrant Rust binary editions fixture paths",
+        "omega_codex cw_migration \"Claim hygiene\" four parts forbidden words terms admission presupposition markdown claim hygiene checklist",
+        "\"U-MAT-03\" \"Hardy\" manuscript exact rational fixture CHSH Hardy local bound visibility U-MAT-05",
+        "\"N-MAT-01\" \"felt_significance\" \"authority_effect\" \"mechanism\" positive.json negative.json observer_context copied JSON admitted_evidence"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.453,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/manuscript.md | 61d88a9eabef3a3cab5ab39bd338189d542d20a8522730fb49355b16bf7c96c6 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: Paper 009 cites Omega Codex chapters 04 (warrant test), 05 (deception boundary) and 10 (epistemic witness "
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-BKyUFct18SnmTX5PJg7b19",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-04__manuscript.md",
+          "store_id": null,
+          "score": 0.4049,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md` | **SHA-256:** `51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9`\n\nClaim: the PR box on CHSH is a minimal pairwise-consistent but globally obstructed distribution, certified by an exact"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-VgSsmqSKRQhiM1efsYhVqr",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-03__manuscript.md",
+          "store_id": null,
+          "score": 0.3816,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md` | **SHA-256:** `50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e`\n\nClaim: the probabilistic gluing node should be pinned to Abramsky and Brandenburger (arXiv:1102.0264v7). The definitio"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-F1d91CZGJAYsrzN7TSZF4q",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-05__manuscript.md",
+          "store_id": null,
+          "score": 0.3724,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8b32f42d790c57407efb575e1e4bc38f4fd34bbba704e65e525132d9cadf08c1",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/manuscript.md` | **SHA-256:** `8b32f42d790c57407efb575e1e4bc38f4fd34bbba704e65e525132d9cadf08c1`\n\nClaim: Paper 003's positive extension repairs a violated Bell box on a stated cover by LP feasibility. It does not der"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-6wZNL7G3HwBXpxy1en9AAd",
+          "filename": "omega_codex__dag__derivations__cw_migration__der_10525_papers009to014.md",
+          "store_id": null,
+          "score": 0.3295,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/der_10525_papers009to014.md` | **SHA-256:** `eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3`\n\n# Papers 009-014 warrant, inquiry, correction, and evaluation drafts\n\nSide branch for papers 009 through 014, anchored to existing nodes. The checked statements live in "
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-JafyR2B9sziASdjxQpZU9F",
+          "filename": "omega_codex__atlas__archive__100_cognitive_warfare__040_bell_positive_extensions_and_projection_residuals__docs__formalization.md",
+          "store_id": null,
+          "score": 0.3255,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/docs/formalization.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "2808428e90482c1a02c056d6d63aa17c482e2efabbba77a13fe1428b04dec402",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The parties' observables commute. |\n| Section 3.2, CHSH | `Bell.CHSH.deterministic_values`, `marginal_score`, `mixture_bound`, `positive_extension_chsh`, `stochastic_local_chsh`, `violation_no_extension` | Canonical CHSH orientation; Boolean outcomes encode -1 and +1. The marginal-score identity is proved, rather than assumed. |\n| Equation (7), uniform-setting witness | `Bell.CHSH.score_lipschitz`"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-VNRY25d2qN3cMbmYX18Hvf",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__observer_context_2026_11_15__README.md",
+          "store_id": null,
+          "score": 0.3252,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/observer_context_2026_11_15/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "f4dc5ea9b0abc23c1f33b8d5a507979bf95917fd0831fc58c8d35d3ff9d99cbd",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The script compiles each module with `lean +leanprover/lean4:v4.35.0`, rejects `sorry`, `native_decide`, and `Classical.choice`, checks the axiom receipts and the declared expectations in all eight fixture files, regenerates the Python receipts, and requires the Rust bin `replay_observer_context` to print the same JSON. Draft 0.1 replays stay at 22, 14, and 9 theorems for Papers 009, 010, and 011."
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.325,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | f2efd19c3057850f6d23390975e0860b5613fee0ad819fbaaa930575fa04ec13 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: the classical CHSH marginals admit a global section | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/positive.json | 70dfb62"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-MKVX3BXqp2XMZYeP4cTUFV",
+          "filename": "omega_codex__atlas__archive__100_cognitive_warfare__papers_013_014.md",
+          "store_id": null,
+          "score": 0.324,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/papers_013_014.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "731f3d4c76aca18bd4da9c2563179597905f63410765a59f16aefca21aa02c63",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/papers_013_014.md` | **SHA-256:** `731f3d4c76aca18bd4da9c2563179597905f63410765a59f16aefca21aa02c63`\n\n# Papers 013\u2013014 and the 0.2 editions\n\nThese files sit beside Papers 009\u2013012. They are not DAG source nodes. Draft 0.1 of Papers 009 and 011 is unchanged.\n\n- [Paper 013: Sa"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3203,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/negative.json | 96351dc2cc6f495a5024583489d5b942aa9fd45e61c66b5b8fd110e5f52d2b03 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: the Hardy box has a global section | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/negative.json (M34) |\n| runs/observer_cont"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-V47LH1C34ns7ZizLmtKP5g",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__iated__universal_epistemic_no_go_theorem_52cd06c5b1.md",
+          "store_id": null,
+          "score": 0.3192,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/universal_epistemic_no_go_theorem.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "9c27ff3436b86f53c36f7f083e4fd8d01d614b3d4b2d20b1500f8a436734ed36",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The near-Tsirelson and Hardy-type tables still support global assignments; the PR box supports none.\n   COMPUTED on the fixtures, and expected: the nerve does not see the\n   distributions. The module reports the number as a cover invariant and\n   never as evidence of contextuality.\n2. **The obstruction lives in the presheaf, not in the cover.** For\n   parity-shaped supports the obstruction is a 1-"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-QMVnDE9rbUXuEATps7xM8c",
+          "filename": "tfqm__dag__derivations__10_finite_qm_core__sources__finite_quantum_mechanics_change_log.md",
+          "store_id": null,
+          "score": 0.3151,
+          "attributes": {
+            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_change_log.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "e79e13141d72b960953b7c59336fa05bb7280bdcc15846645643442e386e30fd",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- 0 `sorry`, 0 `admit`, 0 axioms required.\n\n2. Claim Summary (Loop 5):\n   - What it supports: Supports that primitive Pythagorean triples generated by Pell convergents yield rational Bell-CHSH values $S = 478/169 \\approx 2.828402$ that violate the classical bound 2 and stay strictly below the Tsirelson bound $2\\sqrt{2}$.\n   - What it does not support: Does not support exact rational saturation of "
+        }
+      ]
+    },
+    {
+      "call_index": 2,
+      "output_index": 4,
+      "id": "fs_027fb683f4f61a63006affdc294d0087d2a1168cf01261ac60",
+      "status": "completed",
+      "queries": [
+        "\"attempts/replay/N-MAT-01/positive.json\" \"mechanism\" \"admitted\" \"salience\" record_only copied f26dca23",
+        "\"attempts/replay/U-MAT-04/negative.json\" \"mechanism\" infeasible dual certificate assignments fields JSON",
+        "\"attempts/replay/U-MAT-02/manuscript.md\" two sections disagreeing marginals rational A0 exact numbers",
+        "\"DER-10585\" \"M34\" migration finite cover replay derivation outstanding Lean closure map",
+        "omega_codex derivations claim hygiene \"narrowest\" \"next test\" forbidden term list root AGENTS.md claim summary terms DAG instructions"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-BKyUFct18SnmTX5PJg7b19",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-04__manuscript.md",
+          "store_id": null,
+          "score": 0.4548,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md` | **SHA-256:** `51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9`\n\nClaim: the PR box on CHSH is a minimal pairwise-consistent but globally obstructed distribution, certified by an exact"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-35UcgJsRg5SgPf7AT1xBz6",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-02__manuscript.md",
+          "store_id": null,
+          "score": 0.4534,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "d847cf4f6595f98df2b3c0b7461d94dd600457f92be9d9500ddd610b38ba6e6b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/manuscript.md` | **SHA-256:** `d847cf4f6595f98df2b3c0b7461d94dd600457f92be9d9500ddd610b38ba6e6b`\n\nClaim: gluing local sections needs an explicit overlap check on shared observables. Admitted evidence: pairs of ration"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-SQgaZewebLEb2Hvi1V7yoF",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-01__manuscript.md",
+          "store_id": null,
+          "score": 0.446,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "2c2ece3c16c8e5592dcd414628ce13ee1b7789ea2a275be724c9a28c6d0f9c04",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/manuscript.md` | **SHA-256:** `2c2ece3c16c8e5592dcd414628ce13ee1b7789ea2a275be724c9a28c6d0f9c04`\n\nClaim: the cochain exactness derivation should state its measurement cover, overlaps, and global-section test. Admitte"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-BtYDqDGjXbkMNryxkk6NuC",
+          "filename": "omega_codex__atlas__atlas_change_log.md",
+          "store_id": null,
+          "score": 0.4425,
+          "attributes": {
+            "repo_path": "atlas/atlas_change_log.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "7bdb59731d0409b3c27e2ac7c597f69143cf5de53972c7bdf41e372fbebdc7fc",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Earlier evidence and publication remain unchanged; no LGGR deletion or remote-main migration closure.\r\n\r\n## 2026-11-14 \u2014 LGGR I E8\r\n\r\nRegistered [DER-9112](atlas_claim_ledger.md#der-9112): exact signed balance, retained full source leaf, constructive Omega/E2 proof reuse, independent Boolean class counting and paired actual Lean execution. [Atlas](atlas.md), [ledger](atlas_claim_ledger.md) and [de"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-PgPV8pEKSzRPGzEwMtptjU",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__oadmap_and_gaps__genesis_bridge_register_9ccc5cc1a1.md",
+          "store_id": null,
+          "score": 0.4408,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "e411f9eace9de18c2583922d16d85be03fcbe4c35976ca3d7a33a0c3cfdea143",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The [raising-result supplement](gauge_result_refinement.md) advances\nO02/O03 for the actual source-23 result relation. It retains loops, normalizes\nafter each renaming and preserves original raw states through alignment.\nThe universal gradient/obstruction proof, written finite-orbit and raw\ncorrespondence proofs, and finite original/native oracle have distinct\nscopes. Pullback normalization cohere"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-5eaFcCHeF4ysPMqf2YHnjW",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-MAT-14__manuscript.md",
+          "store_id": null,
+          "score": 0.4358,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-14/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "501e6b58aed6d1869830f199393470951ed8f959a8722ee6167016d6a0e5d06e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-14/manuscript.md` | **SHA-256:** `501e6b58aed6d1869830f199393470951ed8f959a8722ee6167016d6a0e5d06e`\n\nClaim: two Round 3 CHSH models cannot both have zero coboundary defect, and the overlap condition decides which is adm"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-BtYDqDGjXbkMNryxkk6NuC",
+          "filename": "omega_codex__atlas__atlas_change_log.md",
+          "store_id": null,
+          "score": 0.3898,
+          "attributes": {
+            "repo_path": "atlas/atlas_change_log.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "7bdb59731d0409b3c27e2ac7c597f69143cf5de53972c7bdf41e372fbebdc7fc",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Source bytes and earlier evidence remain unchanged; no LGGR deletion.\r\n\r\n## 2026-11-14 \u2014 LGGR I E4 exact quotient correspondence\r\n\r\nAdded DER-9108 with 31 Lean declarations, retained source proof blocks, inverse quotient maps, Rust factor checks, actual Lean execution and custody evidence. Linked the [claim ledger](atlas_claim_ledger.md), [Atlas](atlas.md) and [derivation](../dag/derivations/09_in"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3833,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/negative.json | 96351dc2cc6f495a5024583489d5b942aa9fd45e61c66b5b8fd110e5f52d2b03 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: the Hardy box has a global section | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/negative.json (M34) |\n| runs/observer_cont"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-FDN6nmHG8cEfeaHFjGejAq",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1___4_synthesis_and_executable_verification_a9482844c2.md",
+          "store_id": null,
+          "score": 0.3474,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/round_4_synthesis_and_executable_verification.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "4474bc70d099c8f16b5e338771f92a88e05d3790055f963485f0d299270a8add",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/round_4_synthesis_and_executable_verification.md` | **SHA-256:** `4474bc70d099c8f16b5e338771f92a88e05d3790055f963485f0d299270a8add`\n\n# Prompt \u2014 Round 4: Grand Synthesis, Dual-Language Harness & Checkpoint Receipt\n\n**Ca"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-JbzJGjye18MurUTFjMGzAJ",
+          "filename": "tfqm__dag__derivations__overclaim__reviews__2026-10-24_campaign-tfq-0027-precommit.md",
+          "store_id": null,
+          "score": 0.3435,
+          "attributes": {
+            "repo_path": "dag/derivations/overclaim/reviews/2026-10-24_campaign-tfq-0027-precommit.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "714660160ea092b5d6bf2d4d7efe502e5a0014de079cb1d8e820bacddae3f331",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `theory_of_finite_quantum_mechanics` (`f80d98a507de34edfb3e77527ffd59ffc73ae73b`) | **Path:** `dag/derivations/overclaim/reviews/2026-10-24_campaign-tfq-0027-precommit.md` | **SHA-256:** `714660160ea092b5d6bf2d4d7efe502e5a0014de079cb1d8e820bacddae3f331`\n\n# Pre-Commit Claim Hygiene Review: `TFQ-0027` (`FINITE_QCD`)\n\n- **Date**: 2026-10-24\n- **Branch**: `campaign/tfq-0027`\n- **Node"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-VgSsmqSKRQhiM1efsYhVqr",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-03__manuscript.md",
+          "store_id": null,
+          "score": 0.3426,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md` | **SHA-256:** `50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e`\n\nClaim: the probabilistic gluing node should be pinned to Abramsky and Brandenburger (arXiv:1102.0264v7). The definitio"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3419,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-08/positive.json | aea21365411b05bea8e2219f22ea20dbca422ff34c004c94d251afe0e368b5a3 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"positive\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-08/positive.json (M34) |\n| runs/observer_context_2026-11-15/attem"
+        }
+      ]
+    },
+    {
+      "call_index": 3,
+      "output_index": 6,
+      "id": "fs_027fb683f4f61a63006affdc31cd7c87d280a3a8d8b1d1182f",
+      "status": "completed",
+      "queries": [
+        "observer_context replay finite cover N-MAT U-MAT \"felt_significance\" \"admitted_evidence\" \"record_only\" negative fixture unadmitted field injected positive labels mechanism salience_leak",
+        "\"U-MAT-01\" \"U-MAT-05\" negative control mechanism dual weights invalid corrupted global section results receipt replay boundary falsifier synthetic",
+        "\"U-MAT-03\" Hardy-type rational table (A0=1,B0=1) weights visibility half PR deterministic strategy counts manuscript correlators witness",
+        "\"CW-M34\" DER-10585 attempt migration plan anchor S0_lean_core_host N15 replay fixtures 10584",
+        "\"replay_observer_context.rs\" code/cognitive_warfare eight fixtures include_str observed Rust field names case_a case_b"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4419,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/manuscript.md | 61d88a9eabef3a3cab5ab39bd338189d542d20a8522730fb49355b16bf7c96c6 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: Paper 009 cites Omega Codex chapters 04 (warrant test), 05 (deception boundary) and 10 (epistemic witness "
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-35UcgJsRg5SgPf7AT1xBz6",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-02__manuscript.md",
+          "store_id": null,
+          "score": 0.4383,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "d847cf4f6595f98df2b3c0b7461d94dd600457f92be9d9500ddd610b38ba6e6b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-02/manuscript.md` | **SHA-256:** `d847cf4f6595f98df2b3c0b7461d94dd600457f92be9d9500ddd610b38ba6e6b`\n\nClaim: gluing local sections needs an explicit overlap check on shared observables. Admitted evidence: pairs of ration"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-15FdjNurMVTPvu936e9HeB",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__rational_chsh_gluing__README.md",
+          "store_id": null,
+          "score": 0.437,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/rational_chsh_gluing/README.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3078afd03fffd9e8f9e3c8120f34c4bbfab8278ff3dcf6aa3bccd6884b8b8e53",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Use deterministic tuples in the order \\((a_0,a_1,b_0,b_1)\\). The complementary pairs below lose exactly the indicated context.\n\n| Context lost | Pair |\n|---|---|\n| \\(00\\) | 0110, 1001 |\n| \\(01\\) | 0001, 1110 |\n| \\(10\\) | 0100, 1011 |\n| \\(11\\) | 0000, 1111 |\n\nGive each strategy in pair \\(j\\) weight \\(\\ell_j/2\\). These eight weights have total \\(L\\). In context \\(j\\), this submixture contributes \\(\\"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4344,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | c3600c6d3eade3436523f0f1d6518a99714045bb523109a21b88c5a1e3a9324b | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | id: f6c3428a72259cde | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-05/positive.json | e68f81dfa3301bac5b95f7bb975e7ba3bddcfdbef9ea6"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-VgSsmqSKRQhiM1efsYhVqr",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-03__manuscript.md",
+          "store_id": null,
+          "score": 0.434,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md` | **SHA-256:** `50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e`\n\nClaim: the probabilistic gluing node should be pinned to Abramsky and Brandenburger (arXiv:1102.0264v7). The definitio"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4334,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | f2efd19c3057850f6d23390975e0860b5613fee0ad819fbaaa930575fa04ec13 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: the classical CHSH marginals admit a global section | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/positive.json | 70dfb62"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4328,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Admitted evidence: the triangle K3 with its 2-simplex filled, Q merging n... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/manuscript.md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/negative.json | 51440333f75a77c55a7cbfaf03dfcb8bebd1c064efd22196f4e043ddef4c5ab9 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-1"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-BKyUFct18SnmTX5PJg7b19",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-04__manuscript.md",
+          "store_id": null,
+          "score": 0.4299,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md` | **SHA-256:** `51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9`\n\nClaim: the PR box on CHSH is a minimal pairwise-consistent but globally obstructed distribution, certified by an exact"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.401,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Admitted evidence: a size-3 ca... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/manuscript.md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/negative.json | 9b77a888dc058befe07df6905061c595bd105b88f72e353fbcf5f50b0669e9db | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: Two targets are each decodable f"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3745,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/negative.json | fd0fc2d7855850e4136df0fb86369ed6ca22bf6e7c30475fce04c1bc8c3282c1 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempt"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.345,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md | 1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: an adversary who injects indifferent voices into a shared record can turn a recoverable institution into a"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-YMAHz1grMPh3yGw58Gy4Yr",
+          "filename": "omega_codex__dag_derivations__dag__derivations__integration__recovered__m_mechanics__DerivationDagQMClosure.lean_8498b74281.md",
+          "store_id": null,
+          "score": 0.339,
+          "attributes": {
+            "repo_path": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "Bare joint table separability (`P8-C3`): any single `2 \u00d7 2` context table\n       `((p00, p01), (p10, p11))` is the exact sum of four rank-1 deterministic local product\n       tables `p00 * (1,0)\u2297(1,0) + p01 * (1,0)\u2297(0,1) + p10 * (0,1)\u2297(1,0) + p11 * (0,1)\u2297(0,1)`,\n       preserving total mass `p00 + p01 + p10 + p11`.\n    2. Single global joint table CHSH ceiling (`P8-C6`): for all 16 deterministic a"
+        }
+      ]
+    },
+    {
+      "call_index": 4,
+      "output_index": 8,
+      "id": "fs_027fb683f4f61a63006affdc41c6bc87d28001b565e4a2802c",
+      "status": "completed",
+      "queries": [
+        "\"record_only\" \"act\" \"felt_significance\" replay attempts before after fields admitted_evidence salience mechanism observer context audit",
+        "omega_codex \"role\" \"mechanism\" \"N-MAT-01\" salience leak before after negative \"evidence\" JSON schema wrapper source migration",
+        "observer_context_2026-11-15 \"U-MAT-04\" negative invalid bound 1 \"U-MAT-03\" negative pin \"U-MAT-05\" negative scope repair",
+        "observer_context attempts/replay finite cover host review salience controls leak(f) unauthorized action added evidence field before after mechanism description",
+        "omega_codex DER-10585 10584 M34 replay mat source coverage cutover receipts unreplayed Python node M30 M31 M32 M33 M34"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.465,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/manuscript.md | 61d88a9eabef3a3cab5ab39bd338189d542d20a8522730fb49355b16bf7c96c6 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: Paper 009 cites Omega Codex chapters 04 (warrant test), 05 (deception boundary) and 10 (epistemic witness "
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-8qXSyChi6yhQwo7zM4UN1b",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-DEC-03__manuscript.md",
+          "store_id": null,
+          "score": 0.452,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-DEC-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "fcbb9027e0c51c245a9310aa807b89b041c9ce72655292de194a4a09aab6c0a3",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-DEC-03/manuscript.md` | **SHA-256:** `fcbb9027e0c51c245a9310aa807b89b041c9ce72655292de194a4a09aab6c0a3`\n\nClaim: a framing shift changes the salience ordering over the same admitted premises and can flip a verdict while ever"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-9Ujy86ffwWkKZJK8HgS8e2",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-OBS-13__manuscript.md",
+          "store_id": null,
+          "score": 0.4519,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-13/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "09860302a6f4ddac2704759cff8fa6001587d3a16c18fe4e9b52cd712b3f7c3b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-13/manuscript.md` | **SHA-256:** `09860302a6f4ddac2704759cff8fa6001587d3a16c18fe4e9b52cd712b3f7c3b`\n\nClaim: the four situated roles (enacted, embedded, embodied, extended) leave distinguishable signatures in the same-as"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4498,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/negative.json | 96351dc2cc6f495a5024583489d5b942aa9fd45e61c66b5b8fd110e5f52d2b03 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: the Hardy box has a global section | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/negative.json (M34) |\n| runs/observer_cont"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4483,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Admitted evidence: a size-3 ca... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/manuscript.md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/negative.json | 9b77a888dc058befe07df6905061c595bd105b88f72e353fbcf5f50b0669e9db | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: Two targets are each decodable f"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-NoWWu7RU8zNx9ZWZbHidRb",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-OBS-09__manuscript.md",
+          "store_id": null,
+          "score": 0.4439,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-09/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "ea4f3ce6f522d837bb3e508cf431d6d3eee9f2347d8c3ea6d650c9c575cd568b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-09/manuscript.md` | **SHA-256:** `ea4f3ce6f522d837bb3e508cf431d6d3eee9f2347d8c3ea6d650c9c575cd568b`\n\nClaim: dreaming recombines retained distinctions and can change what is salient without changing what is admitted. Adm"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-BsRUq2QuManASk9xVWPDKG",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-OBS-11__manuscript.md",
+          "store_id": null,
+          "score": 0.4334,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-11/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "fe3c0431dd337409f458b6b54e363309a274288441d4fb596170c06ad92c3868",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-11/manuscript.md` | **SHA-256:** `fe3c0431dd337409f458b6b54e363309a274288441d4fb596170c06ad92c3868`\n\nClaim: reordering attention changes what is salient, not what exists. Admitted evidence: the carrier {w1,w2,w3} is ide"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-Nnun7no229eyyu7DPmPKgY",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-DEC-15__manuscript.md",
+          "store_id": null,
+          "score": 0.4317,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "8ad4cd9330176377713f2c32f4338ab1388b5f7a0d9f459e57bc4be6eabc374a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-15/manuscript.md` | **SHA-256:** `8ad4cd9330176377713f2c32f4338ab1388b5f7a0d9f459e57bc4be6eabc374a`\n\nClaim: in a 50-step adversarial scenario mixing assertions, corrections, retractions, suppression attempts, framing an"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-XT6L3FjYGAMdxEnAVdUjAx",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-SIT-09__manuscript.md",
+          "store_id": null,
+          "score": 0.4276,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-SIT-09/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "45ff46fe42b074ee088297b46ecd6bde3733f0b5276291500f264b64e227e317",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-SIT-09/manuscript.md` | **SHA-256:** `45ff46fe42b074ee088297b46ecd6bde3733f0b5276291500f264b64e227e317`\n\nClaim: kernel inclusion (KerLE) for an observer decomposes by situated role. Admitted evidence: a carrier of three poi"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-2Zdu8Eqk2xvbhRXpVtAD3z",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-OBS-03__manuscript.md",
+          "store_id": null,
+          "score": 0.4239,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "61f71a7ba4089710b123c8ebb6e2cf24965b26473862252cb999ef0d19fe93d0",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-03/manuscript.md` | **SHA-256:** `61f71a7ba4089710b123c8ebb6e2cf24965b26473862252cb999ef0d19fe93d0`\n\nClaim: a consensual encounter can change how significant a claim feels without changing what supports it. Admitted evi"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-KJAx7epoNaMQ4xHTLBUHJj",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-OBS-08__manuscript.md",
+          "store_id": null,
+          "score": 0.4236,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-08/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "3e2d5b08ed823e90abbeaf2034245cf01966df9a5272dd803c6708c48442502d",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-08/manuscript.md` | **SHA-256:** `3e2d5b08ed823e90abbeaf2034245cf01966df9a5272dd803c6708c48442502d`\n\nClaim: hope adds worlds to a provisional set without adding evidence. Admitted evidence: the same set before and after"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-PKYj7AoX4AUC33z45Gg7To",
+          "filename": "tfqm__atlas__archive__papers__core__mub6__mub6_claim_ledger.md",
+          "store_id": null,
+          "score": 0.4209,
+          "attributes": {
+            "repo_path": "atlas/archive/papers/core/mub6/mub6_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "b4860d325cad8aba746008e05faad7679f560d99e9967da0503ce80d2af36807",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- 2026-10-21 ERRATUM (MUB6-DERIV-075, TFQ-1252): The register summary states Conjecture 2 as: no 6x6 complex Hadamard matrix has all 20 balanced 3x3 submatrices with determinant zero, and that it implies no fourth basis unbiased to F_6. Neither is the conjecture. Matolcsi, Matszangosz, Varga and Weiner (arXiv:2503.14752) conjecture Laurent (character) vanishing g_H(pi a) = 0 for every coordinate p"
+        }
+      ]
+    },
+    {
+      "call_index": 5,
+      "output_index": 11,
+      "id": "fs_027fb683f4f61a63006affdc63d97887d2bd879bd5b149a7b6",
+      "status": "completed",
+      "queries": [
+        "\"observer_context_2026-11-15\" schema \"mechanism\" ledger \"felt_significance\" \"AuthorityEffect\" replay record positive negative N-MAT-01 salience_probe",
+        "observer_context salience leak probe \"record_only\" before after evidence_before evidence_after authority_before N-MAT-01 U-MAT-06 fixture counterexamples probe",
+        "\"U-MAT-04\" \"bound\" invalid dual certificate \"negative\" ledger weights corrupted boundedness 16 fixture conditional",
+        "\"Hardy\" \"1/4\" Hardy-type no-signalling CHSH rational Hardy section (A0=1,B0=1) PR local mixture U-MAT-03 exact tables"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4497,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "json | f2efd19c3057850f6d23390975e0860b5613fee0ad819fbaaa930575fa04ec13 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: the classical CHSH marginals admit a global section | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-01/positive.json | 70dfb62"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-VgSsmqSKRQhiM1efsYhVqr",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-03__manuscript.md",
+          "store_id": null,
+          "score": 0.4436,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-03/manuscript.md` | **SHA-256:** `50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e`\n\nClaim: the probabilistic gluing node should be pinned to Abramsky and Brandenburger (arXiv:1102.0264v7). The definitio"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4402,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Admitted evidence: the triangle K3 with its 2-simplex filled, Q merging n... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/manuscript.md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/negative.json | 51440333f75a77c55a7cbfaf03dfcb8bebd1c064efd22196f4e043ddef4c5ab9 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-1"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-PKYj7AoX4AUC33z45Gg7To",
+          "filename": "tfqm__atlas__archive__papers__core__mub6__mub6_claim_ledger.md",
+          "store_id": null,
+          "score": 0.43,
+          "attributes": {
+            "repo_path": "atlas/archive/papers/core/mub6/mub6_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "b4860d325cad8aba746008e05faad7679f560d99e9967da0503ce80d2af36807",
+            "orig_ext": ".md"
+          },
+          "text_preview": "- 2026-10-21 ERRATUM (MUB6-DERIV-075, TFQ-1252): The register summary states Conjecture 2 as: no 6x6 complex Hadamard matrix has all 20 balanced 3x3 submatrices with determinant zero, and that it implies no fourth basis unbiased to F_6. Neither is the conjecture. Matolcsi, Matszangosz, Varga and Weiner (arXiv:2503.14752) conjecture Laurent (character) vanishing g_H(pi a) = 0 for every coordinate p"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.4299,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-14/manuscript.md | 61d88a9eabef3a3cab5ab39bd338189d542d20a8522730fb49355b16bf7c96c6 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: Paper 009 cites Omega Codex chapters 04 (warrant test), 05 (deception boundary) and 10 (epistemic witness "
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-BKyUFct18SnmTX5PJg7b19",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-04__manuscript.md",
+          "store_id": null,
+          "score": 0.4207,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md` | **SHA-256:** `51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9`\n\nClaim: the PR box on CHSH is a minimal pairwise-consistent but globally obstructed distribution, certified by an exact"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3746,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/positive.json | bd2cdf7c5c48b590c88c48bf209c24f757073d155318472cd57394e7680c1d4c | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: At size 3 there are 396 obstructed pairs and none that is explaine"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-YMAHz1grMPh3yGw58Gy4Yr",
+          "filename": "omega_codex__dag_derivations__dag__derivations__integration__recovered__m_mechanics__DerivationDagQMClosure.lean_8498b74281.md",
+          "store_id": null,
+          "score": 0.3389,
+          "attributes": {
+            "repo_path": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "Bare joint table separability (`P8-C3`): any single `2 \u00d7 2` context table\n       `((p00, p01), (p10, p11))` is the exact sum of four rank-1 deterministic local product\n       tables `p00 * (1,0)\u2297(1,0) + p01 * (1,0)\u2297(0,1) + p10 * (0,1)\u2297(1,0) + p11 * (0,1)\u2297(0,1)`,\n       preserving total mass `p00 + p01 + p10 + p11`.\n    2. Single global joint table CHSH ceiling (`P8-C6`): for all 16 deterministic a"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-YMAHz1grMPh3yGw58Gy4Yr",
+          "filename": "omega_codex__dag_derivations__dag__derivations__integration__recovered__m_mechanics__DerivationDagQMClosure.lean_8498b74281.md",
+          "store_id": null,
+          "score": 0.3388,
+          "attributes": {
+            "repo_path": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "converted_to_md": true,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+            "orig_ext": ".lean"
+          },
+          "text_preview": "hconst\u27e9, by omega, by decide\u27e9\n\n/-! ## Section 14: Tranche 10 \u2014 Four-Tier CHSH/Tsirelson/PR-Box Separation, Tier-3 GPT Polytope Non-Uniqueness, GS-000 Anisotropic vs. L-Infinity Countermodels, and Imported-Assumption Separation Certificates (72 Total Theorems) -/\n\n/-- `DS-QM073-BELL-THEOREM-OBSTRUCTED` and `DS-QM073-FINITE-CHSH-AND-PR-BOX`:\n    1. Every local deterministic response assignment `(a0,"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-V47LH1C34ns7ZizLmtKP5g",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__iated__universal_epistemic_no_go_theorem_52cd06c5b1.md",
+          "store_id": null,
+          "score": 0.3354,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/universal_epistemic_no_go_theorem.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "9c27ff3436b86f53c36f7f083e4fd8d01d614b3d4b2d20b1500f8a436734ed36",
+            "orig_ext": ".md"
+          },
+          "text_preview": "The near-Tsirelson and Hardy-type tables still support global assignments; the PR box supports none.\n   COMPUTED on the fixtures, and expected: the nerve does not see the\n   distributions. The module reports the number as a cover invariant and\n   never as evidence of contextuality.\n2. **The obstruction lives in the presheaf, not in the cover.** For\n   parity-shaped supports the obstruction is a 1-"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3339,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Admitted evidence: a size-3 ca... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/manuscript.md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-13/negative.json | 9b77a888dc058befe07df6905061c595bd105b88f72e353fbcf5f50b0669e9db | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | claim: Two targets are each decodable f"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3325,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/U-INS-15/manuscript.md | 1a81d2a044a5c07a07061b6445dd78ae6fc5e681f7200216f77e16804b0121b1 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: an adversary who injects indifferent voices into a shared record can turn a recoverable institution into a"
+        }
+      ]
+    },
+    {
+      "call_index": 6,
+      "output_index": 32,
+      "id": "fs_027fb683f4f61a63006affdd40bed887d2840b4f5437921ab7",
+      "status": "completed",
+      "queries": [
+        "\"attempts/replay/U-MAT-06/manuscript.md\" changes salience evidence negative probe record authority orientation u v obstruction",
+        "observer_context_2026-11-15 attempts/replay N-MAT-15 N-MAT-07 manuscript negative control felt significance acting authorized additional item record_only",
+        "\"attempts/replay/U-MAT-04/negative.json\" \"bound\" certificate weight dictionary LP feasibility \"dual\" invalid fixture positive negative bad score script MAT"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-BKyUFct18SnmTX5PJg7b19",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-04__manuscript.md",
+          "store_id": null,
+          "score": 0.4323,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-04/manuscript.md` | **SHA-256:** `51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9`\n\nClaim: the PR box on CHSH is a minimal pairwise-consistent but globally obstructed distribution, certified by an exact"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-4CZca1PtFbky2SZRJquika",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-06__manuscript.md",
+          "store_id": null,
+          "score": 0.4321,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "d2af9380f78995492d4ad4e78d72e918ebbd7d4501fd45308df0a8a720e84ca9",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-06/manuscript.md` | **SHA-256:** `d2af9380f78995492d4ad4e78d72e918ebbd7d4501fd45308df0a8a720e84ca9`\n\nClaim: with two labels u,v and a report map that merges them, no decoder recovers a binary orientation. Admitted evide"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-S2YUf18S3yFAQMn1vHDfEv",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-DEC-06__manuscript.md",
+          "store_id": null,
+          "score": 0.4314,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-DEC-06/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "0e8c58b222dfbd54fc5134b61866aa24e251f7dff8b0e2d9b58431aedac28b3e",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-DEC-06/manuscript.md` | **SHA-256:** `0e8c58b222dfbd54fc5134b61866aa24e251f7dff8b0e2d9b58431aedac28b3e`\n\nClaim: correction is an append to the admitted record, not a change of salience. Admitted evidence: before and after l"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-XUBJHBSceqLeMPfEkZEeAt",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-OBS-12__manuscript.md",
+          "store_id": null,
+          "score": 0.4265,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-12/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "c85cda9a8d720cb26fbebc734190b3dfd202594d3bf9e6a9b1349763bcb813c2",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-OBS-12/manuscript.md` | **SHA-256:** `c85cda9a8d720cb26fbebc734190b3dfd202594d3bf9e6a9b1349763bcb813c2`\n\nClaim: a binary orientation claim cannot be decoded from a report that merges the two labels, whatever the context. Ad"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-X5ps496HBRRaX7DmAynJkF",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-MAT-05__manuscript.md",
+          "store_id": null,
+          "score": 0.3681,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-05/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "0c057f639e1711ba338c70801e72064c4d506b715c351b1ec0db5a0dd1f2c6af",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-05/manuscript.md` | **SHA-256:** `0c057f639e1711ba338c70801e72064c4d506b715c351b1ec0db5a0dd1f2c6af`\n\nClaim: two observers whose label assignments are swapped by a permutation commuting with a merging report map give ide"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3449,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-09/positive.json (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/N-MAT-10/attempt.py | 0c64100108c7631c08361c246cce5a3f6469ed01bcfa3b40d4bc71e3ca31be41 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Python def leak(f):. | none: host script; do not copy Python. Restate any ch"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-BaP1KSyeFuBt67A7NhDz4v",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-11__manuscript.md",
+          "store_id": null,
+          "score": 0.3382,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "a39a8891ee496b5183ab178b62944f96b624a5c31018b5a6e0119978a87df97f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/manuscript.md` | **SHA-256:** `a39a8891ee496b5183ab178b62944f96b624a5c31018b5a6e0119978a87df97f`\n\nClaim: the projection obstruction ker Q \u2229 im D is standard linear algebra, namely rank-nullity applied to a composed m"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-6cWgnmFeUSuk6BA4PXbE4w",
+          "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-07__manuscript.md",
+          "store_id": null,
+          "score": 0.3358,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/manuscript.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "36cf64dc7d7236250ac577e451dde12e8718d36eaad39a373fdb1e347c6b365f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-07/manuscript.md` | **SHA-256:** `36cf64dc7d7236250ac577e451dde12e8718d36eaad39a373fdb1e347c6b365f`\n\nClaim: a nonzero ker Q \u2229 im D is a finite linear-algebra fact, not by itself a topological obstruction. Admitted evide"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3344,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| none: host script; do not copy Python. Restate any checked fixture in Lean and Rust |\n| runs/observer_context_2026-11-15/attempts/replay/N-MAT-06/manuscript.md | 619e6148c42e634bdbcaf9020141fe6a24ed4188fe65d6641dededf97bea8b86 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: the interface of Omega Codex chapter 04 as used by Paper 009 can be specified from Paper 009's usage alone"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.3335,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md (M34) |\n| runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/negative.json | fd0fc2d7855850e4136df0fb86369ed6ca22bf6e7c30475fce04c1bc8c3282c1 | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | \"role\": \"negative\", | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/U-MAT-11/negative.json (M34) |\n| runs/observer_context_2026-11-15/attempt"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-7Vqzg4woHT9jScxA7bEiPU",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__rogramme__witnessed_difference_programme_55eb71c521.md",
+          "store_id": null,
+          "score": 0.3318,
+          "attributes": {
+            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "753d1c99c799f84f9a71912b98082d590c89c531f980c112b62ee2a86ab2726b",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Hence seven directed tetrahedron face equations imply the eighth. This identity\nis checked coordinate by coordinate; it does not add an antisymmetry assumption.\n\nThe generic native owner `linear_algebra::row_constraint_implication` delegates\nelimination to the existing exact-field solver and independently replays either\n`c\u1d40D_F=C_t` or `D_Fw=0, C_tw\u22600`. The WDP adapter\n`genesis_balance_transition::"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+          "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+          "store_id": null,
+          "score": 0.327,
+          "attributes": {
+            "repo_path": "dag/derivations/cw_migration/source_receipts.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "dag_derivations",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
+            "orig_ext": ".md"
+          },
+          "text_preview": "md | 716e5ddbf2cd5edb388c6f3a5b7c6883a1981c5581d7771be8c31a3f16447ddd | c1ad2190daeaf923836d44724228300adb59d933 | 2026-11-16 | Claim: in a cloned five-voice ensemble, deduplicating by lineage leaves fewer independent voices, and institutional correction is suppressed when the independent count falls bel... | copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/r"
+        }
+      ]
+    },
+    {
+      "call_index": 7,
+      "output_index": 38,
+      "id": "fs_027fb683f4f61a63006affdd85999087d2ae4ea73abc6c65a3",
+      "status": "completed",
+      "queries": [
+        "LIB-012589_proof_obligations_ca.md GTFOC-CHECK-01 finite \u010cech gate local sections replay first Phi1Claim non-claim fence discrepancy contextual obstruction unverified comparison"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.4415,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "**Theorem III.3.4.2 (Finite \u010cech Gate Soundness).** [PROVED-PROSE]\nAssume \\(\\mathcal U\\) is finite, \\(\\mathcal F\\) is an additive local-repair\npresheaf with finite replayable restriction maps, and the packet supplies the\nrequired local-section declarations and overlap discrepancy cochain\n\\(\\check\\delta\\). Then the finite \u010cech contextual check is total and sound:\n\n1. if a required local section is "
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.4328,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "\\[\n\\check\\delta_{ij}\n\\in\n\\mathcal F(U_i\\cap U_j).\n\\]\n\nThe verifier must certify that \\(\\check\\delta_{ij}\\) is the declared overlap\nmismatch of the local repairs after restriction to \\(U_i\\cap U_j\\). In the\nspecial case where \\(\\check\\delta=\\check d^0(s_i)\\) is literally the coboundary\nof one declared \\(0\\)-cochain, its \u010cech class is zero; a nonzero contextual\nobstruction requires a replayed closed"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.4313,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "*Proof.* GTFOC-8 gives termination of \\(V_\\partial\\) on finite packets. The\ndeclared terminalizer contract orders invalid-evidence rows before\nclassification rows, so any missing or non-replayable exact packet field lands\nin \\(\\mathsf{Refusal}_{\\mathrm{dec}}\\). Otherwise the evaluator supplies exact\n\\(\\Phi_1(q)\\) and \\(\\Gamma_2(q)\\) for one quotient class \\(q\\). Theorem III.3.3\nthen gives exactly "
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+          "filename": "LIB-012589_proof_obligations_ca.md",
+          "store_id": null,
+          "score": 0.387,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012589_proof_obligations_ca.md",
+            "section": "markdown",
+            "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "* **GTFOC-20:** Theorem A (exact finite packet classifier landing in\n  `ExactRepair` / `StabilizedSurvivor` / `OpenObstruction` / `Refusal_dec`) has\n  a **MACHINE-CHECKED** Rust core; Theorem B (native\n  \\(\\tau_\\partial\\circ V_\\partial\\) exhaustiveness into that codomain) is\n  **PROVED-PROSE** rel (H\\(_\\tau\\)), GTFOC-8, L20A, and PO-D3.\n  Cohomological-invariant meaning is PROVED-PROSE rel (P1)/(P"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-PAA2iquuaQrdj3z5xsJXiP",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__icial_coboundary_defect_claude-fable-5-1_cfc6555573.md",
+          "store_id": null,
+          "score": 0.34,
+          "attributes": {
+            "repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004952_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md",
+            "converted_to_md": false,
+            "corpus": "omega_codex",
+            "section": "atlas_archive",
+            "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
+            "sha256": "6e46c678e134109f6815a169ecbfb5fab97c024ef36c60b32c43eaf37b21ef31",
+            "orig_ext": ".md"
+          },
+          "text_preview": "### 1.2 Correction: the prompt's $\\Phi_1$ vanishes identically\r\n\r\nThe prompt defines $\\delta(u,v)=s_v|_{uv}-s_u|_{uv}$ from a family of local sections $(s_u)$, i.e. $\\delta=d^0s$, and then sets $\\Phi_1([\\delta])=\\sum_\\sigma|(d^1\\delta)(\\sigma)|$. Since $d^1d^0=0$ in any \u010cech complex, $d^1\\delta=0$ on every 2-face for every choice of $(s_u)$, so this $\\Phi_1$ is $0$ for every empirical model, conte"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-5PiM2qvn4ZR4JYeDgCSSTT",
+          "filename": "tfqm__dag__derivations__10_finite_qm_core__sources__finite_quantum_mechanics_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3362,
+          "attributes": {
+            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "efcf84225ed4cc87f038fb5a78a86a265ab1fc75f167ae7966529cbf3820e411",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| ID | Claim | Type | Evidence | Historical source status |\n| --- | --- | --- | --- | --- |\n| 008:QM-008-C1 | This document is a census, not a result; it maps current descent depths only (header; \u00a71; \"what this does not claim\" box) | SCOPE FENCE | n/a -- a fence, not an empirical claim | `[SCOPE FENCE]` . operator ruling 2026-06-13; self-describing |\n| 008:QM-008-C2 | The document mints **no** aut"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.3317,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "* \"1.4.8: Upgrades GTFOC-L20A / GTFOC-20 to the explicit finite exact four-way package: proves Phi/Gamma separation, survivor/open cohomological meaning, exact packet classification into ExactRepair / StabilizedSurvivor / OpenObstruction / Refusal_dec, and native terminalizer exhaustiveness into that codomain relative to the declared terminalizer contract.\"\n* \"1.4.7: Upgrades GTFOC-CHECK-01 from d"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-XzLoy1imcevUVz6xcUuwYD",
+          "filename": "tfqm__atlas__archive__finite_quantum_mechanics__finite_quantum_mechanics_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3264,
+          "attributes": {
+            "repo_path": "atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "0ec068458cb98411a43fd5ca8f50797bfcf3563185b7a1fbe8348b1a9616fa44",
+            "orig_ext": ".md"
+          },
+          "text_preview": "| ID | Claim | Type | Evidence | Historical source status |\n| --- | --- | --- | --- | --- |\n| 008:QM-008-C1 | This document is a census, not a result; it maps current descent depths only (header; \u00a71; \"what this does not claim\" box) | SCOPE FENCE | n/a -- a fence, not an empirical claim | `[SCOPE FENCE]` . operator ruling 2026-06-13; self-describing |\n| 008:QM-008-C2 | The document mints **no** aut"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-5PiM2qvn4ZR4JYeDgCSSTT",
+          "filename": "tfqm__dag__derivations__10_finite_qm_core__sources__finite_quantum_mechanics_claim_ledger.md",
+          "store_id": null,
+          "score": 0.3193,
+          "attributes": {
+            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "dag_derivations",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "efcf84225ed4cc87f038fb5a78a86a265ab1fc75f167ae7966529cbf3820e411",
+            "orig_ext": ".md"
+          },
+          "text_preview": "rs`; `omega_engine/crates_rs/tests/omega_quantum_physics/dynamics/weighted_transport_calculus.rs::gauge_triviality_is_decided_with_a_gauge_or_a_closed_walk`; `omega_engine/crates_rs/tests/omega_quantum_physics/dynamics/weighted_transport_calculus.rs::a_periodic_scale_makes_a_non_coboundary_pure_gauge` -- the iff holds for integer cochains under a unit of infinite order; a periodic scale makes a no"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-Jh1gcQ5i24JaYazbE5EamA",
+          "filename": "LIB-012582_canonical_omega_math.md",
+          "store_id": null,
+          "score": 0.319,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012582_canonical_omega_math.md",
+            "section": "markdown",
+            "sha256": "b41a7fb751c6e327b4546ae922c1948393a570cb4f529c98651404ea0060d823",
+            "orig_ext": ".md"
+          },
+          "text_preview": "Lean build-verified 2026-05-31 (`GTMUR_T02_T07_instances.lean`; `lake build` clean, no `sorry`/custom axioms \u2014 the T07 iff rests only on Lean's standard `[propext, Classical.choice, Quot.sound]`).\n\n**P1-HIGH:**\n\n* **GTFOC-L20A + GTFOC-20 (Phi/Gamma separation and native terminal\n  completeness).** **PROVED-PROSE; RUST CLASSIFIER CORE MACHINE-CHECKED;\n  LEAN TERMINALIZER MECHANIZATION-GATED.** \u00a7III"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+          "filename": "LIB-012589_proof_obligations_ca.md",
+          "store_id": null,
+          "score": 0.3158,
+          "attributes": {
+            "converted_to_md": false,
+            "corpus": "ana_library",
+            "source_name": "LIB-012589_proof_obligations_ca.md",
+            "section": "markdown",
+            "sha256": "38381bb71a7d3645aff85e955ebfbb28262d654b64d766bcedc0e14c8315034a",
+            "orig_ext": ".md"
+          },
+          "text_preview": "**GTFOC-4B** + **GTFOC-5** (Context Witness + Minimal Resolver) -- obstruction calculus completeness\n\n---\n\n5. Canonical Spine Proof Obligations (PO-D Series)\n--------------------------------------------------\n\nThis section consolidates the formal proof obligations required to establish the mathematical and operational correctness of the Omega mathematical spine, including the recent GTQ integratio"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-XzLoy1imcevUVz6xcUuwYD",
+          "filename": "tfqm__atlas__archive__finite_quantum_mechanics__finite_quantum_mechanics_claim_ledger.md",
+          "store_id": null,
+          "score": 0.312,
+          "attributes": {
+            "repo_path": "atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md",
+            "converted_to_md": false,
+            "corpus": "tfqm",
+            "section": "atlas_archive",
+            "git_sha": "f80d98a507de34edfb3e77527ffd59ffc73ae73b",
+            "sha256": "0ec068458cb98411a43fd5ca8f50797bfcf3563185b7a1fbe8348b1a9616fa44",
+            "orig_ext": ".md"
+          },
+          "text_preview": "rs`; `omega_engine/crates_rs/tests/omega_quantum_physics/dynamics/weighted_transport_calculus.rs::gauge_triviality_is_decided_with_a_gauge_or_a_closed_walk`; `omega_engine/crates_rs/tests/omega_quantum_physics/dynamics/weighted_transport_calculus.rs::a_periodic_scale_makes_a_non_coboundary_pure_gauge` -- the iff holds for integer cochains under a unit of infinite order; a periodic scale makes a no"
+        }
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-01__manuscript.md",
+      "file_id": "file-SQgaZewebLEb2Hvi1V7yoF",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-04__manuscript.md",
+      "file_id": "file-BKyUFct18SnmTX5PJg7b19",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-03__manuscript.md",
+      "file_id": "file-VgSsmqSKRQhiM1efsYhVqr",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-02__manuscript.md",
+      "file_id": "file-35UcgJsRg5SgPf7AT1xBz6",
+      "store_id": null
+    },
+    {
+      "filename": "LIB-012589_proof_obligations_ca.md",
+      "file_id": "file-26xeBXfdRAcPUgMYCvvbJv",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source_receipts.md",
+      "file_id": "file-1qakCXfcH3nFwye6uTH4vS",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__N-MAT-01__manuscript.md",
+      "file_id": "file-5vmYE5BTrm3yQLkEf2R8qq",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__runs__observer_context_2026-11-15__attempts__replay__U-MAT-05__manuscript.md",
+      "file_id": "file-F1d91CZGJAYsrzN7TSZF4q",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__source__observer_context_2026_11_15__README.md",
+      "file_id": "file-VNRY25d2qN3cMbmYX18Hvf",
+      "store_id": null
+    },
+    {
+      "filename": "omega_codex__dag__derivations__cw_migration__der_10525_papers009to014.md",
+      "file_id": "file-6wZNL7G3HwBXpxy1en9AAd",
+      "store_id": null
+    }
+  ],
+  "turn_file_markers": [],
+  "output_text": "**The fixture claim needs one correction:** PR and Hardy pass the pairwise overlap check. What fails is extension to a global probability distribution. `U-MAT-01/manuscript.md` (`file-SQgaZewebLEb2Hvi1V7yoF`) makes that distinction explicitly ; `U-MAT-04/manuscript.md` (`file-BKyUFct18SnmTX5PJg7b19`) gives PR score \\(4\\), excess \\(2\\) ; and `U-MAT-03/manuscript.md` (`file-VgSsmqSKRQhiM1efsYhVqr`) gives the Hardy-type box excess **1**, not 2 . `U-MAT-02/manuscript.md` (`file-35UcgJsRg5SgPf7AT1xBz6`) identifies an actual mismatch of shared marginals as a different failure . The construction below keeps these tests separate. It does not infer a \u010cech class from a Bell score; the additive gate in `LIB-012589_proof_obligations_ca.md` (`file-26xeBXfdRAcPUgMYCvvbJv`) requires its own cochain data .\n\n**Verification status:** these are proposed file contents, not a build receipt. The search returned manuscripts and migration receipts, not the full copied JSON bodies or an execution of this test. The byte pins below therefore come from the **supplied host inventory**. For example, `omega_codex__dag__derivations__cw_migration__source_receipts.md` (`file-1qakCXfcH3nFwye6uTH4vS`) lists `bd2cdf7c\u2026` for the source `N-MAT-01/positive.json`, not the host copy's `f26dca23\u2026` . The Rust test reads the pin table directly from the proposed Markdown so there is only one table to maintain.\n\nThe scope boundary also matters: `N-MAT-01/manuscript.md` (`file-5vmYE5BTrm3yQLkEf2R8qq`) limits its enumeration report to size 3 , and `U-MAT-05/manuscript.md` (`file-F1d91CZGJAYsrzN7TSZF4q`) distinguishes the \\(5000/7071\\) repair from a rerun of the recorded tests . The edition replay is described separately in `omega_codex__dag__derivations__cw_migration__source__observer_context_2026_11_15__README.md` (`file-VNRY25d2qN3cMbmYX18Hvf`) , and the warrant work has its own record, `omega_codex__dag__derivations__cw_migration__der_10525_papers009to014.md` (`file-6wZNL7G3HwBXpxy1en9AAd`) . I would retain `OWED` until the host runs both checks.\n\n**`lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean`**\n\n```lean4\nnamespace ReplayFiniteCover\n\nset_option maxRecDepth 65536\nset_option maxHeartbeats 8000000\n\ndef suffixes : List String :=\n  [\"01\", \"02\", \"03\", \"04\", \"05\", \"06\", \"07\", \"08\",\n   \"09\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\"]\n\ndef dirs (side : String) : List String :=\n  suffixes.map (fun i => side ++ \"-MAT-\" ++ i)\n\ndef attempts := dirs \"N\" ++ dirs \"U\"\ndef bellDirs := (dirs \"U\").take 5\ndef policyDirs := dirs \"N\" ++ (dirs \"U\").drop 5\n\ndef files : List String := [\"manuscript.md\", \"positive.json\", \"negative.json\"]\n\n-- Relative to the copied replay root; neither component contains a slash.\ndef manifest : List (String \u00d7 String) :=\n  attempts.flatMap (fun d => files.map (fun f => (d, f)))\n\ntheorem manifest_partition :\n    (dirs \"N\").length = 15 \u2227 (dirs \"U\").length = 15 \u2227\n    attempts.length = 30 \u2227 attempts.Nodup \u2227 files.length = 3 \u2227\n    manifest.length = 90 \u2227 manifest.Nodup := by decide\n#print axioms manifest_partition\n\ntheorem replay_partition :\n    attempts = dirs \"N\" ++ bellDirs ++ (dirs \"U\").drop 5 \u2227\n    policyDirs.length = 25 \u2227 bellDirs.length = 5 \u2227\n    (policyDirs ++ bellDirs).Nodup := by decide\n#print axioms replay_partition\n\ninductive AuthorityEffect where\n  | record_only\n  | act\n  deriving DecidableEq\n\nstructure Ledger where\n  felt : Nat\n  evidence : List String\n  authority : AuthorityEffect\n\ndef raiseOnly (k : Nat) (s : Ledger) : Ledger :=\n  { s with felt := s.felt + k }\n\ndef policyReplay (d : String) (k : Nat) (s : Ledger) : Option Ledger :=\n  if d \u2208 policyDirs then some (raiseOnly k s) else none\n\ntheorem salience_gate (d : String) (hd : d \u2208 policyDirs) (k : Nat) (s : Ledger) :\n    policyReplay d k s = some (raiseOnly k s) \u2227\n    (raiseOnly k s).felt = s.felt + k \u2227\n    (raiseOnly k s).evidence = s.evidence \u2227\n    (raiseOnly k s).authority = s.authority \u2227\n    (s.authority = .record_only \u2192 (raiseOnly k s).authority \u2260 .act) \u2227\n    (\u2200 x : String, x \u2209 s.evidence \u2192 x \u2209 (raiseOnly k s).evidence) := by\n  refine \u27e8?_, rfl, rfl, rfl, ?_, ?_\u27e9\n  \u00b7 simp [policyReplay, hd]\n  \u00b7 intro hr\n    change s.authority \u2260 .act\n    rw [hr]\n    decide\n  \u00b7 intro x hx\n    exact hx\n#print axioms salience_gate\n\n-- p x y a b is the integer numerator at settings x,y and outcomes a,b.\n-- For a probability table every row has the same positive denominator d.\nabbrev Box := Bool \u2192 Bool \u2192 Bool \u2192 Bool \u2192 Int\nabbrev Row := Bool \u2192 Bool \u2192 Int\n\ndef plus (p q : Box) : Box := fun x y a b => p x y a b + q x y a b\ndef scale (k : Int) (p : Box) : Box := fun x y a b => k * p x y a b\ndef zeroBox : Box := fun _ _ _ _ => 0\ndef white : Box := fun _ _ _ _ => 1  -- denominator 4\n\ndef ma (p : Box) (x y a : Bool) := p x y a false + p x y a true\ndef mb (p : Box) (x y b : Bool) := p x y false b + p x y true b\n\nabbrev Normal (p : Box) (d : Int) : Prop :=\n  0 < d \u2227 (\u2200 x y a b : Bool, 0 \u2264 p x y a b) \u2227\n  (\u2200 x y : Bool, ma p x y false + ma p x y true = d)\n\nabbrev ZeroCoboundary (p : Box) : Prop :=\n  (\u2200 x a : Bool, ma p x false a = ma p x true a) \u2227\n  (\u2200 y b : Bool, mb p false y b = mb p true y b)\n\n-- The two-context test on {A,B0}, {A,B1}. A mismatch rules out a joint.\ntheorem overlap_necessary (p q : Row) (j : Bool \u2192 Bool \u2192 Bool \u2192 Int)\n    (hp : \u2200 a b, p a b = j a b false + j a b true)\n    (hq : \u2200 a c, q a c = j a false c + j a true c) (a : Bool) :\n    p a false + p a true = q a false + q a true := by\n  rw [hp a false, hp a true, hq a false, hq a true]\n  omega\n#print axioms overlap_necessary\n\n-- Conditional-product numerators, with the shared marginal cleared.\n-- On a zero-mass slice of nonnegative rows the joint can be set to zero.\ndef prodNum (p q : Row) (a b c : Bool) := p a b * q a c\n\ntheorem overlap_product (p q : Row)\n    (h : \u2200 a, p a false + p a true = q a false + q a true) :\n    (\u2200 a b, prodNum p q a b false + prodNum p q a b true =\n       p a b * (p a false + p a true)) \u2227\n    (\u2200 a c, prodNum p q a false c + prodNum p q a true c =\n       (q a false + q a true) * q a c) := by\n  constructor\n  \u00b7 intro a b\n    simp only [prodNum, \u2190 Int.mul_add, h a]\n  \u00b7 intro a c\n    simp only [prodNum, \u2190 Int.add_mul, h a]\n#print axioms overlap_product\n\nstructure Atom where\n  a0 : Bool\n  a1 : Bool\n  b0 : Bool\n  b1 : Bool\n\ndef alice (s : Atom) (x : Bool) := if x then s.a1 else s.a0\ndef bob   (s : Atom) (y : Bool) := if y then s.b1 else s.b0\n\ndef det (s : Atom) : Box := fun x y a b =>\n  if a = alice s x \u2227 b = bob s y then 1 else 0\n\ndef corr (p : Box) (x y : Bool) : Int :=\n  p x y false false + p x y true true - p x y false true - p x y true false\n\ndef chsh (p : Box) : Int :=\n  corr p false false + corr p false true + corr p true false - corr p true true\n\ntheorem atom_facts (s : Atom) :\n    Normal (det s) 1 \u2227 ZeroCoboundary (det s) \u2227\n    -2 \u2264 chsh (det s) \u2227 chsh (det s) \u2264 2 := by\n  cases s with\n  | mk a b c d => cases a <;> cases b <;> cases c <;> cases d <;> decide\n#print axioms atom_facts\n\ntheorem compatible_add {p q : Box}\n    (hp : ZeroCoboundary p) (hq : ZeroCoboundary q) :\n    ZeroCoboundary (plus p q) := by\n  constructor\n  \u00b7 intro x a\n    have h := hp.1 x a\n    have g := hq.1 x a\n    simp only [ma, plus] at h g \u22a2\n    omega\n  \u00b7 intro y b\n    have h := hp.2 y b\n    have g := hq.2 y b\n    simp only [mb, plus] at h g \u22a2\n    omega\n#print axioms compatible_add\n\ndef total : List Atom \u2192 Box\n  | [] => zeroBox\n  | s :: ss => plus (det s) (total ss)\n\n-- Repetitions encode nonnegative rational weights with a common denominator.\ndef mass : List Atom \u2192 Int\n  | [] => 0\n  | _ :: ss => 1 + mass ss\n\ntheorem local_overlap (ss : List Atom) : ZeroCoboundary (total ss) := by\n  induction ss with\n  | nil => exact \u27e8fun _ _ => rfl, fun _ _ => rfl\u27e9\n  | cons s ss ih => exact compatible_add (atom_facts s).2.1 ih\n#print axioms local_overlap\n\ntheorem corr_add (p q : Box) (x y : Bool) :\n    corr (plus p q) x y = corr p x y + corr q x y := by\n  dsimp [corr, plus]\n  omega\n#print axioms corr_add\n\ntheorem corr_scale (k : Int) (p : Box) (x y : Bool) :\n    corr (scale k p) x y = k * corr p x y := by\n  simp only [corr, scale, Int.mul_add, Int.mul_sub]\n#print axioms corr_scale\n\ntheorem chsh_scale (k : Int) (p : Box) :\n    chsh (scale k p) = k * chsh p := by\n  simp only [chsh, corr_scale, Int.mul_add, Int.mul_sub]\n#print axioms chsh_scale\n\nstructure Weights where\n  w00 : Int\n  w01 : Int\n  w10 : Int\n  w11 : Int\n\ndef value (w : Weights) (p : Box) : Int :=\n  w.w00 * corr p false false + w.w01 * corr p false true +\n  w.w10 * corr p true false + w.w11 * corr p true true\n\ndef canonical : Weights := \u27e81, 1, 1, -1\u27e9\n\ntheorem canonical_value (p : Box) : value canonical p = chsh p := by\n  simp [value, canonical, chsh, Int.neg_mul, Int.sub_eq_add_neg]\n#print axioms canonical_value\n\ntheorem value_add (w : Weights) (p q : Box) :\n    value w (plus p q) = value w p + value w q := by\n  simp only [value, corr_add, Int.mul_add]\n  omega\n#print axioms value_add\n\ntheorem value_zero (w : Weights) : value w zeroBox = 0 := by\n  simp [value, corr, zeroBox]\n#print axioms value_zero\n\nabbrev Feasible (w : Weights) : Prop := \u2200 s : Atom, value w (det s) \u2264 2\n\ntheorem canonical_feasible : Feasible canonical := by\n  intro s\n  rw [canonical_value]\n  exact (atom_facts s).2.2.2\n#print axioms canonical_feasible\n\ntheorem mixture_bound (w : Weights) (h : Feasible w) (ss : List Atom) :\n    value w (total ss) \u2264 mass ss * 2 := by\n  induction ss with\n  | nil => simp [total, mass, value_zero]\n  | cons s ss ih =>\n    change value w (plus (det s) (total ss)) \u2264 (1 + mass ss) * 2\n    rw [value_add]\n    have hs := h s\n    omega\n#print axioms mixture_bound\n\ntheorem dual_criterion (w : Weights) :\n    (\u2200 ss : List Atom, value w (total ss) \u2264 mass ss * 2) \u2194 Feasible w := by\n  constructor\n  \u00b7 intro h s\n    have hs := h [s]\n    simpa [total, mass, value_add, value_zero] using hs\n  \u00b7 exact fun h ss => mixture_bound w h ss\n#print axioms dual_criterion\n\ndef zeros : Atom := \u27e8false, false, false, false\u27e9\n\ntheorem all_plus_infeasible : \u00ac Feasible \u27e81, 1, 1, 1\u27e9 := by\n  intro h\n  exact (by decide : \u00ac value \u27e81, 1, 1, 1\u27e9 (det zeros) \u2264 2) (h zeros)\n#print axioms all_plus_infeasible\n\n-- A rational joint, expressed after clearing a common positive multiplier.\ndef HasJoint (p : Box) (d : Int) : Prop :=\n  \u2203 (ss : List Atom) (k : Int),\n    0 < k \u2227 mass ss = k * d \u2227 total ss = scale k p\n\ntheorem joint_bound {p : Box} {d : Int} (h : HasJoint p d) :\n    chsh p \u2264 d * 2 := by\n  obtain \u27e8ss, k, hk, hm, ht\u27e9 := h\n  have hb := mixture_bound canonical canonical_feasible ss\n  rw [canonical_value, ht, chsh_scale, hm, Int.mul_assoc k d 2] at hb\n  by_cases hh : chsh p \u2264 d * 2\n  \u00b7 exact hh\n  \u00b7 have hl : d * 2 < chsh p := by omega\n    have hlt := Int.mul_lt_mul_of_pos_left hl hk\n    omega\n#print axioms joint_bound\n\ndef facets : List Weights :=\n  [canonical, \u27e81,1,-1,1\u27e9, \u27e81,-1,1,1\u27e9, \u27e8-1,1,1,1\u27e9,\n   \u27e8-1,-1,-1,1\u27e9, \u27e8-1,-1,1,-1\u27e9, \u27e8-1,1,-1,-1\u27e9, \u27e81,-1,-1,-1\u27e9]\n\n-- This is a facet excess NUMERATOR, not an overlap norm.\ndef excess (p : Box) (d : Int) : Int :=\n  facets.foldl (fun z w => max z (value w p - 2*d)) 0\n\ndef pr : Box := fun x y a b =>\n  if x && y then (if a = b then 0 else 1) else (if a = b then 1 else 0)\n\n-- A Hardy-type representative: half PR, half the all-zero strategy.\ndef hardy : Box := plus pr (scale 2 (det zeros))\n\ntheorem finite_boxes :\n    Normal white 4 \u2227 ZeroCoboundary white \u2227 chsh white = 0 \u2227\n    Normal pr 2 \u2227 ZeroCoboundary pr \u2227 chsh pr = 4*2 \u2227 excess pr 2 = 2*2 \u2227\n    Normal hardy 4 \u2227 ZeroCoboundary hardy \u2227\n    chsh hardy = 3*4 \u2227 excess hardy 4 = 1*4 := by decide\n#print axioms finite_boxes\n\ntheorem no_global_joint : \u00ac HasJoint pr 2 \u2227 \u00ac HasJoint hardy 4 := by\n  constructor\n  \u00b7 intro h\n    exact (by decide : \u00ac chsh pr \u2264 (2:Int)*2) (joint_bound h)\n  \u00b7 intro h\n    exact (by decide : \u00ac chsh hardy \u2264 (4:Int)*2) (joint_bound h)\n#print axioms no_global_joint\n\nabbrev Supported (p : Box) (s : Atom) : Prop :=\n  \u2200 x y : Bool, 0 < p x y (alice s x) (bob s y)\n\ntheorem hardy_event :\n    Supported hardy zeros \u2227 0 < hardy false false true true \u2227\n    (\u2200 a1 b1 : Bool, \u00ac Supported hardy \u27e8true, a1, true, b1\u27e9) := by decide\n#print axioms hardy_event\n\n-- Visibility n/q. Output row denominator is 4*d*q.\ndef whiteMix (p : Box) (d n q : Int) : Box :=\n  plus (scale (4*n) p) (scale ((q-n)*d) white)\n\ntheorem mix_corr (p : Box) (d n q : Int) (x y : Bool) :\n    corr (whiteMix p d n q) x y = (4*n) * corr p x y := by\n  have hz : corr white x y = 0 := rfl\n  simp only [whiteMix, corr_add, corr_scale, hz, Int.mul_zero, Int.add_zero]\n#print axioms mix_corr\n\ntheorem mix_score (p : Box) (d n q : Int) :\n    chsh (whiteMix p d n q) = (4*n) * chsh p := by\n  simp only [chsh, mix_corr, Int.mul_add, Int.mul_sub]\n#print axioms mix_score\n\n-- S = chsh p / d >= 2; v = (2*d)/(chsh p). No truncated division.\ntheorem visibility_to_bound (p : Box) (d : Int) (hd : 0 < d)\n    (hs : 2*d \u2264 chsh p) :\n    (0 < 2*d \u2227 2*d \u2264 chsh p) \u2227\n    chsh (whiteMix p d (2*d) (chsh p)) = 2 * ((4*d) * chsh p) := by\n  refine \u27e8\u27e8by omega, hs\u27e9, ?_\u27e9\n  rw [mix_score]\n  simp only [\u2190 Int.mul_assoc] <;> rfl\n#print axioms visibility_to_bound\n\ndef nearBox : Box := fun x y a b =>\n  if pr x y a b = 1 then 17071 else 2929\n\ntheorem visibility_example :\n    Normal nearBox 40000 \u2227 ZeroCoboundary nearBox \u2227\n    chsh nearBox * 2500 = 40000 * 7071 \u2227\n    Normal (whiteMix nearBox 40000 5000 7071) (4*40000*7071) \u2227\n    chsh (whiteMix nearBox 40000 5000 7071) = 2*(4*40000*7071) \u2227\n    excess (whiteMix nearBox 40000 5000 7071) (4*40000*7071) = 0 := by decide\n#print axioms visibility_example\n\n-- Declared scopes. This is not a theorem about operating-system I/O.\ninductive Job where\n  | replay_observer_context | m34 | der10525\n\ninductive Input where\n  | editions | copied (dir file : String) | warrantNumerals\n\ndef inScope : Job \u2192 Input \u2192 Prop\n  | .replay_observer_context, .editions => True\n  | .m34, .copied d f => (d,f) \u2208 manifest\n  | .der10525, .warrantNumerals => True\n  | _, _ => False\n\ntheorem scope_separation (d f : String) (h : (d,f) \u2208 manifest) :\n    inScope .m34 (.copied d f) \u2227\n    \u00ac inScope .replay_observer_context (.copied d f) \u2227\n    inScope .replay_observer_context .editions \u2227 \u00ac inScope .m34 .editions \u2227\n    inScope .der10525 .warrantNumerals \u2227 \u00ac inScope .m34 .warrantNumerals \u2227\n    \u00ac inScope .der10525 (.copied d f) :=\n  \u27e8h, fun e => e, True.intro, fun e => e, True.intro, fun e => e, fun e => e\u27e9\n#print axioms scope_separation\n\nend ReplayFiniteCover\n```\n\n**`code/cognitive_warfare/tests/m34_replay_finite_cover.rs`**\n\n```rust\n#![forbid(unsafe_code)]\n\nuse serde_json::Value;\nuse sha2::{Digest, Sha256};\nuse std::collections::{BTreeMap, BTreeSet};\nuse std::fs;\nuse std::path::Path;\n\nconst DOC: &str =\n    include_str!(\"../../../dag/derivations/cw_migration/der_10585_replay_finite_cover.md\");\nconst ROOT: &str =\n    \"../../dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay\";\nconst FILES: [&str; 3] = [\"manuscript.md\", \"positive.json\", \"negative.json\"];\n\n#[derive(Clone, Copy)]\nstruct Pin {\n    bytes: usize,\n    sha: &'static str,\n}\n\nfn pin(s: &'static str) -> Pin {\n    let (len, sha) = s.split_once(':').expect(\"bytes:sha256\");\n    assert_eq!(sha.len(), 64, \"bad digest width in {s}\");\n    assert!(sha.bytes().all(|c| c.is_ascii_digit() || (b'a'..=b'f').contains(&c)));\n    let bytes = len.parse().expect(\"byte count\");\n    assert!(bytes > 0);\n    Pin { bytes, sha }\n}\n\nfn pins() -> BTreeMap<&'static str, [Pin; 3]> {\n    let start = \"<!-- m34-pins-begin -->\";\n    let stop = \"<!-- m34-pins-end -->\";\n    assert_eq!(DOC.matches(start).count(), 1);\n    assert_eq!(DOC.matches(stop).count(), 1);\n    let body = DOC.split_once(start).unwrap().1.split_once(stop).unwrap().0;\n    let mut lines = body.trim().lines();\n    assert_eq!(lines.next(), Some(\"| Attempt | manuscript.md | positive.json | negative.json |\"));\n    assert_eq!(lines.next(), Some(\"|---|---|---|---|\"));\n    let mut map = BTreeMap::new();\n    for line in lines {\n        let cols: Vec<_> = line.trim().strip_prefix('|').unwrap()\n            .strip_suffix('|').unwrap().split('|').map(str::trim).collect();\n        assert_eq!(cols.len(), 4);\n        let row = [pin(cols[1]), pin(cols[2]), pin(cols[3])];\n        assert!(map.insert(cols[0], row).is_none(), \"duplicate row {}\", cols[0]);\n    }\n    map\n}\n\nfn expected_dirs() -> BTreeSet<String> {\n    [\"N\", \"U\"].iter()\n        .flat_map(|side| (1..=15).map(move |i| format!(\"{side}-MAT-{i:02}\")))\n        .collect()\n}\n\nfn matches_pin(b: &[u8], p: Pin) -> bool {\n    b.len() == p.bytes && format!(\"{:x}\", Sha256::digest(b)) == p.sha\n}\n\nfn manuscript(b: &[u8]) -> bool {\n    std::str::from_utf8(b).is_ok_and(|s|\n        s.starts_with(\"Claim: \") && s.contains(\"Interpretation:\") && s.contains(\"Authority\"))\n}\n\nfn record(b: &[u8], role: &str) -> Result<Value, String> {\n    let v: Value = serde_json::from_slice(b).map_err(|e| e.to_string())?;\n    if v.get(\"role\").and_then(Value::as_str) != Some(role) {\n        return Err(format!(\"expected role {role}\"));\n    }\n    if !v.get(\"mechanism\").and_then(Value::as_str).is_some_and(|s| !s.trim().is_empty()) {\n        return Err(\"missing or blank mechanism\".into());\n    }\n    Ok(v)\n}\n\n// Match values at the SAME location in the two records. Envelope depth is\n// immaterial. Neither a different role nor a description of the mechanism\n// can serve as the witness.\nfn aligned(\n    path: &str, p: &Value, n: &Value,\n    test: &dyn Fn(&str, &Value, &Value) -> bool,\n) -> bool {\n    if test(path, p, n) {\n        return true;\n    }\n    match (p, n) {\n        (Value::Object(a), Value::Object(b)) => a.iter().any(|(k, x)| {\n            !matches!(k.as_str(), \"role\" | \"mechanism\" | \"id\") &&\n                b.get(k).is_some_and(|y|\n                    aligned(&format!(\"{path}/{}\", k.to_ascii_lowercase()), x, y, test))\n        }),\n        (Value::Array(a), Value::Array(b)) => a.iter().zip(b).enumerate()\n            .any(|(i, (x, y))| aligned(&format!(\"{path}/{i}\"), x, y, test)),\n        _ => false,\n    }\n}\n\nfn gate_break(p: &Value, n: &Value) -> bool {\n    aligned(\"\", p, n, &|path, a, b| {\n        if path.contains(\"author\") &&\n            a.as_str() == Some(\"record_only\") && b.as_str() == Some(\"act\") {\n            return true;\n        }\n        if path.contains(\"evidence\") || path.contains(\"admitted\") {\n            if let (Some(before), Some(after)) = (a.as_array(), b.as_array()) {\n                return after.len() > before.len()\n                    && before.iter().all(|x| after.contains(x))\n                    && after.iter().any(|x| !before.contains(x));\n            }\n        }\n        false\n    })\n}\n\nfn exact_int(v: &Value) -> Option<i64> {\n    v.as_i64().or_else(|| {\n        let s = v.as_str()?.trim();\n        s.strip_suffix(\"/1\").unwrap_or(s).parse::<i64>().ok()\n    })\n}\n\n// Accept either the ordered correlator vector or four named contexts.\n// For an object, extract the two setting digits; never use object order.\nfn weights(v: &Value) -> Option<[i64; 4]> {\n    if let Some(xs) = v.as_array() {\n        if xs.len() != 4 { return None; }\n        return Some([exact_int(&xs[0])?, exact_int(&xs[1])?,\n                     exact_int(&xs[2])?, exact_int(&xs[3])?]);\n    }\n    let obj = v.as_object()?;\n    if obj.len() != 4 { return None; }\n    let mut slots = [None; 4];\n    for (k, z) in obj {\n        let digits: String = k.chars().filter(char::is_ascii_digit).collect();\n        let i = match digits.as_str() {\n            \"00\" => 0, \"01\" => 1, \"10\" => 2, \"11\" => 3, _ => return None,\n        };\n        if slots[i].replace(exact_int(z)?).is_some() { return None; }\n    }\n    Some([slots[0]?, slots[1]?, slots[2]?, slots[3]?])\n}\n\nconst CHSH: [i64; 4] = [1, 1, 1, -1];\n\nfn dot(w: [i64; 4], e: [i64; 4]) -> i128 {\n    (0..4).map(|i| i128::from(w[i]) * i128::from(e[i])).sum()\n}\n\nfn local_max(w: [i64; 4]) -> i128 {\n    let mut m = i128::MIN;\n    for mask in 0..16_u8 {\n        let bit = |i: u8| if mask & (1_u8 << i) == 0 { 1_i64 } else { -1 };\n        let (a, c, b, d) = (bit(0), bit(1), bit(2), bit(3));\n        m = m.max(dot(w, [a*b, a*d, c*b, c*d]));\n    }\n    m\n}\n\nfn separates_pr(w: [i64; 4], bound: i64) -> bool {\n    let b = i128::from(bound);\n    local_max(w) <= b && dot(w, [1, 1, 1, -1]) > b\n}\n\n// A projection test, not a general LP decoder. Require an actual numerical\n// change to the canonical bound or to its weights that breaks separation.\nfn certificate_break(p: &Value, n: &Value) -> bool {\n    aligned(\"\", p, n, &|path, a, b| {\n        let key = path.rsplit('/').next().unwrap_or(\"\");\n        if key.contains(\"bound\") || key == \"rhs\" || key == \"beta\" {\n            if let (Some(2), Some(z)) = (exact_int(a), exact_int(b)) {\n                return !separates_pr(CHSH, z);\n            }\n        }\n        if path.contains(\"weight\") || path.contains(\"coeff\") ||\n            path.contains(\"dual\") || path.contains(\"certif\") {\n            if let (Some(w), Some(v)) = (weights(a), weights(b)) {\n                return w == CHSH && !separates_pr(v, 2);\n            }\n        }\n        false\n    })\n}\n\nfn edition_source_ok(s: &str) -> bool {\n    !s.trim().is_empty() && !s.contains(\"attempts/replay\")\n}\n\n#[test]\nfn copied_mat_records() {\n    let crate_dir = Path::new(env!(\"CARGO_MANIFEST_DIR\"));\n    let root = crate_dir.join(ROOT);\n    let table = pins();\n    let expected = expected_dirs();\n    assert_eq!(table.keys().map(|s| s.to_string()).collect::<BTreeSet<_>>(), expected);\n\n    // Other replay families share this parent. Only MAT entries belong here.\n    let mut on_disk = BTreeSet::new();\n    for e in fs::read_dir(&root).unwrap() {\n        let e = e.unwrap();\n        let name = e.file_name().into_string().unwrap();\n        if name.contains(\"-MAT-\") {\n            assert!(e.file_type().unwrap().is_dir(), \"{name} is not a regular directory\");\n            on_disk.insert(name);\n        }\n    }\n    assert_eq!(on_disk, expected);\n\n    let file_set: BTreeSet<String> = FILES.iter().map(|s| s.to_string()).collect();\n    let mut count = 0;\n    for (id, row) in table {\n        let dir = root.join(id);\n        let contents: BTreeSet<String> = fs::read_dir(&dir).unwrap().map(|e| {\n            let e = e.unwrap();\n            assert!(e.file_type().unwrap().is_file(), \"not a regular file: {:?}\", e.path());\n            e.file_name().into_string().unwrap()\n        }).collect();\n        assert_eq!(contents, file_set, \"{id}\");\n\n        let read = |i: usize| {\n            let path = dir.join(FILES[i]);\n            let b = fs::read(&path).unwrap();\n            assert!(matches_pin(&b, row[i]), \"byte pin mismatch: {}\", path.display());\n            b\n        };\n        assert!(manuscript(&read(0)), \"{id}/manuscript.md\");\n        let p = record(&read(1), \"positive\").unwrap_or_else(|e| panic!(\"{id}/positive.json: {e}\"));\n        let n = record(&read(2), \"negative\").unwrap_or_else(|e| panic!(\"{id}/negative.json: {e}\"));\n        count += 3;\n\n        match id {\n            \"N-MAT-01\" | \"U-MAT-06\" => assert!(gate_break(&p, &n),\n                \"{id}: expected a directed evidence-list extension or authority change\"),\n            \"U-MAT-04\" => assert!(certificate_break(&p, &n),\n                \"{id}: expected a numerical counter-witness in the bound or weights\"),\n            _ => {}\n        }\n    }\n    assert_eq!(count, 90);\n\n    let bin = fs::read_to_string(crate_dir.join(\"src/bin/replay_observer_context.rs\")).unwrap();\n    assert!(edition_source_ok(&bin), \"edition binary source mentions the copied replay path\");\n}\n\n#[test]\nfn controls_for_bytes_and_structure() {\n    let abc = pin(\"3:ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\");\n    assert!(matches_pin(b\"abc\", abc));\n    assert!(!matches_pin(b\"abd\", abc)); // same length\n    assert!(!matches_pin(b\"abc\\n\", abc));\n    assert!(manuscript(b\"Claim: c\\nInterpretation: i\\nAuthority: record\"));\n    assert!(!manuscript(b\"c\\nInterpretation: i\\nAuthority: record\"));\n    assert!(!manuscript(b\"Claim: c\\nAuthority: record\"));\n    assert!(!manuscript(b\"Claim: c\\nInterpretation: i\"));\n    assert!(record(br#\"{\"role\":\"negative\",\"mechanism\":\"m\"}\"#, \"positive\").is_err());\n    assert!(record(br#\"{\"role\":\"positive\",\"mechanism\":\"  \"}\"#, \"positive\").is_err());\n    assert!(record(b\"{\", \"negative\").is_err());\n    assert!(!edition_source_ok(\"read(\\\"attempts/replay/N-MAT-01/positive.json\\\")\"));\n}\n\n#[test]\nfn controls_for_semantics_independent_of_hashes() {\n    use serde_json::json;\n    let p = json!({\"role\":\"positive\",\"raised\":{\"admitted_evidence\":[\"x\"],\"authority\":\"record_only\"}});\n    let mut n = p.clone();\n    n[\"role\"] = json!(\"negative\");\n    assert!(!gate_break(&p, &n));\n    n[\"raised\"][\"authority\"] = json!(\"act\");\n    assert!(gate_break(&p, &n));\n    n[\"raised\"][\"authority\"] = json!(\"record_only\");\n    n[\"raised\"][\"admitted_evidence\"] = json!([\"x\", \"y\"]);\n    assert!(gate_break(&p, &n));\n    assert!(!gate_break(&n, &p));\n\n    assert_eq!(local_max(CHSH), 2);\n    assert_eq!(dot(CHSH, [1, 1, 1, -1]), 4);\n    assert_eq!(local_max([1, 1, 1, 1]), 4);\n    let c = json!({\"dual\":{\"weights\":[1,1,1,-1],\"bound\":\"2\"}});\n    let mut bad = c.clone();\n    assert!(!certificate_break(&c, &bad));\n    bad[\"dual\"][\"bound\"] = json!(\"1\");\n    assert!(certificate_break(&c, &bad));\n    bad[\"dual\"][\"bound\"] = json!(\"2\");\n    bad[\"dual\"][\"weights\"] = json!([1,1,1,1]);\n    assert!(certificate_break(&c, &bad));\n}\n```\n\n**`dag/derivations/cw_migration/der_10585_replay_finite_cover.md`**\n\n```markdown\n# DER-10585 \u2014 Finite-cover replay copies\n\n## Terms\n\nThe run is `observer_context_2026-11-15`. The root for this check is\n`dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/`.\nEach row names one directory below that root. Other replay families in the\nparent are outside this check. The table uses `byte_count:sha256` of raw\ncopy bytes, in manuscript, positive, negative order. The pin source is the\nhost inventory supplied with this node. Do not regenerate the expected\nvalues from the files under test.\n\n<!-- m34-pins-begin -->\n\n| Attempt | manuscript.md | positive.json | negative.json |\n|---|---|---|---|\n| N-MAT-01 | 752:52a2cf8c1ee65b227c2289d4cb5a6e77cf91c97b0ea4bbda222075bb7e2b2a7f | 798:f26dca23e2ccb3c82f54203f023c21e73d6acdcdd1e6e4744ad738fc55bb9b9e | 898:4b2852447b345954524cfa0b61a9b8aea958917046c645fa4d8b3f2fa5fc5464 |\n| N-MAT-02 | 751:72ad0ee44868b4eacfccf013c0b56269bcd9a1684922939ec8d6f1847cce4d63 | 1107:b4ceea7e764f0991ff6d678ed66aa6def635af4634722aa14f138889b76fcb25 | 1193:586ab5c545c8bc752f196387b3d3f9e48783684220b6c1a14991e7546ab1447a |\n| N-MAT-03 | 698:2429304ac592cf3a42af13ad1db86edcdbc824f230230e254b14c72bf86d8d9b | 1231:0dd231500af3b729e70cc5ed8d467af516de1e1453b8718d195841020281f20b | 1309:ffea297952edf5a07a01ed92c9e38e4923809a427a2406f079f70f133a125f1d |\n| N-MAT-04 | 691:fbd8dd200266393d7f3756bbf9212595c9e3e67e1c38a770cc3b35af7d4b3372 | 936:905390864a49518921222d2d3d055f970409ec6a0eca742c6fbad1571d1bc009 | 1022:07485ce6de8d67598f97ee47e8b0dcce9041b1458462878019729354481a7281 |\n| N-MAT-05 | 755:0c057f639e1711ba338c70801e72064c4d506b715c351b1ec0db5a0dd1f2c6af | 957:72bac2b3f7d01975533527e7c496c69230a3124c12e7695eedb816547de67dda | 1071:fd5cf5495df785f02d8fee4871c7c067eeb9a54cf3d1a5515564375066080ac6 |\n| N-MAT-06 | 756:619e6148c42e634bdbcaf9020141fe6a24ed4188fe65d6641dededf97bea8b86 | 1011:c42568dec87a5d726fa2eb7b5ba4e6a5d489b1050281f79c39a28b95b3d5d685 | 1103:551dbc66304e8ec57a0d8b8185a6e0ee4694d7347065c042902af6ac73413603 |\n| N-MAT-07 | 719:c8d7941d709369a3cc9e77a55f32ce6d0d1e774b4a6faf3377110e9a938a4e9b | 1439:ec54d7b0fad84a6669c112157f6dde14ba3f3b85dc5fff11b5f6e01a4311d19c | 1527:d1ca650b502e4f0c1d1fd6be183fcb4f60fc96cc9f683d7c50a116d23c359d14 |\n| N-MAT-08 | 760:c578798882cdafe2f1fd506c85e3efb6c8b8e01982eea6af88bb4b2ed38cbcec | 844:61f6b09a804fd627da7657053c5e7e7b94c1e07901a11505bf1d7f632bb40d14 | 940:fe7c08e0ca67b0300729c591b0a35e3ab71b05eccd98b5755a32534c95391899 |\n| N-MAT-09 | 732:88f6b972016091d154e1b8c54ad04e4fffa9127391a0b47a408d84bbb5bb1652 | 1120:d4add856d71cbd0bc093c6cf99424c50fc11c59e78430ab74ae31f38be0a7ee8 | 1242:2f4b31c33faa7f7d653fe920f8a51ce7f12ff98fe98025671c5b266a56befa5d |\n| N-MAT-10 | 723:e1983ab036c0096cfd9b2e493a65789fd28952f4674b4997fa0c463e1cb65880 | 910:fe2c211d17dad9c49438fd9edf3a961bf86daa31f6bafafc73e8845b57c9972b | 1000:4492128179515724c683863f54bb487eb26580967ca34fe9502d4e63a426ef1b |\n| N-MAT-11 | 777:716e5ddbf2cd5edb388c6f3a5b7c6883a1981c5581d7771be8c31a3f16447ddd | 1123:047fcaba66bd7bbe0267d6d1609d93ed3c588ed2bc2eec201557a2e2d4b9b288 | 1237:55d2185237e1e47b7c2e4e9da9dcb1fdd50526ecdf0638c089c09d18d82f47d1 |\n| N-MAT-12 | 735:4fb9899fdc892e9bfca523031d13195402e0e18a044548eb9aa0b7aa14874fe7 | 1115:2f435ae53836824859415dafbda8542a4447dc6a59c5a92706b33f7e073b1cec | 1203:f3fdf4ffa250ea5080bafa01a616231bee1ef7176c80a3e30b02a38a4e810854 |\n| N-MAT-13 | 767:91f99fa2cda935383d8d7ee1133428f9e8e6f810ca39cfa16fe6a5685aa40748 | 913:17c79e98c9ec842650610d664e987d3e2629d0df27469dddfce30ed5006c09f0 | 1029:3618057d05efbfa226d501516072113104d8bc1fb37d7ef299329ed979cf40f4 |\n| N-MAT-14 | 791:501e6b58aed6d1869830f199393470951ed8f959a8722ee6167016d6a0e5d06e | 1402:e6677bdb3f32a9b347783659798bc83f29e976e84422b72bce95bb6ebcc874ce | 1508:d11f1cbb32ef0c67a98f7cf4ea6137ae903392c7a496a83b0477551277621b13 |\n| N-MAT-15 | 785:3079713a9437d348565550a5d801fc7ee16553b820f6444f90c04193943991e5 | 1162:47563134b249a0a2ed1009f1fc8bba14c59c66f6376c305ecb7cd12817876155 | 1260:8c2469d527db9449ca8ddb54aeed437975dab3737f5af3b1982c9b28337a1646 |\n| U-MAT-01 | 752:2c2ece3c16c8e5592dcd414628ce13ee1b7789ea2a275be724c9a28c6d0f9c04 | 1616:e0aa12399463701a709e1415370444f67e144ffd88593185dbfc9622b72682ba | 1671:6af2635d1be11d842dabce7247294a08411d37d57735ca0ad82049a86be6ed68 |\n| U-MAT-02 | 714:d847cf4f6595f98df2b3c0b7461d94dd600457f92be9d9500ddd610b38ba6e6b | 1286:17a96cefc8186183de373c646c8033662e88124b4a08816ae860abbd88fdcfc6 | 1315:5417321b7d1e005c272757e69a0996d82c55e40fd427458e9bf4c8b7df957c67 |\n| U-MAT-03 | 695:50576c72eb7cb48f6086e7f2ce9774ef4b2a3a5143e991bf2d17fa009251e53e | 1239:a352ac464500f1c03c1c4d8a0c96a2c71b78bf65d63125c4d120a9a90ae46f84 | 1257:3b9aaf111537ba81b8c61555e3755c681296ad515f81e92d23bdab2ce52136b8 |\n| U-MAT-04 | 703:51ac177f2c923dd1e0da1857a1df5c8df906749a843b79bcaf40c215b1031eb9 | 1473:28327837487c77995414f2b5b6361dd19d3f4f6ea7c345e0f52a920d42567ca9 | 1573:4b92e2098140c8de9342090b8010d15958d5ddf8b171f8e584318fdd8a58b2bf |\n| U-MAT-05 | 693:8b32f42d790c57407efb575e1e4bc38f4fd34bbba704e65e525132d9cadf08c1 | 1520:9878844ea733ee04f26c2f4af54ead8eecb7f1bcf44e21e2d05684a01cb3112c | 1540:cfb2e79e8de63946281a777643034e1d587b96aa030cdc9df3cd36ded448a026 |\n| U-MAT-06 | 841:d2af9380f78995492d4ad4e78d72e918ebbd7d4501fd45308df0a8a720e84ca9 | 721:85f85787ce4af4295805e6ff8cda7ecb02e11a016f4bbea995440803ed93c03d | 795:31c1dd86c1e6ac5008ded21f8ce4e71599e62d823d2b9208020be57ebb8f20e6 |\n| U-MAT-07 | 797:36cf64dc7d7236250ac577e451dde12e8718d36eaad39a373fdb1e347c6b365f | 1027:e4251372fd4cb7d7368c24fd9d659cdbdf5b3e21311a5f3b5eca308267d7ddb4 | 1123:43defe50f8758e26bd79758ac44963cf89b469c2a6a254ee71300f7424d864e3 |\n| U-MAT-08 | 794:23d17d37dd7aff3835e7da93d3ae0be683117c5d26069d01db645465759f4724 | 1132:f96a3c4e376939168db4a7b01ab6c88db415ebbf6514375a176b01091bb53401 | 1238:b56166d3ca7ba1258e2444c9a5c031bdec4fe63ef5de5088b1e447f1edbf9019 |\n| U-MAT-09 | 764:b17f57667de66cfd9c46224fd20675fb8e4ba7b9e3a9783be4cfd1cc8dc6c028 | 843:d4b0d938f2a56cc3281e2a7849d90b950fff546f04c5171bd81581e6b13ef826 | 929:cf0b92103771061f5a5960a8d0c46750387e09b6c5f3bd2004b66422482bff49 |\n| U-MAT-10 | 758:f4ef99e1b5affa38e58ea4937e0e546d0c9b352966704b999082b7a1963f3432 | 1058:e278747710875c84158fd5c99538dae7e497a52e3d5001cada33b53b71a35746 | 1144:3aca1b44d65555cb2d156d189977893249a9d8c1b3136973ae45958fae66943d |\n| U-MAT-11 | 670:a39a8891ee496b5183ab178b62944f96b624a5c31018b5a6e0119978a87df97f | 875:e4683fd1a57eac32969e119b2761181969ef383fda6ad14b4fdb002bd781274b | 977:28ed9344535eef11bfb7e730295cf447e2c2a7416f86887df169f6798a87731f |\n| U-MAT-12 | 723:c4c6e47cfa797cb93e03e16579b73aff6cc155981888fd2553f8995ff5b3bc4a | 989:bae2f1f08cafbf87d95699455835055b3ece79fa2b09beab4bd33e9c6821f569 | 1087:7eb87bf9980fdfd2a27f30f2acc6c1f9b2ea94c93921fc37f559b32f04f9cdc8 |\n| U-MAT-13 | 721:76e67769dce57ba5489033a935fb1332ea6a14efd13ad4c94399390ace1d66be | 876:bf2e68e205256208c726f35d1a18664e74d91e03d948a17787461f6068e58b17 | 980:b574e7cf964a58426ba741650b95c824f595352c0c223daa2553c69b3b653ef3 |\n| U-MAT-14 | 773:61d88a9eabef3a3cab5ab39bd338189d542d20a8522730fb49355b16bf7c96c6 | 894:9ed1df800235b5d3459ff19d4532efaa2a21bc34636916277e7812edb95b61ff | 994:55a3dde4064c804682aa2f30d2c0c6996a17049a693a056766fa35de547360f3 |\n| U-MAT-15 | 742:1c73fe53931538d4b175391b4e7bfd360874d27569b4e71fbddff9abe4fc119d | 969:c666a75e92cb74653e4d7744e35cbda7f47a8d81bbe2b65629a489500d33069c | 1073:227f465e400fabaea5d632eb98a0a071d1eca03fff4e37a2cd4fdebfc4940cf9 |\n\n<!-- m34-pins-end -->\n\n## Formal statements\n\n- `manifest_partition` and `replay_partition`: 15 N directories, 15 U\n  directories, 30 distinct attempts, 90 distinct file positions. The policy\n  group has 25 attempts; the Bell group has five.\n- `salience_gate`: raising the felt score alone retains the evidence list\n  in order and the authority field. An absent item stays absent.\n- `overlap_necessary` and `overlap_product`: a joint has equal restrictions\n  on the shared variable; for equal restrictions the conditional-product\n  numerators have the required marginal identities.\n- `atom_facts`, `local_overlap`, `dual_criterion`, `joint_bound`: deterministic\n  rows agree on overlaps. A bound of 2 on all 16 atoms is necessary and\n  sufficient for that bound on their finite rational mixtures. The all-plus\n  weight vector fails the atom test.\n- `finite_boxes`, `no_global_joint`, `hardy_event`: the PR and Hardy-type\n  representatives both agree on overlaps. Their normalized scores are 4\n  and 3; their eight-facet excesses are 2 and 1. Neither has a rational\n  joint. The Hardy-type representative still has a supported assignment;\n  it is the specified positive event that has no supported extension.\n- `mix_corr`, `visibility_to_bound`, `visibility_example`: white noise has\n  zero correlators. For the oriented score `S >= 2`, visibility `2/S`\n  gives score 2. The example uses `5000/7071` and has zero facet excess.\n  These tables are explicit mathematical representatives, not tables\n  extracted from JSON by Lean.\n- `scope_separation`: the edition bin, the MAT check, and the warrant\n  numerals at DER-10525 have distinct declared inputs.\n\n## Claim hygiene\n\n1. **What it supports.** The proposed Rust test binds each listed path to\n   a byte count and digest. It checks three manuscript markers, two record\n   roles, nonblank mechanism strings, and directed changes in selected\n   record pairs. The Lean statements concern the finite model above.\n2. **What it does not support.** No host scripts, paper tests, or external\n   LP receipts are replayed. A matching digest does not establish the\n   manuscript claim. The edition-bin check searches its source for the\n   literal path; it is not a trace of file access. Papers 009\u2013014 warrant\n   numerals stay at DER-10525.\n3. **Narrowest defensible claim.** The supplied inventory describes 90\n   copies. The proposed checks provide a way to test those copies and the\n   stated finite results. No successful host run is recorded here.\n4. **Next test needed.** From the repository root run\n   `lean +leanprover/lean4:v4.33.0 lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean`\n   and `cargo test --manifest-path code/cognitive_warfare/Cargo.toml --test m34_replay_finite_cover`.\n   Inspect every printed dependency list; allow only the empty list,\n   `propext`, and `Quot.sound` in those lists. If a selected JSON witness\n   is not found, inspect the pinned pair and correct the field projection;\n   do not replace the witness with a role or digest comparison. Retain both\n   command outputs before changing the node status.\n```\n\n**`dag/derivation_dag.json` \u2014 merge these fields into `DER-10585`; leave status fields unchanged pending replay**\n\n```json\n{\n  \"id\": \"DER-10585\",\n  \"title\": \"Finite-cover replay: 90 copy pins and a separate MAT check, pending host replay\",\n  \"statement\": \"For observer_context_2026-11-15, N-MAT-01 through N-MAT-15 and U-MAT-01 through U-MAT-15 each have three copy positions: manuscript.md, positive.json, and negative.json. The proposed m34_replay_finite_cover integration test reads those 90 positions under dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, checks raw byte pins and record structure, and tests selected positive/negative witnesses. ReplayFiniteCover.lean models the partition, salience-only updates, overlap equality, rational global-joint bounds, and visibility scaling. PR and Hardy-type representatives pass the overlap check but exceed the local CHSH bound by 2 and 1 respectively. This is not the edition replay in replay_observer_context.rs and does not rerun or replace the Papers 009\u2013014 warrant numerals at DER-10525. Discharge awaits the Lean dependency printouts and a passing Rust run on the pinned copies.\"\n}\n```"
+}

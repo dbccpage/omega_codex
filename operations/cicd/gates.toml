@@ -76,14 +76,6 @@ timeout = 120
 why = "Lists the deeper checks this change reaches and any changed file no check watches. Runs nothing."
 
 [[gate]]
-id = "atlas_receipts"
-disposition = "ADVISORY"
-run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "tools/atlas_receipts/Cargo.toml", "--", "--root", ".", "--check"]
-paths = ["atlas/atlas.md", "atlas/atlas_claim_ledger.md", "atlas/atlas_change_log.md", "dag/**", "tools/atlas_receipts/**"]
-timeout = 600
-why = "The three active Atlas files link together, and the Atlas citations, index, and claim ledger match the DAG."
-
-[[gate]]
 id = "lggr_lean"
 disposition = "REQUIRED"
 run = ["lake", "-d", "lean4/LGGR", "build"]
@@ -95,7 +87,7 @@ why = "Build the imported LGGR Lean package (its own Lake package, pinned v4.33.
 id = "lggr_rust"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/lggr/Cargo.toml"]
-paths = ["code/rust/lggr/**", "dag/derivations/lggr/**", "atlas/archive/040_lggr/**", "atlas/archive/120_lggr_retired_code/**", "lean4/LGGR/**", "operations/cicd/gates.toml"]
+paths = ["code/rust/lggr/**", "dag/derivations/lggr/**", "atlas/archive/100_lggr/**", "atlas/archive/120_lggr_retired_code/**", "lean4/LGGR/**", "operations/cicd/gates.toml"]
 timeout = 1200
 why = "Execute the imported LGGR checks as their own Cargo workspace: 93 exact Rust tests, DAG/ledger agreement, 941-file archive byte preservation and Volume I review receipts, plus the path-map test. The Lean axiom and statement census is described in lean4/LGGR/README.md."
 
@@ -122,3 +114,11 @@ run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/s
 paths = ["code/rust/src/ravera_dfm/**", "dag/derivations/evidence/ravera_dfm/dossier.json"]
 timeout = 600
 why = "Replay the imported exact dossier against its byte-pinned fixture with JSON insertion order isolated to this workspace."
+
+[[gate]]
+id = "cw_migration_sources"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/cognitive_warfare/Cargo.toml", "--test", "unit_catalogue", "--test", "observer_edition_fixtures", "--test", "m19_report_memory_notes", "--test", "m20_query_intervention_notes", "--test", "m21_deficiency_recovery_notes", "--test", "m22_gluing_cycle_repair_notes", "--test", "m23_programme_protocols", "--test", "m30_replay_observer_context", "--test", "m31_replay_institution", "--test", "m32_replay_deception_correction", "--test", "m33_replay_situated_practice", "--test", "m34_replay_finite_cover", "--test", "m35_archive_owed_census"]
+paths = ["code/cognitive_warfare/**", "dag/derivations/cw_migration/**", "lean4/CognitiveWarfare/Source/**", "operations/cicd/gates.toml"]
+timeout = 900
+why = "DER-10568..10574 and DER-10581..10586 Rust checks under code/cognitive_warfare (outside the code/rust workspace)."

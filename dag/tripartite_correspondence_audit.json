@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3645 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 763 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2859 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3645 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 768 nodes as unconditionally perfected, 23 nodes as conditionally perfected, and 2854 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 763 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 425 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2588 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 768 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 425 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2583 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -22,32 +22,32 @@
   },
   "summary": {
     "total_nodes": 3645,
-    "perfected_count": 763,
+    "perfected_count": 768,
     "conditionally_perfected_count": 23,
-    "non_perfected_count": 2859,
+    "non_perfected_count": 2854,
     "bucket_counts": {
-      "DERIVED": 939,
-      "OWED": 2696,
+      "DERIVED": 944,
+      "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 889,
+      "lean_verified": 894,
       "lean_partial": 3,
-      "lean_missing": 2753,
-      "checks_present": 960,
-      "checks_missing": 2685,
+      "lean_missing": 2748,
+      "checks_present": 965,
+      "checks_missing": 2680,
       "gated_nodes": 330,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 425,
       "prose_documented": 3645,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 945
+      "nodes_with_ungated_checks": 950
     },
-    "lean_formalized_total_theorems": 19371,
-    "lean_formalized_total_modules": 687,
-    "unique_rust_checks": 646,
-    "nodes_with_rust_checks_count": 960,
+    "lean_formalized_total_theorems": 19476,
+    "lean_formalized_total_modules": 692,
+    "unique_rust_checks": 651,
+    "nodes_with_rust_checks_count": 965,
     "rust_verified": true,
     "rust_files_present": 1368,
     "rust_mechanized_nodes_count": 425
@@ -696,6 +696,11 @@
     "DER-10579",
     "DER-10580",
     "DER-10581",
+    "DER-10582",
+    "DER-10583",
+    "DER-10584",
+    "DER-10585",
+    "DER-10586",
     "DER-10587",
     "DER-10588",
     "DER-10589",
@@ -3564,11 +3569,6 @@
     "OWE-8029",
     "OWE-8030",
     "OWE-8031",
-    "DER-10582",
-    "DER-10583",
-    "DER-10584",
-    "DER-10585",
-    "DER-10586",
     "DER-10601",
     "OWE-8035",
     "OWE-8032",
@@ -4451,7 +4451,7 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/6_minimal_chain.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -4645,7 +4645,7 @@
             "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -4754,7 +4754,7 @@
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
             "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N04",
@@ -9933,7 +9933,7 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N21",
@@ -20976,14 +20976,14 @@
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
             "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.yaml",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/release_review.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/release_identity.json"
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.yaml",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/release_review.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/release_identity.json"
           ],
           "research_map_refs": [
             "N08",
@@ -21815,9 +21815,9 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/03_finite_obstruction/tfq_0609_po000_short_time_two_site_defect_lower_bound.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/critical_window.json",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md"
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/critical_window.json",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md"
           ],
           "research_map_refs": [
             "N08",
@@ -21978,10 +21978,10 @@
           "doc_files": [
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md",
-            "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/release_review.md"
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+            "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/release_review.md"
           ],
           "research_map_refs": [
             "N08",
@@ -51645,7 +51645,7 @@
             "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
             "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
             "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
-            "atlas/archive/010_mark_i_mark_ii_witness/README.md"
+            "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -57476,8 +57476,8 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
-            "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
-            "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md"
+            "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+            "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme.md"
           ],
           "research_map_refs": [
             "N14",
@@ -257181,52 +257181,78 @@
     {
       "id": "DER-10582",
       "code": "CW-M31-REPLAY-INS",
-      "bucket": "OWED",
+      "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Institution replay fixtures copied, no check binds them yet",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "title": "Institution replay: 90 copied files pinned, with selected warrant and recovery checks",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Open bridge proof obligation (DER-10582). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
-          "status": "MISSING",
-          "module": null,
-          "source_file": null,
-          "receipt_file": null,
-          "receipt_verified": false,
-          "theorems_count": 0,
-          "theorems": [],
-          "allowed_axioms": [],
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.Source.ReplayInstitution",
+          "source_file": "lean4/CognitiveWarfare/Source/ReplayInstitution.lean",
+          "receipt_file": "dag/derivations/cw_migration/lean_receipts/replay_institution_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 20,
+          "theorems": [
+            "manifest_counts",
+            "manifest_iff",
+            "warrant_iff",
+            "truth_only_control",
+            "tracking_le_correct",
+            "tracking_majority",
+            "echo_counts",
+            "five_threshold",
+            "tie_and_wrong_majority",
+            "echo_threshold_neutral",
+            "joint_controls",
+            "joint_kernel",
+            "constant_coordinate",
+            "diagonal_not_enough",
+            "history_not_subset",
+            "path_gate",
+            "connected_but_constant",
+            "reopen_local_iff",
+            "clock_controls",
+            "replay_scope"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
-          "source_file_exists": false,
-          "receipt_file_exists": false
+          "source_file_exists": true,
+          "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
-          "language": null,
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/m31_replay_institution.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/m31_replay_institution.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 5,
           "doc_files": [
+            "dag/derivations/cw_migration/der_10582_replay_institution.md",
+            "dag/derivations/cw_migration/astra_DER-10582_audit.json",
             "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
             "dag/derivations/cw_migration/der_10568_bulk_registration.md",
             "atlas/atlas_claim_ledger.md"
@@ -257248,52 +257274,82 @@
     {
       "id": "DER-10583",
       "code": "CW-M32-REPLAY-DEC",
-      "bucket": "OWED",
+      "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Deception-correction replay fixtures copied, no check binds them yet",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "title": "Deception-correction replay: 90 host byte pins and finite checks",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Open bridge proof obligation (DER-10583). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
-          "status": "MISSING",
-          "module": null,
-          "source_file": null,
-          "receipt_file": null,
-          "receipt_verified": false,
-          "theorems_count": 0,
-          "theorems": [],
-          "allowed_axioms": [],
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.Source.ReplayDeceptionCorrection",
+          "source_file": "lean4/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean",
+          "receipt_file": "dag/derivations/cw_migration/lean_receipts/replay_deception_correction_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 24,
+          "theorems": [
+            "manifest_partition",
+            "manifest_iff",
+            "hit_iff",
+            "classification_total",
+            "overlap_refutes_separation",
+            "example_separated",
+            "four_reachable",
+            "remainder_reachable",
+            "weakening_creates_tie",
+            "replay_exact",
+            "checkpoint_retained",
+            "blocked_and_correction_count",
+            "redisplay_keeps_log",
+            "overwrite_loses_checkpoint",
+            "promotion_iff",
+            "repeated_receipts_do_not_promote",
+            "true_without_support",
+            "breach_needs_logged_duty",
+            "later_entries_no_earlier_breach",
+            "rule_index_cannot_be_erased",
+            "missing_receipt_logged",
+            "storage_preserves_mandate",
+            "pass_without_mandate",
+            "scope_split"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
-          "source_file_exists": false,
-          "receipt_file_exists": false
+          "source_file_exists": true,
+          "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
-          "language": null,
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/m32_replay_deception_correction.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/m32_replay_deception_correction.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 5,
           "doc_files": [
+            "dag/derivations/cw_migration/der_10583_replay_deception_correction.md",
+            "dag/derivations/cw_migration/astra_DER-10583_audit.json",
             "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-DEC-01/manuscript.md",
             "dag/derivations/cw_migration/der_10568_bulk_registration.md",
             "atlas/atlas_claim_ledger.md"
@@ -257315,52 +257371,83 @@
     {
       "id": "DER-10584",
       "code": "CW-M33-REPLAY-SIT",
-      "bucket": "OWED",
+      "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Situated-practice replay fixtures copied, no check binds them yet",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "title": "Situated-practice replay: manifest and byte check for 30 copied triplets",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Open bridge proof obligation (DER-10584). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
-          "status": "MISSING",
-          "module": null,
-          "source_file": null,
-          "receipt_file": null,
-          "receipt_verified": false,
-          "theorems_count": 0,
-          "theorems": [],
-          "allowed_axioms": [],
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.Source.ReplaySituatedPractice",
+          "source_file": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+          "receipt_file": "dag/derivations/cw_migration/lean_receipts/replay_situated_practice_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 25,
+          "theorems": [
+            "manifest_partition",
+            "manifest_iff",
+            "cadence_value_square",
+            "hidden_sign",
+            "proxy_exit_blind",
+            "disclosed_sign_control",
+            "rehearsal_frame",
+            "context_leak",
+            "shared_question",
+            "positional_transfer_control",
+            "account_table",
+            "singleton_role",
+            "joint_not_single",
+            "removal_iff_private",
+            "each_implies_joint",
+            "triangle_kernel_gap",
+            "nonredundant_pairs",
+            "normalized_overlaps",
+            "deterministic_corners",
+            "chsh_gap",
+            "support_test",
+            "forcing_control",
+            "citations_grounded",
+            "finite_receipt_not_higher",
+            "scope_separation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
-          "source_file_exists": false,
-          "receipt_file_exists": false
+          "source_file_exists": true,
+          "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
-          "language": null,
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/m33_replay_situated_practice.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/m33_replay_situated_practice.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 5,
           "doc_files": [
+            "dag/derivations/cw_migration/der_10584_replay_situated_practice.md",
+            "dag/derivations/cw_migration/astra_DER-10584_audit.json",
             "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md",
             "dag/derivations/cw_migration/der_10568_bulk_registration.md",
             "atlas/atlas_claim_ledger.md"
@@ -257382,52 +257469,85 @@
     {
       "id": "DER-10585",
       "code": "CW-M34-REPLAY-MAT",
-      "bucket": "OWED",
+      "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Finite-cover replay fixtures copied, no check binds them yet",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "title": "Finite-cover replay: 90 host byte pins and local-overlap models",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Open bridge proof obligation (DER-10585). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
-          "status": "MISSING",
-          "module": null,
-          "source_file": null,
-          "receipt_file": null,
-          "receipt_verified": false,
-          "theorems_count": 0,
-          "theorems": [],
-          "allowed_axioms": [],
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.Source.ReplayFiniteCover",
+          "source_file": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+          "receipt_file": "dag/derivations/cw_migration/lean_receipts/replay_finite_cover_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 27,
+          "theorems": [
+            "manifest_partition",
+            "replay_partition",
+            "salience_gate",
+            "overlap_necessary",
+            "overlap_product",
+            "atom_facts",
+            "compatible_add",
+            "local_overlap",
+            "corr_add",
+            "corr_scale",
+            "chsh_scale",
+            "canonical_value",
+            "value_add",
+            "value_zero",
+            "canonical_feasible",
+            "mixture_bound",
+            "dual_criterion",
+            "all_plus_infeasible",
+            "joint_bound",
+            "finite_boxes",
+            "no_global_joint",
+            "hardy_event",
+            "mix_corr",
+            "mix_score",
+            "visibility_to_bound",
+            "visibility_example",
+            "scope_separation"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
-          "source_file_exists": false,
-          "receipt_file_exists": false
+          "source_file_exists": true,
+          "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
-          "language": null,
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/m34_replay_finite_cover.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/m34_replay_finite_cover.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 5,
           "doc_files": [
+            "dag/derivations/cw_migration/der_10585_replay_finite_cover.md",
+            "dag/derivations/cw_migration/astra_DER-10585_audit.json",
             "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md",
             "dag/derivations/cw_migration/der_10568_bulk_registration.md",
             "atlas/atlas_claim_ledger.md"
@@ -257449,52 +257569,67 @@
     {
       "id": "DER-10586",
       "code": "CW-M35-ARCHIVE",
-      "bucket": "OWED",
+      "bucket": "DERIVED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Archive reading and owed-node census copied, no check binds it yet",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
-      "classification": "NON_PERFECTED",
-      "is_perfected": false,
+      "title": "Archive reading and owed-node census: five pinned snapshot files",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
       "is_conditionally_perfected": false,
-      "non_perfection_reasons": [
-        "Open bridge proof obligation (DER-10586). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
-      ],
+      "non_perfection_reasons": [],
       "facets": {
         "lean_4": {
-          "status": "MISSING",
-          "module": null,
-          "source_file": null,
-          "receipt_file": null,
-          "receipt_verified": false,
-          "theorems_count": 0,
-          "theorems": [],
-          "allowed_axioms": [],
+          "status": "VERIFIED",
+          "module": "CognitiveWarfare.Source.ArchiveOwedCensus",
+          "source_file": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+          "receipt_file": "dag/derivations/cw_migration/lean_receipts/archive_owed_census_verification.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "five_file_partition",
+            "file_conservation",
+            "coverage_rows",
+            "distinct_le_input",
+            "digest_bound_at_pin",
+            "gaps_conservation",
+            "paper_conservation",
+            "historical_dag_fields",
+            "snapshot_scope"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
           "zero_sorry": true,
           "zero_classical_choice": true,
-          "source_file_exists": false,
-          "receipt_file_exists": false
+          "source_file_exists": true,
+          "receipt_file_exists": true
         },
         "mechanization": {
-          "status": "MISSING",
-          "language": null,
-          "scripts_count": 0,
-          "scripts": [],
-          "all_scripts_exist": false,
-          "presence_status": "NONE",
-          "execution_status": null,
-          "verification_status": null,
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/cognitive_warfare/tests/m35_archive_owed_census.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
           "gated_execution_status": "NONE",
           "gated_checks": [],
-          "ungated_checks": [],
-          "ungated_execution_evidence": null,
+          "ungated_checks": [
+            "code/cognitive_warfare/tests/m35_archive_owed_census.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 5,
           "doc_files": [
+            "dag/derivations/cw_migration/der_10586_archive_owed_census.md",
+            "dag/derivations/cw_migration/astra_DER-10586_audit.json",
             "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/inventory/summary.json",
             "dag/derivations/cw_migration/der_10568_bulk_registration.md",
             "atlas/atlas_claim_ledger.md"
@@ -277426,7 +277561,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277496,7 +277631,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277566,7 +277701,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277636,7 +277771,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277706,7 +277841,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277776,7 +277911,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277846,7 +277981,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277916,7 +278051,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -277986,7 +278121,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278056,7 +278191,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278126,7 +278261,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278196,7 +278331,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278266,7 +278401,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278336,7 +278471,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278406,7 +278541,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278476,7 +278611,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278546,7 +278681,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278616,7 +278751,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278686,7 +278821,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278756,7 +278891,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278826,7 +278961,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278896,7 +279031,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -278966,7 +279101,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279036,7 +279171,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279106,7 +279241,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279176,7 +279311,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279246,7 +279381,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279316,7 +279451,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279386,7 +279521,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279456,7 +279591,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279526,7 +279661,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279596,7 +279731,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279666,7 +279801,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279736,7 +279871,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279806,7 +279941,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279876,7 +280011,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -279946,7 +280081,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280016,7 +280151,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280081,7 +280216,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280146,7 +280281,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280211,7 +280346,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280276,7 +280411,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280341,7 +280476,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280406,7 +280541,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280471,7 +280606,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280538,7 +280673,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280605,7 +280740,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280672,7 +280807,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280739,7 +280874,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280806,7 +280941,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280872,7 +281007,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/README.md"
+            "atlas/archive/100_lggr/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -280937,7 +281072,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/README.md"
+            "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281002,7 +281137,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/020_lggr_ii_organizational_gluing/README.md"
+            "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281067,7 +281202,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/030_lggr_iii_epk_gtla_overlay/README.md"
+            "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281132,7 +281267,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md"
+            "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281197,7 +281332,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/050_lggr_v_local_green_global_red/README.md"
+            "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281262,7 +281397,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md"
+            "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281327,7 +281462,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md"
+            "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281392,7 +281527,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md"
+            "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281457,7 +281592,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/090_representation_abundance_is_not_physical_authority/README.md"
+            "atlas/archive/100_lggr/090_representation_abundance_is_not_physical_authority/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281522,7 +281657,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/100_role_non_impersonation_and_authority_preservation/README.md"
+            "atlas/archive/100_lggr/100_role_non_impersonation_and_authority_preservation/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281587,7 +281722,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/110_conditional_density_lift_and_dual_witness_xi_functional/README.md"
+            "atlas/archive/100_lggr/110_conditional_density_lift_and_dual_witness_xi_functional/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281652,7 +281787,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/120_operator_lifts_trace_metrics_and_representation_limits/README.md"
+            "atlas/archive/100_lggr/120_operator_lifts_trace_metrics_and_representation_limits/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281717,7 +281852,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md"
+            "atlas/archive/100_lggr/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281782,7 +281917,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/140_observer_robust_control_of_obstruction_diagnostics/README.md"
+            "atlas/archive/100_lggr/140_observer_robust_control_of_obstruction_diagnostics/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281847,7 +281982,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md"
+            "atlas/archive/100_lggr/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281912,7 +282047,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md"
+            "atlas/archive/100_lggr/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -281977,7 +282112,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/170_finite_authority_and_non_terminal_computation/README.md"
+            "atlas/archive/100_lggr/170_finite_authority_and_non_terminal_computation/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -282042,7 +282177,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/180_the_anomalon_boundary/README.md"
+            "atlas/archive/100_lggr/180_the_anomalon_boundary/README.md"
           ],
           "research_map_refs": [
             "LGGR",
@@ -282107,7 +282242,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-            "atlas/archive/040_lggr/190_authority_firewall_and_verification_limits/README.md"
+            "atlas/archive/100_lggr/190_authority_firewall_and_verification_limits/README.md"
           ],
           "research_map_refs": [
             "LGGR",

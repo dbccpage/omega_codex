@@ -69,9 +69,15 @@ omissions. No DER-10535 series numeral changes.
 4. **Next test needed:** In `lean4/`, run
    `lake env lean CognitiveWarfare/Source/UnitCatalogue.lean` with Lean 4.33.0
    and retain the per-theorem output, accepting only dependencies within
-   `{propext, Quot.sound}`. From the repository root, run
-   `cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test unit_catalogue`.
-   Attach the receipts and bind the test path before changing node status.
+   `{propext, Quot.sound}`. From the repository root, run the replay below.
    To explain the gap by ID, separately pin the reviewed ID list, specify
    the common key, and compute both directed set differences.
+
+## Replay from the repository root
+
+```powershell
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.UnitCatalogue --verify-receipt dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json
+$env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
+cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test unit_catalogue
+```
 
