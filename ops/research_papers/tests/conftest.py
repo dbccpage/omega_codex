@@ -2,10 +2,16 @@
 
 from __future__ import annotations
 
+import sys
 import tempfile
 from pathlib import Path
 
 import pytest
+
+from ops import research_papers
+
+# The imported tests resolve the package under its historical Anomalon name.
+sys.modules.setdefault("omega_engine_research_papers", research_papers)
 
 # Composition root for the tests: importing it registers the native paper-rules adapter.
 import omega_engine_research_papers.infrastructure.rules  # noqa: F401
