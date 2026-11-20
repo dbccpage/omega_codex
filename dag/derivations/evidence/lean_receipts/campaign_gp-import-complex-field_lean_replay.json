@@ -1,0 +1,531 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T22:55:10.556351+00:00",
+  "reviewed_pr": 390,
+  "reviewed_head": "23573dbba26fd9334a870016ff25821a0d4ae933",
+  "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+  "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit390.lean"
+    ],
+    "cwd": "/workspace/review-pr390/core-replay",
+    "results": [
+      {
+        "module": "ComplexFieldImport",
+        "dag_node": "GP-IMPORT-COMPLEX-FIELD",
+        "source": "lean4/ComplexFieldImport.lean",
+        "sha256": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
+        "sha256_after_build": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ComplexFieldImport.gNorm_mul",
+          "ComplexFieldImport.int_sq_nonneg",
+          "ComplexFieldImport.gNorm_eq_zero_iff",
+          "ComplexFieldImport.gMul_eq_zero",
+          "ComplexFieldImport.onePlusI_mul_coords",
+          "ComplexFieldImport.onePlusI_mul_ne_one",
+          "ComplexFieldImport.gMul_comm",
+          "ComplexFieldImport.onePlusI_not_unit",
+          "ComplexFieldImport.intSqNeFive",
+          "ComplexFieldImport.twice_sub_one_sq",
+          "ComplexFieldImport.gauss_sq_ne_succ",
+          "ComplexFieldImport.gMul_zero_left",
+          "ComplexFieldImport.gMul_zero_right",
+          "ComplexFieldImport.gMul_one_left",
+          "ComplexFieldImport.gAdd_zero_left",
+          "ComplexFieldImport.gMul_add_left",
+          "ComplexFieldImport.gMul_assoc",
+          "ComplexFieldImport.gMul_sub_left",
+          "ComplexFieldImport.gSub_eq_zero_iff",
+          "ComplexFieldImport.fib_mulVec",
+          "ComplexFieldImport.fib_no_gauss_eigenpair",
+          "ComplexFieldImport.gAdd",
+          "ComplexFieldImport.gSub",
+          "ComplexFieldImport.gMul",
+          "ComplexFieldImport.gConj",
+          "ComplexFieldImport.gZero",
+          "ComplexFieldImport.gOne",
+          "ComplexFieldImport.gSq",
+          "ComplexFieldImport.gNorm",
+          "ComplexFieldImport.fib",
+          "ComplexFieldImport.mulVec",
+          "ComplexFieldImport.scaleVec",
+          "ComplexFieldImport.fib_conjugate_transpose"
+        ],
+        "axioms": {
+          "ComplexFieldImport.gNorm_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.int_sq_nonneg": [
+            "propext"
+          ],
+          "ComplexFieldImport.gNorm_eq_zero_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_eq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.onePlusI_mul_coords": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.onePlusI_mul_ne_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_comm": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.onePlusI_not_unit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.intSqNeFive": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.twice_sub_one_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gauss_sq_ne_succ": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_zero_left": [
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_zero_right": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_one_left": [
+            "propext"
+          ],
+          "ComplexFieldImport.gAdd_zero_left": [
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_add_left": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_assoc": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gMul_sub_left": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gSub_eq_zero_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.fib_mulVec": [
+            "propext"
+          ],
+          "ComplexFieldImport.fib_no_gauss_eigenpair": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComplexFieldImport.gAdd": [],
+          "ComplexFieldImport.gSub": [],
+          "ComplexFieldImport.gMul": [],
+          "ComplexFieldImport.gConj": [],
+          "ComplexFieldImport.gZero": [],
+          "ComplexFieldImport.gOne": [],
+          "ComplexFieldImport.gSq": [],
+          "ComplexFieldImport.gNorm": [],
+          "ComplexFieldImport.fib": [],
+          "ComplexFieldImport.mulVec": [],
+          "ComplexFieldImport.scaleVec": [],
+          "ComplexFieldImport.fib_conjugate_transpose": []
+        },
+        "output": "'ComplexFieldImport.gAdd' does not depend on any axioms\n'ComplexFieldImport.gSub' does not depend on any axioms\n'ComplexFieldImport.gMul' does not depend on any axioms\n'ComplexFieldImport.gConj' does not depend on any axioms\n'ComplexFieldImport.gZero' does not depend on any axioms\n'ComplexFieldImport.gOne' does not depend on any axioms\n'ComplexFieldImport.gSq' does not depend on any axioms\n'ComplexFieldImport.gNorm' does not depend on any axioms\n'ComplexFieldImport.gNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.int_sq_nonneg' depends on axioms: [propext]\n'ComplexFieldImport.gNorm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_not_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.intSqNeFive' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.twice_sub_one_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gauss_sq_ne_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_one_left' depends on axioms: [propext]\n'ComplexFieldImport.gAdd_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gSub_eq_zero_iff' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.fib' does not depend on any axioms\n'ComplexFieldImport.mulVec' does not depend on any axioms\n'ComplexFieldImport.scaleVec' does not depend on any axioms\n'ComplexFieldImport.fib_conjugate_transpose' does not depend on any axioms\n'ComplexFieldImport.fib_mulVec' depends on axioms: [propext]\n'ComplexFieldImport.fib_no_gauss_eigenpair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "ComplexFieldImport"
+    ],
+    "exit_code": 0,
+    "seconds": 0.757,
+    "output": "ℹ [2/3] Built ComplexFieldImport (633ms)\ninfo: ComplexFieldImport.lean:255:0: 'ComplexFieldImport.onePlusI_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:256:0: 'ComplexFieldImport.onePlusI_mul_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:257:0: 'ComplexFieldImport.onePlusI_not_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:258:0: 'ComplexFieldImport.gNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:259:0: 'ComplexFieldImport.intSqNeFive' depends on axioms: [propext, Quot.sound]\ninfo: ComplexFieldImport.lean:260:0: 'ComplexFieldImport.gauss_sq_ne_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:261:0: 'ComplexFieldImport.fib_conjugate_transpose' does not depend on any axioms\ninfo: ComplexFieldImport.lean:262:0: 'ComplexFieldImport.fib_mulVec' depends on axioms: [propext]\ninfo: ComplexFieldImport.lean:263:0: 'ComplexFieldImport.fib_no_gauss_eigenpair' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3 jobs).\ninfo: review_pr390: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/review-round2/independent-venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/gp-import-complex-field.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.347,
+    "output": "gp-import-complex-field failures=0 coords=2 parity_cases=1250 small_squares=4,1,0,1,4 char_gap=5 witness_product=1,1 witness_image=0,0,1,0\n"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit390.lean"
+    ],
+    "cwd": "/workspace/review-pr390/core-replay",
+    "input_path": "Audit390.lean",
+    "input_contents": "import ComplexFieldImport\n#print axioms ComplexFieldImport.gAdd\n#print axioms ComplexFieldImport.gSub\n#print axioms ComplexFieldImport.gMul\n#print axioms ComplexFieldImport.gConj\n#print axioms ComplexFieldImport.gZero\n#print axioms ComplexFieldImport.gOne\n#print axioms ComplexFieldImport.gSq\n#print axioms ComplexFieldImport.gNorm\n#print axioms ComplexFieldImport.gNorm_mul\n#print axioms ComplexFieldImport.int_sq_nonneg\n#print axioms ComplexFieldImport.gNorm_eq_zero_iff\n#print axioms ComplexFieldImport.gMul_eq_zero\n#print axioms ComplexFieldImport.onePlusI_mul_coords\n#print axioms ComplexFieldImport.onePlusI_mul_ne_one\n#print axioms ComplexFieldImport.gMul_comm\n#print axioms ComplexFieldImport.onePlusI_not_unit\n#print axioms ComplexFieldImport.intSqNeFive\n#print axioms ComplexFieldImport.twice_sub_one_sq\n#print axioms ComplexFieldImport.gauss_sq_ne_succ\n#print axioms ComplexFieldImport.gMul_zero_left\n#print axioms ComplexFieldImport.gMul_zero_right\n#print axioms ComplexFieldImport.gMul_one_left\n#print axioms ComplexFieldImport.gAdd_zero_left\n#print axioms ComplexFieldImport.gMul_add_left\n#print axioms ComplexFieldImport.gMul_assoc\n#print axioms ComplexFieldImport.gMul_sub_left\n#print axioms ComplexFieldImport.gSub_eq_zero_iff\n#print axioms ComplexFieldImport.fib\n#print axioms ComplexFieldImport.mulVec\n#print axioms ComplexFieldImport.scaleVec\n#print axioms ComplexFieldImport.fib_conjugate_transpose\n#print axioms ComplexFieldImport.fib_mulVec\n#print axioms ComplexFieldImport.fib_no_gauss_eigenpair\n",
+    "input_sha256": "dc096c3ae9fa7939821711843450be064fc30f6f326dcadbc1c27f31fb5bfab1",
+    "exit_code": 0,
+    "output": "'ComplexFieldImport.gAdd' does not depend on any axioms\n'ComplexFieldImport.gSub' does not depend on any axioms\n'ComplexFieldImport.gMul' does not depend on any axioms\n'ComplexFieldImport.gConj' does not depend on any axioms\n'ComplexFieldImport.gZero' does not depend on any axioms\n'ComplexFieldImport.gOne' does not depend on any axioms\n'ComplexFieldImport.gSq' does not depend on any axioms\n'ComplexFieldImport.gNorm' does not depend on any axioms\n'ComplexFieldImport.gNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.int_sq_nonneg' depends on axioms: [propext]\n'ComplexFieldImport.gNorm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_not_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.intSqNeFive' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.twice_sub_one_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gauss_sq_ne_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_one_left' depends on axioms: [propext]\n'ComplexFieldImport.gAdd_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gSub_eq_zero_iff' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.fib' does not depend on any axioms\n'ComplexFieldImport.mulVec' does not depend on any axioms\n'ComplexFieldImport.scaleVec' does not depend on any axioms\n'ComplexFieldImport.fib_conjugate_transpose' does not depend on any axioms\n'ComplexFieldImport.fib_mulVec' depends on axioms: [propext]\n'ComplexFieldImport.fib_no_gauss_eigenpair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+  "scratch_package": {
+    "lakefile": "name = \"review_pr390\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"ComplexFieldImport\"\n",
+    "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+  },
+  "independent_check_sha256": "afa9251fba92e70023b56d0641b6b021a7043c3364ff7bd6ce18ad040646cdad",
+  "independent_check_checked_at": "2026-10-25T23:15:49.896932+00:00",
+  "proof_replay_reused": "Exact Lean source and axiom audit unchanged; this follow-up refreshes only the independent checker.",
+  "superseded_receipt": {
+    "schema_version": "campaign_lean_replay.v1",
+    "authority_effect": "None",
+    "checked_at": "2026-10-25T22:55:10.556351+00:00",
+    "reviewed_pr": 390,
+    "reviewed_head": "23573dbba26fd9334a870016ff25821a0d4ae933",
+    "source_state": "Integrated repairs; source SHA-256 is authoritative.",
+    "proof_boundary": "Scoped claims only. Named hypotheses and broader obligations remain explicit; no original broad target closure is inferred.",
+    "lean_replay": {
+      "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "mathlib_source_sha": null,
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "Audit390.lean"
+      ],
+      "cwd": "/workspace/review-pr390/core-replay",
+      "results": [
+        {
+          "module": "ComplexFieldImport",
+          "dag_node": "GP-IMPORT-COMPLEX-FIELD",
+          "source": "lean4/ComplexFieldImport.lean",
+          "sha256": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
+          "sha256_after_build": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
+          "source_unchanged_during_build": true,
+          "exit_code": 0,
+          "admission_scan_passed": true,
+          "axiom_audit_passed": true,
+          "built_successfully": true,
+          "anchors": [
+            "ComplexFieldImport.gNorm_mul",
+            "ComplexFieldImport.int_sq_nonneg",
+            "ComplexFieldImport.gNorm_eq_zero_iff",
+            "ComplexFieldImport.gMul_eq_zero",
+            "ComplexFieldImport.onePlusI_mul_coords",
+            "ComplexFieldImport.onePlusI_mul_ne_one",
+            "ComplexFieldImport.gMul_comm",
+            "ComplexFieldImport.onePlusI_not_unit",
+            "ComplexFieldImport.intSqNeFive",
+            "ComplexFieldImport.twice_sub_one_sq",
+            "ComplexFieldImport.gauss_sq_ne_succ",
+            "ComplexFieldImport.gMul_zero_left",
+            "ComplexFieldImport.gMul_zero_right",
+            "ComplexFieldImport.gMul_one_left",
+            "ComplexFieldImport.gAdd_zero_left",
+            "ComplexFieldImport.gMul_add_left",
+            "ComplexFieldImport.gMul_assoc",
+            "ComplexFieldImport.gMul_sub_left",
+            "ComplexFieldImport.gSub_eq_zero_iff",
+            "ComplexFieldImport.fib_mulVec",
+            "ComplexFieldImport.fib_no_gauss_eigenpair",
+            "ComplexFieldImport.gAdd",
+            "ComplexFieldImport.gSub",
+            "ComplexFieldImport.gMul",
+            "ComplexFieldImport.gConj",
+            "ComplexFieldImport.gZero",
+            "ComplexFieldImport.gOne",
+            "ComplexFieldImport.gSq",
+            "ComplexFieldImport.gNorm",
+            "ComplexFieldImport.fib",
+            "ComplexFieldImport.mulVec",
+            "ComplexFieldImport.scaleVec",
+            "ComplexFieldImport.fib_conjugate_transpose"
+          ],
+          "axioms": {
+            "ComplexFieldImport.gNorm_mul": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.int_sq_nonneg": [
+              "propext"
+            ],
+            "ComplexFieldImport.gNorm_eq_zero_iff": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_eq_zero": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.onePlusI_mul_coords": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.onePlusI_mul_ne_one": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_comm": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.onePlusI_not_unit": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.intSqNeFive": [
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.twice_sub_one_sq": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gauss_sq_ne_succ": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_zero_left": [
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_zero_right": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_one_left": [
+              "propext"
+            ],
+            "ComplexFieldImport.gAdd_zero_left": [
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_add_left": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_assoc": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gMul_sub_left": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gSub_eq_zero_iff": [
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.fib_mulVec": [
+              "propext"
+            ],
+            "ComplexFieldImport.fib_no_gauss_eigenpair": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "ComplexFieldImport.gAdd": [],
+            "ComplexFieldImport.gSub": [],
+            "ComplexFieldImport.gMul": [],
+            "ComplexFieldImport.gConj": [],
+            "ComplexFieldImport.gZero": [],
+            "ComplexFieldImport.gOne": [],
+            "ComplexFieldImport.gSq": [],
+            "ComplexFieldImport.gNorm": [],
+            "ComplexFieldImport.fib": [],
+            "ComplexFieldImport.mulVec": [],
+            "ComplexFieldImport.scaleVec": [],
+            "ComplexFieldImport.fib_conjugate_transpose": []
+          },
+          "output": "'ComplexFieldImport.gAdd' does not depend on any axioms\n'ComplexFieldImport.gSub' does not depend on any axioms\n'ComplexFieldImport.gMul' does not depend on any axioms\n'ComplexFieldImport.gConj' does not depend on any axioms\n'ComplexFieldImport.gZero' does not depend on any axioms\n'ComplexFieldImport.gOne' does not depend on any axioms\n'ComplexFieldImport.gSq' does not depend on any axioms\n'ComplexFieldImport.gNorm' does not depend on any axioms\n'ComplexFieldImport.gNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.int_sq_nonneg' depends on axioms: [propext]\n'ComplexFieldImport.gNorm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_not_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.intSqNeFive' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.twice_sub_one_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gauss_sq_ne_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_one_left' depends on axioms: [propext]\n'ComplexFieldImport.gAdd_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gSub_eq_zero_iff' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.fib' does not depend on any axioms\n'ComplexFieldImport.mulVec' does not depend on any axioms\n'ComplexFieldImport.scaleVec' does not depend on any axioms\n'ComplexFieldImport.fib_conjugate_transpose' does not depend on any axioms\n'ComplexFieldImport.fib_mulVec' depends on axioms: [propext]\n'ComplexFieldImport.fib_no_gauss_eigenpair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+        }
+      ]
+    },
+    "lake_build": {
+      "command": [
+        "lake",
+        "build",
+        "ComplexFieldImport"
+      ],
+      "exit_code": 0,
+      "seconds": 0.757,
+      "output": "ℹ [2/3] Built ComplexFieldImport (633ms)\ninfo: ComplexFieldImport.lean:255:0: 'ComplexFieldImport.onePlusI_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:256:0: 'ComplexFieldImport.onePlusI_mul_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:257:0: 'ComplexFieldImport.onePlusI_not_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:258:0: 'ComplexFieldImport.gNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:259:0: 'ComplexFieldImport.intSqNeFive' depends on axioms: [propext, Quot.sound]\ninfo: ComplexFieldImport.lean:260:0: 'ComplexFieldImport.gauss_sq_ne_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ComplexFieldImport.lean:261:0: 'ComplexFieldImport.fib_conjugate_transpose' does not depend on any axioms\ninfo: ComplexFieldImport.lean:262:0: 'ComplexFieldImport.fib_mulVec' depends on axioms: [propext]\ninfo: ComplexFieldImport.lean:263:0: 'ComplexFieldImport.fib_no_gauss_eigenpair' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3 jobs).\ninfo: review_pr390: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+    },
+    "independent_check": {
+      "command": [
+        "/workspace/review-round2/independent-venv/bin/python",
+        "-I",
+        "-X",
+        "utf8",
+        "checks/independent/gp-import-complex-field.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.344,
+      "output": "gp-import-complex-field failures=0 coords=2 parity_unit=1 small_squares=4,1,0,1,4 char_gap=5 witness_product=1,1 witness_image=0,0,1,0\n"
+    },
+    "axiom_audit": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "Audit390.lean"
+      ],
+      "cwd": "/workspace/review-pr390/core-replay",
+      "input_path": "Audit390.lean",
+      "input_contents": "import ComplexFieldImport\n#print axioms ComplexFieldImport.gAdd\n#print axioms ComplexFieldImport.gSub\n#print axioms ComplexFieldImport.gMul\n#print axioms ComplexFieldImport.gConj\n#print axioms ComplexFieldImport.gZero\n#print axioms ComplexFieldImport.gOne\n#print axioms ComplexFieldImport.gSq\n#print axioms ComplexFieldImport.gNorm\n#print axioms ComplexFieldImport.gNorm_mul\n#print axioms ComplexFieldImport.int_sq_nonneg\n#print axioms ComplexFieldImport.gNorm_eq_zero_iff\n#print axioms ComplexFieldImport.gMul_eq_zero\n#print axioms ComplexFieldImport.onePlusI_mul_coords\n#print axioms ComplexFieldImport.onePlusI_mul_ne_one\n#print axioms ComplexFieldImport.gMul_comm\n#print axioms ComplexFieldImport.onePlusI_not_unit\n#print axioms ComplexFieldImport.intSqNeFive\n#print axioms ComplexFieldImport.twice_sub_one_sq\n#print axioms ComplexFieldImport.gauss_sq_ne_succ\n#print axioms ComplexFieldImport.gMul_zero_left\n#print axioms ComplexFieldImport.gMul_zero_right\n#print axioms ComplexFieldImport.gMul_one_left\n#print axioms ComplexFieldImport.gAdd_zero_left\n#print axioms ComplexFieldImport.gMul_add_left\n#print axioms ComplexFieldImport.gMul_assoc\n#print axioms ComplexFieldImport.gMul_sub_left\n#print axioms ComplexFieldImport.gSub_eq_zero_iff\n#print axioms ComplexFieldImport.fib\n#print axioms ComplexFieldImport.mulVec\n#print axioms ComplexFieldImport.scaleVec\n#print axioms ComplexFieldImport.fib_conjugate_transpose\n#print axioms ComplexFieldImport.fib_mulVec\n#print axioms ComplexFieldImport.fib_no_gauss_eigenpair\n",
+      "input_sha256": "dc096c3ae9fa7939821711843450be064fc30f6f326dcadbc1c27f31fb5bfab1",
+      "exit_code": 0,
+      "output": "'ComplexFieldImport.gAdd' does not depend on any axioms\n'ComplexFieldImport.gSub' does not depend on any axioms\n'ComplexFieldImport.gMul' does not depend on any axioms\n'ComplexFieldImport.gConj' does not depend on any axioms\n'ComplexFieldImport.gZero' does not depend on any axioms\n'ComplexFieldImport.gOne' does not depend on any axioms\n'ComplexFieldImport.gSq' does not depend on any axioms\n'ComplexFieldImport.gNorm' does not depend on any axioms\n'ComplexFieldImport.gNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.int_sq_nonneg' depends on axioms: [propext]\n'ComplexFieldImport.gNorm_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_coords' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_mul_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.onePlusI_not_unit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.intSqNeFive' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.twice_sub_one_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gauss_sq_ne_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_one_left' depends on axioms: [propext]\n'ComplexFieldImport.gAdd_zero_left' depends on axioms: [propext]\n'ComplexFieldImport.gMul_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gMul_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComplexFieldImport.gSub_eq_zero_iff' depends on axioms: [propext, Quot.sound]\n'ComplexFieldImport.fib' does not depend on any axioms\n'ComplexFieldImport.mulVec' does not depend on any axioms\n'ComplexFieldImport.scaleVec' does not depend on any axioms\n'ComplexFieldImport.fib_conjugate_transpose' does not depend on any axioms\n'ComplexFieldImport.fib_mulVec' depends on axioms: [propext]\n'ComplexFieldImport.fib_no_gauss_eigenpair' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "build_scope": "Targeted exact-source Lake package; full repository workspace not built.",
+    "scratch_package": {
+      "lakefile": "name = \"review_pr390\"\nversion = \"0.1.0\"\n\n[[lean_lib]]\nname = \"ComplexFieldImport\"\n",
+      "lean_toolchain": "leanprover/lean4:v4.35.0\n"
+    },
+    "superseded_receipt": {
+      "schema_version": "campaign_lean_replay.v1",
+      "authority_effect": "None",
+      "checked_at": "2026-10-25",
+      "source_base": "c50dc1b472596d1b5934408b00b9fbb72db91345",
+      "result": "Lean module ComplexFieldImport compiles under Lean 4.35.0. The library ComplexFieldImport is a non-default lean_lib in lean4/lakefile.lean. Every printed axiom list is a subset of propext, Classical.choice and Quot.sound. The module has no import.",
+      "proof_boundary": "The module records the coordinate product of 1+i with a+bi, both multiplication orders distinct from the real unit, conjugate symmetry of the matrix with row-major entries 0, 1, 1, 1, the column image (y, x+y), and that a nonzero column is not a Gaussian-integer eigenpair. A complete complex field and a spectral theorem for a general self-adjoint matrix are outside the module. AuthorityEffect: None.",
+      "lean_replay": {
+        "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+        "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+        "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+        "lakefile_sha256": "4c0be07e7671871a715b2c06603afe9585e27bf439578180728176d746f11d9b",
+        "library": "ComplexFieldImport (lean_lib in lean4/lakefile.lean; not a default target)",
+        "build_directory": "lean4/b",
+        "dependency_packages": "lean4/.lake/packages junction to the Mathlib v4.35.0 cache; the module has no import",
+        "command": "cd lean4 && lake build ComplexFieldImport",
+        "allowed_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "results": [
+          {
+            "module": "ComplexFieldImport",
+            "dag_node": "GP-IMPORT-COMPLEX-FIELD",
+            "source": "lean4/ComplexFieldImport.lean",
+            "sha256": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
+            "sha256_after_build": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
+            "source_unchanged_during_build": true,
+            "exit_code": 0,
+            "admission_scan_passed": true,
+            "axiom_audit_passed": true,
+            "anchors": [
+              "ComplexFieldImport.onePlusI_mul_coords",
+              "ComplexFieldImport.onePlusI_not_unit",
+              "ComplexFieldImport.fib_conjugate_transpose",
+              "ComplexFieldImport.fib_mulVec",
+              "ComplexFieldImport.fib_no_gauss_eigenpair"
+            ],
+            "anchors_reported": true,
+            "axioms": {
+              "ComplexFieldImport.onePlusI_mul_coords": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "ComplexFieldImport.onePlusI_mul_ne_one": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "ComplexFieldImport.onePlusI_not_unit": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "ComplexFieldImport.gNorm_mul": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "ComplexFieldImport.intSqNeFive": [
+                "Quot.sound",
+                "propext"
+              ],
+              "ComplexFieldImport.gauss_sq_ne_succ": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "ComplexFieldImport.fib_conjugate_transpose": [],
+              "ComplexFieldImport.fib_mulVec": [
+                "propext"
+              ],
+              "ComplexFieldImport.fib_no_gauss_eigenpair": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 3,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

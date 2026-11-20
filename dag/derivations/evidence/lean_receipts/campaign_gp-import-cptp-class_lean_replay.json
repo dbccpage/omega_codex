@@ -1,0 +1,76 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T05:31:23+00:00",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "proof_boundary": "Boolean collapse, an integer mass image, and four ancilla-false reversible dilations. The Hilbert-space channel class stays imported.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "5.0.0-src+eb6cafb",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": "cd lean4 && lake build CptpClassImport",
+    "results": [
+      {
+        "module": "CptpClassImport",
+        "dag_node": "GP-IMPORT-CPTP-CLASS",
+        "source": "lean4/CptpClassImport.lean",
+        "sha256": "41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409",
+        "sha256_after_build": "41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "CptpClassImport.collapse_both_false",
+          "CptpClassImport.collapse_labels_agree",
+          "CptpClassImport.collapse_no_two_sided_inverse",
+          "CptpClassImport.collapseMass_coords",
+          "CptpClassImport.collapseMass_preserves_sum",
+          "CptpClassImport.collapseMass_nonneg",
+          "CptpClassImport.collapseMass_two_three",
+          "CptpClassImport.prepared_is_false",
+          "CptpClassImport.four_maps_pairwise_unequal",
+          "CptpClassImport.four_named_are_dilations",
+          "CptpClassImport.every_dilation_agrees"
+        ],
+        "axioms": {
+          "CptpClassImport.collapse_both_false": [],
+          "CptpClassImport.collapse_labels_agree": [],
+          "CptpClassImport.collapse_no_two_sided_inverse": [],
+          "CptpClassImport.collapseMass_coords": [],
+          "CptpClassImport.collapseMass_preserves_sum": [],
+          "CptpClassImport.collapseMass_nonneg": [
+            "propext"
+          ],
+          "CptpClassImport.collapseMass_two_three": [],
+          "CptpClassImport.prepared_is_false": [],
+          "CptpClassImport.four_maps_pairwise_unequal": [],
+          "CptpClassImport.four_named_are_dilations": [],
+          "CptpClassImport.every_dilation_agrees": [
+            "propext"
+          ]
+        },
+        "output": "'CptpClassImport.collapse_both_false' does not depend on any axioms\n'CptpClassImport.collapse_labels_agree' does not depend on any axioms\n'CptpClassImport.collapse_no_two_sided_inverse' does not depend on any axioms\n'CptpClassImport.collapseMass_coords' does not depend on any axioms\n'CptpClassImport.collapseMass_preserves_sum' does not depend on any axioms\n'CptpClassImport.collapseMass_nonneg' depends on axioms: [propext]\n'CptpClassImport.collapseMass_two_three' does not depend on any axioms\n'CptpClassImport.prepared_is_false' does not depend on any axioms\n'CptpClassImport.four_maps_pairwise_unequal' does not depend on any axioms\n'CptpClassImport.four_named_are_dilations' does not depend on any axioms\n'CptpClassImport.every_dilation_agrees' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "CptpClassImport"
+    ],
+    "cwd": "lean4",
+    "exit_code": 0,
+    "seconds": 1.1
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
