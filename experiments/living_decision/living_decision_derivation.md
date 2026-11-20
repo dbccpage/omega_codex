@@ -5,7 +5,7 @@
 **Independent working derivation — November 19, 2026**  
 **For Jeremy. The [project claim ledger](../gerunds_reunion_astra/paper_claim_ledger.md) records the integrated results.**
 
-The [audited source](living_decision_derivation_audited_source.md) preserves the exact text cited by the [six-prompt audit](living_decision_reasoning_and_timing_audit.md).
+The [audited source](living_decision_derivation_audited_source.md) preserves the exact text cited by the [six-prompt audit](../gerunds_reunion_astra/docs/living_decision_reasoning_and_timing_audit.md).
 
 This document develops the encounter already proposed in our conversation. Its organizing question is:
 
