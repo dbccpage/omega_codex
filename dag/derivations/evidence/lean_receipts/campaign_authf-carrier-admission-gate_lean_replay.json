@@ -1,0 +1,55 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25",
+  "source_base": "7fa69d621c27bed7045d0b7fe34bbb1d34b27248",
+  "result": "Narrowed to one direct-candidate slice: record admission open, id AIT-DTM0, admission partial, syntax partial, execution partial, universality open, selected false. The 2026-10-25 lake build of CarrierAdmissionGate exited 0 in 11206 ms, with the module job at 742 ms. Both printed axiom lists are empty. The node stays OPEN.",
+  "proof_boundary": "This receipt records that lean4/CarrierAdmissionGate.lean type-checks and which axioms its print-axioms lines report. The recorded slice is those six strings and the false selected flag. No other candidate is constructed. The node stays OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "6e8527c3e150944d9745c8b867b09238d494e7e83aa41666b457aa219caa7126",
+    "library": "CarrierAdmissionGate (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build CarrierAdmissionGate",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "CarrierAdmissionGate",
+        "dag_node": "AUTHF-CARRIER-ADMISSION-GATE",
+        "source": "lean4/CarrierAdmissionGate.lean",
+        "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
+        "sha256_after_build": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 742,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "CarrierAdmissionGate.directCeilings",
+          "CarrierAdmissionGate.directNotSelected"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "CarrierAdmissionGate.directCeilings": [],
+          "CarrierAdmissionGate.directNotSelected": []
+        },
+        "output": "Built CarrierAdmissionGate (742ms). directCeilings does not depend on any axioms. directNotSelected does not depend on any axioms. Build completed successfully (3 jobs)."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
