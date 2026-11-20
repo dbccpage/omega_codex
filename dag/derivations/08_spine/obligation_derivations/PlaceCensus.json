@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/PlaceCensus.lean",
+  "source_sha256": "ea557f60e967d7099a2668577c7ef80695bd62b8943149c423d2508be2dff863",
+  "direct_imports": {
+    "lean4/PhaseKernels/PlaceCostP5.lean": "3f576b2e0024fff31d9ebb2b6459d664bd3a0eeb6234d774f933174d7e96b468"
+  },
+  "import_closure": {
+    "lean4/PhaseKernels/PlaceCostP5.lean": "3f576b2e0024fff31d9ebb2b6459d664bd3a0eeb6234d774f933174d7e96b468"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "dephased_mass_count": [],
+    "profile_count": [],
+    "match_cons": [],
+    "census_eq": [],
+    "accepted_count": [],
+    "supporting_tables": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
