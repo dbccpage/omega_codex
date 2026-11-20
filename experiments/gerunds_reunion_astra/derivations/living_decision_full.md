@@ -363,7 +363,7 @@ These are probabilities across the stated ensemble. They do not imply exactly se
 
 ### 5.3 Robustness of the prescribed procedure
 
-Let $\alpha$ be the actual probability of authenticated early receipt by Bob, with the same independent uniform inputs and shared preparation in either branch. Bob sees the flag. The crew sees $x$ and always measures. The original exact schedule has $\alpha=0$. Across all initiated trials the best classical score is $(3+\alpha)/4$ and the prescribed quantum score at visibility $v$ is $1/2+7v(1-\alpha)/20$. Its advantage requires $7v(1-\alpha)>5(1+\alpha)$, with a tie at $19/24$ for $v=1,\alpha=1/6$. If early probabilities are $1/4$ at $x=0$ and $3/4$ at $x=1$, the classical and fixed ideal scores are $15/16$ and $53/80$.
+Let $\alpha$ be the actual probability of authenticated early receipt by Bob, with the same independent uniform inputs and shared preparation in either branch. Bob sees the flag. The crew sees $x$ and always measures. The original exact schedule has $\alpha=0$. Across all initiated trials the best classical score is $(3+\alpha)/4$ and the prescribed quantum score at visibility $v$ is $1/2+7v(1-\alpha)/20$. Its advantage requires $7v(1-\alpha)>5(1+\alpha)$, with a tie at $19/24$ for $v=1,\alpha=1/6$. If the flag is drawn from $x$ alone with fresh randomness independent of $y$ and the shared resources, the early rates $1/4$ at $x=0$ and $3/4$ at $x=1$ give classical and fixed ideal scores $15/16$ and $53/80$.
 
 Under a different advance agreement Bob can use the crew’s same basis when early and XOR his outcome with $xy$. The ideal amended score is $17/20+3\alpha/20$, with an advantage $(1-\alpha)/10$. The canonical agreement retains the crew’s reason to switch policies. Actual $\alpha$, subjective $\kappa_x$ and local randomization have different roles. [Proof and trial terms](living_decision_derivation.md#early-arrival-and-visibility-under-the-prescribed-agreement)
 
@@ -372,10 +372,10 @@ Under a different advance agreement Bob can use the crew’s same basis when ear
 In the actual GR schedule, Bob takes Q. If the crew incorrectly expects the communicating branch, it sets a=0. Bob's quantum marginal is uniform, so
 
 \[
-P(a\oplus b=xy\mid a=0,\ \text{Bob takes Q})=1/2.
+P(a\oplus b=xy\mid x,\ \text{crew uses constant zero},\ \text{Bob takes Q})=1/2.
 \]
 
-This remains true if the crew makes a quantum measurement and discards its outcome. Its local choice does not change Bob's marginal.
+This value also holds if the crew discards its measurement outcome and always sends zero. When both wings use Q and the crew actually measures $a=0$, the conditional success is $4/5$ for $x=0$ and $9/10$ for $x=1$.
 
 | Complete situation | Ideal task success |
 | --- | ---: |
