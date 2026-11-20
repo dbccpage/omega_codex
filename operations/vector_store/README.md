@@ -173,3 +173,5 @@ python operations/vector_store/vector_store_workflow.py backfill-attributes
 4. **Idempotence & Rollover:**
    - Ingestion automatically routes to Store 2 (`vs_6aff20e304608191aae6483eab1d590b`).
    - If Store 2 reaches `9,950` files, `vector_store_workflow.py` will automatically provision `anomalon_vec_store_003` via OpenAI API and continue without data loss.
+
+The upload ledger matches the archived filenames and SHA-256 values of all 273 removed PDFs. Upload records alone do not certify successful indexing. The original papers, index and checksums are available in the [pinned Git archive](https://github.com/dbccpage/omega_codex/tree/c60083738f8ac35ddf85a890563cd84e41aa1dfd/atlas/archive/150_external_papers/010_relational).

@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 from dotenv import load_dotenv
-from openai import APIConnectionError, APITimeoutError, BadRequestError, InternalServerError, OpenAI, RateLimitError
+from openai import NotFoundError, PermissionDeniedError, APIConnectionError, APITimeoutError, BadRequestError, InternalServerError, OpenAI, RateLimitError
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent.parent
@@ -377,10 +377,17 @@ def _upload_single_item(
     reusable_by_key: dict[tuple[str, int], list[str]],
 ) -> tuple[CorpusItem, str, bool]:
     raw = item.local_md_path.read_bytes()
+    if _sha256_bytes(raw) != item.sha256:
+        raise ValueError(f"Source changed after staging: {item.upload_filename}")
     key = (item.upload_filename, len(raw))
     candidates = reusable_by_key.get(key)
-    if candidates:
-        return item, candidates[0], True
+    for fid in candidates or ():
+        try:
+            remote = _with_retry(lambda: client.files.content(fid).read(), f"verify {fid}")
+        except (BadRequestError, PermissionDeniedError, NotFoundError):
+            continue
+        if remote == raw:
+            return item, fid, True
 
     mime = "application/pdf" if item.upload_filename.lower().endswith(".pdf") else "text/markdown"
 
@@ -493,7 +500,7 @@ def cmd_sync(_args: argparse.Namespace) -> int:
     attached_file_ids: set[str] = set()
     attached_filenames: set[str] = set()
     file_store_map: dict[str, str] = {}
-    filename_to_fid: dict[str, str] = {}
+    attachments_by_name: dict[str, list[tuple[str, str]]] = defaultdict(list)
     cleaned_failed = 0
 
     for store_entry in cfg["stores"]:
@@ -519,7 +526,7 @@ def cmd_sync(_args: argparse.Namespace) -> int:
                     fobj = None
             if fobj is not None and fobj.filename:
                 attached_filenames.add(fobj.filename)
-                filename_to_fid[fobj.filename] = vf.id
+                attachments_by_name[fobj.filename].append((sid, vf.id))
 
     if cleaned_failed:
         print(f"Cleaned {cleaned_failed} failed/cancelled links before sync.", flush=True)
@@ -530,7 +537,7 @@ def cmd_sync(_args: argparse.Namespace) -> int:
             reusable_by_key.setdefault((fobj.filename, int(fobj.bytes)), []).append(fid)
 
     refresh_changed = getattr(_args, "refresh_changed", False)
-    ledger_sha_by_name: dict[str, str] = {}
+    ledger_sha_by_id: dict[str, str] = {}
     if refresh_changed and UPLOAD_LEDGER_PATH.exists():
         for line in UPLOAD_LEDGER_PATH.read_text(encoding="utf-8").splitlines():
             line = line.strip()
@@ -538,43 +545,27 @@ def cmd_sync(_args: argparse.Namespace) -> int:
                 continue
             try:
                 row = json.loads(line)
-                ledger_sha_by_name[row["upload_filename"]] = row.get("sha256", "")
+                ledger_sha_by_id[row["file_id"]] = row.get("sha256", "")
             except Exception:
                 pass
 
     queue: list[CorpusItem] = []
     skipped_existing_ana = 0
     refreshed_count = 0
-    for item in ana_items:
-        if item.upload_filename in attached_filenames:
-            if refresh_changed and ledger_sha_by_name.get(item.upload_filename) != item.sha256:
-                old_fid = filename_to_fid.get(item.upload_filename)
-                if old_fid and old_fid in file_store_map:
-                    _with_retry(
-                        lambda fid=old_fid, s=file_store_map[old_fid]: client.vector_stores.files.delete(file_id=fid, vector_store_id=s),
-                        f"delete modified {old_fid} from {file_store_map[old_fid]}",
-                    )
+    stale_links: dict[str, list[tuple[str, str]]] = {}
+    for corpus, items in (("ana", ana_items), ("repo", repo_items)):
+        for item in items:
+            links = attachments_by_name.get(item.upload_filename, [])
+            if links:
+                if not refresh_changed or all(ledger_sha_by_id.get(fid) == item.sha256 for _, fid in links):
+                    if corpus == "ana":
+                        skipped_existing_ana += 1
+                    else:
+                        skipped_existing_repo += 1
+                    continue
+                stale_links[item.upload_filename] = links
                 refreshed_count += 1
-            else:
-                skipped_existing_ana += 1
-                continue
-        queue.append(item)
-
-    skipped_existing_repo = 0
-    for item in repo_items:
-        if item.upload_filename in attached_filenames:
-            if refresh_changed and ledger_sha_by_name.get(item.upload_filename) != item.sha256:
-                old_fid = filename_to_fid.get(item.upload_filename)
-                if old_fid and old_fid in file_store_map:
-                    _with_retry(
-                        lambda fid=old_fid, s=file_store_map[old_fid]: client.vector_stores.files.delete(file_id=fid, vector_store_id=s),
-                        f"delete modified {old_fid} from {file_store_map[old_fid]}",
-                    )
-                refreshed_count += 1
-            else:
-                skipped_existing_repo += 1
-                continue
-        queue.append(item)
+            queue.append(item)
 
     SKIPPED_DUPS_PATH.write_text("[]\n", encoding="utf-8")
     print(
@@ -617,7 +608,6 @@ def cmd_sync(_args: argparse.Namespace) -> int:
                         "reused": reused,
                     }
                 )
-        _append_ledger_rows(ledger_rows)
 
         # Preserve deterministic ordering when building the batch payload.
         fid_by_name = {item.upload_filename: fid for item, fid in uploaded_pairs}
@@ -626,49 +616,23 @@ def cmd_sync(_args: argparse.Namespace) -> int:
         used_sid, batch = _attach_wave_with_rollover(client, cfg, active_sid, ordered_wave)
         min_known_counts[used_sid] = min_known_counts.get(used_sid, 0) + len(ordered_wave)
         final_batch = _poll_batch(client, used_sid, batch.id)
+        if final_batch.status != "completed" or final_batch.file_counts.completed != len(ordered_wave):
+            print(f"Attachment batch {batch.id} incomplete: {final_batch.status} {final_batch.file_counts}", file=sys.stderr)
+            return 1
+        _append_ledger_rows(ledger_rows)
+        for item, fid in ordered_wave:
+            for old_sid, old_fid in stale_links.get(item.upload_filename, []):
+                if (old_sid, old_fid) != (used_sid, fid):
+                    _with_retry(
+                        lambda sid=old_sid, previous=old_fid: client.vector_stores.files.delete(file_id=previous, vector_store_id=sid),
+                        f"detach replaced {old_fid} from {old_sid}",
+                    )
         counts = final_batch.file_counts.to_dict()
         print(
             f"[Wave {wave_num}] store={used_sid} size={len(ordered_wave)} "
             f"progress={cursor}/{len(queue)} batch={final_batch.status} counts={counts}",
             flush=True,
         )
-
-        if int(final_batch.file_counts.failed) > 0:
-            bad_files = list(
-                client.vector_stores.file_batches.list_files(
-                    vector_store_id=used_sid,
-                    batch_id=final_batch.id,
-                    filter="failed",
-                    limit=100,
-                )
-            )
-            for bf in bad_files:
-                failed_attachments.append(
-                    {
-                        "store_id": used_sid,
-                        "batch_id": final_batch.id,
-                        "file_id": bf.id,
-                        "last_error": bf.last_error.to_dict() if bf.last_error else None,
-                    }
-                )
-            if len(failed_attachments) > max(10, int(0.01 * len(queue))):
-                SYNC_RECEIPT_PATH.write_text(
-                    json.dumps(
-                        {
-                            "aborted_at": datetime.now(timezone.utc).isoformat(),
-                            "reason": "failure_rate_exceeded_1_percent",
-                            "cursor": cursor,
-                            "queued_count": len(queue),
-                            "failed_attachments": failed_attachments,
-                        },
-                        indent=2,
-                    )
-                    + "\n",
-                    encoding="utf-8",
-                )
-                raise RuntimeError(
-                    f"Aborting sync: {len(failed_attachments)} failed attachments exceeded 1% threshold."
-                )
 
     final_stores = []
     for store_entry in cfg["stores"]:
@@ -1620,7 +1584,6 @@ def cmd_upload_dir(args: argparse.Namespace) -> int:
                         "reused": reused,
                     }
                 )
-        _append_ledger_rows(ledger_rows)
 
         fid_by_name = {item.upload_filename: fid for item, fid in uploaded_pairs}
         ordered_wave = [(item, fid_by_name[item.upload_filename]) for item in wave]
@@ -1628,6 +1591,10 @@ def cmd_upload_dir(args: argparse.Namespace) -> int:
         used_sid, batch = _attach_wave_with_rollover(client, cfg, active_sid, ordered_wave)
         min_known_counts[used_sid] = min_known_counts.get(used_sid, 0) + len(ordered_wave)
         final_batch = _poll_batch(client, used_sid, batch.id)
+        if final_batch.status != "completed" or final_batch.file_counts.completed != len(ordered_wave):
+            print(f"Attachment batch {batch.id} incomplete: {final_batch.status} {final_batch.file_counts}", file=sys.stderr)
+            return 1
+        _append_ledger_rows(ledger_rows)
         counts = final_batch.file_counts.to_dict()
         print(
             f"[Wave {wave_num}] store={used_sid} size={len(ordered_wave)} "
