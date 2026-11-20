@@ -1,0 +1,1936 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "FINITE_QM_STRUCTURE",
+  "result": "19 Lean module(s) cited by DAG nodes of stage FINITE_QM_STRUCTURE; 18 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "BuildabilitySetS",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM061-BUILDABILITY-SET-S"
+        ],
+        "dag_node_statuses": {
+          "DS-QM061-BUILDABILITY-SET-S": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/BuildabilitySetS.lean",
+        "sha256": "d9578faac630fc31ee86e257ee12ffe169c9e321d6f881f5d84a234b00fe54f6",
+        "sha256_after_build": "d9578faac630fc31ee86e257ee12ffe169c9e321d6f881f5d84a234b00fe54f6",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 12.45,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "s1_necessary",
+          "setS_satisfiable",
+          "useful_qc_iff_set_S"
+        ],
+        "cited_resolution": {
+          "s1_necessary": [
+            "InterferenceNonL1Resource.s1_necessary"
+          ],
+          "setS_satisfiable": [
+            "InterferenceNonL1Resource.setS_satisfiable"
+          ],
+          "useful_qc_iff_set_S": [
+            "InterferenceNonL1Resource.useful_qc_iff_set_S"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "InterferenceNonL1Resource.s1_necessary": [],
+          "InterferenceNonL1Resource.setS_satisfiable": [],
+          "InterferenceNonL1Resource.useful_qc_iff_set_S": []
+        },
+        "output": "Build completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\ts1_necessary\tInterferenceNonL1Resource.s1_necessary\t[]\nAX\tsetS_satisfiable\tInterferenceNonL1Resource.setS_satisfiable\t[]\nAX\tuseful_qc_iff_set_S\tInterferenceNonL1Resource.useful_qc_iff_set_S\t[]\n",
+        "build_command": "cd lean4 && lake build BuildabilitySetS",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-23T00:00:36Z"
+      },
+      {
+        "module": "ContextualityObstruction",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM073-FINITE-CHSH-AND-PR-BOX",
+          "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION",
+          "FQ-CONTEXTUALITY-CECH-F2"
+        ],
+        "dag_node_statuses": {
+          "DS-QM073-FINITE-CHSH-AND-PR-BOX": "PROVED_LEAN",
+          "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION": "PROVED_LEAN",
+          "FQ-CONTEXTUALITY-CECH-F2": "PROVED_LEAN"
+        },
+        "source": "lean4/ContextualityObstruction.lean",
+        "sha256": "712a6a817e5b6991910e8e6ed1a394997262e62b71fc89908426866e60773627",
+        "sha256_after_build": "712a6a817e5b6991910e8e6ed1a394997262e62b71fc89908426866e60773627",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 16.04,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "d0_of_global_section",
+          "differential_squares_to_zero",
+          "x1_has_no_global_section"
+        ],
+        "cited_resolution": {
+          "d0_of_global_section": [
+            "ContextualityObstruction.d0_of_global_section"
+          ],
+          "differential_squares_to_zero": [
+            "ContextualityObstruction.differential_squares_to_zero"
+          ],
+          "x1_has_no_global_section": [
+            "ContextualityObstruction.x1_has_no_global_section"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "ContextualityObstruction.d0_of_global_section": [
+            "propext"
+          ],
+          "ContextualityObstruction.differential_squares_to_zero": [
+            "propext"
+          ],
+          "ContextualityObstruction.x1_has_no_global_section": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built ContextualityObstruction (4.3s)\ninfo: ContextualityObstruction.lean:247:0: 'ContextualityObstruction.differential_squares_to_zero' depends on axioms: [propext]\ninfo: ContextualityObstruction.lean:248:0: 'ContextualityObstruction.d0_of_global_section' depends on axioms: [propext]\ninfo: ContextualityObstruction.lean:249:0: 'ContextualityObstruction.x2_global_section_valid' depends on axioms: [propext, Quot.sound]\ninfo: ContextualityObstruction.lean:250:0: 'ContextualityObstruction.x2_obstruction_vanishes' depends on axioms: [propext, Quot.sound]\ninfo: ContextualityObstruction.lean:251:0: 'ContextualityObstruction.x1_has_no_global_section' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\td0_of_global_section\tContextualityObstruction.d0_of_global_section\t[propext]\nAX\tdifferential_squares_to_zero\tContextualityObstruction.differential_squares_to_zero\t[propext]\nAX\tx1_has_no_global_section\tContextualityObstruction.x1_has_no_global_section\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build ContextualityObstruction",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:34:17Z"
+      },
+      {
+        "module": "DerivationDagQMClosure",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM021-IDEMPOTENT-CONDITIONING",
+          "DS-QM030-GRADED-PATHSUM",
+          "DS-QM030-TRANSFER-OPERATOR-SHADOW",
+          "DS-QM030-UNGRADED-OVERCOUNT",
+          "DS-QM032-CONTINUUM-LIMIT-CONDITIONAL",
+          "DS-QM032-FINITE-FEYNMAN-SHADOW",
+          "DS-QM033-SCHRODINGER-DISCRETE-COCHAIN",
+          "DS-QM034-035-050-051-095-RESERVED-STUBS",
+          "DS-QM040-GAUSSINT-LAMBDA-COMMUTATOR-WITNESS",
+          "DS-QM041-HEISENBERG-PICTURE-FINITE",
+          "DS-QM043-OFFDIAG-GLOBAL-WEIGHT-IDENTITY",
+          "DS-QM060-SUPERPOSITION-QUOTIENT-FIBER",
+          "DS-QM061-BUILDABILITY-SET-S",
+          "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE",
+          "DS-QM062-U1-SELECTOR-LAYERS",
+          "DS-QM063-HOLONOMY-COHERENT-INTENSITY",
+          "DS-QM064-074-083-ANNEX-REDIRECT-ROWS",
+          "DS-QM070-PRODUCT-NONFACTORIZATION",
+          "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS",
+          "DS-QM072-QUBIT-SUPERPOSITION-OBSTRUCTED",
+          "DS-QM073-BELL-THEOREM-OBSTRUCTED",
+          "DS-QM073-FINITE-CHSH-AND-PR-BOX",
+          "DS-QM074-NO-SIGNALING-MARGINAL",
+          "DS-QM080-081-TRACE-NORM-CONDITIONAL-SELECTION",
+          "DS-QM080-IMPORT-FREE-TRACE-NORM-CORE",
+          "DS-QM081-STOCHASTIC-L1-CONTRACTION",
+          "DS-QM082-STOCHASTIC-KERNEL-CPTP-DIAGONAL",
+          "DS-QM090-092-AUTHORITY-FIREWALL",
+          "DS-QM090-093-O022-REGISTRY-RELATIVE-MINIMALITY",
+          "DS-QM090-093-QM-UNIQUENESS-TIER3",
+          "DS-QM093-QUANTUM-COCHAIN-D1D0-ZERO",
+          "DS-QM093-SURVIVAL-THEOREM",
+          "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
+          "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE",
+          "DS-QM102-SYNDROME-CAPACITY-BOUND",
+          "DS-QM103-SHOW-THE-PACKET-PROTOCOL",
+          "DS-QM110-111-LQG-GR-KINEMATICAL-SHADOWS",
+          "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION",
+          "DS-QM206-BOUNDARY-SYNTHESIS",
+          "DS-QM207-211-FIVE-IMPORT-CASCADE",
+          "DS-QM212-MAJORANA-PROBLEM",
+          "FQ-BELL-CLASSICAL-JOINT-EXTENSION",
+          "FQ-BELL-RATIONAL-VIOLATION-14-5",
+          "FQ-BORN-NORMALIZATION-REDUNDANCY",
+          "FQ-BUSCH-EFFECT-FRAME",
+          "FQ-CABELLO-FRAME-POLYTOPE-146",
+          "FQ-CARRIER-CONTRACT-V2",
+          "FQ-CPTP-CLASS-DEFINITION",
+          "FQ-DISCRETE-DYNAMICS-DICHOTOMY",
+          "FQ-DISCRETE-TIME-STONE-AMBIGUITY",
+          "FQ-ENTROPY-DICHOTOMY-BAKER",
+          "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY",
+          "FQ-FIVE-IMPORT-PROXY-SEPARATION",
+          "FQ-GAP-BORN-UNIQUENESS-GLEASON",
+          "FQ-GAP-CONTINUUM-HILBERT-LIFT",
+          "FQ-GAP-REAL-EMBEDDING-CHOICE",
+          "FQ-GAP-STONE-CONTINUOUS-TIME",
+          "FQ-GAP-TENSOR-UNIQUENESS",
+          "FQ-GAP-U1-CIRCLE",
+          "FQ-IMPL-F64-GATING",
+          "FQ-IMPL-PAIRING-AUDIT",
+          "FQ-IMPL-REALIFICATION-ADAPTER",
+          "FQ-IMPL-WDP-AMPLITUDE-BRIDGE",
+          "FQ-PHASE-BLIND-DESCENT-ZERO-RETAINED",
+          "FQ-PHASE-FIBER-QUOTIENT",
+          "FQ-POWER-RULE-P2-SELECTION",
+          "FQ-PRIM-TO-QM-SELECTION-OPEN",
+          "FQ-PRIMDIFF-QUOTIENT-KERNEL",
+          "FQ-QM207-231-FINITE-MAP-CONTROLS",
+          "FQ-SORKIN-READOUT-CLASS-QM208",
+          "FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY",
+          "FQ-TRACE-ZERO-DUALITY-K23",
+          "FQ-TSIRELSON-SOS-Q-SQRT2",
+          "FQ-U1-TRANSPORT-N-TORSION",
+          "FQ-WEYL-FINITE-SCHRODINGER-IRREDUCIBILITY",
+          "GP-DROP-ONE-CENSUS",
+          "GP-FIN-GAUSS-MATRIX-ALGEBRA",
+          "GP-GAP-EXACT-DUALITY",
+          "IMPL-LGGR-FINITE-RESULTS-LEAN",
+          "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009",
+          "L1-FRAMEWORK-KKT-CERT",
+          "L1-GS000-EDGEWISE-L1",
+          "L1-GS001-GAUGE-L1",
+          "L1-IMP-COMPLEX-FIELD",
+          "L1-IMP-HILBERT-INNER-PRODUCT",
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY",
+          "L1-OPERATOR-LIFT-TRACE-EMBED-013",
+          "L1-QM002-O022A-PHI1-QUOTIENT",
+          "L1-QM003-C17-COMPOSABLE-FACTORIZATION",
+          "L1-QM020-C10-BRANCH-LOCALIZATION",
+          "L1-QM020-THM1-DIRECT-NORMALIZATION",
+          "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT",
+          "L1-QM020-THM3-ROW-SPARSITY",
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY",
+          "L1-QM020-THM5-PHASE-AVERAGED-SHADOW",
+          "L1-QM020-THM6-P1-SCOPE-FENCE",
+          "L1-QM020-THM7-REPRESENTATION-CAPACITY",
+          "L1-QM121-LADDER-RUNGS-2-6",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE",
+          "L1-QM122-CIRCLE-SELECTOR-BOUNDARY",
+          "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED",
+          "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE",
+          "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
+          "L1-WDP-CH08-C01-REPLICA-L1",
+          "L1-WDP-REALIFICATION-J",
+          "L1-WDP-WINDOW-PHI1-GAMMA2",
+          "L1-WDP-WITNESS-MASS",
+          "PG-ADMISSION-FLOOR",
+          "PG-CHAIN-RETRACTION",
+          "PG-COLLAPSE-BARRIER",
+          "PG-DEMAND-ACCOUNTING",
+          "PG-FREE-MONOID-NONISO",
+          "PG-GEN-REGIME-EVENTS",
+          "PG-GEN-REWRITING-COMMUTATION",
+          "PG-HISTORY-REPORT-CRITERION",
+          "PG-INERT-DIAMOND",
+          "PG-MSS0-ONLY-DIAMOND",
+          "PG-OBLIGATION-MONOID",
+          "PG-OLD-IMAGE-INJECTIVE",
+          "PG-PRIMDIFF-AXIOMS",
+          "PG-REFINE-SEPARATES",
+          "PG-SIX-OPERATIONS",
+          "PG-SN-CARRIER",
+          "PG-WDP-DEGREE1-WINDOW",
+          "PG-WDP-DIAGNOSTIC-NOT-ROUTING",
+          "PG-WDP-GROWTH-NO-REPAIR",
+          "PG-WDP-PROTECTED-QUESTIONS",
+          "PG-WDP-QUOTIENT-EXACT-SEQUENCE"
+        ],
+        "dag_node_statuses": {
+          "DS-QM021-IDEMPOTENT-CONDITIONING": "COMPUTATIONALLY_CHECKED",
+          "DS-QM030-GRADED-PATHSUM": "COMPUTATIONALLY_CHECKED",
+          "DS-QM030-TRANSFER-OPERATOR-SHADOW": "COMPUTATIONALLY_CHECKED",
+          "DS-QM030-UNGRADED-OVERCOUNT": "COMPUTATIONALLY_CHECKED",
+          "DS-QM032-CONTINUUM-LIMIT-CONDITIONAL": "COMPUTATIONALLY_CHECKED",
+          "DS-QM032-FINITE-FEYNMAN-SHADOW": "COMPUTATIONALLY_CHECKED",
+          "DS-QM033-SCHRODINGER-DISCRETE-COCHAIN": "COMPUTATIONALLY_CHECKED",
+          "DS-QM034-035-050-051-095-RESERVED-STUBS": "CONDITIONAL",
+          "DS-QM040-GAUSSINT-LAMBDA-COMMUTATOR-WITNESS": "COMPUTATIONALLY_CHECKED",
+          "DS-QM041-HEISENBERG-PICTURE-FINITE": "COMPUTATIONALLY_CHECKED",
+          "DS-QM043-OFFDIAG-GLOBAL-WEIGHT-IDENTITY": "PROVED_LEAN",
+          "DS-QM060-SUPERPOSITION-QUOTIENT-FIBER": "PROVED_LEAN",
+          "DS-QM061-BUILDABILITY-SET-S": "COMPUTATIONALLY_CHECKED",
+          "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE": "PROVED_LEAN",
+          "DS-QM062-U1-SELECTOR-LAYERS": "COMPUTATIONALLY_CHECKED",
+          "DS-QM063-HOLONOMY-COHERENT-INTENSITY": "PROVED_LEAN",
+          "DS-QM064-074-083-ANNEX-REDIRECT-ROWS": "PROVED_LEAN",
+          "DS-QM070-PRODUCT-NONFACTORIZATION": "PROVED_LEAN",
+          "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS": "PROVED_LEAN",
+          "DS-QM072-QUBIT-SUPERPOSITION-OBSTRUCTED": "PROVED_LEAN",
+          "DS-QM073-BELL-THEOREM-OBSTRUCTED": "PROVED_LEAN",
+          "DS-QM073-FINITE-CHSH-AND-PR-BOX": "PROVED_LEAN",
+          "DS-QM074-NO-SIGNALING-MARGINAL": "PROVED_LEAN",
+          "DS-QM080-081-TRACE-NORM-CONDITIONAL-SELECTION": "PROVED_LEAN",
+          "DS-QM080-IMPORT-FREE-TRACE-NORM-CORE": "PROVED_LEAN",
+          "DS-QM081-STOCHASTIC-L1-CONTRACTION": "PROVED_LEAN",
+          "DS-QM082-STOCHASTIC-KERNEL-CPTP-DIAGONAL": "PROVED_LEAN",
+          "DS-QM090-092-AUTHORITY-FIREWALL": "COMPUTATIONALLY_CHECKED",
+          "DS-QM090-093-O022-REGISTRY-RELATIVE-MINIMALITY": "PROVED_LEAN",
+          "DS-QM090-093-QM-UNIQUENESS-TIER3": "PROVED_LEAN",
+          "DS-QM093-QUANTUM-COCHAIN-D1D0-ZERO": "PROVED_LEAN",
+          "DS-QM093-SURVIVAL-THEOREM": "COMPUTATIONALLY_CHECKED",
+          "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT": "PROVED_LEAN",
+          "DS-QM101-THRESHOLD-AS-CONDITIONAL-REPAIR-CERTIFICATE": "PROVED_LEAN",
+          "DS-QM102-SYNDROME-CAPACITY-BOUND": "PROVED_LEAN",
+          "DS-QM103-SHOW-THE-PACKET-PROTOCOL": "DEFINITION",
+          "DS-QM110-111-LQG-GR-KINEMATICAL-SHADOWS": "PROVED_LEAN",
+          "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION": "PROVED_LEAN",
+          "DS-QM206-BOUNDARY-SYNTHESIS": "COMPUTATIONALLY_CHECKED",
+          "DS-QM207-211-FIVE-IMPORT-CASCADE": "COMPUTATIONALLY_CHECKED",
+          "DS-QM212-MAJORANA-PROBLEM": "PROVED_LEAN",
+          "FQ-BELL-CLASSICAL-JOINT-EXTENSION": "PROVED_LEAN",
+          "FQ-BELL-RATIONAL-VIOLATION-14-5": "PROVED_LEAN",
+          "FQ-BORN-NORMALIZATION-REDUNDANCY": "PROVED_LEAN",
+          "FQ-BUSCH-EFFECT-FRAME": "PROVED_LEAN",
+          "FQ-CABELLO-FRAME-POLYTOPE-146": "COMPUTATIONALLY_CHECKED",
+          "FQ-CARRIER-CONTRACT-V2": "DEFINITION",
+          "FQ-CPTP-CLASS-DEFINITION": "DEFINITION",
+          "FQ-DISCRETE-DYNAMICS-DICHOTOMY": "PROVED_LEAN",
+          "FQ-DISCRETE-TIME-STONE-AMBIGUITY": "PROVED_LEAN",
+          "FQ-ENTROPY-DICHOTOMY-BAKER": "PROVED_LEAN",
+          "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY": "PROVED_LEAN",
+          "FQ-FIVE-IMPORT-PROXY-SEPARATION": "PROVED_LEAN",
+          "FQ-GAP-BORN-UNIQUENESS-GLEASON": "CONDITIONAL",
+          "FQ-GAP-CONTINUUM-HILBERT-LIFT": "CONDITIONAL",
+          "FQ-GAP-REAL-EMBEDDING-CHOICE": "COMPUTATIONALLY_CHECKED",
+          "FQ-GAP-STONE-CONTINUOUS-TIME": "CONDITIONAL",
+          "FQ-GAP-TENSOR-UNIQUENESS": "CONDITIONAL",
+          "FQ-GAP-U1-CIRCLE": "CONDITIONAL",
+          "FQ-IMPL-F64-GATING": "DEFINITION",
+          "FQ-IMPL-PAIRING-AUDIT": "COMPUTATIONALLY_CHECKED",
+          "FQ-IMPL-REALIFICATION-ADAPTER": "PROVED_LEAN",
+          "FQ-IMPL-WDP-AMPLITUDE-BRIDGE": "PROVED_LEAN",
+          "FQ-PHASE-BLIND-DESCENT-ZERO-RETAINED": "PROVED_LEAN",
+          "FQ-PHASE-FIBER-QUOTIENT": "PROVED_LEAN",
+          "FQ-POWER-RULE-P2-SELECTION": "PROVED_LEAN",
+          "FQ-PRIM-TO-QM-SELECTION-OPEN": "CONDITIONAL",
+          "FQ-PRIMDIFF-QUOTIENT-KERNEL": "PROVED_LEAN",
+          "FQ-QM207-231-FINITE-MAP-CONTROLS": "PROVED_LEAN",
+          "FQ-SORKIN-READOUT-CLASS-QM208": "PROVED_LEAN",
+          "FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY": "PROVED_LEAN",
+          "FQ-TRACE-ZERO-DUALITY-K23": "COMPUTATIONALLY_CHECKED",
+          "FQ-TSIRELSON-SOS-Q-SQRT2": "PROVED_LEAN",
+          "FQ-U1-TRANSPORT-N-TORSION": "PROVED_LEAN",
+          "FQ-WEYL-FINITE-SCHRODINGER-IRREDUCIBILITY": "PROVED_LEAN",
+          "GP-DROP-ONE-CENSUS": "PROVED_LEAN",
+          "GP-FIN-GAUSS-MATRIX-ALGEBRA": "PROVED_LEAN",
+          "GP-GAP-EXACT-DUALITY": "COMPUTATIONALLY_CHECKED",
+          "IMPL-LGGR-FINITE-RESULTS-LEAN": "PROVED_LEAN",
+          "L1-DENSITY-LIFT-SIGNED-SQRT-PUB009": "PROVED_LEAN",
+          "L1-FRAMEWORK-KKT-CERT": "PROVED_LEAN",
+          "L1-GS000-EDGEWISE-L1": "PROVED_LEAN",
+          "L1-GS001-GAUGE-L1": "PROVED_LEAN",
+          "L1-IMP-COMPLEX-FIELD": "CONDITIONAL",
+          "L1-IMP-HILBERT-INNER-PRODUCT": "CONDITIONAL",
+          "L1-IMP-LINEAR-ISOMETRIC-DYNAMICS": "CONDITIONAL",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL",
+          "L1-OPERATOR-LIFT-TRACE-EMBED-013": "PROVED_LEAN",
+          "L1-QM002-O022A-PHI1-QUOTIENT": "PROVED_LEAN",
+          "L1-QM003-C17-COMPOSABLE-FACTORIZATION": "PROVED_LEAN",
+          "L1-QM020-C10-BRANCH-LOCALIZATION": "PROVED_LEAN",
+          "L1-QM020-THM1-DIRECT-NORMALIZATION": "PROVED_LEAN",
+          "L1-QM020-THM2A-L1-ADDITIVITY-DEFECT": "PROVED_LEAN",
+          "L1-QM020-THM3-ROW-SPARSITY": "PROVED_LEAN",
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY": "PROVED_LEAN",
+          "L1-QM020-THM5-PHASE-AVERAGED-SHADOW": "PROVED_LEAN",
+          "L1-QM020-THM6-P1-SCOPE-FENCE": "PROVED_LEAN",
+          "L1-QM020-THM7-REPRESENTATION-CAPACITY": "PROVED_LEAN",
+          "L1-QM121-LADDER-RUNGS-2-6": "PROVED_LEAN",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE": "PROVED_LEAN",
+          "L1-QM122-CIRCLE-SELECTOR-BOUNDARY": "PROVED_LEAN",
+          "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED": "PROVED_LEAN",
+          "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE": "PROVED_LEAN",
+          "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED": "CONDITIONAL",
+          "L1-WDP-CH08-C01-REPLICA-L1": "PROVED_LEAN",
+          "L1-WDP-REALIFICATION-J": "DEFINITION",
+          "L1-WDP-WINDOW-PHI1-GAMMA2": "DEFINITION",
+          "L1-WDP-WITNESS-MASS": "DEFINITION",
+          "PG-ADMISSION-FLOOR": "PROVED_LEAN",
+          "PG-CHAIN-RETRACTION": "PROVED_LEAN",
+          "PG-COLLAPSE-BARRIER": "PROVED_LEAN",
+          "PG-DEMAND-ACCOUNTING": "PROVED_LEAN",
+          "PG-FREE-MONOID-NONISO": "PROVED_LEAN",
+          "PG-GEN-REGIME-EVENTS": "DEFINITION",
+          "PG-GEN-REWRITING-COMMUTATION": "PROVED_LEAN",
+          "PG-HISTORY-REPORT-CRITERION": "PROVED_LEAN",
+          "PG-INERT-DIAMOND": "DEFINITION",
+          "PG-MSS0-ONLY-DIAMOND": "DEFINITION",
+          "PG-OBLIGATION-MONOID": "PROVED_LEAN",
+          "PG-OLD-IMAGE-INJECTIVE": "PROVED_LEAN",
+          "PG-PRIMDIFF-AXIOMS": "DEFINITION",
+          "PG-REFINE-SEPARATES": "PROVED_LEAN",
+          "PG-SIX-OPERATIONS": "DEFINITION",
+          "PG-SN-CARRIER": "PROVED_LEAN",
+          "PG-WDP-DEGREE1-WINDOW": "DEFINITION",
+          "PG-WDP-DIAGNOSTIC-NOT-ROUTING": "DEFINITION",
+          "PG-WDP-GROWTH-NO-REPAIR": "PROVED_LEAN",
+          "PG-WDP-PROTECTED-QUESTIONS": "PROVED_LEAN",
+          "PG-WDP-QUOTIENT-EXACT-SEQUENCE": "PROVED_LEAN"
+        },
+        "source": "lean4/DerivationDagQMClosure.lean",
+        "sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+        "sha256_after_build": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 42.75,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census",
+          "QuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure",
+          "QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor",
+          "QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall",
+          "QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm032_feynman_refinement_compatibility_terminalizer_and_two_slice_action",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_032_034_destructive_interference_and_cayley_vs_euler_norm",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_registry_minimality_and_tier3_pr_box_bridge",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_seven_row_registry_relative_minimality",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_qm_uniqueness_tier3_gpt_dimension_and_pr_box_exclusion",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_relative_state_and_qm101_threshold_five_obligations",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm120_mermin_peres_f2_no_global_section",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm206_207_211_non_full_non_faithful_descent_and_five_import_independence",
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm206_four_tier_cochain_exactness_holonomy_invariance_and_nonfull_nonfaithful_descent",
+          "QuantumMechanics.DerivationDagQMClosure.even_cycle_sector_weights_require_selector",
+          "QuantumMechanics.DerivationDagQMClosure.fq_bell_classical_joint_extension_convex_bound",
+          "QuantumMechanics.DerivationDagQMClosure.fq_bell_rational_violation_14_5_no_joint_law",
+          "QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition",
+          "QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure",
+          "QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness",
+          "QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census",
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip",
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate",
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction",
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance",
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_u1_circle_pythagorean_half_exponent_obstruction",
+          "QuantumMechanics.DerivationDagQMClosure.fq_gleason_d3_orthogonal_frame_additivity_eliminates_quartic_rival",
+          "QuantumMechanics.DerivationDagQMClosure.fq_impl_amplitude_realification_and_pairing_bridges",
+          "QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra",
+          "QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity",
+          "QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility",
+          "QuantumMechanics.DerivationDagQMClosure.fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap",
+          "QuantumMechanics.DerivationDagQMClosure.fq_qm207_231_finite_map_controls_master_certificate",
+          "QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle",
+          "QuantumMechanics.DerivationDagQMClosure.fq_u1_transport_n_torsion_and_sign_separation",
+          "QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
+          "QuantumMechanics.DerivationDagQMClosure.gs001_maximal_symmetry_direction_independence_and_gauge_proportionality",
+          "QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+          "QuantumMechanics.DerivationDagQMClosure.k23_centered_scaled2_zero_duality_gap",
+          "QuantumMechanics.DerivationDagQMClosure.k23_uncentered_zero_duality_gap",
+          "QuantumMechanics.DerivationDagQMClosure.l1_even_cycle_symmetry_orbit_canonical_sector_weights",
+          "QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels",
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse",
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels",
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity",
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+          "QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching",
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation",
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications",
+          "QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector",
+          "QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition",
+          "QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation",
+          "QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure",
+          "QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed",
+          "QuantumMechanics.DerivationDagQMClosure.pg_gen_rewriting_commutation_and_obstruction_persistence",
+          "QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation",
+          "QuantumMechanics.DerivationDagQMClosure.pg_six_operations_and_primdiff_admission_gate",
+          "QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition",
+          "QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent",
+          "QuantumMechanics.DerivationDagQMClosure.qm003_c17_diagonal_composable_factorization",
+          "QuantumMechanics.DerivationDagQMClosure.qm003_c17_off_diagonal_obstruction_to_diagonal_factorization",
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm4_hilbert_lift_redundancy",
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm6_p1_scope_fence",
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm7_representation_capacity",
+          "QuantumMechanics.DerivationDagQMClosure.qm021_idempotent_conditioning_and_order_sensitivity",
+          "QuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness",
+          "QuantumMechanics.DerivationDagQMClosure.qm032_finite_feynman_interference_vs_stochastic",
+          "QuantumMechanics.DerivationDagQMClosure.qm040_commutator_nonzero_and_trace_zero",
+          "QuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant",
+          "QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction",
+          "QuantumMechanics.DerivationDagQMClosure.qm090_authority_firewall_zero_defect_iff",
+          "QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero",
+          "QuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness",
+          "QuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate",
+          "QuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations",
+          "QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
+          "QuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz",
+          "QuantumMechanics.DerivationDagQMClosure.traceObligation_append",
+          "QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction",
+          "QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
+          "QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone",
+          "QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1"
+        ],
+        "cited_resolution": {
+          "QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census": [
+            "QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure": [
+            "QuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor": [
+            "QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm032_feynman_refinement_compatibility_terminalizer_and_two_slice_action": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm032_feynman_refinement_compatibility_terminalizer_and_two_slice_action"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_032_034_destructive_interference_and_cayley_vs_euler_norm": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm063_032_034_destructive_interference_and_cayley_vs_euler_norm"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_registry_minimality_and_tier3_pr_box_bridge": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_registry_minimality_and_tier3_pr_box_bridge"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_seven_row_registry_relative_minimality": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_seven_row_registry_relative_minimality"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_qm_uniqueness_tier3_gpt_dimension_and_pr_box_exclusion": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_qm_uniqueness_tier3_gpt_dimension_and_pr_box_exclusion"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_relative_state_and_qm101_threshold_five_obligations": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_relative_state_and_qm101_threshold_five_obligations"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm120_mermin_peres_f2_no_global_section": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm120_mermin_peres_f2_no_global_section"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm206_207_211_non_full_non_faithful_descent_and_five_import_independence": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm206_207_211_non_full_non_faithful_descent_and_five_import_independence"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm206_four_tier_cochain_exactness_holonomy_invariance_and_nonfull_nonfaithful_descent": [
+            "QuantumMechanics.DerivationDagQMClosure.ds_qm206_four_tier_cochain_exactness_holonomy_invariance_and_nonfull_nonfaithful_descent"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.even_cycle_sector_weights_require_selector": [
+            "QuantumMechanics.DerivationDagQMClosure.even_cycle_sector_weights_require_selector"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_bell_classical_joint_extension_convex_bound": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_bell_classical_joint_extension_convex_bound"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_bell_rational_violation_14_5_no_joint_law": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_bell_rational_violation_14_5_no_joint_law"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_u1_circle_pythagorean_half_exponent_obstruction": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_gap_u1_circle_pythagorean_half_exponent_obstruction"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gleason_d3_orthogonal_frame_additivity_eliminates_quartic_rival": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_gleason_d3_orthogonal_frame_additivity_eliminates_quartic_rival"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_impl_amplitude_realification_and_pairing_bridges": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_impl_amplitude_realification_and_pairing_bridges"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_qm207_231_finite_map_controls_master_certificate": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_qm207_231_finite_map_controls_master_certificate"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_u1_transport_n_torsion_and_sign_separation": [
+            "QuantumMechanics.DerivationDagQMClosure.fq_u1_transport_n_torsion_and_sign_separation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries": [
+            "QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.gs001_maximal_symmetry_direction_independence_and_gauge_proportionality": [
+            "QuantumMechanics.DerivationDagQMClosure.gs001_maximal_symmetry_direction_independence_and_gauge_proportionality"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse": [
+            "QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.k23_centered_scaled2_zero_duality_gap": [
+            "QuantumMechanics.DerivationDagQMClosure.k23_centered_scaled2_zero_duality_gap"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.k23_uncentered_zero_duality_gap": [
+            "QuantumMechanics.DerivationDagQMClosure.k23_uncentered_zero_duality_gap"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_even_cycle_symmetry_orbit_canonical_sector_weights": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_even_cycle_symmetry_orbit_canonical_sector_weights"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition": [
+            "QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation": [
+            "QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure": [
+            "QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed": [
+            "QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_gen_rewriting_commutation_and_obstruction_persistence": [
+            "QuantumMechanics.DerivationDagQMClosure.pg_gen_rewriting_commutation_and_obstruction_persistence"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation": [
+            "QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_six_operations_and_primdiff_admission_gate": [
+            "QuantumMechanics.DerivationDagQMClosure.pg_six_operations_and_primdiff_admission_gate"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition": [
+            "QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent": [
+            "QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm003_c17_diagonal_composable_factorization": [
+            "QuantumMechanics.DerivationDagQMClosure.qm003_c17_diagonal_composable_factorization"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm003_c17_off_diagonal_obstruction_to_diagonal_factorization": [
+            "QuantumMechanics.DerivationDagQMClosure.qm003_c17_off_diagonal_obstruction_to_diagonal_factorization"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm4_hilbert_lift_redundancy": [
+            "QuantumMechanics.DerivationDagQMClosure.qm020_thm4_hilbert_lift_redundancy"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm6_p1_scope_fence": [
+            "QuantumMechanics.DerivationDagQMClosure.qm020_thm6_p1_scope_fence"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm7_representation_capacity": [
+            "QuantumMechanics.DerivationDagQMClosure.qm020_thm7_representation_capacity"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm021_idempotent_conditioning_and_order_sensitivity": [
+            "QuantumMechanics.DerivationDagQMClosure.qm021_idempotent_conditioning_and_order_sensitivity"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness": [
+            "QuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm032_finite_feynman_interference_vs_stochastic": [
+            "QuantumMechanics.DerivationDagQMClosure.qm032_finite_feynman_interference_vs_stochastic"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm040_commutator_nonzero_and_trace_zero": [
+            "QuantumMechanics.DerivationDagQMClosure.qm040_commutator_nonzero_and_trace_zero"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant": [
+            "QuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction": [
+            "QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm090_authority_firewall_zero_defect_iff": [
+            "QuantumMechanics.DerivationDagQMClosure.qm090_authority_firewall_zero_defect_iff"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero": [
+            "QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness": [
+            "QuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate": [
+            "QuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations": [
+            "QuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1": [
+            "QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz": [
+            "QuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.traceObligation_append": [
+            "QuantumMechanics.DerivationDagQMClosure.traceObligation_append"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction": [
+            "QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation": [
+            "QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone": [
+            "QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1": [
+            "QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure": [],
+          "QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels": [
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm032_feynman_refinement_compatibility_terminalizer_and_two_slice_action": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_032_034_destructive_interference_and_cayley_vs_euler_norm": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm073_diagonal_exchange_suppression_and_bell_three_clause_obstruction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_and_207_211_tier3_survival_rebit_tomography_and_five_import_cascade": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_registry_minimality_and_tier3_pr_box_bridge": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_seven_row_registry_relative_minimality": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_qm_uniqueness_tier3_gpt_dimension_and_pr_box_exclusion": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_relative_state_and_qm101_threshold_five_obligations": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm101_threshold_repair_image_monotonicity_and_nogo_suppression_corollary": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm120_mermin_peres_f2_no_global_section": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm206_207_211_non_full_non_faithful_descent_and_five_import_independence": [],
+          "QuantumMechanics.DerivationDagQMClosure.ds_qm206_four_tier_cochain_exactness_holonomy_invariance_and_nonfull_nonfaithful_descent": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.even_cycle_sector_weights_require_selector": [
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_bell_classical_joint_extension_convex_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_bell_rational_violation_14_5_no_joint_law": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_entropy_purity_and_ds_qm034_051_cayley_clifford_witness": [],
+          "QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip": [],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_tensor_uniqueness_min_vs_max_tensor_and_covariance": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gap_u1_circle_pythagorean_half_exponent_obstruction": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_gleason_d3_orthogonal_frame_additivity_eliminates_quartic_rival": [],
+          "QuantumMechanics.DerivationDagQMClosure.fq_impl_amplitude_realification_and_pairing_bridges": [],
+          "QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_qm207_231_finite_map_controls_master_certificate": [],
+          "QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.fq_u1_transport_n_torsion_and_sign_separation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.gs001_maximal_symmetry_direction_independence_and_gauge_proportionality": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse": [],
+          "QuantumMechanics.DerivationDagQMClosure.k23_centered_scaled2_zero_duality_gap": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.k23_uncentered_zero_duality_gap": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_even_cycle_symmetry_orbit_canonical_sector_weights": [],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels": [],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity": [],
+          "QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_qm122_leftover_mnc_eight_extra_finish_table_and_dilation_classifications": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation": [],
+          "QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_gen_rewriting_commutation_and_obstruction_persistence": [],
+          "QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_six_operations_and_primdiff_admission_gate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm003_c17_diagonal_composable_factorization": [
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm003_c17_off_diagonal_obstruction_to_diagonal_factorization": [],
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm4_hilbert_lift_redundancy": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm6_p1_scope_fence": [],
+          "QuantumMechanics.DerivationDagQMClosure.qm020_thm7_representation_capacity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm021_idempotent_conditioning_and_order_sensitivity": [
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm032_finite_feynman_interference_vs_stochastic": [],
+          "QuantumMechanics.DerivationDagQMClosure.qm040_commutator_nonzero_and_trace_zero": [],
+          "QuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm090_authority_firewall_zero_defect_iff": [
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness": [],
+          "QuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate": [],
+          "QuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations": [],
+          "QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1": [
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.traceObligation_append": [
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone": [],
+          "QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1": []
+        },
+        "output": "ℹ [2/2] Built DerivationDagQMClosure (33s)\ninfo: DerivationDagQMClosure.lean:1957:0: 'QuantumMechanics.DerivationDagQMClosure.traceObligation_append' depends on axioms: [propext]\ninfo: DerivationDagQMClosure.lean:1958:0: 'QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor' depends on axioms: [propext, Quot.sound]\ninfo: DerivationDagQMClosure.lean:1959:0: 'QuantumMechanics.DerivationDagQMClosure.genesis_to_wdp_bridge_preserves_and_reflects' depends on axioms: [propext]\ninfo: DerivationDagQMClosure.lean:1960:0: 'QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone' does not depend on any axioms\ninfo: DerivationDagQMClosure.lean:1961:0: 'QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1' does not depend on any axioms\ninfo: DerivationDagQMClosure.lean:1962:0: 'QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1' depends on axioms: [propext]\ninfo: DerivationDagQMClosure.lean:1963:0: 'QuantumMechanics.DerivationDagQMClosure.even_cycle_sector_weights_require_selector' depends on axioms: [propext]\ninfo: DerivationDagQMClosure.lean:1964:0: 'QuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:1965:0: 'QuantumMechanics.DerivationDagQMClosure.qm020_thm4_hilbert_lift_redundancy' depends on axioms: [propext, Quot.sound]\ninfo: DerivationDagQMClosure.lean:1966:0: 'QuantumMechanics.Deriv\n...[truncated 18661 chars]...\nn axioms: [propext,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:2069:0: 'QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure' depends on axioms: [propext,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:2070:0: 'QuantumMechanics.DerivationDagQMClosure.fq_prim_to_qm_selection_and_gleason_busch_tomography_closure' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:2071:0: 'QuantumMechanics.DerivationDagQMClosure.fq_tensor_projection_rival_and_u1_connectedness_shadow_closure' depends on axioms: [propext,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:2072:0: 'QuantumMechanics.DerivationDagQMClosure.fq_stone_dynamics_dichotomy_and_continuum_wintner_wielandt_closure' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:2073:0: 'QuantumMechanics.DerivationDagQMClosure.ds_qm034_035_050_051_095_200_series_finite_shadows_and_zero_conditional_dag_closure' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:2074:0: 'QuantumMechanics.DerivationDagQMClosure.tranche23_pfp_35_dag_prompt_operad_certificates_closure' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: DerivationDagQMClosure.lean:2075:0: 'QuantumMechanics.DerivationDagQMClosure.tranche24_pfp_142_remaining_dag_nodes_and_177_total_closure' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tQuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census\tQuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census\t[propext, Classical.choice, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure\tQuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor\tQuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall\tQuantumMechanics.DerivationDagQMClosure.ds_and_fq_cptp_partial_transpose_born_lp_and_f64_diagnostic_firewall\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels\tQuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels\t[propext]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning\tQuantumMechanics.DerivationDagQMClosure.ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality\tQuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow\tQuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm032_feynman_refinement_compatibility_terminalizer_and_two_slice_action\tQuantumMechanics.DerivationDagQMClosure.ds_qm032_feynman_refinement_compatibility_terminalizer_and_two_slice_action\t[propext, Classical.choice, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy\tQuantumMechanics.DerivationDagQMClosure.ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation\tQuantumMechanics.DerivationDagQMClosure.ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent\tQuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity\tQuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity\t[propext, Quot.sound]\nA\n...[truncated 16968 chars]...\nsensitivity\tQuantumMechanics.DerivationDagQMClosure.qm021_idempotent_conditioning_and_order_sensitivity\t[propext]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness\tQuantumMechanics.DerivationDagQMClosure.qm030_ungraded_overcount_witness\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm032_finite_feynman_interference_vs_stochastic\tQuantumMechanics.DerivationDagQMClosure.qm032_finite_feynman_interference_vs_stochastic\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm040_commutator_nonzero_and_trace_zero\tQuantumMechanics.DerivationDagQMClosure.qm040_commutator_nonzero_and_trace_zero\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant\tQuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction\tQuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm090_authority_firewall_zero_defect_iff\tQuantumMechanics.DerivationDagQMClosure.qm090_authority_firewall_zero_defect_iff\t[propext]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero\tQuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness\tQuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate\tQuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations\tQuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1\tQuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1\t[propext]\nAX\tQuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz\tQuantumMechanics.DerivationDagQMClosure.signed_sqrt_density_lift_cauchy_schwarz\t[propext, Classical.choice, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.traceObligation_append\tQuantumMechanics.DerivationDagQMClosure.traceObligation_append\t[propext]\nAX\tQuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction\tQuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation\tQuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation\t[propext, Quot.sound]\nAX\tQuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone\tQuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone\t[]\nAX\tQuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1\tQuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1\t[]\n",
+        "build_command": "cd lean4 && lake build DerivationDagQMClosure",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:35:14Z"
+      },
+      {
+        "module": "DualWitness",
+        "standalone_file": false,
+        "dag_nodes": [
+          "CT-ENTANGLING-PHASE-FINITE-TARGET",
+          "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS",
+          "DS-QM080-IMPORT-FREE-TRACE-NORM-CORE",
+          "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION",
+          "FQ-CONTEXTUALITY-CECH-F2",
+          "FQ-TRACE-ZERO-DUALITY-K23",
+          "GP-GAP-EXACT-DUALITY"
+        ],
+        "dag_node_statuses": {
+          "CT-ENTANGLING-PHASE-FINITE-TARGET": "PROVED_LEAN",
+          "DS-QM071-ENTANGLEMENT-WITNESS-SOUNDNESS": "PROVED_LEAN",
+          "DS-QM080-IMPORT-FREE-TRACE-NORM-CORE": "PROVED_LEAN",
+          "DS-QM120-MERMIN-PERES-F2-OBSTRUCTION": "PROVED_LEAN",
+          "FQ-CONTEXTUALITY-CECH-F2": "PROVED_LEAN",
+          "FQ-TRACE-ZERO-DUALITY-K23": "COMPUTATIONALLY_CHECKED",
+          "GP-GAP-EXACT-DUALITY": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/DualWitness.lean",
+        "sha256": "a2ae9441b216285da098b6f68407b5d3aaf3373a97d99e130fce8703fb720688",
+        "sha256_after_build": "a2ae9441b216285da098b6f68407b5d3aaf3373a97d99e130fce8703fb720688",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 12.06,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": false,
+        "cited_symbols": [
+          "DualWitness",
+          "dual_witness_certifies_trace_distance",
+          "mermin_peres_parity_obstruction"
+        ],
+        "cited_resolution": {
+          "dual_witness_certifies_trace_distance": [
+            "DualWitness.dual_witness_certifies_trace_distance"
+          ],
+          "mermin_peres_parity_obstruction": [
+            "DualWitness.mermin_peres_parity_obstruction"
+          ]
+        },
+        "unresolved_cited_symbols": [
+          "DualWitness"
+        ],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "DualWitness.dual_witness_certifies_trace_distance": [
+            "propext"
+          ],
+          "DualWitness.mermin_peres_parity_obstruction": []
+        },
+        "output": "ℹ [2/2] Built DualWitness (2.7s)\ninfo: DualWitness.lean:99:0: 'DualWitness.dual_witness_certifies_trace_distance' depends on axioms: [propext]\ninfo: DualWitness.lean:100:0: 'DualWitness.total_row_eq_total_col' does not depend on any axioms\ninfo: DualWitness.lean:101:0: 'DualWitness.mermin_peres_parity_obstruction' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "UNRESOLVED\tDualWitness\nAX\tdual_witness_certifies_trace_distance\tDualWitness.dual_witness_certifies_trace_distance\t[propext]\nAX\tmermin_peres_parity_obstruction\tDualWitness.mermin_peres_parity_obstruction\t[]\n",
+        "build_command": "cd lean4 && lake build DualWitness",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:35:35Z"
+      },
+      {
+        "module": "HilbertWalkCircle",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-U1-TRANSPORT-N-TORSION",
+          "L1-QM122-CIRCLE-SELECTOR-BOUNDARY"
+        ],
+        "dag_node_statuses": {
+          "FQ-U1-TRANSPORT-N-TORSION": "PROVED_LEAN",
+          "L1-QM122-CIRCLE-SELECTOR-BOUNDARY": "PROVED_LEAN"
+        },
+        "source": "lean4/HilbertWalkCircle.lean",
+        "sha256": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa",
+        "sha256_after_build": "c3326f87aa656cbec551fc23ecf89675379ae738888b497b8ecc3c748093acfa",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "sign_excluded_circle_still_imported",
+          "sign_fails_connectedness_shadow"
+        ],
+        "cited_resolution": {
+          "sign_excluded_circle_still_imported": [
+            "HilbertWalk.Circle.sign_excluded_circle_still_imported"
+          ],
+          "sign_fails_connectedness_shadow": [
+            "HilbertWalk.Circle.sign_fails_connectedness_shadow"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.Circle.sign_excluded_circle_still_imported": [
+            "propext"
+          ],
+          "HilbertWalk.Circle.sign_fails_connectedness_shadow": []
+        },
+        "output": "⚠ [2/10] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.\n...[truncated 15412 chars]...\nrtWalk20260819.H011.sign_carrier_suffices' depends on axioms: [Quot.sound]\ninfo: U1SelectorBoundary.lean:52:0: 'HilbertWalk.U1SelectorBoundary.u1_selector_boundary' does not depend on any axioms\nℹ [10/10] Built HilbertWalkCircle (2.4s)\ninfo: HilbertWalkCircle.lean:36:0: 'HilbertWalk.Circle.isSign_mul' does not depend on any axioms\ninfo: HilbertWalkCircle.lean:42:0: 'HilbertWalk.Circle.sign_every_square_is_one' does not depend on any axioms\ninfo: HilbertWalkCircle.lean:57:0: 'HilbertWalk.Circle.sign_fails_connectedness_shadow' does not depend on any axioms\ninfo: HilbertWalkCircle.lean:66:0: 'HilbertWalk.Circle.sign_excluded_under_connectedness_shadow' does not depend on any axioms\ninfo: HilbertWalkCircle.lean:95:0: 'HilbertWalk.Circle.isGaussUnit_mul' does not depend on any axioms\ninfo: HilbertWalkCircle.lean:112:0: 'HilbertWalk.Circle.gi_sq_ne_one' depends on axioms: [propext]\ninfo: HilbertWalkCircle.lean:118:0: 'HilbertWalk.Circle.gauss_units_meet_connectedness_shadow' depends on axioms: [propext]\ninfo: HilbertWalkCircle.lean:131:0: 'HilbertWalk.Circle.cyc3_one_double_ne_zero' depends on axioms: [propext]\ninfo: HilbertWalkCircle.lean:137:0: 'HilbertWalk.Circle.cyc3_meets_connectedness_shadow' depends on axioms: [propext]\ninfo: HilbertWalkCircle.lean:150:0: 'HilbertWalk.Circle.sign_excluded_circle_still_imported' depends on axioms: [propext]\nBuild completed successfully (10 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.Circle.sign_excluded_circle_still_imported\tHilbertWalk.Circle.sign_excluded_circle_still_imported\t[propext]\nAX\tHilbertWalk.Circle.sign_fails_connectedness_shadow\tHilbertWalk.Circle.sign_fails_connectedness_shadow\t[]\nAX\tsign_excluded_circle_still_imported\tHilbertWalk.Circle.sign_excluded_circle_still_imported\t[propext]\nAX\tsign_fails_connectedness_shadow\tHilbertWalk.Circle.sign_fails_connectedness_shadow\t[]\n",
+        "build_command": "cd lean4 && lake build HilbertWalkCircle",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "U1SelectorBoundary",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM062-U1-SELECTOR-LAYERS",
+          "FQ-U1-TRANSPORT-N-TORSION",
+          "L1-QM122-CIRCLE-SELECTOR-BOUNDARY"
+        ],
+        "dag_node_statuses": {
+          "DS-QM062-U1-SELECTOR-LAYERS": "COMPUTATIONALLY_CHECKED",
+          "FQ-U1-TRANSPORT-N-TORSION": "PROVED_LEAN",
+          "L1-QM122-CIRCLE-SELECTOR-BOUNDARY": "PROVED_LEAN"
+        },
+        "source": "lean4/U1SelectorBoundary.lean",
+        "sha256": "003d1730941ba102f39cdd82a0f647131050d93ef99d3e532c49e2a873a2376a",
+        "sha256_after_build": "003d1730941ba102f39cdd82a0f647131050d93ef99d3e532c49e2a873a2376a",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "selector_not_free",
+          "u1_selector_boundary"
+        ],
+        "cited_resolution": {
+          "selector_not_free": [
+            "HilbertWalk.U1SelectorBoundary.selector_not_free"
+          ],
+          "u1_selector_boundary": [
+            "HilbertWalk.U1SelectorBoundary.u1_selector_boundary"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.U1SelectorBoundary.selector_not_free": [],
+          "HilbertWalk.U1SelectorBoundary.u1_selector_boundary": []
+        },
+        "output": "⚠ [2/9] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 14145 chars]...\nd on any axioms\ninfo: InterferenceNonDescent.lean:45:0: 'HilbertWalk.InterferenceNonDescent.mix_doubles_total' depends on axioms: [propext]\ninfo: InterferenceNonDescent.lean:61:0: 'HilbertWalk.InterferenceNonDescent.no_descent_through_fiber' depends on axioms: [Quot.sound]\ninfo: InterferenceNonDescent.lean:76:0: 'HilbertWalk.InterferenceNonDescent.mutation_phase_removed' does not depend on any axioms\ninfo: InterferenceNonDescent.lean:84:0: 'HilbertWalk.InterferenceNonDescent.mutation_diagonal_readout' does not depend on any axioms\ninfo: InterferenceNonDescent.lean:90:0: 'HilbertWalk.InterferenceNonDescent.diagonal_blind_on_witnesses' does not depend on any axioms\ninfo: InterferenceNonDescent.lean:111:0: 'HilbertWalk.InterferenceNonDescent.int_realization' does not depend on any axioms\ninfo: InterferenceNonDescent.lean:126:0: 'HilbertWalk.InterferenceNonDescent.int_no_descent' depends on axioms: [Quot.sound]\ninfo: InterferenceNonDescent.lean:139:0: 'HilbertWalk.InterferenceNonDescent.interference_non_descent' depends on axioms: [Quot.sound]\nℹ [9/9] Built U1SelectorBoundary (4.3s)\ninfo: U1SelectorBoundary.lean:35:0: 'HilbertWalk.U1SelectorBoundary.selector_not_free' does not depend on any axioms\ninfo: U1SelectorBoundary.lean:45:0: 'HilbertWalk.U1SelectorBoundary.sign_carrier_suffices' depends on axioms: [Quot.sound]\ninfo: U1SelectorBoundary.lean:52:0: 'HilbertWalk.U1SelectorBoundary.u1_selector_boundary' does not depend on any axioms\nBuild completed successfully (9 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.U1SelectorBoundary.selector_not_free\tHilbertWalk.U1SelectorBoundary.selector_not_free\t[]\nAX\tHilbertWalk.U1SelectorBoundary.u1_selector_boundary\tHilbertWalk.U1SelectorBoundary.u1_selector_boundary\t[]\nAX\tselector_not_free\tHilbertWalk.U1SelectorBoundary.selector_not_free\t[]\nAX\tu1_selector_boundary\tHilbertWalk.U1SelectorBoundary.u1_selector_boundary\t[]\n",
+        "build_command": "cd lean4 && lake build U1SelectorBoundary",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "OperatorAlgebraShadow",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM207-211-FIVE-IMPORT-CASCADE"
+        ],
+        "dag_node_statuses": {
+          "DS-QM207-211-FIVE-IMPORT-CASCADE": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/OperatorAlgebraShadow.lean",
+        "sha256": "de5afdd4f30362f888b675aec2108d2c5829d3b672f9cf16ead20ee3ace415cc",
+        "sha256_after_build": "de5afdd4f30362f888b675aec2108d2c5829d3b672f9cf16ead20ee3ace415cc",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "operator_algebra_shadow"
+        ],
+        "cited_resolution": {
+          "operator_algebra_shadow": [
+            "HilbertWalk.OperatorAlgebraShadow.operator_algebra_shadow"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.OperatorAlgebraShadow.operator_algebra_shadow": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/3] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 7048 chars]...\n 'HilbertWalk.HWKernel.ratPack' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:619:0: 'Rat.add_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:620:0: 'Rat.add_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:621:0: 'Rat.zero_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:622:0: 'Rat.add_neg_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:623:0: 'Rat.mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:624:0: 'Rat.mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:625:0: 'Rat.one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:626:0: 'Rat.mul_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:627:0: 'Rat.mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3/3] Built OperatorAlgebraShadow (1.5s)\ninfo: OperatorAlgebraShadow.lean:30:0: 'HilbertWalk.OperatorAlgebraShadow.noncomm_witness' does not depend on any axioms\ninfo: OperatorAlgebraShadow.lean:40:0: 'HilbertWalk.OperatorAlgebraShadow.diagonal_commutes' depends on axioms: [propext, Quot.sound]\ninfo: OperatorAlgebraShadow.lean:48:0: 'HilbertWalk.OperatorAlgebraShadow.operator_algebra_shadow' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.OperatorAlgebraShadow.operator_algebra_shadow\tHilbertWalk.OperatorAlgebraShadow.operator_algebra_shadow\t[propext, Quot.sound]\nAX\toperator_algebra_shadow\tHilbertWalk.OperatorAlgebraShadow.operator_algebra_shadow\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build OperatorAlgebraShadow",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "BilinearProduct",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-TENSOR-LU-RIVAL-EXCLUSION"
+        ],
+        "dag_node_statuses": {
+          "FQ-TENSOR-LU-RIVAL-EXCLUSION": "PROVED_LEAN"
+        },
+        "source": "lean4/BilinearProduct.lean",
+        "sha256": "4f8a0b0fa545b236994c9500ea184e2e9dc5b23432a2052bc55af8fa1313e194",
+        "sha256_after_build": "4f8a0b0fa545b236994c9500ea184e2e9dc5b23432a2052bc55af8fa1313e194",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "bilinear_product_unique_on_bool_prod"
+        ],
+        "cited_resolution": {
+          "bilinear_product_unique_on_bool_prod": [
+            "HilbertWalk.BilinearProduct.bilinear_product_unique_on_bool_prod"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.BilinearProduct.bilinear_product_unique_on_bool_prod": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/5] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 9122 chars]...\ns' does not depend on any axioms\ninfo: FreeLinearization.lean:81:0: 'HilbertWalk.FreeLinearization.int_superposition_persists' depends on axioms: [propext]\ninfo: FreeLinearization.lean:94:0: 'HilbertWalk.FreeLinearization.free_linearization' depends on axioms: [propext]\nℹ [4/5] Replayed TensorCompositionBoundary\ninfo: TensorCompositionBoundary.lean:34:0: 'HilbertWalk.TensorCompositionBoundary.bell_not_product' depends on axioms: [propext]\ninfo: TensorCompositionBoundary.lean:48:0: 'HilbertWalk.TensorCompositionBoundary.sum_component_embedding_surjective' depends on axioms: [Quot.sound]\ninfo: TensorCompositionBoundary.lean:66:0: 'HilbertWalk.TensorCompositionBoundary.tensor_not_forced_open' does not depend on any axioms\ninfo: TensorCompositionBoundary.lean:76:0: 'HilbertWalk.TensorCompositionBoundary.tensor_composition_boundary' depends on axioms: [propext, Quot.sound]\nℹ [5/5] Built BilinearProduct (2.5s)\ninfo: BilinearProduct.lean:48:0: 'HilbertWalk.BilinearProduct.tensorEmbed' depends on axioms: [propext, Quot.sound]\ninfo: BilinearProduct.lean:56:0: 'HilbertWalk.BilinearProduct.bool_vec_expand' depends on axioms: [propext, Quot.sound]\ninfo: BilinearProduct.lean:117:0: 'HilbertWalk.BilinearProduct.embed_eq_tensor' depends on axioms: [propext, Quot.sound]\ninfo: BilinearProduct.lean:125:0: 'HilbertWalk.BilinearProduct.bilinear_product_unique_on_bool_prod' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (5 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.BilinearProduct.bilinear_product_unique_on_bool_prod\tHilbertWalk.BilinearProduct.bilinear_product_unique_on_bool_prod\t[propext, Quot.sound]\nAX\tbilinear_product_unique_on_bool_prod\tHilbertWalk.BilinearProduct.bilinear_product_unique_on_bool_prod\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build BilinearProduct",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "HilbertWalkInterface",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-TENSOR-LU-RIVAL-EXCLUSION"
+        ],
+        "dag_node_statuses": {
+          "FQ-TENSOR-LU-RIVAL-EXCLUSION": "PROVED_LEAN"
+        },
+        "source": "lean4/HilbertWalkInterface.lean",
+        "sha256": "7c3e814fb15d303798bd5e66baddec08ede2033a7471e83f03bb178e7a2eb9c5",
+        "sha256_after_build": "7c3e814fb15d303798bd5e66baddec08ede2033a7471e83f03bb178e7a2eb9c5",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "dumpRight_not_tensor"
+        ],
+        "cited_resolution": {
+          "dumpRight_not_tensor": [
+            "HilbertWalk.Interface.dumpRight_not_tensor"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.Interface.dumpRight_not_tensor": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/6] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 10770 chars]...\n'HilbertWalk.Interface.dumpRightComb' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:138:0: 'HilbertWalk.Interface.dumpRight_misses_off_slice' depends on axioms: [propext]\ninfo: HilbertWalkInterface.lean:146:0: 'HilbertWalk.Interface.tensor_hits_named_pair' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:156:0: 'HilbertWalk.Interface.dumpRight_not_tensor' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:162:0: 'HilbertWalk.Interface.dumpRight_tag_not_injective' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:170:0: 'HilbertWalk.Interface.tensor_tag_injective' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:178:0: 'HilbertWalk.Interface.delta_prod_eq' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:249:0: 'HilbertWalk.Interface.embed_expands' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:270:0: 'HilbertWalk.Interface.tag_delta_eq' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:285:0: 'HilbertWalk.Interface.injective_tag_recovers_product' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkInterface.lean:308:0: 'HilbertWalk.Interface.two_combinings_share_interface_and_disagree' depends on axioms: [propext,\n Quot.sound]\nBuild completed successfully (6 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.Interface.dumpRight_not_tensor\tHilbertWalk.Interface.dumpRight_not_tensor\t[propext, Quot.sound]\nAX\tdumpRight_not_tensor\tHilbertWalk.Interface.dumpRight_not_tensor\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build HilbertWalkInterface",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "TensorCompositionBoundary",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM070-PRODUCT-NONFACTORIZATION"
+        ],
+        "dag_node_statuses": {
+          "DS-QM070-PRODUCT-NONFACTORIZATION": "PROVED_LEAN"
+        },
+        "source": "lean4/TensorCompositionBoundary.lean",
+        "sha256": "b2b24902375274d46ea58020d2f83ffad245f5b3eefa5a152d1366ac9f47b9e4",
+        "sha256_after_build": "b2b24902375274d46ea58020d2f83ffad245f5b3eefa5a152d1366ac9f47b9e4",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "tensor_not_forced_open"
+        ],
+        "cited_resolution": {
+          "tensor_not_forced_open": [
+            "HilbertWalk.TensorCompositionBoundary.tensor_not_forced_open"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.TensorCompositionBoundary.tensor_not_forced_open": []
+        },
+        "output": "⚠ [2/3] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.l\n...[truncated 7208 chars]...\noms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:620:0: 'Rat.add_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:621:0: 'Rat.zero_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:622:0: 'Rat.add_neg_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:623:0: 'Rat.mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:624:0: 'Rat.mul_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:625:0: 'Rat.one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:626:0: 'Rat.mul_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: HWKernel.lean:627:0: 'Rat.mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [3/3] Built TensorCompositionBoundary (1.9s)\ninfo: TensorCompositionBoundary.lean:34:0: 'HilbertWalk.TensorCompositionBoundary.bell_not_product' depends on axioms: [propext]\ninfo: TensorCompositionBoundary.lean:48:0: 'HilbertWalk.TensorCompositionBoundary.sum_component_embedding_surjective' depends on axioms: [Quot.sound]\ninfo: TensorCompositionBoundary.lean:66:0: 'HilbertWalk.TensorCompositionBoundary.tensor_not_forced_open' does not depend on any axioms\ninfo: TensorCompositionBoundary.lean:76:0: 'HilbertWalk.TensorCompositionBoundary.tensor_composition_boundary' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.TensorCompositionBoundary.tensor_not_forced_open\tHilbertWalk.TensorCompositionBoundary.tensor_not_forced_open\t[]\nAX\ttensor_not_forced_open\tHilbertWalk.TensorCompositionBoundary.tensor_not_forced_open\t[]\n",
+        "build_command": "cd lean4 && lake build TensorCompositionBoundary",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "HilbertWalkChannel",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM082-STOCHASTIC-KERNEL-CPTP-DIAGONAL"
+        ],
+        "dag_node_statuses": {
+          "DS-QM082-STOCHASTIC-KERNEL-CPTP-DIAGONAL": "PROVED_LEAN"
+        },
+        "source": "lean4/HilbertWalkChannel.lean",
+        "sha256": "1ccdeea9abc91a85575d6d3f775cd685d795aea2ea081a24bc6251a6958f88d6",
+        "sha256_after_build": "1ccdeea9abc91a85575d6d3f775cd685d795aea2ea081a24bc6251a6958f88d6",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "diagonal_shadow_does_not_fix_channel"
+        ],
+        "cited_resolution": {
+          "diagonal_shadow_does_not_fix_channel": [
+            "HilbertWalk.Channel.diagonal_shadow_does_not_fix_channel"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.Channel.diagonal_shadow_does_not_fix_channel": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/10] Replayed HWKernel\nwarning: HWKernel.lean:125:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:127:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:142:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:144:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:158:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:162:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:180:12: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲\nwarning: HWKernel.lean:182:12: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.lean:275:28: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\nwarning: HWKernel.\n...[truncated 23831 chars]...\nMat, gaussPack, adj, GaussInt.gmul, GaussInt.gadd, GaussInt.gconj,\n    GaussInt.gneg, GaussInt.gone, GaussInt.gzero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: HilbertWalkChannel.lean:47:0: 'HilbertWalk.Channel.conjMix_e00_ft' depends on axioms: [propext, Quot.sound]\nwarning: HilbertWalkChannel.lean:50:17: This simp argument is unused:\n  mixMat_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [conjMix, mmul, e00, ketbra, delta, mixMat, gaussPack, adj, GaussInt.gmul, GaussInt.gadd, GaussInt.gconj,\n    GaussInt.gneg, GaussInt.gone, GaussInt.gzero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: HilbertWalkChannel.lean:54:0: 'HilbertWalk.Channel.conjMix_e00_tf' depends on axioms: [propext, Quot.sound]\nwarning: HilbertWalkChannel.lean:57:17: This simp argument is unused:\n  mixMat_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [conjMix, mmul, e00, ketbra, delta, mixMat, gaussPack, adj, GaussInt.gmul, GaussInt.gadd, GaussInt.gconj,\n    GaussInt.gneg, GaussInt.gone, GaussInt.gzero]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: HilbertWalkChannel.lean:61:0: 'HilbertWalk.Channel.conjMix_e00_tt' depends on axioms: [propext, Quot.sound]\ninfo: HilbertWalkChannel.lean:77:0: 'HilbertWalk.Channel.diagonal_shadow_does_not_fix_channel' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (10 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.Channel.diagonal_shadow_does_not_fix_channel\tHilbertWalk.Channel.diagonal_shadow_does_not_fix_channel\t[propext, Quot.sound]\nAX\tdiagonal_shadow_does_not_fix_channel\tHilbertWalk.Channel.diagonal_shadow_does_not_fix_channel\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build HilbertWalkChannel",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "EffectFrameBusch",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-BUSCH-EFFECT-FRAME",
+          "TFQ-0189"
+        ],
+        "dag_node_statuses": {
+          "FQ-BUSCH-EFFECT-FRAME": "PROVED_LEAN",
+          "TFQ-0189": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/EffectFrameBusch.lean",
+        "sha256": "c748ec2f46ff05066ded95e704b5a80c72309d2332a31930601e54561f921c90",
+        "sha256_after_build": "c748ec2f46ff05066ded95e704b5a80c72309d2332a31930601e54561f921c90",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "two_mul_half"
+        ],
+        "cited_resolution": {
+          "two_mul_half": [
+            "HilbertWalk.EffectFrameBusch.two_mul_half"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.EffectFrameBusch.two_mul_half": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built EffectFrameBusch (9.6s)\ninfo: EffectFrameBusch.lean:595:0: 'HilbertWalk.EffectFrameBusch.two_mul_half' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:596:0: 'HilbertWalk.EffectFrameBusch.half_mul_two' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:597:0: 'HilbertWalk.EffectFrameBusch.half_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:598:0: 'HilbertWalk.EffectFrameBusch.rat_add_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:599:0: 'HilbertWalk.EffectFrameBusch.rat_le_add_of_nonneg_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:600:0: 'HilbertWalk.EffectFrameBusch.rat_add_sub_cancel_alt' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:601:0: 'HilbertWalk.EffectFrameBusch.rat_zero_add_six' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:602:0: 'HilbertWalk.EffectFrameBusch.herm2_basis_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:603:0: 'HilbertWalk.EffectFrameBusch.herm3_basis_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:604:0: 'HilbertWalk.EffectFrameBusch.lower_minors_can_admit_a_false_effect' depends on axi\n...[truncated 2752 chars]...\nre_effects' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: EffectFrameBusch.lean:623:0: 'HilbertWalk.EffectFrameBusch.four_effect_readouts_determine_hermitian2' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: EffectFrameBusch.lean:624:0: 'HilbertWalk.EffectFrameBusch.recover_rho2_matches_four_effects' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: EffectFrameBusch.lean:625:0: 'HilbertWalk.EffectFrameBusch.D_sum_eq_id3' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:626:0: 'HilbertWalk.EffectFrameBusch.recover_rho3_unit_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:627:0: 'HilbertWalk.EffectFrameBusch.tr_prod3_D0' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:628:0: 'HilbertWalk.EffectFrameBusch.tr_prod3_D1' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:629:0: 'HilbertWalk.EffectFrameBusch.tr_prod3_D2' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:630:0: 'HilbertWalk.EffectFrameBusch.state_representation_unique3' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EffectFrameBusch.lean:631:0: 'HilbertWalk.EffectFrameBusch.d2_binary_valuation_non_extension' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.EffectFrameBusch.two_mul_half\tHilbertWalk.EffectFrameBusch.two_mul_half\t[propext, Classical.choice, Quot.sound]\nAX\ttwo_mul_half\tHilbertWalk.EffectFrameBusch.two_mul_half\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build EffectFrameBusch",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "CompositionTensorMub",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-TENSOR-LU-RIVAL-EXCLUSION",
+          "TFQ-0180"
+        ],
+        "dag_node_statuses": {
+          "FQ-TENSOR-LU-RIVAL-EXCLUSION": "PROVED_LEAN",
+          "TFQ-0180": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/CompositionTensorMub.lean",
+        "sha256": "eb8f9a7cb10a07586df55ac8f5ca3eb8fda3f059dcff1bef1e80de645542dd42",
+        "sha256_after_build": "eb8f9a7cb10a07586df55ac8f5ca3eb8fda3f059dcff1bef1e80de645542dd42",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "rival_fails_local_unitary_covariance"
+        ],
+        "cited_resolution": {
+          "rival_fails_local_unitary_covariance": [
+            "HilbertWalk.CompositionTensorMub.rival_fails_local_unitary_covariance"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.CompositionTensorMub.rival_fails_local_unitary_covariance": []
+        },
+        "output": "ℹ [2/2] Built CompositionTensorMub (2.7s)\ninfo: CompositionTensorMub.lean:89:0: 'HilbertWalk.CompositionTensorMub.tensor_axiom_count_is_four' does not depend on any axioms\ninfo: CompositionTensorMub.lean:90:0: 'HilbertWalk.CompositionTensorMub.projDump_linear_left' depends on axioms: [propext]\ninfo: CompositionTensorMub.lean:91:0: 'HilbertWalk.CompositionTensorMub.projDump_linear_right' depends on axioms: [propext, Quot.sound]\ninfo: CompositionTensorMub.lean:92:0: 'HilbertWalk.CompositionTensorMub.projDump_collision' does not depend on any axioms\ninfo: CompositionTensorMub.lean:93:0: 'HilbertWalk.CompositionTensorMub.rival_fails_local_unitary_covariance' does not depend on any axioms\ninfo: CompositionTensorMub.lean:94:0: 'HilbertWalk.CompositionTensorMub.composite_d6_overlap_is_one_sixth' does not depend on any axioms\ninfo: CompositionTensorMub.lean:95:0: 'HilbertWalk.CompositionTensorMub.product_mub_count_is_three' does not depend on any axioms\ninfo: CompositionTensorMub.lean:96:0: 'HilbertWalk.CompositionTensorMub.gkp_conductor_unbounded' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.CompositionTensorMub.rival_fails_local_unitary_covariance\tHilbertWalk.CompositionTensorMub.rival_fails_local_unitary_covariance\t[]\nAX\trival_fails_local_unitary_covariance\tHilbertWalk.CompositionTensorMub.rival_fails_local_unitary_covariance\t[]\n",
+        "build_command": "cd lean4 && lake build CompositionTensorMub",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "CptpChannelsStinespring",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-CPTP-CLASS-DEFINITION"
+        ],
+        "dag_node_statuses": {
+          "FQ-CPTP-CLASS-DEFINITION": "DEFINITION"
+        },
+        "source": "lean4/CptpChannelsStinespring.lean",
+        "sha256": "a2cc913c5c8c2bcdf1fc029625b52cebeb2ee1c19913e1f886f287bbcddde62a",
+        "sha256_after_build": "a2cc913c5c8c2bcdf1fc029625b52cebeb2ee1c19913e1f886f287bbcddde62a",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "choi_dimension_is_four",
+          "depol_choi_1_3_psd"
+        ],
+        "cited_resolution": {
+          "choi_dimension_is_four": [
+            "HilbertWalk.CptpChannelsStinespring.choi_dimension_is_four"
+          ],
+          "depol_choi_1_3_psd": [
+            "HilbertWalk.CptpChannelsStinespring.depol_choi_1_3_psd"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.CptpChannelsStinespring.choi_dimension_is_four": [],
+          "HilbertWalk.CptpChannelsStinespring.depol_choi_1_3_psd": []
+        },
+        "output": "ℹ [2/2] Built CptpChannelsStinespring (3.4s)\ninfo: CptpChannelsStinespring.lean:101:0: 'HilbertWalk.CptpChannelsStinespring.choi_dimension_is_four' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:102:0: 'HilbertWalk.CptpChannelsStinespring.kraus_rank_bound_is_four' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:103:0: 'HilbertWalk.CptpChannelsStinespring.depol_choi_1_3_psd' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:104:0: 'HilbertWalk.CptpChannelsStinespring.depol_choi_1_7_psd' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:105:0: 'HilbertWalk.CptpChannelsStinespring.depol_1_3_conductor_is_twelve' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:106:0: 'HilbertWalk.CptpChannelsStinespring.depol_1_3_divides_120' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:107:0: 'HilbertWalk.CptpChannelsStinespring.depol_1_7_conductor_is_twenty_eight' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:108:0: 'HilbertWalk.CptpChannelsStinespring.depol_1_7_not_divides_120' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:109:0: 'HilbertWalk.CptpChannelsStinespring.stinespring_requires_extension_verified' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:110:0: 'HilbertWalk.CptpChannelsStinespring.depol_1_7_escalates_beyond_120_verified' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:111:0: 'HilbertWalk.CptpChannelsStinespring.channels_censused_count_is_eight' does not depend on any axioms\ninfo: CptpChannelsStinespring.lean:117:0: 'HilbertWalk.CptpChannelsStinespring.redundant_rational_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.CptpChannelsStinespring.choi_dimension_is_four\tHilbertWalk.CptpChannelsStinespring.choi_dimension_is_four\t[]\nAX\tHilbertWalk.CptpChannelsStinespring.depol_choi_1_3_psd\tHilbertWalk.CptpChannelsStinespring.depol_choi_1_3_psd\t[]\nAX\tchoi_dimension_is_four\tHilbertWalk.CptpChannelsStinespring.choi_dimension_is_four\t[]\nAX\tdepol_choi_1_3_psd\tHilbertWalk.CptpChannelsStinespring.depol_choi_1_3_psd\t[]\n",
+        "build_command": "cd lean4 && lake build CptpChannelsStinespring",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "InterferenceDeficit",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE"
+        ],
+        "dag_node_statuses": {
+          "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE": "PROVED_LEAN"
+        },
+        "source": "lean4/InterferenceDeficit.lean",
+        "sha256": "bdbcd7f2fc6acc5ed136b1e089fa22f27051eff8ee6f98cb54786f7ba629cb3f",
+        "sha256_after_build": "bdbcd7f2fc6acc5ed136b1e089fa22f27051eff8ee6f98cb54786f7ba629cb3f",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 13.4,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "L1_cannot_compute_interference",
+          "deficit_eq_cross_term"
+        ],
+        "cited_resolution": {
+          "L1_cannot_compute_interference": [
+            "InterferenceNonL1Resource.L1_cannot_compute_interference"
+          ],
+          "deficit_eq_cross_term": [
+            "InterferenceNonL1Resource.deficit_eq_cross_term"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "InterferenceNonL1Resource.L1_cannot_compute_interference": [],
+          "InterferenceNonL1Resource.deficit_eq_cross_term": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "✔ [3/3] Built InterferenceDeficit (3.6s)\nBuild completed successfully (3 jobs).\n",
+        "axiom_audit_output": "AX\tL1_cannot_compute_interference\tInterferenceNonL1Resource.L1_cannot_compute_interference\t[]\nAX\tdeficit_eq_cross_term\tInterferenceNonL1Resource.deficit_eq_cross_term\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build InterferenceDeficit",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T23:05:40Z"
+      },
+      {
+        "module": "LggrFiniteResults",
+        "standalone_file": false,
+        "dag_nodes": [
+          "GP-GAP-EXACT-DUALITY",
+          "IMPL-LGGR-FINITE-RESULTS-LEAN"
+        ],
+        "dag_node_statuses": {
+          "GP-GAP-EXACT-DUALITY": "COMPUTATIONALLY_CHECKED",
+          "IMPL-LGGR-FINITE-RESULTS-LEAN": "PROVED_LEAN"
+        },
+        "source": "lean4/LggrFiniteResults.lean",
+        "sha256": "ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de",
+        "sha256_after_build": "ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 18.92,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass",
+          "LggrFiniteResults.no_joint_measure_when_holonomy_one",
+          "LggrFiniteResults.odd_triangle_lp_dual_defect_pos",
+          "LggrFiniteResults.section_exists_iff_holonomy_zero",
+          "LggrFiniteResults.totalSatWeight3_le_two_mul_mass"
+        ],
+        "cited_resolution": {
+          "LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass": [
+            "LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass"
+          ],
+          "LggrFiniteResults.no_joint_measure_when_holonomy_one": [
+            "LggrFiniteResults.no_joint_measure_when_holonomy_one"
+          ],
+          "LggrFiniteResults.odd_triangle_lp_dual_defect_pos": [
+            "LggrFiniteResults.odd_triangle_lp_dual_defect_pos"
+          ],
+          "LggrFiniteResults.section_exists_iff_holonomy_zero": [
+            "LggrFiniteResults.section_exists_iff_holonomy_zero"
+          ],
+          "LggrFiniteResults.totalSatWeight3_le_two_mul_mass": [
+            "LggrFiniteResults.totalSatWeight3_le_two_mul_mass"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass": [
+            "Quot.sound",
+            "propext"
+          ],
+          "LggrFiniteResults.no_joint_measure_when_holonomy_one": [
+            "Quot.sound",
+            "propext"
+          ],
+          "LggrFiniteResults.odd_triangle_lp_dual_defect_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "LggrFiniteResults.section_exists_iff_holonomy_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "LggrFiniteResults.totalSatWeight3_le_two_mul_mass": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built LggrFiniteResults (5.6s)\ninfo: LggrFiniteResults.lean:214:0: 'LggrFiniteResults.push_id' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:215:0: 'LggrFiniteResults.push_comp' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:216:0: 'LggrFiniteResults.mass_push' depends on axioms: [propext]\ninfo: LggrFiniteResults.lean:217:0: 'LggrFiniteResults.weightAt_push' depends on axioms: [propext]\ninfo: LggrFiniteResults.lean:218:0: 'LggrFiniteResults.matching_on_overlap' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:219:0: 'LggrFiniteResults.matching_weights_on_overlap' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:220:0: 'LggrFiniteResults.section_exists_iff_holonomy_zero' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:221:0: 'LggrFiniteResults.no_joint_measure_when_holonomy_one' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:222:0: 'LggrFiniteResults.odd_triangle_has_no_section' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:223:0: 'LggrFiniteResults.even_triangle_has_section' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:224:0: 'LggrFiniteResults.satCount3_le_two' does not depend on any axioms\ninfo: LggrFiniteResults.lean:225:0: 'LggrFiniteResults.totalSatWeight3_le_two_mul_mass' depends on axioms: [propext, Quot.sound]\ninfo: LggrFiniteResults.lean:226:0: 'LggrFiniteResults.odd_triangle_lp_dual_defect_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: LggrFiniteResults.lean:227:0: 'LggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tLggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass\tLggrFiniteResults.lggrCycleGateAdmits_iff_section_or_zero_mass\t[propext, Quot.sound]\nAX\tLggrFiniteResults.no_joint_measure_when_holonomy_one\tLggrFiniteResults.no_joint_measure_when_holonomy_one\t[propext, Quot.sound]\nAX\tLggrFiniteResults.odd_triangle_lp_dual_defect_pos\tLggrFiniteResults.odd_triangle_lp_dual_defect_pos\t[propext, Classical.choice, Quot.sound]\nAX\tLggrFiniteResults.section_exists_iff_holonomy_zero\tLggrFiniteResults.section_exists_iff_holonomy_zero\t[propext, Quot.sound]\nAX\tLggrFiniteResults.totalSatWeight3_le_two_mul_mass\tLggrFiniteResults.totalSatWeight3_le_two_mul_mass\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build LggrFiniteResults",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:48:58Z"
+      },
+      {
+        "module": "NoSignalling",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM074-NO-SIGNALING-MARGINAL"
+        ],
+        "dag_node_statuses": {
+          "DS-QM074-NO-SIGNALING-MARGINAL": "PROVED_LEAN"
+        },
+        "source": "lean4/NoSignalling.lean",
+        "sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2",
+        "sha256_after_build": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 21.09,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "no_signalling_under_admitted_composition"
+        ],
+        "cited_resolution": {
+          "no_signalling_under_admitted_composition": [
+            "NoSignalling.no_signalling_under_admitted_composition"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "NoSignalling.no_signalling_under_admitted_composition": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built NoSignalling (4.1s)\ninfo: NoSignalling.lean:168:0: 'NoSignalling.marginal_identity' depends on axioms: [propext, Quot.sound]\ninfo: NoSignalling.lean:169:0: 'NoSignalling.partial_trace_uniqueness' depends on axioms: [propext, Quot.sound]\ninfo: NoSignalling.lean:170:0: 'NoSignalling.no_signalling_under_admitted_composition' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tno_signalling_under_admitted_composition\tNoSignalling.no_signalling_under_admitted_composition\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build NoSignalling",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:51:45Z"
+      },
+      {
+        "module": "U1AngleAddition",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DS-QM062-U1-SELECTOR-LAYERS"
+        ],
+        "dag_node_statuses": {
+          "DS-QM062-U1-SELECTOR-LAYERS": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/U1AngleAddition.lean",
+        "sha256": "04d6fa729f320b810a16f1cea8b5f337ac394ab72ec4320fb4498c87f0ae9efc",
+        "sha256_after_build": "04d6fa729f320b810a16f1cea8b5f337ac394ab72ec4320fb4498c87f0ae9efc",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 16.45,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "J_squared_eq_neg_id",
+          "one_parameter_group_law"
+        ],
+        "cited_resolution": {
+          "J_squared_eq_neg_id": [
+            "U1AngleAddition.J_squared_eq_neg_id"
+          ],
+          "one_parameter_group_law": [
+            "U1AngleAddition.one_parameter_group_law"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "U1AngleAddition.J_squared_eq_neg_id": [
+            "Quot.sound",
+            "propext"
+          ],
+          "U1AngleAddition.one_parameter_group_law": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built U1AngleAddition (3.0s)\ninfo: U1AngleAddition.lean:123:0: 'U1AngleAddition.det2_rotMat' depends on axioms: [propext]\ninfo: U1AngleAddition.lean:124:0: 'U1AngleAddition.transpose_mul_rotMat' depends on axioms: [propext, Quot.sound]\ninfo: U1AngleAddition.lean:125:0: 'U1AngleAddition.rotMat_special_orthogonal' depends on axioms: [propext, Quot.sound]\ninfo: U1AngleAddition.lean:126:0: 'U1AngleAddition.rotMat_mul_homomorphism' depends on axioms: [propext, Quot.sound]\ninfo: U1AngleAddition.lean:127:0: 'U1AngleAddition.rotMat_identity' depends on axioms: [Quot.sound]\ninfo: U1AngleAddition.lean:128:0: 'U1AngleAddition.J_squared_eq_neg_id' depends on axioms: [propext, Quot.sound]\ninfo: U1AngleAddition.lean:129:0: 'U1AngleAddition.J_fourth_eq_id' depends on axioms: [Quot.sound]\ninfo: U1AngleAddition.lean:130:0: 'U1AngleAddition.one_parameter_group_law' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tJ_squared_eq_neg_id\tU1AngleAddition.J_squared_eq_neg_id\t[propext, Quot.sound]\nAX\tone_parameter_group_law\tU1AngleAddition.one_parameter_group_law\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build U1AngleAddition",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:54:46Z"
+      },
+      {
+        "module": "WeylCommutant",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-WEYL-FINITE-SCHRODINGER-IRREDUCIBILITY"
+        ],
+        "dag_node_statuses": {
+          "FQ-WEYL-FINITE-SCHRODINGER-IRREDUCIBILITY": "PROVED_LEAN"
+        },
+        "source": "lean4/WeylCommutant.lean",
+        "sha256": "c83b1a430883d0f0eb2d7c6bc37e0f6cfda80f2aa71fd7901d5a565cbebb4185",
+        "sha256_after_build": "c83b1a430883d0f0eb2d7c6bc37e0f6cfda80f2aa71fd7901d5a565cbebb4185",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 11.66,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "clock_shift_commutant_scalar"
+        ],
+        "cited_resolution": {
+          "clock_shift_commutant_scalar": [
+            "FiniteQm.WeylCommutant.clock_shift_commutant_scalar"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "FiniteQm.WeylCommutant.clock_shift_commutant_scalar": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built WeylCommutant (2.7s)\ninfo: WeylCommutant.lean:30:0: 'FiniteQm.WeylCommutant.off_diagonal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: WeylCommutant.lean:31:0: 'FiniteQm.WeylCommutant.clock_shift_commutant_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tclock_shift_commutant_scalar\tFiniteQm.WeylCommutant.clock_shift_commutant_scalar\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build WeylCommutant",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:56:29Z"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 10,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
