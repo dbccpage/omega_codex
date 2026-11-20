@@ -607,6 +607,7 @@ roots = [
   "WitnessedDifference.DiscreteSchrodingerRefinement",
   "WitnessedDifference.ResidueRefinement",
   "WitnessedDifference.EngineObstructionGate",
+  "WitnessedDifference.EngineCertificateBoundary",
   "WitnessedDifference.ChshRepairFloor",
   "WitnessedDifference.ContextualFractionCertificates",
   "WitnessedDifference.TorsionPairingCertificate",

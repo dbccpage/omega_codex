@@ -331,7 +331,7 @@ fn preserved_sources_and_capture_bytes_match_custody() {
     let root = root();
     let dir = "dag/derivations/09_information/lggr_i_p2_synthetic_figures/";
     let custody: Value =
-        serde_json::from_slice(&fs::read(root.join(format!("{dir}source_custody.json"))).unwrap())
+        serde_json::from_slice(&fs::read(root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_source_custody.json")).unwrap())
             .unwrap();
     assert_eq!(custody["lggr_deletion_eligible"], false);
     for item in custody["files"].as_array().unwrap() {
@@ -376,7 +376,7 @@ fn committed_export_and_cell_coverage_are_current() {
     use sha2::{Digest, Sha256};
     let root = root();
     let d = root.join("dag/derivations/09_information/lggr_i_p2_synthetic_figures");
-    let output = d.join("rust_reproduction");
+    let output = root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/synthetic_figures");
     let receipt: Value =
         serde_json::from_slice(&fs::read(output.join("receipt.json")).unwrap()).unwrap();
     let r = produce();

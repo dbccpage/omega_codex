@@ -211,7 +211,7 @@ fn stage_10_numbers_retirements_and_row_invariants() -> Result<(), String> {
     assert_eq!(s.catalog_terms, 114);
     assert_eq!(s.catalog_open_terms, 88);
     assert_eq!(s.catalog_retired_terms, 26);
-    assert_eq!(s.s0_lean_core_host_holders, 996);
+    assert_eq!(s.s0_lean_core_host_holders, 1067);
     assert_eq!(s.recovered_claim_intake_holders, 2401);
     assert_eq!(s.open_obligations, 2591);
     assert_eq!(s.ready_obligations, 2235);

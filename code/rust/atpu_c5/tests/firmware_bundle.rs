@@ -38,6 +38,12 @@ fn bundle(dir: &str) -> (Value, Vec<u8>, Vec<u8>) {
     let dir = root()
         .join("dag/derivations/integration/omega_products_2026-11-13/s4/firmware")
         .join(dir);
+    read_bundle(dir)
+}
+fn current_bundle() -> (Value, Vec<u8>, Vec<u8>) {
+    read_bundle(root().join("operations/cicd/receipts/hypothesis_h_review/firmware"))
+}
+fn read_bundle(dir: PathBuf) -> (Value, Vec<u8>, Vec<u8>) {
     (
         serde_json::from_slice(&fs::read(dir.join("manifest.json")).unwrap()).unwrap(),
         fs::read(dir.join("firmware-identity.json")).unwrap(),
@@ -112,19 +118,21 @@ fn verify(
 }
 
 #[test]
-fn distributed_review_firmware_matches_current_sources_and_identity() {
-    let (m, id, uf2) = bundle("review");
+fn current_review_firmware_matches_current_sources_and_identity() {
+    let (m, id, uf2) = current_bundle();
     verify(&m, &id, &uf2, &sources()).unwrap();
 }
 
 #[test]
 fn stale_firmware_and_changed_source_are_rejected() {
     let current = sources();
-    let (old, old_id, old_image) = bundle("");
-    assert!(verify(&old, &old_id, &old_image, &current)
-        .unwrap_err()
-        .contains("stale firmware source"));
-    let (m, id, uf2) = bundle("review");
+    for archived in ["", "review"] {
+        let (old, old_id, old_image) = bundle(archived);
+        assert!(verify(&old, &old_id, &old_image, &current)
+            .unwrap_err()
+            .contains("stale firmware source"));
+    }
+    let (m, id, uf2) = current_bundle();
     let mut changed = current;
     changed
         .get_mut("src/main.rs")
@@ -137,7 +145,7 @@ fn stale_firmware_and_changed_source_are_rejected() {
 
 #[test]
 fn changed_image_identity_or_build_metadata_are_rejected() {
-    let (m, id, uf2) = bundle("review");
+    let (m, id, uf2) = current_bundle();
     let s = sources();
     let mut changed = uf2.clone();
     changed[100] ^= 1;

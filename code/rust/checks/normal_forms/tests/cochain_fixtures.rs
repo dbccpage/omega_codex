@@ -56,6 +56,16 @@ fn loader_refusals_match_python() {
             assert_eq!(got["err"]["code"], want["err"]["code"], "{name}");
             assert_eq!(got["err"]["locus"], want["err"]["locus"], "{name}");
             assert!(got["err"]["message"].as_str().unwrap().starts_with("Unable to parse BQNF fixture: "), "{name}");
+        } else if want["err"]["code"] == "BQNF_FIXTURE_READ_REFUSED" {
+            // The reference captured Unix IO wording; Windows reports a
+            // different native reason when a directory is read as a file.
+            // Keep the refusal kind, locus and path details exact.
+            assert_eq!(got["err"]["code"], want["err"]["code"], "{name}");
+            assert_eq!(got["err"]["locus"], want["err"]["locus"], "{name}");
+            assert_eq!(got["err"]["details"], want["err"]["details"], "{name}");
+            let message = got["err"]["message"].as_str().unwrap();
+            assert!(message.starts_with("Unable to read BQNF fixture: "), "{name}");
+            assert!(message.len() > "Unable to read BQNF fixture: ".len(), "{name}");
         } else {
             assert_eq!(got, want, "{name}");
         }

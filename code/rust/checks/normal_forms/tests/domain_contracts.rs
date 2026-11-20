@@ -24,7 +24,7 @@ fn walk(dir: &Path, root: &Path, out: &mut Vec<String>) {
         if p.is_dir() {
             walk(&p, root, out);
         } else if p.extension().and_then(|e| e.to_str()) == Some("json") {
-            out.push(p.strip_prefix(root).unwrap().to_string_lossy().into_owned());
+            out.push(p.strip_prefix(root).unwrap().to_string_lossy().replace('\\', "/"));
         }
     }
 }

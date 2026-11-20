@@ -216,6 +216,7 @@ name = "checks_g09"
 version = "0.1.0"
 dependencies = [
  "codex_check_common",
+ "omega_codex_kernels",
  "serde_json",
  "sha2",
 ]

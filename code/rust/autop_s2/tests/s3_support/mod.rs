@@ -12,7 +12,7 @@ use std::{
 
 const LEAN: &str = "code/rust/autop_s2/lean";
 const RECEIPT: &str =
-    "operations/cicd/receipts/u0_relocation/s3_regression_lean_receipt.json";
+    "operations/cicd/receipts/hypothesis_h_review/s3_regression_lean_receipt.json";
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
 
 fn read(root: &Path, path: &str) -> String {

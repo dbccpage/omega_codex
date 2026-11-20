@@ -1,5 +1,20 @@
 # Genesis reconstruction and local setup
 
+## Hypothesis H review and certificate repair
+
+The [campaign review](dag/derivations/08_spine/hypothesis_h_review/README.md)
+maps all 18 original H nodes and records DER-15051, the independent certificate
+capacity repair. Build `lake build WitnessedDifference.EngineCertificateBoundary`
+and verify its registered receipt with `check_primitive_difference --module
+WitnessedDifference.EngineCertificateBoundary --verify-receipt`. Run
+`cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_engine_obstruction_gate`
+and, with `OMEGA_TEST_LEAN_MUTATIONS=1`,
+`cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_engine_certificate_boundary -- --nocapture --test-threads=1`.
+The latter executes 341 table comparisons, three malformed-certificate controls
+and three semantic mutations in Lean and Rust.
+The review distinguishes foreign recorded counters from performed replay and
+does not close the H campaign's open obligations.
+
 Omega Codex develops one reviewed piece at a time. Existing files remain in place. The immediate setup step adds no legacy source imports and changes no mathematical claims.
 
 ## Product exploration status — 2026-11-14
@@ -82,10 +97,11 @@ This builds the scoped Lean target, runs the independent executable comparison,
 checks the source-bound theorem receipt, and rejects semantic definition mutants.
 The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
-Normal checks leave committed receipts unchanged. The S4 capability extension
-changes the verified Rust source closure. The current S3 gate explicitly checks
-`s4/review/f5_main_integration/s3_regression_lean_receipt.json`; all earlier S3/S4 receipts remain
-historical evidence. `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
+Normal checks leave committed receipts unchanged. The current S3 and S4 gates
+explicitly check `operations/cicd/receipts/hypothesis_h_review/`; the earlier
+S3/S4 and relocation receipts remain historical evidence. The current firmware
+bundle and source-binding review are documented in that folder's README.
+`OMEGA_S4_REVIEW_RECORD_RECEIPTS=1` intentionally records
 the separate PR stack integration regression/circuit receipts after a source review. Do not use it
 to refresh historical receipts or to conceal a failing comparison.
 

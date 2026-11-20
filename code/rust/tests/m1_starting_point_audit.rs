@@ -1294,7 +1294,7 @@ fn group_c_der384_lean_and_rust_receipt_custody_audit() {
     let lean_bytes = verify_file_digest(
         &root,
         lean_receipt_rel,
-        "5b852f1611580ff4f484430ec13cdae662291dd229348e617cf034076acf7157",
+        "d508693d8bea0eb7b9f0a05b11bc396d51d6c7f9639e3dfa4bc582b8d5e86fd8",
     )
     .unwrap();
     let rust_bytes = verify_file_digest(
@@ -1323,12 +1323,12 @@ fn group_c_der384_lean_and_rust_receipt_custody_audit() {
         .contains("4.33.0"));
     assert_eq!(
         lm.get("theorems_checked"),
-        Some(&Value::Int(BigInt::from(18)))
+        Some(&Value::Int(BigInt::from(28)))
     );
     let Value::Map(deps) = lm.get("dependencies").unwrap() else {
         panic!("expected deps")
     };
-    assert_eq!(deps.len(), 18);
+    assert_eq!(deps.len(), 28);
 
     let mut bound_files: BTreeMap<String, String> = BTreeMap::new();
     let src_path = lm.get("source").and_then(Value::as_str).unwrap().to_owned();
@@ -1351,6 +1351,13 @@ fn group_c_der384_lean_and_rust_receipt_custody_audit() {
         }
     }
     assert_eq!(bound_files.len(), 8); // 8 unique Lean files in DER-384
+
+    // The current Lean receipt binds current sources. The preserved Rust
+    // execution receipt binds the M1 snapshot, including its Cargo and Lake inputs.
+    for (rel, expected_sha) in &bound_files {
+        let content = verify_file_digest(&root, rel, expected_sha).unwrap();
+        assert!(!content.is_empty(), "{rel} must be non-empty");
+    }
 
     let Value::Map(rm) = &rust_json else {
         panic!("expected rust map")
@@ -1377,14 +1384,12 @@ fn group_c_der384_lean_and_rust_receipt_custody_audit() {
     };
     assert_eq!(rust_sha_map.len(), 10);
     for (p, h) in rust_sha_map {
+        let content = m1_snapshot_blob(&root, p).unwrap();
+        verify_digest_bytes(p, &content, h.as_str().unwrap()).unwrap();
+        assert!(!content.is_empty(), "{p} must be non-empty");
         bound_files.insert(p.clone(), h.as_str().unwrap().to_owned());
     }
     assert_eq!(bound_files.len(), 18); // 8 Lean + 10 Rust = 18 DER-384 bound files
-
-    for (rel, expected_sha) in &bound_files {
-        let content = verify_file_digest(&root, rel, expected_sha).unwrap();
-        assert!(!content.is_empty(), "{rel} must be non-empty");
-    }
 }
 
 #[test]
@@ -1637,7 +1642,7 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
         ),
         (
             "dag/derivations/06_wdp/lean_receipts/wdp_observer_verification.json",
-            4,
+            8,
         ),
         (
             "dag/derivations/06_wdp/lean_receipts/wdp_finite_hermitianization_verification.json",
@@ -1657,7 +1662,7 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
         ),
         (
             "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
-            18,
+            28,
         ),
         (
             "dag/derivations/06_wdp/lean_receipts/wdp_discrete_gauss_bonnet_verification.json",
@@ -1690,7 +1695,7 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
         }
         total_theorems += expected_theorems;
     }
-    assert_eq!(total_theorems, 327);
+    assert_eq!(total_theorems, 341);
 
     // 2. PathAction (`DER-343`) non-gradient action & cyclic phase quotient witness (`lop_not_a_difference`).
     let lop = |u: bool, v: bool| -> i64 { i64::from(!u && v) };
@@ -1858,7 +1863,7 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
         let thms = art.get("lean_theorems").unwrap().as_string_list().unwrap();
         assert_eq!(thms.len(), expected_theorems);
     };
-    check_derived("DER-384", "lean4/WitnessedDifference/ClockComparison.lean", 18);
+    check_derived("DER-384", "lean4/WitnessedDifference/ClockComparison.lean", 28);
     check_derived("DER-9140", "lean4/IncidenceIdentity.lean", 17);
     let incidence = by_id["DER-9140"].get("artifacts").unwrap();
     assert_eq!(
@@ -2410,12 +2415,21 @@ fn validate_m1_evidence_receipt(receipt: &Value, repo: &Path) -> Outcome<()> {
             return Err(cert_err(format!("Bound file '{rel}' must be non-empty")));
         }
     }
-    for (recorded, _) in M1_RELOCATED_NOTES {
+    for (recorded, current) in M1_RELOCATED_NOTES {
         let expected = bound_map
             .get(recorded)
             .and_then(Value::as_str)
             .ok_or_else(|| cert_err(format!("Missing digest for relocated M1 note {recorded}")))?;
-        verify_file_digest(repo, recorded, expected)?;
+        let published = m1_snapshot_blob(repo, recorded)?;
+        verify_digest_bytes(recorded, &published, expected)?;
+        // Relocated notes can acquire later, separately reviewed content. Keep
+        // the publication digest attached to its original Git blob; current
+        // note anchors and claim hygiene are checked below.
+        let relocated = fs::read(repo.join(current))
+            .map_err(|e| inv_err(format!("Failed reading relocated note {current}: {e}")))?;
+        if relocated.is_empty() {
+            return Err(cert_err(format!("Relocated note {current} must be non-empty")));
+        }
     }
     Ok(())
 }

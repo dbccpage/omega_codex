@@ -1080,7 +1080,7 @@ fn bound_bytes(bytes: &[u8], row: &Value) -> bool {
 fn source_inventory_and_execution_inputs_have_complete_custody() {
     use sha2::{Digest, Sha256};
     let manifest: Value =
-        serde_json::from_slice(&fs::read(root().join(DIR).join("p3_integration_source_custody_u0_relocation.json")).unwrap())
+        serde_json::from_slice(&fs::read(root().join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_epk_source_custody.json")).unwrap())
             .unwrap();
     assert_eq!(
         manifest["source_commit"],
@@ -1173,9 +1173,24 @@ fn source_inventory_and_execution_inputs_have_complete_custody() {
     assert_eq!(counts["PUBLISHED_PACKAGE_PRESERVED"], 12);
     let refdata = reference();
     assert_eq!(refdata["source_sha256"], inv["source_sha256"]);
-    let driver = fs::read(root().join(DIR).join("execution/capture_driver.py.txt")).unwrap();
+    let driver_path = format!("{DIR}/execution/capture_driver.py.txt");
+    let driver_row = manifest["files"]
+        .as_array().unwrap().iter()
+        .find(|row| row["path"].as_str() == Some(driver_path.as_str()))
+        .expect("current capture driver must remain in the custody closure");
+    let driver = fs::read(root().join(&driver_path)).unwrap();
+    assert!(bound_bytes(&driver, driver_row));
+    // PR #350 rewrote paths in the current driver. The reference records the
+    // earlier bytes: check them in retained Git history, separately from the
+    // current custody check. This does not replay the foreign execution.
+    let historical_driver = std::process::Command::new("git")
+        .current_dir(root())
+        .args(["cat-file", "blob",
+            "daa9cec2eb58801d859bf38ee8b737960dd1c066:dag/derivations/09_information/lggr_i_p3_reference_engine/execution/capture_driver.py.txt"])
+        .output().unwrap();
+    assert!(historical_driver.status.success(), "missing pre-relocation driver snapshot");
     assert_eq!(
-        format!("{:x}", Sha256::digest(driver)),
+        format!("{:x}", Sha256::digest(&historical_driver.stdout)),
         refdata["driver_sha256"].as_str().unwrap()
     );
     println!("P3 custody: 139 declarations; 130 classified source tests; {killed} changed-file controls rejected");

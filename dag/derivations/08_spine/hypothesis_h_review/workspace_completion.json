@@ -1,0 +1,338 @@
+{
+  "schema": "omega_codex.hypothesis_h_workspace_completion/1",
+  "recorded_at": "2026-11-20T04:30:18.784Z",
+  "review_base": "daa9cec2eb58801d859bf38ee8b737960dd1c066",
+  "evidence_class": "SELF_REPORTED_WORKTREE_EXECUTION_RECORD",
+  "authority_effect": "None",
+  "source_state": "Uncommitted tested snapshot on the stated base; raw hashes identify the tested bytes. Later repository integration and publication require their own record.",
+  "earlier_review_record": {
+    "path": "dag/derivations/08_spine/hypothesis_h_review/verification.json",
+    "sha256": "9de517d8ceba8e5d6216ab10f168f5e0c9f947268b1f749f1ded8e1607f38a1e",
+    "preserved": true
+  },
+  "cleanup": {
+    "kind": "Ignored disposable PDB debug outputs and older compiled executable/library cache",
+    "initial_review_worktree": {
+      "files": 1040,
+      "bytes": 3173827580
+    },
+    "additional_verified_targets": [
+      {
+        "path": "code/rust/target",
+        "files": 117,
+        "bytes": 235737088
+      },
+      {
+        "path": ".agents/worktrees/stage-10-self-improvement/code/rust/target",
+        "files": 238,
+        "bytes": 498483200
+      },
+      {
+        "path": ".agents/worktrees/stage-8-verifier/code/rust/target",
+        "files": 236,
+        "bytes": 485179392
+      },
+      {
+        "path": ".agents/worktrees/stage-9-learning-swarm/code/rust/target",
+        "files": 236,
+        "bytes": 485842944
+      },
+      {
+        "path": ".agents/worktrees/w1-gate0/code/rust/target",
+        "files": 344,
+        "bytes": 1069850624
+      },
+      {
+        "path": ".agents/worktrees/w1-t1a-qm/code/rust/target",
+        "files": 67,
+        "bytes": 140038144
+      },
+      {
+        "path": ".agents/worktrees/w1-t1b-gravity/code/rust/target",
+        "files": 66,
+        "bytes": 131162112
+      },
+      {
+        "path": ".agents/worktrees/w1-t2-lorentz/code/rust/target",
+        "files": 982,
+        "bytes": 3025125376
+      },
+      {
+        "path": ".agents/worktrees/w2-t3-happy/code/rust/target",
+        "files": 104,
+        "bytes": 278437888
+      }
+    ],
+    "executable_cache": {
+      "path": ".agents/worktrees/w1-t2-lorentz/code/rust/target",
+      "files": 981,
+      "bytes": 963621376,
+      "running_executables": 0
+    },
+    "library_cache": {
+      "path": ".agents/worktrees/w1-t2-lorentz/code/rust/target",
+      "files": 134,
+      "bytes": 690478629,
+      "cargo_lock_available": true
+    },
+    "total_files": 4938,
+    "total_bytes": 11954708930,
+    "checks": "Resolved targets remain under omega_codex and end in code/rust/target; no tracked files, ignored by Git, no reparse points; recent/busy outputs retained. Executable/library cleanup additionally checks for running binaries in that target; the library cache Cargo lock was available.",
+    "byte_measure": "Sum of deleted file lengths, not a measurement of net disk-space change during concurrent builds.",
+    "inactive_peer_caches": [
+      {
+        "Path": ".agents/worktrees/w1-t1a-qm/code/rust/target",
+        "Kind": "Older ignored executable/library/debug cache",
+        "Files": 119,
+        "Bytes": 244030640,
+        "RunningExecutables": 0,
+        "CargoLockAvailable": true
+      },
+      {
+        "Path": ".agents/worktrees/w1-t1b-gravity/code/rust/target",
+        "Kind": "Older ignored executable/library/debug cache",
+        "Files": 118,
+        "Bytes": 236756078,
+        "RunningExecutables": 0,
+        "CargoLockAvailable": true
+      },
+      {
+        "Path": ".agents/worktrees/w2-t3-happy/code/rust/target",
+        "Kind": "Older ignored executable/library/debug cache",
+        "Files": 156,
+        "Bytes": 296137859,
+        "RunningExecutables": 0,
+        "CargoLockAvailable": true
+      }
+    ]
+  },
+  "full_workspace": {
+    "command": "cargo test --offline --locked --workspace --no-fail-fast --manifest-path code/rust/Cargo.toml -j 1 -- --test-threads=2",
+    "exit_code": 0,
+    "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_workspace_final.log.gz",
+    "log_sha256": "156d2daf49c84a3fb771bae9d0dc943f84ed43616112b803a0265ddc4ad3f0e5",
+    "gzip_sha256": "07576be7ac4fd5e7301a6bffdd1d6fc784c0901bd71928fb1abde9dc8301b76c",
+    "passed": 5266,
+    "failed": 0,
+    "ignored": 67,
+    "result_summaries": 755,
+    "scope": "Default workspace test execution with bounded concurrency; ignored and environment-gated Lean checks require separate enabled runs."
+  },
+  "lean_build": {
+    "command": "lake build",
+    "exit_code": 0,
+    "jobs": 762,
+    "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_lean_build.log.gz",
+    "log_sha256": "d44fe70176e419d20e3046b1620bfd2e1af3f8adc5e99006f74ee876c3b43fa5",
+    "gzip_sha256": "b0ce1705f35296dc5363febb15378d4f160179a6435c6dc0c1603becb712f4e1",
+    "passed": 0,
+    "failed": 0,
+    "ignored": 0,
+    "result_summaries": 0
+  },
+  "required_path_scoped_gates": {
+    "rust_build": {
+      "exit_code": 0,
+      "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_gate_rust_build.log.gz",
+      "log_sha256": "06203b1736dc78fd0229f8fdd78a0dee5aba3bf874e5b6136ee2eda66f00b7cf",
+      "gzip_sha256": "358d522d95229fc3500d380d5d7a5b1babd9511e476dc2d20f5081504dd4447e",
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0,
+      "result_summaries": 0
+    },
+    "fisher_compile": {
+      "exit_code": 0,
+      "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_gate_fisher_compile.log.gz",
+      "log_sha256": "9424797994acdc1218d743f34188623ebbf2e298447e33e1432056470954e333",
+      "gzip_sha256": "07301ae740c6903d565a0466e432bb80320cf59d15956cb890be5c8082c41394",
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0,
+      "result_summaries": 0
+    },
+    "autop_s1": {
+      "exit_code": 0,
+      "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_gate_autop_s1.log.gz",
+      "log_sha256": "7e7fc32fac7fd9b1fa1f6a5726bae3cee745238f0e360e660205d9188448aa4e",
+      "gzip_sha256": "dbb94f64b013f939cb72390b2701089188aa5b8069debf65bc24ae35f9de6eb0",
+      "passed": 15,
+      "failed": 0,
+      "ignored": 0,
+      "result_summaries": 6
+    },
+    "autop_s2": {
+      "exit_code": 0,
+      "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_gate_autop_s2.log.gz",
+      "log_sha256": "660fa66ab04805a2c94b890648f5a3f5d4ea6e7320eaf04166274d89b37a303e",
+      "gzip_sha256": "5637287e29867de7abde44e192bb6958e59b30ad1df5db1657f33f573afab786",
+      "passed": 25,
+      "failed": 0,
+      "ignored": 1,
+      "result_summaries": 9
+    },
+    "autop_s3": {
+      "exit_code": 0,
+      "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_gate_autop_s3.log.gz",
+      "log_sha256": "895e44f5fdd74b627e6c4ca91023562cf39bde5ca84c623c7bd6b14298303e6a",
+      "gzip_sha256": "a835f8cb52a925797dcba2e59b09132317f49948b24b8f707512e672781ad76b",
+      "passed": 3,
+      "failed": 0,
+      "ignored": 0,
+      "result_summaries": 1
+    },
+    "atpu_s4": {
+      "exit_code": 0,
+      "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_gate_atpu_s4.log.gz",
+      "log_sha256": "b7fdf08707608caee4c4e4b9f1f9e6d985375678b6eed0fb2393e1f9b8b87824",
+      "gzip_sha256": "8831513996d0e22502e2f1801140618cc12e418d70787737c3270eeae018169e",
+      "passed": 16,
+      "failed": 0,
+      "ignored": 0,
+      "result_summaries": 8
+    },
+    "atpu_firmware": {
+      "exit_code": 0,
+      "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_gate_atpu_firmware.log.gz",
+      "log_sha256": "75b8e90b5f191854a3ad8c3e22f32601aa631440e729d171442d28fdd5847e08",
+      "gzip_sha256": "61e507dc11c96abec540c92cd8209ad21816f7650ccf57010367162782187faf",
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0,
+      "result_summaries": 0
+    }
+  },
+  "repaired_lggr_enabled": {
+    "command": "OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_lggr_cochain_recovery --test test_lggr_history_recovery --test test_lggr_minimax_recovery --test test_lggr_rational_duality --test test_lggr_transport_recovery",
+    "exit_code": 0,
+    "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_lggr_enabled.log.gz",
+    "log_sha256": "53c39bfd1581dec25b4fe95b5a424a44214543bf141dc8b0babd40030aa9c903",
+    "gzip_sha256": "44b68e4329134d0f9c86ae6dd34c1b12dde730ca1cb7401396166754b58729ad",
+    "passed": 10,
+    "failed": 0,
+    "ignored": 0,
+    "result_summaries": 5
+  },
+  "initial_full_audit": {
+    "exit_code": 101,
+    "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_workspace_audit.log.gz",
+    "log_sha256": "ef1c3e20b109b37d9cbed2c26b3e094a3c8331f8532322682ad187959edd70b6",
+    "gzip_sha256": "c7a44ec92902839526a35e879311529501e6d7e0d1ec65ae671907785b67cd1d",
+    "passed": 5247,
+    "failed": 19,
+    "ignored": 67,
+    "result_summaries": 755,
+    "purpose": "Preserved failed run that identified stale bindings and Windows portability issues."
+  },
+  "dependent_pin_audit": {
+    "exit_code": 101,
+    "log": "operations/cicd/receipts/hypothesis_h_review/logs/h_publication_workspace_pin_audit.log.gz",
+    "log_sha256": "0954fb18a7aec114ca0eaca55ec87cf1a9a440be4bf777420ded42fa83c0e231",
+    "gzip_sha256": "2f850b2002d9a969b602394bfd5e1c37b75741034460d414ef3b1e0ca3fdf1ef",
+    "passed": 5265,
+    "failed": 1,
+    "ignored": 67,
+    "result_summaries": 755,
+    "purpose": "Preserved rerun that exposed the proposal-recovery dependency on the changed EPK test source."
+  },
+  "preservation": {
+    "original_h_lean_and_receipt_files": {
+      "lean4/WitnessedDifference/FiniteCorrespondenceGate.lean": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
+      "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json": "cfbd0f6cd092349bd507c7c43f0ae66254d4202fff8d9c205cf3a51c86a09311",
+      "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
+      "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json": "79b9072cbac78cc8ee06c3fc644342afc7a6c7c0098297f51d02d35419e5173f",
+      "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+      "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json": "bbe4265895be5e39c983b66c20701420cf5dabc32d41c434f6814ab4b41e7891",
+      "lean4/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
+      "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json": "840bd9584731f144a324c9466c0fdac7dfba03a552e9c2d5ad1566610cc2b896",
+      "lean4/WitnessedDifference/LorentzSprinklingObstruction.lean": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
+      "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json": "8957286fb53233a7c06254d39c5158f68b3fdfd62e1b1576ef9109dd69476283",
+      "lean4/WitnessedDifference/ResidueRefinement.lean": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
+      "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json": "9b54a30f68dedc40deb1f27d08ddc12151f64709112973da02405ca389ebf8e2",
+      "lean4/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
+      "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c",
+      "lean4/WitnessedDifference/EngineObstructionGate.lean": "7ba6d32ea1f77bf257a32f17a892f692f446e40e9367f335795f5437e635df6d",
+      "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json": "dd94a1bc74751f01f914a7312f7dc7a2eabde0e654e5bb9b6fe2c525283aa5f4"
+    },
+    "original_h_base": "b381b3499cc818bb23add4ed9c2cee9e34e3a144",
+    "named_owe_records_unchanged": [
+      "OWE-120",
+      "OWE-10701",
+      "OWE-11000",
+      "OWE-11004"
+    ],
+    "tracked_files_deleted": 0,
+    "historical_receipts_and_manifests_modified": 0
+  },
+  "source_sha256": {
+    "code/rust/Cargo.lock": "1c1b7cb6ff5565dbfacb6877ff21004308bc75311b0d9eb4b173ca07569ed47d",
+    "code/rust/atpu_c5/tests/firmware_bundle.rs": "4cbe86c50b73c5da0d2e0802d71f54596b6b2092a23c22c0ae69344d97455d75",
+    "code/rust/atpu_c5/tests/lean.rs": "915e463a95cb97304cba61d23b878c1320d70fbbf489742c414e03d70a22d645",
+    "code/rust/autop_s2/tests/s3_support/mod.rs": "edf0640109f859b039ed8fbcb748cd72921a565726bc81074152e4956afef29f",
+    "code/rust/checks/checks_g03/tests/common/mod.rs": "57ce041d5bb74cfe8c1be64fba7cd599a35d35935031e79c3b736936e0195794",
+    "code/rust/checks/checks_g03/tests/test_dag_mutations.rs": "a28f10270e6ca38485f8cbef92da3d79adebd35023f486b5e24c943a40514af5",
+    "code/rust/checks/checks_g03/tests/test_e2e_wdp_suite.rs": "882e040beaec16c2c4ea9c57fb4b877edf523cae091427d4f774a36d6632c856",
+    "code/rust/checks/checks_g03/tests/test_snf_retirement_m12.rs": "3e14718f8578ffa14f5ea79e300d975d122a1dde98f8c59ea1df04be728a1275",
+    "code/rust/checks/checks_g03/tests/test_terms_ledger.rs": "7eee0e996f3f45856729da40524cedcd6c00e3b7874e94e19d2f68b9046e4fb3",
+    "code/rust/checks/checks_g05/tests/test_derivation_dag.rs": "0eee32d407b5b941454eafecdff91c0ffbb30c5819361dca0d3c7fc521ce8f60",
+    "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs": "3d65b9f3e3002ed4e036114d9fa635b543f439b325fceccab3dc659d11bbd2eb",
+    "code/rust/checks/checks_g05/tests/test_lggr_history_recovery.rs": "16294d7e57bca3ce530c05a7727428edc37906c54dc1253aa2d3465235cb1450",
+    "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs": "b384656b73b544c4b8ab7da120443f3daaf7d9dd548309fbba0b92172653df36",
+    "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs": "f04c46d5ac8272ad8c89f43ac120613c03956663631b7252a99c9a7727dac98a",
+    "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs": "f4c866d1657efe5e1ab0b36bc9733e8e363679dce3aa7ff28c4a76b3da31e51e",
+    "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs": "48978f97c4def8bfb447c1a3650957fe91904a7200d35a0e641515305440917b",
+    "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs": "0ec06d1c159265fc68b63be3ab6419606b9bfa1591bdb9a503e7564e78054421",
+    "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs": "3e86f723ce7dba6600d4be0ff89212c7a1e6205c8a3193afb813f9f9c544178d",
+    "code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs": "4a5c93122d0b6dc21b90b9c17c189c038d9e8722fe167322d87e9cf5da8d189f",
+    "code/rust/checks/checks_g09/Cargo.toml": "af1c2331df54b01e29b8bb9d0218b68cc33c7d348c6581bb8032308e3ba47fe1",
+    "code/rust/checks/checks_g09/tests/test_activation_foc.rs": "1a159de92567cdebedd101bfb0449f45c69d2533c9ccb5f6bd49baac7d8a4fb3",
+    "code/rust/checks/checks_g09/tests/test_engine_certificate_boundary.rs": "be18d1a644c8521d287f540bc3e61e32a500992389d9994c5d81b653bf6da6ff",
+    "code/rust/checks/checks_g09/tests/test_lggr_epk.rs": "5a7debd8c6fe46e854d8fbf33ace94d540e4d2a94d99555a295b886300094e3c",
+    "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs": "2c12474ffba810e94748d3bb6a1fedf9e002c54f650a9530619c076461195491",
+    "code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs": "78b7523a60d3ca55bb74e9aca532d5c7e8299bf5d8e3c8cd9086d99bb49edd92",
+    "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs": "1a919e2ffe151fcd7a1f1e9386ddde0789cedba3b9f7a26c976e228a652e2b25",
+    "code/rust/checks/normal_forms/tests/cochain_fixtures.rs": "60cea81d7dbf2b70186ba8e3682d6889ded70030f3db1e7874cca08c1108b86f",
+    "code/rust/checks/normal_forms/tests/domain_contracts.rs": "9e4170ec1f67d8811b158ea4ce5bb8ef9269f59ffa5a835c6fd389eeb9e47cfd",
+    "code/rust/src/spine/information/engine_obstruction_gate.rs": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
+    "code/rust/tests/m1_starting_point_audit.rs": "142ad25ab1762ee6764f087ec941a054175b91c47bc7a2a0fc74fa16fc5a2cd8",
+    "lakefile.toml": "843949152f8fbd50794d0703a1d1fa14d1e7f8e12d77cb0ffc3154279a757e85",
+    "lean4/WitnessedDifference/EngineCertificateBoundary.lean": "aa39c6b5a6741e19e21ecc016a3d528d23e5d0e693e164101528309e1ead2f05"
+  },
+  "current_workspace_artifact_sha256": {
+    "operations/cicd/receipts/hypothesis_h_review/.gitattributes": "befc8aaea3a0ab96bb9e950ecc6f632f3b64d7d39c62e5c9eecb9408b2bcf321",
+    "operations/cicd/receipts/hypothesis_h_review/README.md": "678d070f32c07d8b6b884ce082b111d04b683d2d1650fb035d58628a945d62ba",
+    "operations/cicd/receipts/hypothesis_h_review/activation_foc_source_custody.json": "b42eeb72b7d016c444c2e59fc7713c32eeee9f33396543f6e1f072344390be0e",
+    "operations/cicd/receipts/hypothesis_h_review/circuit_lean_receipt.json": "53dcbcf920d4e9b1ea458837c9853374bc517a9b1fe1752966e0321899cecde5",
+    "operations/cicd/receipts/hypothesis_h_review/f2_score_bounds_sources.json": "038b86d1379e317bd5c68afd7c219202bf174f5b39fbb40cc7fe69c61e6a6603",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/atpu-c5.elf": "6f2e03758841c43b12e081a69cc801597bf8f06d6740eeb996be94983ac94f79",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/atpu-c5.uf2": "6db2a6dc8c56a4e47fab6c6a3d6e877df09fc3e37a69ddfc33e82488fdfd9b47",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/firmware-identity.json": "72e5eece7d2ce84334c9885bfdfef9bb96be596ad9737f6a44d9811c0179f1ce",
+    "operations/cicd/receipts/hypothesis_h_review/firmware/manifest.json": "4910edee52fa900aa169bbe063c532e5bd6a8371cbd7f21bc84822f7a512272b",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_cochain_recovery_inputs.json": "2079d7b9568dd72fc3ac4ad2e7d6431a331519b43aea20821cc6a409294a138b",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_epk_source_custody.json": "806157b95c81088051532df871c9275493681343cf364cb0c9961ed1a82cbd14",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_history_recovery_inputs.json": "f874d1f6de0ff78de0a3c1346d66ffaeb7cb88f2b19afd1d868210e584485772",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_minimax_recovery_inputs.json": "8c97c4315270b574d46ace676c2c4c465230ac35dce66fb5940e23b641eee6d2",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_rational_duality_inputs.json": "8f11dfb96d56d5a961073396b36860609cfacbb4b505a1ed41ba3ba872e18e35",
+    "operations/cicd/receipts/hypothesis_h_review/lggr_transport_recovery_inputs.json": "8bf3cef0590809b6e47fcf36faab94880e769529190c3d6ea08fc94ab5027eed",
+    "operations/cicd/receipts/hypothesis_h_review/s3_regression_lean_receipt.json": "40a6b9cbc4e180ca63df1b483a74c25aa5546ed159456498827593779039831d",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/data.json": "c723f76e5aefa238a6b07f05bda950fc5e65480bca93c68405b6053143bbfd35",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/index.html": "818a5ba6cae678582e6db35aafc398281f1522afbe259ff0a5bf1613b518959c",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_00.svg": "5329f68acd0e02bbaa3879ae6debbcb7e1c382acf5c5d48d5fcae98442e95043",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_01.svg": "09f1504d76393792a07df594392f9408f814611e231366ce7e8a44984656d133",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_02.svg": "9ab6a9e0561290f07a4f9f2f39db175a287c563f2bd3d2d84f5f3e8caae1495e",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_03.svg": "c79f8a6b072dc27074714f6858618d533ae6c46b89b98aa3713ee8508a301540",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_04.svg": "2b1398061f5589e15b959ea86cf96d36b239fedf1cba7c0e023c428206323626",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_05.svg": "cdbe1e872bd4839053b512ff3a979a2ff50400619d5e1135dcb1a982d31643b2",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_06.svg": "7e4ee57381c3d6df80c9908be03e6385fa32fe2ab74bf843cc24e15b80517b27",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/notebook_07.svg": "22259f379793ad1b9432977b8fd15990339a7f6ed6e51922c535fbfb881e3fe2",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/publication.svg": "f58b97b64977c5d2aa62390c9443ede0ac6ccd21189817b380ee43f29da24134",
+    "operations/cicd/receipts/hypothesis_h_review/synthetic_figures/receipt.json": "8f103456db68a965a266a485089627c908938c2fd50dc6688af4b556c2ff14b1"
+  },
+  "limits": [
+    "No hardware opened or flashed.",
+    "No foreign runtime replay or deployment.",
+    "No OWE closure or terms retirement.",
+    "Harness pass counts include default-gated tests that can return early; enabled replay records have separate scope.",
+    "Finite Rust/Lean comparisons are not a general refinement proof."
+  ]
+}
