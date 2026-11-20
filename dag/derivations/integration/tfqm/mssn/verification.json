@@ -1,0 +1,158 @@
+{
+  "tfqm_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "omega_base": "531bac42d781f10df8b44c76ca3bf12fd2f6aa77",
+  "source_stage_record_count": 34,
+  "source_stage_ids_already_registered_in_omega": [
+    "TFQ-0516",
+    "TFQ-0520"
+  ],
+  "records": [
+    {
+      "path": "dag/derivations/05_mssn_sn/tfq_0333_account_finite_demand_by_s_next_s_d_b_only.md",
+      "source_blob": "153b411a65fd0972a705d35176dd9e9ed5682ca5",
+      "destination_blob": "25ce5c9798d6b5fb17dd9ab84c35c16a1e113b37"
+    },
+    {
+      "path": "dag/derivations/05_mssn_sn/tfq_0334_let_one_supplied_binary_tag_separate_one_collapsed_pair_and_keep_the.md",
+      "source_blob": "8c02bafa19d28de6ad7034fec5ce639497f6f49a",
+      "destination_blob": "c1f8bc162a1550eac76ba07536ed7003cfc737bb"
+    },
+    {
+      "path": "dag/derivations/05_mssn_sn/tfq_0335_from_typed_old_image_recovery_record_injectivity_of_the_lift_only_and_refuse.md",
+      "source_blob": "bf1b9f74c5691fc96dce37bee49dbc70094bdd45",
+      "destination_blob": "a4b7194643780081fffa94986a86a261166182e4"
+    }
+  ],
+  "source_lean": {
+    "path": "lean4/Imported/SnMssn/Paper001.lean",
+    "toolchain": "4.35.0",
+    "blob": "53ac2b67eac03d2df8474965e1917d4b287d4182"
+  },
+  "omega_lean": {
+    "path": "atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4/Paper001.lean",
+    "toolchain": "4.33.0",
+    "blob": "b683cc6f4701f18bef13e9d074b0c3bdd06fec62",
+    "sha256": "b90693440dd9596e12bdd2eeb424bb4d3709bca64b7e2a560e553432cf36b092"
+  },
+  "original_body_equal_after_header_and_eol_normalization": true,
+  "paper_theorem_axioms": {
+    "removeAll_nil": [],
+    "removeAll_cons": [],
+    "length_pos_of_mem": [
+      "propext"
+    ],
+    "add_one_le_of_le_sub": [
+      "propext"
+    ],
+    "pred_sub_eq": [
+      "propext"
+    ],
+    "nodup_subset_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "removeAll_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "removeAll_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "demand_accounting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "supplied_tag_separates": [],
+    "old_image_injective": [],
+    "off_image_not_implied": [
+      "propext",
+      "Quot.sound"
+    ],
+    "observation_not_implied": [
+      "propext"
+    ],
+    "repair_not_implied": [],
+    "indecomposable_singleton": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_indecomposable_long": [
+      "propext"
+    ],
+    "indecomposable_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso_preserves_indecomp": [],
+    "iso_letters": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singleton_inj": [],
+    "punch_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_inj_fin_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inj_fin_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fin_card_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_free_monoid_iso": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_discrete_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "discrete_two_and_twenty_six_inequivalent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "set_retraction_on_old_word": [],
+    "three_contracts_differ_on_a_new_letter": [],
+    "empty_graph_two_components": [],
+    "loop_does_not_lower_component_count": [],
+    "connecting_edge_lowers_component_count": [],
+    "reduced_h0_of_nonempty": [
+      "propext"
+    ],
+    "two_point_reduced_h0": [],
+    "list_any_false": [
+      "propext"
+    ],
+    "loops_do_not_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "homology_kernel_trivial": [],
+    "homology_injective_of_chain_retraction": [],
+    "two_point_retraction_impossible": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_cycle_is_cycle": [],
+    "triangle_cycle_nonzero": [],
+    "triangle_retraction_impossible": [],
+    "code_collapses_aa_and_b": [],
+    "chsh_missed_orientation": [],
+    "exists_descent_of_constant": [
+      "Classical.choice"
+    ],
+    "descent_unique": []
+  }
+}

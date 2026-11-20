@@ -2,7 +2,7 @@
 
 **Frozen on 16 November 2026.** H3V7N5QF stays frozen at the pin until Jeremy unfreezes it. See [FROZEN.md](FROZEN.md).
 
-Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Counts below were taken from a shallow clone of that commit, the historical archive at `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing/`, the pin delta beside it, and the ten inventories in `inventories/`. This file adds no theorem.
+Pin: `dbccpage/H3V7N5QF` commit `e38945d146faaa2c60dcae96cb6b6c6c5123bf38`. Counts below were taken from a shallow clone of that commit, the historical archive at `atlas/archive/040_genesis_ongoing/`, the pin delta now under `pins/e38945d/`, and the ten inventories in `inventories/`. This file adds no theorem.
 
 GitHub can be archived when both of these are true.
 
@@ -19,7 +19,7 @@ GitHub can be archived when both of these are true.
 | pin-delta | 123 |
 | missing | 0 |
 
-`archive-match` means the historical archive has the same text after newline normalization. `pin-delta` means the pin bytes are the files under `atlas/archive/020_finite_obstruction_calculus/050_genesis_ongoing_pin_e38945d/`, named in that directory's `SHA256SUMS.txt`. The historical archive was not edited. Five archive paths are absent from the pin and are not part of this gate: `run_contract.md`, `tests/test_live_round_axiom_policy.py`, and three files under `meta/next_ten/02-relation-cross-guard/derivation/` (`cost.py`, `evidence/cost_checks.json`, `evidence/formal_status.json`).
+`archive-match` means the historical archive has the same text after newline normalization. `pin-delta` means the pin bytes are the files under `atlas/archive/040_genesis_ongoing/pins/e38945d/`, named in that directory's `SHA256SUMS.txt`. The historical archive was not edited. Five archive paths are absent from the pin and are not part of this gate: `run_contract.md`, `tests/test_live_round_axiom_policy.py`, and three files under `meta/next_ten/02-relation-cross-guard/derivation/` (`cost.py`, `evidence/cost_checks.json`, `evidence/formal_status.json`).
 
 Fifteen blocking seeds stay partial: base, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, sixteenth, twentysecond, twentythird, twentyfourth, and twentyfifth. Their pin paths are listed in [open_seed_files.tsv](open_seed_files.tsv). Every pin path also stays in [pin_files.tsv](pin_files.tsv).
 

@@ -5,7 +5,7 @@ Isolated Lean 4.33.0 verification gate for priority targets T01, T03, and T06.
 .DESCRIPTION
 Exports Lean sources at the pinned commit via read-only `git archive` into a fresh temporary
 directory under $env:TEMP, builds the prerequisite core modules via `lake build`,
-executes `lake env lean` on both *_verbatim.lean and *_verified.lean files, parses
+executes `lake env lean` on both *_verbatim.lean and *Verified.lean files, parses
 `#print axioms` outputs, optionally writes a new receipt, and cleans up
 the temporary directory in a `finally` block. Leaves all tracked repo files,
 branches, worktrees, and .git/index untouched.
@@ -147,12 +147,12 @@ $prereqModules = @(
 
 $targetSpecs = @(
     [ordered]@{ target = 'T01'; kind = 'verbatim'; file = 't01_verbatim.lean'; expected_theorems = @() },
-    [ordered]@{ target = 'T01'; kind = 'verified'; file = 't01_verified.lean'; expected_theorems = @(
+    [ordered]@{ target = 'T01'; kind = 'verified'; file = 'T01Verified.lean'; expected_theorems = @(
         'T01.up_entry','T01.old_ne_here','T01.two_readings','T01.ship_at','T01.source_reference',
         'T01.substitution','T01.card_link','T01.card_preserves','T01.card_fails'
     ) },
     [ordered]@{ target = 'T03'; kind = 'verbatim'; file = 't03_verbatim.lean'; expected_theorems = @() },
-    [ordered]@{ target = 'T03'; kind = 'verified'; file = 't03_verified.lean'; expected_theorems = @(
+    [ordered]@{ target = 'T03'; kind = 'verified'; file = 'T03Verified.lean'; expected_theorems = @(
         'T03.subdivide','T03.fwd_nonneg','T03.fwd_append','T03.elapsed_join',
         'T03.comparison_ticks','T03.demo_values'
     ) },
@@ -161,7 +161,7 @@ $targetSpecs = @(
         'T06Review.operatorScore','T06Review.upperL','T06Review.upperZ','T06Review.lowerL',
         'T06Review.exclusion','T06Review.lowerZ'
     ) },
-    [ordered]@{ target = 'T06'; kind = 'verified'; file = 't06_verified.lean'; expected_theorems = @(
+    [ordered]@{ target = 'T06'; kind = 'verified'; file = 'T06Verified.lean'; expected_theorems = @(
         'T06Review.bornCells','T06Review.cells','T06Review.probFacts','T06Review.ns',
         'T06Review.tabScore','T06Review.operatorScore','T06Review.upperL','T06Review.upperZ',
         'T06Review.scaledAbs','T06Review.lowerL','T06Review.exclusion','T06Review.lowerZ',
@@ -172,12 +172,12 @@ $targetSpecs = @(
 $archiveRes = $null
 if ($IncludeEncounter) {
     $targetSpecs += @(
-        [ordered]@{ target = 'A'; kind = 'verified'; file = 'encounter_schedule.lean'; expected_theorems = @(
+        [ordered]@{ target = 'A'; kind = 'verified'; file = 'EncounterSchedule.lean'; expected_theorems = @(
             'Reunion.EncounterSchedule.opticalBounds','Reunion.EncounterSchedule.bilateralMargins',
             'Reunion.EncounterSchedule.earlyExposureControl','Reunion.EncounterSchedule.commonFuture',
             'Reunion.EncounterSchedule.cameraGate'
         ) },
-        [ordered]@{ target = 'B'; kind = 'verified'; file = 'encounter_payoff.lean'; expected_theorems = @(
+        [ordered]@{ target = 'B'; kind = 'verified'; file = 'EncounterPayoff.lean'; expected_theorems = @(
             'EncounterPayoff.win_count_identity','EncounterPayoff.uniform_payoff','EncounterPayoff.local_payoff_bound',
             'EncounterPayoff.resource_payoff','EncounterPayoff.realized_resource','EncounterPayoff.control_payoff','EncounterPayoff.matched_marginals',
             'EncounterPayoff.no_signalling','EncounterPayoff.uniform_control','EncounterPayoff.reversed_crew_payoff'
@@ -217,12 +217,12 @@ try {
     foreach ($spec in $targetSpecs) {
         $filePath = Join-Path $GateDir $spec.file
         $leanArgs = @('env', 'lean')
-        if ($IncludeEncounter -and $spec.file -eq 't06_verified.lean') {
+        if ($IncludeEncounter -and $spec.file -eq 'T06Verified.lean') {
             # The payoff imports this exact source as a module of the temporary project.
-            $copy = Join-Path $TempGateDir 'lean4/t06_verified.lean'
+            $copy = Join-Path $TempGateDir 'lean4/T06Verified.lean'
             Copy-Item -LiteralPath $filePath -Destination $copy
             $filePath = $copy
-            $leanArgs += @('-o', (Join-Path $TempGateDir '.lake/build/lib/lean/t06_verified.olean'))
+            $leanArgs += @('-o', (Join-Path $TempGateDir '.lake/build/lib/lean/T06Verified.olean'))
         }
         $sha = Get-FileSha256 -Path $filePath
         $forbidden = @(Scan-ForbiddenTokens -Path $filePath)
@@ -237,6 +237,7 @@ try {
             target                   = $spec.target
             kind                     = $spec.kind
             file                     = $spec.file
+            source_path              = [IO.Path]::GetRelativePath($RepoRoot, (Join-Path $GateDir $spec.file)).Replace('\', '/')
             sha256                   = $sha
             exit_code                = $leanRes.exit_code
             elapsed_ms               = $leanRes.elapsed_ms
@@ -282,8 +283,18 @@ $allVerbatimPassed = (
     (($verbatimRuns | Where-Object { $_.exit_code -ne 0 }).Count -eq 0)
 )
 
+$gatePath = [IO.Path]::GetRelativePath($RepoRoot, $PSCommandPath).Replace('\', '/')
+$invocation = @('pwsh','-NoProfile','-File',$gatePath,'-PinnedCommit',$resolvedCommit)
+if ($IncludeEncounter) { $invocation += '-IncludeEncounter' }
+if ($ReceiptPath) {
+    $invocation += @('-ReceiptPath', [IO.Path]::GetRelativePath($RepoRoot, $ReceiptPath).Replace('\', '/'))
+}
 $receipt = [ordered]@{
     generated_at_utc            = [DateTime]::UtcNow.ToString('o')
+    gate_path                   = $gatePath
+    gate_sha256                 = Get-FileSha256 -Path $PSCommandPath
+    invocation_from_repo_root   = $invocation
+    powershell_version          = $PSVersionTable.PSVersion.ToString()
     repo_root                   = $RepoRoot
     pinned_commit               = $resolvedCommit
     origin_main_at_run          = $originMainRes.stdout.Trim()

@@ -3,21 +3,53 @@
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
+- [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
+  carries the two-complex signature, the two-mark receipt witness, and the
+  projection-fiber proofs. The crosswalk accounts for the source and destination
+  statements of all nine shared Stage 03 identifiers.
 - [Tensor composition](../dag/derivations/integration/tfqm/tensor_composition.md)
   carries the Rust witness crate and reconstructs the controlled shift on
   finite indices in Lean.
+- [Authorization proofs](../dag/derivations/integration/tfqm/authorization_formal.md) include the concrete computable halting obstruction and its Omega comparison on report, quotient and reduction terms.
 - [Graph variety](../dag/derivations/integration/tfqm/variety_graph.md) brings
   over the labelled-graph census and registers the small-graph proofs in
   DER-15100. The Lean port checks that TFQM and DER-332 use equivalent
   marked-neighbourhood isomorphism predicates.
+- [Stage 05 demand, tags and recovery](../dag/derivations/integration/tfqm/stage_05_demand_and_recovery.md) connects TFQ-0333 through TFQ-0335 to the existing Paper 001 proofs.
 - [Classical-action waves](../dag/derivations/integration/tfqm/classical_action_wave.md)
   brings over the exact Laurent-polynomial engine and registers its accompanying
   Lean finite branch-sum identities in DER-15101.
 - [Ravera dressing field](../dag/derivations/integration/tfqm/ravera_dfm_tree.md)
   brings over the exact Rust dossier and registers the rooted rational
   matrix triangle proof in DER-15102.
+- [Authorization replay](../dag/derivations/integration/tfqm/authorization_replay.md) checks the four-configuration packet, its open terminal and the four unselected carrier candidates.
 
 ## Source inventory
+
+The November 20 inventory pins TFQM at `be848a5c3858ec1babe9201464bfc3cb66a2413a`.
+The following refresh uses Omega `c9665e6c62639af8194830772e49c2aa2526c7df`,
+before adding the two-complex proof. Each row counts source paths. The last
+column counts source paths absent at that location in Omega whose blob exists
+elsewhere in the destination. A byte match alone gives no claim correspondence.
+
+| Source tree | Tracked paths | Same path and bytes | Same path, different bytes | Matching bytes elsewhere with no same path |
+|---|---:|---:|---:|---:|
+| Atlas | 1,025 | 0 | 3 | 29 |
+| DAG | 4,347 | 24 | 49 | 134 |
+| Lean | 3,110 | 0 | 3 | 4 |
+| Rust | 5,657 | 12 | 9 | 8 |
+
+All 188 previously recorded file transfers still match their source and
+destination blobs. The 163 Genesis records use their historical source pin
+`f80d98a5`. The 21 scoped transfers and four classical-action archive
+documents also match TFQM at `be848a5c`. For the remaining slices, start
+with the nine Stage 03 claims above, compare the authorization obligations
+before their consumers, then take Rust and Lean together where they check
+the same statement. Review the 1,020 archive paths with their referrers
+before relocating each collection. Identify Anomalon dependencies per crate
+from manifests, features, build scripts and actual callers.
+
+### Earlier comparison
 
 TFQM is pinned at [`f80d98a507de34edfb3e77527ffd59ffc73ae73b`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/f80d98a507de34edfb3e77527ffd59ffc73ae73b).
 The comparison uses Omega Codex baseline `daa9cec2eb58801d859bf38ee8b737960dd1c066`.

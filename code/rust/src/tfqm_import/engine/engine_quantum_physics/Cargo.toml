@@ -1,0 +1,51 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_quantum_physics"
+version = "0.1.0"
+edition = "2021"
+description = "Exact finite quantum physics: states, operators, channels, measurements, correlations and dynamics (AuthorityEffect None)"
+license = "PolyForm-Noncommercial-1.0.0"
+
+# Upstream unit tests and examples are not built here; code/rust only links the library.
+[lib]
+test = false
+doctest = false
+
+[dependencies]
+engine_policy = { path = "../engine_policy" }
+engine_certifiers = { path = "../engine_certifiers" }
+engine_holonomy = { path = "../engine_holonomy" }
+linear_algebra = { path = "../linear_algebra" }
+engine_homology = { path = "../engine_homology" }
+engine_functional = { path = "../engine_functional" }
+engine_solvers = { path = "../engine_solvers" }
+engine_number_theory = { path = "../engine_number_theory" }
+engine_finite_probability = { path = "../engine_finite_probability" }
+engine_fusion_categories = { path = "../engine_fusion_categories" }
+engine_kernel = { path = "../engine_kernel" }
+engine_combinatorics = { path = "../engine_combinatorics" }
+engine_category_theory = { path = "../engine_category_theory" }
+engine_lie_theory = { path = "../engine_lie_theory" }
+engine_majorana = { path = "../engine_majorana" }
+engine_general_relativity = { path = "../engine_general_relativity" }
+constants = { path = "../constants" }
+num-rational = { version = "0.4", features = ["serde"] }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+num-integer = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+num-complex = { version = "0.4.6", features = ["serde"] }
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
+thiserror = "2"
+serde_json = { version = "1.0", features = ["arbitrary_precision", "raw_value"] }
+
+[dev-dependencies]
+serde_json = { version = "1.0", features = ["arbitrary_precision", "raw_value"] }
+proptest = "1.5"
+
+[[bin]]
+name = "emit_pfp_workpads"
+path = "src/bin/emit_pfp_workpads.rs"
+

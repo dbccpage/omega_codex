@@ -13,6 +13,7 @@ pub mod caqd;
 pub mod core_types;
 pub mod covering_edge;
 pub mod dual_certifier;
+pub mod finite_signature;
 pub mod higher_cell;
 pub mod lggr_l1;
 pub mod receipts;

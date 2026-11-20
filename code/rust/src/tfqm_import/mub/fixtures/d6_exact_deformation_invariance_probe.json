@@ -1,0 +1,15 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "d6_exact_deformation_invariance_probe",
+  "description": "Values d6_exact_deformation_invariance_probe.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "gate_a_collision_h1_note": {
+      "value": "(H^1 >= 5 never vanishes, incl. the near-MU regime)",
+      "type": "string",
+      "kind": "fixed_verdict",
+      "reason": "Clause written into gate_a_reason in the mass-collision branch. That branch does not check h1_dim on the near-MU samples. Feeds gate_a_reason in mub6_second_basepoint_campaign_20260725.json.",
+      "used_at": "src/native/d6_exact_deformation_invariance_probe.rs"
+    }
+  }
+}

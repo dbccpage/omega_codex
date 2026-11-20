@@ -1,0 +1,15 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "mub6_orbit_exhaustiveness",
+  "description": "Values mub6_orbit_exhaustiveness.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "pi_surrogate": {
+      "value": "314159265359/100000000000",
+      "type": "rational",
+      "kind": "literal",
+      "reason": "Rational stand-in for pi in pi_approx, used for every Szollosi theta_approx. No enclosure of pi is computed; also read by mub6_grand_synthesis.rs through pi_approx.",
+      "used_at": "src/native/mub6_orbit_exhaustiveness.rs"
+    }
+  }
+}

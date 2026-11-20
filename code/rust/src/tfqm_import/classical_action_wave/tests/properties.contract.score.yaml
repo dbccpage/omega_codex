@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/classical_action_wave/tests/properties.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+      "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.",
+      "Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open)."
+    ],
+    "contract_id": "tfqm-classical-action-wave-engine-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+        "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+      },
+      {
+        "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+        "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.",
+      "AuthorityEffect is None."
+    ],
+    "purpose": "Property tests of normal-form value invariance and the Leibniz rule with a fixed-seed generator.",
+    "role": "Integration tests",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99",
+    "subject": "code/rust/src/classical_action_wave/tests/properties.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1634,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/tests/properties.contract.score.yaml#classical-action-wave-engine-2026-11-11-self"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/tests/properties.rs\",\n    \"sha256\": \"9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.\",\n    \"Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open).\"\n  ],\n  \"contract_id\": \"tfqm-classical-action-wave-engine-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/tests/properties.rs\",\n      \"sha256\": \"9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Property tests of normal-form value invariance and the Leibniz rule with a fixed-seed generator.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99\",\n  \"subject\": \"code/rust/src/classical_action_wave/tests/properties.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+          "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.",
+          "Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open)."
+        ],
+        "contract_id": "tfqm-classical-action-wave-engine-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+            "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+          },
+          {
+            "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Property tests of normal-form value invariance and the Leibniz rule with a fixed-seed generator.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99",
+        "subject": "code/rust/src/classical_action_wave/tests/properties.rs"
+      },
+      "sha256": "de82f54b77cab74de97cb795ab0af8bb2bb98fb3f3ebbea1d3ffe72bf5cf41d2"
+    }
+  ],
+  "current_contract": "de82f54b77cab74de97cb795ab0af8bb2bb98fb3f3ebbea1d3ffe72bf5cf41d2",
+  "current_scoring": "076945e4ee4cf0a117759c030d0fb4dbbdc1d6dbdcce98805d0665c7625c366a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2314,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/tests/properties.contract.score.yaml#classical-action-wave-engine-2026-11-11-self"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/tests/properties.rs\",\n    \"sha256\": \"9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99\"\n  },\n  \"assessment_id\": \"classical-action-wave-engine-2026-11-11-self\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/tests/properties.rs\",\n      \"sha256\": \"9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added), a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit is the only termination guarantee (the work budget bounds cost, not termination); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+          "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+        },
+        "assessment_id": "classical-action-wave-engine-2026-11-11-self",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+            "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+          },
+          {
+            "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added), a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit is the only termination guarantee (the work budget bounds cost, not termination); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "f8a186ae5e6a1038df369abab849ba886f2f0ef83480fd07c244f708bc7b0108"
+    },
+    {
+      "bytes": 2802,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/tests/properties.contract.score.yaml#classical-action-wave-engine-2026-11-11-final-review-fixes"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/tests/properties.rs\",\n    \"sha256\": \"9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99\"\n  },\n  \"assessment_id\": \"classical-action-wave-engine-2026-11-11-final-review-fixes\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T14:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/tests/properties.rs\",\n      \"sha256\": \"9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added). After the final review the engine source was rerun against 29 hand-chosen mutants: 28 killed, one equivalent survivor (a self-edge check duplicated by the final cycle check); the work budget now also covers Poly::pow, names are validated, and the level recorded for each test harness is the author's, which the final reviewer judged generous against SCORING.md section 2, a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit and the work budget each stop a normal form that does not end, with a typed outcome (the rule-order check rejects only obvious loops, and each case's termination argument is by hand); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+          "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+        },
+        "assessment_id": "classical-action-wave-engine-2026-11-11-final-review-fixes",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T14:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+            "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
+          },
+          {
+            "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added). After the final review the engine source was rerun against 29 hand-chosen mutants: 28 killed, one equivalent survivor (a self-edge check duplicated by the final cycle check); the work budget now also covers Poly::pow, names are validated, and the level recorded for each test harness is the author's, which the final reviewer judged generous against SCORING.md section 2, a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit and the work budget each stop a normal form that does not end, with a typed outcome (the rule-order check rejects only obvious loops, and each case's termination argument is by hand); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "076945e4ee4cf0a117759c030d0fb4dbbdc1d6dbdcce98805d0665c7625c366a"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# The source records use Markdown hard breaks and include historical CRLF bytes.
+tfq_*.md -text whitespace=-blank-at-eol,cr-at-eol

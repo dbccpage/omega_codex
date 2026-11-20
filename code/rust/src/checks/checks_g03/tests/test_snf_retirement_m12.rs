@@ -32,7 +32,7 @@ const MUST_ABSENT: [&str; 6] = [
 /// gained local experiments/ run and cache rules on main.
 const KEPT: [&str; 2] = [".gitattributes", "LICENSE"];
 /// Links the root README.md must carry to the moved contract tree and the Python archive.
-const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/src/checks/normal_forms)", "](atlas/archive/110_simplex_normal_forms_python)"];
+const README_LINKS: [&str; 3] = ["](normal_forms/README.md)", "](code/rust/src/checks/normal_forms)", "](atlas/archive/080_simplex_normal_forms_source/code/python)"];
 /// Local experiments/ rules added to the root .gitignore on main.
 const GITIGNORE_EXPERIMENTS: [&str; 2] = ["experiments/**/runs/", "experiments/**/cache/"];
 

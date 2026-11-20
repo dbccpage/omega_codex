@@ -4,9 +4,15 @@
 
 #[path = "po/e2e.rs"]
 mod e2e;
+#[path = "po/finite_signature.rs"]
+mod finite_signature;
 #[path = "po/integration.rs"]
 mod integration;
 #[path = "po/mutation.rs"]
 mod mutation;
+#[path = "po/projection_fibers.rs"]
+mod projection_fibers;
+#[path = "po/two_mark_receipt.rs"]
+mod two_mark_receipt;
 #[path = "po/unit.rs"]
 mod unit;

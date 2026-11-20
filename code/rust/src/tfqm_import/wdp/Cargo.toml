@@ -1,0 +1,55 @@
+[package]
+name = "tfqm_wdp"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[lib]
+name = "tfqm_wdp"
+path = "lib.rs"
+
+[features]
+default = []
+
+[dependencies]
+engine_wire_primitives = { path = "../engine/engine_wire_primitives" }
+engine_policy = { path = "../engine/engine_policy" }
+engine_types = { path = "../engine/engine_types" }
+engine_certifiers = { path = "../engine/engine_certifiers" }
+nalgebra = "0.33"
+tfqm_local_green_global_red_lggr = { path = "../local_green_global_red_lggr" }
+engine_measurement = { path = "../engine/engine_measurement" }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2"
+blake3 = "1.8"
+sha2 = "0.10"
+hex = "0.4"
+engine_homotopy_type_theory = { path = "../engine/engine_homotopy_type_theory" }
+engine_homology = { path = "../engine/engine_homology" }
+linear_algebra = { path = "../engine/linear_algebra" }
+tfqm_holonomy = { path = "../holonomy" }
+engine_kernel = { path = "../engine/engine_kernel" }
+engine_functional = { path = "../engine/engine_functional" }
+engine_epk = { path = "../engine/engine_local_green_global_red_lggr" }
+engine_number_theory = { path = "../engine/engine_number_theory" }
+engine_combinatorics = { path = "../engine/engine_combinatorics" }
+engine_quantum_physics = { path = "../engine/engine_quantum_physics" }
+tfqm_finite_probability = { path = "../finite_probability" }
+engine_solvers = { path = "../engine/engine_solvers" }
+engine_category_theory = { path = "../engine/engine_category_theory" }
+engine_general_relativity = { path = "../engine/engine_general_relativity" }
+engine_replay = { path = "../engine/engine_replay" }
+engine_wdp = { path = "../engine/engine_wdp" }
+
+[dev-dependencies]
+engine_finite_probability = { path = "../engine/engine_finite_probability" }
+engine_majorana = { path = "../engine/engine_majorana" }
+serde_yaml = "0.9"
+
+# Contract governance hook (build.rs); see governance/README.md.
+[build-dependencies]
+governance = { path = "../governance" }

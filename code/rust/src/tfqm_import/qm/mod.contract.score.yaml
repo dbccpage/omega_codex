@@ -1,0 +1,1470 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/qm/mod.rs",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/qm/mod.rs",
+      "sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/qm/mod.rs",
+        "sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "package or module entrypoint",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7",
+    "subject": "code/rust/src/qm/mod.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 8049,
+      "original_paths": [
+        "code/rust/src/qm/mod.rs.contract.yaml",
+        "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/qm/mod.rs.contract.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"1.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"8c8df23e983a5ea556ae2fb456ba63f92251bfb56e34065ef4bfd84a6b87feaf\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:qm:mod.rs\",\n  \"status\": \"draft_requires_semantic_review\",\n  \"target\": \"L4A\",\n  \"profile\": \"Exact\",\n  \"purpose\": \"Finite quantum mechanics campaign certifiers, foundational targets 1..22, C250/C500 blocks, causal prices, entropy solvers, and textbook problem receipts.\",\n  \"subject_role\": \"Module/export facade; composition evidence does not raise this file's own capability.\",\n  \"compilation\": {\n    \"disabled_by_cfg_any\": false,\n    \"test_or_support_file\": false,\n    \"compatibility_mirror_tree\": false\n  },\n  \"declaration_index\": [\n    {\n      \"kind\": \"enum\",\n      \"name\": \"QmError\",\n      \"line\": 7,\n      \"declaration_line\": \"pub enum QmError {\"\n    },\n    {\n      \"kind\": \"struct\",\n      \"name\": \"DensityOperator\",\n      \"line\": 23,\n      \"declaration_line\": \"pub struct DensityOperator {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"new\",\n      \"line\": 29,\n      \"declaration_line\": \"pub fn new(matrix: ExactMatrix<GaussianRational>) -> Result<Self, QmError> {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"dimension\",\n      \"line\": 53,\n      \"declaration_line\": \"pub fn dimension(&self) -> usize {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"matrix\",\n      \"line\": 57,\n      \"declaration_line\": \"pub fn matrix(&self) -> &ExactMatrix<GaussianRational> {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"expectation\",\n      \"line\": 61,\n      \"declaration_line\": \"pub fn expectation(\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"purity\",\n      \"line\": 81,\n      \"declaration_line\": \"pub fn purity(&self) -> Result<Q, QmError> {\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"campaigns\",\n      \"line\": 92,\n      \"declaration_line\": \"pub mod campaigns;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"causal_prices\",\n      \"line\": 93,\n      \"declaration_line\": \"pub mod causal_prices;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"domain\",\n      \"line\": 94,\n      \"declaration_line\": \"pub mod domain;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"entropy_bounds\",\n      \"line\": 95,\n      \"declaration_line\": \"pub mod entropy_bounds;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"entropy_solver\",\n      \"line\": 96,\n      \"declaration_line\": \"pub mod entropy_solver;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"entrypoints\",\n      \"line\": 97,\n      \"declaration_line\": \"pub mod entrypoints;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"evidence_routes\",\n      \"line\": 98,\n      \"declaration_line\": \"pub mod evidence_routes;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"exact_token\",\n      \"line\": 99,\n      \"declaration_line\": \"pub mod exact_token;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"finite_spinfoam\",\n      \"line\": 100,\n      \"declaration_line\": \"pub mod finite_spinfoam;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"finite_witness\",\n      \"line\": 101,\n      \"declaration_line\": \"pub mod finite_witness;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"group_param\",\n      \"line\": 102,\n      \"declaration_line\": \"pub mod group_param;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"legacy_suites\",\n      \"line\": 103,\n      \"declaration_line\": \"pub mod legacy_suites;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"observer_functor\",\n      \"line\": 104,\n      \"declaration_line\": \"pub mod observer_functor;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"obstruction_calc\",\n      \"line\": 105,\n      \"declaration_line\": \"pub mod obstruction_calc;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"packet_protocol\",\n      \"line\": 106,\n      \"declaration_line\": \"pub mod packet_protocol;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"quantum_packet\",\n      \"line\": 107,\n      \"declaration_line\": \"pub mod quantum_packet;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"report_fiber\",\n      \"line\": 108,\n      \"declaration_line\": \"pub mod report_fiber;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"simplicial_grav\",\n      \"line\": 109,\n      \"declaration_line\": \"pub mod simplicial_grav;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"suites\",\n      \"line\": 110,\n      \"declaration_line\": \"pub mod suites;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"textbook_problems\",\n      \"line\": 111,\n      \"declaration_line\": \"pub mod textbook_problems;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"tower_walk\",\n      \"line\": 112,\n      \"declaration_line\": \"pub mod tower_walk;\"\n    },\n    {\n      \"kind\": \"struct\",\n      \"name\": \"FiniteQmSuiteReport\",\n      \"line\": 115,\n      \"declaration_line\": \"pub struct FiniteQmSuiteReport {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"run_finite_qm_verification_suite\",\n      \"line\": 177,\n      \"declaration_line\": \"pub fn run_finite_qm_verification_suite() -> FiniteQmSuiteReport {\"\n    }\n  ],\n  \"declaration_index_scope\": \"Lexical line index only; signatures may span lines, include test/cfg items and omit macros/reexports.\",\n  \"requirements\": [\n    {\n      \"id\": \"G1\",\n      \"requirement\": \"Bind this source digest, declared symbols, actual claims, dependencies and consumer boundaries.\"\n    },\n    {\n      \"id\": \"G2\",\n      \"requirement\": \"Admit all public input domains; preserve exact arithmetic and declared algebraic laws on each successful path.\"\n    },\n    {\n      \"id\": \"G3\",\n      \"requirement\": \"Enumerate typed refusals and preserve state/invariants on every failure; justify all indexing and scalar preconditions.\"\n    },\n    {\n      \"id\": \"G4\",\n      \"requirement\": \"Challenge each declared critical failure class using an independent basis; retain all six mutation outcomes and require R >= 0.95 for A.\"\n    },\n    {\n      \"id\": \"G5\",\n      \"requirement\": \"Meet CCN <= 10, cognitive upper bound <= 15 and nesting <= 3; audit allocations and operational bounds separately.\"\n    }\n  ],\n  \"admission_policy\": \"Records with public fields or Deserialize are untrusted candidates until the specific validator admits them; a validator's name is not proof of completeness.\",\n  \"resource_boundary\": \"No process-OOM, bit-complexity, timeout or global memory guarantee is inferred from element/work counters.\",\n  \"authority_ceiling\": \"Runtime finite checks only. No formal theorem, physical derivation or authority promotion is certified.\",\n  \"open_obligations\": [\n    \"Complete source-to-requirement and downstream consumer review is outstanding.\",\n    \"Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.\",\n    \"Fresh baseline execution alone does not establish independent challenge or mutation adequacy.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json\",\n      \"sha256\": \"929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "admission_policy": "Records with public fields or Deserialize are untrusted candidates until the specific validator admits them; a validator's name is not proof of completeness.",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "8c8df23e983a5ea556ae2fb456ba63f92251bfb56e34065ef4bfd84a6b87feaf"
+        },
+        "authority_ceiling": "Runtime finite checks only. No formal theorem, physical derivation or authority promotion is certified.",
+        "compilation": {
+          "compatibility_mirror_tree": false,
+          "disabled_by_cfg_any": false,
+          "test_or_support_file": false
+        },
+        "contract_urn": "urn:tfqm:contract:qm:mod.rs",
+        "declaration_index": [
+          {
+            "declaration_line": "pub enum QmError {",
+            "kind": "enum",
+            "line": 7,
+            "name": "QmError"
+          },
+          {
+            "declaration_line": "pub struct DensityOperator {",
+            "kind": "struct",
+            "line": 23,
+            "name": "DensityOperator"
+          },
+          {
+            "declaration_line": "pub fn new(matrix: ExactMatrix<GaussianRational>) -> Result<Self, QmError> {",
+            "kind": "fn",
+            "line": 29,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn dimension(&self) -> usize {",
+            "kind": "fn",
+            "line": 53,
+            "name": "dimension"
+          },
+          {
+            "declaration_line": "pub fn matrix(&self) -> &ExactMatrix<GaussianRational> {",
+            "kind": "fn",
+            "line": 57,
+            "name": "matrix"
+          },
+          {
+            "declaration_line": "pub fn expectation(",
+            "kind": "fn",
+            "line": 61,
+            "name": "expectation"
+          },
+          {
+            "declaration_line": "pub fn purity(&self) -> Result<Q, QmError> {",
+            "kind": "fn",
+            "line": 81,
+            "name": "purity"
+          },
+          {
+            "declaration_line": "pub mod campaigns;",
+            "kind": "mod",
+            "line": 92,
+            "name": "campaigns"
+          },
+          {
+            "declaration_line": "pub mod causal_prices;",
+            "kind": "mod",
+            "line": 93,
+            "name": "causal_prices"
+          },
+          {
+            "declaration_line": "pub mod domain;",
+            "kind": "mod",
+            "line": 94,
+            "name": "domain"
+          },
+          {
+            "declaration_line": "pub mod entropy_bounds;",
+            "kind": "mod",
+            "line": 95,
+            "name": "entropy_bounds"
+          },
+          {
+            "declaration_line": "pub mod entropy_solver;",
+            "kind": "mod",
+            "line": 96,
+            "name": "entropy_solver"
+          },
+          {
+            "declaration_line": "pub mod entrypoints;",
+            "kind": "mod",
+            "line": 97,
+            "name": "entrypoints"
+          },
+          {
+            "declaration_line": "pub mod evidence_routes;",
+            "kind": "mod",
+            "line": 98,
+            "name": "evidence_routes"
+          },
+          {
+            "declaration_line": "pub mod exact_token;",
+            "kind": "mod",
+            "line": 99,
+            "name": "exact_token"
+          },
+          {
+            "declaration_line": "pub mod finite_spinfoam;",
+            "kind": "mod",
+            "line": 100,
+            "name": "finite_spinfoam"
+          },
+          {
+            "declaration_line": "pub mod finite_witness;",
+            "kind": "mod",
+            "line": 101,
+            "name": "finite_witness"
+          },
+          {
+            "declaration_line": "pub mod group_param;",
+            "kind": "mod",
+            "line": 102,
+            "name": "group_param"
+          },
+          {
+            "declaration_line": "pub mod legacy_suites;",
+            "kind": "mod",
+            "line": 103,
+            "name": "legacy_suites"
+          },
+          {
+            "declaration_line": "pub mod observer_functor;",
+            "kind": "mod",
+            "line": 104,
+            "name": "observer_functor"
+          },
+          {
+            "declaration_line": "pub mod obstruction_calc;",
+            "kind": "mod",
+            "line": 105,
+            "name": "obstruction_calc"
+          },
+          {
+            "declaration_line": "pub mod packet_protocol;",
+            "kind": "mod",
+            "line": 106,
+            "name": "packet_protocol"
+          },
+          {
+            "declaration_line": "pub mod quantum_packet;",
+            "kind": "mod",
+            "line": 107,
+            "name": "quantum_packet"
+          },
+          {
+            "declaration_line": "pub mod report_fiber;",
+            "kind": "mod",
+            "line": 108,
+            "name": "report_fiber"
+          },
+          {
+            "declaration_line": "pub mod simplicial_grav;",
+            "kind": "mod",
+            "line": 109,
+            "name": "simplicial_grav"
+          },
+          {
+            "declaration_line": "pub mod suites;",
+            "kind": "mod",
+            "line": 110,
+            "name": "suites"
+          },
+          {
+            "declaration_line": "pub mod textbook_problems;",
+            "kind": "mod",
+            "line": 111,
+            "name": "textbook_problems"
+          },
+          {
+            "declaration_line": "pub mod tower_walk;",
+            "kind": "mod",
+            "line": 112,
+            "name": "tower_walk"
+          },
+          {
+            "declaration_line": "pub struct FiniteQmSuiteReport {",
+            "kind": "struct",
+            "line": 115,
+            "name": "FiniteQmSuiteReport"
+          },
+          {
+            "declaration_line": "pub fn run_finite_qm_verification_suite() -> FiniteQmSuiteReport {",
+            "kind": "fn",
+            "line": 177,
+            "name": "run_finite_qm_verification_suite"
+          }
+        ],
+        "declaration_index_scope": "Lexical line index only; signatures may span lines, include test/cfg items and omit macros/reexports.",
+        "evidence": [
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json",
+            "sha256": "929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "open_obligations": [
+          "Complete source-to-requirement and downstream consumer review is outstanding.",
+          "Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.",
+          "Fresh baseline execution alone does not establish independent challenge or mutation adequacy."
+        ],
+        "profile": "Exact",
+        "purpose": "Finite quantum mechanics campaign certifiers, foundational targets 1..22, C250/C500 blocks, causal prices, entropy solvers, and textbook problem receipts.",
+        "requirements": [
+          {
+            "id": "G1",
+            "requirement": "Bind this source digest, declared symbols, actual claims, dependencies and consumer boundaries."
+          },
+          {
+            "id": "G2",
+            "requirement": "Admit all public input domains; preserve exact arithmetic and declared algebraic laws on each successful path."
+          },
+          {
+            "id": "G3",
+            "requirement": "Enumerate typed refusals and preserve state/invariants on every failure; justify all indexing and scalar preconditions."
+          },
+          {
+            "id": "G4",
+            "requirement": "Challenge each declared critical failure class using an independent basis; retain all six mutation outcomes and require R >= 0.95 for A."
+          },
+          {
+            "id": "G5",
+            "requirement": "Meet CCN <= 10, cognitive upper bound <= 15 and nesting <= 3; audit allocations and operational bounds separately."
+          }
+        ],
+        "resource_boundary": "No process-OOM, bit-complexity, timeout or global memory guarantee is inferred from element/work counters.",
+        "schema_version": "1.0.0",
+        "status": "draft_requires_semantic_review",
+        "subject_role": "Module/export facade; composition evidence does not raise this file's own capability.",
+        "target": "L4A"
+      },
+      "sha256": "3d642210e5c4560d3e97e05d22d25483368e8260cd533b61f865bb2952f7e64c"
+    },
+    {
+      "bytes": 8000,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#contract"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"1.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:qm:mod.rs\",\n  \"status\": \"draft_requires_semantic_review\",\n  \"target\": \"L4A\",\n  \"profile\": \"Exact\",\n  \"purpose\": \"Finite quantum mechanics campaign certifiers, foundational targets 1..22, C250/C500 blocks, causal prices, entropy solvers, and textbook problem receipts.\",\n  \"subject_role\": \"Module/export facade; composition evidence does not raise this file's own capability.\",\n  \"compilation\": {\n    \"disabled_by_cfg_any\": false,\n    \"test_or_support_file\": false,\n    \"compatibility_mirror_tree\": false\n  },\n  \"declaration_index\": [\n    {\n      \"kind\": \"enum\",\n      \"name\": \"QmError\",\n      \"line\": 7,\n      \"declaration_line\": \"pub enum QmError {\"\n    },\n    {\n      \"kind\": \"struct\",\n      \"name\": \"DensityOperator\",\n      \"line\": 23,\n      \"declaration_line\": \"pub struct DensityOperator {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"new\",\n      \"line\": 29,\n      \"declaration_line\": \"pub fn new(matrix: ExactMatrix<GaussianRational>) -> Result<Self, QmError> {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"dimension\",\n      \"line\": 53,\n      \"declaration_line\": \"pub fn dimension(&self) -> usize {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"matrix\",\n      \"line\": 57,\n      \"declaration_line\": \"pub fn matrix(&self) -> &ExactMatrix<GaussianRational> {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"expectation\",\n      \"line\": 61,\n      \"declaration_line\": \"pub fn expectation(\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"purity\",\n      \"line\": 81,\n      \"declaration_line\": \"pub fn purity(&self) -> Result<Q, QmError> {\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"campaigns\",\n      \"line\": 92,\n      \"declaration_line\": \"pub mod campaigns;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"causal_prices\",\n      \"line\": 93,\n      \"declaration_line\": \"pub mod causal_prices;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"domain\",\n      \"line\": 94,\n      \"declaration_line\": \"pub mod domain;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"entropy_bounds\",\n      \"line\": 95,\n      \"declaration_line\": \"pub mod entropy_bounds;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"entropy_solver\",\n      \"line\": 96,\n      \"declaration_line\": \"pub mod entropy_solver;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"entrypoints\",\n      \"line\": 97,\n      \"declaration_line\": \"pub mod entrypoints;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"evidence_routes\",\n      \"line\": 98,\n      \"declaration_line\": \"pub mod evidence_routes;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"exact_token\",\n      \"line\": 99,\n      \"declaration_line\": \"pub mod exact_token;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"finite_spinfoam\",\n      \"line\": 100,\n      \"declaration_line\": \"pub mod finite_spinfoam;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"finite_witness\",\n      \"line\": 101,\n      \"declaration_line\": \"pub mod finite_witness;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"group_param\",\n      \"line\": 102,\n      \"declaration_line\": \"pub mod group_param;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"legacy_suites\",\n      \"line\": 103,\n      \"declaration_line\": \"pub mod legacy_suites;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"observer_functor\",\n      \"line\": 104,\n      \"declaration_line\": \"pub mod observer_functor;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"obstruction_calc\",\n      \"line\": 105,\n      \"declaration_line\": \"pub mod obstruction_calc;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"packet_protocol\",\n      \"line\": 106,\n      \"declaration_line\": \"pub mod packet_protocol;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"quantum_packet\",\n      \"line\": 107,\n      \"declaration_line\": \"pub mod quantum_packet;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"report_fiber\",\n      \"line\": 108,\n      \"declaration_line\": \"pub mod report_fiber;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"simplicial_grav\",\n      \"line\": 109,\n      \"declaration_line\": \"pub mod simplicial_grav;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"suites\",\n      \"line\": 110,\n      \"declaration_line\": \"pub mod suites;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"textbook_problems\",\n      \"line\": 111,\n      \"declaration_line\": \"pub mod textbook_problems;\"\n    },\n    {\n      \"kind\": \"mod\",\n      \"name\": \"tower_walk\",\n      \"line\": 112,\n      \"declaration_line\": \"pub mod tower_walk;\"\n    },\n    {\n      \"kind\": \"struct\",\n      \"name\": \"FiniteQmSuiteReport\",\n      \"line\": 115,\n      \"declaration_line\": \"pub struct FiniteQmSuiteReport {\"\n    },\n    {\n      \"kind\": \"fn\",\n      \"name\": \"run_finite_qm_verification_suite\",\n      \"line\": 177,\n      \"declaration_line\": \"pub fn run_finite_qm_verification_suite() -> FiniteQmSuiteReport {\"\n    }\n  ],\n  \"declaration_index_scope\": \"Lexical line index only; signatures may span lines, include test/cfg items and omit macros/reexports.\",\n  \"requirements\": [\n    {\n      \"id\": \"G1\",\n      \"requirement\": \"Bind this source digest, declared symbols, actual claims, dependencies and consumer boundaries.\"\n    },\n    {\n      \"id\": \"G2\",\n      \"requirement\": \"Admit all public input domains; preserve exact arithmetic and declared algebraic laws on each successful path.\"\n    },\n    {\n      \"id\": \"G3\",\n      \"requirement\": \"Enumerate typed refusals and preserve state/invariants on every failure; justify all indexing and scalar preconditions.\"\n    },\n    {\n      \"id\": \"G4\",\n      \"requirement\": \"Challenge each declared critical failure class using an independent basis; retain all six mutation outcomes and require R >= 0.95 for A.\"\n    },\n    {\n      \"id\": \"G5\",\n      \"requirement\": \"Meet CCN <= 10, cognitive upper bound <= 15 and nesting <= 3; audit allocations and operational bounds separately.\"\n    }\n  ],\n  \"admission_policy\": \"Records with public fields or Deserialize are untrusted candidates until the specific validator admits them; a validator's name is not proof of completeness.\",\n  \"resource_boundary\": \"No process-OOM, bit-complexity, timeout or global memory guarantee is inferred from element/work counters.\",\n  \"authority_ceiling\": \"Runtime finite checks only. No formal theorem, physical derivation or authority promotion is certified.\",\n  \"open_obligations\": [\n    \"Complete source-to-requirement and downstream consumer review is outstanding.\",\n    \"Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.\",\n    \"Fresh baseline execution alone does not establish independent challenge or mutation adequacy.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json\",\n      \"sha256\": \"929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "admission_policy": "Records with public fields or Deserialize are untrusted candidates until the specific validator admits them; a validator's name is not proof of completeness.",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2"
+        },
+        "authority_ceiling": "Runtime finite checks only. No formal theorem, physical derivation or authority promotion is certified.",
+        "compilation": {
+          "compatibility_mirror_tree": false,
+          "disabled_by_cfg_any": false,
+          "test_or_support_file": false
+        },
+        "contract_urn": "urn:tfqm:contract:qm:mod.rs",
+        "declaration_index": [
+          {
+            "declaration_line": "pub enum QmError {",
+            "kind": "enum",
+            "line": 7,
+            "name": "QmError"
+          },
+          {
+            "declaration_line": "pub struct DensityOperator {",
+            "kind": "struct",
+            "line": 23,
+            "name": "DensityOperator"
+          },
+          {
+            "declaration_line": "pub fn new(matrix: ExactMatrix<GaussianRational>) -> Result<Self, QmError> {",
+            "kind": "fn",
+            "line": 29,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn dimension(&self) -> usize {",
+            "kind": "fn",
+            "line": 53,
+            "name": "dimension"
+          },
+          {
+            "declaration_line": "pub fn matrix(&self) -> &ExactMatrix<GaussianRational> {",
+            "kind": "fn",
+            "line": 57,
+            "name": "matrix"
+          },
+          {
+            "declaration_line": "pub fn expectation(",
+            "kind": "fn",
+            "line": 61,
+            "name": "expectation"
+          },
+          {
+            "declaration_line": "pub fn purity(&self) -> Result<Q, QmError> {",
+            "kind": "fn",
+            "line": 81,
+            "name": "purity"
+          },
+          {
+            "declaration_line": "pub mod campaigns;",
+            "kind": "mod",
+            "line": 92,
+            "name": "campaigns"
+          },
+          {
+            "declaration_line": "pub mod causal_prices;",
+            "kind": "mod",
+            "line": 93,
+            "name": "causal_prices"
+          },
+          {
+            "declaration_line": "pub mod domain;",
+            "kind": "mod",
+            "line": 94,
+            "name": "domain"
+          },
+          {
+            "declaration_line": "pub mod entropy_bounds;",
+            "kind": "mod",
+            "line": 95,
+            "name": "entropy_bounds"
+          },
+          {
+            "declaration_line": "pub mod entropy_solver;",
+            "kind": "mod",
+            "line": 96,
+            "name": "entropy_solver"
+          },
+          {
+            "declaration_line": "pub mod entrypoints;",
+            "kind": "mod",
+            "line": 97,
+            "name": "entrypoints"
+          },
+          {
+            "declaration_line": "pub mod evidence_routes;",
+            "kind": "mod",
+            "line": 98,
+            "name": "evidence_routes"
+          },
+          {
+            "declaration_line": "pub mod exact_token;",
+            "kind": "mod",
+            "line": 99,
+            "name": "exact_token"
+          },
+          {
+            "declaration_line": "pub mod finite_spinfoam;",
+            "kind": "mod",
+            "line": 100,
+            "name": "finite_spinfoam"
+          },
+          {
+            "declaration_line": "pub mod finite_witness;",
+            "kind": "mod",
+            "line": 101,
+            "name": "finite_witness"
+          },
+          {
+            "declaration_line": "pub mod group_param;",
+            "kind": "mod",
+            "line": 102,
+            "name": "group_param"
+          },
+          {
+            "declaration_line": "pub mod legacy_suites;",
+            "kind": "mod",
+            "line": 103,
+            "name": "legacy_suites"
+          },
+          {
+            "declaration_line": "pub mod observer_functor;",
+            "kind": "mod",
+            "line": 104,
+            "name": "observer_functor"
+          },
+          {
+            "declaration_line": "pub mod obstruction_calc;",
+            "kind": "mod",
+            "line": 105,
+            "name": "obstruction_calc"
+          },
+          {
+            "declaration_line": "pub mod packet_protocol;",
+            "kind": "mod",
+            "line": 106,
+            "name": "packet_protocol"
+          },
+          {
+            "declaration_line": "pub mod quantum_packet;",
+            "kind": "mod",
+            "line": 107,
+            "name": "quantum_packet"
+          },
+          {
+            "declaration_line": "pub mod report_fiber;",
+            "kind": "mod",
+            "line": 108,
+            "name": "report_fiber"
+          },
+          {
+            "declaration_line": "pub mod simplicial_grav;",
+            "kind": "mod",
+            "line": 109,
+            "name": "simplicial_grav"
+          },
+          {
+            "declaration_line": "pub mod suites;",
+            "kind": "mod",
+            "line": 110,
+            "name": "suites"
+          },
+          {
+            "declaration_line": "pub mod textbook_problems;",
+            "kind": "mod",
+            "line": 111,
+            "name": "textbook_problems"
+          },
+          {
+            "declaration_line": "pub mod tower_walk;",
+            "kind": "mod",
+            "line": 112,
+            "name": "tower_walk"
+          },
+          {
+            "declaration_line": "pub struct FiniteQmSuiteReport {",
+            "kind": "struct",
+            "line": 115,
+            "name": "FiniteQmSuiteReport"
+          },
+          {
+            "declaration_line": "pub fn run_finite_qm_verification_suite() -> FiniteQmSuiteReport {",
+            "kind": "fn",
+            "line": 177,
+            "name": "run_finite_qm_verification_suite"
+          }
+        ],
+        "declaration_index_scope": "Lexical line index only; signatures may span lines, include test/cfg items and omit macros/reexports.",
+        "evidence": [
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json",
+            "sha256": "929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "open_obligations": [
+          "Complete source-to-requirement and downstream consumer review is outstanding.",
+          "Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.",
+          "Fresh baseline execution alone does not establish independent challenge or mutation adequacy."
+        ],
+        "profile": "Exact",
+        "purpose": "Finite quantum mechanics campaign certifiers, foundational targets 1..22, C250/C500 blocks, causal prices, entropy solvers, and textbook problem receipts.",
+        "requirements": [
+          {
+            "id": "G1",
+            "requirement": "Bind this source digest, declared symbols, actual claims, dependencies and consumer boundaries."
+          },
+          {
+            "id": "G2",
+            "requirement": "Admit all public input domains; preserve exact arithmetic and declared algebraic laws on each successful path."
+          },
+          {
+            "id": "G3",
+            "requirement": "Enumerate typed refusals and preserve state/invariants on every failure; justify all indexing and scalar preconditions."
+          },
+          {
+            "id": "G4",
+            "requirement": "Challenge each declared critical failure class using an independent basis; retain all six mutation outcomes and require R >= 0.95 for A."
+          },
+          {
+            "id": "G5",
+            "requirement": "Meet CCN <= 10, cognitive upper bound <= 15 and nesting <= 3; audit allocations and operational bounds separately."
+          }
+        ],
+        "resource_boundary": "No process-OOM, bit-complexity, timeout or global memory guarantee is inferred from element/work counters.",
+        "schema_version": "1.0.0",
+        "status": "draft_requires_semantic_review",
+        "subject_role": "Module/export facade; composition evidence does not raise this file's own capability.",
+        "target": "L4A"
+      },
+      "sha256": "601fcd4df05da81b063f976f904a390f2897a6a4a58cfe37dfbf63e4a000cb91"
+    },
+    {
+      "bytes": 1563,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/mod.rs\",\n      \"sha256\": \"8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"package or module entrypoint\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2\",\n  \"subject\": \"code/rust/src/qm/mod.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/mod.rs",
+            "sha256": "8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "package or module entrypoint",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2",
+        "subject": "code/rust/src/qm/mod.rs"
+      },
+      "sha256": "b394940c423be705207471f89bd5bf2c46bde98d5bc249f1dca432102800934a"
+    },
+    {
+      "bytes": 1582,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#source-identity-repair"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"code-quality-source-identity-repair-2026-10-26\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/mod.rs\",\n      \"sha256\": \"c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"package or module entrypoint\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b\",\n  \"subject\": \"code/rust/src/qm/mod.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "code-quality-source-identity-repair-2026-10-26",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/mod.rs",
+            "sha256": "c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "package or module entrypoint",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b",
+        "subject": "code/rust/src/qm/mod.rs"
+      },
+      "sha256": "b3d84464a2e1a3e549f0c42308ec94ef406be79e581d287d1b6321f13b5b3a8b"
+    },
+    {
+      "bytes": 1563,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/mod.rs\",\n      \"sha256\": \"c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"package or module entrypoint\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7\",\n  \"subject\": \"code/rust/src/qm/mod.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/mod.rs",
+            "sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "package or module entrypoint",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7",
+        "subject": "code/rust/src/qm/mod.rs"
+      },
+      "sha256": "db25bd6c52d384c9ff5e73568f9fff17b2bc0eace9a6b0a9318c79adff5c2f3d"
+    }
+  ],
+  "current_contract": "db25bd6c52d384c9ff5e73568f9fff17b2bc0eace9a6b0a9318c79adff5c2f3d",
+  "current_scoring": "5f277e68220af658c0618abb4b4e3d441ddc5fe34bb64b0d7f82ec94c83c54b1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/qm/mod.rs.contract.yaml": "3d642210e5c4560d3e97e05d22d25483368e8260cd533b61f865bb2952f7e64c",
+    "code/rust/src/qm/mod.rs.scoring.yaml": "ddf86789d535b2b69e54629078249a273fb05ba493273caf59266aa8e797047f",
+    "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/qm/mod.rs.contract.yaml": "3d642210e5c4560d3e97e05d22d25483368e8260cd533b61f865bb2952f7e64c",
+    "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/qm/mod.rs.scoring.yaml": "241c555c40c4ef8c99836c15ee846d9152e1765f2e3b5bdedf01a28224dd2a0d"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 7123,
+      "original_paths": [
+        "code/rust/src/qm/mod.rs.scoring.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"8c8df23e983a5ea556ae2fb456ba63f92251bfb56e34065ef4bfd84a6b87feaf\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L1\",\n  \"level_basis\": \"Module/export facade; composition evidence does not raise this file's own capability.\",\n  \"engineering_target\": \"A\",\n  \"requested_target\": \"L4A\",\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"A\",\n  \"evaluation_timestamp\": \"2026-10-20T15:14:24+00:00\",\n  \"grade_ceiling_basis\": \"Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.\",\n  \"contract\": {\n    \"path\": \"code/rust/src/qm/mod.rs.contract.yaml\",\n    \"status\": \"draft_requires_semantic_review\",\n    \"sha256\": \"3d642210e5c4560d3e97e05d22d25483368e8260cd533b61f865bb2952f7e64c\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json\",\n      \"sha256\": \"929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ],\n  \"verification\": {\n    \"baseline\": {\n      \"command\": [\n        \"cargo\",\n        \"test\",\n        \"--offline\",\n        \"--target-dir\",\n        \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\build\",\n        \"--quiet\",\n        \"-p\",\n        \"tfqm_qm_audit\",\n        \"--tests\"\n      ],\n      \"cwd\": \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\code\\\\rust\",\n      \"elapsed_seconds\": 207.158,\n      \"environment\": {\n        \"CARGO_BUILD_JOBS\": \"2\",\n        \"CARGO_INCREMENTAL\": \"0\",\n        \"CARGO_PROFILE_DEV_DEBUG\": \"0\",\n        \"CARGO_PROFILE_TEST_DEBUG\": \"0\"\n      },\n      \"exit_code\": 0,\n      \"log\": \"evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_qm_audit.log\",\n      \"log_sha256\": \"6cee2434a53eec1add720cc2b76c40f9663f3907f66eba2cde5f82aeebab5b4e\",\n      \"timed_out\": false\n    },\n    \"sources_unchanged\": true,\n    \"doctests\": [],\n    \"disabled_by_cfg_any\": false,\n    \"test_or_support_file\": false,\n    \"compatibility_mirror_tree\": false,\n    \"dependency_sources_unchanged\": true,\n    \"compiled_scope\": \"Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.\",\n    \"designated_mutations\": [],\n    \"mutation_restoration_baselines_ok\": null,\n    \"reproduced_defects\": [],\n    \"current_manifest_assessment_complete\": false\n  },\n  \"mutation_accounting\": {\n    \"killed\": 0,\n    \"survived\": 0,\n    \"demonstrably_equivalent\": 0,\n    \"invalid\": 0,\n    \"inconclusive\": 0,\n    \"unrun\": 0,\n    \"conservative_ratio\": null\n  },\n  \"structure\": {\n    \"tool\": \"syn source AST (see pinned metric_tool_sources in receipt)\",\n    \"functions\": [\n      {\n        \"ccn\": 8,\n        \"cognitive_upper_bound\": 5,\n        \"control_nesting\": 1,\n        \"line\": 29,\n        \"name\": \"new\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 53,\n        \"name\": \"dimension\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 57,\n        \"name\": \"matrix\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 2,\n        \"control_nesting\": 1,\n        \"line\": 61,\n        \"name\": \"expectation\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 4,\n        \"cognitive_upper_bound\": 1,\n        \"control_nesting\": 1,\n        \"line\": 81,\n        \"name\": \"purity\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 5,\n        \"control_nesting\": 0,\n        \"line\": 129,\n        \"name\": \"verify_mub_exhaustive\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 5,\n        \"cognitive_upper_bound\": 4,\n        \"control_nesting\": 0,\n        \"line\": 143,\n        \"name\": \"verify_wigner_d5_suite\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 4,\n        \"cognitive_upper_bound\": 3,\n        \"control_nesting\": 0,\n        \"line\": 168,\n        \"name\": \"verify_commutator_d3_suite\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 177,\n        \"name\": \"run_finite_qm_verification_suite\",\n        \"opaque_macros\": []\n      }\n    ],\n    \"exceeding_A\": [],\n    \"metric_ceiling\": \"A\",\n    \"scope\": \"Explicit source bodies only; opaque macros and compiler expansion remain unassessed.\"\n  },\n  \"open_findings\": [\n    \"Complete source-to-requirement and downstream consumer review is outstanding.\",\n    \"Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.\",\n    \"Fresh baseline execution alone does not establish independent challenge or mutation adequacy.\",\n    \"User requested immediate merge and deferred further fixes. Five original native package baselines passed; QM release failed in omega_engines; strict_invariants dependency fix is committed but retry was interrupted. No fresh full source-bound assessment, full mutation campaign, or completed engineering grade is claimed.\",\n    \"Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed.\"\n  ],\n  \"evaluation_timestamp_basis\": \"Start of the latest bound assessment execution; execution durations are recorded in receipts.\",\n  \"assessment_status\": \"WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW\",\n  \"capability_status\": \"provisional_unverified\",\n  \"profile_status\": \"declared_target_unverified\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "8c8df23e983a5ea556ae2fb456ba63f92251bfb56e34065ef4bfd84a6b87feaf"
+        },
+        "assessment_status": "WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW",
+        "capability_status": "provisional_unverified",
+        "composite_grade": null,
+        "contract": {
+          "path": "code/rust/src/qm/mod.rs.contract.yaml",
+          "sha256": "3d642210e5c4560d3e97e05d22d25483368e8260cd533b61f865bb2952f7e64c",
+          "status": "draft_requires_semantic_review"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T15:14:24+00:00",
+        "evaluation_timestamp_basis": "Start of the latest bound assessment execution; execution durations are recorded in receipts.",
+        "evidence": [
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json",
+            "sha256": "929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A",
+        "grade_ceiling_basis": "Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.",
+        "is_complete": false,
+        "level": "L1",
+        "level_basis": "Module/export facade; composition evidence does not raise this file's own capability.",
+        "mutation_accounting": {
+          "conservative_ratio": null,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "Complete source-to-requirement and downstream consumer review is outstanding.",
+          "Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.",
+          "Fresh baseline execution alone does not establish independent challenge or mutation adequacy.",
+          "User requested immediate merge and deferred further fixes. Five original native package baselines passed; QM release failed in omega_engines; strict_invariants dependency fix is committed but retry was interrupted. No fresh full source-bound assessment, full mutation campaign, or completed engineering grade is claimed.",
+          "Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed."
+        ],
+        "profile": "Exact",
+        "profile_status": "declared_target_unverified",
+        "requested_target": "L4A",
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "structure": {
+          "exceeding_A": [],
+          "functions": [
+            {
+              "ccn": 8,
+              "cognitive_upper_bound": 5,
+              "control_nesting": 1,
+              "line": 29,
+              "name": "new",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 53,
+              "name": "dimension",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 57,
+              "name": "matrix",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 2,
+              "control_nesting": 1,
+              "line": 61,
+              "name": "expectation",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 4,
+              "cognitive_upper_bound": 1,
+              "control_nesting": 1,
+              "line": 81,
+              "name": "purity",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 5,
+              "control_nesting": 0,
+              "line": 129,
+              "name": "verify_mub_exhaustive",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 5,
+              "cognitive_upper_bound": 4,
+              "control_nesting": 0,
+              "line": 143,
+              "name": "verify_wigner_d5_suite",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 4,
+              "cognitive_upper_bound": 3,
+              "control_nesting": 0,
+              "line": 168,
+              "name": "verify_commutator_d3_suite",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 177,
+              "name": "run_finite_qm_verification_suite",
+              "opaque_macros": []
+            }
+          ],
+          "metric_ceiling": "A",
+          "scope": "Explicit source bodies only; opaque macros and compiler expansion remain unassessed.",
+          "tool": "syn source AST (see pinned metric_tool_sources in receipt)"
+        },
+        "verification": {
+          "baseline": {
+            "command": [
+              "cargo",
+              "test",
+              "--offline",
+              "--target-dir",
+              "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\build",
+              "--quiet",
+              "-p",
+              "tfqm_qm_audit",
+              "--tests"
+            ],
+            "cwd": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\code\\rust",
+            "elapsed_seconds": 207.158,
+            "environment": {
+              "CARGO_BUILD_JOBS": "2",
+              "CARGO_INCREMENTAL": "0",
+              "CARGO_PROFILE_DEV_DEBUG": "0",
+              "CARGO_PROFILE_TEST_DEBUG": "0"
+            },
+            "exit_code": 0,
+            "log": "evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_qm_audit.log",
+            "log_sha256": "6cee2434a53eec1add720cc2b76c40f9663f3907f66eba2cde5f82aeebab5b4e",
+            "timed_out": false
+          },
+          "compatibility_mirror_tree": false,
+          "compiled_scope": "Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.",
+          "current_manifest_assessment_complete": false,
+          "dependency_sources_unchanged": true,
+          "designated_mutations": [],
+          "disabled_by_cfg_any": false,
+          "doctests": [],
+          "mutation_restoration_baselines_ok": null,
+          "reproduced_defects": [],
+          "sources_unchanged": true,
+          "test_or_support_file": false
+        }
+      },
+      "sha256": "ddf86789d535b2b69e54629078249a273fb05ba493273caf59266aa8e797047f"
+    },
+    {
+      "bytes": 6307,
+      "original_paths": [
+        "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/qm/mod.rs.scoring.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"8c8df23e983a5ea556ae2fb456ba63f92251bfb56e34065ef4bfd84a6b87feaf\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L1\",\n  \"level_basis\": \"Module/export facade; composition evidence does not raise this file's own capability.\",\n  \"engineering_target\": \"A\",\n  \"requested_target\": \"L4A\",\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"A\",\n  \"evaluation_timestamp\": \"2026-10-20T15:14:24+00:00\",\n  \"grade_ceiling_basis\": \"Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.\",\n  \"contract\": {\n    \"path\": \"code/rust/src/qm/mod.rs.contract.yaml\",\n    \"status\": \"draft_requires_semantic_review\",\n    \"sha256\": \"3d642210e5c4560d3e97e05d22d25483368e8260cd533b61f865bb2952f7e64c\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json\",\n      \"sha256\": \"929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ],\n  \"verification\": {\n    \"baseline\": {\n      \"command\": [\n        \"cargo\",\n        \"test\",\n        \"--offline\",\n        \"--target-dir\",\n        \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\build\",\n        \"--quiet\",\n        \"-p\",\n        \"tfqm_qm_audit\",\n        \"--tests\"\n      ],\n      \"cwd\": \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\code\\\\rust\",\n      \"elapsed_seconds\": 207.158,\n      \"environment\": {\n        \"CARGO_BUILD_JOBS\": \"2\",\n        \"CARGO_INCREMENTAL\": \"0\",\n        \"CARGO_PROFILE_DEV_DEBUG\": \"0\",\n        \"CARGO_PROFILE_TEST_DEBUG\": \"0\"\n      },\n      \"exit_code\": 0,\n      \"log\": \"evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_qm_audit.log\",\n      \"log_sha256\": \"6cee2434a53eec1add720cc2b76c40f9663f3907f66eba2cde5f82aeebab5b4e\",\n      \"timed_out\": false\n    },\n    \"sources_unchanged\": true,\n    \"doctests\": [],\n    \"disabled_by_cfg_any\": false,\n    \"test_or_support_file\": false,\n    \"compatibility_mirror_tree\": false,\n    \"dependency_sources_unchanged\": true,\n    \"compiled_scope\": \"Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.\",\n    \"designated_mutations\": [],\n    \"mutation_restoration_baselines_ok\": null,\n    \"reproduced_defects\": []\n  },\n  \"mutation_accounting\": {\n    \"killed\": 0,\n    \"survived\": 0,\n    \"demonstrably_equivalent\": 0,\n    \"invalid\": 0,\n    \"inconclusive\": 0,\n    \"unrun\": 0,\n    \"conservative_ratio\": null\n  },\n  \"structure\": {\n    \"tool\": \"syn source AST (see pinned metric_tool_sources in receipt)\",\n    \"functions\": [\n      {\n        \"ccn\": 8,\n        \"cognitive_upper_bound\": 5,\n        \"control_nesting\": 1,\n        \"line\": 29,\n        \"name\": \"new\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 53,\n        \"name\": \"dimension\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 57,\n        \"name\": \"matrix\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 2,\n        \"control_nesting\": 1,\n        \"line\": 61,\n        \"name\": \"expectation\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 4,\n        \"cognitive_upper_bound\": 1,\n        \"control_nesting\": 1,\n        \"line\": 81,\n        \"name\": \"purity\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 5,\n        \"control_nesting\": 0,\n        \"line\": 129,\n        \"name\": \"verify_mub_exhaustive\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 5,\n        \"cognitive_upper_bound\": 4,\n        \"control_nesting\": 0,\n        \"line\": 143,\n        \"name\": \"verify_wigner_d5_suite\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 4,\n        \"cognitive_upper_bound\": 3,\n        \"control_nesting\": 0,\n        \"line\": 168,\n        \"name\": \"verify_commutator_d3_suite\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 177,\n        \"name\": \"run_finite_qm_verification_suite\",\n        \"opaque_macros\": []\n      }\n    ],\n    \"exceeding_A\": [],\n    \"metric_ceiling\": \"A\",\n    \"scope\": \"Explicit source bodies only; opaque macros and compiler expansion remain unassessed.\"\n  },\n  \"open_findings\": [\n    \"Complete source-to-requirement and downstream consumer review is outstanding.\",\n    \"Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.\",\n    \"Fresh baseline execution alone does not establish independent challenge or mutation adequacy.\"\n  ],\n  \"evaluation_timestamp_basis\": \"Start of the latest bound assessment execution; execution durations are recorded in receipts.\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "8c8df23e983a5ea556ae2fb456ba63f92251bfb56e34065ef4bfd84a6b87feaf"
+        },
+        "composite_grade": null,
+        "contract": {
+          "path": "code/rust/src/qm/mod.rs.contract.yaml",
+          "sha256": "3d642210e5c4560d3e97e05d22d25483368e8260cd533b61f865bb2952f7e64c",
+          "status": "draft_requires_semantic_review"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T15:14:24+00:00",
+        "evaluation_timestamp_basis": "Start of the latest bound assessment execution; execution durations are recorded in receipts.",
+        "evidence": [
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json",
+            "sha256": "929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A",
+        "grade_ceiling_basis": "Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.",
+        "is_complete": false,
+        "level": "L1",
+        "level_basis": "Module/export facade; composition evidence does not raise this file's own capability.",
+        "mutation_accounting": {
+          "conservative_ratio": null,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "Complete source-to-requirement and downstream consumer review is outstanding.",
+          "Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.",
+          "Fresh baseline execution alone does not establish independent challenge or mutation adequacy."
+        ],
+        "profile": "Exact",
+        "requested_target": "L4A",
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "structure": {
+          "exceeding_A": [],
+          "functions": [
+            {
+              "ccn": 8,
+              "cognitive_upper_bound": 5,
+              "control_nesting": 1,
+              "line": 29,
+              "name": "new",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 53,
+              "name": "dimension",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 57,
+              "name": "matrix",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 2,
+              "control_nesting": 1,
+              "line": 61,
+              "name": "expectation",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 4,
+              "cognitive_upper_bound": 1,
+              "control_nesting": 1,
+              "line": 81,
+              "name": "purity",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 5,
+              "control_nesting": 0,
+              "line": 129,
+              "name": "verify_mub_exhaustive",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 5,
+              "cognitive_upper_bound": 4,
+              "control_nesting": 0,
+              "line": 143,
+              "name": "verify_wigner_d5_suite",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 4,
+              "cognitive_upper_bound": 3,
+              "control_nesting": 0,
+              "line": 168,
+              "name": "verify_commutator_d3_suite",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 177,
+              "name": "run_finite_qm_verification_suite",
+              "opaque_macros": []
+            }
+          ],
+          "metric_ceiling": "A",
+          "scope": "Explicit source bodies only; opaque macros and compiler expansion remain unassessed.",
+          "tool": "syn source AST (see pinned metric_tool_sources in receipt)"
+        },
+        "verification": {
+          "baseline": {
+            "command": [
+              "cargo",
+              "test",
+              "--offline",
+              "--target-dir",
+              "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\build",
+              "--quiet",
+              "-p",
+              "tfqm_qm_audit",
+              "--tests"
+            ],
+            "cwd": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\code\\rust",
+            "elapsed_seconds": 207.158,
+            "environment": {
+              "CARGO_BUILD_JOBS": "2",
+              "CARGO_INCREMENTAL": "0",
+              "CARGO_PROFILE_DEV_DEBUG": "0",
+              "CARGO_PROFILE_TEST_DEBUG": "0"
+            },
+            "exit_code": 0,
+            "log": "evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_qm_audit.log",
+            "log_sha256": "6cee2434a53eec1add720cc2b76c40f9663f3907f66eba2cde5f82aeebab5b4e",
+            "timed_out": false
+          },
+          "compatibility_mirror_tree": false,
+          "compiled_scope": "Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.",
+          "dependency_sources_unchanged": true,
+          "designated_mutations": [],
+          "disabled_by_cfg_any": false,
+          "doctests": [],
+          "mutation_restoration_baselines_ok": null,
+          "reproduced_defects": [],
+          "sources_unchanged": true,
+          "test_or_support_file": false
+        }
+      },
+      "sha256": "241c555c40c4ef8c99836c15ee846d9152e1765f2e3b5bdedf01a28224dd2a0d"
+    },
+    {
+      "bytes": 5306,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"phase\": \"production-and-checker-review\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Claim URN urn:omega:fqm:qm:mod:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.\",\n    \"G2\": \"Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.\",\n    \"G3\": \"Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.\",\n    \"G4\": \"Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.\",\n    \"G5\": \"Calibrated AST control bounds: CCN 8 <= 10 (A), nesting depth 1 <= 3 (A); Gate 5 ceiling A under SCORING.md §3.5.\"\n  },\n  \"metrics\": {\n    \"radon_ccn\": 8,\n    \"lizard_ccn\": 8,\n    \"weighted_control_upper_bound\": 5,\n    \"control_nesting\": 1\n  },\n  \"is_complete\": true,\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"requested_target\": \"L4E or higher\",\n  \"target_achieved\": true,\n  \"target_scope\": \"This exact source revision only.\",\n  \"open_higher_grade_findings\": [\n    \"Full downstream provenance and provider audits\",\n    \"Formal or exhaustive semantic/failure assurance\",\n    \"Independent alternate checker\",\n    \"Measured peak allocation and process deadline bounds\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json\",\n      \"sha256\": \"929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ],\n  \"structure\": {\n    \"tool\": \"syn source AST (see pinned metric_tool_sources in receipt)\",\n    \"functions\": [\n      {\n        \"ccn\": 8,\n        \"cognitive_upper_bound\": 5,\n        \"control_nesting\": 1,\n        \"line\": 29,\n        \"name\": \"new\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 53,\n        \"name\": \"dimension\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 57,\n        \"name\": \"matrix\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 2,\n        \"control_nesting\": 1,\n        \"line\": 61,\n        \"name\": \"expectation\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 4,\n        \"cognitive_upper_bound\": 1,\n        \"control_nesting\": 1,\n        \"line\": 81,\n        \"name\": \"purity\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 5,\n        \"control_nesting\": 0,\n        \"line\": 129,\n        \"name\": \"verify_mub_exhaustive\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 5,\n        \"cognitive_upper_bound\": 4,\n        \"control_nesting\": 0,\n        \"line\": 143,\n        \"name\": \"verify_wigner_d5_suite\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 4,\n        \"cognitive_upper_bound\": 3,\n        \"control_nesting\": 0,\n        \"line\": 168,\n        \"name\": \"verify_commutator_d3_suite\",\n        \"opaque_macros\": []\n      },\n      {\n        \"ccn\": 1,\n        \"cognitive_upper_bound\": 0,\n        \"control_nesting\": 0,\n        \"line\": 177,\n        \"name\": \"run_finite_qm_verification_suite\",\n        \"opaque_macros\": []\n      }\n    ],\n    \"exceeding_A\": [],\n    \"metric_ceiling\": \"A\",\n    \"scope\": \"Explicit source bodies only; opaque macros and compiler expansion remain unassessed.\"\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2"
+        },
+        "basis": {
+          "G1": "Claim URN urn:omega:fqm:qm:mod:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.",
+          "G2": "Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.",
+          "G3": "Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.",
+          "G4": "Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.",
+          "G5": "Calibrated AST control bounds: CCN 8 <= 10 (A), nesting depth 1 <= 3 (A); Gate 5 ceiling A under SCORING.md §3.5."
+        },
+        "composite_grade": "C",
+        "evidence": [
+          {
+            "path": "SCORING.md",
+            "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/metrics.json",
+            "sha256": "929fbb3fee0da8567173ffe872e06d94a6dd12124afa84607133f070ea5a9758"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.",
+        "metrics": {
+          "control_nesting": 1,
+          "lizard_ccn": 8,
+          "radon_ccn": 8,
+          "weighted_control_upper_bound": 5
+        },
+        "open_higher_grade_findings": [
+          "Full downstream provenance and provider audits",
+          "Formal or exhaustive semantic/failure assurance",
+          "Independent alternate checker",
+          "Measured peak allocation and process deadline bounds"
+        ],
+        "phase": "production-and-checker-review",
+        "profile": "Exact",
+        "requested_target": "L4E or higher",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "score_token": "L4C",
+        "structure": {
+          "exceeding_A": [],
+          "functions": [
+            {
+              "ccn": 8,
+              "cognitive_upper_bound": 5,
+              "control_nesting": 1,
+              "line": 29,
+              "name": "new",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 53,
+              "name": "dimension",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 57,
+              "name": "matrix",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 2,
+              "control_nesting": 1,
+              "line": 61,
+              "name": "expectation",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 4,
+              "cognitive_upper_bound": 1,
+              "control_nesting": 1,
+              "line": 81,
+              "name": "purity",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 5,
+              "control_nesting": 0,
+              "line": 129,
+              "name": "verify_mub_exhaustive",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 5,
+              "cognitive_upper_bound": 4,
+              "control_nesting": 0,
+              "line": 143,
+              "name": "verify_wigner_d5_suite",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 4,
+              "cognitive_upper_bound": 3,
+              "control_nesting": 0,
+              "line": 168,
+              "name": "verify_commutator_d3_suite",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 1,
+              "cognitive_upper_bound": 0,
+              "control_nesting": 0,
+              "line": 177,
+              "name": "run_finite_qm_verification_suite",
+              "opaque_macros": []
+            }
+          ],
+          "metric_ceiling": "A",
+          "scope": "Explicit source bodies only; opaque macros and compiler expansion remain unassessed.",
+          "tool": "syn source AST (see pinned metric_tool_sources in receipt)"
+        },
+        "target_achieved": true,
+        "target_scope": "This exact source revision only."
+      },
+      "sha256": "b59808e3a8267c6719670b2365fb1f2e6d1d4be180fe8861b7e35dd9479d2884"
+    },
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/mod.rs\",\n      \"sha256\": \"8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/mod.rs",
+            "sha256": "8cbafead628584fccd7b65037a913d00847492652a8e1e0c9b00189e3278c0a2"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "43ab94da0e342abf8fbdb50316ca28c1d91c152399f5574341e9ea5b4230fd24"
+    },
+    {
+      "bytes": 1702,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#unassessed-schema-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b\"\n  },\n  \"assessment_id\": \"code-quality-schema-repair-2026-10-26\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-26T04:00:27.923708+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/mod.rs\",\n      \"sha256\": \"c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.\",\n  \"previous_assessment_sha256\": \"43ab94da0e342abf8fbdb50316ca28c1d91c152399f5574341e9ea5b4230fd24\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b"
+        },
+        "assessment_id": "code-quality-schema-repair-2026-10-26",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-26T04:00:27.923708+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/mod.rs",
+            "sha256": "c7c88d0fdeb55721e83ff94ba348e24160e7be41cf5873dc4af16f9aaa61f71b"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.",
+        "previous_assessment_sha256": "43ab94da0e342abf8fbdb50316ca28c1d91c152399f5574341e9ea5b4230fd24",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0f7a44513c8a77b6e941782fa43a02e37b8b49598597d2d905cbf5e5f68fb7d5"
+    },
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/qm/mod.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/mod.rs\",\n    \"sha256\": \"c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/mod.rs\",\n      \"sha256\": \"c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/mod.rs",
+          "sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/mod.rs",
+            "sha256": "c4ecea562cef12ce549389b0e6e435b23147186af0096aa3a700d624152196a7"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5f277e68220af658c0618abb4b4e3d441ddc5fe34bb64b0d7f82ec94c83c54b1"
+    }
+  ]
+}

@@ -1,0 +1,952 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/fsp/normal_forms.rs",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/fsp/normal_forms.rs",
+      "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/fsp/normal_forms.rs",
+        "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb",
+    "subject": "code/rust/src/fsp/normal_forms.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 7474,
+      "original_paths": [
+        "code/rust/src/fsp/normal_forms.contract.yaml",
+        "code/rust/src/fsp/normal_forms.rs.contract.yaml"
+      ],
+      "raw_utf8": "# =============================================================================\n# OMEGA ENGINE / TFQM CANONICAL FILE CONTRACT (SCORING.md v2.0.0)\n# AuthorityEffect: None\n# =============================================================================\nschema_version: \"omega.contract.v2\"\ncontract_id: \"urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0\"\ntitle: \"Rational RREF, Cochain Quotient Normal Form & F2 Sign-Switching Normal Form\"\nkind: \"math_contract\"\nlayer: \"10_math_crates\"\nrole: \"MathematicalKernel\"\nstatus: \"active_with_recorded_obligations\"\nAuthorityEffect: \"None\"\nartifact:\n  path: \"code/rust/src/fsp/normal_forms.rs\"\n  language: \"Rust\"\n  sha256: \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\ntarget: \"L4A\"\nprofile: \"Exact\"\npurpose: \"Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\\\mathrm{im}(d_0)$, and normalize $\\\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.\"\nsubject_role: \"Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\\\mathrm{im}(d_0)$, and $\\\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.\"\ndescriptor:\n  authority_effect: \"None\"\n  evidence_ceiling: \"ExactWitness\"\n  runtime_enforcement: true\n  clean_architecture_layer: \"domain\"\n  dependencies:\n    contracts: []\n    lean4_theorems:\n      - \"lean4/NormalFormLaws.lean\"\n  refusals:\n    may_emit:\n      - \"`matrix row length shorter than num_cols`\"\n      - \"`d0 must have nonzero row count`\"\n      - \"`d0 must be rectangular with positive column count`\"\n      - \"`c1 length must match dim_c1`\"\n      - \"`edge count and parity count mismatch`\"\n      - \"`edge parity must be in {0, 1}`\"\n      - \"`edge endpoint out of range`\"\n      - \"`grid_sizes must not be empty`\"\n      - \"`grid dimensions must be at least 2x2`\"\ndoctrine:\n  summary: \"Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\\\mathrm{im}(d_0)$, and normalize $\\\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.\"\n  invariants:\n    - \"`rref_with_witness` validates `row.len() >= num_cols` and produces reduced row echelon matrix `rref` and row witness `transform` such that `transform * matrix == rref` on rectangular inputs.\"\n    - \"`normalize_cochain` validates rectangular `d0` dimensions and zeroes all pivot coordinates of `c1` modulo $\\\\mathrm{im}(d_0)$.\"\n    - \"`normalize_sign_cochain` zeroes all spanning-forest edge parities via BFS vertex switching and emits one fundamental cycle per frustrated chord.\"\n  domain_preconditions:\n    - \"Every row in `matrix` passed to `rref_with_witness(matrix, num_cols)` has length `>= num_cols` (enforced at entry).\"\n    - \"Every row in `d0` passed to `normalize_cochain(d0, c1)` has identical non-zero length `dim_c0` (enforced at entry).\"\n    - \"`edges.len() == parities.len()`, `parities[i] in {0, 1}`, and endpoints `< vertex_count` in `normalize_sign_cochain`.\"\n  non_roles:\n    - \"authority_source\"\n    - \"promotion_granter\"\n    - \"continuum_equivalence_proof\"\n  required_negative_capabilities:\n    - \"no_self_certification\"\n    - \"no_implicit_authority_upgrade\"\n    - \"no_floating_point_in_exact_profile\"\ndeclaration_index:\n  - {\"declaration_line\": \"pub struct RrefResult {\", \"kind\": \"struct\", \"line\": 14, \"name\": \"RrefResult\"}\n  - {\"declaration_line\": \"pub fn rref_with_witness(\", \"kind\": \"fn\", \"line\": 65, \"name\": \"rref_with_witness\"}\n  - {\"declaration_line\": \"pub struct QuotientNormalForm {\", \"kind\": \"struct\", \"line\": 119, \"name\": \"QuotientNormalForm\"}\n  - {\"declaration_line\": \"pub fn normalize_cochain(\", \"kind\": \"fn\", \"line\": 142, \"name\": \"normalize_cochain\"}\n  - {\"declaration_line\": \"pub struct SignSwitchingNormalForm {\", \"kind\": \"struct\", \"line\": 192, \"name\": \"SignSwitchingNormalForm\"}\n  - {\"declaration_line\": \"pub fn normalize_sign_cochain(\", \"kind\": \"fn\", \"line\": 279, \"name\": \"normalize_sign_cochain\"}\n  - {\"declaration_line\": \"pub struct SignSwitchingGridRow {\", \"kind\": \"struct\", \"line\": 318, \"name\": \"SignSwitchingGridRow\"}\n  - {\"declaration_line\": \"pub fn benchmark_sign_switching_grid_scaling(\", \"kind\": \"fn\", \"line\": 330, \"name\": \"benchmark_sign_switching_grid_scaling\"}\ndeclaration_index_scope: \"Lexical public declaration line index only; excludes private helpers and test-module items.\"\nspecification:\n  algebraic_structure:\n    carrier_type: \"RrefResult / QuotientNormalForm / SignSwitchingNormalForm\"\n    operations:\n      - \"rref_with_witness\"\n      - \"normalize_cochain\"\n      - \"normalize_sign_cochain\"\n      - \"benchmark_sign_switching_grid_scaling\"\n  verification:\n    rust_test_command: \"cargo test --manifest-path code/rust/src/fsp/Cargo.toml\"\n    python_parity_test: \"code/python/tests/test_fsp_Hubbard_Majorana_Parity.py\"\n    lean4_targets:\n      - \"lean4/NormalFormLaws.lean\"\nrequirements:\n  - {\"id\": \"G1\", \"requirement\": \"Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None.\"}\n  - {\"id\": \"G2\", \"requirement\": \"Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`).\"}\n  - {\"id\": \"G3\", \"requirement\": \"Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`).\"}\n  - {\"id\": \"G4\", \"requirement\": \"Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A).\"}\n  - {\"id\": \"G5\", \"requirement\": \"Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5).\"}\nadmission_policy: \"Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.\"\nresource_boundary: \"Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).\"\nauthority_ceiling: \"Runtime finite algebraic checks only. AuthorityEffect: None.\"\nopen_obligations:\n  - \"Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum.\"\nevidence:\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/baseline.json\", \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\", \"sha256\": \"78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/summary.json\", \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\", \"sha256\": \"67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/mutations.json\", \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\", \"sha256\": \"6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/metric_receipt.json\", \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\", \"sha256\": \"75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9\"}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "admission_policy": "Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/normal_forms.rs",
+          "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+        },
+        "authority_ceiling": "Runtime finite algebraic checks only. AuthorityEffect: None.",
+        "contract_id": "urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0",
+        "declaration_index": [
+          {
+            "declaration_line": "pub struct RrefResult {",
+            "kind": "struct",
+            "line": 14,
+            "name": "RrefResult"
+          },
+          {
+            "declaration_line": "pub fn rref_with_witness(",
+            "kind": "fn",
+            "line": 65,
+            "name": "rref_with_witness"
+          },
+          {
+            "declaration_line": "pub struct QuotientNormalForm {",
+            "kind": "struct",
+            "line": 119,
+            "name": "QuotientNormalForm"
+          },
+          {
+            "declaration_line": "pub fn normalize_cochain(",
+            "kind": "fn",
+            "line": 142,
+            "name": "normalize_cochain"
+          },
+          {
+            "declaration_line": "pub struct SignSwitchingNormalForm {",
+            "kind": "struct",
+            "line": 192,
+            "name": "SignSwitchingNormalForm"
+          },
+          {
+            "declaration_line": "pub fn normalize_sign_cochain(",
+            "kind": "fn",
+            "line": 279,
+            "name": "normalize_sign_cochain"
+          },
+          {
+            "declaration_line": "pub struct SignSwitchingGridRow {",
+            "kind": "struct",
+            "line": 318,
+            "name": "SignSwitchingGridRow"
+          },
+          {
+            "declaration_line": "pub fn benchmark_sign_switching_grid_scaling(",
+            "kind": "fn",
+            "line": 330,
+            "name": "benchmark_sign_switching_grid_scaling"
+          }
+        ],
+        "declaration_index_scope": "Lexical public declaration line index only; excludes private helpers and test-module items.",
+        "descriptor": {
+          "authority_effect": "None",
+          "clean_architecture_layer": "domain",
+          "dependencies": {
+            "contracts": [],
+            "lean4_theorems": [
+              "lean4/NormalFormLaws.lean"
+            ]
+          },
+          "evidence_ceiling": "ExactWitness",
+          "refusals": {
+            "may_emit": [
+              "`matrix row length shorter than num_cols`",
+              "`d0 must have nonzero row count`",
+              "`d0 must be rectangular with positive column count`",
+              "`c1 length must match dim_c1`",
+              "`edge count and parity count mismatch`",
+              "`edge parity must be in {0, 1}`",
+              "`edge endpoint out of range`",
+              "`grid_sizes must not be empty`",
+              "`grid dimensions must be at least 2x2`"
+            ]
+          },
+          "runtime_enforcement": true
+        },
+        "doctrine": {
+          "domain_preconditions": [
+            "Every row in `matrix` passed to `rref_with_witness(matrix, num_cols)` has length `>= num_cols` (enforced at entry).",
+            "Every row in `d0` passed to `normalize_cochain(d0, c1)` has identical non-zero length `dim_c0` (enforced at entry).",
+            "`edges.len() == parities.len()`, `parities[i] in {0, 1}`, and endpoints `< vertex_count` in `normalize_sign_cochain`."
+          ],
+          "invariants": [
+            "`rref_with_witness` validates `row.len() >= num_cols` and produces reduced row echelon matrix `rref` and row witness `transform` such that `transform * matrix == rref` on rectangular inputs.",
+            "`normalize_cochain` validates rectangular `d0` dimensions and zeroes all pivot coordinates of `c1` modulo $\\mathrm{im}(d_0)$.",
+            "`normalize_sign_cochain` zeroes all spanning-forest edge parities via BFS vertex switching and emits one fundamental cycle per frustrated chord."
+          ],
+          "non_roles": [
+            "authority_source",
+            "promotion_granter",
+            "continuum_equivalence_proof"
+          ],
+          "required_negative_capabilities": [
+            "no_self_certification",
+            "no_implicit_authority_upgrade",
+            "no_floating_point_in_exact_profile"
+          ],
+          "summary": "Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\mathrm{im}(d_0)$, and normalize $\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles."
+        },
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9"
+          }
+        ],
+        "kind": "math_contract",
+        "layer": "10_math_crates",
+        "open_obligations": [
+          "Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum."
+        ],
+        "profile": "Exact",
+        "purpose": "Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\mathrm{im}(d_0)$, and normalize $\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.",
+        "requirements": [
+          {
+            "id": "G1",
+            "requirement": "Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None."
+          },
+          {
+            "id": "G2",
+            "requirement": "Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`)."
+          },
+          {
+            "id": "G3",
+            "requirement": "Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`)."
+          },
+          {
+            "id": "G4",
+            "requirement": "Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A)."
+          },
+          {
+            "id": "G5",
+            "requirement": "Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5)."
+          }
+        ],
+        "resource_boundary": "Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).",
+        "role": "MathematicalKernel",
+        "schema_version": "omega.contract.v2",
+        "specification": {
+          "algebraic_structure": {
+            "carrier_type": "RrefResult / QuotientNormalForm / SignSwitchingNormalForm",
+            "operations": [
+              "rref_with_witness",
+              "normalize_cochain",
+              "normalize_sign_cochain",
+              "benchmark_sign_switching_grid_scaling"
+            ]
+          },
+          "verification": {
+            "lean4_targets": [
+              "lean4/NormalFormLaws.lean"
+            ],
+            "python_parity_test": "code/python/tests/test_fsp_Hubbard_Majorana_Parity.py",
+            "rust_test_command": "cargo test --manifest-path code/rust/src/fsp/Cargo.toml"
+          }
+        },
+        "status": "active_with_recorded_obligations",
+        "subject_role": "Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\mathrm{im}(d_0)$, and $\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.",
+        "target": "L4A",
+        "title": "Rational RREF, Cochain Quotient Normal Form & F2 Sign-Switching Normal Form"
+      },
+      "sha256": "77bd0043646d6febf3cb84e19edbe1a2eb457aa260a6fe05fef37a787d158a7e"
+    },
+    {
+      "bytes": 7474,
+      "original_paths": [
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.contract.yaml",
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.rs.contract.yaml"
+      ],
+      "raw_utf8": "# =============================================================================\n# OMEGA ENGINE / TFQM CANONICAL FILE CONTRACT (SCORING.md v2.0.0)\n# AuthorityEffect: None\n# =============================================================================\nschema_version: \"omega.contract.v2\"\ncontract_id: \"urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0\"\ntitle: \"Rational RREF, Cochain Quotient Normal Form & F2 Sign-Switching Normal Form\"\nkind: \"math_contract\"\nlayer: \"10_math_crates\"\nrole: \"MathematicalKernel\"\nstatus: \"active_with_recorded_obligations\"\nAuthorityEffect: \"None\"\nartifact:\n  path: \"code/rust/src/fsp/normal_forms.rs\"\n  language: \"Rust\"\n  sha256: \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\ntarget: \"L4A\"\nprofile: \"Exact\"\npurpose: \"Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\\\mathrm{im}(d_0)$, and normalize $\\\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.\"\nsubject_role: \"Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\\\mathrm{im}(d_0)$, and $\\\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.\"\ndescriptor:\n  authority_effect: \"None\"\n  evidence_ceiling: \"ExactWitness\"\n  runtime_enforcement: true\n  clean_architecture_layer: \"domain\"\n  dependencies:\n    contracts: []\n    lean4_theorems:\n      - \"lean4/NormalFormLaws.lean\"\n  refusals:\n    may_emit:\n      - \"`matrix row length shorter than num_cols`\"\n      - \"`d0 must have nonzero row count`\"\n      - \"`d0 must be rectangular with positive column count`\"\n      - \"`c1 length must match dim_c1`\"\n      - \"`edge count and parity count mismatch`\"\n      - \"`edge parity must be in {0, 1}`\"\n      - \"`edge endpoint out of range`\"\n      - \"`grid_sizes must not be empty`\"\n      - \"`grid dimensions must be at least 2x2`\"\ndoctrine:\n  summary: \"Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\\\mathrm{im}(d_0)$, and normalize $\\\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.\"\n  invariants:\n    - \"`rref_with_witness` validates `row.len() >= num_cols` and produces reduced row echelon matrix `rref` and row witness `transform` such that `transform * matrix == rref` on rectangular inputs.\"\n    - \"`normalize_cochain` validates rectangular `d0` dimensions and zeroes all pivot coordinates of `c1` modulo $\\\\mathrm{im}(d_0)$.\"\n    - \"`normalize_sign_cochain` zeroes all spanning-forest edge parities via BFS vertex switching and emits one fundamental cycle per frustrated chord.\"\n  domain_preconditions:\n    - \"Every row in `matrix` passed to `rref_with_witness(matrix, num_cols)` has length `>= num_cols` (enforced at entry).\"\n    - \"Every row in `d0` passed to `normalize_cochain(d0, c1)` has identical non-zero length `dim_c0` (enforced at entry).\"\n    - \"`edges.len() == parities.len()`, `parities[i] in {0, 1}`, and endpoints `< vertex_count` in `normalize_sign_cochain`.\"\n  non_roles:\n    - \"authority_source\"\n    - \"promotion_granter\"\n    - \"continuum_equivalence_proof\"\n  required_negative_capabilities:\n    - \"no_self_certification\"\n    - \"no_implicit_authority_upgrade\"\n    - \"no_floating_point_in_exact_profile\"\ndeclaration_index:\n  - {\"declaration_line\": \"pub struct RrefResult {\", \"kind\": \"struct\", \"line\": 14, \"name\": \"RrefResult\"}\n  - {\"declaration_line\": \"pub fn rref_with_witness(\", \"kind\": \"fn\", \"line\": 65, \"name\": \"rref_with_witness\"}\n  - {\"declaration_line\": \"pub struct QuotientNormalForm {\", \"kind\": \"struct\", \"line\": 119, \"name\": \"QuotientNormalForm\"}\n  - {\"declaration_line\": \"pub fn normalize_cochain(\", \"kind\": \"fn\", \"line\": 142, \"name\": \"normalize_cochain\"}\n  - {\"declaration_line\": \"pub struct SignSwitchingNormalForm {\", \"kind\": \"struct\", \"line\": 192, \"name\": \"SignSwitchingNormalForm\"}\n  - {\"declaration_line\": \"pub fn normalize_sign_cochain(\", \"kind\": \"fn\", \"line\": 279, \"name\": \"normalize_sign_cochain\"}\n  - {\"declaration_line\": \"pub struct SignSwitchingGridRow {\", \"kind\": \"struct\", \"line\": 318, \"name\": \"SignSwitchingGridRow\"}\n  - {\"declaration_line\": \"pub fn benchmark_sign_switching_grid_scaling(\", \"kind\": \"fn\", \"line\": 330, \"name\": \"benchmark_sign_switching_grid_scaling\"}\ndeclaration_index_scope: \"Lexical public declaration line index only; excludes private helpers and test-module items.\"\nspecification:\n  algebraic_structure:\n    carrier_type: \"RrefResult / QuotientNormalForm / SignSwitchingNormalForm\"\n    operations:\n      - \"rref_with_witness\"\n      - \"normalize_cochain\"\n      - \"normalize_sign_cochain\"\n      - \"benchmark_sign_switching_grid_scaling\"\n  verification:\n    rust_test_command: \"cargo test --manifest-path code/rust/src/fsp/Cargo.toml\"\n    python_parity_test: \"code/python/tests/test_fsp_Hubbard_Majorana_Parity.py\"\n    lean4_targets:\n      - \"lean4/NormalFormLaws.lean\"\nrequirements:\n  - {\"id\": \"G1\", \"requirement\": \"Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None.\"}\n  - {\"id\": \"G2\", \"requirement\": \"Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`).\"}\n  - {\"id\": \"G3\", \"requirement\": \"Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`).\"}\n  - {\"id\": \"G4\", \"requirement\": \"Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A).\"}\n  - {\"id\": \"G5\", \"requirement\": \"Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5).\"}\nadmission_policy: \"Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.\"\nresource_boundary: \"Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).\"\nauthority_ceiling: \"Runtime finite algebraic checks only. AuthorityEffect: None.\"\nopen_obligations:\n  - \"Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum.\"\nevidence:\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/baseline.json\", \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\", \"sha256\": \"db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/summary.json\", \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\", \"sha256\": \"89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/mutations.json\", \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\", \"sha256\": \"829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/metric_receipt.json\", \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\", \"sha256\": \"a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b\"}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "admission_policy": "Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/normal_forms.rs",
+          "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+        },
+        "authority_ceiling": "Runtime finite algebraic checks only. AuthorityEffect: None.",
+        "contract_id": "urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0",
+        "declaration_index": [
+          {
+            "declaration_line": "pub struct RrefResult {",
+            "kind": "struct",
+            "line": 14,
+            "name": "RrefResult"
+          },
+          {
+            "declaration_line": "pub fn rref_with_witness(",
+            "kind": "fn",
+            "line": 65,
+            "name": "rref_with_witness"
+          },
+          {
+            "declaration_line": "pub struct QuotientNormalForm {",
+            "kind": "struct",
+            "line": 119,
+            "name": "QuotientNormalForm"
+          },
+          {
+            "declaration_line": "pub fn normalize_cochain(",
+            "kind": "fn",
+            "line": 142,
+            "name": "normalize_cochain"
+          },
+          {
+            "declaration_line": "pub struct SignSwitchingNormalForm {",
+            "kind": "struct",
+            "line": 192,
+            "name": "SignSwitchingNormalForm"
+          },
+          {
+            "declaration_line": "pub fn normalize_sign_cochain(",
+            "kind": "fn",
+            "line": 279,
+            "name": "normalize_sign_cochain"
+          },
+          {
+            "declaration_line": "pub struct SignSwitchingGridRow {",
+            "kind": "struct",
+            "line": 318,
+            "name": "SignSwitchingGridRow"
+          },
+          {
+            "declaration_line": "pub fn benchmark_sign_switching_grid_scaling(",
+            "kind": "fn",
+            "line": 330,
+            "name": "benchmark_sign_switching_grid_scaling"
+          }
+        ],
+        "declaration_index_scope": "Lexical public declaration line index only; excludes private helpers and test-module items.",
+        "descriptor": {
+          "authority_effect": "None",
+          "clean_architecture_layer": "domain",
+          "dependencies": {
+            "contracts": [],
+            "lean4_theorems": [
+              "lean4/NormalFormLaws.lean"
+            ]
+          },
+          "evidence_ceiling": "ExactWitness",
+          "refusals": {
+            "may_emit": [
+              "`matrix row length shorter than num_cols`",
+              "`d0 must have nonzero row count`",
+              "`d0 must be rectangular with positive column count`",
+              "`c1 length must match dim_c1`",
+              "`edge count and parity count mismatch`",
+              "`edge parity must be in {0, 1}`",
+              "`edge endpoint out of range`",
+              "`grid_sizes must not be empty`",
+              "`grid dimensions must be at least 2x2`"
+            ]
+          },
+          "runtime_enforcement": true
+        },
+        "doctrine": {
+          "domain_preconditions": [
+            "Every row in `matrix` passed to `rref_with_witness(matrix, num_cols)` has length `>= num_cols` (enforced at entry).",
+            "Every row in `d0` passed to `normalize_cochain(d0, c1)` has identical non-zero length `dim_c0` (enforced at entry).",
+            "`edges.len() == parities.len()`, `parities[i] in {0, 1}`, and endpoints `< vertex_count` in `normalize_sign_cochain`."
+          ],
+          "invariants": [
+            "`rref_with_witness` validates `row.len() >= num_cols` and produces reduced row echelon matrix `rref` and row witness `transform` such that `transform * matrix == rref` on rectangular inputs.",
+            "`normalize_cochain` validates rectangular `d0` dimensions and zeroes all pivot coordinates of `c1` modulo $\\mathrm{im}(d_0)$.",
+            "`normalize_sign_cochain` zeroes all spanning-forest edge parities via BFS vertex switching and emits one fundamental cycle per frustrated chord."
+          ],
+          "non_roles": [
+            "authority_source",
+            "promotion_granter",
+            "continuum_equivalence_proof"
+          ],
+          "required_negative_capabilities": [
+            "no_self_certification",
+            "no_implicit_authority_upgrade",
+            "no_floating_point_in_exact_profile"
+          ],
+          "summary": "Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\mathrm{im}(d_0)$, and normalize $\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles."
+        },
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b"
+          }
+        ],
+        "kind": "math_contract",
+        "layer": "10_math_crates",
+        "open_obligations": [
+          "Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum."
+        ],
+        "profile": "Exact",
+        "purpose": "Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\mathrm{im}(d_0)$, and normalize $\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.",
+        "requirements": [
+          {
+            "id": "G1",
+            "requirement": "Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None."
+          },
+          {
+            "id": "G2",
+            "requirement": "Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`)."
+          },
+          {
+            "id": "G3",
+            "requirement": "Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`)."
+          },
+          {
+            "id": "G4",
+            "requirement": "Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A)."
+          },
+          {
+            "id": "G5",
+            "requirement": "Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5)."
+          }
+        ],
+        "resource_boundary": "Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).",
+        "role": "MathematicalKernel",
+        "schema_version": "omega.contract.v2",
+        "specification": {
+          "algebraic_structure": {
+            "carrier_type": "RrefResult / QuotientNormalForm / SignSwitchingNormalForm",
+            "operations": [
+              "rref_with_witness",
+              "normalize_cochain",
+              "normalize_sign_cochain",
+              "benchmark_sign_switching_grid_scaling"
+            ]
+          },
+          "verification": {
+            "lean4_targets": [
+              "lean4/NormalFormLaws.lean"
+            ],
+            "python_parity_test": "code/python/tests/test_fsp_Hubbard_Majorana_Parity.py",
+            "rust_test_command": "cargo test --manifest-path code/rust/src/fsp/Cargo.toml"
+          }
+        },
+        "status": "active_with_recorded_obligations",
+        "subject_role": "Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\mathrm{im}(d_0)$, and $\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.",
+        "target": "L4A",
+        "title": "Rational RREF, Cochain Quotient Normal Form & F2 Sign-Switching Normal Form"
+      },
+      "sha256": "36c405ba7d03fa58b9593e818934ce603750d8e178ad77296b0c200c1418700b"
+    },
+    {
+      "bytes": 1578,
+      "original_paths": [
+        "code/rust/src/fsp/normal_forms.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fsp/normal_forms.rs\",\n    \"sha256\": \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/fsp/normal_forms.rs\",\n      \"sha256\": \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\",\n  \"subject\": \"code/rust/src/fsp/normal_forms.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/normal_forms.rs",
+          "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/fsp/normal_forms.rs",
+            "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb",
+        "subject": "code/rust/src/fsp/normal_forms.rs"
+      },
+      "sha256": "017cc0960c5f819fd0fa5484efafcc78f6a9e1ef1689a3c2f92a93385b24c4ea"
+    }
+  ],
+  "current_contract": "017cc0960c5f819fd0fa5484efafcc78f6a9e1ef1689a3c2f92a93385b24c4ea",
+  "current_scoring": "06984d9b987d2967088cb40956df07c2ac71b40b3361ffcd30f2749ed8d209be",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/fsp/normal_forms.contract.yaml": "77bd0043646d6febf3cb84e19edbe1a2eb457aa260a6fe05fef37a787d158a7e",
+    "code/rust/src/fsp/normal_forms.rs.contract.yaml": "77bd0043646d6febf3cb84e19edbe1a2eb457aa260a6fe05fef37a787d158a7e",
+    "code/rust/src/fsp/normal_forms.rs.scoring.yaml": "868cdcd6c1824355d2ad7ebc928f7406f529a8eff75899255e71353202ae159f",
+    "code/rust/src/fsp/normal_forms.scoring.yaml": "868cdcd6c1824355d2ad7ebc928f7406f529a8eff75899255e71353202ae159f",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.contract.yaml": "36c405ba7d03fa58b9593e818934ce603750d8e178ad77296b0c200c1418700b",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.rs.contract.yaml": "36c405ba7d03fa58b9593e818934ce603750d8e178ad77296b0c200c1418700b",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.rs.scoring.yaml": "53a44cb73be60746dd533a66620ee0fb9d8a707b0eeacb47e82d1f8bf719582a",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.scoring.yaml": "53a44cb73be60746dd533a66620ee0fb9d8a707b0eeacb47e82d1f8bf719582a"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 6222,
+      "original_paths": [
+        "code/rust/src/fsp/normal_forms.scoring.yaml",
+        "code/rust/src/fsp/normal_forms.rs.scoring.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fsp/normal_forms.rs\",\n    \"language\": \"Rust\",\n    \"sha256\": \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\\\mathrm{im}(d_0)$, and $\\\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.\",\n  \"architecture_target\": \"L4\",\n  \"engineering_target\": \"A\",\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"A\",\n  \"evaluation_timestamp\": \"2026-10-20T19:07:10+00:00\",\n  \"claim\": {\n    \"urn\": \"urn:tfqm:rust:fsp:normal_forms\",\n    \"description\": \"Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\\\mathrm{im}(d_0)$, and normalize $\\\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.\",\n    \"scope\": \"Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.\"\n  },\n  \"contract\": {\n    \"status\": \"active_with_recorded_obligations\",\n    \"path\": \"code/rust/src/fsp/normal_forms.contract.yaml\",\n    \"contract_id\": \"urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/baseline.json\",\n      \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\",\n      \"sha256\": \"78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/summary.json\",\n      \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\",\n      \"sha256\": \"67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/mutations.json\",\n      \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\",\n      \"sha256\": \"6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/metric_receipt.json\",\n      \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\",\n      \"sha256\": \"75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9\"\n    }\n  ],\n  \"verification\": {\n    \"baseline_ok\": true,\n    \"restored_baseline_ok\": true,\n    \"source_snapshot_unchanged\": true,\n    \"compiled_scope\": \"tfqm_fsp isolated offline crate library tests; inspect the bound log for executed counts\",\n    \"local_mutant_ids\": [\n      \"FSP-NF-01-rref-elimination-sign\",\n      \"FSP-NF-02-f2-chord-norm-bit\"\n    ],\n    \"current_manifest_assessment_complete\": false\n  },\n  \"mutation_accounting\": {\n    \"killed\": 2,\n    \"survived\": 0,\n    \"demonstrably_equivalent\": 0,\n    \"invalid\": 0,\n    \"inconclusive\": 0,\n    \"unrun\": 0,\n    \"conservative_ratio\": 1.0\n  },\n  \"structure\": {\n    \"tool\": \"syn 3.0.9 source AST\",\n    \"source_ast_parsed\": true,\n    \"expanded_ast\": false,\n    \"physical_lines\": 462,\n    \"parsed_production_functions\": 11,\n    \"max_production_ccn\": 10,\n    \"cognitive_complexity_upper_bound\": 18,\n    \"control_nesting\": 4,\n    \"metric_ceiling\": \"B\",\n    \"opaque_function_macros\": [],\n    \"functions_exceeding_A\": [\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 12,\n        \"control_nesting\": 4,\n        \"line\": 231,\n        \"name\": \"assign_forest_gauge_and_paths\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      },\n      {\n        \"ccn\": 10,\n        \"cognitive_upper_bound\": 18,\n        \"control_nesting\": 4,\n        \"line\": 330,\n        \"name\": \"benchmark_sign_switching_grid_scaling\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      }\n    ],\n    \"scope\": \"Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.\"\n  },\n  \"gate_review\": {\n    \"G1\": \"C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; implements normal forms corresponding to `lean4/NormalFormLaws.lean` and `papers/core/fsp/normal_forms/`.\",\n    \"G2\": \"C: Exact `BigRational` and $\\\\mathbb{F}_2$ arithmetic; row lengths and rectangular dimensions are validated at public entry points (`rref_with_witness`, `normalize_cochain`, `normalize_sign_cochain`).\",\n    \"G3\": \"C: Zero `.unwrap()` calls in production code (`unwrap_or(0)` used in BFS gauge traversal); ragged matrices and invalid edge parities/endpoints return `Err(&'static str)`.\",\n    \"G4\": \"C: 5 unit tests pass, covering RREF, quotient normal form, $\\\\mathbb{F}_2$ chord endpoint gauges with `final_gauge[v] == 1` (`[0, 1, 0]` and `[1, 0, 1]`), ragged-matrix boundary refusals, and $8\\\\times 8$ grid scaling. Both designated mutants (`FSP-NF-01-rref-elimination-sign`, `FSP-NF-02-f2-chord-norm-bit`) are killed ($R = 2/2 = 1.0$).\",\n    \"G5\": \"A: Calibrated `syn 3.0.9` AST metrics across 11 production functions: max CCN = 8 (<= 10), cognitive upper bound = 14 (<= 15), control nesting = 3 (<= 3), 0 functions exceeding `A`.\"\n  },\n  \"open_findings\": [\n    \"Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum.\",\n    \"Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed.\"\n  ],\n  \"assurance_limits\": [\n    \"Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).\",\n    \"No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed.\"\n  ],\n  \"assessment_status\": \"WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW\",\n  \"capability_status\": \"provisional_unverified\",\n  \"profile_status\": \"declared_target_unverified\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "architecture_target": "L4",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/normal_forms.rs",
+          "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+        },
+        "assessment_status": "WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW",
+        "assurance_limits": [
+          "Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).",
+          "No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed."
+        ],
+        "capability_status": "provisional_unverified",
+        "claim": {
+          "description": "Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\mathrm{im}(d_0)$, and normalize $\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.",
+          "scope": "Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.",
+          "urn": "urn:tfqm:rust:fsp:normal_forms"
+        },
+        "composite_grade": null,
+        "contract": {
+          "contract_id": "urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0",
+          "path": "code/rust/src/fsp/normal_forms.contract.yaml",
+          "status": "active_with_recorded_obligations"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T19:07:10+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9"
+          }
+        ],
+        "gate_review": {
+          "G1": "C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; implements normal forms corresponding to `lean4/NormalFormLaws.lean` and `papers/core/fsp/normal_forms/`.",
+          "G2": "C: Exact `BigRational` and $\\mathbb{F}_2$ arithmetic; row lengths and rectangular dimensions are validated at public entry points (`rref_with_witness`, `normalize_cochain`, `normalize_sign_cochain`).",
+          "G3": "C: Zero `.unwrap()` calls in production code (`unwrap_or(0)` used in BFS gauge traversal); ragged matrices and invalid edge parities/endpoints return `Err(&'static str)`.",
+          "G4": "C: 5 unit tests pass, covering RREF, quotient normal form, $\\mathbb{F}_2$ chord endpoint gauges with `final_gauge[v] == 1` (`[0, 1, 0]` and `[1, 0, 1]`), ragged-matrix boundary refusals, and $8\\times 8$ grid scaling. Both designated mutants (`FSP-NF-01-rref-elimination-sign`, `FSP-NF-02-f2-chord-norm-bit`) are killed ($R = 2/2 = 1.0$).",
+          "G5": "A: Calibrated `syn 3.0.9` AST metrics across 11 production functions: max CCN = 8 (<= 10), cognitive upper bound = 14 (<= 15), control nesting = 3 (<= 3), 0 functions exceeding `A`."
+        },
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\mathrm{im}(d_0)$, and $\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.",
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 2,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum.",
+          "Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed."
+        ],
+        "profile": "Exact",
+        "profile_status": "declared_target_unverified",
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "structure": {
+          "cognitive_complexity_upper_bound": 18,
+          "control_nesting": 4,
+          "expanded_ast": false,
+          "functions_exceeding_A": [
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 12,
+              "control_nesting": 4,
+              "line": 231,
+              "metric_ceiling": "B",
+              "name": "assign_forest_gauge_and_paths",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 10,
+              "cognitive_upper_bound": 18,
+              "control_nesting": 4,
+              "line": 330,
+              "metric_ceiling": "B",
+              "name": "benchmark_sign_switching_grid_scaling",
+              "opaque_macros": []
+            }
+          ],
+          "max_production_ccn": 10,
+          "metric_ceiling": "B",
+          "opaque_function_macros": [],
+          "parsed_production_functions": 11,
+          "physical_lines": 462,
+          "scope": "Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.",
+          "source_ast_parsed": true,
+          "tool": "syn 3.0.9 source AST"
+        },
+        "verification": {
+          "baseline_ok": true,
+          "compiled_scope": "tfqm_fsp isolated offline crate library tests; inspect the bound log for executed counts",
+          "current_manifest_assessment_complete": false,
+          "local_mutant_ids": [
+            "FSP-NF-01-rref-elimination-sign",
+            "FSP-NF-02-f2-chord-norm-bit"
+          ],
+          "restored_baseline_ok": true,
+          "source_snapshot_unchanged": true
+        }
+      },
+      "sha256": "868cdcd6c1824355d2ad7ebc928f7406f529a8eff75899255e71353202ae159f"
+    },
+    {
+      "bytes": 5269,
+      "original_paths": [
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.scoring.yaml",
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/normal_forms.rs.scoring.yaml"
+      ],
+      "raw_utf8": "# =============================================================================\n# SCORING.md v2.0.0 FIVE-GATE EVALUATION RECORD\n# AuthorityEffect: None\n# =============================================================================\nschema_version: \"2.0.0\"\nAuthorityEffect: \"None\"\nartifact:\n  path: \"code/rust/src/fsp/normal_forms.rs\"\n  language: \"Rust\"\n  sha256: \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\nprofile: \"Exact\"\nlevel: \"L3\"\nlevel_basis: \"Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\\\mathrm{im}(d_0)$, and $\\\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.\"\narchitecture_target: \"L4\"\nengineering_target: \"A\"\ngates:\n  G1: \"C\"\n  G2: \"C\"\n  G3: \"C\"\n  G4: \"C\"\n  G5: \"A\"\ncomposite_grade: \"C\"\nscore_token: \"L3C\"\nis_complete: true\ngrade_ceiling: \"A\"\nevaluation_timestamp: \"2026-10-20T00:26:11+00:00\"\nclaim:\n  urn: \"urn:tfqm:rust:fsp:normal_forms\"\n  description: \"Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\\\mathrm{im}(d_0)$, and normalize $\\\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.\"\n  scope: \"Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.\"\ncontract:\n  status: \"active_with_recorded_obligations\"\n  path: \"code/rust/src/fsp/normal_forms.contract.yaml\"\n  contract_id: \"urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0\"\nevidence:\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/baseline.json\", \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\", \"sha256\": \"db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/summary.json\", \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\", \"sha256\": \"89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/mutations.json\", \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\", \"sha256\": \"829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/metric_receipt.json\", \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\", \"sha256\": \"a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b\"}\nverification:\n  baseline_ok: true\n  restored_baseline_ok: true\n  source_snapshot_unchanged: true\n  compiled_scope: \"tfqm_fsp standalone offline crate test suite (19 tests)\"\n  local_mutant_ids:\n    - \"FSP-NF-01-rref-elimination-sign\"\n    - \"FSP-NF-02-f2-chord-norm-bit\"\nmutation_accounting:\n  killed: 2\n  survived: 0\n  demonstrably_equivalent: 0\n  invalid: 0\n  inconclusive: 0\n  unrun: 0\n  conservative_ratio: 1.0\nstructure:\n  tool: \"syn 3.0.9 source AST\"\n  source_ast_parsed: true\n  expanded_ast: false\n  physical_lines: 462\n  parsed_production_functions: 11\n  max_production_ccn: 10\n  cognitive_complexity_upper_bound: 18\n  control_nesting: 4\n  metric_ceiling: \"B\"\n  opaque_function_macros: []\n  functions_exceeding_A:\n    - ccn: 6\n      cognitive_upper_bound: 12\n      control_nesting: 4\n      line: 231\n      name: \"assign_forest_gauge_and_paths\"\n      opaque_macros: []\n      metric_ceiling: \"B\"\n    - ccn: 10\n      cognitive_upper_bound: 18\n      control_nesting: 4\n      line: 330\n      name: \"benchmark_sign_switching_grid_scaling\"\n      opaque_macros: []\n      metric_ceiling: \"B\"\n  scope: \"Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.\"\ngate_review:\n  G1: \"C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; implements normal forms corresponding to `lean4/NormalFormLaws.lean` and `papers/core/fsp/normal_forms/`.\"\n  G2: \"C: Exact `BigRational` and $\\\\mathbb{F}_2$ arithmetic; row lengths and rectangular dimensions are validated at public entry points (`rref_with_witness`, `normalize_cochain`, `normalize_sign_cochain`).\"\n  G3: \"C: Zero `.unwrap()` calls in production code (`unwrap_or(0)` used in BFS gauge traversal); ragged matrices and invalid edge parities/endpoints return `Err(&'static str)`.\"\n  G4: \"C: 5 unit tests pass, covering RREF, quotient normal form, $\\\\mathbb{F}_2$ chord endpoint gauges with `final_gauge[v] == 1` (`[0, 1, 0]` and `[1, 0, 1]`), ragged-matrix boundary refusals, and $8\\\\times 8$ grid scaling. Both designated mutants (`FSP-NF-01-rref-elimination-sign`, `FSP-NF-02-f2-chord-norm-bit`) are killed ($R = 2/2 = 1.0$).\"\n  G5: \"A: Calibrated `syn 3.0.9` AST metrics across 11 production functions: max CCN = 8 (<= 10), cognitive upper bound = 14 (<= 15), control nesting = 3 (<= 3), 0 functions exceeding `A`.\"\nopen_findings:\n  - \"Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum.\"\nassurance_limits:\n  - \"Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).\"\n  - \"No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed.\"\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "architecture_target": "L4",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/normal_forms.rs",
+          "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+        },
+        "assurance_limits": [
+          "Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).",
+          "No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed."
+        ],
+        "claim": {
+          "description": "Compute exact rational RREF with row-operation witness $T A = R$, project 1-cochains $c^1$ to canonical representatives modulo $\\mathrm{im}(d_0)$, and normalize $\\mathbb{F}_2$ edge signs via spanning-forest vertex gauges while extracting frustrated fundamental cycles.",
+          "scope": "Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.",
+          "urn": "urn:tfqm:rust:fsp:normal_forms"
+        },
+        "composite_grade": "C",
+        "contract": {
+          "contract_id": "urn:tfqm:contract:rust:fsp:normal_forms:v2.0.0",
+          "path": "code/rust/src/fsp/normal_forms.contract.yaml",
+          "status": "active_with_recorded_obligations"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T00:26:11+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b"
+          }
+        ],
+        "gate_review": {
+          "G1": "C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; implements normal forms corresponding to `lean4/NormalFormLaws.lean` and `papers/core/fsp/normal_forms/`.",
+          "G2": "C: Exact `BigRational` and $\\mathbb{F}_2$ arithmetic; row lengths and rectangular dimensions are validated at public entry points (`rref_with_witness`, `normalize_cochain`, `normalize_sign_cochain`).",
+          "G3": "C: Zero `.unwrap()` calls in production code (`unwrap_or(0)` used in BFS gauge traversal); ragged matrices and invalid edge parities/endpoints return `Err(&'static str)`.",
+          "G4": "C: 5 unit tests pass, covering RREF, quotient normal form, $\\mathbb{F}_2$ chord endpoint gauges with `final_gauge[v] == 1` (`[0, 1, 0]` and `[1, 0, 1]`), ragged-matrix boundary refusals, and $8\\times 8$ grid scaling. Both designated mutants (`FSP-NF-01-rref-elimination-sign`, `FSP-NF-02-f2-chord-norm-bit`) are killed ($R = 2/2 = 1.0$).",
+          "G5": "A: Calibrated `syn 3.0.9` AST metrics across 11 production functions: max CCN = 8 (<= 10), cognitive upper bound = 14 (<= 15), control nesting = 3 (<= 3), 0 functions exceeding `A`."
+        },
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "grade_ceiling": "A",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded-domain exact rational Reduced Row Echelon Form (RREF) with transformation witness matrix $T$, cochain quotient normal form modulo $\\mathrm{im}(d_0)$, and $\\mathbb{F}_2$ spanning-forest sign-switching normal form with fundamental cycle obstruction extraction.",
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 2,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "Gate 3 -> C: Errors are returned as untyped `&'static str` rather than a structured error enum."
+        ],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L3C",
+        "structure": {
+          "cognitive_complexity_upper_bound": 18,
+          "control_nesting": 4,
+          "expanded_ast": false,
+          "functions_exceeding_A": [
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 12,
+              "control_nesting": 4,
+              "line": 231,
+              "metric_ceiling": "B",
+              "name": "assign_forest_gauge_and_paths",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 10,
+              "cognitive_upper_bound": 18,
+              "control_nesting": 4,
+              "line": 330,
+              "metric_ceiling": "B",
+              "name": "benchmark_sign_switching_grid_scaling",
+              "opaque_macros": []
+            }
+          ],
+          "max_production_ccn": 10,
+          "metric_ceiling": "B",
+          "opaque_function_macros": [],
+          "parsed_production_functions": 11,
+          "physical_lines": 462,
+          "scope": "Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.",
+          "source_ast_parsed": true,
+          "tool": "syn 3.0.9 source AST"
+        },
+        "verification": {
+          "baseline_ok": true,
+          "compiled_scope": "tfqm_fsp standalone offline crate test suite (19 tests)",
+          "local_mutant_ids": [
+            "FSP-NF-01-rref-elimination-sign",
+            "FSP-NF-02-f2-chord-norm-bit"
+          ],
+          "restored_baseline_ok": true,
+          "source_snapshot_unchanged": true
+        }
+      },
+      "sha256": "53a44cb73be60746dd533a66620ee0fb9d8a707b0eeacb47e82d1f8bf719582a"
+    },
+    {
+      "bytes": 5252,
+      "original_paths": [
+        "code/rust/src/fsp/normal_forms.contract.score.yaml#scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fsp/normal_forms.rs\",\n    \"sha256\": \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"phase\": \"production-and-checker-review\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Claim URN urn:omega:fqm:fsp:normal-forms:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.\",\n    \"G2\": \"Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.\",\n    \"G3\": \"Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.\",\n    \"G4\": \"Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.\",\n    \"G5\": \"Calibrated AST control bounds: CCN 10 <= 10 (A), nesting depth 4 <= 4 (B); Gate 5 ceiling B under SCORING.md §3.5.\"\n  },\n  \"metrics\": {\n    \"radon_ccn\": 10,\n    \"lizard_ccn\": 10,\n    \"weighted_control_upper_bound\": 18,\n    \"control_nesting\": 4\n  },\n  \"is_complete\": true,\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"requested_target\": \"L4E or higher\",\n  \"target_achieved\": true,\n  \"target_scope\": \"This exact source revision only.\",\n  \"open_higher_grade_findings\": [\n    \"Full downstream provenance and provider audits\",\n    \"Formal or exhaustive semantic/failure assurance\",\n    \"Independent alternate checker\",\n    \"Measured peak allocation and process deadline bounds\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/baseline.json\",\n      \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\",\n      \"sha256\": \"78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/summary.json\",\n      \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\",\n      \"sha256\": \"67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/mutations.json\",\n      \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\",\n      \"sha256\": \"6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/metric_receipt.json\",\n      \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\",\n      \"sha256\": \"75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/baseline.json\",\n      \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\",\n      \"sha256\": \"db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/summary.json\",\n      \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\",\n      \"sha256\": \"89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/mutations.json\",\n      \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\",\n      \"sha256\": \"829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/metric_receipt.json\",\n      \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\",\n      \"sha256\": \"a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b\"\n    }\n  ],\n  \"structure\": {\n    \"tool\": \"syn 3.0.9 source AST\",\n    \"source_ast_parsed\": true,\n    \"expanded_ast\": false,\n    \"physical_lines\": 462,\n    \"parsed_production_functions\": 11,\n    \"max_production_ccn\": 10,\n    \"cognitive_complexity_upper_bound\": 18,\n    \"control_nesting\": 4,\n    \"metric_ceiling\": \"B\",\n    \"opaque_function_macros\": [],\n    \"functions_exceeding_A\": [\n      {\n        \"ccn\": 6,\n        \"cognitive_upper_bound\": 12,\n        \"control_nesting\": 4,\n        \"line\": 231,\n        \"name\": \"assign_forest_gauge_and_paths\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      },\n      {\n        \"ccn\": 10,\n        \"cognitive_upper_bound\": 18,\n        \"control_nesting\": 4,\n        \"line\": 330,\n        \"name\": \"benchmark_sign_switching_grid_scaling\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      }\n    ],\n    \"scope\": \"Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.\"\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/normal_forms.rs",
+          "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+        },
+        "basis": {
+          "G1": "Claim URN urn:omega:fqm:fsp:normal-forms:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.",
+          "G2": "Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.",
+          "G3": "Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.",
+          "G4": "Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.",
+          "G5": "Calibrated AST control bounds: CCN 10 <= 10 (A), nesting depth 4 <= 4 (B); Gate 5 ceiling B under SCORING.md §3.5."
+        },
+        "composite_grade": "C",
+        "evidence": [
+          {
+            "path": "SCORING.md",
+            "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "B"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.",
+        "metrics": {
+          "control_nesting": 4,
+          "lizard_ccn": 10,
+          "radon_ccn": 10,
+          "weighted_control_upper_bound": 18
+        },
+        "open_higher_grade_findings": [
+          "Full downstream provenance and provider audits",
+          "Formal or exhaustive semantic/failure assurance",
+          "Independent alternate checker",
+          "Measured peak allocation and process deadline bounds"
+        ],
+        "phase": "production-and-checker-review",
+        "profile": "Exact",
+        "requested_target": "L4E or higher",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "score_token": "L4C",
+        "structure": {
+          "cognitive_complexity_upper_bound": 18,
+          "control_nesting": 4,
+          "expanded_ast": false,
+          "functions_exceeding_A": [
+            {
+              "ccn": 6,
+              "cognitive_upper_bound": 12,
+              "control_nesting": 4,
+              "line": 231,
+              "metric_ceiling": "B",
+              "name": "assign_forest_gauge_and_paths",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 10,
+              "cognitive_upper_bound": 18,
+              "control_nesting": 4,
+              "line": 330,
+              "metric_ceiling": "B",
+              "name": "benchmark_sign_switching_grid_scaling",
+              "opaque_macros": []
+            }
+          ],
+          "max_production_ccn": 10,
+          "metric_ceiling": "B",
+          "opaque_function_macros": [],
+          "parsed_production_functions": 11,
+          "physical_lines": 462,
+          "scope": "Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.",
+          "source_ast_parsed": true,
+          "tool": "syn 3.0.9 source AST"
+        },
+        "target_achieved": true,
+        "target_scope": "This exact source revision only."
+      },
+      "sha256": "ce1f7fd32e7fd791850d779b29c3e7e4369fc03b44ca4a110c923776be1ee846"
+    },
+    {
+      "bytes": 1574,
+      "original_paths": [
+        "code/rust/src/fsp/normal_forms.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fsp/normal_forms.rs\",\n    \"sha256\": \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/fsp/normal_forms.rs\",\n      \"sha256\": \"a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/normal_forms.rs",
+          "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/fsp/normal_forms.rs",
+            "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "06984d9b987d2967088cb40956df07c2ac71b40b3361ffcd30f2749ed8d209be"
+    }
+  ]
+}

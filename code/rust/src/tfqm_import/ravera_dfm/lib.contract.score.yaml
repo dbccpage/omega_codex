@@ -1,0 +1,424 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/ravera_dfm/lib.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/ravera_dfm/lib.rs",
+      "sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.",
+      "Exact BigRational and Q(i) arithmetic; no floating point.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-ravera-dfm-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/ravera_dfm/lib.rs",
+        "sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14"
+      },
+      {
+        "path": "dag/derivations/evidence/ravera_dfm/dossier.json",
+        "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+      },
+      {
+        "path": "dag/derivations/evidence/ravera_dfm/mutation_receipt.json",
+        "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14",
+    "subject": "code/rust/src/ravera_dfm/lib.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1986,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/lib.contract.score.yaml#ravera-dfm-2026-11-13-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n    \"sha256\": \"ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.\",\n    \"Exact BigRational and Q(i) arithmetic; no floating point.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-ravera-dfm-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n      \"sha256\": \"ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e\",\n  \"subject\": \"code/rust/src/ravera_dfm/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/lib.rs",
+          "sha256": "ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.",
+          "Exact BigRational and Q(i) arithmetic; no floating point.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-ravera-dfm-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/lib.rs",
+            "sha256": "ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e"
+          },
+          {
+            "path": "evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e",
+        "subject": "code/rust/src/ravera_dfm/lib.rs"
+      },
+      "sha256": "31876fd0e79bf0afb94b33fd4b9dcbb52819a8f9a23da2e09d63217bae43987a"
+    },
+    {
+      "bytes": 1986,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/lib.contract.score.yaml#ravera-dfm-2026-11-13-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n    \"sha256\": \"4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.\",\n    \"Exact BigRational and Q(i) arithmetic; no floating point.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-ravera-dfm-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n      \"sha256\": \"4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d\",\n  \"subject\": \"code/rust/src/ravera_dfm/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/lib.rs",
+          "sha256": "4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.",
+          "Exact BigRational and Q(i) arithmetic; no floating point.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-ravera-dfm-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/lib.rs",
+            "sha256": "4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d"
+          },
+          {
+            "path": "evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d",
+        "subject": "code/rust/src/ravera_dfm/lib.rs"
+      },
+      "sha256": "0b0fb243be75f02525979889f4c8766449274f9d30d52389f27bd57ab3f059ab"
+    },
+    {
+      "bytes": 2018,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/lib.contract.score.yaml#ravera-dfm-2026-11-13-lib.rs-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n    \"sha256\": \"f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.\",\n    \"Exact BigRational and Q(i) arithmetic; no floating point.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-ravera-dfm-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n      \"sha256\": \"f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14\",\n  \"subject\": \"code/rust/src/ravera_dfm/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/lib.rs",
+          "sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.",
+          "Exact BigRational and Q(i) arithmetic; no floating point.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-ravera-dfm-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/lib.rs",
+            "sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14"
+          },
+          {
+            "path": "dag/derivations/evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "dag/derivations/evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact replay of the nine-pillar Ravera Dressing Field Method dossier on the diamond graph and small fixed matrices over Q and Q(i).",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14",
+        "subject": "code/rust/src/ravera_dfm/lib.rs"
+      },
+      "sha256": "fb11c1c40953e8fed632e60162f65d74079d14b8b331b3658c332e9ce89c0cb6"
+    }
+  ],
+  "current_contract": "fb11c1c40953e8fed632e60162f65d74079d14b8b331b3658c332e9ce89c0cb6",
+  "current_scoring": "5bc645740f85bb07fb15944fc573e1116ce321bfb8cd8e55a140f27d6a452f13",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2764,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/lib.contract.score.yaml#ravera-dfm-2026-11-13-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n    \"sha256\": \"ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e\"\n  },\n  \"assessment_id\": \"ravera-dfm-2026-11-13-lib.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module header lists each pillar and its scope (fixed instances only); AuthorityEffect None; held at D because the physics names are the source paper's, not re-derived here.\",\n    \"G2\": \"BigRational and Q(i) only; the dossier is byte-identical to the retired Python module's output (recorded in evidence/ravera_dfm/dossier.json and compared by a test).\",\n    \"G3\": \"Qi::inv and m4_inv return None on zero or singular input; the fixed fixtures are unwrapped with expect on documented invertible values; no other panics on the public API.\",\n    \"G4\": \"6 tests (byte-identical dossier, all pillars pass, diamond counts, Jarlskog value, fundamental cycles are cycles, singular inputs refused); 15 hand mutants across all nine pillars, 15 killed (evidence/ravera_dfm/mutation_receipt.json); no automated mutation tool.\",\n    \"G5\": \"One library file of small pure functions; total runtime about 0.1 s in release.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T08:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n      \"sha256\": \"ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact arithmetic, fixed finite instances, typed Option for the two partial operations (Q(i) inverse, 4x4 inverse), a recorded dossier compared byte for byte, and a hand mutation campaign of 15 named mutants, 15 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"Fixtures are fixed; no property tests over random instances.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/lib.rs",
+          "sha256": "ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e"
+        },
+        "assessment_id": "ravera-dfm-2026-11-13-lib.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module header lists each pillar and its scope (fixed instances only); AuthorityEffect None; held at D because the physics names are the source paper's, not re-derived here.",
+          "G2": "BigRational and Q(i) only; the dossier is byte-identical to the retired Python module's output (recorded in evidence/ravera_dfm/dossier.json and compared by a test).",
+          "G3": "Qi::inv and m4_inv return None on zero or singular input; the fixed fixtures are unwrapped with expect on documented invertible values; no other panics on the public API.",
+          "G4": "6 tests (byte-identical dossier, all pillars pass, diamond counts, Jarlskog value, fundamental cycles are cycles, singular inputs refused); 15 hand mutants across all nine pillars, 15 killed (evidence/ravera_dfm/mutation_receipt.json); no automated mutation tool.",
+          "G5": "One library file of small pure functions; total runtime about 0.1 s in release."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T08:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/lib.rs",
+            "sha256": "ed4579f0d3b5d56d8dbfb343d1428eaa5ae127ff580f48fc4c949497e5e6e21e"
+          },
+          {
+            "path": "evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact arithmetic, fixed finite instances, typed Option for the two partial operations (Q(i) inverse, 4x4 inverse), a recorded dossier compared byte for byte, and a hand mutation campaign of 15 named mutants, 15 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "Fixtures are fixed; no property tests over random instances."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "7a90332b353bda0a507ba40e45534a8d34ef2c20c1c1bd2e39bd305aa70a0cb1"
+    },
+    {
+      "bytes": 2784,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/lib.contract.score.yaml#ravera-dfm-2026-11-13-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n    \"sha256\": \"4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d\"\n  },\n  \"assessment_id\": \"ravera-dfm-2026-11-13-lib.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module header lists each pillar and its scope (fixed instances only); AuthorityEffect None; held at D because the physics names are the source paper's, not re-derived here.\",\n    \"G2\": \"BigRational and Q(i) only; the dossier is byte-identical to the retired Python module's output (recorded in evidence/ravera_dfm/dossier.json and compared by a test).\",\n    \"G3\": \"Qi::inv and m4_inv return None on zero or singular input; the fixed fixtures are unwrapped with expect on documented invertible values; no other panics on the public API.\",\n    \"G4\": \"7 tests (byte-identical dossier, all pillars pass, diamond counts, Symanzik U and F_0, Jarlskog value, fundamental cycles are cycles, singular inputs refused); 15 hand mutants across all nine pillars, 15 killed (evidence/ravera_dfm/mutation_receipt.json); no automated mutation tool.\",\n    \"G5\": \"One library file of small pure functions; total runtime about 0.1 s in release.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T08:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n      \"sha256\": \"4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact arithmetic, fixed finite instances, typed Option for the two partial operations (Q(i) inverse, 4x4 inverse), a recorded dossier compared byte for byte, and a hand mutation campaign of 15 named mutants, 15 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"Fixtures are fixed; no property tests over random instances.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/lib.rs",
+          "sha256": "4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d"
+        },
+        "assessment_id": "ravera-dfm-2026-11-13-lib.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module header lists each pillar and its scope (fixed instances only); AuthorityEffect None; held at D because the physics names are the source paper's, not re-derived here.",
+          "G2": "BigRational and Q(i) only; the dossier is byte-identical to the retired Python module's output (recorded in evidence/ravera_dfm/dossier.json and compared by a test).",
+          "G3": "Qi::inv and m4_inv return None on zero or singular input; the fixed fixtures are unwrapped with expect on documented invertible values; no other panics on the public API.",
+          "G4": "7 tests (byte-identical dossier, all pillars pass, diamond counts, Symanzik U and F_0, Jarlskog value, fundamental cycles are cycles, singular inputs refused); 15 hand mutants across all nine pillars, 15 killed (evidence/ravera_dfm/mutation_receipt.json); no automated mutation tool.",
+          "G5": "One library file of small pure functions; total runtime about 0.1 s in release."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T08:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/lib.rs",
+            "sha256": "4e1f57dc742ac591e74b9c97b61ffa1960d4a429a20ca25e8378f060be68f09d"
+          },
+          {
+            "path": "evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact arithmetic, fixed finite instances, typed Option for the two partial operations (Q(i) inverse, 4x4 inverse), a recorded dossier compared byte for byte, and a hand mutation campaign of 15 named mutants, 15 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "Fixtures are fixed; no property tests over random instances."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "914ee5c3a8dfe3228fdd155c605326b6d9a4e042aed576720b5e8c95537071d4"
+    },
+    {
+      "bytes": 3080,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/lib.contract.score.yaml#ravera-dfm-2026-11-13-lib.rs-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n    \"sha256\": \"f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14\"\n  },\n  \"assessment_id\": \"ravera-dfm-2026-11-13-lib.rs-path-rebind-2026-11-16b\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Module header lists each pillar and its scope (fixed instances only); AuthorityEffect None; held at D because the physics names are the source paper's, not re-derived here.\",\n    \"G2\": \"BigRational and Q(i) only; the dossier is byte-identical to the retired Python module's output (recorded in evidence/ravera_dfm/dossier.json and compared by a test).\",\n    \"G3\": \"Qi::inv and m4_inv return None on zero or singular input; the fixed fixtures are unwrapped with expect on documented invertible values; no other panics on the public API.\",\n    \"G4\": \"7 tests (byte-identical dossier, all pillars pass, diamond counts, Symanzik U and F_0, Jarlskog value, fundamental cycles are cycles, singular inputs refused); 15 hand mutants across all nine pillars, 15 killed (evidence/ravera_dfm/mutation_receipt.json); no automated mutation tool.\",\n    \"G5\": \"One library file of small pure functions; total runtime about 0.1 s in release.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T08:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/lib.rs\",\n      \"sha256\": \"f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact arithmetic, fixed finite instances, typed Option for the two partial operations (Q(i) inverse, 4x4 inverse), a recorded dossier compared byte for byte, and a hand mutation campaign of 15 named mutants, 15 killed.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"Fixtures are fixed; no property tests over random instances.\"\n  ],\n  \"previous_assessment_sha256\": \"914ee5c3a8dfe3228fdd155c605326b6d9a4e042aed576720b5e8c95537071d4\",\n  \"profile\": \"Exact\",\n  \"rebind_note\": \"Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/lib.rs",
+          "sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14"
+        },
+        "assessment_id": "ravera-dfm-2026-11-13-lib.rs-path-rebind-2026-11-16b",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Module header lists each pillar and its scope (fixed instances only); AuthorityEffect None; held at D because the physics names are the source paper's, not re-derived here.",
+          "G2": "BigRational and Q(i) only; the dossier is byte-identical to the retired Python module's output (recorded in evidence/ravera_dfm/dossier.json and compared by a test).",
+          "G3": "Qi::inv and m4_inv return None on zero or singular input; the fixed fixtures are unwrapped with expect on documented invertible values; no other panics on the public API.",
+          "G4": "7 tests (byte-identical dossier, all pillars pass, diamond counts, Symanzik U and F_0, Jarlskog value, fundamental cycles are cycles, singular inputs refused); 15 hand mutants across all nine pillars, 15 killed (evidence/ravera_dfm/mutation_receipt.json); no automated mutation tool.",
+          "G5": "One library file of small pure functions; total runtime about 0.1 s in release."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T08:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/lib.rs",
+            "sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14"
+          },
+          {
+            "path": "dag/derivations/evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "dag/derivations/evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact arithmetic, fixed finite instances, typed Option for the two partial operations (Q(i) inverse, 4x4 inverse), a recorded dossier compared byte for byte, and a hand mutation campaign of 15 named mutants, 15 killed.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "Fixtures are fixed; no property tests over random instances."
+        ],
+        "previous_assessment_sha256": "914ee5c3a8dfe3228fdd155c605326b6d9a4e042aed576720b5e8c95537071d4",
+        "profile": "Exact",
+        "rebind_note": "Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "5bc645740f85bb07fb15944fc573e1116ce321bfb8cd8e55a140f27d6a452f13"
+    }
+  ]
+}

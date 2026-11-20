@@ -1,0 +1,15 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "mub6_grand_synthesis",
+  "description": "Values mub6_grand_synthesis.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "tao_confluence_s6_default_margin": {
+      "value": "527/576",
+      "type": "rational",
+      "kind": "assumed_constant",
+      "reason": "Leaf margin declared for every Tao confluence S6 cell of the canonical partition tree, with no derivation in the crate. The Smale sentry scan and receipt_hash read it; the Rust analogue of mub_target_a13_grand_synthesis_receipt.json and mub_target_a12_smale_sentry_receipt.json (no producer).",
+      "used_at": "src/native/mub6_grand_synthesis.rs"
+    }
+  }
+}

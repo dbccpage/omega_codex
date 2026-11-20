@@ -1,0 +1,36 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "mub6_haagerup",
+  "description": "Values mub6_haagerup.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "curvature_margin": {
+      "value": "12133/30000",
+      "type": "rational",
+      "kind": "assumed_constant",
+      "reason": "Margin epsilon - L*delta from the shared constants, used as every edge of the Haagerup 3-cycle cochain and as the Phi1 floor; it is not evaluated at the matrix H6. Feeds curvature_margin, phi1_circulation and the circulation fields of the Haagerup receipt (mub_target_a9_haagerup_receipt.json analogue).",
+      "used_at": "src/native/mub6_haagerup.rs"
+    },
+    "h6_expected_imaginary_count": {
+      "value": 120,
+      "type": "count",
+      "kind": "literal",
+      "reason": "Expected number of imaginary cross-ratios of H6, compared with the computed count and then reported as h6_imaginary_count in the Tao S6 isolation report. Not derived in the crate.",
+      "used_at": "src/native/mub6_haagerup.rs"
+    },
+    "circulation_certified": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "certified on the circulation certificate is written as true after checks whose inputs all come from curvature_margin, so it cannot come out false. Feeds the circulation fields of the Haagerup receipt.",
+      "used_at": "src/native/mub6_haagerup.rs"
+    },
+    "receipt_verified": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "verified on the Haagerup orbit receipt is written as true once the calls before it return Ok; it is not combined from their fields, and the circulation part rests on curvature_margin. Feeds verified in the receipt written by mub_verify_all.",
+      "used_at": "src/native/mub6_haagerup.rs"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+name = "tfqm_mssn"
+version = "0.1.0"
+defaultTargets = ["DemandAndRecovery"]
+
+[[lean_lib]]
+name = "Paper001"
+srcDir = "../../../../../atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/lean4"
+
+[[lean_lib]]
+name = "DemandAndRecovery"

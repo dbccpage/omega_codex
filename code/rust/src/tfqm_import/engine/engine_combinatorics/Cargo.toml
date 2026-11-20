@@ -1,0 +1,21 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_combinatorics"
+version = "0.1.0"
+edition = "2021"
+description = "Budgeted exact finite combinatorics: permutations, combinations, weak compositions, Cartesian words, factorials and binomials"
+authors = ["Engine contributors"]
+license = "PolyForm-Noncommercial-1.0.0"
+
+# Upstream unit tests and examples are not built here; code/rust only links the library.
+[lib]
+test = false
+doctest = false
+
+[dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"
+thiserror = "2"
+

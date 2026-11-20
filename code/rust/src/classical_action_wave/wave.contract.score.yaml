@@ -1,0 +1,340 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/classical_action_wave/wave.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/classical_action_wave/wave.rs",
+      "sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.",
+      "Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open)."
+    ],
+    "contract_id": "tfqm-classical-action-wave-engine-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/classical_action_wave/wave.rs",
+        "sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json",
+        "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.",
+      "AuthorityEffect is None."
+    ],
+    "purpose": "The three doubled classical-action wave residuals over Laurent polynomials.",
+    "role": "Source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad",
+    "subject": "code/rust/src/classical_action_wave/wave.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1573,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/wave.contract.score.yaml#classical-action-wave-engine-2026-11-11-self"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n    \"sha256\": \"a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.\",\n    \"Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open).\"\n  ],\n  \"contract_id\": \"tfqm-classical-action-wave-engine-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n      \"sha256\": \"a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"The three doubled classical-action wave residuals over Laurent polynomials.\",\n  \"role\": \"Source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9\",\n  \"subject\": \"code/rust/src/classical_action_wave/wave.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "sha256": "a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.",
+          "Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open)."
+        ],
+        "contract_id": "tfqm-classical-action-wave-engine-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/wave.rs",
+            "sha256": "a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9"
+          },
+          {
+            "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "The three doubled classical-action wave residuals over Laurent polynomials.",
+        "role": "Source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9",
+        "subject": "code/rust/src/classical_action_wave/wave.rs"
+      },
+      "sha256": "ce173e869f79eb66d424df076d3f5174308461e60ab7da06099976561facbb74"
+    },
+    {
+      "bytes": 1573,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/wave.contract.score.yaml#classical-action-wave-engine-2026-11-11-final-review-fixes"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n    \"sha256\": \"f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.\",\n    \"Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open).\"\n  ],\n  \"contract_id\": \"tfqm-classical-action-wave-engine-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n      \"sha256\": \"f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"The three doubled classical-action wave residuals over Laurent polynomials.\",\n  \"role\": \"Source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c\",\n  \"subject\": \"code/rust/src/classical_action_wave/wave.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "sha256": "f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.",
+          "Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open)."
+        ],
+        "contract_id": "tfqm-classical-action-wave-engine-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/wave.rs",
+            "sha256": "f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c"
+          },
+          {
+            "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "The three doubled classical-action wave residuals over Laurent polynomials.",
+        "role": "Source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c",
+        "subject": "code/rust/src/classical_action_wave/wave.rs"
+      },
+      "sha256": "adde35fdb04ab5c49187678905a667be71fc07285a3ef2db71ef6d69916e9887"
+    },
+    {
+      "bytes": 1589,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/wave.contract.score.yaml#classical-action-wave-engine-2026-11-11-final-review-fixes-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n    \"sha256\": \"0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.\",\n    \"Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open).\"\n  ],\n  \"contract_id\": \"tfqm-classical-action-wave-engine-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n      \"sha256\": \"0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"The three doubled classical-action wave residuals over Laurent polynomials.\",\n  \"role\": \"Source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad\",\n  \"subject\": \"code/rust/src/classical_action_wave/wave.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Each case presents a function by generators, derivations and relations (admission E-PRES, open); that the presentation is realized by the intended real function is supplied.",
+          "Python checks involving integrals, solving, quaternions or arbitrary functions are not ported (admission E-NOTPORTED, open)."
+        ],
+        "contract_id": "tfqm-classical-action-wave-engine-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/wave.rs",
+            "sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational arithmetic only; a zero verdict is given only when the normal form is literally zero.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "The three doubled classical-action wave residuals over Laurent polynomials.",
+        "role": "Source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad",
+        "subject": "code/rust/src/classical_action_wave/wave.rs"
+      },
+      "sha256": "d6b7ce741a10abce1087680c635e60414d2bd34d280c51da03df8753378f817c"
+    }
+  ],
+  "current_contract": "d6b7ce741a10abce1087680c635e60414d2bd34d280c51da03df8753378f817c",
+  "current_scoring": "a056055082f7d3774959bd1ecbc59ca50bc88bbde6d005f7cf7c304d41806cb5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2290,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/wave.contract.score.yaml#classical-action-wave-engine-2026-11-11-self"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n    \"sha256\": \"a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9\"\n  },\n  \"assessment_id\": \"classical-action-wave-engine-2026-11-11-self\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n      \"sha256\": \"a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added), a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit is the only termination guarantee (the work budget bounds cost, not termination); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "sha256": "a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9"
+        },
+        "assessment_id": "classical-action-wave-engine-2026-11-11-self",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/wave.rs",
+            "sha256": "a41fea302274834fbe9a135741e00ddb8adf03144d8371d0270ede6cca3817d9"
+          },
+          {
+            "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added), a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit is the only termination guarantee (the work budget bounds cost, not termination); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "56360e70c6fd25c850a794799c36c309a67b19fa013a6faf5b1f78eac276d9b9"
+    },
+    {
+      "bytes": 2778,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/wave.contract.score.yaml#classical-action-wave-engine-2026-11-11-final-review-fixes"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n    \"sha256\": \"f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c\"\n  },\n  \"assessment_id\": \"classical-action-wave-engine-2026-11-11-final-review-fixes\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T14:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n      \"sha256\": \"f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added). After the final review the engine source was rerun against 29 hand-chosen mutants: 28 killed, one equivalent survivor (a self-edge check duplicated by the final cycle check); the work budget now also covers Poly::pow, names are validated, and the level recorded for each test harness is the author's, which the final reviewer judged generous against SCORING.md section 2, a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit and the work budget each stop a normal form that does not end, with a typed outcome (the rule-order check rejects only obvious loops, and each case's termination argument is by hand); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "sha256": "f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c"
+        },
+        "assessment_id": "classical-action-wave-engine-2026-11-11-final-review-fixes",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T14:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/wave.rs",
+            "sha256": "f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c"
+          },
+          {
+            "path": "evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added). After the final review the engine source was rerun against 29 hand-chosen mutants: 28 killed, one equivalent survivor (a self-edge check duplicated by the final cycle check); the work budget now also covers Poly::pow, names are validated, and the level recorded for each test harness is the author's, which the final reviewer judged generous against SCORING.md section 2, a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit and the work budget each stop a normal form that does not end, with a typed outcome (the rule-order check rejects only obvious loops, and each case's termination argument is by hand); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "d24bfb153f7b8063119bf87e0ba7933ece572e3146243b1e61cc9006df88cb39"
+    },
+    {
+      "bytes": 3058,
+      "original_paths": [
+        "code/rust/src/classical_action_wave/wave.contract.score.yaml#classical-action-wave-engine-2026-11-11-final-review-fixes-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n    \"sha256\": \"0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad\"\n  },\n  \"assessment_id\": \"classical-action-wave-engine-2026-11-11-final-review-fixes-path-rebind-2026-11-16b\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T14:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/classical_action_wave/wave.rs\",\n      \"sha256\": \"0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json\",\n      \"sha256\": \"846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added). After the final review the engine source was rerun against 29 hand-chosen mutants: 28 killed, one equivalent survivor (a self-edge check duplicated by the final cycle check); the work budget now also covers Poly::pow, names are validated, and the level recorded for each test harness is the author's, which the final reviewer judged generous against SCORING.md section 2, a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit and the work budget each stop a normal form that does not end, with a typed outcome (the rule-order check rejects only obvious loops, and each case's termination argument is by hand); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)\",\n  \"previous_assessment_sha256\": \"d24bfb153f7b8063119bf87e0ba7933ece572e3146243b1e61cc9006df88cb39\",\n  \"profile\": \"Exact\",\n  \"rebind_note\": \"Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad"
+        },
+        "assessment_id": "classical-action-wave-engine-2026-11-11-final-review-fixes-path-rebind-2026-11-16b",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T14:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/classical_action_wave/wave.rs",
+            "sha256": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json",
+            "sha256": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: validated type with private fields and fixed limits, one bounded arithmetic surface, typed errors in library paths, validation including rule-derivative compatibility, step and term limits with distinct row kinds, a recorded case-data rejection campaign (R = 22/22 non-equivalent, 2 equivalent; it measures how the engine rejects wrong presentations, not test-suite sensitivity; an independent source-level campaign during review found R = 30/39 = 0.77 on non-equivalent mutants, and tests for its survivors were added). After the final review the engine source was rerun against 29 hand-chosen mutants: 28 killed, one equivalent survivor (a self-edge check duplicated by the final cycle check); the work budget now also covers Poly::pow, names are validated, and the level recorded for each test harness is the author's, which the final reviewer judged generous against SCORING.md section 2, a total work budget in rewriting, and property tests. Limits: memory is bounded only by the term limit times the largest coefficient reached (BigRational is not bounded a priori); the step limit and the work budget each stop a normal form that does not end, with a typed outcome (the rule-order check rejects only obvious loops, and each case's termination argument is by hand); complexity was counted by hand; no coverage tool was run; only 12 of 27 Python checks are reproduced (E-NOTPORTED); presentations are supplied (E-PRES)",
+        "previous_assessment_sha256": "d24bfb153f7b8063119bf87e0ba7933ece572e3146243b1e61cc9006df88cb39",
+        "profile": "Exact",
+        "rebind_note": "Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a056055082f7d3774959bd1ecbc59ca50bc88bbde6d005f7cf7c304d41806cb5"
+    }
+  ]
+}

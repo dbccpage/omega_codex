@@ -1,0 +1,526 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+  "assurance": "Append-only review assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+      "sha256": "77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4",
+      "language": "Rust"
+    },
+    "contract_urn": "urn:tfqm:pr492-review:code/rust/src/fqcd/strong_coupling_area_law.rs",
+    "claim": "Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.",
+    "owned_invariants": [
+      "Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.",
+      "Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.",
+      "Scientific descriptions are confined to the actual declared carriers and supplied assumptions."
+    ],
+    "boundaries": [
+      "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+      "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+      "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+    ],
+    "evidence": [
+      {
+        "path": "dag/research/pr492_review/validation.json",
+        "sha256": "5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0"
+      },
+      {
+        "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+        "sha256": "a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c"
+      },
+      {
+        "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+        "sha256": "c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6"
+      },
+      {
+        "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+        "sha256": "dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5"
+      },
+      {
+        "path": "docs/maintenance/pr492_review.md",
+        "sha256": "41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 666,
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#tfq1052-contract"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"authority_effect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"c9e947dd1aa53b5aacd05277d1e2af23b8f5c43c03fe24f2f2b411234af6ddb5\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:fqcd-strong-coupling-area-law:strong_coupling_area_law\",\n  \"symbols\": [\n    \"FQCD-STRONG-COUPLING-AREA-LAW\"\n  ],\n  \"owned_invariants\": [\n    \"Exact finite-group strong-coupling area-law, S_4/A_5/2I/Sigma(168)/Sigma(1080) invariants, ADE/SU(3) towers, d=4 collar bounds, and regime separation for TFQ-1052.\",\n    \"AuthorityEffect None; scoped to CONDITIONAL DAG status.\"\n  ]\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "c9e947dd1aa53b5aacd05277d1e2af23b8f5c43c03fe24f2f2b411234af6ddb5"
+        },
+        "authority_effect": "None",
+        "contract_urn": "urn:tfqm:fqcd-strong-coupling-area-law:strong_coupling_area_law",
+        "owned_invariants": [
+          "Exact finite-group strong-coupling area-law, S_4/A_5/2I/Sigma(168)/Sigma(1080) invariants, ADE/SU(3) towers, d=4 collar bounds, and regime separation for TFQ-1052.",
+          "AuthorityEffect None; scoped to CONDITIONAL DAG status."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FQCD-STRONG-COUPLING-AREA-LAW"
+        ]
+      },
+      "sha256": "1370f429d4becc216e0c3ee65c504518ee2ef611abfd309d183b6ede73978f07"
+    },
+    {
+      "bytes": 831,
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.contract.score.yaml#pr492-l4d-assessment"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"c1dc5166c8a0474ed86ccd6a034d6f548d495e9f2f885e9a2a51ce08ca686b45\"\n  },\n  \"authority_effect\": \"None\",\n  \"contract_urn\": \"urn:tfqm:code:rust:src:fqcd:strong_coupling_area_law.rs\",\n  \"owned_invariants\": [\n    \"Rust certifier for finite-group strong-coupling area-law, theta-vacuum, and Wilson-Dirac gamma5-hermiticity witnesses.\",\n    \"AuthorityEffect None; scoped to declared DAG status.\"\n  ],\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"c1dc5166c8a0474ed86ccd6a034d6f548d495e9f2f885e9a2a51ce08ca686b45\",\n  \"subject\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n  \"symbols\": [\n    \"FQCD-STRONG-COUPLING-AREA-LAW\",\n    \"FQCD-WILSON-DIRAC-GAMMA5-HERMITICITY\"\n  ]\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "c1dc5166c8a0474ed86ccd6a034d6f548d495e9f2f885e9a2a51ce08ca686b45"
+        },
+        "authority_effect": "None",
+        "contract_urn": "urn:tfqm:code:rust:src:fqcd:strong_coupling_area_law.rs",
+        "owned_invariants": [
+          "Rust certifier for finite-group strong-coupling area-law, theta-vacuum, and Wilson-Dirac gamma5-hermiticity witnesses.",
+          "AuthorityEffect None; scoped to declared DAG status."
+        ],
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "c1dc5166c8a0474ed86ccd6a034d6f548d495e9f2f885e9a2a51ce08ca686b45",
+        "subject": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+        "symbols": [
+          "FQCD-STRONG-COUPLING-AREA-LAW",
+          "FQCD-WILSON-DIRAC-GAMMA5-HERMITICITY"
+        ]
+      },
+      "sha256": "99031f3052843cee934814f31dfd8034284c9cade9052ea5451151622f9ef837"
+    },
+    {
+      "sha256": "be8a53bdbb842815be55ec9621a313b49146007249a0d6993067271ea7b8f57a",
+      "bytes": 1466,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "71b57dd35540c90071e85290fc9f7e0e9a7439539e00717397afe329a2687f5d",
+          "language": "Rust"
+        },
+        "contract_urn": "urn:tfqm:fqcd-correction:code/rust/src/fqcd/strong_coupling_area_law.rs",
+        "claim": "Existing r=1 rational Wilson and overlap examples; power-counting documentation narrowed to match the computed monomials.",
+        "owned_invariants": [
+          "Existing r=1 rational Wilson and overlap examples; power-counting documentation narrowed to match the computed monomials."
+        ],
+        "boundaries": [
+          "Only the declared finite checks or exact quantified statements are claimed.",
+          "No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.",
+          "No whole-repository acceptance or scientific DAG status promotion follows."
+        ],
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_validation.json",
+            "sha256": "1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_mutations.json",
+            "sha256": "479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"71b57dd35540c90071e85290fc9f7e0e9a7439539e00717397afe329a2687f5d\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:fqcd-correction:code/rust/src/fqcd/strong_coupling_area_law.rs\",\n  \"claim\": \"Existing r=1 rational Wilson and overlap examples; power-counting documentation narrowed to match the computed monomials.\",\n  \"owned_invariants\": [\n    \"Existing r=1 rational Wilson and overlap examples; power-counting documentation narrowed to match the computed monomials.\"\n  ],\n  \"boundaries\": [\n    \"Only the declared finite checks or exact quantified statements are claimed.\",\n    \"No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.\",\n    \"No whole-repository acceptance or scientific DAG status promotion follows.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_validation.json\",\n      \"sha256\": \"1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_mutations.json\",\n      \"sha256\": \"479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#fqcd-corrective-followup-contract"
+      ]
+    },
+    {
+      "sha256": "311760d030937025e754f3f7baa8febed8c31fbe3ba1fb90b68385bd83bf7330",
+      "bytes": 2019,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4",
+          "language": "Rust"
+        },
+        "contract_urn": "urn:tfqm:pr492-review:code/rust/src/fqcd/strong_coupling_area_law.rs",
+        "claim": "Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.",
+        "owned_invariants": [
+          "Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.",
+          "Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.",
+          "Scientific descriptions are confined to the actual declared carriers and supplied assumptions."
+        ],
+        "boundaries": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ],
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:pr492-review:code/rust/src/fqcd/strong_coupling_area_law.rs\",\n  \"claim\": \"Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.\",\n  \"owned_invariants\": [\n    \"Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.\",\n    \"Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.\",\n    \"Scientific descriptions are confined to the actual declared carriers and supplied assumptions.\"\n  ],\n  \"boundaries\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#pr492-review-contract"
+      ]
+    },
+    {
+      "sha256": "fcabdbf744115e3a097a364fe359f883067577cdd19240bd727a63df01835d7d",
+      "bytes": 2019,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4",
+          "language": "Rust"
+        },
+        "contract_urn": "urn:tfqm:pr492-review:code/rust/src/fqcd/strong_coupling_area_law.rs",
+        "claim": "Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.",
+        "owned_invariants": [
+          "Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.",
+          "Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.",
+          "Scientific descriptions are confined to the actual declared carriers and supplied assumptions."
+        ],
+        "boundaries": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ],
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:pr492-review:code/rust/src/fqcd/strong_coupling_area_law.rs\",\n  \"claim\": \"Reviewed source-bound PR #492 correction; see the exact claim/statement mapping and retained replay evidence.\",\n  \"owned_invariants\": [\n    \"Input values are preserved on the exact holonomy path; invalid shapes/singular inputs fail explicitly.\",\n    \"Replay success requires exact fully qualified declaration coverage and permitted kernel axioms.\",\n    \"Scientific descriptions are confined to the actual declared carriers and supplied assumptions.\"\n  ],\n  \"boundaries\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#pr492-review-contract"
+      ]
+    }
+  ],
+  "current_contract": "fcabdbf744115e3a097a364fe359f883067577cdd19240bd727a63df01835d7d",
+  "current_scoring": "d0f02d43cd04b15a64e0912018813072907153ee005e37ecc504910dd762e8d1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/fqcd/strong_coupling_area_law.rs#tfq1052-contract": "1370f429d4becc216e0c3ee65c504518ee2ef611abfd309d183b6ede73978f07",
+    "code/rust/src/fqcd/strong_coupling_area_law.rs#tfq1052-scoring": "a10cf45845b5ae4cb0c2e348f19c760dc4f5bcfa799de2c9c46593d1e78f0f42",
+    "code/rust/src/fqcd/strong_coupling_area_law.rs#fqcd-corrective-followup-contract": "be8a53bdbb842815be55ec9621a313b49146007249a0d6993067271ea7b8f57a",
+    "code/rust/src/fqcd/strong_coupling_area_law.rs#fqcd-corrective-followup-scoring": "ae38b7162051d9e1cc3b34b202050d62fdf0339783d271e2b8e8b35c33a4617f",
+    "code/rust/src/fqcd/strong_coupling_area_law.rs#pr492-review-contract": "fcabdbf744115e3a097a364fe359f883067577cdd19240bd727a63df01835d7d",
+    "code/rust/src/fqcd/strong_coupling_area_law.rs#pr492-review-scoring": "d0f02d43cd04b15a64e0912018813072907153ee005e37ecc504910dd762e8d1"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 432,
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#tfq1052-scoring"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"authority_effect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"c9e947dd1aa53b5aacd05277d1e2af23b8f5c43c03fe24f2f2b411234af6ddb5\",\n    \"language\": \"Rust\"\n  },\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "c9e947dd1aa53b5aacd05277d1e2af23b8f5c43c03fe24f2f2b411234af6ddb5"
+        },
+        "authority_effect": "None",
+        "composite_grade": "D",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a10cf45845b5ae4cb0c2e348f19c760dc4f5bcfa799de2c9c46593d1e78f0f42"
+    },
+    {
+      "bytes": 576,
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.contract.score.yaml#pr492-l4d-assessment"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"c1dc5166c8a0474ed86ccd6a034d6f548d495e9f2f885e9a2a51ce08ca686b45\"\n  },\n  \"assessment_id\": \"pr492-l4d-assessment\",\n  \"authority_effect\": \"None\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-31T18:43:00+00:00\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "c1dc5166c8a0474ed86ccd6a034d6f548d495e9f2f885e9a2a51ce08ca686b45"
+        },
+        "assessment_id": "pr492-l4d-assessment",
+        "authority_effect": "None",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-31T18:43:00+00:00",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "ded71b8f39960a904f2bc90e7dc74219b627a623b84af545e3925b084493e456"
+    },
+    {
+      "sha256": "ae38b7162051d9e1cc3b34b202050d62fdf0339783d271e2b8e8b35c33a4617f",
+      "bytes": 2441,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "71b57dd35540c90071e85290fc9f7e0e9a7439539e00717397afe329a2687f5d",
+          "language": "Rust"
+        },
+        "profile": "Exact",
+        "level": "L4",
+        "level_basis": "Existing L4 classification retained for the bounded FQCD module or its exact verification harness; no capability-level promotion.",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "basis": {
+          "G1": "Source-bound claim narrowed to the actual formulas, statements and retained evidence. Historical receipts remain historical.",
+          "G2": "Exact rational/symbolic comparisons or exact-byte/name checks; targeted old formulas and bad evidence are rejected.",
+          "G3": "Nonzero spacing is explicit; kernel axiom allowlist and unchanged source pins fail closed. Scope remains bounded.",
+          "G4": "Retained FQCD Python, Rust, independent-check and pinned Lean replay results; support-boundary regression tests. No whole-repository pass is inferred.",
+          "G5": "Existing module organization retained; local helpers have fixed matrix sizes and replay uses managed temporary-file cleanup. No broad performance qualification."
+        },
+        "composite_grade": "D",
+        "score_token": "L4D",
+        "is_complete": true,
+        "grade_ceiling": "D",
+        "assessment_id": "fqcd-corrective-followup-2026-10-31",
+        "evaluation_timestamp": "2026-10-31T19:09:25.163209+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_validation.json",
+            "sha256": "1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_correction_mutations.json",
+            "sha256": "479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad"
+          }
+        ],
+        "limitations": [
+          "Only the declared finite checks or exact quantified statements are claimed.",
+          "No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.",
+          "No whole-repository acceptance or scientific DAG status promotion follows."
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"71b57dd35540c90071e85290fc9f7e0e9a7439539e00717397afe329a2687f5d\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Existing L4 classification retained for the bounded FQCD module or its exact verification harness; no capability-level promotion.\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Source-bound claim narrowed to the actual formulas, statements and retained evidence. Historical receipts remain historical.\",\n    \"G2\": \"Exact rational/symbolic comparisons or exact-byte/name checks; targeted old formulas and bad evidence are rejected.\",\n    \"G3\": \"Nonzero spacing is explicit; kernel axiom allowlist and unchanged source pins fail closed. Scope remains bounded.\",\n    \"G4\": \"Retained FQCD Python, Rust, independent-check and pinned Lean replay results; support-boundary regression tests. No whole-repository pass is inferred.\",\n    \"G5\": \"Existing module organization retained; local helpers have fixed matrix sizes and replay uses managed temporary-file cleanup. No broad performance qualification.\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"assessment_id\": \"fqcd-corrective-followup-2026-10-31\",\n  \"evaluation_timestamp\": \"2026-10-31T19:09:25.163209+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_validation.json\",\n      \"sha256\": \"1ac1bd30b6787bd4a6f9a1139f48e7b7de26aeac28820269e5ac5697c3d5e140\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"64f9f83c9460d07d7afae51423f713429fa099de8b95756c19d16352e497ba49\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_correction_mutations.json\",\n      \"sha256\": \"479bf2c8dd2027dc05fc66de73d1c254732a5101c14fe0ec0deb20f4bc0595ad\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the declared finite checks or exact quantified statements are claimed.\",\n    \"No general transfer-matrix gap, arbitrary-genus convergence or Wilson suppression ratio is certified.\",\n    \"No whole-repository acceptance or scientific DAG status promotion follows.\"\n  ]\n}\n",
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#fqcd-corrective-followup-scoring"
+      ]
+    },
+    {
+      "sha256": "07f9138d32c2b587f4456cebce24cbe4785b60028b64d29b9b0c346db0d61af8",
+      "bytes": 2723,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4",
+          "language": "Rust"
+        },
+        "profile": "Exact",
+        "level": "L4",
+        "level_basis": "Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "basis": {
+          "G1": "Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.",
+          "G2": "Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.",
+          "G3": "Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.",
+          "G4": "Current retained 100 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.",
+          "G5": "Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim."
+        },
+        "composite_grade": "D",
+        "score_token": "L4D",
+        "is_complete": true,
+        "grade_ceiling": "D",
+        "assessment_id": "pr492-review-2026-10-31",
+        "evaluation_timestamp": "2026-10-31T19:35:24.816505+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551"
+          }
+        ],
+        "limitations": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.\",\n    \"G2\": \"Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.\",\n    \"G3\": \"Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.\",\n    \"G4\": \"Current retained 100 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.\",\n    \"G5\": \"Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"assessment_id\": \"pr492-review-2026-10-31\",\n  \"evaluation_timestamp\": \"2026-10-31T19:35:24.816505+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"8d4cdf1fc3d6a852d47c81775e32095518bad7e9deeaabb67ec2eadb902ce2ad\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a936a0d6ef5dedc5acc90ec4d7398aa8be1e9a9dd6cb0b270136dc50dbdc2260\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"591e2958b3a00d3f8a78ba83969a2e99dd8982778befb7f8fa0054380c029949\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"de656d061fd72338134d84b2043e5a7d920d813c1c28e0e79cac2284e826e1a1\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"79114f6143999993ea28a7003c1c682934b971039d0e40052c606c6c8abcc551\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ]\n}\n",
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#pr492-review-scoring"
+      ]
+    },
+    {
+      "sha256": "d0f02d43cd04b15a64e0912018813072907153ee005e37ecc504910dd762e8d1",
+      "bytes": 2723,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "code/rust/src/fqcd/strong_coupling_area_law.rs",
+          "sha256": "77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4",
+          "language": "Rust"
+        },
+        "profile": "Exact",
+        "level": "L4",
+        "level_basis": "Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.",
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "basis": {
+          "G1": "Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.",
+          "G2": "Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.",
+          "G3": "Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.",
+          "G4": "Current retained 101 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.",
+          "G5": "Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim."
+        },
+        "composite_grade": "D",
+        "score_token": "L4D",
+        "is_complete": true,
+        "grade_ceiling": "D",
+        "assessment_id": "pr492-review-2026-10-31",
+        "evaluation_timestamp": "2026-10-31T19:41:29.691166+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "evidence": [
+          {
+            "path": "dag/research/pr492_review/validation.json",
+            "sha256": "5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1052_lean_replay.json",
+            "sha256": "a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1050_lean_replay.json",
+            "sha256": "c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6"
+          },
+          {
+            "path": "dag/research/campaign_tfq-1219_lean_replay.json",
+            "sha256": "dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5"
+          },
+          {
+            "path": "docs/maintenance/pr492_review.md",
+            "sha256": "41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9"
+          }
+        ],
+        "limitations": [
+          "Only the declared finite carrier, explicit assumptions and retained checks are covered.",
+          "No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.",
+          "Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions."
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fqcd/strong_coupling_area_law.rs\",\n    \"sha256\": \"77a4ad95936ec2877d60f2e822b5cff928dce88fde556c94e433e89f3f10d3c4\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Existing assessed level retained for reviewed modules. New support/check scripts use bounded L3 assessment outside governed populations.\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Statement/evidence mapping narrowed; the original gamma-carrier target remains OPEN.\",\n    \"G2\": \"Exact rational/bit-preserving inputs and full matrix regressions; no rational reconstruction in the exact path.\",\n    \"G3\": \"Matrix shape and singularity boundaries checked, namespaces and axiom allowlists fail closed.\",\n    \"G4\": \"Current retained 101 Python tests, 25 Rust tests, 436 standalone checks and pinned Lean 4.35 kernel outputs; only the recorded scope is claimed.\",\n    \"G5\": \"Existing module boundaries retained, fixed-size matrix loops and managed replay temporary resources; no higher-grade performance claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L4D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"assessment_id\": \"pr492-review-2026-10-31\",\n  \"evaluation_timestamp\": \"2026-10-31T19:41:29.691166+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr492_review/validation.json\",\n      \"sha256\": \"5c89279bb3254842e66b90270836ab537ff19a122b48ef846e6ee5288dfe6af0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1052_lean_replay.json\",\n      \"sha256\": \"a5373643d2c5691497550f6f99914aca90de910a6ec0bc98b3e468ad01d6c35c\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1050_lean_replay.json\",\n      \"sha256\": \"c1c5dc5e92a01d188bcab8e29f765149ce72fd2b105906159504306c8fae4ee6\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-1219_lean_replay.json\",\n      \"sha256\": \"dc2a39c03a77ca2e8ca67568f8ffe7a75607721980f0f8a1265f4ac5b1062ef5\"\n    },\n    {\n      \"path\": \"docs/maintenance/pr492_review.md\",\n      \"sha256\": \"41335df2c2e43dd437c90d84c3bef57d86c2df1364923e23776a2e57c7388db9\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the declared finite carrier, explicit assumptions and retained checks are covered.\",\n    \"No physical fermion-statistics derivation, dipole-conservation law, general Clifford-carrier bridge or sign-free Hamiltonian theorem.\",\n    \"Existing classification is retained where present; support files outside code/lean4 use L3 or L1 without adding policy exceptions.\"\n  ]\n}\n",
+      "original_paths": [
+        "code/rust/src/fqcd/strong_coupling_area_law.rs#pr492-review-scoring"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/qm/born_hermitian_valuation.rs",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/qm/born_hermitian_valuation.rs",
+      "sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/qm/born_hermitian_valuation.rs",
+        "sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f",
+    "subject": "code/rust/src/qm/born_hermitian_valuation.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1465,
+      "original_paths": [
+        "code/rust/src/qm/born_hermitian_valuation.rs.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/qm/born_hermitian_valuation.rs\nsource_sha256: 5d5add131e91edf219031109ed9c56b74870b77fb1c975264e13279fe928e54f\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:born-effect-valuation:5d5add131e91edf21903\nsymbols:\n- AUTHORITY_FENCE\n- BornCertificate\n- BornHermitianValuationError\n- BoxedValuation\n- EffectCertificate\n- ExtensionConsistency\n- Gq\n- GramDecomposition\n- Matrix\n- PROVENANCE\n- PsdCertificate\n- Valuation\n- ValuationAxioms\n- Vector\n- add\n- adjoint\n- bad_linear_valuation\n- born_certificate\n- born_valuation\n- bounded_by\n- effect_certificate\n- extend\n- extension_consistency\n- gram_decomposition\n- hermitian_form\n- hermitian_part\n- identity\n- imaginary_leak_valuation\n- inner\n- is_effect\n- is_hermitian\n- is_psd\n- mat_vec\n- matrix\n- midpoint\n- order_unit_bound\n- outer\n- psd_certificate\n- rank_one_effect\n- re_hermitian_form\n- representing_matrix\n- scale\n- single\n- square_valuation\n- sub\n- trace\n- trace_mul\n- valuation_axioms\n- vector\n- verify_gram\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Finite exact replay on supplied matrices; a passing test is not a general proof.\nevidence:\n- dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Finite exact replay on supplied matrices; a passing test is not a general proof."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:born-effect-valuation:5d5add131e91edf21903",
+        "evidence": [
+          "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "5d5add131e91edf219031109ed9c56b74870b77fb1c975264e13279fe928e54f",
+        "subject": "code/rust/src/qm/born_hermitian_valuation.rs",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "BornCertificate",
+          "BornHermitianValuationError",
+          "BoxedValuation",
+          "EffectCertificate",
+          "ExtensionConsistency",
+          "Gq",
+          "GramDecomposition",
+          "Matrix",
+          "PROVENANCE",
+          "PsdCertificate",
+          "Valuation",
+          "ValuationAxioms",
+          "Vector",
+          "add",
+          "adjoint",
+          "bad_linear_valuation",
+          "born_certificate",
+          "born_valuation",
+          "bounded_by",
+          "effect_certificate",
+          "extend",
+          "extension_consistency",
+          "gram_decomposition",
+          "hermitian_form",
+          "hermitian_part",
+          "identity",
+          "imaginary_leak_valuation",
+          "inner",
+          "is_effect",
+          "is_hermitian",
+          "is_psd",
+          "mat_vec",
+          "matrix",
+          "midpoint",
+          "order_unit_bound",
+          "outer",
+          "psd_certificate",
+          "rank_one_effect",
+          "re_hermitian_form",
+          "representing_matrix",
+          "scale",
+          "single",
+          "square_valuation",
+          "sub",
+          "trace",
+          "trace_mul",
+          "valuation_axioms",
+          "vector",
+          "verify_gram"
+        ]
+      },
+      "sha256": "4ffa4dfdc6513a0d4dc6c705fff990ce9ccc7b06e35deedafa9d95da7b11357d"
+    },
+    {
+      "bytes": 1472,
+      "original_paths": [
+        "code/rust/src/qm/born_hermitian_valuation.rs.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/qm/born_hermitian_valuation.rs\nsource_sha256: 21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:born-effect-valuation:21c8f628f24a4c7fb637\nsymbols:\n- AUTHORITY_FENCE\n- BornCertificate\n- BornHermitianValuationError\n- BoxedValuation\n- EffectCertificate\n- ExtensionConsistency\n- GramDecomposition\n- Matrix\n- PROVENANCE\n- PsdCertificate\n- Valuation\n- ValuationAxioms\n- Vector\n- add\n- adjoint\n- bad_linear_valuation\n- born_certificate\n- born_valuation\n- bounded_by\n- effect_certificate\n- extend\n- extension_consistency\n- from_real\n- gram_decomposition\n- hermitian_form\n- hermitian_part\n- identity\n- imaginary_leak_valuation\n- inner\n- is_effect\n- is_hermitian\n- is_psd\n- mat_vec\n- matrix\n- midpoint\n- order_unit_bound\n- outer\n- psd_certificate\n- rank_one_effect\n- re_hermitian_form\n- representing_matrix\n- scale\n- single\n- square_valuation\n- sub\n- trace\n- trace_mul\n- valuation_axioms\n- vector\n- verify_gram\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Finite exact replay on supplied matrices; a passing test is not a general proof.\nevidence:\n- dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Finite exact replay on supplied matrices; a passing test is not a general proof."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:born-effect-valuation:21c8f628f24a4c7fb637",
+        "evidence": [
+          "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f",
+        "subject": "code/rust/src/qm/born_hermitian_valuation.rs",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "BornCertificate",
+          "BornHermitianValuationError",
+          "BoxedValuation",
+          "EffectCertificate",
+          "ExtensionConsistency",
+          "GramDecomposition",
+          "Matrix",
+          "PROVENANCE",
+          "PsdCertificate",
+          "Valuation",
+          "ValuationAxioms",
+          "Vector",
+          "add",
+          "adjoint",
+          "bad_linear_valuation",
+          "born_certificate",
+          "born_valuation",
+          "bounded_by",
+          "effect_certificate",
+          "extend",
+          "extension_consistency",
+          "from_real",
+          "gram_decomposition",
+          "hermitian_form",
+          "hermitian_part",
+          "identity",
+          "imaginary_leak_valuation",
+          "inner",
+          "is_effect",
+          "is_hermitian",
+          "is_psd",
+          "mat_vec",
+          "matrix",
+          "midpoint",
+          "order_unit_bound",
+          "outer",
+          "psd_certificate",
+          "rank_one_effect",
+          "re_hermitian_form",
+          "representing_matrix",
+          "scale",
+          "single",
+          "square_valuation",
+          "sub",
+          "trace",
+          "trace_mul",
+          "valuation_axioms",
+          "vector",
+          "verify_gram"
+        ]
+      },
+      "sha256": "9f05a5b1dd1ace116d393cdb6dde39f67131738bed7c67d567278381ed458bf7"
+    },
+    {
+      "bytes": 1611,
+      "original_paths": [
+        "code/rust/src/qm/born_hermitian_valuation.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/born_hermitian_valuation.rs\",\n    \"sha256\": \"21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/born_hermitian_valuation.rs\",\n      \"sha256\": \"21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\",\n  \"subject\": \"code/rust/src/qm/born_hermitian_valuation.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/born_hermitian_valuation.rs",
+          "sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/born_hermitian_valuation.rs",
+            "sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f",
+        "subject": "code/rust/src/qm/born_hermitian_valuation.rs"
+      },
+      "sha256": "92b3450a4dd1d7f6df13b7a24c20f0a9ebb34a63fec704c55daa34c28e3f008e"
+    }
+  ],
+  "current_contract": "92b3450a4dd1d7f6df13b7a24c20f0a9ebb34a63fec704c55daa34c28e3f008e",
+  "current_scoring": "fa6593df15a601ce50c0599ffee33e3a3e5b7a7ca13d202564f5daa3d29a65ab",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/qm/born_hermitian_valuation.rs.contract.yaml": "9f05a5b1dd1ace116d393cdb6dde39f67131738bed7c67d567278381ed458bf7",
+    "code/rust/src/qm/born_hermitian_valuation.rs.score.yaml": "f375acb841368997f62e7f573b09dcf66842de5d8a9ee4f70c0e70bcfd16fe40"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 942,
+      "original_paths": [
+        "code/rust/src/qm/born_hermitian_valuation.rs.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/qm/born_hermitian_valuation.rs\nsource_sha256: 5d5add131e91edf219031109ed9c56b74870b77fb1c975264e13279fe928e54f\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "5d5add131e91edf219031109ed9c56b74870b77fb1c975264e13279fe928e54f",
+        "subject": "code/rust/src/qm/born_hermitian_valuation.rs"
+      },
+      "sha256": "7d014de45978ce71ac6fd99e0cdf8fd9708040671cc868fcc48a9bcc8a9fa151"
+    },
+    {
+      "bytes": 942,
+      "original_paths": [
+        "code/rust/src/qm/born_hermitian_valuation.rs.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/qm/born_hermitian_valuation.rs\nsource_sha256: 21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f",
+        "subject": "code/rust/src/qm/born_hermitian_valuation.rs"
+      },
+      "sha256": "f375acb841368997f62e7f573b09dcf66842de5d8a9ee4f70c0e70bcfd16fe40"
+    },
+    {
+      "bytes": 2219,
+      "original_paths": [
+        "code/rust/src/qm/born_hermitian_valuation.contract.score.yaml#scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/qm/born_hermitian_valuation.rs\",\n    \"sha256\": \"21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"phase\": \"production-and-checker-review\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"C\"\n  },\n  \"basis\": {\n    \"G1\": \"Claim URN urn:omega:fqm:qm:born-hermitian-valuation:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.\",\n    \"G2\": \"Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.\",\n    \"G3\": \"Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.\",\n    \"G4\": \"Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.\",\n    \"G5\": \"Calibrated AST control bounds: CCN 17 <= 20 (C), nesting depth 1 <= 3 (A); Gate 5 ceiling C under SCORING.md §3.5.\"\n  },\n  \"metrics\": {\n    \"radon_ccn\": 17,\n    \"lizard_ccn\": 17,\n    \"weighted_control_upper_bound\": 4,\n    \"control_nesting\": 1\n  },\n  \"is_complete\": true,\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"requested_target\": \"L4E or higher\",\n  \"target_achieved\": true,\n  \"target_scope\": \"This exact source revision only.\",\n  \"open_higher_grade_findings\": [\n    \"Full downstream provenance and provider audits\",\n    \"Formal or exhaustive semantic/failure assurance\",\n    \"Independent alternate checker\",\n    \"Measured peak allocation and process deadline bounds\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/born_hermitian_valuation.rs",
+          "sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f"
+        },
+        "basis": {
+          "G1": "Claim URN urn:omega:fqm:qm:born-hermitian-valuation:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.",
+          "G2": "Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.",
+          "G3": "Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.",
+          "G4": "Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.",
+          "G5": "Calibrated AST control bounds: CCN 17 <= 20 (C), nesting depth 1 <= 3 (A); Gate 5 ceiling C under SCORING.md §3.5."
+        },
+        "composite_grade": "C",
+        "evidence": [
+          {
+            "path": "SCORING.md",
+            "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "C"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.",
+        "metrics": {
+          "control_nesting": 1,
+          "lizard_ccn": 17,
+          "radon_ccn": 17,
+          "weighted_control_upper_bound": 4
+        },
+        "open_higher_grade_findings": [
+          "Full downstream provenance and provider audits",
+          "Formal or exhaustive semantic/failure assurance",
+          "Independent alternate checker",
+          "Measured peak allocation and process deadline bounds"
+        ],
+        "phase": "production-and-checker-review",
+        "profile": "Exact",
+        "requested_target": "L4E or higher",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "score_token": "L4C",
+        "target_achieved": true,
+        "target_scope": "This exact source revision only."
+      },
+      "sha256": "73c5249e614545a3a45f9edbe976845f4c1d084ffe172e49bfe87eb371f0373e"
+    },
+    {
+      "bytes": 1596,
+      "original_paths": [
+        "code/rust/src/qm/born_hermitian_valuation.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/qm/born_hermitian_valuation.rs\",\n    \"sha256\": \"21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/qm/born_hermitian_valuation.rs\",\n      \"sha256\": \"21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/qm/born_hermitian_valuation.rs",
+          "sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/qm/born_hermitian_valuation.rs",
+            "sha256": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "fa6593df15a601ce50c0599ffee33e3a3e5b7a7ca13d202564f5daa3d29a65ab"
+    }
+  ]
+}
