@@ -12,7 +12,7 @@ const PINS:&[(&str,&str)]=&[("dag/derivations/09_information/lggr_finite_decoder
 ("dag/derivations/09_information/lggr_finite_decoder_recovery/Oracle.lean","ca9d4ff9d672e6a414cf51d7cac47b3401353d320a1179f5e32320c5630868ee"),
 ("lean4/RetentionAndRefusal.lean","2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc"),
 ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
-("code/rust/src/checks/checks_g07/src/lggr_collision.rs","54dd04969ae61904bea080dc992edb96b49072cf876fa2b5d72183952a79dc6f"),
+("code/rust/src/checks/checks_g07/src/lggr_collision.rs","fd77b67ef59c67b54d3e57cde45ab9a446526da30cf1fc5d8a0165851245b703"),
 ("code/rust/src/presentation/observers/kernels.rs","47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3"),
 ("code/rust/src/presentation/observers/finite.rs","689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24"),
 ("code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs","93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2"),

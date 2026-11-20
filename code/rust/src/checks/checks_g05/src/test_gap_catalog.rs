@@ -170,8 +170,19 @@ pub fn split_existing_execution_items(items: &[String], node_checks: &[String]) 
     let mut missing = Vec::new();
     let mut existing = Vec::new();
     for item in items {
-        let named: Vec<String> = node_checks.iter().filter(|c| item.contains(c.as_str())).cloned().collect();
-        if !named.is_empty() && is_execution_only(item, &named) {
+        // Historical adversary notes cite the test's path before the Rust layout move.
+        // Keep the original quotation and return the path actually registered on the node.
+        let current_item = item.replace("code/rust/checks/", "code/rust/src/checks/");
+        let mut named = Vec::new();
+        let mut matched_paths = Vec::new();
+        for check in node_checks {
+            let path = check.replace("code/rust/checks/", "code/rust/src/checks/");
+            if current_item.contains(&path) {
+                named.push(check.clone());
+                matched_paths.push(path);
+            }
+        }
+        if !named.is_empty() && is_execution_only(&current_item, &matched_paths) {
             existing.push(Existing { item: item.clone(), checks: named });
         } else {
             missing.push(item.clone());
