@@ -9,7 +9,7 @@ A and B have about fifty minutes on their ship to decide which rescue command to
 | Curved schedule, crew sends zero while Bob uses the fallback | **1/2** |
 | Flat comparison with the same proper-clock programs, both use communication | **1** |
 
-The quantum resource accounts for the ten percentage points from 75% to 85%. Correcting A’s particular prediction accounts for the 35 points from 50% to 85%. These are probabilities for the declared ensemble of trials. The source that sends the cue, the clocks and the receiving interlock below specify a different experiment from [case M](encounter_schedule.md).
+The quantum resource accounts for the ten percentage points from 75% to 85%. Switching the crew from zero to the agreed measurement while Bob measures raises success from 50% to 85%. A’s uptake of B’s timing reason supplies the motivation in the stipulated human episode. These are probabilities for the declared ensemble of trials. The source that sends the cue, the clocks and the receiving interlock below specify a different experiment from [case M](encounter_schedule.md).
 
 ## 1. What the participants agree to
 
@@ -74,6 +74,47 @@ These imply reception before 101 at L, a margin of at least $321700/133$ coordin
 
 **Flat comparison.** Place inertial stationary stations at the same numerical radii with the same initial clock readings, source event and local proper-clock programs. Their flat coordinate deadlines in units of $T_0$ become $101N_L=100.747183583$ for the crew and $300.5N_R=300.124139940,\;300.51N_R=300.134127433$ for Bob. The two source flights take 100 and 300. Squaring the positive clock labels gives $199(101)^2>200(100)^2$ and $399(300.5)^2>400(300)^2$. The authenticated cue arrives **1241.399405 s before** Bob’s cutoff. The sealed crew command reaches R at $101N_L+200=300.747183583$, ahead of the interlock’s proper-clock deadline $302N_R$. Communication succeeds on all four inputs when both parties implement it and the records arrive. In the curved setting A/B’s own reception clock also supplies evidence against this flat estimate. This comparison changes the physical geometry while holding fixed specified clock programs and radius labels. It makes no uniqueness claim about curvature.
 
+### The same six light transfers in an accelerated flat apparatus
+
+Keep the source, optical code, T06 resource, all issued trials and programmed proper-clock readings. Allow the three platforms to move and change their placement. Put $q_i=r_i/r_s$, $z_i=q_i+\log(q_i-1)$ and $d_{ij}=|z_j-z_i|$. For any emission reading $u$, the specified Schwarzschild stations give the earliest reception and frequency ratio
+$$
+R_{ij}(u)=(N_j/N_i)u+T_0N_jd_{ij},\qquad \nu_j/\nu_i=N_i/N_j.
+$$
+
+One arrangement in Minkowski space gives all six directed maps. In units of $T_0,cT_0,cT_0$, set
+$$
+P_i(s)=(\rho_i\sinh ks,\rho_i\cosh ks,Y_i),\qquad \rho_i=N_i/k .
+$$
+Each clock reads $T_0N_i s$ from the common zero. Set $s_L=d_{CL}$, $s_R=d_{CR}$, and $Y_C=0$. A single straight ray leaving C at zero with direction $(n,\sqrt{1-n^2})$ meets L and R at those times if
+$$
+n=f_L(k)=f_R(k),\qquad
+f_i(k)=\frac{\cosh(ks_i)-N_C/N_i}{\sinh(ks_i)},\qquad
+Y_i=\rho_i\sinh(ks_i)\sqrt{1-n^2}.
+$$
+For ordered stations let $k_{ij}=\log(N_j/N_i)/d_{ij}$. Since $d\log N/dz=1/(2q^2)$ strictly decreases outward, $k_{CL}>k_{CR}>k_{LR}$. A collinear boost fit fixes $k=k_{ij}$ for each pair, so the adjacent pairwise fits cannot share one axis. At $k=k_{CL}$, $f_L=1>f_R$. Above it both functions lie in $(0,1)$, and eventually $f_L<f_R$ because $1-f_i(k)\sim2(N_C/N_i)e^{-ks_i}$ and $s_L<s_R$. Continuity supplies the common direction. The ray hits L and then R, so it realizes the L–R delay as well. Common boosts translate every emission. Time reversal gives the reverse links. The squared interval is $\rho_i^2+\rho_j^2+(Y_i-Y_j)^2-2\rho_i\rho_j\cosh(k\Delta s)$, which is spacelike for smaller $|\Delta s|$. Successive crests give the stated frequency ratio.
+
+Numerically $k\approx0.0003532410312$, $n\approx0.08849322$. The procedure at Bob’s cutoff, the optical cue, the camera’s delay and duration, and the conditional payoff all agree. No added delay device is needed. The physical cost of this comparison includes sustained acceleration of the platforms. The fixed-position inertial control above answers what the specified geometry changes. These two arrangements answer whether the selected records identify that geometry.
+
+The simultaneous fit is an application of stationary light transfer and oblique Rindler rays. Coll, Ferrando and Morales derive the two-emitter maps in S.1 and S.8. Their S.16 reconstruction from a stationary user’s clock assumes the Schwarzschild-plane family. Historical priority for this three-clock fit remains open. [Two-emitter maps and S.16](https://arxiv.org/pdf/gr-qc/0607037) · [Birsin and Hasse, §2, Eq. 2](https://arxiv.org/pdf/1411.4167#page=4) · [Lenz, Ohta and Yazaki, Eqs. 13–15](https://arxiv.org/pdf/1012.3283#page=4)
+
+### A local acceleration measurement
+
+**Lemma (paper proof).** Consider ordinary unobstructed vacuum light and stationary platforms on orbits of one Minkowski boost in the same wedge. Their positive boost radii and constant transverse positions are free. Every such arrangement fitting the C–L frequency ratio and reciprocal clock transfers must satisfy
+$$
+a_L^{\rm flat}\ \ge\
+a_{\min}=\frac{c}{T_0N_L}\frac{\log(N_L/N_C)}{d_{CL}}
+\ \approx\ 0.7517924009\ {\rm m/s^2}.
+$$
+
+Indeed the rate ratio fixes $\rho_L/\rho_C=N_L/N_C$. Composing the two clock maps gives a round-trip lapse $2T_0N_Ld_{CL}$ at L, so clock-zero offsets cancel. With $k=N_L/\rho_L$, each vacuum leg spans boost rapidity $kd_{CL}$. Its null interval gives
+$$
+\cosh(kd_{CL})=\frac{\rho_C^2+\rho_L^2+\|\Delta Y\|^2}{2\rho_C\rho_L}
+\ge \cosh\!\bigl(\log(\rho_L/\rho_C)\bigr).
+$$
+Monotonicity on the positive axis and $a_L=c/(T_0\rho_L)$ prove the bound. Equal transverse positions attain it for the C–L data alone. The Schwarzschild value $a_S=c/(2T_0q_L^2N_L)\approx0.3756809518\ {\rm m/s^2}$ lies strictly lower because the average of $d\log N/dz$ over C–L exceeds its value at L. The explicit three-platform fit predicts about $10.6164741\ {\rm m/s^2}$ there.
+
+With exact transfer terms and a calibrated absolute readout error at most $\epsilon$, the two predicted readout sets are disjoint whenever $2\epsilon<a_{\min}-a_S$. Thus $\epsilon<(a_{\min}-a_S)/2\approx0.1880557246\ {\rm m/s^2}$ suffices. The midpoint is about $0.5637366764\ {\rm m/s^2}$. For a rounded instrument specification, $\epsilon\le0.18\ {\rm m/s^2}$ and a threshold of $0.56\ {\rm m/s^2}$ suffice. Indeed $d_{CL}<101$, $\log(N_L/N_C)=\tfrac12\log(199/198)>1/398$, and $0.997<N_L<1$ give $a_{\min}>0.74$ and $a_S<0.376$ in the same units. An actual reading with $\hat a_L+\epsilon<a_{\min}$ excludes the declared common-boost class. Arbitrary nonstationary motion, delayed channels and uncertain transfer calibration are outside this lemma.
+
 ## 3. The resource and the cost of choosing the wrong branch
 
 Use $\lvert\Phi^+\rangle=(\lvert00\rangle+\lvert11\rangle)/\sqrt2$, $A_0=Z,\ A_1=X,\ B_0=(3Z+4X)/5,\ B_1=(3Z-4X)/5$. All four observables square to $I$. Here $+1$ is command zero and $-1$ is command one. T06’s original table indexes its positive outcome by one. The consumer explicitly complements both measured bit indices, before building the commands. Bob’s communicating output $xy$ and the crew’s communicating zero are mission bits. [T06 realization](../lean4/t06_verified.lean) · [Existing payoff proof and matched local repair](../lean4/encounter_payoff.lean)
@@ -89,7 +130,25 @@ On this state, $\langle A\otimes B\rangle=\operatorname{tr}(A^T B)/2$. Both sing
 
 The four winning weights sum to $68/80=17/20$. Equivalently $p_W=1/2+S/8$ with $S=E_{00}+E_{01}+E_{10}-E_{11}=14/5$. For the same task and uniform independent inputs, a deterministic local classical strategy must pick $a_0,a_1,b_0,b_1$ before the other side’s fresh input is accessible. XORing its four desired parity equations gives $0=1$. At most three can hold, and constant zeros attain three. A setting-independent mixture cannot increase that maximum. T06 also has an attaining local repair with the same unbiased single-wing marginals. The cost measure here is probability of failing an issued trial. [Cleve, Høyer, Toner and Watrous, *Consequences and Limits of Nonlocal Strategies*](https://arxiv.org/abs/quant-ph/0404076) · [Repair table](encounter_payoff.md)
 
-If A expects communication and commits zero while Bob measures, success requires Bob’s unbiased output to equal $xy$. Its probability is **1/2** on either $x$. If A measures while Bob communicates, success requires A’s unbiased output to be zero, again **1/2**. Summing out the unused instrument outcome gives the same answer. Nothing locally available on the quantum branch tells Bob the new $x$.
+If the crew chooses constant zero while Bob measures, success requires Bob’s unbiased output to equal $xy$. Its probability is **1/2** on either $x$. When both wings measure, conditioning on a measured $a=0$ instead gives success $4/5$ at $x=0$ and $9/10$ at $x=1$, from the table above. If A measures while Bob communicates, success requires A’s unbiased output to be zero, again **1/2**. Summing out the unused instrument outcome gives the same answer. Nothing locally available on the quantum branch tells Bob the new $x$.
+
+### Early arrival and visibility under the prescribed agreement
+
+Let $F$ indicate actual authenticated early receipt and $\alpha=P(F=1)$ across all issued trials. In this subsection $\alpha$ denotes a branch probability. The original geometry has $\alpha=0$. A trial extension may independently shift Bob’s cutoff and latch to 301.5 and 301.51, generating $y$ at the selected cutoff. Bob sees $F$; the crew sees $x$. Conditional on either branch the inputs are independent and uniform, the shared preparation is unchanged, prior classical randomness is independent of them, and the flag does not select actions or outcomes. Every initiated trial counts.
+
+The best classical success is $(3+\alpha)/4$. On late trials the ordinary local ceiling is $3/4$, on early trials it is 1, and the same crew rule attains both. The crew always commits zero. Bob uses zero when late and $xy$ when early. With the crew always measuring and Bob **keeping his prescribed early rule** $b=xy$, the ideal success is $(17-7\alpha)/20$. When early, winning requires the crew’s unbiased bit to be zero. Under visibility $\rho_v=v|\Phi^+\rangle\langle\Phi^+|+(1-v)I_4/4$ the white-noise fraction gives $1/2$ on late trials as well, hence
+$$
+p_{\rm fixed}(v,\alpha)=\tfrac12+\tfrac7{20}v(1-\alpha),\qquad
+p_{\rm fixed}>p_{\rm classical}^{\max}\ \Longleftrightarrow\
+7v(1-\alpha)>5(1+\alpha).
+$$
+At $v=1,\alpha=1/6$ both score $19/24$. These are actual trial weights, independent of the crew’s subjective $\kappa_x$.
+
+Keep $x,y$ independent and uniform. Draw the early flag from $x$ and fresh randomness independent of $y$, the shared preparation, and any classical strategy randomness. For either $y$, set $P(F=1\mid x=0,y)=1/4$ and $P(F=1\mid x=1,y)=3/4$. The late-trial masses in input order $00,01,10,11$ are $3/16,3/16,1/16,1/16$. The optimal classical rule loses only the late $(1,1)$ row of mass $1/16$. Every deterministic local rule loses at least one late row, so its best score is $15/16$. At unit visibility the fixed procedure gives $\tfrac12[(3/4)(4/5)+(1/4)(9/10)]+\tfrac14=53/80$. The overall $\alpha=1/2$ alone does not determine these scores.
+
+The independence from $y$ matters even with those two cue-wise rates fixed. For example, allow $F$ to correlate with $y$ and take early probabilities $(0,1/2,1/2,1)$ in the same input order. Every $11$ trial is then early. The crew sends zero, and Bob sends zero when late and $xy$ when early. That rule wins every trial.
+
+A separate advance agreement illustrates the protocol dependence. When early, Bob may measure in the same $Z$ or $X$ basis as the crew, obtain $b'$, and commit $b=b'\oplus xy$. On an ideal $\Phi^+$ pair the same-basis bits agree, so every early trial succeeds. The amended ideal score is $17/20+3\alpha/20$ and its advantage over the same classical comparator is $(1-\alpha)/10$. Under this agreement the crew can measure in both branches. The original agreement remains the one used to investigate its reason for switching procedures.
 
 ## 4. Which procedure is warranted after seeing the cue?
 
@@ -119,6 +178,23 @@ p_x(M)=\tfrac12+\tfrac12[\kappa_xm_0+(1-\kappa_x)r_xm_{\rm axis}]
 $$
 
 The inequality follows by bounding the two components by their magnitudes and using $|m_0|+|m_{\rm axis}|\leq1$. It is attained by $I$ (constant zero) or by $Z$ or $X$ for the corresponding cue. At a tie every convex mixture of those two maximizers also attains the bound. Equating the coefficients gives $r_x/(1+r_x)$, exactly the two post-cue thresholds above. This is a paper proof for the whole continuous measurement class. Lean checks the coefficient bound on scaled nonnegative integers. The Rust grid independently tests off-axis and biased contractions.
+
+### Which branch can the crew justify locally?
+
+At L the crew has its displayed cue, its own reception and latch readings, B’s objection, the calibration information it actually retained, and its part in the advance agreement. Fresh generation at C, the worldlines and propagation on the route to R, Bob’s clock zero, authentication, and execution of his installed contingency are terms to be warranted. Bob’s arrival flag, $y$ and command are remote. With the exact terms warranted, $d_{CR}>300.51$ implies that Bob takes the fallback. The crew can make this implication locally. Merely specifying the premises in the model supplies no receipt for them at L.
+
+Relax only Bob’s clock zero. Its normalized display is $s-\delta$, $s=t/T_0$, with stable $\delta\in\{0,1\}$. Keep its rate, its program (cutoff 300.5, latch 300.51), fresh $y$ at cutoff, authentic prompt reception and every other term. For each known $x$, the crew’s original retained evidence can agree in both models. With $\delta=0$ the source packet is late. With $\delta=1$ it arrives before the new cutoff at 301.5 and the crew’s latched command arrives after Bob’s new latch at 301.51. The crew has the possibilities $\{Q,C\}$ and no branch prior. This instantiates the existing report-fiber criterion and warrant over a specified model class. [Report descent](../../../lean4/Reasoning/ReportDescent.lean) · [Institutional warrant](../../../atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/lean/WarrantAndDeception.lean)
+
+One retained calibration bit is sufficient and minimal **for these two clock models**. Have the same stable clock at R send an authenticated pretrial pulse at display $-102$. It reaches L at $98+\delta+\log(399/199)$, namely 98.695657 or 99.695657 in units of $T_0$, both before the fresh cue. L compares arrival with its calibrated local mark $99N_LT_0$. An earlier arrival identifies $\delta=0$, a later one $\delta=1$. One retained value leaves the two branches together. For a one-sided prediction of lateness alone, a warranted bound $\delta<d_{CR}-300.5$ suffices.
+
+Without that receipt, keep the **already observed** $x$. Write $r_0=3/5$, $r_1=4/5$. A guarantee $(1+z)/2$ in both models requires $m_0\ge z$ and $m_{\rm axis}\ge z/r_x$. The binary-measurement constraint above gives $z\le r_x/(1+r_x)$. The following local mixtures attain equality in both branches. The mixing probabilities are the crew’s choices.
+
+| Observed cue | Commit zero with probability | Otherwise measure | Guaranteed success in each model |
+| --- | ---: | --- | ---: |
+| $x=0$ | $3/8$ | $Z$ | $11/16$ |
+| $x=1$ | $4/9$ | $X$ | $13/18$ |
+
+For comparison, maximizing the **pre-cue average** against one common unknown clock model has value $23/32$. Write $p_x$ for the bias toward constant zero and $t=p_0+p_1$. Positive bias and the maximum allowed positive axis component dominate smaller values. Then $P_C=1/2+t/4$ and $P_Q=17/20-(3p_0+4p_1)/20\le17/20-3t/20$. Their smaller value is bounded by $23/32$, attained with $p_0=7/8,p_1=0$. This objective averages over the uniform cue before it is received.
 
 ## 5. What a presentation must preserve
 
@@ -172,7 +248,34 @@ Hovering acceleration decreases outward, so an inner-end bound suffices in this 
 
 ## 7. What remains to explain about deciding
 
-A’s first recommendation predicts that Bob can authenticate $x$. B points out the local reception time and recomputes the latest possible route. Accepting that evidence changes which procedure they enact and raises their predicted chance of compatibility. With rescue and failure valued at $U_R>U_F$ and all other costs held equal, the quantum advantage over the local optimum is $(U_R-U_F)/10$ in expected utility. A can understand the comparison, fear its consequences, contest the objective or decline to act. The institution supplies the code, the authenticator, the deadline, authority to revise the order and the terms on which the participants accept risk.
+A’s first recommendation predicts that Bob can authenticate $x$. Under the human terms of this encounter, A’s uptake of B’s timing argument changes the forecast on which she acts. The decision theorem establishes what follows for the chosen procedure and its payoff. Attributing the revision to her apprehension of B’s reason requires the episode-specific ground supplied in their exchange. With rescue and failure valued at $U_R>U_F$ and all other costs held equal, the quantum advantage over the local optimum is $(U_R-U_F)/10$ in expected utility. A can understand the comparison, fear its consequences, contest the objective or decline to act. The institution supplies the code, the authenticator, the deadline, authority to revise the order and the terms on which the participants accept risk.
+
+### Which forecast does A retract?
+
+This is one specified exchange on a green ($x=0$) trial. A and B have their authenticated source receipt, the agreed route and rate calibration, and the pretrial pulse from Bob’s stable cutoff clock. It arrived before their local 99 mark. The actual cutoff is 300.5 and their latch is 101, in units of $T_0$.
+
+**A:** “Green. I was going to authorize zero. I expected Bob to have C’s bit by his cutoff.”
+
+**B:** “Our signed calibration pulse arrived before the 99 mark. Here are the source time, our latch time and the two flight times. Compare both packets with the actual cutoff. Then suppose Bob’s cutoff were $301.5T_0$. Which forecast would you change, and on what ground?”
+
+**A:** “C sent the bit at zero. It reaches Bob at $301.393842T_0$. Our command can leave only when we latch it at 101. Its flight takes $200.695657T_0$, so it reaches him at $301.695657T_0$. At 300.5 he lacks both. I withdraw my original prediction that he already has C’s bit. At your later cutoff I would retract ‘he still lacks C’s bit’ and keep ‘he still lacks our latched command.’ The packets leave different places at different times.”
+
+**B:** “We still have the actual cutoff. Do you endorse authorizing the agreed measurement with me?”
+
+**A:** “Yes. I endorse it. I’m still afraid the interlock will reject what we send. For this green cue, let’s set $Z$ and authorize the bit we actually get.”
+
+**B:** “I agree.” They set the one crew instrument, measure once, and latch its result at 101.
+
+| Cutoff being considered | Source packet $x$ | Packet carrying the latched $a$ |
+| --- | --- | --- |
+| Actual $300.5T_0$ | In transit | In transit |
+| Hypothetical $301.5T_0$ | Arrived | In transit |
+
+**Mathematical consequences (PROVED UNDER TERMS).** The two arrival times force the table. The actual late branch favors measuring for either cue when its terms are warranted. For either locally observed $a$, the ideal late T06 rows give $P(\mathrm{reject}\mid x=0,a)=1/5$ and $P(\mathrm{reject}\mid x=1,a)=1/10$. At each fixed $a$ the failure weights over the two equiprobable $y$ rows are 4 and 2, respectively, out of 20 units with that $a$. The danger A names in this exchange remains possible after the command is fixed.
+
+**Human terms (ASSUMED).** In this encounter A takes B’s reason as her ground, endorses their act, and fears rejection. She and B share one Bell wing. The same arrival comparison is compatible with A contesting their objective or fearing B’s committing them against her wishes. A successful interlock would leave that objection outstanding.
+
+**Explanatory bridge (OPEN).** At cue zero, one controller can lower its $2/5$ estimate on receiving B’s correction and another at a preset tick. If delivery coincides with the tick both revise and choose $Z$. Withhold the correction and the first retains $2/5$ and sends zero, while the second still measures. Likewise, copying the answer about the source into both packet forecasts gets Bob’s branch right at both cutoffs and fails the last cell. Selective retraction tests which distinction A’s answer tracks. Her experiencing and endorsement are terms of this exchange. Explaining how apprehending B’s particular reason moved *this person’s* forecast, and how she lives through fearing and endorsing the act, remains owed. The test carries no conclusion about experiencing in a controller.
 
 | Question for a theory of this occurrence | What can be varied or checked here |
 | --- | --- |
@@ -182,7 +285,7 @@ A’s first recommendation predicts that Bob can authenticate $x$. B points out 
 | How can A and B correct one another? | Record what each judged, whom they trusted and which command they jointly authorized. Agreement on a bit leaves their earlier disagreement and grounds for agreement unresolved. |
 | What is it like for A to see, hesitate and remain afraid after understanding? | The same timing, actions and probabilities can be realized by an automatic implementation. Assigning a felt character from that record alone would require an additional defended link. |
 
-Jeremy’s hypothesis of adverbial priority concerns distinguishing *in seeing, attending and deciding*. The wavelength calculation explains transport and the conditional optimum explains what furthers an agreed aim. The identity of felt hues, endorsement and fear remain unresolved. Operational equivalence also leaves the status of experience in an automatic system undecided. The open experiential target is **A’s coming to apprehend why Bob lacks the cue and acting with B in the light of that understanding**. OWE-11004 remains open. OWE-11003 remains open beyond the declared stationary clock calibration. The participants’ worldtubes and the film supply spacetime records without settling a metaphysics of their lives. [Existing obligations](../../../dag/next_owed.md)
+Jeremy’s hypothesis of adverbial priority concerns distinguishing *in seeing, attending and deciding*. The wavelength calculation explains transport and the conditional optimum explains what furthers an agreed aim. The exchange specifies A’s endorsement and names her fear. What it is like for her to see, apprehend, fear and authorize this act remains unresolved. Operational equivalence also leaves the status of experience in an automatic system undecided. The open experiential target is **A’s coming to apprehend why Bob lacks the cue and acting with B in the light of that understanding**. OWE-11004 remains open. OWE-11003 remains open beyond the declared stationary clock calibration. The participants’ worldtubes and the film supply spacetime records without settling a metaphysics of their lives. [Existing obligations](../../../dag/next_owed.md)
 
 ## Verification and provenance
 
@@ -194,10 +297,14 @@ The [Lean consumer](../lean4/living_decision.lean) imports the existing T06 payo
 
 The [Rust tests](../code/rust/tests/living_decision.rs) independently reconstruct the Born weights from the two projectors, enumerate the 16 deterministic local strategies, challenge the input and authentication rules, compare the threshold and setting-error formulas against direct counts, and check the optical, clock and distance values. The POVM grid checks examples of the continuous proof. The Rust interlock chooses Bob’s branch at his cutoff and later checks for the authenticated $x$, recorded $y$ and both latched commands. Authentication after the cutoff can still supply the original cue for scoring. Losing either original record or acting before the crew packet arrives yields 0/80. If only crew commands with $a=0$ are authorized on the curved quantum branch, the result is 34/80. A timely reversal yields 12/80.
 
-The review replay checked the names of all 36 Lean declarations (12 Living Decision and 24 imported), the two compiled T06 tables, and all 12 Rust tests (seven Living Decision and five case M). Of the new declarations, three print empty axiom lists, one uses only `propext`, and eight use `propext` and `Quot.sound`. The [receipt](living_decision_review_receipt.json) lists each one and binds the source hashes to the core revision. Run the scoped gate from the repository root with PowerShell 7, the pinned Lean toolchain and Rust.
+The review replay checked the names of all 36 Lean declarations (12 Living Decision and 24 imported), the two compiled T06 tables, and all 12 Rust tests (seven Living Decision and five case M). Of the 12 Living Decision declarations, three print empty axiom lists, one uses only `propext`, and eight use `propext` and `Quot.sound`. The [receipt](living_decision_review_receipt.json) lists each one and binds the source hashes to the core revision.
+
+**Integration evidence.** The audit replay keeps those 36 kernel-checked declarations (14 T06, 10 payoff, 12 Living Decision) and reuses the imported report-descent and Bell results. It checks both compiled T06 tables and 18 named Rust tests, including six audit tests, seven earlier Living Decision tests and five encounter controls. Exact integer checks cover both clock offsets, the calibration bit and packet forecasts, the two conditional minimax payoffs, the pre-cue alternative, conditional rejection risks, all 256 deterministic flagged policies, 25 rational visibility/arrival combinations, the correlated flag counterexample, the amended same-basis rule and a conservative acceleration precision certificate. The accelerated three-clock fit and displayed transcendental values use floating-point evaluation. The continuous minimax upper bound, flat existence and common-boost acceleration bound are paper proofs. The new Rust cases add no Lean declarations. The receipt records the actual tool versions, source hashes and each existing theorem’s printed dependencies. [Audit replay receipt](living_decision_audit_receipt.json) · [Claim ledger](../paper_claim_ledger.md)
+
+Run the scoped audit gate from the repository root with PowerShell 7, the pinned Lean toolchain and Rust.
 
 ~~~powershell
-pwsh -NoProfile -File experiments/gerunds_reunion_astra/powershell/verify_living_decision.ps1
+pwsh -NoProfile -File experiments/gerunds_reunion_astra/powershell/verify_living_decision.ps1 -PinnedCommit 23a2fad6e94a3a1e8ea118c6e875c637311d118b
 ~~~
 
 This derivation adapts the two supplied texts of *The Living Decision* (November 19, 2026). The summary’s SHA-256 is **e021e9dc910005ccb0c46a54d74f982a4af5bcc67c3c96cba4141b742413c890**. The full text’s is **2591bd35fb6c5adf6c911d0d3941a7ac36b4ce08b2098c5995c76e23994aa98d**. Appendix A of the full text was also replayed separately with Python 3.14.2 in isolated mode outside the repository. Its exact fractions and 60-digit decimal calculations passed, reproducing all 28 reported fields in Appendix B, including its nested tables. The repository replay uses Lean and Rust.

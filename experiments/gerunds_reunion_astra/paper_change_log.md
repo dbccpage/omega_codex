@@ -63,3 +63,7 @@ The interlock replay now retains every issued trial and checks the original reco
 ## Prompt 2 — inferring Bob’s branch before commitment
 
 Derived the crew-clock separation for the two ideal schedules and the timing margins for predicting Bob’s branch. Gave two compatible clock offsets that yield the same crew record and opposite branches, then applied the cue-specific decision thresholds to the resulting range of credences. The argument uses the stationary schedule and explicit calibration terms. [Paper calculation](paper.md#what-can-the-crew-infer-before-committing) · [Claim GR-LIVE-INFER](paper_claim_ledger.md)
+
+## Living Decision integration and audit
+
+Combined the crew-clock error and authentication bounds with the cue-conditional policy and acceleration results. The [full derivation](derivations/living_decision_full.md), [six-prompt audit](docs/living_decision_reasoning_and_timing_audit.md), and [historical review bundle](docs/living_decision_integration_review.zip) are available with the [claim ledger](paper_claim_ledger.md) and [scoped replay](derivations/living_decision_audit_receipt.json).
