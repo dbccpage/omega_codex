@@ -1874,6 +1874,10 @@ Pairwise joint attainment in a supplied finite family of split cycles gives one 
 
 On a supplied carrier whose charts share only the root and overlap, the costs of one jointly attaining potential give normalized weights equal to the squared coordinate masses under supplied rational roots and unit pairs [DER-9157]. [Derivation](../dag/derivations/06_wdp/attained_carrier_coordinate_lift/README.md).
 
+### Capability adequacy and paired source checks
+
+[DER-10605](atlas_claim_ledger.md#der-10605) checks whether finite observations distinguish the declared capability profiles. [DER-10606](atlas_claim_ledger.md#der-10606) records identical verdicts on the 27-case Rust fixture under the shared schedule supplied by [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) checks the distinct-voice guard for correction. [Replay and source audit](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md).
+
 ## DAG index
 
 Each row corresponds to one DAG node. The ledger carries its exact recorded statement and evidence references. “In chapters” indicates a citation in the consolidated prose.
@@ -2581,6 +2585,10 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-13011 · Milestone 10.4: Local and Pairwise Consistency vs Global Inconsistency in Multi-Context Claim Books](atlas_claim_ledger.md#der-13011) | DERIVED | Internal metatheory | Yes |
 | [DER-13012 · Statistical Error Independence over Q, Shared-Upstream Positive Covariance Control, and Append-Only Custody Lineage Check](atlas_claim_ledger.md#der-13012) | DERIVED | Internal metatheory | Yes |
 | [DER-13013 · Zero-Float Claim/Terms/Receipt, Sufficiency, Context, and Custody Gate Ported to Omega Solvers and Benchmarked Locally](atlas_claim_ledger.md#der-13013) | DERIVED | Internal metatheory | Yes |
+| [DER-10605 · Finite observation adequacy for a declared capability profile](atlas_claim_ledger.md#der-10605) | DERIVED | Unassigned | Yes |
+| [DER-10606 · Source-checking policies tie on the 27-case shared-schedule replay](atlas_claim_ledger.md#der-10606) | DERIVED | Unassigned | Yes |
+| [DER-10607 · The distinct-voice suppression classifier refuses self-blocking](atlas_claim_ledger.md#der-10607) | DERIVED | Unassigned | Yes |
+| [OWE-8040 · Supplied synthetic corpus and paired probe terms for AST-06](atlas_claim_ledger.md#owe-8040) | OWED | Unassigned | Yes |
 <!-- end atlas index -->
 
 ## Source inventory

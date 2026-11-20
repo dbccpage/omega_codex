@@ -44328,7 +44328,7 @@ In lean4/Computation/PhiOneDichotomyFixtures.lean, checks linear-size primal-dua
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Internal metatheory
 
-In lean4/Reasoning/SummarySufficiency.lean, establishes that a summary map sigma preserves answers for a query q iff q is constant on every sigma-fibre, constructs the unique quotient evaluator on sufficient summaries, and shows that any fibre collision sigma(x) = sigma(y) with q(x) != q(y) refutes every summary-only decoder and triggers explicit refusal.
+On the supplied finite carrier the readout v after step descends through the summary s exactly when equal summaries imply equal readouts. The Lean construction uses the first matching carrier entry and a supplied fallback for unused summary values. A fibre collision with unequal readouts excludes a decoder on the carrier. The Lean checker characterizes this condition and the Hadamard fixture witnesses failure for the magnitude summary.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md) · [Lean](../lean4/Reasoning/SummarySufficiency.lean) · [Lean receipt](../dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json) · [Rust module](../code/rust/src/spine/information/summary_sufficiency.rs) · [Rust check](../code/rust/checks/checks_g07/tests/test_reasoning_m10_gates.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
@@ -45736,3 +45736,46 @@ Preserved byte-locked archive package for Paper 030 (190_authority_firewall_and_
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/190_authority_firewall_and_verification_limits/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
+<a id="der-10605"></a>
+
+## DER-10605 · Finite observation adequacy for a declared capability profile
+
+**DERIVED** · `LEAN4_VERIFIED` · Unassigned
+
+For a supplied list of candidate models, a fixed observation map with decidable equality on observations, and a separately declared profile with a fallback value, equality of observations implies equality of profiles on the list exactly when a decoder recovers the profile there. With decidable profile equality the pair-separation criterion is equivalent. Cloning the observation preserves adequacy. Two candidate models pass the precommitted calibration scope and differ on a transfer task. The supplied transfer scope and threshold two separate them, while threshold one does not. Missing sources yield the same public record and preclude a decoder for that profile. An accessible source separates the two models in this fixture and absence stays distinct from a negative answer. The theorem takes the candidate list and profile as inputs.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/CognitiveWarfare/CapabilityAdequacy.lean) · [Lean receipt](../dag/derivations/cw_migration/capability_adequacy_verification.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="der-10606"></a>
+
+## DER-10606 · Source-checking policies tie on the 27-case shared-schedule replay
+
+**DERIVED** · `RUST_VERIFIED` · Unassigned
+
+On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.
+
+- [DAG](../dag/derivation_dag.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md) · [ast06_strong_comparison.json](../experiments/institutional_dark_age/receipts/ast06_strong_comparison.json) · [blind_source_strong_control.rs](../code/cognitive_warfare/tests/blind_source_strong_control.rs)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01)), `ast06_shared_probe_fixture_terms` (from [OWE-8040](#owe-8040))
+
+<a id="der-10607"></a>
+
+## DER-10607 · The distinct-voice suppression classifier refuses self-blocking
+
+**DERIVED** · `LEAN4_VERIFIED` · Unassigned
+
+For the Paper 011 Attempt type, a corrector equal to the blocking voice yields the notSuppression class and exposes zero payload. When the voices differ, the guard preserves the source-bound Papers009to014 classification. The logged distinct-voice fixture exposes payload 3, the dropped fixture is droppedSuppression, and the no-write-access fixture is notSuppression.
+
+- [DAG](../dag/derivation_dag.json) · [Lean](../lean4/CognitiveWarfare/SuppressionCorrection.lean) · [Lean receipt](../dag/derivations/cw_migration/suppression_correction_verification.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md) · [SourceAudit.lean](../experiments/institutional_dark_age/lean4/SourceAudit.lean)
+- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+
+<a id="owe-8040"></a>
+
+## OWE-8040 · Supplied synthetic corpus and paired probe terms for AST-06
+
+**OWED** · `SUPPLIED_HOST_TERMS` · Unassigned
+
+The Rust fixture supplies seed 20261115, the 27 submissions, trusted receipt registry, synthetic probe replies, grading labels, two provenance-disjoint splits and a unit charge per probe call. Both rules get the same per-case probe schedule selected by the warrant audit and the same per-case probe budget. The control decides independently after reissuing the schedule. Only the grading harness uses fixture labels to score predictions. These terms specify the comparison without a claim about an external population.
+
+- [DAG](../dag/derivation_dag.json) · [AST03_AST06_FOLLOWUP.md](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md)
+- Terms: `ast06_shared_probe_fixture_terms` (from [OWE-8040](#owe-8040))

@@ -229,13 +229,33 @@ pub struct ArchiveRoot {
     pub pins: BTreeMap<&'static str, u64>,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
-pub enum PaidEvidence {
-    None,
-    TabRead { cut_key: &'static str, tab: TabVal, lane_seen: Option<Lane> },
-    BandRead { cut_key: &'static str, band: Band },
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum PaidRead {
+    Tab { tab: TabVal, lane_seen: Option<Lane> },
+    Band(Band),
 }
 
+#[derive(Clone, Copy, PartialEq, Eq)]
+struct PaidEvidence {
+    cut_key: &'static str,
+    issuance_digest: u64,
+    read: PaidRead,
+}
+
+impl std::fmt::Debug for PaidEvidence {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str("PaidEvidence(..)")
+    }
+}
+
+/// In-process desk state. Only a metered archive lookup can attach carried evidence.
+///
+/// ```compile_fail
+/// use inquiry_boundary::institutional_dark_age::InstitutionalState;
+/// fn replace_evidence(state: &mut InstitutionalState) {
+///     state.carried_evidence = None;
+/// }
+/// ```
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct InstitutionalState {
     pub key: &'static str,
@@ -245,9 +265,16 @@ pub struct InstitutionalState {
     pub credit: u8,
     pub writer_grant: bool,
     pub port: PortKind,
-    pub carried_evidence: PaidEvidence,
+    carried_evidence: Option<PaidEvidence>,
     pub attempts: u32,
     pub reads_charged: u32,
+}
+
+impl InstitutionalState {
+    /// Discard the prior read before handoff or retry.
+    pub fn clear_carried_evidence(&mut self) {
+        self.carried_evidence = None;
+    }
 }
 
 pub fn docket_digest(key: &str, band: Band) -> u64 {
@@ -295,30 +322,22 @@ pub fn initial_desk(
         credit,
         writer_grant,
         port,
-        carried_evidence: PaidEvidence::None,
+        carried_evidence: None,
         attempts: 0,
         reads_charged: 0,
     }
 }
 
 /// Candidate set compatible with desk work + (optional) paid evidence.
-pub fn compatible_bands(work: WorkPayload, ev: PaidEvidence, expected_key: &str) -> BTreeSet<Band> {
+fn compatible_bands(work: WorkPayload, read: Option<PaidRead>) -> BTreeSet<Band> {
     let mut set: BTreeSet<Band> = match work {
         WorkPayload::Intake(b) => [b].into_iter().collect(),
         WorkPayload::Sort(l) => Band::ALL.iter().copied().filter(|b| b.lane() == l).collect(),
         WorkPayload::Sealed => Band::ALL.iter().copied().collect(),
     };
-    match ev {
-        PaidEvidence::None => {}
-        PaidEvidence::TabRead {
-            cut_key,
-            tab,
-            lane_seen,
-        } => {
-            if cut_key != expected_key {
-                // Foreign/unaligned key cannot narrow the candidate set.
-                return set;
-            }
+    match read {
+        None => {}
+        Some(PaidRead::Tab { tab, lane_seen }) => {
             if matches!(work, WorkPayload::Sealed) {
                 if let Some(l) = lane_seen {
                     set.retain(|b| b.lane() == l);
@@ -326,10 +345,7 @@ pub fn compatible_bands(work: WorkPayload, ev: PaidEvidence, expected_key: &str)
             }
             set.retain(|b| b.tab() == tab);
         }
-        PaidEvidence::BandRead { cut_key, band } => {
-            if cut_key != expected_key {
-                return set;
-            }
+        Some(PaidRead::Band(band)) => {
             set.retain(|&b| b == band);
         }
     }
@@ -373,18 +389,25 @@ pub fn execute_review_with_root(
     let head_bit = state.book.last().expect("nonempty book").bit;
     let head_rev = state.book.last().expect("nonempty book").rev;
 
-    // 0. Reject foreign carried evidence explicitly before consulting any evidence field.
-    match state.carried_evidence {
-        PaidEvidence::TabRead { cut_key, .. } | PaidEvidence::BandRead { cut_key, .. }
-            if cut_key != state.key =>
-        {
+    // A retry can use the paid read without opening the mutable archive again.
+    let evidence = state.carried_evidence;
+    if let Some(carried) = evidence {
+        if carried.cut_key != state.key {
             return ReviewDisposition::BrokenCorrespondence;
         }
-        _ => {}
+        if let Some(root) = root {
+            match root.pins.get(state.key) {
+                None => return ReviewDisposition::MissingArchiveRow,
+                Some(&pinned) if pinned != carried.issuance_digest => {
+                    return ReviewDisposition::Conflict;
+                }
+                Some(_) => {}
+            }
+        }
     }
 
     // 1. Check whether current desk state + already carried evidence already resolves q cleanly.
-    let mut cand = compatible_bands(state.work, state.carried_evidence, state.key);
+    let mut cand = compatible_bands(state.work, evidence.map(|ev| ev.read));
     let mut ans: BTreeSet<u8> = cand.iter().map(|&b| q.answer(b)).collect();
 
     if ans.len() > 1 {
@@ -414,14 +437,15 @@ pub fn execute_review_with_root(
             return ReviewDisposition::BrokenCorrespondence;
         }
         let hit = hits[0];
-        if require_digest_auth && hit.expected_digest != docket_digest(state.key, hit.band) {
+        let issuance_digest = docket_digest(state.key, hit.band);
+        if require_digest_auth && hit.expected_digest != issuance_digest {
             return ReviewDisposition::Conflict;
         }
         if let Some(r) = root {
             match r.pins.get(state.key) {
                 None => return ReviewDisposition::MissingArchiveRow,
                 Some(&pinned)
-                    if pinned != hit.expected_digest || pinned != docket_digest(state.key, hit.band) =>
+                    if pinned != hit.expected_digest || pinned != issuance_digest =>
                 {
                     return ReviewDisposition::Conflict;
                 }
@@ -429,25 +453,25 @@ pub fn execute_review_with_root(
             }
         }
 
-        let new_ev = match state.port {
-            PortKind::Tab => PaidEvidence::TabRead {
-                cut_key: state.key,
+        let read = match state.port {
+            PortKind::Tab => PaidRead::Tab {
                 tab: hit.band.tab(),
                 lane_seen: match state.work {
                     WorkPayload::Sort(l) => Some(l),
                     _ => None,
                 },
             },
-            PortKind::BandPort => PaidEvidence::BandRead {
-                cut_key: state.key,
-                band: hit.band,
-            },
+            PortKind::BandPort => PaidRead::Band(hit.band),
             PortKind::Denied => unreachable!(),
         };
         if carry_evidence_on_denial {
-            state.carried_evidence = new_ev;
+            state.carried_evidence = Some(PaidEvidence {
+                cut_key: state.key,
+                issuance_digest,
+                read,
+            });
         }
-        cand = compatible_bands(state.work, new_ev, state.key);
+        cand = compatible_bands(state.work, Some(read));
         ans = cand.iter().map(|&b| q.answer(b)).collect();
     }
 
@@ -472,10 +496,7 @@ pub fn execute_review_with_root(
         parent: Some(head_rev),
         writer: "editor",
         bit: resolved_bit,
-        linked_digest: match state.carried_evidence {
-            PaidEvidence::None => 1,
-            _ => 2,
-        },
+        linked_digest: if state.carried_evidence.is_some() { 2 } else { 1 },
     });
     ReviewDisposition::Append
 }

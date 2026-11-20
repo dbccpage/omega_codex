@@ -11,8 +11,10 @@ use std::{
 };
 
 const LEAN: &str = "code/rust/autop_s2/lean";
-const RECEIPT: &str =
-    "operations/cicd/receipts/u0_relocation/s3_regression_lean_receipt.json";
+const RECEIPT: &str = concat!(
+    "dag/derivations/integration/omega_products_2026-11-13/s4/review/ast_dag_promotion/",
+    "s3_regression_lean_receipt.json",
+);
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
 
 fn read(root: &Path, path: &str) -> String {
