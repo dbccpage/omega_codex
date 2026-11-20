@@ -1,0 +1,52 @@
+{
+  "authority_effect": "None",
+  "correction_commit": "ef0c2df1f24b2ca82f10e6ebab9c75a259cbea57",
+  "historical_register_sha256": "efd9d11c107cb9fb8139cbf8598200573c953ce00368c3ebad51aaf5725bf82e",
+  "current_register_sha256": "8582d6cd31e4f892379ad98f569dcb1c24a8a249386d70f72f5330362e06930b",
+  "transitions": [
+    {
+      "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a10_global_cover_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a10_global_cover_receipt.json",
+      "before_sha256": "403a692d6b156e70c89a8befc4cfe0c3e47f3e80670c8b282c7b315131b00a98",
+      "after_sha256": "70299966492a6f4675c32b4ac5cca64c4ebffee8fe26af933c2da4b7f59876e3",
+      "added_fields": {
+        "certificate_status": "NOT_A_CERTIFICATE: literal margins; the 28-cell tree is bookkeeping, not a computed cover",
+        "certificate_status_corrected": "2026-10-21",
+        "certificate_status_note": "The margins in this receipt (among 37249/90000, 12133/30000 and, in A10 and A12, 527/576) are literal fixture constants, not values computed from the quartet equations, and the deltoid cover candidate box forces |U00|^2 >= 81/100 while every basis unbiased to the identity has |U00|^2 = 1/6, so that box contains no candidate at all (DAG node MUB6-DELTOID-COVER-BOX-DEFECT). The 28 cells (F6 4, B6 8, S6 4, collar 4, Karlsson exterior 4, H6 4) carry counts and volumes only, with no per-cell enclosure of the quartet equations. certified:true and volume_conserved:true are stored flags."
+      }
+    },
+    {
+      "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a12_smale_sentry_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a12_smale_sentry_receipt.json",
+      "before_sha256": "29902b40cbf238ccb7dd50fcf53e0f72b8a30d8a24df17b84ae7a4c064520ac9",
+      "after_sha256": "c42683bbb5c42bdd6e0c2228a8196e656859f15519610db7a9378b72d88d9d10",
+      "added_fields": {
+        "certificate_status": "NOT_A_CERTIFICATE: literal margins; no per-cell Krawczyk images; the 56-cell label is a one-dimensional scalar partition",
+        "certificate_status_corrected": "2026-10-21",
+        "certificate_status_note": "The margins in this receipt (among 37249/90000, 12133/30000 and, in A10 and A12, 527/576) are literal fixture constants, not values computed from the quartet equations, and the deltoid cover candidate box forces |U00|^2 >= 81/100 while every basis unbiased to the identity has |U00|^2 = 1/6, so that box contains no candidate at all (DAG node MUB6-DELTOID-COVER-BOX-DEFECT). The receipt aggregates counts and margins and carries no per-cell bounding boxes or Krawczyk images. The Lean cells canonicalCell56 are 56 scalar intervals [i/56,(i+1)/56] of one label and do not cover the two-parameter Szollosi family; HasCurvatureCertificate is a supplied premise. Conjecture 3 is OPEN."
+      }
+    },
+    {
+      "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a2_deltoid_cusp_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a2_deltoid_cusp_receipt.json",
+      "before_sha256": "e818a88d2658dee3e020b053f812032d7a24ce893455d7e0172bef99c1ac1dda",
+      "after_sha256": "9051c50cff977d4ae42fa20b7e981883a29e73e44e4b574cc6f8b2e58b59ae64",
+      "added_fields": {
+        "certificate_status": "NOT_A_CERTIFICATE: literal margins; the 24 cusp leaf cells carry no computed enclosure",
+        "certificate_status_corrected": "2026-10-21",
+        "certificate_status_note": "The margins in this receipt (among 37249/90000, 12133/30000 and, in A10 and A12, 527/576) are literal fixture constants, not values computed from the quartet equations, and the deltoid cover candidate box forces |U00|^2 >= 81/100 while every basis unbiased to the identity has |U00|^2 = 1/6, so that box contains no candidate at all (DAG node MUB6-DELTOID-COVER-BOX-DEFECT). The three cusps (8 cells each, 24 in all) are formal angle labels with stored flags (factorization_verified, margin_verified); no blow-up chart, ray count or collar data exists. At the cusps phase roots collide and Krawczyk cannot isolate merging rays."
+      }
+    },
+    {
+      "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a8_collar_boundary_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a8_collar_boundary_receipt.json",
+      "before_sha256": "597f71a52b625c96455db86b3cb08e3ddeea40dce7350c508ea9bc5d09e0c858",
+      "after_sha256": "80ddb8955d447c61051520c8823a4714f9deea1cf7edccfa3473a8c49f967803",
+      "added_fields": {
+        "certificate_status": "NOT_A_CERTIFICATE: literal margins; collar interface boxes carry no computed enclosure",
+        "certificate_status_corrected": "2026-10-21",
+        "certificate_status_note": "The margins in this receipt (among 37249/90000, 12133/30000 and, in A10 and A12, 527/576) are literal fixture constants, not values computed from the quartet equations, and the deltoid cover candidate box forces |U00|^2 >= 81/100 while every basis unbiased to the identity has |U00|^2 = 1/6, so that box contains no candidate at all (DAG node MUB6-DELTOID-COVER-BOX-DEFECT). The 4 interface boxes and the potentials tested are stored values; verified:true is a stored flag."
+      }
+    }
+  ]
+}

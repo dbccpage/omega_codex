@@ -20,6 +20,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
   over the labelled-graph census and registers the small-graph proofs in
   DER-15100. The Lean port checks that TFQM and DER-332 use equivalent
   marked-neighbourhood isomorphism predicates.
+- [MUB fixture custody and Rust quality tools](../dag/derivations/integration/tfqm/mub_fixture_register.md) verifies 20 historical receipts and runs the original Rust source-metrics package.
 - [Stage 07 L1 emergence](../dag/derivations/integration/tfqm/l1_emergence.md) maps the two-coordinate gauge and replica results to their proofs, historical receipts and Rust checks.
 - [Stage 05 demand, tags and recovery](../dag/derivations/integration/tfqm/stage_05_demand_and_recovery.md) connects TFQ-0333 through TFQ-0335 to the existing Paper 001 proofs.
 - [Classical-action waves](../dag/derivations/integration/tfqm/classical_action_wave.md)

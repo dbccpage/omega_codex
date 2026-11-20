@@ -1,0 +1,14 @@
+# Preserve the byte digests in the TFQM fixture registers.
+mub_flat_extension_rank_obstruction_receipt.json -text
+mub_karlsson_volume_cover.json -text
+mub_target_4_gap_propagation_receipt.json -text
+mub_target_a10_global_cover_receipt.json -text
+mub_target_a11_orbit_exhaustiveness_receipt.json -text
+mub_target_a12_smale_sentry_receipt.json -text
+mub_target_a13_grand_synthesis_receipt.json -text
+mub_target_a2_deltoid_cusp_receipt.json -text
+mub_target_a8_collar_boundary_receipt.json -text
+mub_target_a9_haagerup_receipt.json -text
+mub_target_b2_global_gluing_receipt.json -text
+mub_target_b3_manifold_integration_receipt.json -text
+mub_target_g1_matolcsi_conjecture2_receipt.json -text
