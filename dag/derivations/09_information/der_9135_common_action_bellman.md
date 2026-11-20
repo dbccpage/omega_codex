@@ -14,7 +14,7 @@ DER-117 supplies the common-action terminal condition and compares two objective
 | A candidate row chooses a common action, a splitting observation, or impossibility. Every splitting observation with finite child values participates in the minimum. | `ExactRows.choice`, `common_zero`, `least`. | The reference verifier checks all nonempty rows, the empty-mask sentinel, lexicographic ties, request digest, status, and authority field. |
 | Lean's core host checks the proof. The Rust bridge uses the same finite tables in both Rust solvers. | `S0_lean_core_host` from OWE-01. The theorem reasons about a supplied row table. | The adapter changes field names and restricts the model, action, and outcome columns by mask. The same state order and prices are retained. |
 
-[Lean source](../../../lean4/WitnessedDifference/CommonActionBellman.lean) · [Lean receipt](lean_receipts/common_action_bellman_verification.json) · [Codex minimax solver](../../../code/rust/checks/checks_g06/src/acquisition_minimax.rs) · [Rust comparison](../../../code/rust/src/tools/der117_bridge/main.rs).
+[Lean source](../../../lean4/WitnessedDifference/CommonActionBellman.lean) · [Lean receipt](lean_receipts/common_action_bellman_verification.json) · [Codex minimax solver](../../../code/rust/src/checks/checks_g06/src/acquisition_minimax.rs) · [Rust comparison](../../../code/rust/src/tools/der117_bridge/main.rs).
 
 ## Derivation
 

@@ -45183,7 +45183,7 @@ In lean4/WitnessedDifference/EngineObstructionGate.lean (Wave 2 Test 4, claim_ve
 
 If p(x) = p(y) and q(x) != q(y), no map D with D(p(z)) = q(z) for all z exists.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16002"></a>
@@ -45194,7 +45194,7 @@ If p(x) = p(y) and q(x) != q(y), no map D with D(p(z)) = q(z) for all z exists.
 
 On a supplied finite table, exactly one holds: q is constant on every realized fiber of p (and the fiberwise decoder replays on every row), or an explicit colliding pair exists.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16003"></a>
@@ -45205,7 +45205,7 @@ On a supplied finite table, exactly one holds: q is constant on every realized f
 
 For any deterministic f : A -&gt; A', a collision of (p, q) is a collision of (f o p, q); postprocessing cannot restore a decoder.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16004"></a>
@@ -45216,7 +45216,7 @@ For any deterministic f : A -&gt; A', a collision of (p, q) is a collision of (f
 
 Any report-only evaluator E : A -&gt; B disagrees with q on at least one member of a colliding pair.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16005"></a>
@@ -45227,7 +45227,7 @@ Any report-only evaluator E : A -&gt; B disagrees with q on at least one member 
 
 Delta_E = E_g - E_1 E_2 takes values in {-1, 0, 1}, and Delta_E = -1 (NGD, local green / global red) exactly at (E_1, E_2, E_g) = (1, 1, 0).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16006"></a>
@@ -45238,7 +45238,7 @@ Delta_E = E_g - E_1 E_2 takes values in {-1, 0, 1}, and Delta_E = -1 (NGD, local
 
 For any history x_0, ..., x_n, the sum of signed steps equals x_n - x_0.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16007"></a>
@@ -45249,7 +45249,7 @@ For any history x_0, ..., x_n, the sum of signed steps equals x_n - x_0.
 
 With B = 1, the history (0, 1, 2) has every |dx_i| &lt;= 1 but |x_2 - x_0| = 2 &gt; 1.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16008"></a>
@@ -45260,7 +45260,7 @@ With B = 1, the history (0, 1, 2) has every |dx_i| &lt;= 1 but |x_2 - x_0| = 2 &
 
 Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 is endpoint-bounded but not prefix-bounded.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16009"></a>
@@ -45271,7 +45271,7 @@ Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 i
 
 (0, 1, 0) and (0, 1, 2) have the same unsigned step report (1, 1) but different endpoint verdicts; the signed report separates them.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16010"></a>
@@ -45282,7 +45282,7 @@ Every-prefix boundedness implies endpoint boundedness; (0, 1, 2, 1) with B = 1 i
 
 Once a prefix exceeds the bound, no extension restores prefix admissibility, so stopping at the first excursion loses nothing.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16011"></a>
@@ -45293,7 +45293,7 @@ Once a prefix exceeds the bound, no extension restores prefix admissibility, so 
 
 A report-fiber collision present in a trace persists in every extension of the trace; an online monitor's collision verdict never retracts.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16012"></a>
@@ -45304,7 +45304,7 @@ A report-fiber collision present in a trace persists in every extension of the t
 
 On the example histories the audit returns COMPOSITION_VERIFIED (good), OBSTRUCTION_DETECTED (bad: signed total 2 &gt; 1), WITNESS_INCOMPLETE (reports only: missing endpoints), WITNESS_INCOMPLETE (open obligation retained) and AUTHORITY_REQUIRED (changed authority id).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16013"></a>
@@ -45315,7 +45315,7 @@ On the example histories the audit returns COMPOSITION_VERIFIED (good), OBSTRUCT
 
 Every witness's policy_sha256 equals SHA-256 of the canonical JSON of the example policy.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16014"></a>
@@ -45326,7 +45326,7 @@ Every witness's policy_sha256 equals SHA-256 of the canonical JSON of the exampl
 
 If D^T z = 0 and |z_e| &lt;= w_e, then z.h &lt;= sum_e w_e |h_e - (Dx)_e| for every x; equality certifies the optimum, and z.h &gt; 0 certifies that h is not repairable.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16015"></a>
@@ -45337,7 +45337,7 @@ If D^T z = 0 and |z_e| &lt;= w_e, then z.h &lt;= sum_e w_e |h_e - (Dx)_e| for ev
 
 For D_0 the triangle coboundary and h = (1, 1, 1), z = (1, 1, -1) and x = (0, 1, 2) certify min_x ||h - D_0 x||_1 = 1.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16016"></a>
@@ -45348,7 +45348,7 @@ For D_0 the triangle coboundary and h = (1, 1, 1), z = (1, 1, -1) and x = (0, 1,
 
 D_1 D_0 = 0; D_1 (1, 1, 1) = 1 != 0 (closure failure); (1, 1, 2) = D_0 (0, 1, 2) is exact.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16017"></a>
@@ -45359,7 +45359,7 @@ D_1 D_0 = 0; D_1 (1, 1, 1) = 1 != 0 (closure failure); (1, 1, 2) = D_0 (0, 1, 2)
 
 When a streamed edge closes a cycle with defect d = h_e - (x_v - x_u) != 0, the cochain is not exact; on the unfilled triangle (1, 1, 1) is closed but not exact (nonzero H^1). For one fundamental cycle the weighted-l1 repair distance is |d| times the minimum weight on the cycle.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16018"></a>
@@ -45370,7 +45370,7 @@ When a streamed edge closes a cycle with defect d = h_e - (x_v - x_u) != 0, the 
 
 A streamed acyclic (tree) family of 1-cochains has zero circulation and is a coboundary.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16019"></a>
@@ -45381,7 +45381,7 @@ A streamed acyclic (tree) family of 1-cochains has zero circulation and is a cob
 
 If F commutes with the coboundaries and G is a left-inverse chain map (G_1 D_T = D_S G_0, G F = I), target repairs pull back and source nonrepairability is reflected.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16020"></a>
@@ -45392,7 +45392,7 @@ If F commutes with the coboundaries and G is a left-inverse chain map (G_1 D_T =
 
 A non-injective projection admits no left inverse; dropping the chord sends the exact (1,1,2) and the frustrated (1,1,1) to the same repairable image (1,1).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16021"></a>
@@ -45403,7 +45403,7 @@ A non-injective projection admits no left inverse; dropping the chord sends the 
 
 On a fiber with integer target values a &lt;= b, every integer prediction z has 2 max(|a - z|, |b - z|) &gt;= b - a, with equality at m when a + b = 2m for an integer m.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16022"></a>
@@ -45414,7 +45414,7 @@ On a fiber with integer target values a &lt;= b, every integer prediction z has 
 
 For O : H -&gt; Y and integer f : H -&gt; Z, over rational predictors g : Y -&gt; Q, inf_g max_h |f(h) - g(O(h))| = (1/2) max_y W_f(y), attained by the fiber midpoint (which may be a half-integer). Every integer-valued predictor is bounded below by the same value.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16023"></a>
@@ -45425,7 +45425,7 @@ For O : H -&gt; Y and integer f : H -&gt; Z, over rational predictors g : Y -&gt
 
 Any finite chain of self-updates that sees only the fixed evidence y = O(h) yields one output per fiber, so its worst-case error stays &gt;= W_f(y)/2.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16024"></a>
@@ -45436,7 +45436,7 @@ Any finite chain of self-updates that sees only the fixed evidence y = O(h) yiel
 
 Every deterministic local strategy has |S| = 2, so every local behaviour has |S| &lt;= 2; the PR box has S = 4.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16025"></a>
@@ -45447,7 +45447,7 @@ Every deterministic local strategy has |S| = 2, so every local behaviour has |S|
 
 Constraints x_i != x_{i+1} around an odd cycle are satisfiable on every edge and every proper path, yet no global assignment exists (local green, global red); even cycles glue.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16026"></a>
@@ -45458,7 +45458,7 @@ Constraints x_i != x_{i+1} around an odd cycle are satisfiable on every edge and
 
 Every row and column context of the magic square is satisfiable, but no global +/-1 assignment meets row products (1,1,1) and column products (1,1,-1).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16027"></a>
@@ -45469,7 +45469,7 @@ Every row and column context of the magic square is satisfiable, but no global +
 
 With constant context weight m, U = S + N and R = mN give U - R = S - (m - 1)N, so any packing Gamma &gt;= U - R has S - Gamma &lt;= (m - 1)N, the scaled form of CF &lt;= (m - 1) N_min.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16028"></a>
@@ -45480,7 +45480,7 @@ With constant context weight m, U = S + N and R = mN give U - R = S - (m - 1)N, 
 
 Given optimal packing mass 540/768 and negative mass 75/768 at p* (GHZ rnd2), CF(p*) = 19/64 and N_min(p*) = 25/256, so CF - 2 N_min = 13/128 &gt; 0, and the order reverses against Q_{5/8}.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16029"></a>
@@ -45491,7 +45491,7 @@ Given optimal packing mass 540/768 and negative mass 75/768 at p* (GHZ rnd2), CF
 
 If the boundary summaries are sufficient (E_g = E_1 and E_2) and every local stage passes, the global check passes and Delta_E = 0.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16030"></a>
@@ -45502,7 +45502,7 @@ If the boundary summaries are sufficient (E_g = E_1 and E_2) and every local sta
 
 If two locally passing traces share a report but disagree on the global oracle, at least one branch has Delta_E = -1.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16031"></a>
@@ -45513,7 +45513,7 @@ If two locally passing traces share a report but disagree on the global oracle, 
 
 If x, y collide under p and a feature m has m(x) != m(y), then x, y do not collide under z -&gt; (p(z), m(z)).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16032"></a>
@@ -45524,7 +45524,7 @@ If x, y collide under p and a feature m has m(x) != m(y), then x, y do not colli
 
 If the true hypothesis is in the declared space and every observation is faithful, the host rule (accept iff every surviving hypothesis passes) never accepts a failing system and never rejects a passing one.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16033"></a>
@@ -45535,7 +45535,7 @@ If the true hypothesis is in the declared space and every observation is faithfu
 
 If the true world lies outside the hypothesis space, evidence consistent with only passing hypotheses makes the host accept a failing system.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16034"></a>
@@ -45546,7 +45546,7 @@ If the true world lies outside the hypothesis space, evidence consistent with on
 
 The number of surviving accept/reject hypothesis pairs is zero if and only if the host rule is resolved (all survivors agree).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16035"></a>
@@ -45557,7 +45557,7 @@ The number of surviving accept/reject hypothesis pairs is zero if and only if th
 
 For the 11 receipts in dag/derivations/08_recorded_receipts/ that have a matching example, the Rust kernels reproduce the recorded status.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16036"></a>
@@ -45568,7 +45568,7 @@ For the 11 receipts in dag/derivations/08_recorded_receipts/ that have a matchin
 
 Each record's sha256 is the digest of its canonical body and links to the previous record; editing one field breaks the chain at that record.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16037"></a>
@@ -45579,7 +45579,7 @@ Each record's sha256 is the digest of its canonical body and links to the previo
 
 Over integer predictors, min_z max(|a - z|, |b - z|) = ceil((b - a)/2). When a + b is odd (e.g. a = 0, b = 1, optimum 1) the value (b - a)/2 is reached only by a rational predictor.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="der-16038"></a>
@@ -45590,7 +45590,7 @@ Over integer predictors, min_z max(|a - z|, |b - z|) = ceil((b - a)/2). When a +
 
 Constructive Lean 4 declarations across LggrVII, LggrVIII, WorldLGGRWitness, and PrimitiveDifference compile without sorry in lean4/LGGR under propext and Quot.sound alone, with finite execution kernels verified by 94 tests in code/rust/lggr.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Rust check](../code/rust/tests/lggr/archive_review.rs) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8101"></a>
@@ -45601,7 +45601,7 @@ Constructive Lean 4 declarations across LggrVII, LggrVIII, WorldLGGRWitness, and
 
 At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 95% CI [0.225, 0.309], p &lt; 1e-4 (cap-sensitivity rerun: +0.271).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8102"></a>
@@ -45612,7 +45612,7 @@ At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 
 
 With Haiku 5.5 controllers, L-C - L-B = -0.001, 95% CI [-0.013, 0.013], p = 0.95 (absorbed by the agent); about 85% correct whatever note is given.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8103"></a>
@@ -45623,7 +45623,7 @@ With Haiku 5.5 controllers, L-C - L-B = -0.001, 95% CI [-0.013, 0.013], p = 0.95
 
 Agent false accepts: L-0 16, L-B 42, L-C 46; host-rule false accepts on the same evidence: 16 / 42 / 45; none on clean or malformed-evidence instances.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8104"></a>
@@ -45634,7 +45634,7 @@ Agent false accepts: L-0 16, L-B 42, L-C 46; host-rule false accepts on the same
 
 v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); paired sign test p = 0.29.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8105"></a>
@@ -45645,7 +45645,7 @@ v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); pair
 
 Of three completed paired feasible-fault trials, conventional feedback recovered 3 and LGGR feedback 2; no invalid SQLite executions in any arm (a property of the shared gate).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8106"></a>
@@ -45656,7 +45656,7 @@ Of three completed paired feasible-fault trials, conventional feedback recovered
 
 The serial live pilot produced real failures and recoveries but did not show an LGGR advantage over complete-contract checking.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8107"></a>
@@ -45667,7 +45667,7 @@ The serial live pilot produced real failures and recoveries but did not show an 
 
 In constructed 3- and 4-module codebases every module passes its own unit tests while integration fails (Delta_E = -1); on several single seeds the LGGR directive arm resolved in fewer waves (e.g. seed 6102: 1 wave vs 2).
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8108"></a>
@@ -45678,7 +45678,7 @@ In constructed 3- and 4-module codebases every module passes its own unit tests 
 
 derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every finite carrier, not only as the classical pair alternative.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8109"></a>
@@ -45689,7 +45689,7 @@ derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every fi
 
 Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8110"></a>
@@ -45700,7 +45700,7 @@ Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.
 
 47 Lean theorems here depend on Classical.choice (see lean_inventory). Omega Codex admits only propext and Quot.sound; removing Classical.choice is open.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8111"></a>
@@ -45711,7 +45711,7 @@ Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data.
 
 Port the exact rational primal/dual LP certificates behind LGGR-C28 (and the isotropic CHSH/Mermin families) from the archived paper code to Rust.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8112"></a>
@@ -45722,7 +45722,7 @@ Port the exact rational primal/dual LP certificates behind LGGR-C28 (and the iso
 
 The retired Python codebase monitors have preserved Lean instance audits and historical workflow receipts, but their full mathematical/runtime replay has no Rust replacement. Source is pinned at c3d1ee80c5f902dfe55d0f20a9ea5190bdabf035 in the retirement inventory; selective kernel extraction does not close this obligation.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8113"></a>
@@ -45733,7 +45733,7 @@ The retired Python codebase monitors have preserved Lean instance audits and his
 
 Declarations in lean4/LGGR relying on Classical.choice or non-constructive pair alternatives are retained as unported host admissions pending constructive reconstruction.
 
-- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/040_lggr/README.md).
+- [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md) · [Document](../atlas/archive/100_lggr/README.md).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
 
 <a id="owe-8114"></a>
