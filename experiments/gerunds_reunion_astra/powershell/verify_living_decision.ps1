@@ -40,7 +40,13 @@ $tests = [ordered]@{
         'conditional_thresholds_ties_and_choice_before_the_cue',
         'interpretation_maps_error_budget_and_consistent_relabelling',
         'source_creation_full_windows_flat_deadlines_and_future_gate',
-        'station_support_optical_codes_recording_and_extreme_case')
+        'station_support_optical_codes_recording_and_extreme_case',
+        'exact_clock_offsets_calibration_and_packet_retractions',
+        'cue_conditional_minimax_and_rejection_risks',
+        'independent_arrival_visibility_grid_uses_the_same_classical_information',
+        'input_dependent_arrival_and_amended_same_basis_control',
+        'transverse_common_boost_fits_all_directed_clock_transfers_numerically',
+        'local_acceleration_margin_has_an_exact_conservative_readout_certificate')
 }
 $inputs = @($modules.Keys | ForEach-Object { "lean4/$_.lean" }) +
           @($tests.Keys | ForEach-Object { "code/rust/tests/$_.rs" })
@@ -70,7 +76,7 @@ function Assert-CheckNames([string]$suite, [string[]]$required, [string[]]$actua
 
 $base = Invoke-Checked 'git' @('-C',$repo,'rev-parse','--verify','--end-of-options',"$PinnedCommit^{commit}")
 $receipt = [ordered]@{
-    scope = 'Finite timing bounds, T06 tables, policy proofs and all-issued-trial interlock controls'
+    scope = 'Existing Lean declarations, all-issued-trial controls, exact audit arithmetic and numerical spacetime checks'
     core_revision = $base
     gate_sha256 = Get-Digest $PSCommandPath
     inputs = [ordered]@{}
