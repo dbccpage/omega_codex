@@ -2,6 +2,8 @@
 
 The seven-file Atlas packet carries the paper, its 28-row claim ledger, change log, references, Rust replay and Lean proof source. Its path and Git tree match TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a` byte for byte. The tree is `4f8bf0bfd9b3467de3bdab682f70058163daaeba`. [Omega archive](../../../../atlas/archive/fermion_sign_on_finite_graphs/README.md) · [Pinned TFQM archive](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/fermion_sign_on_finite_graphs)
 
+[Stage 26 derivation records and routes](../../26_fsp/README.md)
+
 ## Finite replay
 
 The packet's standalone Rust command passed all 26 checks with rustc 1.99.0. On the four-site breakup fixture the enumeration found 1,296 configurations, including 192 negative ones. Their signed sum is 912, also obtained from the transfer trace. The determinant pairing held on all 256 auxiliary fields of the half-filled ring. The doped-ring field at mask 15721 and the frustrated-triangle field at mask 1281 each gave opposite determinant signs. These checks concern the named finite models. Efficient sampling remains open in the source DAG. [Replay source and command](../../../../atlas/archive/fermion_sign_on_finite_graphs/README.md)
