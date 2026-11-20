@@ -1,0 +1,67 @@
+{
+  "scope": "Release Rust replay for one crate. Five checks address the published boundary examples. A sixth checks the quartic endpoint-action coefficient with exact arithmetic. The continuum arguments are manuscript proofs.",
+  "checked_at_utc": "2026-11-20T10:03:19.3042801Z",
+  "omega_comparison_base": "c9665e6c62639af8194830772e49c2aa2526c7df",
+  "tfqm_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "tfqm_crate_tree": "78f0ed2d63a45059c98dfca91175e89d3041e41c",
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+  "command": "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p tfqm_classical_action_wave -- --include-ignored",
+  "TFQM_WRITE_EVIDENCE": null,
+  "tests_passed": 103,
+  "tests_failed": 0,
+  "tests_ignored": 0,
+  "upstream_tests_passed": 97,
+  "omega_tests_passed": [
+    "reflection_sign_selects_the_sine_product",
+    "the_printed_box_prefactor_doubles_each_test_mode_at_length_eight",
+    "printed_step_density_system_is_invertible_for_interior_momentum_ratios",
+    "transmitted_phase_requires_the_potential_energy_on_the_right",
+    "matched_step_amplitudes_preserve_value_derivative_and_flux",
+    "quartic_endpoint_action_reproduces_the_central_ray_residual"
+  ],
+  "input_sha256": {
+    "code/rust/src/classical_action_wave/Cargo.toml": "cf27c0147510e128018279eda903057145c9e5feab9ca09124d1b7a8678a8431",
+    "code/rust/src/classical_action_wave/build.rs": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13",
+    "code/rust/src/classical_action_wave/cases.rs": "4d21d1e02cbc3d7033c4930a96c9ce9e0292f33d8c2303217141ccf5df57f409",
+    "code/rust/src/classical_action_wave/laurent.rs": "bc594104dda98de5161566dd2acbf34f97775e7ee333eed258c7817192efb071",
+    "code/rust/src/classical_action_wave/lib.rs": "58a453412e10c5b87ae16939e465f47920dc848d03b113203e41ebdc75b88aae",
+    "code/rust/src/classical_action_wave/tests/case_tests.rs": "57d32d4bbf8bf9afb3fdaeb85201577c9364a6b8c67b2c9001615efbde38d1d9",
+    "code/rust/src/classical_action_wave/tests/mutation_campaign.rs": "0a26f953f532b5b764407ce729065aadf2958ca1bec6d5a60932c0e789c27a86",
+    "code/rust/src/classical_action_wave/tests/properties.rs": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99",
+    "code/rust/src/classical_action_wave/tests/reference_agreement.rs": "ae991889007db99e528b876336edff3736d286852afac396545f1fc8c446f417",
+    "code/rust/src/classical_action_wave/wave.rs": "0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad",
+    "code/rust/src/classical_action_wave/tests/published_boundary_examples.rs": "fb1eb7e5e1c8bffe79a0fb39b359161b73b816494b6eabc6adb7d9b9cd5bc067",
+    "dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json": "846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822",
+    "dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl": "f323052bb3965498759e90b3977e71585713a53ed7fc4e3270854b3a42dcff07",
+    "dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json": "6e40dfb74e61e26c0360db750b998ee388b51c15f14ddc0c58d32e6101c95612",
+    "code/rust/src/classical_action_wave/tests/quartic_point_source.rs": "a811117d759adefccf90ee7565e854ceb6817d91b860a3b1f5f5d77836b65484"
+  },
+  "prior_replay": {
+    "scope": "Release Rust tests for the classical-action-wave crate. The five boundary-example checks use exact Laurent polynomial or rational arithmetic.",
+    "checked_at_utc": "2026-11-20T09:38:41.6601717Z",
+    "tests_passed": 102,
+    "tests_failed": 0,
+    "tests_ignored": 0,
+    "omega_tests_passed": [
+      "reflection_sign_selects_the_sine_product",
+      "the_printed_box_prefactor_doubles_each_test_mode_at_length_eight",
+      "printed_step_density_system_is_invertible_for_interior_momentum_ratios",
+      "transmitted_phase_requires_the_potential_energy_on_the_right",
+      "matched_step_amplitudes_preserve_value_derivative_and_flux"
+    ],
+    "same_inputs_except_added_test": "code/rust/src/classical_action_wave/tests/quartic_point_source.rs"
+  },
+  "started_at_utc": "2026-11-20T10:03:16.8085175Z",
+  "exit_code": 0,
+  "tests_measured": 0,
+  "tests_filtered_out": 0,
+  "working_tree_context": {
+    "head_observed_after_replay": "785f3829d415aa6e062086948088045f04a4dc83",
+    "local_inputs": true,
+    "workspace_sha256_observed_after_replay": {
+      "code/rust/Cargo.toml": "2fb5c1def4f09e6319d9df76296d80db582d0e7b12b1aa163965a6b2b253a236",
+      "code/rust/Cargo.lock": "294c3bb99f3f9f7cb6341fb9b37fc8dc853fd2c2ab0d2ba0cacdf073532a974a"
+    }
+  }
+}
