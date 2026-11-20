@@ -18,6 +18,22 @@ pub fn repo_root() -> PathBuf {
     here.ancestors().nth(5).expect("repo root above code/rust/src/checks/<crate>").to_path_buf()
 }
 
+/// Locate registered Lean sources, including the four recovered libraries in lakefile.toml.
+pub fn lean_module_source(module: &str) -> String {
+    let suffix = format!("{}.lean", module.replace('.', "/"));
+    let archive = "dag/derivations/integration/recovered_sources/external_sources";
+    let directory = match module {
+        "Derivation.Basic" | "Derivation.CountTransport" | "Derivation.TransitionTransport" => "19L57G1/lean4",
+        "ExactRat" | "ExactRat.Basic" | "ExactRat.Laws" | "ExactRat.Linear" | "ExactRat.Poly" => "anomalon/lean4",
+        "RefinedSums" => "anomalon/lean4/research_programs/level_engine",
+        "ProtectedRewrite" | "ConcretePromptRewrite" | "ConcreteHintDPO" | "GateIdeal"
+        | "PlanarTree" | "SlotSelection" | "ExplicitInputAction" | "ExplicitGraftLaws"
+        | "SymmetricGateQuotient" => "anomalon/lean4/research_programs/woland",
+        _ => return format!("lean4/{suffix}"),
+    };
+    format!("{archive}/{directory}/{suffix}")
+}
+
 /// A path relative to the repository root.
 pub fn repo_path(rel: &str) -> PathBuf {
     repo_root().join(rel)

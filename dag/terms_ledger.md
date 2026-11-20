@@ -20,9 +20,9 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 23, `R4`: 16, `R5`: 12, `R6`: 22, `R7`: 21
 - Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 20, `R4`: 12, `R5`: 10, `R6`: 15, `R7`: 17
 - Catalog terms: 116 (`OPEN`: 90, retired: 26)
-- `S0_lean_core_host` holders: 1139
+- `S0_lean_core_host` holders: 1214
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 2511 open, 2153 ready
+- Open obligations (`next_owed`): 2485 open, 2127 ready
 
 ## Catalog
 
@@ -31,7 +31,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 41 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 31 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 69 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 1139 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 1214 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | NEEDED DER-14101 |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
@@ -111,7 +111,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | pg_r_gap_genesis_to_window_terms | OWE-06 | PRICED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |
 | phi1_coefficient_dichotomy | OWE-58 | DISCHARGED_PROOF_OBLIGATION | 1 | - | B-GEO | OPEN |
 | physical_unit_identification_terms | OWE-10309 | SUPPLIED_HOST_TERMS | 2 | - | B-PHYS | OPEN |
-| presentation_family_search_hardness_open_question | OWE-119 | OPEN_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
+| presentation_family_search_hardness_open_question | OWE-119 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | presentation_record_equality_terms | OWE-30 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14300 |
 | primitive_dyadic_root_tower_terms | OWE-49 | DISCHARGED_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | quarter_turn_invariance_terms | OWE-10301 | SUPPLIED_HOST_TERMS | 3 | - | B-PHYS | OPEN |

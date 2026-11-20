@@ -504,6 +504,13 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json -text
 /governance/tfqm/SCORING.md -text
 
+# Preserve the exact bytes audited by the ready-queue receipt checks.
+/dag/derivations/36_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md -text
+/dag/derivations/integration/ready_intake_25/iso_replay.json -text
+/dag/derivations/integration/ready_intake_25/qi3_lean_replay.json -text
+/dag/derivations/integration/ready_intake_50/odd_characteristic/MubPrimePowerOddCharacteristic.lean -text
+/dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json -text
+
 # Pinned TFQM inputs for the finite probability and variety tests.
 /dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt -text
 /dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json -text

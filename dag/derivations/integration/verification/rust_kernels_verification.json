@@ -5,7 +5,7 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "2fb5c1def4f09e6319d9df76296d80db582d0e7b12b1aa163965a6b2b253a236",
+    "code/rust/Cargo.toml": "6ba85530c4520781e30183b9c947c3bc475292e6396a1f525359238f12881c60",
     "code/rust/src/lib.rs": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
     "code/rust/tests/unit/test_kernels_unit.rs": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
@@ -23,11 +23,11 @@
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
     "date": "2026-11-20",
-    "on_top_of_commit": "7624a59a3fe20cb33584b065b2dbf1231af5f6db",
-    "toolchain": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "on_top_of_commit": "a96fc45c515d0c9fc261482d94babac8fab8420a",
+    "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
-      "cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
+      "cargo test --release --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial"
     ],
     "environment": "Linux x86_64, offline locked dependencies.",
     "exit_status": {
@@ -39,14 +39,14 @@
       "release": 11
     },
     "execution": {
-      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_source_layout/kernels_debug.txt",
-      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_source_layout/kernels_release.txt"
+      "debug": "dag/derivations/integration/verification/rust_kernels_rerecord_inquiry_workspace/kernels_debug.txt",
+      "release": "dag/derivations/integration/verification/rust_kernels_rerecord_inquiry_workspace/kernels_release.txt"
     },
-    "note": "Both profiles replayed the four recorded kernel targets after the Rust workspace layout changed."
+    "note": "Both profiles replayed the four kernel targets with inquiry-boundary and the migrated TFQM packages in the Rust workspace."
   },
   "supersedes": {
-    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_source_layout/previous_receipt.json",
-    "sha256": "ee1acfbf0fddaa65940093fc2fa5d58066aefa965a8ddc9ffa8f758fa8960c0b",
-    "why": "Retain the TFQM receipt and bind the new replay to the consolidated workspace manifest."
+    "path": "dag/derivations/integration/verification/rust_kernels_rerecord_inquiry_workspace/previous_receipt.json",
+    "sha256": "af702e82316cc64282d2970aa8cfd3565541cb5e54cd1276c28632683e7d8c11",
+    "why": "Preserve the earlier kernel receipt and record the runs against the current workspace manifest."
   }
 }

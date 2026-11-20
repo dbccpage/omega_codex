@@ -95,8 +95,7 @@ pub fn check_node_id_references(text: &str, valid_ids: &HashSet<String>, context
 }
 
 fn module_rel(module: &str) -> String {
-    let path = module.replace('.', "/");
-    format!("lean4/{path}.lean")
+    codex_check_common::lean_module_source(module)
 }
 
 /// Repository Lean sources in the transitive import closure of `module` (module excluded),
@@ -938,6 +937,8 @@ pub enum Runner {
     Bin { package: String, name: String },
     /// `cargo test --offline -p <package> --test <name> -- --nocapture` in `code/rust`.
     Test { package: String, name: String },
+    /// An integration test in the separate TFQM workspace.
+    TfqmCrateTest { name: String },
 }
 
 /// The integration tests of the inquiry-boundary workspace member.
@@ -972,6 +973,9 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
     let stem = |file: &str| file.rsplit_once('.').map(|(s, _)| s.to_string()).unwrap_or_else(|| file.to_string());
     if !check_rel.ends_with(".rs") {
         return None;
+    }
+    if let ["code", "rust", "tfqm", "tests", file] = parts.as_slice() {
+        return Some(Runner::TfqmCrateTest { name: stem(file) });
     }
     if is_cw_crate_test(check_rel) {
         return Some(Runner::Test { package: "inquiry-boundary".into(), name: stem(parts[parts.len() - 1]) });
@@ -1076,16 +1080,23 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
         Runner::Test { package, name } => {
             cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
         }
+        Runner::TfqmCrateTest { name } => {
+            cmd.args(["test", "--offline", "--test", name, "--", "--nocapture"])
+        }
+    };
+    let dir = match runner {
+        Runner::TfqmCrateTest { .. } => "code/rust/tfqm",
+        _ => "code/rust",
     };
     let out = cmd
-        .current_dir(root.join("code/rust"))
+        .current_dir(root.join(dir))
         .env("OMEGA_CODEX_ROOT", root)
         .output()
         .map_err(|e| format!("Check {check_rel}: cannot start cargo: {e}"))?;
     let stdout = String::from_utf8_lossy(&out.stdout).into_owned();
     let stderr = String::from_utf8_lossy(&out.stderr).into_owned();
     let skipped = match runner {
-        Runner::Test { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
+        Runner::Test { .. } | Runner::TfqmCrateTest { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
         Runner::Bin { .. } => 0,
     };
     Ok(CheckRun { exit_code: out.status.code().unwrap_or(-1), stdout, stderr, skipped })
@@ -1105,6 +1116,10 @@ mod tests {
     #[test]
     fn runner_of_a_direct_path() {
         let root = Path::new("/nowhere");
+        assert_eq!(
+            resolve_runner(root, "code/rust/tfqm/tests/ready_intake.rs"),
+            Some(Runner::TfqmCrateTest { name: "ready_intake".into() })
+        );
         assert_eq!(
             resolve_runner(root, "code/rust/src/checks/checks_g03/src/bin/check_cf_negative_mass.rs"),
             Some(Runner::Bin { package: "checks_g03".into(), name: "check_cf_negative_mass".into() })

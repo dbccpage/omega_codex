@@ -44,11 +44,13 @@ pub const CRITIQUES_PATH: &str = "dag/wdp_adversarial_critiques.json";
 pub const VERIFIED_EXECUTION: &str = "MUTATION_EXECUTION_VERIFIED";
 const ADV1_TAG: &str = "[Adversary 1 - Formal Soundness]";
 const ADV2_TAG: &str = "[Adversary 2 - Mechanization]";
-const META_STEMS: [&str; 4] = [
+const META_STEMS: [&str; 6] = [
     "check_primitive_difference",
     "check_admission_replay",
     "priced_observation_digests",
     "test_priced_observation_mutations",
+    "test_ready_intake_receipts",
+    "test_ready_followup_evidence",
 ];
 
 /// Forbidden phrases of the project claim hygiene rules, in match order. A space stands

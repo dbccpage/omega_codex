@@ -8400,6 +8400,46 @@
         "Computation.UnaryWitnessBudget"
       ],
       "receipt": "dag/derivations/08_spine/obligation_derivations/TapeWitnessGuard.json"
+    },
+    {
+      "module": "Reasoning.ReadyIntake",
+      "namespace": "Reasoning.ReadyIntake.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "CheapPhases.QutritWigner"
+      ],
+      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json"
+    },
+    {
+      "module": "Reasoning.RecoveredPassages",
+      "namespace": "Reasoning.RecoveredPassages.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "Derivation.TransitionTransport",
+        "RefinedSums",
+        "ConcreteHintDPO",
+        "ExplicitGraftLaws",
+        "ExplicitInputAction",
+        "GateIdeal",
+        "SymmetricGateQuotient"
+      ],
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json"
+    },
+    {
+      "module": "Reasoning.ReadyFollowup",
+      "namespace": "Reasoning.ReadyFollowup.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/ready_intake_25/ReadyFollowup.json"
     }
   ]
 }

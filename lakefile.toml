@@ -1065,7 +1065,10 @@ roots = [
   "Reasoning.ReportClosure",
   "Reasoning.SummarySufficiency",
   "Reasoning.ContextualInconsistency",
-  "Reasoning.JointErrorLineage"
+  "Reasoning.JointErrorLineage",
+  "Reasoning.ReadyIntake",
+  "Reasoning.RecoveredPassages",
+  "Reasoning.ReadyFollowup"
 ]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
@@ -1117,3 +1120,23 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "RaveraDfmTree"
 srcDir = "lean4"
+
+[[lean_lib]]
+name = "RecoveryRegime"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+roots = ["Derivation.Basic", "Derivation.CountTransport", "Derivation.TransitionTransport"]
+
+[[lean_lib]]
+name = "RecoveryExactRat"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+roots = ["ExactRat", "ExactRat.Basic", "ExactRat.Laws", "ExactRat.Linear", "ExactRat.Poly"]
+
+[[lean_lib]]
+name = "RecoveryRefinedSums"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+roots = ["RefinedSums"]
+
+[[lean_lib]]
+name = "RecoveryWoland"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
+roots = ["ProtectedRewrite", "ConcretePromptRewrite", "ConcreteHintDPO", "GateIdeal", "PlanarTree", "SlotSelection", "ExplicitInputAction", "ExplicitGraftLaws", "SymmetricGateQuotient"]
