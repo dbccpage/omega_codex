@@ -1,0 +1,35 @@
+name = "tfqm_finite_hilbert"
+version = "0.1.0"
+defaultTargets = ["TFQMFiniteHilbert"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "TFQMFiniteHilbert"
+srcDir = ".."
+roots = [
+  "BornNormalization",
+  "BornPairingBoundary",
+  "BornRedundancy",
+  "ContinuousDynamicsFork",
+  "Core",
+  "DualWitness",
+  "FiniteDensity",
+  "FiniteHilbertBoundary",
+  "FiniteQM",
+  "FreeLinearization",
+  "GaussianMatrixRecoveryLift",
+  "HWKernel",
+  "HilbertWalkPhaseBlindPresentation",
+  "InnerProductAdmission",
+  "InterferenceNonDescent",
+  "IrreversibleFork",
+  "PermutationUnitary",
+  "PhaseFiber",
+  "ReversibilityGate",
+  "TensorCompositionBoundary",
+  "Z4ModuleOperatorAlgebra",
+]

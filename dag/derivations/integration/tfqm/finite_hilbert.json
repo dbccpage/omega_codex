@@ -1,0 +1,2828 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "omega_comparison_revision": "1dfd262a40830e6fafd992d96fb447c8168513d6",
+  "source_graph": "dag/derivation_dag.json",
+  "source_graph_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "stage": "FINITE_HILBERT",
+  "records": [
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0289"
+      ],
+      "f004_refs": [
+        "external:sha256:3d54cf7a00df90ccd0226c21690d44e3891f48ddcbb01061034f7839b4121cbd",
+        "external:unlocated"
+      ],
+      "id": "TFQ-0289",
+      "lean4": [
+        "lean4/FiniteDensity.lean"
+      ],
+      "local_id": "A03-011",
+      "name": "Diagonal density with coherences unfixed",
+      "obligation": "Keep diagonal residual weights as a trace-one population shadow and import any off-diagonal coherence.",
+      "parent_id": "TFQ-0288",
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "code/rust/src/qm/campaigns/density_matrix.rs"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_012_density_matrices_as_diagonal_residual_weights.md reads a finite residual-weight distribution as a diagonal density: nonnegative diagonal, trace one, and purity equal to the sum of squared weights. The finite obligation is that diagonal carrier and the purity number computed from the weights alone. Off-diagonal coherences are not fixed by the weights. The note calls them the same non-forced lift that the Born paper found for a Hilbert encoding, so coherence is an import. The claim ledger points at a mechanization name that this record does not replay. AuthorityEffect is None.",
+      "uuid": "ee30af94-3251-5b9f-b3de-57e7872f0af7"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0297"
+      ],
+      "f004_refs": [
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "id": "TFQ-0297",
+      "lean4": [],
+      "local_id": "A03-019",
+      "name": "Inner-product admission slot is still a stub",
+      "obligation": "Fill or keep open the QM_200 admission slot before any unique inner product is asserted.",
+      "parent_id": "TFQ-0296",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [
+        "absent: no local rust twin located for external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_200_inner_product_admission.md is an internal draft whose status box says it does not derive continuum quantum mechanics and mints no authority. The claim ledger header marks QM_200-C0 as a reserved band slot with stub status. The finite obligation is therefore still open: name the sesquilinear form, the coefficient pack, and the failure mode when a second Gram form disagrees. Until that slot is filled, the inner-product import in the previous node has no separate paper discharge beyond the boundary text in qm_122.",
+      "uuid": "7d6b3d86-d7ce-555b-a966-e0022e96a5ea"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0298"
+      ],
+      "f004_refs": [
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "id": "TFQ-0298",
+      "lean4": [],
+      "local_id": "A03-020",
+      "name": "Bra-ket section remains non-canonical",
+      "obligation": "Declare any bra-ket section explicitly and leave the QM_201 slot open while it is only a stub.",
+      "parent_id": "TFQ-0297",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [
+        "absent: no local rust twin located for external:sha256:d58eb2c1f4ae2ac65cc7145554cd2a5c955e096776c1f6d9daafb2065b14450e"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_201_braket_section_admission.md titles the bra-ket section non-canonical. Its status box says the draft does not derive continuum quantum mechanics and mints no authority. The claim ledger marks QM_201-C0 as a reserved band slot with stub status. The finite obligation is a chosen section of the ray: a representative vector for each projective class, with the residual freedom written down. quantum_state.rs keeps an exact ray over Gaussian rationals that is not normalized, and computes scale-free ratios, which is a different choice from a unit-section convention. No file in this slice forces one section.",
+      "uuid": "0caa67d2-2335-5565-bec4-226dc8799730"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:49250fc3940b574236fe8aeb8acabb9673af35fe28f17474e9deb52ecd18a713"
+      ],
+      "existing_derivation_dag_ids": [
+        "L1-QM020-THM6-P2-GLEASON",
+        "FQ-GAP-BORN-UNIQUENESS-GLEASON"
+      ],
+      "f004_refs": [
+        "external:sha256:74046b0efe38f01395d5f235a0fa215252b7f1dc2490116c9539133d530fd1bc",
+        "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+        "external:unlocated",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0307",
+      "lean4": [
+        "lean4/FiniteQM.lean",
+        "lean4/BornNormalization.lean"
+      ],
+      "local_id": "A03-029",
+      "name": "Gleason route for dimension at least three",
+      "obligation": "Import Gleason hypotheses for n at least 3 and keep the two-label host below that bar.",
+      "parent_id": "TFQ-0306",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/reviews/20261019_next_ten_audit/review_result.json",
+        "dag/derivations/evidence/results/L1-QM020-THM6-P2-GLEASON/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "GAP",
+      "rust": [],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "Gleason for dimension n at least 3 is an import. In qm_020_born_normalization_and_conditional_hilbert_lift.md the section labeled Theorem 6, part 2, cites a Gleason route under frame-function hypotheses and says dimension 2 needs a further POVM or continuity strengthening. qm_122_finite_hilbert_boundary_from_primitive_difference.md records that a two-label host fails the dimension extra and that uniqueness at n at least 3 stays imported. The claim ledger calls that a dim-2 obstruction, not a bridge to the full package. derivation_dag.json records L1-QM020-THM6-P2-GLEASON and FQ-GAP-BORN-UNIQUENESS-GLEASON.",
+      "uuid": "1b78f444-5650-5192-b56b-a321c7702ee0"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0308"
+      ],
+      "f004_refs": [
+        "external:unlocated",
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "id": "TFQ-0308",
+      "lean4": [
+        "lean4/FiniteQM.lean"
+      ],
+      "local_id": "A03-030",
+      "name": "Born-uniqueness band slot is still a stub",
+      "obligation": "Leave the QM_204 slot open while it is only a reserved band, and do not promote it.",
+      "parent_id": "TFQ-0307",
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_204_born_uniqueness_import_boundary.md and its claim ledger leave QM_204-C0 as a reserved band slot with stub status. The finite obligation is open: the boundary is named, and the slot does not yet carry a self-contained finite certificate separating redundant normalization from uniqueness. Until that slot is written, the working statement stays the conditional section in qm_020 and the leftover list in qm_122, not a new discharge. FiniteQM.lean separates five rational import predicates by countermodels, which is a different and narrower check than Gleason at n at least 3. AuthorityEffect is None.",
+      "uuid": "462d8349-de7a-5c7a-b0d0-09e386b22fa7"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:eb788c5f48e4cc2ea2d3abdd7c4c0aaebe0b2b2edd084d6daf463e27df848c8b"
+      ],
+      "existing_derivation_dag_ids": [
+        "L1-QM121-LADDER-RUNGS-2-6"
+      ],
+      "f004_refs": [
+        "external:unlocated",
+        "external:unlocated",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0309",
+      "lean4": [
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_inner_conj_symm",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_normSq_nonneg",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_sum_one",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_scale_invariant",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+      ],
+      "local_id": "A03-031",
+      "name": "Ingredient ladder stops before the imported ceiling",
+      "obligation": "Climb only the recorded rungs and import the complex carrier, Born uniqueness, and the continuum ceiling.",
+      "parent_id": "TFQ-0308",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-QM121-LADDER-RUNGS-2-6/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "code/rust/src/qm/campaigns/density_matrix.rs",
+        "absent: no local rust twin located for external:sha256:a2c0d7450948662c89ffb80f0ebcfa02f1f013179a207d3d24db3421e81e84c6"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_121_the_finite_qm_ingredient_ladder.md assembles six rungs: l1 normalization with a redundant Born square, diagonal density, population channels, a path-sum as a matrix power, superposition as a phase-blind fiber, and interference as a cross term no l1 functional computes. The finite obligation is the stop-line the paper names. The claim ledger says the note introduces no new mathematics and that the ceiling imports are the complex and circle carrier, Born-quadratic uniqueness, and the continuum limit. derivation_dag.json records L1-QM121-LADDER-RUNGS-2-6.",
+      "uuid": "83bb1418-f2f1-5b42-b0ce-c3d7fbdcc095"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9"
+      ],
+      "existing_derivation_dag_ids": [
+        "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE"
+      ],
+      "f004_refs": [
+        "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+        "external:unlocated"
+      ],
+      "id": "TFQ-0310",
+      "lean4": [
+        "lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent",
+        "lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction",
+        "lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq"
+      ],
+      "local_id": "A03-032",
+      "name": "Finite Hilbert boundary from a presented carrier",
+      "obligation": "Keep the finite report walk inside its fence and list every Hilbert ingredient that is still extra.",
+      "parent_id": "TFQ-0309",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE/reviews/20261021_batch01a_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "absent: no local rust twin located for external:sha256:a2c0d7450948662c89ffb80f0ebcfa02f1f013179a207d3d24db3421e81e84c6",
+        "absent: no local rust twin located for external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_122_finite_hilbert_boundary_from_primitive_difference.md starts from a finite list of report labels. Hilbert space is not part of that picture. Complex amplitudes, inner products, and continuous time count as smuggling unless listed as extra assumptions. The finite obligation is the walk's fence, quoted by the claim ledger as QM-122-C0: the paper does not derive quantum mechanics, Hilbert space, uniqueness of the Born square, tensor uniqueness, channels, or continuous time. A reversible report update extends to an isometry of the admitted finite module, and the paper says that is not a Hilbert-space unitary.",
+      "uuid": "4464a24c-50b8-59df-817c-e4b35e1f2ae2"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics",
+        "F002"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:b4ded5af7203501488fee5e61c915a8d553f0f71a6a3ff5b07969cfda8abaa07"
+      ],
+      "existing_derivation_dag_ids": [
+        "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED"
+      ],
+      "f004_refs": [
+        "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+        "external:unlocated",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0311",
+      "lean4": [
+        "lean4/FiniteQM.lean",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_unitary_over_Q_i",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_co_unitary_over_Q_i",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_rat_sq_eq_two",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matNAdj_involutive",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_adj",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_mul",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+      ],
+      "local_id": "A03-033",
+      "name": "Ordinary matrix algebra over C is not recovered",
+      "obligation": "Do not identify finite Gauss-integer matrices with ordinary M_n(C).",
+      "parent_id": "TFQ-0310",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-QM122-LEFTOVER-MNC-NOT-RECOVERED/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "GAP",
+      "rust": [],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "Ordinary M_n(C) is not recovered. qm_122_finite_hilbert_boundary_from_primitive_difference.md says a scoped endomorphism algebra on a finite enumerated report set with Gaussian-integer coefficients is not the matrix algebra over the complex numbers. Gauss integers are not a field, a self-adjoint matrix over them need not have an eigenvalue in that ring, and completeness of the complex numbers is not obtained from invertibility inside the stand-in. The claim ledger lists the remaining matrix-algebra object as still open in that sense. derivation_dag.json records L1-QM122-LEFTOVER-MNC-NOT-RECOVERED.",
+      "uuid": "5c9c66f8-9249-568a-90cf-f55d0e515d0a"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9"
+      ],
+      "existing_derivation_dag_ids": [
+        "L1-QM122-CIRCLE-SELECTOR-BOUNDARY",
+        "L1-QM122-BORN-PAIRING-NONUNIQUE"
+      ],
+      "f004_refs": [
+        "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+        "external:unlocated",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0312",
+      "lean4": [
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+      ],
+      "local_id": "A03-034",
+      "name": "Four necessity verdicts stay open beside the matrix gap",
+      "obligation": "Leave CPTP, Hilbert-tensor uniqueness, the circle, and a Python dual as open necessity verdicts.",
+      "parent_id": "TFQ-0311",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-QM122-BORN-PAIRING-NONUNIQUE/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+        "dag/derivations/evidence/results/L1-QM122-CIRCLE-SELECTOR-BOUNDARY/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_122_finite_hilbert_boundary_from_primitive_difference.md, in the drop-one census, still marks four necessity verdicts open after the matrix gap is stated: CPTP channels, uniqueness of a Hilbert tensor, the circle group, and a Python dual of the named Lean statements. Gleason uniqueness at n at least 3 is the separate gap already recorded. The finite obligation here is not to upgrade those four open verdicts because a later finish table pairs them with host facts. The paper says that finish table is not a necessity theorem.",
+      "uuid": "791b42e4-6447-5e86-b8d6-44203ea1dad6"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0313"
+      ],
+      "f004_refs": [
+        "external:unlocated",
+        "external:unlocated",
+        "external:sha256:2e393bc68d356a66b8ea89d908dba76cea0bc184d2addd2d2a78d5463460f3b2",
+        "dag/derivations/independent/tfq-0313.md",
+        "dag/derivations/09_finite_hilbert/checks/tfq-0313.py",
+        "lean4/Z4ModuleOperatorAlgebra.lean",
+        "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json"
+      ],
+      "id": "TFQ-0313",
+      "lean4": [
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_on",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_on",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_additive",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_additive",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_homogeneous",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_homogeneous",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matrix",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matrix",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_matrix",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_ne_ba",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matches_composition",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matches_composition",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.actions_differ_on_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.left_action_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.right_action_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_on_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonals_commute",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonal_product",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_not_scalar",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.coeff_char_four",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_lists_every_vector"
+      ],
+      "local_id": "A03-035",
+      "name": "Operator-algebra shadow slot is still a stub",
+      "obligation": "Keep the QM_202 operator-algebra slot open while the ledger row is only a stub. The checked fragment below is only the 16-element pair of endomorphisms of (Z/4Z)^2; it does not fill that slot. Checked slice (Lean 4 and an independent Python check), one 16-element module (Z/4Z)^2 only: The endomorphisms A = [[0, 1], [0, 0]] and B = [[0, 0], [1, 0]] are additive and (Z/4Z)-homogeneous. Their products are AB = [[1, 0], [0, 0]] and BA = [[0, 0], [0, 1]], and AB - BA = [[1, 0], [0, 3]], which is not the zero matrix. The diagonal pair diag(1, 2) and diag(3, 1) commute, with product diag(3, 2). A is not a scalar matrix. The coefficient ring satisfies 1+1+1+1 = 0 with 1 != 0. The Lean file does not identify that ring with the integers or the Gaussian integers. The QM_202 stub, continuum operator algebra, and any derivation from the qm_122 Gaussian-integer stand-in stay open.",
+      "parent_id": "TFQ-0312",
+      "python": [
+        "dag/derivations/09_finite_hilbert/checks/tfq-0313.py"
+      ],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "qm_202_operator_algebra_shadow.md is an internal draft. The status box says it does not derive continuum quantum mechanics and mints no authority. The claim ledger marks QM_202-C0 as a reserved band slot with stub status. The finite obligation is open: noncommuting endomorphisms of a finite module are not yet a written operator-algebra shadow in that slot. qm_004 already recorded that exact repairs inside one quotient class do not generate a noncommuting algebra, and qm_122 recovers Gaussian-integer matrices only as the scoped stand-in. Those neighboring records do not fill this stub. AuthorityEffect is None.",
+      "uuid": "716c1a44-4ef5-5283-bb68-a890eca66924"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics",
+        "F002"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:b4ded5af7203501488fee5e61c915a8d553f0f71a6a3ff5b07969cfda8abaa07"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0314"
+      ],
+      "f004_refs": [
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "id": "TFQ-0314",
+      "lean4": [],
+      "local_id": "A03-036",
+      "name": "Cochain lift still prices the Born law as an import",
+      "obligation": "Price the Born law and continuum Hilbert geometry as imports inside the cochain-lift note.",
+      "parent_id": "TFQ-0313",
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "absent: no local rust twin located for external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "The qm_206 cochain-lift paper file proposes a descent functor from finite cochain data to a finite-dimensional Hilbert state space and says the functor is neither full nor faithful. The finite obligation is the non-claim fence in that file: no physical quantum mechanics, continuum Hilbert geometry, or Born uniqueness is derived from first principles, and physical realization remains an imported interface under AuthorityEffect None. Its import ledger marks the Born rule and physical Hilbert geometry as refused in the role of a first-principles derivation.",
+      "uuid": "15d23e0b-c0b6-561f-9f0c-f9ba325baaa8"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics",
+        "F003"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:6d05310cee22614dcc62f1aa7f05a62186726cfb8fb84bbeae794d914805dc33"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0315"
+      ],
+      "f004_refs": [
+        "external:sha256:3d54cf7a00df90ccd0226c21690d44e3891f48ddcbb01061034f7839b4121cbd",
+        "external:sha256:b027b9d2b4ba2080f4056af3e23bb6ce4293c1273afa6002395639f13a66f60c"
+      ],
+      "id": "TFQ-0315",
+      "lean4": [
+        "lean4/FiniteDensity.lean",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
+      ],
+      "local_id": "A03-037",
+      "name": "Exact density, ray, and population shadow",
+      "obligation": "Validate exact finite densities separately from their classical population shadows.",
+      "parent_id": "TFQ-0314",
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [
+        "code/rust/src/qm/campaigns/density_matrix.rs",
+        "absent: no local rust twin located for external:sha256:d58eb2c1f4ae2ac65cc7145554cd2a5c955e096776c1f6d9daafb2065b14450e",
+        "absent: no local rust twin located for external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "density_matrix.rs accepts an exact density over Gaussian rationals only when it is Hermitian, positive semidefinite by an exact test, and of trace one, and it separates that operator from the population shadow of its diagonal. The finite obligation is that split. The shadow of a pure projector and the shadow of a classical mixture can agree while the coherences differ, and the module says those coherences are reported rather than dropped. quantum_state.rs keeps unnormalized rays and applies a declared squared-modulus rule for computational-basis weights.",
+      "uuid": "8d7a2934-8da6-5f6c-928a-c9d458c40a40"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:49250fc3940b574236fe8aeb8acabb9673af35fe28f17474e9deb52ecd18a713"
+      ],
+      "existing_derivation_dag_ids": [
+        "TFQ-0316"
+      ],
+      "f004_refs": [
+        "external:sha256:74046b0efe38f01395d5f235a0fa215252b7f1dc2490116c9539133d530fd1bc",
+        "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md"
+      ],
+      "id": "TFQ-0316",
+      "lean4": [
+        "lean4/FiniteDensity.lean",
+        "lean4/DualWitness.lean",
+        "lean4/DualWitness.lean::DualWitness.sesqPairList_conj_symm",
+        "lean4/DualWitness.lean::DualWitness.sesqNormSqList_pos_of_ne_zero",
+        "lean4/DualWitness.lean::DualWitness.gramBraSection_non_canonical"
+      ],
+      "local_id": "A03-038",
+      "name": "Package chapter states a conditional lift",
+      "obligation": "Use the F001 package as the floor match for a conditional lift, with the continuum Hilbert step still open.",
+      "parent_id": "TFQ-0315",
+      "python": [],
+      "record_status": "SOURCE_RECORD",
+      "rust": [],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "The package README in 001_from_primitive_difference_to_quantum_mechanics says the book does not derive quantum mechanics from primitive difference and that a finite Gauss-integer matrix algebra is not ordinary matrix algebra over the complex numbers. Chapter 2 is titled as the conditional Hilbert lift and Born normalization. The finite obligation of this node is to match that floor: F001.S000 coordinates the lift, and the chapter is a consolidation record, not a new existence argument. The README classifies steps as formal finite results, source claims, candidate mirrors, continuum interfaces, or open bridges.",
+      "uuid": "5961eb44-4f9e-5a02-8081-f9a5bf0e2293"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics",
+        "F003"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:6d05310cee22614dcc62f1aa7f05a62186726cfb8fb84bbeae794d914805dc33"
+      ],
+      "existing_derivation_dag_ids": [
+        "FQ-BORN-NORMALIZATION-REDUNDANCY",
+        "L1-QM020-THM1-DIRECT-NORMALIZATION"
+      ],
+      "f004_refs": [
+        "external:sha256:74046b0efe38f01395d5f235a0fa215252b7f1dc2490116c9539133d530fd1bc",
+        "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0317",
+      "lean4": [
+        "lean4/BornRedundancy.lean",
+        "lean4/BornNormalization.lean",
+        "lean4/FiniteQM.lean"
+      ],
+      "local_id": "A03-039",
+      "name": "Three Lean files stay on a narrow carrier",
+      "obligation": "Cite BornRedundancy, BornNormalization, and FiniteQM only inside the narrow statements they contain.",
+      "parent_id": "TFQ-0316",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/FQ-BORN-NORMALIZATION-REDUNDANCY/reviews/20261019_next_ten_audit/review_result.json",
+        "dag/derivations/evidence/results/L1-QM020-THM1-DIRECT-NORMALIZATION/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "python": [],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "The finite obligation is to read the three Lean files as narrow. BornRedundancy.lean works with rational lists: normalization, ray comparison, a coordinate sign defect, and row sparsity. Its header stays inside propositional extensionality, classical choice, and quotient soundness, and it does not express a complex modulus. BornNormalization.lean is a two-level natural-number diagonal density and a binary POVM sum. FiniteQM.lean is a degree-4 polynomial identity on the rational unit sphere and five 2-by-2 import-independence countermodels. None of the three is a finite Hilbert carrier with complex structure.",
+      "uuid": "00e5569d-d7d9-54f9-af6d-033630b0d8b3"
+    },
+    {
+      "coda_atlas_ids": [
+        "F001",
+        "F001.S000",
+        "F001.S000:001_from_primitive_difference_to_quantum_mechanics",
+        "F003"
+      ],
+      "coda_atlas_paths": [
+        "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+        "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6",
+        "external:sha256:aa96a8bb76ae8bc4e83571f57783f369b645332421db0e1fdd8a7d9cf333aac9",
+        "external:sha256:6d05310cee22614dcc62f1aa7f05a62186726cfb8fb84bbeae794d914805dc33"
+      ],
+      "existing_derivation_dag_ids": [
+        "L1-IMP-SQRT-FIELD",
+        "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY"
+      ],
+      "f004_refs": [
+        "external:sha256:74046b0efe38f01395d5f235a0fa215252b7f1dc2490116c9539133d530fd1bc",
+        "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b"
+      ],
+      "id": "TFQ-0318",
+      "lean4": [],
+      "local_id": "A03-040",
+      "name": "Float lift helper is not the exact embedding",
+      "obligation": "Do not treat the floating amplitude helper as the exact finite Hilbert embedding.",
+      "parent_id": "TFQ-0317",
+      "pfp_review_refs": [
+        "dag/derivations/evidence/results/L1-IMP-SQRT-FIELD/reviews/20261020_born_boundary_audit/delivery_review_result.json",
+        "dag/derivations/evidence/results/L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY/reviews/20261020_born_boundary_audit/delivery_review_result.json"
+      ],
+      "python": [
+        "absent: no local python twin located for atlas/quantum_foundations/_code/qm_020/code/qm_020_born_normalization_and_conditional_hilbert_lift_core.py",
+        "absent: no local python twin located for external:unlocated"
+      ],
+      "record_status": "OPEN_OBLIGATION",
+      "rust": [
+        "absent: no local rust twin located for external:sha256:2367d7d43e194cf155298ace7054041ae444c67ab6cd71f51cc12cfacda6f3d4",
+        "absent: no local rust twin located for external:sha256:d58eb2c1f4ae2ac65cc7145554cd2a5c955e096776c1f6d9daafb2065b14450e"
+      ],
+      "source_slice": "03",
+      "stage": "FINITE_HILBERT",
+      "summary": "The finite obligation is the mismatch between two lift helpers. The Python function l1_to_l2_amplitude_lift in the qm_020 core takes a floating square root and, when phases are omitted, returns a real nonnegative vector. mass_phase_embedding.rs refuses a missing phase, so it does not invent a phase convention, and it returns exact amplitudes only when every normalized weight is a rational square. Those are different contracts. A numeric check that squared moduli sum to one does not discharge the square-root gap, the complex-field gap, or Born uniqueness.",
+      "uuid": "5817230b-6be0-51b1-9a12-b070c82b6545"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "TFQ-0289",
+      "stage": "FINITE_HILBERT",
+      "status": "SOURCE_RECORD",
+      "source_status": "TFQ record_status SOURCE_RECORD (source slice 03)",
+      "statement": "qm_012_density_matrices_as_diagonal_residual_weights.md reads a finite residual-weight distribution as a diagonal density: nonnegative diagonal, trace one, and purity equal to the sum of squared weights. The finite obligation is that diagonal carrier and the purity number computed from the weights alone. Off-diagonal coherences are not fixed by the weights. The note calls them the same non-forced lift that the Born paper found for a Hilbert encoding, so coherence is an import. The claim ledger points at a mechanization name that this record does not replay. AuthorityEffect is None.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
+        "external:sha256:3d54cf7a00df90ccd0226c21690d44e3891f48ddcbb01061034f7839b4121cbd",
+        "external:unlocated"
+      ],
+      "lean": [
+        "lean4/FiniteDensity.lean"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/density_matrix.rs"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Keep diagonal residual weights as a trace-one population shadow and import any off-diagonal coherence.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0289",
+        "finite_hilbert"
+      ]
+    },
+    {
+      "id": "TFQ-0297",
+      "stage": "FINITE_HILBERT",
+      "status": "OPEN",
+      "source_status": "TFQ record_status OPEN_OBLIGATION (source slice 03)",
+      "statement": "qm_200_inner_product_admission.md is an internal draft whose status box says it does not derive continuum quantum mechanics and mints no authority. The claim ledger header marks QM_200-C0 as a reserved band slot with stub status. The finite obligation is therefore still open: name the sesquilinear form, the coefficient pack, and the failure mode when a second Gram form disagrees. Until that slot is filled, the inner-product import in the previous node has no separate paper discharge beyond the boundary text in qm_122.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0297_inner_product_admission_slot_is_still_a_stub.md",
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Fill or keep open the QM_200 admission slot before any unique inner product is asserted.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0297",
+        "finite_hilbert"
+      ]
+    },
+    {
+      "id": "TFQ-0298",
+      "stage": "FINITE_HILBERT",
+      "status": "OPEN",
+      "source_status": "TFQ record_status OPEN_OBLIGATION (source slice 03)",
+      "statement": "qm_201_braket_section_admission.md titles the bra-ket section non-canonical. Its status box says the draft does not derive continuum quantum mechanics and mints no authority. The claim ledger marks QM_201-C0 as a reserved band slot with stub status. The finite obligation is a chosen section of the ray: a representative vector for each projective class, with the residual freedom written down. quantum_state.rs keeps an exact ray over Gaussian rationals that is not normalized, and computes scale-free ratios, which is a different choice from a unit-section convention. No file in this slice forces one section.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0298_bra_ket_section_remains_non_canonical.md",
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Declare any bra-ket section explicitly and leave the QM_201 slot open while it is only a stub.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0298",
+        "finite_hilbert"
+      ]
+    },
+    {
+      "id": "TFQ-0308",
+      "stage": "FINITE_HILBERT",
+      "status": "OPEN",
+      "source_status": "TFQ record_status OPEN_OBLIGATION (source slice 03)",
+      "statement": "qm_204_born_uniqueness_import_boundary.md and its claim ledger leave QM_204-C0 as a reserved band slot with stub status. The finite obligation is open: the boundary is named, and the slot does not yet carry a self-contained finite certificate separating redundant normalization from uniqueness. Until that slot is written, the working statement stays the conditional section in qm_020 and the leftover list in qm_122, not a new discharge. FiniteQM.lean separates five rational import predicates by countermodels, which is a different and narrower check than Gleason at n at least 3. AuthorityEffect is None.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0308_born_uniqueness_band_slot_is_still_a_stub.md",
+        "external:unlocated",
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "lean": [
+        "lean4/FiniteQM.lean"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Leave the QM_204 slot open while it is only a reserved band, and do not promote it.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0308",
+        "finite_hilbert"
+      ]
+    },
+    {
+      "id": "TFQ-0313",
+      "stage": "FINITE_HILBERT",
+      "status": "OPEN",
+      "source_status": "TFQ record_status OPEN_OBLIGATION (source slice 03)",
+      "statement": "qm_202_operator_algebra_shadow.md is an internal draft. The status box says it does not derive continuum quantum mechanics and mints no authority. The claim ledger marks QM_202-C0 as a reserved band slot with stub status. The finite obligation is open: noncommuting endomorphisms of a finite module are not yet a written operator-algebra shadow in that slot. qm_004 already recorded that exact repairs inside one quotient class do not generate a noncommuting algebra, and qm_122 recovers Gaussian-integer matrices only as the scoped stand-in. Those neighboring records do not fill this stub. AuthorityEffect is None.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0313_operator_algebra_shadow_slot_is_still_a_stub.md",
+        "external:unlocated",
+        "external:unlocated",
+        "external:sha256:2e393bc68d356a66b8ea89d908dba76cea0bc184d2addd2d2a78d5463460f3b2",
+        "dag/derivations/independent/tfq-0313.md",
+        "dag/derivations/09_finite_hilbert/checks/tfq-0313.py",
+        "lean4/Z4ModuleOperatorAlgebra.lean",
+        "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json"
+      ],
+      "lean": [
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_on",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_on",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_additive",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_additive",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_homogeneous",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.B_homogeneous",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matrix",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matrix",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_matrix",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_ne_ba",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ab_matches_composition",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.ba_matches_composition",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.actions_differ_on_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.left_action_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.right_action_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.commutator_on_e0",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonals_commute",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.diagonal_product",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.A_not_scalar",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.coeff_char_four",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_has_sixteen_vectors",
+        "lean4/Z4ModuleOperatorAlgebra.lean::Z4ModuleOperatorAlgebra.module_lists_every_vector"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Keep the QM_202 operator-algebra slot open while the ledger row is only a stub. The checked fragment below is only the 16-element pair of endomorphisms of (Z/4Z)^2; it does not fill that slot. Checked slice (Lean 4 and an independent Python check), one 16-element module (Z/4Z)^2 only: The endomorphisms A = [[0, 1], [0, 0]] and B = [[0, 0], [1, 0]] are additive and (Z/4Z)-homogeneous. Their products are AB = [[1, 0], [0, 0]] and BA = [[0, 0], [0, 1]], and AB - BA = [[1, 0], [0, 3]], which is not the zero matrix. The diagonal pair diag(1, 2) and diag(3, 1) commute, with product diag(3, 2). A is not a scalar matrix. The coefficient ring satisfies 1+1+1+1 = 0 with 1 != 0. The Lean file does not identify that ring with the integers or the Gaussian integers. The QM_202 stub, continuum operator algebra, and any derivation from the qm_122 Gaussian-integer stand-in stay open.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0313",
+        "finite_hilbert"
+      ]
+    },
+    {
+      "id": "TFQ-0314",
+      "stage": "FINITE_HILBERT",
+      "status": "SOURCE_RECORD",
+      "source_status": "TFQ record_status SOURCE_RECORD (source slice 03)",
+      "statement": "The qm_206 cochain-lift paper file proposes a descent functor from finite cochain data to a finite-dimensional Hilbert state space and says the functor is neither full nor faithful. The finite obligation is the non-claim fence in that file: no physical quantum mechanics, continuum Hilbert geometry, or Born uniqueness is derived from first principles, and physical realization remains an imported interface under AuthorityEffect None. Its import ledger marks the Born rule and physical Hilbert geometry as refused in the role of a first-principles derivation.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0314_cochain_lift_still_prices_the_born_law_as_an_import.md",
+        "external:unlocated",
+        "external:unlocated"
+      ],
+      "lean": [],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Price the Born law and continuum Hilbert geometry as imports inside the cochain-lift note.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0314",
+        "finite_hilbert"
+      ]
+    },
+    {
+      "id": "TFQ-0315",
+      "stage": "FINITE_HILBERT",
+      "status": "SOURCE_RECORD",
+      "source_status": "TFQ record_status SOURCE_RECORD (source slice 03)",
+      "statement": "density_matrix.rs accepts an exact density over Gaussian rationals only when it is Hermitian, positive semidefinite by an exact test, and of trace one, and it separates that operator from the population shadow of its diagonal. The finite obligation is that split. The shadow of a pure projector and the shadow of a classical mixture can agree while the coherences differ, and the module says those coherences are reported rather than dropped. quantum_state.rs keeps unnormalized rays and applies a declared squared-modulus rule for computational-basis weights.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md",
+        "external:sha256:3d54cf7a00df90ccd0226c21690d44e3891f48ddcbb01061034f7839b4121cbd",
+        "external:sha256:b027b9d2b4ba2080f4056af3e23bb6ce4293c1273afa6002395639f13a66f60c"
+      ],
+      "lean": [
+        "lean4/FiniteDensity.lean",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
+        "lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
+      ],
+      "rust": [
+        "code/rust/src/qm/campaigns/density_matrix.rs"
+      ],
+      "imported_structure": [],
+      "bottleneck": "Validate exact finite densities separately from their classical population shadows.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0315",
+        "finite_hilbert",
+        "alias:MUB6-DERIV-027"
+      ]
+    },
+    {
+      "id": "TFQ-0316",
+      "stage": "FINITE_HILBERT",
+      "status": "SOURCE_RECORD",
+      "source_status": "TFQ record_status SOURCE_RECORD (source slice 03)",
+      "statement": "The package README in 001_from_primitive_difference_to_quantum_mechanics says the book does not derive quantum mechanics from primitive difference and that a finite Gauss-integer matrix algebra is not ordinary matrix algebra over the complex numbers. Chapter 2 is titled as the conditional Hilbert lift and Born normalization. The finite obligation of this node is to match that floor: F001.S000 coordinates the lift, and the chapter is a consolidation record, not a new existence argument. The README classifies steps as formal finite results, source claims, candidate mirrors, continuum interfaces, or open bridges.",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md",
+        "external:sha256:74046b0efe38f01395d5f235a0fa215252b7f1dc2490116c9539133d530fd1bc",
+        "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md"
+      ],
+      "lean": [
+        "lean4/FiniteDensity.lean",
+        "lean4/DualWitness.lean",
+        "lean4/DualWitness.lean::DualWitness.sesqPairList_conj_symm",
+        "lean4/DualWitness.lean::DualWitness.sesqNormSqList_pos_of_ne_zero",
+        "lean4/DualWitness.lean::DualWitness.gramBraSection_non_canonical"
+      ],
+      "rust": [],
+      "imported_structure": [],
+      "bottleneck": "Use the F001 package as the floor match for a conditional lift, with the continuum Hilbert step still open.",
+      "tags": [
+        "unified-dag",
+        "TFQ-0316",
+        "finite_hilbert"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "UDG-R-TFQ-0289",
+      "inputs": [
+        "TFQ-0288"
+      ],
+      "output": "TFQ-0289",
+      "status": "RECORD_PARENT",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0297",
+      "inputs": [
+        "L1-IMP-HILBERT-INNER-PRODUCT"
+      ],
+      "output": "TFQ-0297",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0297_inner_product_admission_slot_is_still_a_stub.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0298",
+      "inputs": [
+        "TFQ-0297"
+      ],
+      "output": "TFQ-0298",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0298_bra_ket_section_remains_non_canonical.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0308",
+      "inputs": [
+        "L1-QM020-THM6-P2-GLEASON"
+      ],
+      "output": "TFQ-0308",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0308_born_uniqueness_band_slot_is_still_a_stub.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0313",
+      "inputs": [
+        "L1-QM122-CIRCLE-SELECTOR-BOUNDARY"
+      ],
+      "output": "TFQ-0313",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0313_operator_algebra_shadow_slot_is_still_a_stub.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0314",
+      "inputs": [
+        "TFQ-0313"
+      ],
+      "output": "TFQ-0314",
+      "status": "RECORD_PARENT",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0314_cochain_lift_still_prices_the_born_law_as_an_import.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0315",
+      "inputs": [
+        "TFQ-0314"
+      ],
+      "output": "TFQ-0315",
+      "status": "RECORD_PARENT",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0316",
+      "inputs": [
+        "TFQ-0315"
+      ],
+      "output": "TFQ-0316",
+      "status": "RECORD_PARENT",
+      "source": [
+        "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md"
+      ]
+    }
+  ],
+  "external_route_nodes": [
+    "L1-IMP-HILBERT-INNER-PRODUCT",
+    "L1-QM020-THM6-P2-GLEASON",
+    "L1-QM122-CIRCLE-SELECTOR-BOUNDARY",
+    "TFQ-0288"
+  ],
+  "cross_stage_record_bindings": [
+    {
+      "record": "TFQ-0307",
+      "targets": [
+        {
+          "node": "L1-QM020-THM6-P2-GLEASON",
+          "stage": "L1_TO_L2",
+          "status": "IMPORTED_ASSUMPTION"
+        },
+        {
+          "node": "FQ-GAP-BORN-UNIQUENESS-GLEASON",
+          "stage": "FINITE_QM_CORE",
+          "status": "CONDITIONAL"
+        }
+      ]
+    },
+    {
+      "record": "TFQ-0309",
+      "targets": [
+        {
+          "node": "L1-QM121-LADDER-RUNGS-2-6",
+          "stage": "L1_TO_L2",
+          "status": "COMPUTATIONALLY_CHECKED"
+        }
+      ]
+    },
+    {
+      "record": "TFQ-0310",
+      "targets": [
+        {
+          "node": "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE",
+          "stage": "L1_TO_L2",
+          "status": "PROVED_LEAN"
+        }
+      ]
+    },
+    {
+      "record": "TFQ-0311",
+      "targets": [
+        {
+          "node": "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED",
+          "stage": "L1_TO_L2",
+          "status": "OPEN"
+        }
+      ]
+    },
+    {
+      "record": "TFQ-0312",
+      "targets": [
+        {
+          "node": "L1-QM122-CIRCLE-SELECTOR-BOUNDARY",
+          "stage": "L1_TO_L2",
+          "status": "COMPUTATIONALLY_CHECKED"
+        },
+        {
+          "node": "L1-QM122-BORN-PAIRING-NONUNIQUE",
+          "stage": "L1_TO_L2",
+          "status": "COMPUTATIONALLY_CHECKED"
+        }
+      ]
+    },
+    {
+      "record": "TFQ-0317",
+      "targets": [
+        {
+          "node": "FQ-BORN-NORMALIZATION-REDUNDANCY",
+          "stage": "FINITE_QM_CORE",
+          "status": "PROVED_LEAN"
+        },
+        {
+          "node": "L1-QM020-THM1-DIRECT-NORMALIZATION",
+          "stage": "L1_TO_L2",
+          "status": "PROVED_LEAN"
+        }
+      ]
+    },
+    {
+      "record": "TFQ-0318",
+      "targets": [
+        {
+          "node": "L1-IMP-SQRT-FIELD",
+          "stage": "L1_TO_L2",
+          "status": "IMPORTED_ASSUMPTION"
+        },
+        {
+          "node": "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY",
+          "stage": "L1_TO_L2",
+          "status": "PROVED_PROSE"
+        }
+      ]
+    }
+  ],
+  "edge_semantics": [
+    "A route requires all of its inputs and yields its output.",
+    "Routes with the same output are alternatives.",
+    "GAP_NO_DERIVATION marks a join that the sources assert but do not derive; it carries no source.",
+    "CONDITIONAL_ON_IMPORT marks a join that holds once the named imported structure is supplied.",
+    "see_also on a node lists nodes from other segments that cover the same question under a different source.",
+    "RECORD_PARENT marks the TFQ tree link from a record to its parent record; it asserts reading order, not a derivation."
+  ],
+  "status_legend": {
+    "ADMITTED_PRIMITIVE": "posited as an input of the programme, not derived",
+    "DEFINITION": "a definition in the cited source",
+    "PROVED_PROSE": "a prose proof in the cited source; no Lean artifact",
+    "PROVED_LEAN": "a named Lean declaration exists in the checkout and the source cites it; elaboration was not re-run here",
+    "COMPUTATIONALLY_CHECKED": "an exact finite computation or Rust/Python control; not a proof for the general statement",
+    "CONDITIONAL": "holds under a stated hypothesis that the source does not discharge",
+    "IMPORTED_ASSUMPTION": "structure supplied from outside the derivation and named as such",
+    "OPEN": "unproved, unwritten, or a proposal whose pull request is not merged",
+    "REFUTED": "refuted in the cited source",
+    "SOURCE_RECORD": "a step the cited source records, or a fence label from a TFQ source slice; the DAG assigns it no derivation status"
+  },
+  "source_files": {
+    "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md": {
+      "source_blob": "7817eca908cc04089b25730d4323a6b173847e78",
+      "destination": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "destination_blob": "a9db4d4ea6bee39ef93723f7a3d67a59cda28946"
+    },
+    "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md": {
+      "source_blob": "b96fc00a16952ffed39961114dc21ea7f4135cfa",
+      "destination": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "destination_blob": "a714db75c47f52f95dce82e4bf0b352faf786795"
+    },
+    "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md": {
+      "source_blob": "339c8c4fe93c83dda77604ba73786037f0852f05",
+      "destination": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "destination_blob": "3e6b18c8a5049ee309a225b1891e29d6cbdd4e46"
+    },
+    "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md": {
+      "source_blob": "7dd27e0b1040cce25dc17ff28be894f13e1dbefa",
+      "destination": "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+      "destination_blob": "77def88b2efd0fcc07b51097e94ccc90be22c847"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md": {
+      "source_blob": "7dee5fa4300cabddf32d0535822749740869ef51",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
+      "destination_blob": "8afbe0d0560ede5d1a01eb26577f7f0acb0c8975"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0297_inner_product_admission_slot_is_still_a_stub.md": {
+      "source_blob": "9aa0a70e7ac09d33d210f2104779919544cb6e4d",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0297_inner_product_admission_slot_is_still_a_stub.md",
+      "destination_blob": "4e2971d1766dfccaf78d2a0e0e83ba437b02b4d9"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0298_bra_ket_section_remains_non_canonical.md": {
+      "source_blob": "ff06483524bbd74a0c25171f3bbd07f133035eef",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0298_bra_ket_section_remains_non_canonical.md",
+      "destination_blob": "bd5d65ec06c096b152f3190ff57c1f2d88a432d1"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md": {
+      "source_blob": "12fdc8f605829a85db39d472a2293986c45692b4",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "destination_blob": "d9ad805a7972c4ba079de0654eb5854b5e92d9ae"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0308_born_uniqueness_band_slot_is_still_a_stub.md": {
+      "source_blob": "245b015232ad954b4301971f6aa13097d7f76240",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0308_born_uniqueness_band_slot_is_still_a_stub.md",
+      "destination_blob": "63d7af29a082866870698fce38df53680f0a8146"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md": {
+      "source_blob": "36234b1ffb831387c6b7c1cb3d6ec372bd1e7e1d",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "destination_blob": "dbbf83bfba8530cf9e14a22f70e793e080f7bc48"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md": {
+      "source_blob": "b60b7a09f22d5669d82be8ae8cc0a2696713670d",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "destination_blob": "1e107d5818bd5922358352261136ecc647a14225"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md": {
+      "source_blob": "571a93c44efb5479281f36dcfde810e1a49b7597",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "destination_blob": "02ad3062d2533aaeecb1303748dddece7bcea638"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md": {
+      "source_blob": "72c3dfe258911e4a5758b2f726f77de6c98e453b",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "destination_blob": "77eafa2a4aeff5d105edd63869c5935a1ebdb587"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0313_operator_algebra_shadow_slot_is_still_a_stub.md": {
+      "source_blob": "3ec4d27de2bd2a05af7052185710baff7663eb96",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0313_operator_algebra_shadow_slot_is_still_a_stub.md",
+      "destination_blob": "3ec4d27de2bd2a05af7052185710baff7663eb96"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0314_cochain_lift_still_prices_the_born_law_as_an_import.md": {
+      "source_blob": "0a49a85f8c40e85ff5bcdba0542161b706eb3c38",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0314_cochain_lift_still_prices_the_born_law_as_an_import.md",
+      "destination_blob": "dbcd96b0283acad667ec54a24d4f127f323f9b6c"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md": {
+      "source_blob": "3f9a72950873e331e6058f5553d9a2685c73a16e",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md",
+      "destination_blob": "a0d75d91cb8e79d60675fa8bab5e6ad3e9f43867"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md": {
+      "source_blob": "9b40358de5632542d819020105da6f307dcabd45",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md",
+      "destination_blob": "718b77655da775f5a37bd35759193b313314e735"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md": {
+      "source_blob": "483f28345e3886c304b54872a6a83c7ddb0a5aab",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "destination_blob": "d61b8f0df0e06b13d42d87fe3993afeaa8b595f1"
+    },
+    "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md": {
+      "source_blob": "68012e8f00f4a6053b8bef437bc21474da3986fe",
+      "destination": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "destination_blob": "c5bba31a9bb81b4747fbeefff31237872dec6c07"
+    },
+    "atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml": {
+      "source_blob": "842c7af07b3b4a8efd4dca6a2c064ae69348d289",
+      "destination": "atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "destination_blob": "842c7af07b3b4a8efd4dca6a2c064ae69348d289"
+    },
+    "dag/derivations/independent/tfq-0313.md": {
+      "source_blob": "3354f3727489feed52fcc6bc3e34d501474b8c38",
+      "destination": "dag/derivations/independent/tfq-0313.md",
+      "destination_blob": "3354f3727489feed52fcc6bc3e34d501474b8c38"
+    },
+    "dag/derivations/09_finite_hilbert/checks/tfq-0313.contract.score.yaml": {
+      "source_blob": "621dbbe193b149cbbc11b5212ad52c5ef62f541c",
+      "destination": "dag/derivations/09_finite_hilbert/checks/tfq-0313.contract.score.yaml",
+      "destination_blob": "621dbbe193b149cbbc11b5212ad52c5ef62f541c"
+    },
+    "code/rust/src/qm/campaigns/density_matrix.rs": {
+      "source_blob": "32e50477dba1de0a16507a343a95200f1b590500",
+      "destination": "code/rust/src/tfqm_import/qm/campaigns/density_matrix.rs",
+      "destination_blob": "32e50477dba1de0a16507a343a95200f1b590500"
+    },
+    "code/rust/src/qm/exact_token.rs": {
+      "source_blob": "570df7c82d239b5e20daf13c0fefbe76285a2e82",
+      "destination": "code/rust/src/tfqm_import/qm/exact_token.rs",
+      "destination_blob": "570df7c82d239b5e20daf13c0fefbe76285a2e82"
+    },
+    "lean4/BornNormalization.lean": {
+      "source_blob": "065d7db7f3c82decf809774f5482f2f6e7ce1edb",
+      "destination": "lean4/BornNormalization.lean",
+      "destination_blob": "065d7db7f3c82decf809774f5482f2f6e7ce1edb"
+    },
+    "lean4/BornNormalization.contract.score.yaml": {
+      "source_blob": "035cbda8e6f8dea4ac6ccfeffa80a23023d34096",
+      "destination": "lean4/BornNormalization.contract.score.yaml",
+      "destination_blob": "035cbda8e6f8dea4ac6ccfeffa80a23023d34096"
+    },
+    "lean4/BornRedundancy.lean": {
+      "source_blob": "550a645585565c27254e94b7b22b1f2c4ca90c67",
+      "destination": "lean4/BornRedundancy.lean",
+      "destination_blob": "550a645585565c27254e94b7b22b1f2c4ca90c67"
+    },
+    "lean4/BornRedundancy.contract.score.yaml": {
+      "source_blob": "4d81981b3bbb348e3625f5b86763d11aa7232904",
+      "destination": "lean4/BornRedundancy.contract.score.yaml",
+      "destination_blob": "4d81981b3bbb348e3625f5b86763d11aa7232904"
+    },
+    "lean4/DualWitness.lean": {
+      "source_blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6",
+      "destination": "lean4/DualWitness.lean",
+      "destination_blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6"
+    },
+    "lean4/DualWitness.contract.score.yaml": {
+      "source_blob": "68f7f01eb53bdf8a724acfa7a6cdac286b337f65",
+      "destination": "lean4/DualWitness.contract.score.yaml",
+      "destination_blob": "68f7f01eb53bdf8a724acfa7a6cdac286b337f65"
+    },
+    "lean4/FiniteDensity.lean": {
+      "source_blob": "7eb53f0870e61f4e877ccc5ec85c2eb8a63541f1",
+      "destination": "lean4/FiniteDensity.lean",
+      "destination_blob": "7eb53f0870e61f4e877ccc5ec85c2eb8a63541f1"
+    },
+    "lean4/FiniteDensity.contract.score.yaml": {
+      "source_blob": "64c535de41bbaa94e2fee3440a34598fb3d11690",
+      "destination": "lean4/FiniteDensity.contract.score.yaml",
+      "destination_blob": "64c535de41bbaa94e2fee3440a34598fb3d11690"
+    },
+    "lean4/FiniteHilbertBoundary.lean": {
+      "source_blob": "f77a84aa275a2326545166eb71f82b0163a4d460",
+      "destination": "lean4/FiniteHilbertBoundary.lean",
+      "destination_blob": "f77a84aa275a2326545166eb71f82b0163a4d460"
+    },
+    "lean4/FiniteHilbertBoundary.contract.score.yaml": {
+      "source_blob": "d7b3c8f8382959358e6ae8e9e461ab8e54ce9f97",
+      "destination": "lean4/FiniteHilbertBoundary.contract.score.yaml",
+      "destination_blob": "d7b3c8f8382959358e6ae8e9e461ab8e54ce9f97"
+    },
+    "lean4/FiniteQM.lean": {
+      "source_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b",
+      "destination": "lean4/FiniteQM.lean",
+      "destination_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b"
+    },
+    "lean4/FiniteQM.contract.score.yaml": {
+      "source_blob": "f876aae94d97905c9eada44438828bc36bf63d71",
+      "destination": "lean4/FiniteQM.contract.score.yaml",
+      "destination_blob": "f876aae94d97905c9eada44438828bc36bf63d71"
+    },
+    "lean4/GaussianMatrixRecoveryLift.lean": {
+      "source_blob": "1350a6451c6ebf1ec23f156063f232fb2d91155c",
+      "destination": "lean4/GaussianMatrixRecoveryLift.lean",
+      "destination_blob": "1350a6451c6ebf1ec23f156063f232fb2d91155c"
+    },
+    "lean4/GaussianMatrixRecoveryLift.contract.score.yaml": {
+      "source_blob": "8679048644381d5aaa672e8917ed9cbf0f1b7e88",
+      "destination": "lean4/GaussianMatrixRecoveryLift.contract.score.yaml",
+      "destination_blob": "8679048644381d5aaa672e8917ed9cbf0f1b7e88"
+    },
+    "lean4/Z4ModuleOperatorAlgebra.lean": {
+      "source_blob": "e582386560d7da2cd33211f5faa541096e25b219",
+      "destination": "lean4/Z4ModuleOperatorAlgebra.lean",
+      "destination_blob": "e582386560d7da2cd33211f5faa541096e25b219"
+    },
+    "lean4/Z4ModuleOperatorAlgebra.contract.score.yaml": {
+      "source_blob": "9d090ade262ab7c98443acd203a23260d3abfed8",
+      "destination": "lean4/Z4ModuleOperatorAlgebra.contract.score.yaml",
+      "destination_blob": "9d090ade262ab7c98443acd203a23260d3abfed8"
+    },
+    "lean4/HWKernel.lean": {
+      "source_blob": "d0f05f57926dae0567f55afa7c34feb0426bab0e",
+      "destination": "lean4/HWKernel.lean",
+      "destination_blob": "d0f05f57926dae0567f55afa7c34feb0426bab0e"
+    },
+    "lean4/HWKernel.contract.score.yaml": {
+      "source_blob": "87429c5bd3170733f4a6a491cceee69116dd3054",
+      "destination": "lean4/HWKernel.contract.score.yaml",
+      "destination_blob": "87429c5bd3170733f4a6a491cceee69116dd3054"
+    },
+    "lean4/Core.lean": {
+      "source_blob": "d30611b2638812b9ccc35d9c4343ffeb6d63b3ac",
+      "destination": "lean4/Core.lean",
+      "destination_blob": "d30611b2638812b9ccc35d9c4343ffeb6d63b3ac"
+    },
+    "lean4/Core.contract.score.yaml": {
+      "source_blob": "53fd269068e265d48f813134aad5ff5d2ea35596",
+      "destination": "lean4/Core.contract.score.yaml",
+      "destination_blob": "53fd269068e265d48f813134aad5ff5d2ea35596"
+    },
+    "lean4/ReversibilityGate.lean": {
+      "source_blob": "698d3377618e5002a101999718101c8d4a0d000d",
+      "destination": "lean4/ReversibilityGate.lean",
+      "destination_blob": "698d3377618e5002a101999718101c8d4a0d000d"
+    },
+    "lean4/ReversibilityGate.contract.score.yaml": {
+      "source_blob": "6799f86f5d0fc59712689a1bb29e72b1a0cc6c86",
+      "destination": "lean4/ReversibilityGate.contract.score.yaml",
+      "destination_blob": "6799f86f5d0fc59712689a1bb29e72b1a0cc6c86"
+    },
+    "lean4/FreeLinearization.lean": {
+      "source_blob": "b4713bfd389e1a65eb57bc69625c2dbf8c8f528e",
+      "destination": "lean4/FreeLinearization.lean",
+      "destination_blob": "b4713bfd389e1a65eb57bc69625c2dbf8c8f528e"
+    },
+    "lean4/FreeLinearization.contract.score.yaml": {
+      "source_blob": "ccb43ef99ecee476b9b8572ea3e6d4fa4e9e5d36",
+      "destination": "lean4/FreeLinearization.contract.score.yaml",
+      "destination_blob": "ccb43ef99ecee476b9b8572ea3e6d4fa4e9e5d36"
+    },
+    "lean4/InnerProductAdmission.lean": {
+      "source_blob": "c6c25c4bf8a656fe9a2235538a2161f473958a85",
+      "destination": "lean4/InnerProductAdmission.lean",
+      "destination_blob": "c6c25c4bf8a656fe9a2235538a2161f473958a85"
+    },
+    "lean4/InnerProductAdmission.contract.score.yaml": {
+      "source_blob": "da45ff710f99a0320eb02fcf3bebf5e41f2100fa",
+      "destination": "lean4/InnerProductAdmission.contract.score.yaml",
+      "destination_blob": "da45ff710f99a0320eb02fcf3bebf5e41f2100fa"
+    },
+    "lean4/PermutationUnitary.lean": {
+      "source_blob": "9661c28618161b69c5ab2ba66da5e4065458246f",
+      "destination": "lean4/PermutationUnitary.lean",
+      "destination_blob": "9661c28618161b69c5ab2ba66da5e4065458246f"
+    },
+    "lean4/PermutationUnitary.contract.score.yaml": {
+      "source_blob": "b6fae0f4d6d9578980f48a42c47f26ef8eecc5b1",
+      "destination": "lean4/PermutationUnitary.contract.score.yaml",
+      "destination_blob": "b6fae0f4d6d9578980f48a42c47f26ef8eecc5b1"
+    },
+    "lean4/HilbertWalkPhaseBlindPresentation.lean": {
+      "source_blob": "fd029d4aedb69c598074eec933d21603526a92df",
+      "destination": "lean4/HilbertWalkPhaseBlindPresentation.lean",
+      "destination_blob": "fd029d4aedb69c598074eec933d21603526a92df"
+    },
+    "lean4/HilbertWalkPhaseBlindPresentation.contract.score.yaml": {
+      "source_blob": "c89b39452665107006fc1b0a210619f7a574c74b",
+      "destination": "lean4/HilbertWalkPhaseBlindPresentation.contract.score.yaml",
+      "destination_blob": "c89b39452665107006fc1b0a210619f7a574c74b"
+    },
+    "lean4/PhaseFiber.lean": {
+      "source_blob": "06dd9817d7c455cb6dad47294ca2b9fdb4b6df29",
+      "destination": "lean4/PhaseFiber.lean",
+      "destination_blob": "06dd9817d7c455cb6dad47294ca2b9fdb4b6df29"
+    },
+    "lean4/PhaseFiber.contract.score.yaml": {
+      "source_blob": "6ea92bf434b68b4fcce5fee78698d81d26ea56ff",
+      "destination": "lean4/PhaseFiber.contract.score.yaml",
+      "destination_blob": "6ea92bf434b68b4fcce5fee78698d81d26ea56ff"
+    },
+    "lean4/InterferenceNonDescent.lean": {
+      "source_blob": "40e50b9b7368cab788b5b300c25f6922894f2dee",
+      "destination": "lean4/InterferenceNonDescent.lean",
+      "destination_blob": "40e50b9b7368cab788b5b300c25f6922894f2dee"
+    },
+    "lean4/InterferenceNonDescent.contract.score.yaml": {
+      "source_blob": "9b4e7340c5134fed6bb2887880dcbc7d5ef530f0",
+      "destination": "lean4/InterferenceNonDescent.contract.score.yaml",
+      "destination_blob": "9b4e7340c5134fed6bb2887880dcbc7d5ef530f0"
+    },
+    "lean4/BornPairingBoundary.lean": {
+      "source_blob": "a7af439a6e2eee855cb7bd85b39595e3e48aece6",
+      "destination": "lean4/BornPairingBoundary.lean",
+      "destination_blob": "a7af439a6e2eee855cb7bd85b39595e3e48aece6"
+    },
+    "lean4/BornPairingBoundary.contract.score.yaml": {
+      "source_blob": "fc9a436e4d1f5e5be743f05beb3793cb9b431896",
+      "destination": "lean4/BornPairingBoundary.contract.score.yaml",
+      "destination_blob": "fc9a436e4d1f5e5be743f05beb3793cb9b431896"
+    },
+    "lean4/TensorCompositionBoundary.lean": {
+      "source_blob": "628b3e9ca2406cb2ff113581f164d0dee20a5e7b",
+      "destination": "lean4/TensorCompositionBoundary.lean",
+      "destination_blob": "628b3e9ca2406cb2ff113581f164d0dee20a5e7b"
+    },
+    "lean4/TensorCompositionBoundary.contract.score.yaml": {
+      "source_blob": "11c6438dd535b2a99dc8c50dc47eac242c6b1c36",
+      "destination": "lean4/TensorCompositionBoundary.contract.score.yaml",
+      "destination_blob": "11c6438dd535b2a99dc8c50dc47eac242c6b1c36"
+    },
+    "lean4/IrreversibleFork.lean": {
+      "source_blob": "05562133e73a27aa344b7cbe99a2456ead290428",
+      "destination": "lean4/IrreversibleFork.lean",
+      "destination_blob": "05562133e73a27aa344b7cbe99a2456ead290428"
+    },
+    "lean4/IrreversibleFork.contract.score.yaml": {
+      "source_blob": "55f59f65573844288742aced3513d8c67090c770",
+      "destination": "lean4/IrreversibleFork.contract.score.yaml",
+      "destination_blob": "55f59f65573844288742aced3513d8c67090c770"
+    },
+    "lean4/ContinuousDynamicsFork.lean": {
+      "source_blob": "6c5720954838ca39db28e5469ceddce76df97c73",
+      "destination": "lean4/ContinuousDynamicsFork.lean",
+      "destination_blob": "6c5720954838ca39db28e5469ceddce76df97c73"
+    },
+    "lean4/ContinuousDynamicsFork.contract.score.yaml": {
+      "source_blob": "adb6376530a7b326e374beca064ffbb7a7b16989",
+      "destination": "lean4/ContinuousDynamicsFork.contract.score.yaml",
+      "destination_blob": "adb6376530a7b326e374beca064ffbb7a7b16989"
+    },
+    "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json": {
+      "source_blob": "e7409efae14e047b42099298ad7c9b0744b0055b",
+      "destination": "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json",
+      "destination_blob": "e7409efae14e047b42099298ad7c9b0744b0055b"
+    }
+  },
+  "lean": {
+    "direct": [
+      "lean4/BornNormalization.lean",
+      "lean4/BornRedundancy.lean",
+      "lean4/DualWitness.lean",
+      "lean4/FiniteDensity.lean",
+      "lean4/FiniteHilbertBoundary.lean",
+      "lean4/FiniteQM.lean",
+      "lean4/GaussianMatrixRecoveryLift.lean",
+      "lean4/Z4ModuleOperatorAlgebra.lean"
+    ],
+    "closure": [
+      "BornNormalization",
+      "BornPairingBoundary",
+      "BornRedundancy",
+      "ContinuousDynamicsFork",
+      "Core",
+      "DualWitness",
+      "FiniteDensity",
+      "FiniteHilbertBoundary",
+      "FiniteQM",
+      "FreeLinearization",
+      "GaussianMatrixRecoveryLift",
+      "HWKernel",
+      "HilbertWalkPhaseBlindPresentation",
+      "InnerProductAdmission",
+      "InterferenceNonDescent",
+      "IrreversibleFork",
+      "PermutationUnitary",
+      "PhaseFiber",
+      "ReversibilityGate",
+      "TensorCompositionBoundary",
+      "Z4ModuleOperatorAlgebra"
+    ],
+    "retained_replay_evidence": [
+      {
+        "module": "lean4/Z4ModuleOperatorAlgebra.lean",
+        "sha256": "d3de86046be960a2f957b66f83e5725003d87a38d2fb01890f5e6d510a83ab04",
+        "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0313_lean_replay.json",
+        "receipt_blob": "e7409efae14e047b42099298ad7c9b0744b0055b",
+        "axioms": {
+          "Z4ModuleOperatorAlgebra.A_on": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_on": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_additive": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_additive": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_homogeneous": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.B_homogeneous": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ba_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.commutator_matrix": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_ne_ba": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ab_matches_composition": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.ba_matches_composition": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.actions_differ_on_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.left_action_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.right_action_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.commutator_on_e0": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.diagonals_commute": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.diagonal_product": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.A_not_scalar": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.coeff_char_four": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.module_has_sixteen_vectors": [
+            "propext"
+          ],
+          "Z4ModuleOperatorAlgebra.module_lists_every_vector": [
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "lean4/GaussianMatrixRecoveryLift.lean",
+        "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
+        "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json",
+        "receipt_blob": "d41f463e7a7dc5dab24e1ba4b8a5589a73df3c3c",
+        "axioms": {
+          "GaussianMatrixRecoveryLift.gauss_int_norm_multiplicative": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.qm122_pauli_gaussian_integer_commutators_and_squares": [],
+          "GaussianMatrixRecoveryLift.qm122_and_qm020_cochain_syndrome_and_shadow_replay": [],
+          "GaussianMatrixRecoveryLift.import_fence_sqrt_two_parity_obstruction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_gaussian_integers_not_a_field_hadamard_unnormalized": [
+            "propext",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_gaussian_units_vs_u1_phases": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_l1_norm_fails_parallelogram_law": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_orthogonal_additivity_and_phase_averaging": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.import_fence_l1_stochastic_not_l2_isometry": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "GaussianMatrixRecoveryLift.seven_hilbert_lift_imports_audit_fence": []
+        }
+      },
+      {
+        "module": "lean4/FiniteQM.lean",
+        "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0008_lean_replay.json",
+        "receipt_blob": "f6e11136d873b2aa532bd869c6b45ca08400c5b5",
+        "axioms": {
+          "FiniteQM.cayley_planar_step_norm_preserving": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      {
+        "module": "lean4/HilbertWalkPhaseBlindPresentation.lean",
+        "sha256": "e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
+        "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
+        "axioms": {
+          "HilbertWalk.PhaseBlindPresentation.phase_blind_presentation": [
+            "propext"
+          ],
+          "HilbertWalk.PhaseBlindPresentation.weight_nonneg": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "lean4/PhaseFiber.lean",
+        "sha256": "ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
+        "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
+        "axioms": {
+          "HilbertWalk.PhaseFiber.global_phase_in_fiber": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PhaseFiber.phasePD_zeroRel_iff": [],
+          "HilbertWalk.PhaseFiber.phase_fiber": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PhaseFiber.relative_phase_in_fiber": [
+            "Quot.sound"
+          ]
+        }
+      },
+      {
+        "module": "lean4/InterferenceNonDescent.lean",
+        "sha256": "a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
+        "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
+        "axioms": {
+          "HilbertWalk.InterferenceNonDescent.interference_non_descent": [
+            "Quot.sound"
+          ],
+          "HilbertWalk.InterferenceNonDescent.mix_separates": [],
+          "HilbertWalk.InterferenceNonDescent.no_descent_through_fiber": [
+            "Quot.sound"
+          ]
+        }
+      },
+      {
+        "module": "lean4/FiniteQM.lean",
+        "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
+        "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
+        "axioms": {
+          "FiniteQM.born_trace_vs_quartic_readout_and_three_ray_positivity_gap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.busch_ic_povm_vs_polyhedral_frame_cone": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.five_import_mutual_independence": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.galois_conjugate_negativity_vs_sos_total_positivity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.graph_conf2_exchange_betti_and_character_collapse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.helium_kellner_variational_bound_and_virial_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.QZeta12.qzeta12_rational_readout_cone_and_galois_selection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.weyl_heisenberg_finite_trace_obstruction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.gaussRat_normSq_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierNormSq_scale_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.sorkin_i3_phase_blind_polynomial_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.power_rule_p2_shared_ray_context_selection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.cayley_planar_step_norm_preserving": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "lean4/DualWitness.lean",
+        "sha256": "a2ae9441b216285da098b6f68407b5d3aaf3373a97d99e130fce8703fb720688",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json",
+        "receipt_blob": "00f040903c374fcad2259cc6bb34460573562688",
+        "axioms": {
+          "DualWitness.dual_witness_certifies_trace_distance": [
+            "propext"
+          ],
+          "DualWitness.mermin_peres_parity_obstruction": []
+        }
+      },
+      {
+        "module": "lean4/TensorCompositionBoundary.lean",
+        "sha256": "b2b24902375274d46ea58020d2f83ffad245f5b3eefa5a152d1366ac9f47b9e4",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json",
+        "receipt_blob": "00f040903c374fcad2259cc6bb34460573562688",
+        "axioms": {
+          "HilbertWalk.TensorCompositionBoundary.tensor_not_forced_open": []
+        }
+      },
+      {
+        "module": "lean4/BornNormalization.lean",
+        "sha256": "83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
+        "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
+        "axioms": {
+          "BornNormalization.born_normalization_redundancy": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "lean4/BornRedundancy.lean",
+        "sha256": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
+        "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
+        "axioms": {
+          "BornRedundancy.D1_zero_iff_mul_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.D1_zero_iff_same_sign": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.descent_compatible_iff_row_sparse": [
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.listSum_normalize": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.normalize": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.normalize_idempotent": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.ray_quotient_classification": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornRedundancy.row_sparse_implies_descent_compatible": [
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "lean4/ReversibilityGate.lean",
+        "sha256": "2bfb9adde035f1c6480b5561afd988cfc9e3c60eed5ba3ae09c27f3d0a4aa677",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
+        "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
+        "axioms": {
+          "HilbertWalk.ReversibilityGate.Reversible.mk.inj": [],
+          "HilbertWalk.ReversibilityGate.Reversible.mk.injEq": [
+            "propext"
+          ],
+          "HilbertWalk.ReversibilityGate.collapse_not_reversible": [],
+          "HilbertWalk.ReversibilityGate.Reversible.right": [],
+          "HilbertWalk.ReversibilityGate.reversibility_gate": [
+            "propext"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.left": [],
+          "HilbertWalk.ReversibilityGate.pushforward_reversible": [
+            "propext"
+          ],
+          "HilbertWalk.ReversibilityGate.Reversible.mk.sizeOf_spec": []
+        }
+      },
+      {
+        "module": "lean4/InnerProductAdmission.lean",
+        "sha256": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
+        "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
+        "axioms": {
+          "HilbertWalk.InnerProductAdmission.gram_not_unique": [
+            "propext"
+          ],
+          "HilbertWalk.InnerProductAdmission.inner_product_admission": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      {
+        "module": "lean4/PermutationUnitary.lean",
+        "sha256": "7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
+        "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
+        "axioms": {
+          "HilbertWalk.PermutationUnitary.swapI_not_permutation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_norm": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_right_inverse": [
+            "Quot.sound"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_left_inverse": [
+            "Quot.sound"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_isometry_envelope": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.swapI_isometry": [
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permU_isometric_automorphism_over_posdef": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_isometry": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.PermutationUnitary.permutation_on_basis": []
+        }
+      },
+      {
+        "module": "lean4/BornPairingBoundary.lean",
+        "sha256": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
+        "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
+        "axioms": {
+          "HilbertWalk.BornPairingBoundary.born_nonuniqueness_open": [],
+          "HilbertWalk.BornPairingBoundary.pairing_exists": [
+            "propext"
+          ],
+          "HilbertWalk.BornPairingBoundary.quartic_not_proportional": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.BornPairingBoundary.quartic_rival": [
+            "propext"
+          ],
+          "HilbertWalk.BornPairingBoundary.uniqueness_not_discharged": []
+        }
+      }
+    ]
+  },
+  "rust": {
+    "reference_checker": "dag/derivations/09_finite_hilbert/checks/tfq-0313.py",
+    "reference_blob": "1c6a38df51aef5e42d93cf6a3c19da02fe4f1a71",
+    "ported_test": "code/rust/tests/tfqm_finite_hilbert/z4_operator.rs",
+    "reference_conditions": 722,
+    "density_source": "code/rust/src/qm/campaigns/density_matrix.rs",
+    "integer_token_source": "code/rust/src/qm/exact_token.rs"
+  },
+  "link_edits": [
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_010_hilbert_space_cochains_qm_cohomology.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md",
+      "label": "`claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_072_bit_shadow_and_qubit.md",
+      "label": "`../finite_quantum_mechanics/claims/claim_ledger.yaml`",
+      "from": "../finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "to": "../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+      "label": "QM-120",
+      "from": "../../12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
+      "label": "QM-120",
+      "from": "../../12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
+      "label": "TFQ-0288",
+      "from": "../08_l1_to_l2/tfq_0288_pairing_audit_does_not_select_the_born_row.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0288_pairing_audit_does_not_select_the_born_row.md"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
+      "label": "`lean4/FiniteDensity.lean`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/FiniteDensity.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
+      "label": "`code/rust/src/qm/campaigns/density_matrix.rs`",
+      "from": "../../code/rust/src/",
+      "to": "../../../code/rust/src/tfqm_import/qm/campaigns/density_matrix.rs"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
+      "label": "TFQ-0290",
+      "from": "../08_l1_to_l2/tfq_0290_direct_normalization_of_sector_weights.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0290_direct_normalization_of_sector_weights.md"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0297_inner_product_admission_slot_is_still_a_stub.md",
+      "label": "TFQ-0296",
+      "from": "../08_l1_to_l2/tfq_0296_hilbert_inner_product_is_admitted_structure.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0296_hilbert_inner_product_is_admitted_structure.md"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0297_inner_product_admission_slot_is_still_a_stub.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0298_bra_ket_section_remains_non_canonical.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:d58eb2c1f4ae2ac65cc7145554cd2a5c955e096776c1f6d9daafb2065b14450e`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0298_bra_ket_section_remains_non_canonical.md",
+      "label": "TFQ-0299",
+      "from": "../08_l1_to_l2/tfq_0299_orthogonal_additivity_is_an_extra_frame_law.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0299_orthogonal_additivity_is_an_extra_frame_law.md"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "TFQ-0306",
+      "from": "../08_l1_to_l2/tfq_0306_born_uniqueness_stays_an_imported_boundary.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0306_born_uniqueness_stays_an_imported_boundary.md"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/BornNormalization.lean`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornNormalization.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gleason_d3_orthogonal_frame_additivity_eliminates_quartic_rival`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/FiniteQM.lean`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/GleasonTheorem.lean`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/GleasonTheorem.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/H013QuarticRivalSeparation.lean::frames_equinorm`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/QuarticRivalSeparation.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "label": "`lean4/quantum_mechanics/H017Gleason.lean::gleason_pack_uniqueness_still_imported`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleason.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:ae888a69f68011cf2bdbe26b173cbe6cf818f2a9c044b25aa7b39f5592b688c5`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:c8f020f9abf33d6d86e8630fd8f9d3da0bb1db91835d6dfcbe56cfa4709cad7e`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche15_gap_nonderivation_countermodels_and_conditional_route_bridges_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche2_row_sparsity_bell_torsion_and_structure_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche7_wdp_bridge_o03_o05_sector_orbit_and_gleason_rival_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0308_born_uniqueness_band_slot_is_still_a_stub.md",
+      "label": "`lean4/quantum_mechanics/FiniteQM.lean`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm121_ladder_rungs_2_to_6_certificate`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:be048d5e98615cff70b3cdc1ebaa78a56395d67d55ca655cbb41494e307cde65`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:a9858061f68a9165aeb743a82864df532a5026453c94ca6eed5b5a7b4a704499`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:a2c0d7450948662c89ffb80f0ebcfa02f1f013179a207d3d24db3421e81e84c6`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:91902ad0b3daed220b6cb851493f83faf8fe90131ef5b3e5e3260cc721968c14`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_l1_to_l2_bridges_and_ladder_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche16_master_177_node_172_route_dag_completeness_and_operad_audit_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "label": "`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/FiniteHilbertBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "label": "`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/FiniteHilbertBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "label": "`lean4/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/FiniteHilbertBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "label": "`lean4/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "from": "../../code/rust/src/",
+      "label": "`absent: no local rust twin located for external:sha256:a2c0d7450948662c89ffb80f0ebcfa02f1f013179a207d3d24db3421e81e84c6`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
+      "from": "../../code/rust/src/",
+      "label": "`absent: no local rust twin located for external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_entropy_renyi_purity_dichotomy_and_qm122_six_import_drop_one_census`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "label": "`lean4/quantum_mechanics/FiniteQM.lean`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "label": "`lean4/quantum_mechanics/H017Fin.lean`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFin.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "label": "`lean4/quantum_mechanics/H017Finish.lean`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFinish.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche15_gap_nonderivation_countermodels_and_conditional_route_bridges_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche2_row_sparsity_bell_torsion_and_structure_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0311_ordinary_matrix_algebra_over_c_is_not_recovered.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche8_tensor_stone_continuum_embedding_and_leftover_mnc_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H011Circle.lean::sign_excluded_circle_still_imported`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkCircle.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H011Circle.lean::sign_fails_connectedness_shadow`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkCircle.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H011U1SelectorBoundary.lean::selector_not_free`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1SelectorBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H011U1SelectorBoundary.lean::u1_selector_boundary`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/U1SelectorBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H013BornPairingBoundary.lean::born_nonuniqueness_open`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H013BornPairingBoundary.lean::pairing_exists`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H013BornPairingBoundary.lean::quartic_rival`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H013BornPairingBoundary.lean::uniqueness_not_discharged`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornPairingBoundary.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "label": "`lean4/quantum_mechanics/H017Finish.lean::two_label_host_not_gleason_dimension`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFinish.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:ddaee3d0d77722244a6451750ca1e5acf7a57b4f02e75ecec70e810976d57d9e`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:c8f020f9abf33d6d86e8630fd8f9d3da0bb1db91835d6dfcbe56cfa4709cad7e`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0312_four_necessity_verdicts_stay_open_beside_the_matrix_gap.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche14_cross_stage_route_composition_and_sorkin_hierarchy_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0314_cochain_lift_still_prices_the_born_law_as_an_import.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md",
+      "from": "../../code/lean4/",
+      "label": "`external:sha256:b9218b94925f1a0b29dd010fe92d0351a6dba3190f5884676143cad625c44950`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:a9858061f68a9165aeb743a82864df532a5026453c94ca6eed5b5a7b4a704499`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0315_exact_density_ray_and_population_shadow.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:d58eb2c1f4ae2ac65cc7145554cd2a5c955e096776c1f6d9daafb2065b14450e`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md",
+      "label": "`lean4/FiniteDensity.lean`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/FiniteDensity.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0316_package_chapter_states_a_conditional_lift.md",
+      "label": "`lean4/DualWitness.lean`",
+      "from": "../../lean4/",
+      "to": "../../../lean4/DualWitness.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/BornNormalization.lean`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornNormalization.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/BornRedundancy.lean`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/BornRedundancy.lean::listSum_normalize`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/BornRedundancy.lean::normalize_idempotent`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/BornRedundancy.lean::ray_quotient_classification`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornRedundancy.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "label": "`lean4/quantum_mechanics/FiniteQM.lean`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/FiniteQM.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:10accdc18b88414a6a931a9e7fc887c41090315925cc258605a210ae3a97c286::try_from_weights`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche14_cross_stage_route_composition_and_sorkin_hierarchy_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0317_three_lean_files_stay_on_a_narrow_carrier.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "label": "`lean4/quantum_mechanics/BornNormalization.lean::born_normalization_redundancy`",
+      "from": "../../code/lean4/",
+      "to": "../../../lean4/BornNormalization.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "label": "`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm020_thm4_hilbert_lift_redundancy`",
+      "from": "../../code/lean4/",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean"
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:2367d7d43e194cf155298ace7054041ae444c67ab6cd71f51cc12cfacda6f3d4`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:2367d7d43e194cf155298ace7054041ae444c67ab6cd71f51cc12cfacda6f3d4::born_weights`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:2367d7d43e194cf155298ace7054041ae444c67ab6cd71f51cc12cfacda6f3d4::exact_amplitudes`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:d58eb2c1f4ae2ac65cc7145554cd2a5c955e096776c1f6d9daafb2065b14450e`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_l1_to_l2_bridges_and_ladder_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche10_chsh_tsirelson_pr_box_tier3_uniqueness_edgewise_l1_and_import_boundaries_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche15_gap_nonderivation_countermodels_and_conditional_route_bridges_witness`",
+      "unlocated": true
+    },
+    {
+      "file": "dag/derivations/09_finite_hilbert/tfq_0318_float_lift_helper_is_not_the_exact_embedding.md",
+      "from": "../../code/rust/src/",
+      "label": "`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`",
+      "unlocated": true
+    }
+  ]
+}
