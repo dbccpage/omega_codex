@@ -1,17 +1,24 @@
 # Reunion after unequal durations
 
-Read the [paper](paper.md), then use the [claim ledger](paper_claim_ledger.md) to trace its results and limits. The [change log](paper_change_log.md) records the revisions. [The Living Decision](derivations/README.md#the-living-decision) derives how the crew’s evidence about Bob’s deadline changes its best action. The [ten-target consolidation](next_ten_targets/next_ten_consolidated.md) records the earlier case M and its evidence.
+A and B see the same cue and must act before they can ask Bob what he knows. Their clocks, calibration records, and prior agreement determine which predictions they can justify. The [paper](paper.md) follows the encounter from a two-hour film of forty ship years to a decision whose success depends on when a signal reaches Bob.
 
-The [full reading text](living_decisions/living_decision_derivation.md) follows A and B through the encounter. The [integrated derivation](derivations/README.md#the-living-decision) ties the calculations to the checks. The [six-prompt audit](living_decisions/living_decision_reasoning_and_timing_audit.md) cites the [November 19 original](living_decisions/living_decision_derivation_audited_source.md). Its SHA-256 is `e93bf7cb2c160d112af372a53609a0f8c5f9c6ec8de226f6f38624a301e9e799`. The [source guide](docs/README.md) locates the original review bundle and inventories.
-
-| Folder | Contents |
+| To examine | Start here |
 | --- | --- |
-| [living_decisions](living_decisions/README.md) | The full derivation and the ship’s lamp experiment. The crew can correctly name green and still need to change its decision. |
-| [derivations](derivations/README.md) | The four worked derivations and one [archive of 21 paired prompts, replies and summaries](derivations/astra_runs.zip). |
-| [docs](docs/README.md) | Source guide and [review findings](docs/review_findings.md), with commit-pinned originals. |
-| [code/rust/tests](code/rust/tests/README.md) | Independent encounter controls and the existing report-closure regression. |
-| [lean4](lean4/README.md) | EncounterSchedule, EncounterPayoff, LivingDecision, the verified T01/T03/T06 inputs, and their verbatim controls. |
-| [next_ten_targets](next_ten_targets/README.md) | One consolidated account and its machine-readable evidence index. |
-| [powershell](powershell/README.md) | The runnable Lean gate, standalone finite checkers, and historical dispatch and export scripts. |
+| The argument, examples, and open questions | [Manuscript](paper.md) · [Claim ledger](paper_claim_ledger.md) · [Change log](paper_change_log.md) |
+| What A and B can check before commitment | [Worked derivations](docs/derivations.md#the-living-decision) · [Interactive reader notebook](jupyter_notebooks/reunion.ipynb) |
+| The finite numbers | [Python replay](code/python/replay.py) · [Rust controls](code/rust/tests/README.md) |
+| Which statements have formal checks | [Lean modules and axiom scope](lean4/README.md) · [Scoped PowerShell commands](scripts/README.md) |
+| The two encounter schedules, open obligations, and original records | [Encounter register](docs/encounter_register.md) · [Source guide](docs/README.md) · [Evidence and receipts](docs/evidence/README.md) |
 
-The [source guide](docs/README.md#recovering-an-original) gives the revision and commands for recovering all original notes, manifests, and path-bound evidence.
+## Reproduce the worked examples
+
+From this folder with Python 3.11 or later, run the following two standard-library commands.
+
+```text
+python code/python/replay.py
+python tools/check_paper.py
+```
+
+The first calculates the clock readings, exposure collisions, common-branch and cue-dependent payoffs, and lamp rows. The second checks the claim register and the current source and receipt digests. Add `--claims-json` to the second command for a machine-readable copy of the Markdown ledger. The [replay guide](scripts/README.md) identifies the original Lean and Rust commands and their stored results.
+
+The [decision-review controls](scripts/README.md#decision-review-controls) test the general interlock, affine calibration, camera sampling, minimax comparison, and refusal-permitting agreement.

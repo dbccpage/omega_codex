@@ -1,0 +1,76 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "d4009f06a3d2",
+  "result": "Lean module FermionSignWilsonDiracGamma5 compiles under Lean 4.35.0 with pinned Mathlib (commit 56a005855ea17e0b0958f73ec801ae140b0a1679). The five printed declarations use only propext, Classical.choice, and Quot.sound. They do not state gamma5 D gamma5 = D adjoint for a Wilson-Dirac operator. The node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "Euclidean Clifford data for d=2 and d=4; conjugate algebraic root multiplicities for a polynomial whose coefficients are already fixed by conjugation; det(diag(D, D)) = (det D)^2 for every matrix; the square of a complex number already fixed by conjugation has imaginary part 0 and real part >= 0. The Wilson-Dirac adjoint, reality of det D_W, and the 2x2 determinant -3 are outside this Lean module. The determinant -3 is recomputed by checks/independent/fsp-wilson-dirac-gamma5.py.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "429bc8f0302e1327fde0c1ea2ae9cc6afafff6e1181555bf63330e49edd1a761",
+    "library": "FermionSignWilsonDiracGamma5 (lean_lib in lean4/lakefile.lean; not a default target)",
+    "command": "cd lean4 && lake build FermionSignWilsonDiracGamma5",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "FermionSignWilsonDiracGamma5",
+        "dag_node": "FSP-WILSON-DIRAC-GAMMA5",
+        "source": "lean4/FermionSignWilsonDiracGamma5.lean",
+        "sha256": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FermionSignWilsonDiracGamma5.euclideanClifford2",
+          "FermionSignWilsonDiracGamma5.euclideanClifford4",
+          "FermionSignWilsonDiracGamma5.charpoly_rootMultiplicity_conj",
+          "FermionSignWilsonDiracGamma5.two_flavor_det_eq_sq",
+          "FermionSignWilsonDiracGamma5.two_flavor_det_real_nonneg"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FermionSignWilsonDiracGamma5.euclideanClifford2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignWilsonDiracGamma5.euclideanClifford4": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignWilsonDiracGamma5.charpoly_rootMultiplicity_conj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignWilsonDiracGamma5.two_flavor_det_eq_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignWilsonDiracGamma5.two_flavor_det_real_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "info: FermionSignWilsonDiracGamma5.lean:368:0: 'FermionSignWilsonDiracGamma5.euclideanClifford2' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignWilsonDiracGamma5.lean:369:0: 'FermionSignWilsonDiracGamma5.euclideanClifford4' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignWilsonDiracGamma5.lean:370:0: 'FermionSignWilsonDiracGamma5.charpoly_rootMultiplicity_conj' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignWilsonDiracGamma5.lean:371:0: 'FermionSignWilsonDiracGamma5.two_flavor_det_eq_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignWilsonDiracGamma5.lean:372:0: 'FermionSignWilsonDiracGamma5.two_flavor_det_real_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1824 jobs).\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

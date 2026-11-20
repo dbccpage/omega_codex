@@ -41,3 +41,5 @@ Nine comparison theorems use no axioms. The transported quotient-equality theore
 ## Historical companion discrepancy
 
 All fourteen contract records bind the current source hashes. Twelve of thirteen documentation companions also match. The remaining companion describes the earlier ten-import root and binds its exact bytes at `01033518fe26f83c8298be8b1d4b353186d600c3`. The recovered root now imports eleven modules, including `PDBridge`. The receipt records the historical and current SHA-256 values and the eleven actual imports. [Original companion](../../../../lean4/AuthIncompleteness.lean.doc.yaml) · [Current root](../../../../lean4/AuthIncompleteness.lean)
+
+The [Stage 29 authorization records](computation_authorization.md) connect these proof results to their TFQM claim ledger, route inputs and six open obligations.

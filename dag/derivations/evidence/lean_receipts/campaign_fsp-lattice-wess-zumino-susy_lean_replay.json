@@ -1,0 +1,205 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "22bda23ad",
+  "result": "Lean module FermionSignLatticeWessZuminoSusy compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the FermionSignLatticeWessZuminoSusy library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/FermionSignLatticeWessZuminoSusy.lean type-checks and which axioms its #print axioms lines report. It establishes the finite Z_2-graded block supercharge algebra, positive semidefinite Hamiltonian blocks, supertrace vanishing, nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "b644969e253026b29904825a0182a58c477061184f88785cc8f3c01dc171c7bd",
+    "library": "FermionSignLatticeWessZuminoSusy (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build FermionSignLatticeWessZuminoSusy",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "FermionSignLatticeWessZuminoSusy",
+        "dag_node": "FSP-LATTICE-WESS-ZUMINO-SUSY",
+        "source": "lean4/FermionSignLatticeWessZuminoSusy.lean",
+        "sha256": "b17aae3a3fe8abed680b6308d08b54ae9715045220c27438fd4c10c53ff18ac4",
+        "sha256_after_build": "b17aae3a3fe8abed680b6308d08b54ae9715045220c27438fd4c10c53ff18ac4",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FermionSignLatticeWessZuminoSusy.fermionParity_sq",
+          "FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
+          "FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
+          "FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
+          "FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
+          "FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
+          "FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
+          "FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
+          "FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
+          "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
+          "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
+          "FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
+          "FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
+          "FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
+          "FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
+          "FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
+          "FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
+          "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
+          "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
+          "FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
+          "FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FermionSignLatticeWessZuminoSusy.fermionParity_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.supercharge_sq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

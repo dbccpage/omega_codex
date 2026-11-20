@@ -1,0 +1,135 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T02:25:35.373574+00:00",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed; original status retained. For the additive group Z2 with trivial Z2 coefficient action, the Boolean 3-cochain omega(a,b,c)=a*b*c is normalized and satisfies the cocycle identity. Every normalized 2-cochain beta has coboundary zero at (1,1,1), whereas omega is one there. Thus omega is not a normalized coboundary, and normalized 2-cochain rephasing leaves a negative sign at that triple.",
+  "proof_boundary": "The result concerns the explicitly defined Z2 cochain model and normalized rephasings. It constructs no BF state sum, 2-group gauge dynamics, knotted-worldsheet amplitude or three-loop braiding observable. No general cancellation or sign-free theorem follows.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five-2/fsp-bf-2group-sign-claim/lake",
+    "results": [
+      {
+        "module": "BfCocycleObstruction",
+        "dag_node": "FSP-BF-2GROUP-SIGN-CLAIM",
+        "source": "lean4/BfCocycleObstruction.lean",
+        "sha256": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0",
+        "sha256_after_build": "0712dd42cc8b6cb9a67184f6759604bc93eed8d5d46a50a725cdb87a2a5e15b0",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "BfCocycleObstruction.normalized_coboundary_at_generator",
+          "BfCocycleObstruction.not_a_normalized_coboundary",
+          "BfCocycleObstruction.generator_sign_survives_rephasing",
+          "BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive",
+          "BfCocycleObstruction.cocycle",
+          "BfCocycleObstruction.coboundary",
+          "BfCocycleObstruction.Normalized",
+          "BfCocycleObstruction.sign",
+          "BfCocycleObstruction.rephase",
+          "BfCocycleObstruction.normalized_cocycle",
+          "BfCocycleObstruction.cocycle_identity"
+        ],
+        "axioms": {
+          "BfCocycleObstruction.normalized_coboundary_at_generator": [
+            "propext"
+          ],
+          "BfCocycleObstruction.not_a_normalized_coboundary": [
+            "propext"
+          ],
+          "BfCocycleObstruction.generator_sign_survives_rephasing": [
+            "propext"
+          ],
+          "BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive": [
+            "propext"
+          ],
+          "BfCocycleObstruction.cocycle": [],
+          "BfCocycleObstruction.coboundary": [],
+          "BfCocycleObstruction.Normalized": [],
+          "BfCocycleObstruction.sign": [],
+          "BfCocycleObstruction.rephase": [],
+          "BfCocycleObstruction.normalized_cocycle": [],
+          "BfCocycleObstruction.cocycle_identity": []
+        },
+        "output": "'BfCocycleObstruction.cocycle' does not depend on any axioms\n'BfCocycleObstruction.coboundary' does not depend on any axioms\n'BfCocycleObstruction.Normalized' does not depend on any axioms\n'BfCocycleObstruction.sign' does not depend on any axioms\n'BfCocycleObstruction.rephase' does not depend on any axioms\n'BfCocycleObstruction.normalized_cocycle' does not depend on any axioms\n'BfCocycleObstruction.cocycle_identity' does not depend on any axioms\n'BfCocycleObstruction.normalized_coboundary_at_generator' depends on axioms: [propext]\n'BfCocycleObstruction.not_a_normalized_coboundary' depends on axioms: [propext]\n'BfCocycleObstruction.generator_sign_survives_rephasing' depends on axioms: [propext]\n'BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive' depends on axioms: [propext]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "--no-cache",
+      "build",
+      "BfCocycleObstruction"
+    ],
+    "exit_code": 0,
+    "seconds": 0.659,
+    "output": "ℹ [2/3] Built BfCocycleObstruction (544ms)\ninfo: BfCocycleObstruction.lean:53:0: 'BfCocycleObstruction.normalized_cocycle' does not depend on any axioms\ninfo: BfCocycleObstruction.lean:54:0: 'BfCocycleObstruction.cocycle_identity' does not depend on any axioms\ninfo: BfCocycleObstruction.lean:55:0: 'BfCocycleObstruction.normalized_coboundary_at_generator' depends on axioms: [propext]\ninfo: BfCocycleObstruction.lean:56:0: 'BfCocycleObstruction.not_a_normalized_coboundary' depends on axioms: [propext]\ninfo: BfCocycleObstruction.lean:57:0: 'BfCocycleObstruction.generator_sign_survives_rephasing' depends on axioms: [propext]\ninfo: BfCocycleObstruction.lean:58:0: 'BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive' depends on axioms: [propext]\nBuild completed successfully (3 jobs).\ninfo: campaign_replay: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-bf-2group-sign-claim.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.013,
+    "output": "pentagon_cases=16 cochains=16 normalized_cochains=2 generator_phase=-1 failures=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/next-five-2/fsp-bf-2group-sign-claim/registered-lakefile.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 4.324,
+    "output": ""
+  },
+  "build_scope": "Exact-source minimal package. The full repository Lean workspace was not built.",
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five-2/fsp-bf-2group-sign-claim/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import BfCocycleObstruction\n#print axioms BfCocycleObstruction.cocycle\n#print axioms BfCocycleObstruction.coboundary\n#print axioms BfCocycleObstruction.Normalized\n#print axioms BfCocycleObstruction.sign\n#print axioms BfCocycleObstruction.rephase\n#print axioms BfCocycleObstruction.normalized_cocycle\n#print axioms BfCocycleObstruction.cocycle_identity\n#print axioms BfCocycleObstruction.normalized_coboundary_at_generator\n#print axioms BfCocycleObstruction.not_a_normalized_coboundary\n#print axioms BfCocycleObstruction.generator_sign_survives_rephasing\n#print axioms BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive\n",
+    "input_sha256": "0fab62e293006c03b30e4c8dd5fc4ce73cb95fdce94bad06fef6c42d86d35939",
+    "module_source_sha256": "882c2767c327fb2be146c2069898bea71eac43e6c1adf5b61c044475feb4eddc",
+    "exit_code": 0,
+    "output": "'BfCocycleObstruction.cocycle' does not depend on any axioms\n'BfCocycleObstruction.coboundary' does not depend on any axioms\n'BfCocycleObstruction.Normalized' does not depend on any axioms\n'BfCocycleObstruction.sign' does not depend on any axioms\n'BfCocycleObstruction.rephase' does not depend on any axioms\n'BfCocycleObstruction.normalized_cocycle' does not depend on any axioms\n'BfCocycleObstruction.cocycle_identity' does not depend on any axioms\n'BfCocycleObstruction.normalized_coboundary_at_generator' depends on axioms: [propext]\n'BfCocycleObstruction.not_a_normalized_coboundary' depends on axioms: [propext]\n'BfCocycleObstruction.generator_sign_survives_rephasing' depends on axioms: [propext]\n'BfCocycleObstruction.no_normalized_rephasing_makes_all_signs_positive' depends on axioms: [propext]\n",
+    "scratch_package": {
+      "lakefile": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"BfCocycleObstruction\"\n",
+      "lean_toolchain": "leanprover/lean4:v4.35.0\n",
+      "source_copy": {
+        "from": "lean4/BfCocycleObstruction.lean",
+        "to": "BfCocycleObstruction.lean",
+        "sha256": "882c2767c327fb2be146c2069898bea71eac43e6c1adf5b61c044475feb4eddc"
+      }
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

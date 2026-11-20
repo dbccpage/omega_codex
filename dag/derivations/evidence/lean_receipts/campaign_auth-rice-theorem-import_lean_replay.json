@@ -1,0 +1,72 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T12:01:33Z",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Lean module ComputabilityRiceTheoremImport compiles under Lean 4.35.0. Mathlib v4.35.0 is pinned and was not imported by this module. Printed axioms are propext, or propext with Classical.choice and Quot.sound.",
+  "proof_boundary": "The declarations state one three-code table on a two-point carrier: codes 0 and 1 send 0 to 0 and 1 to 1, code 2 sends 0 to 0 and 1 to 0, the identity-table bit is true, true, false at those codes, and the code-zero bit is true, false, false. They do not state Rice's theorem. Node status stays IMPORTED_ASSUMPTION.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1e01c28ba1b17bae6660a0280e753c365f52dc676324437e9f7aeca09d9e4b6a",
+    "library": "ComputabilityRiceTheoremImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache",
+    "command": "lake build ComputabilityRiceTheoremImport",
+    "module_job_ms": 780,
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "results": [
+      {
+        "module": "ComputabilityRiceTheoremImport",
+        "dag_node": "AUTH-RICE-THEOREM-IMPORT",
+        "source": "lean4/ComputabilityRiceTheoremImport.lean",
+        "sha256": "1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117",
+        "sha256_after_build": "1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ComputabilityRiceTheoremImport.beh00",
+          "ComputabilityRiceTheoremImport.beh01",
+          "ComputabilityRiceTheoremImport.beh10",
+          "ComputabilityRiceTheoremImport.beh11",
+          "ComputabilityRiceTheoremImport.beh20",
+          "ComputabilityRiceTheoremImport.beh21",
+          "ComputabilityRiceTheoremImport.id0",
+          "ComputabilityRiceTheoremImport.id1",
+          "ComputabilityRiceTheoremImport.id2",
+          "ComputabilityRiceTheoremImport.z0",
+          "ComputabilityRiceTheoremImport.z1",
+          "ComputabilityRiceTheoremImport.z2"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ComputabilityRiceTheoremImport.beh00": ["propext"],
+          "ComputabilityRiceTheoremImport.beh01": ["propext"],
+          "ComputabilityRiceTheoremImport.beh10": ["propext"],
+          "ComputabilityRiceTheoremImport.beh11": ["propext"],
+          "ComputabilityRiceTheoremImport.beh20": ["propext"],
+          "ComputabilityRiceTheoremImport.beh21": ["propext"],
+          "ComputabilityRiceTheoremImport.id0": ["propext", "Classical.choice", "Quot.sound"],
+          "ComputabilityRiceTheoremImport.id1": ["propext", "Classical.choice", "Quot.sound"],
+          "ComputabilityRiceTheoremImport.id2": ["propext", "Classical.choice", "Quot.sound"],
+          "ComputabilityRiceTheoremImport.z0": ["propext", "Classical.choice", "Quot.sound"],
+          "ComputabilityRiceTheoremImport.z1": ["propext", "Classical.choice", "Quot.sound"],
+          "ComputabilityRiceTheoremImport.z2": ["propext", "Classical.choice", "Quot.sound"]
+        },
+        "output": "'ComputabilityRiceTheoremImport.beh00' depends on axioms: [propext]\n'ComputabilityRiceTheoremImport.beh01' depends on axioms: [propext]\n'ComputabilityRiceTheoremImport.beh10' depends on axioms: [propext]\n'ComputabilityRiceTheoremImport.beh11' depends on axioms: [propext]\n'ComputabilityRiceTheoremImport.beh20' depends on axioms: [propext]\n'ComputabilityRiceTheoremImport.beh21' depends on axioms: [propext]\n'ComputabilityRiceTheoremImport.id0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComputabilityRiceTheoremImport.id1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComputabilityRiceTheoremImport.id2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComputabilityRiceTheoremImport.z0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComputabilityRiceTheoremImport.z1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ComputabilityRiceTheoremImport.z2' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
