@@ -1,10 +1,11 @@
 //! Finite controls for the stake menu and the two readings of graph neighbourhoods.
 use checks_g07::check_leibnizian_graph::{
     absolute_indifference, adjacency, asymmetric, ball, class_representatives, connected, k_table,
-    marked_iso, Adj,
+    marked_iso, Adj, TWELVE,
 };
 use num_rational::BigRational;
 use num_traits::Zero;
+use std::collections::BTreeMap;
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Label {
@@ -128,18 +129,56 @@ fn variety(graph: &Adj) -> Option<BigRational> {
     })
 }
 
-// Equations (1), (2) and (4): coefficient d counts ordered summands sqrt(d)
-// in the first variety. For binary rows, squared Euclidean distance is Hamming distance.
-fn first_variety(graph: &Adj) -> Vec<usize> {
-    let mut terms = vec![0; graph.len() + 1];
-    for (i, row) in graph.iter().enumerate() {
-        for (j, other) in graph.iter().enumerate() {
-            if i != j {
-                terms[row.iter().zip(other).filter(|(a, b)| a != b).count()] += 1;
-            }
+// Count individual walks ending at each vertex, including repeated visits.
+fn count_walks(graph: &Adj, vertex: usize, remaining: usize, counts: &mut [usize]) {
+    if remaining == 0 {
+        counts[vertex] += 1;
+        return;
+    }
+    for (next, &edge) in graph[vertex].iter().enumerate() {
+        if edge {
+            count_walks(graph, next, remaining - 1, counts);
         }
     }
-    terms
+}
+
+// Compute the view at powers one and two from adjacency and common neighbours.
+// For each power p, symmetry gives <row_i, row_j> = (A^(2p))[i,j].
+fn first_varieties(graph: &Adj) -> [BTreeMap<usize, usize>; 2] {
+    let adjacency: Vec<Vec<usize>> = graph
+        .iter()
+        .map(|row| row.iter().map(|&edge| usize::from(edge)).collect())
+        .collect();
+    let common: Vec<Vec<usize>> = graph
+        .iter()
+        .map(|row| {
+            graph
+                .iter()
+                .map(|other| row.iter().zip(other).filter(|(a, b)| **a && **b).count())
+                .collect()
+        })
+        .collect();
+    [(1, adjacency), (2, common)].map(|(power, view)| {
+        let mut walks = vec![vec![0; graph.len()]; graph.len()];
+        for (root, counts) in walks.iter_mut().enumerate() {
+            count_walks(graph, root, 2 * power, counts);
+        }
+        let mut terms = BTreeMap::new();
+        for (i, row) in view.iter().enumerate() {
+            for (j, other) in view.iter().enumerate() {
+                if i != j {
+                    let squared: usize = row
+                        .iter()
+                        .zip(other)
+                        .map(|(a, b)| a.abs_diff(*b).pow(2))
+                        .sum();
+                    assert_eq!(squared + 2 * walks[i][j], walks[i][i] + walks[j][j]);
+                    *terms.entry(squared).or_default() += 1;
+                }
+            }
+        }
+        terms
+    })
 }
 
 fn main() {
@@ -154,16 +193,30 @@ fn main() {
     ));
     assert!(traversed_iso(&fixture, 0, 3, 1));
     assert_eq!(
-        first_variety(&adjacency(3, &[(0, 1), (1, 2)])),
-        vec![2, 0, 0, 4]
+        first_varieties(&adjacency(3, &[(0, 1), (1, 2)])),
+        [
+            BTreeMap::from([(0, 2), (3, 4)]),
+            BTreeMap::from([(0, 2), (6, 4)])
+        ]
     );
-    for n in 2..=6 {
+    for (n, expected_classes, expected_ordered_changes, expected_eligible) in [
+        (2, 2, 0, 0),
+        (3, 4, 0, 0),
+        (4, 11, 0, 0),
+        (5, 34, 20, 0),
+        (6, 156, 276, 8),
+    ] {
         let mut changed_pairs = 0;
+        let mut eligible = 0;
         let mut best = None;
         let mut best_graph = None;
         let representatives = class_representatives(n);
+        assert_eq!(representatives.len(), expected_classes);
         for edges in &representatives {
             let graph = adjacency(n, edges);
+            for terms in first_varieties(&graph) {
+                assert_eq!(terms.values().sum::<usize>(), n * (n - 1));
+            }
             let k = k_table(&graph);
             assert_eq!(asymmetric(&graph), k.values().all(Option::is_some));
             for (&(i, j), &induced) in &k {
@@ -174,6 +227,7 @@ fn main() {
             }
             if connected(&graph) {
                 if let Some(v) = variety(&graph) {
+                    eligible += 1;
                     assert!(v >= BigRational::new(n.into(), (n - 1).into()));
                     assert!(v <= BigRational::from_integer(n.into()));
                     if best.as_ref().is_none_or(|b| v > *b) {
@@ -183,14 +237,46 @@ fn main() {
                 }
             }
         }
+        assert_eq!(changed_pairs, expected_ordered_changes);
+        assert_eq!(eligible, expected_eligible);
         if n < 6 {
             assert!(best.is_none());
         } else {
             assert_eq!(best, Some(BigRational::from_integer(6.into())));
         }
         println!(
-            "n={n} classes={} changed_pairs={changed_pairs} maximum={best:?} graph={best_graph:?}",
+            "n={n} classes={} changed_pairs={changed_pairs} eligible={eligible} maximum={best:?} graph={best_graph:?}",
             representatives.len()
         );
+    }
+    // All seven vertices are distinguished at radius one, so the general
+    // upper bound V' <= n is sharp here without a seven-vertex census.
+    let seven = adjacency(
+        7,
+        &[
+            (0, 4),
+            (0, 5),
+            (1, 3),
+            (1, 4),
+            (1, 6),
+            (2, 6),
+            (3, 4),
+            (3, 5),
+            (3, 6),
+            (4, 5),
+            (4, 6),
+        ],
+    );
+    assert!(connected(&seven));
+    assert!(k_table(&seven).values().all(|&r| r == Some(1)));
+    assert_eq!(variety(&seven), Some(BigRational::from_integer(7.into())));
+
+    // These two distinct roots of the rigid Frucht graph always give the
+    // same within-radius counts. By radius four both balls cover the graph.
+    let frucht = adjacency(12, &TWELVE);
+    assert!(k_table(&frucht).values().all(Option::is_some));
+    for (radius, count) in [1, 4, 8, 11, 12].into_iter().enumerate() {
+        assert_eq!(ball(&frucht, 0, radius).count_ones(), count);
+        assert_eq!(ball(&frucht, 4, radius).count_ones(), count);
     }
 }

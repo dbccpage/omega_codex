@@ -3,10 +3,10 @@
 Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-332.
 Receipt: `dag/derivations/integration/lean_receipts/wdp_leibnizian_graph_verification.json` (34 theorems; 22 use no axiom, 5 use
 `propext` only, 7 use `propext` and `Quot.sound`; none uses `Classical.choice`).
-Finite check: `code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs`, label FINITE_COMPUTATION.
+Finite check: `code/rust/src/checks/checks_g07/src/bin/check_leibnizian_graph.rs`, label FINITE_COMPUTATION.
 Original obligations (discharged in [DER-16041](../marked_graph_obligations.md)): OWE-111 (source text), OWE-112 (bound n − 1, faster decision), OWE-113 (graphs that
 are not connected), OWE-114 (behavioural quotient), OWE-115 (large n).
-Registration: `research/leibnizian_graph/leibnizian_register.py`.
+Registration: `operations/cicd/archive/registration_history/leibnizian_graph/leibnizian_register.py`.
 
 This is the third slice of the study "Three action principles, one witness?" (2026-11-11).
 It rebuilds, from a graph given as a finite adjacency table and nothing else, the graph
@@ -89,29 +89,29 @@ An external review of PR #61 found:
    `test_verify_genesis_record`, which needs git history and fails in a shallow clone.
    On a full clone they pass (see the PR text).
 
-The review also proposes a proof of the equivalence without connectedness (extend a
-marked isomorphism of components by the identity, or by exchanging two components). It is
-recorded in OWE-113 as a proposed proof, not a Lean result.
+The review proposed extending a marked isomorphism to an automorphism, within a component
+or by exchanging two components. OWE-113 recorded that proposal. DER-16041 proves the
+extension in Lean as `component_iso_extends`.
 
 Task, comparison class and cost measure of the one minimum (K_ij). Task: tell vertex i
 from vertex j. Comparison class: all pairs of maps that are inverse to each other on the
 two m-step neighbourhoods, send i to j and keep adjacency. Cost measure: the least m at
 which no such pair exists.
 
-## Differences from the proposal
+## What DER-332 established in the original proposal
 
-- Proposed: a marked isomorphism at n − 1 steps gives a symmetry. Stated: at any m that
-  covers the graph from both vertices, and a connected graph has such an m
-  (`connected_covers`). The bound n − 1 is not stated.
+- DER-332 obtained a symmetry at any radius covering the graph from both vertices and
+  proved that a connected graph has such a radius (`connected_covers`). DER-16041
+  supplies the bound n − 1 requested in OWE-112.
 - Proposed as an assumption: "without connectedness the equivalence is false". That
   sentence was wrong. Two copies of a graph with no symmetry can be swapped, and the
   swapped vertices are also not told apart, so both sides fail together. The finite check
   finds no disagreement on any graph with up to 6 vertices, connected or not. Statement 4
-  uses connectedness in its proof; the statement without it is owed (OWE-113).
-- Proposed: the one-way implication from a discrete behavioural quotient (DER-39) to
-  "told apart", in Lean. Not stated. DER-39 needs one next state per context and a vertex
-  has several neighbours, so a reading must be chosen first. Two readings were computed
-  instead (below). The Lean statement is owed (OWE-114).
+  used connectedness. DER-16041 extended the equivalence to all finite simple graphs.
+- DER-332 computed the two readings below for the proposed implication from a discrete
+  behavioural quotient (DER-39) to "told apart". DER-16041 proved the implication for a
+  readout that counts vertices within the current radius. The current readout and its
+  twelve-vertex converse counterexample are described in [DER-16041](../marked_graph_obligations.md).
 - Not proposed, added: `isK_unique`.
 
 ## Finite check
@@ -152,7 +152,7 @@ argument, not a Lean statement.
 
 ## Mutations
 
-`code/rust/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs`, 12 mutants, each fails to compile; 5 of them
+`code/rust/src/checks/checks_g08/tests/test_leibnizian_graph_mutations.rs`, 12 mutants, each fails to compile; 5 of them
 are also refuted inside the mutant by a concrete counterexample (the path on 3 vertices,
 the graph with no vertices, the graph with one vertex, the list `[2, 2]`). M10 drops the
 totality clause of `IsR`, M11 drops "at least two vertices" from `leibnizian_isR`, M12
