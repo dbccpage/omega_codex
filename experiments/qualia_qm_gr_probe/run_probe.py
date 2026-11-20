@@ -7,7 +7,8 @@ Task 1: ask the model what the best question is (the question that would make an
 Task 2: send that returned question back, unchanged, as the prompt and record the answer.
 
 Credentials: OPENAI_API_KEY is read from the repo .env (never printed or written).
-Outputs: task1_response.json / task1_question.txt / task2_response.json / task2_answer.md
+Each invocation writes its four output files to a new qualia-qm-gr-* directory in the
+current working directory. Install openai and python-dotenv to run the probe.
 """
 from __future__ import annotations
 
@@ -15,6 +16,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -69,7 +71,7 @@ def client() -> OpenAI:
     return OpenAI(api_key=key)
 
 
-def run(c: OpenAI, prompt: str, tag: str) -> tuple[str, dict]:
+def run(c: OpenAI, prompt: str, tag: str, output_dir: Path) -> tuple[str, dict]:
     resp = c.responses.create(
         model=MODEL,
         input=prompt,
@@ -97,25 +99,29 @@ def run(c: OpenAI, prompt: str, tag: str) -> tuple[str, dict]:
         "prompt": prompt,
         "output_text": resp.output_text or "",
     }
-    (HERE / f"{tag}_response.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    (output_dir / f"{tag}_response.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
     print(f"[{tag}] completed in {meta['seconds']}s usage={meta['usage']}", flush=True)
     return meta["output_text"], meta
 
 
 def main() -> int:
     c = client()
-    out1, _ = run(c, TASK1_PROMPT, "task1")
-    m = re.search(r"<QUESTION>(.*?)</QUESTION>", out1, re.S)
-    if not m:
-        print("Task 1 output had no <QUESTION> block; stopping before task 2.", file=sys.stderr)
+    output_dir = Path(tempfile.mkdtemp(prefix="qualia-qm-gr-", dir=Path.cwd()))
+    print(f"Writing probe results to {output_dir}", flush=True)
+    out1, _ = run(c, TASK1_PROMPT, "task1", output_dir)
+    match = re.search(r"<QUESTION>(.*?)</QUESTION>", out1, re.S)
+    if not match or out1.count("<QUESTION>") != 1 or out1.count("</QUESTION>") != 1:
+        print("Task 1 must return exactly one <QUESTION> block.", file=sys.stderr)
         return 2
-    question = m.group(1).strip()
-    (HERE / "task1_question.txt").write_text(question + "\n", encoding="utf-8")
-    out2, _ = run(c, question, "task2")
-    (HERE / "task2_answer.md").write_text(out2, encoding="utf-8")
+    question = match.group(1).strip()
+    if not question:
+        print("Task 1 returned an empty question.", file=sys.stderr)
+        return 2
+    (output_dir / "task1_question.txt").write_text(question + "\n", encoding="utf-8")
+    out2, _ = run(c, question, "task2", output_dir)
+    (output_dir / "task2_answer.md").write_text(out2, encoding="utf-8")
     return 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
