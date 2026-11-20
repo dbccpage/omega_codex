@@ -13,3 +13,5 @@ cargo test --offline --locked --jobs 1 --manifest-path code/rust/tests/tfqm_ever
 ```
 
 The quadratic-field dependency's historical contract check runs in warning mode. It classified one of four files as boilerplate and reported three failed files. The finite checks leave the interpretation of the records open.
+
+The [formal source guide](everett_proof_sources.md) locates the cited declarations, the six foundation manuscripts and their DAG records.
