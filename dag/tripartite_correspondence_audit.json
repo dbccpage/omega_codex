@@ -277063,7 +277063,7 @@
             {
               "attestation": "SELF_REPORTED_RECEIPT",
               "check": "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
-              "commit": "5c5ff11cb3dc94b2aee2417963df01b26f207489",
+              "commit": "784cef0d6743c67f7ce54ddef41e8c968d6133f9",
               "commit_binding": "MATCH",
               "errors": 0,
               "failures": 0,
