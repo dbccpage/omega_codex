@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-13",
+  "mutants": [
+    {
+      "name": "sign drops the opposite-sign comparison",
+      "killed": true
+    },
+    {
+      "name": "sign at zero a ignores b",
+      "killed": true
+    },
+    {
+      "name": "multiplication drops the 2 b b term",
+      "killed": true
+    },
+    {
+      "name": "division skips the zero check",
+      "killed": true
+    },
+    {
+      "name": "l1 norm uses max",
+      "killed": true
+    },
+    {
+      "name": "effects tested against the primal ball",
+      "killed": true
+    },
+    {
+      "name": "unit ball accepts norm above one",
+      "killed": true
+    },
+    {
+      "name": "chsh sign of the 11 term flipped",
+      "killed": true
+    },
+    {
+      "name": "negative probabilities admitted",
+      "killed": true
+    },
+    {
+      "name": "probabilities above one admitted",
+      "killed": true
+    },
+    {
+      "name": "normalization skipped",
+      "killed": true
+    },
+    {
+      "name": "Alice marginal skipped",
+      "killed": true
+    },
+    {
+      "name": "Bob marginal skipped",
+      "killed": true
+    },
+    {
+      "name": "correlation bound skipped in behavior",
+      "killed": true
+    },
+    {
+      "name": "negative joint weights admitted",
+      "killed": true
+    },
+    {
+      "name": "unnormalized joint weights admitted",
+      "killed": true
+    },
+    {
+      "name": "mixture reads Bob from the wrong slot",
+      "killed": true
+    },
+    {
+      "name": "deterministic correlation a1 b0 swapped",
+      "killed": true
+    },
+    {
+      "name": "dual norm of l1 is l1",
+      "killed": true
+    },
+    {
+      "name": "parallelogram right side halved",
+      "killed": true
+    },
+    {
+      "name": "sign signs ignore negative-negative",
+      "killed": true
+    },
+    {
+      "name": "mixture weights replayed at 1/137",
+      "killed": true
+    }
+  ],
+  "killed": 22,
+  "survived": 0,
+  "total": 22,
+  "R": "22/22"
+}

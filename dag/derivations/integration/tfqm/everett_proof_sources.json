@@ -1,0 +1,756 @@
+{
+  "tfqm_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "earlier_dag_revision": "c5e4369d37e9126559efeeac047ce3a550c8a140",
+  "dag": "dag/derivation_dag.json",
+  "papers": [
+    "atlas/archive/everett_mw/double_slit_research_receipt.md",
+    "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+  ],
+  "manuscripts": [
+    {
+      "name": "qm_060_superposition_as_the_quotient_fiber.md",
+      "source": "dag/derivations/12_finite_qm_structure/sources/qm_060_superposition_as_the_quotient_fiber.md",
+      "source_blob": "fd2744918ca80cc90962a2c135bb8075f3309394",
+      "omega_paths": [
+        "dag/derivations/16_finite_qm_structure/sources/qm_060_superposition_as_the_quotient_fiber.md"
+      ]
+    },
+    {
+      "name": "qm_061_interference_as_the_non_l1_resource.md",
+      "source": "dag/derivations/12_finite_qm_structure/sources/qm_061_interference_as_the_non_l1_resource.md",
+      "source_blob": "70cbf33830e851cba14e317e3ff3145ea955d6f0",
+      "omega_paths": [
+        "dag/derivations/16_finite_qm_structure/sources/qm_061_interference_as_the_non_l1_resource.md"
+      ]
+    },
+    {
+      "name": "qm_043_gellmann_hartle_cochain_decoherence.md",
+      "source": "dag/derivations/12_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md",
+      "source_blob": "dfcd0a78bad6e0f4f8dfdefa3159988ede626460",
+      "omega_paths": [
+        "dag/derivations/16_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md"
+      ]
+    },
+    {
+      "name": "qm_090_interpretations_as_authority_shadows.md",
+      "source": "dag/derivations/12_finite_qm_structure/sources/qm_090_interpretations_as_authority_shadows.md",
+      "source_blob": "c8aba469fc1b8fb5afcde857c6a6c9f131724405",
+      "omega_paths": [
+        "dag/derivations/16_finite_qm_structure/sources/qm_090_interpretations_as_authority_shadows.md"
+      ]
+    },
+    {
+      "name": "qm_091_deutsch_everett_wolfram_promotion_error.md",
+      "source": "dag/derivations/12_finite_qm_structure/sources/qm_091_deutsch_everett_wolfram_promotion_error.md",
+      "source_blob": "daffa5d17b3e3b4b250837ae405072551a8cb2cd",
+      "omega_paths": [
+        "dag/derivations/16_finite_qm_structure/sources/qm_091_deutsch_everett_wolfram_promotion_error.md"
+      ]
+    },
+    {
+      "name": "qm_094_everettian_relative_state_contact.md",
+      "source": "dag/derivations/12_finite_qm_structure/sources/qm_094_everettian_relative_state_contact.md",
+      "source_blob": "c90f74f695d62579a5900d1b4c0c5bd361381c4f",
+      "omega_paths": [
+        "dag/derivations/16_finite_qm_structure/sources/qm_094_everettian_relative_state_contact.md"
+      ]
+    }
+  ],
+  "registry": [
+    {
+      "spelling": "DS-QM060-SUPERPOSITION-QUOTIENT-FIBER",
+      "node": "DS-QM060-SUPERPOSITION-QUOTIENT-FIBER",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "PROVED_LEAN",
+        "statement": "Under the supplied lift c = sqrt(w) e^{i theta}, |c|^2 = w is redundant, phase lies in the kernel of the phase-blind map delta, and phase reappears as a mixing cross term: (1,1) and (1,-1) share a quotient point and differ in the fiber. Superposition is observer-relative; no probability mass in the fiber.",
+        "imported_structure": [
+          "complex amplitude lift c_gamma with unit phases (lift)",
+          "U(1) phase carrier (assumption)"
+        ],
+        "bottleneck": "Reuse of upstream theorem; no new derivation of the lift."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "PROVED_LEAN",
+        "statement": "Under the supplied lift c = sqrt(w) e^{i theta}, |c|^2 = w is redundant, phase lies in the kernel of the phase-blind map delta, and phase reappears as a mixing cross term: (1,1) and (1,-1) share a quotient point and differ in the fiber. Superposition is observer-relative; no probability mass in the fiber.",
+        "imported_structure": [
+          "complex amplitude lift c_gamma with unit phases (lift)",
+          "U(1) phase carrier (assumption)"
+        ],
+        "bottleneck": "Reuse of upstream theorem; no new derivation of the lift."
+      }
+    },
+    {
+      "spelling": "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE",
+      "node": "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "PROVED_LEAN",
+        "statement": "No function of L1 weights computes the interfered weight |sum c_s|^2: L1-equivalent configurations (1,1) and (1,-1) differ by cross terms +2 / -2. Statement is relative to the supplied complex amplitude carrier.",
+        "imported_structure": [
+          "complex amplitudes and quadratic readout |sum c|^2 (assumption)"
+        ],
+        "bottleneck": "Lean theorem names present on disk but the lake package has no build output; not rechecked."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "PROVED_LEAN",
+        "statement": "No function of L1 weights computes the interfered weight |sum c_s|^2: L1-equivalent configurations (1,1) and (1,-1) differ by cross terms +2 / -2. Statement is relative to the supplied complex amplitude carrier.",
+        "imported_structure": [
+          "complex amplitudes and quadratic readout |sum c|^2 (assumption)"
+        ],
+        "bottleneck": "Lean theorem names present on disk but the lake package has no build output; not rechecked."
+      }
+    },
+    {
+      "spelling": "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE",
+      "node": "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "L1_TO_L2",
+        "status": "PROVED_LEAN",
+        "statement": "Over Z[i] with the unnormalized two-sector Hadamard readout (|a+b|^2, |a-b|^2): for any nonzero Gaussian amplitudes a, b no function of the phase-blind weights (|a|^2, |b|^2) determines the readout on the product of the weight fibers (rotation by i or by -1 suffices); mixing doubles the total weight and the readout difference is 4 Re(a conj b); a zero first or zero second sector makes the readout descend. The source witnesses (1,1)/(1,-1) are instances. Complex Hilbert amplitudes, normalized or projective states, more than two sectors, other mixes and the link to the Vec GaussInt Bool declarations (H008/H010) are not covered.",
+        "imported_structure": [
+          "unit phases: assumption"
+        ],
+        "bottleneck": "Z[i] -> C embedding and the identification with the source H008/H010 declarations are not formalised; normalized/projective readout with n>=3 sectors and non-Hadamard unitary mixes are open."
+      },
+      "migration_pin": {
+        "stage": "L1_TO_L2",
+        "status": "PROVED_LEAN",
+        "statement": "Over Z[i] with the unnormalized two-sector Hadamard readout (|a+b|^2, |a-b|^2): for any nonzero Gaussian amplitudes a, b no function of the phase-blind weights (|a|^2, |b|^2) determines the readout on the product of the weight fibers (rotation by i or by -1 suffices); mixing doubles the total weight and the readout difference is 4 Re(a conj b); a zero first or zero second sector makes the readout descend. The source witnesses (1,1)/(1,-1) are instances. Complex Hilbert amplitudes, normalized or projective states, more than two sectors, other mixes and the link to the Vec GaussInt Bool declarations (H008/H010) are not covered.",
+        "imported_structure": [
+          "unit phases: assumption"
+        ],
+        "bottleneck": "Z[i] -> C embedding and the identification with the source H008/H010 declarations are not formalised; normalized/projective readout with n>=3 sectors and non-Hadamard unitary mixes are open."
+      }
+    },
+    {
+      "spelling": "DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT",
+      "node": "DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_DYNAMICS",
+        "status": "IMPORTED_ASSUMPTION",
+        "statement": "D_jk = Tr(C_j rho C_k^dagger) is imported with no representation bridge to the programme; positive semidefiniteness (rho>=0) and trace-one (completeness) are standard consequences under imported premises.",
+        "imported_structure": [
+          "density operator rho and trace (assumption)",
+          "class operators C_j (assumption)",
+          "complex field (assumption)"
+        ],
+        "bottleneck": "The formula D_jk = Tr(C_j rho C_k^dagger), a density operator, class operators, and a bridge from finite transport stay imported. Positive semidefiniteness and trace one for a general history model stay imported. The integer Gram square, the determinant identity, and the cleared witnesses (1, 1) over 2 and (3, 4) over 5 are one finite case."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_DYNAMICS",
+        "status": "IMPORTED_ASSUMPTION",
+        "statement": "D_jk = Tr(C_j rho C_k^dagger) is imported with no representation bridge to the programme; positive semidefiniteness (rho>=0) and trace-one (completeness) are standard consequences under imported premises.",
+        "imported_structure": [
+          "density operator rho and trace (assumption)",
+          "class operators C_j (assumption)",
+          "complex field (assumption)"
+        ],
+        "bottleneck": "The formula D_jk = Tr(C_j rho C_k^dagger), a density operator, class operators, and a bridge from finite transport stay imported. Positive semidefiniteness and trace one for a general history model stay imported. The integer Gram square, the determinant identity, and the cleared witnesses (1, 1) over 2 and (3, 4) over 5 are one finite case."
+      }
+    },
+    {
+      "spelling": "DS-QM090-092-AUTHORITY-FIREWALL",
+      "node": "DS-QM090-092-AUTHORITY-FIREWALL",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "In a toy zero-defect gate, authorization from a receipt holds exactly when its defect is zero (a definitional iff) and a Boolean non-implication from structure-derived to authorized holds; every run keeps AuthorityEffect None. No constructor-level theorem and no real receipt-validation policy is established.",
+        "imported_structure": [],
+        "bottleneck": "Unmet after the PFP review: Define a trusted receipt-validation/packet policy before any real authorization; no general no-constructor theorem, publication terminal or physical claim is proved. The broader source statement is kept in pfp_review.prior_statement."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "In a toy zero-defect gate, authorization from a receipt holds exactly when its defect is zero (a definitional iff) and a Boolean non-implication from structure-derived to authorized holds; every run keeps AuthorityEffect None. No constructor-level theorem and no real receipt-validation policy is established.",
+        "imported_structure": [],
+        "bottleneck": "Unmet after the PFP review: Define a trusted receipt-validation/packet policy before any real authorization; no general no-constructor theorem, publication terminal or physical claim is proved. The broader source statement is kept in pfp_review.prior_statement."
+      }
+    },
+    {
+      "spelling": "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
+      "node": "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md",
+        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "Under an imported finite Hilbert/tensor/partial-trace package, orthogonal records make the reduced state diagonal; Phi_off bounds expectation differences; equal local L1 shadows can hide distinguishable coherent states. Holonomy alone selecting a branch basis is NoRule; relative-state representation does not entail many-worlds ontology (refused); Everettian probability from branch weights is an open obstruction.",
+        "imported_structure": [],
+        "bottleneck": "Checked on fixed exact matrices natively. The cited Lean has scalar identities only; the reduced-state statement is not in Lean."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "Under an imported finite Hilbert/tensor/partial-trace package, orthogonal records make the reduced state diagonal; Phi_off bounds expectation differences; equal local L1 shadows can hide distinguishable coherent states. Holonomy alone selecting a branch basis is NoRule; relative-state representation does not entail many-worlds ontology (refused); Everettian probability from branch weights is an open obstruction.",
+        "imported_structure": [],
+        "bottleneck": "Checked on fixed exact matrices natively. The cited Lean has scalar identities only; the reduced-state statement is not in Lean."
+      }
+    },
+    {
+      "spelling": "FQ-GAP-BORN-UNIQUENESS-GLEASON",
+      "node": "FQ-GAP-BORN-UNIQUENESS-GLEASON",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md",
+        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_CORE",
+        "status": "CONDITIONAL",
+        "statement": "Born uniqueness of the quadratic form needs imported Hilbert space, projection lattices and Gleason-type assumptions, with dimension n >= 3; Gleason frame additivity at n >= 3 is verified only over orthogonal frames of specific finite ray sets. The three-label cardinality surrogate (3 <= |Q|) is false on Bool; the unit-effect contract already has two disagreeing pairings.",
+        "imported_structure": [
+          "rational matrix algebra with the quadratic-form preorder and unit identity (supplied carrier)",
+          "effect additivity: v(E+F) = v(E)+v(F) whenever E, F and E+F are effects (assumption)",
+          "Gleason theorem for d >= 3 (assumption, projection-lattice route only)",
+          "projection lattice (assumption, projection-lattice route only)",
+          "Hilbert space (assumption)"
+        ],
+        "bottleneck": "The carrier (rational symmetric or Gaussian-rational Hermitian matrices with the Hermitian-form preorder) and effect additivity are supplied, not derived from primitives; the Gaussian-rational Hermitian case is kernel-checked in run 20261020T224000Z_gaussian_hermitian_carrier (BornGaussRat, BornHermitianCarrier with complex Cauchy-Schwarz and real-part trace representation, BornHermitianPsdDecomposition, BornHermitianTraceRepresentation: unique Hermitian rational-PSD trace-one rho with v(E) = re trace(rho E); exact twins code/python/src/qm/born_hermitian_valuation.py, code/rust/src/qm/born_hermitian_valuation.rs). Open: the operational justification of effect additivity and the projection-only frame-function route at n >= 3; on rational rays the frame-function route is obstructed by the parity countermodel. Finite rational frame obstructions (Cabello 18-9, d=2 plane, d=3 rotated frame eliminating the quartic rival) remain mechanized. Gaussian-rational frame functions (Fable API run 20261022T193631Z, receipt dag/research/fable_gleason_run2_lean_replay.json): over Q(i)^3 a frame function on nonzero vectors is constant on rays (frameFunction_smul); and a frame function whose value on every Gaussian-integer vector with not all of a+b, c+d, e+g even depends only on ((a+b) mod 2, (c+d) mod 2, (e+g) mod 2) has the value 1/3 on all of those vectors (parity_class_function_is_third). That excludes only this (1+i)-parity-class ansatz: other parity-type constructions (for example residues modulo 2 in Z[i]) are not covered, the identification of the class with (1+i)-divisibility is not formalised, and the 1/3 is not stated outside those vectors. Campaign run (receipt dag/research/campaign_fq-gap-born-uniqueness-gleason-rays_lean_replay.json): over Q^3 the mod-4 function exotic(v) = (1 + sgn v)/3 on integer vectors not all even is a frame function on all rational rays, takes the values 0, 1/3, 2/3, and is not quadratic (BornRationalRayObstruction: exotic_frame_function, exotic_not_quadratic), so on the rational carrier frame additivity on all orthogonal triples does not select the Born form even among nonnegative frame functions; and over Q(i)^3 a frame function that is a residue-modulo-2 class function on (1+i)-primitive Gaussian-integer vectors is 1/3 there (BornGaussianMod2ClassRigidity: mod2_class_function_is_third, 56 explicit frames). Existence of a non-quadratic frame function on Q(i)^3 rays and quadraticity of all of them both remain open, as does whether the Q^3 function extends to Q(i)^3."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_CORE",
+        "status": "CONDITIONAL",
+        "statement": "Born uniqueness of the quadratic form needs imported Hilbert space, projection lattices and Gleason-type assumptions, with dimension n >= 3; Gleason frame additivity at n >= 3 is verified only over orthogonal frames of specific finite ray sets. The three-label cardinality surrogate (3 <= |Q|) is false on Bool; the unit-effect contract already has two disagreeing pairings.",
+        "imported_structure": [
+          "rational matrix algebra with the quadratic-form preorder and unit identity (supplied carrier)",
+          "effect additivity: v(E+F) = v(E)+v(F) whenever E, F and E+F are effects (assumption)",
+          "Gleason theorem for d >= 3 (assumption, projection-lattice route only)",
+          "projection lattice (assumption, projection-lattice route only)",
+          "Hilbert space (assumption)"
+        ],
+        "bottleneck": "The carrier (rational symmetric or Gaussian-rational Hermitian matrices with the Hermitian-form preorder) and effect additivity are supplied, not derived from primitives; the Gaussian-rational Hermitian case is kernel-checked in run 20261020T224000Z_gaussian_hermitian_carrier (BornGaussRat, BornHermitianCarrier with complex Cauchy-Schwarz and real-part trace representation, BornHermitianPsdDecomposition, BornHermitianTraceRepresentation: unique Hermitian rational-PSD trace-one rho with v(E) = re trace(rho E); exact twins code/rust/src/qm/born_hermitian_valuation.rs, code/rust/src/qm/born_hermitian_valuation.rs). Open: the operational justification of effect additivity and the projection-only frame-function route at n >= 3; on rational rays the frame-function route is obstructed by the parity countermodel. Finite rational frame obstructions (Cabello 18-9, d=2 plane, d=3 rotated frame eliminating the quartic rival) remain mechanized. Gaussian-rational frame functions (Run F API run 20261022T193631Z, receipt dag/research/run_f_gleason_run2_lean_replay.json): over Q(i)^3 a frame function on nonzero vectors is constant on rays (frameFunction_smul); and a frame function whose value on every Gaussian-integer vector with not all of a+b, c+d, e+g even depends only on ((a+b) mod 2, (c+d) mod 2, (e+g) mod 2) has the value 1/3 on all of those vectors (parity_class_function_is_third). That excludes only this (1+i)-parity-class ansatz: other parity-type constructions (for example residues modulo 2 in Z[i]) are not covered, the identification of the class with (1+i)-divisibility is not formalised, and the 1/3 is not stated outside those vectors. Campaign run (receipt dag/derivations/evidence/lean_receipts/campaign_fq-gap-born-uniqueness-gleason-rays_lean_replay.json): over Q^3 the mod-4 function exotic(v) = (1 + sgn v)/3 on integer vectors not all even is a frame function on all rational rays, takes the values 0, 1/3, 2/3, and is not quadratic (BornRationalRayObstruction: exotic_frame_function, exotic_not_quadratic), so on the rational carrier frame additivity on all orthogonal triples does not select the Born form even among nonnegative frame functions; and over Q(i)^3 a frame function that is a residue-modulo-2 class function on (1+i)-primitive Gaussian-integer vectors is 1/3 there (BornGaussianMod2ClassRigidity: mod2_class_function_is_third, 56 explicit frames). In FQ-GLEASON-QI3-FRAME-FUNCTIONS (BornGaussianRationalNoColouring, BornGaussianRationalExtensionObstruction, BornGaussianTomographyReduction): no {0,1}-valued frame function exists on Q(i)^3; the exotic Q^3 frame function has no signed extension to Q(i)^3; nine-ray Hermitian tomography reconstructs a unique trace-1 Hermitian form; the explicit 3-adic and 7-adic bounded zero-weight residuals s3 and s7 and {0, 1/3, 2/3}-valued nonnegative frame functions exoticQi3 = (1 + s3)/3 and exoticQi7 = (1 + s7)/3 refute unregularized signed and nonnegative quadratic rigidity on Q(i)^3 and span a 2D linearly independent residual subspace combResidual37 c3 c7; the uniform prime-indexed inert residual family sp p (with InertPrimeSpec p, p = 11 instance sp11, 3D subspace combResidual3_7_11, and finite m-prime InertPrimeResidualSystem m, supplied as a hypothesis and instantiated in Lean only for m = 2) is kernel-checked and jointly eliminated by archimedean continuity at tomo_e1, by extension to Q(i, sqrt(p))^3 only when each extension is additionally assumed to vanish on supplied orthogonal partner frames, or by operator-space projector linearity (quadratic_rigidity_iff_factorsThroughRayProjLinear); Subsection 9F formalizes planar frame-rotation identities, the orthogonal parallelogram law SatisfiesOrthoParallelogramZero (refuted on s3, s7, sp11 and eliminating all coordinate-sign-symmetric zero-weight residuals), Piron's meridian-descent inequality and dense Pythagorean rational circle step (exists_pironStep_within_delta), and the nonnegativity/continuity bridge (nonneg_continuous_rigidity_iff_continuous_bounded_zero_residual); and Subsection 9G formalizes two-step Piron tangent algebra (eqTangentStep_comp_of_x_zero, eqTangentStep_cancel_of_x_zero), Kelvin-inverted meridian duality (meridian_kelvin_complement_of_pole_one), outward and inward radial monotonicity (piron_radial_scale_le_of_pole_one, piron_radial_inv_scale_ge_of_pole_one), the exact two-sided Piron-Pythagorean sandwich squeeze (pythagEqRot_sandwich_of_pole_one, pythagEqRot_archimedean_squeeze_of_pole_one), and equatorial-invariance vs. orthogonal parallelogram separation (sp_e1_add_pythagEqRot_eq, orthoParallelogram_at_e1_iff_zero_of_pythagEqRot_one_invariant). Across the nine-module Gleason audit (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json, 1078 declarations in BornGaussianParallelogramRigidity, GleasonRealSphere, GleasonComplexSphere, GleasonGaussianBridge, GleasonBornCompletion, BornGaussianFiniteModel, GleasonContinuumShadow, GleasonContinuumDevelopment, ContinuumDerivationSpine), BornGaussianFiniteModel formalizes the rank-1 EffectValuation bridge (effectValuation_rankOne_eq_quadRay, no_effectValuation_induces_exoticQi3, no_effectValuation_induces_sp), the 108-frame pairwise-orthogonal Kochen-Specker scenario ksFiniteScenario over the 49 box rays and their frame completions (no_zero_one_scenarioValuation_ksFiniteScenario, ksFiniteScenario_admits_exoticQi3, tfq0307_operational_noncontextuality_four_tier_bridge), and the five-way signed residual equivalence (tfq1057_signed_residual_five_way_equivalence); GleasonContinuumShadow and GleasonContinuumDevelopment formalize the constructive Rayleigh modulus (isUniformlyRayContinuous_quadRay_constructive), d=2 non-quadratic frame counterexamples (dim2AxisCounterexample_not_quadratic, dim2_projection_measure_obstruction), d >= 3 three-dimensional subspace restriction and overlap compatibility (isFrameFunctionC_restrict3D_of_basis, compat_submatrix3D_overlap, gleason_subspace3D_of_continuousD, pure_state_nonneg_gleason_subspace3D), and l^2(N) basis escape without tightness (basisEscapeState_escapes_to_zero_without_tightness); and ContinuumDerivationSpine packages the d >= 3 continuum Kochen-Specker refutation and five-node Gleason/Born spine synthesis (no_zero_one_continuum_frameFunctionD, continuum_tfq0307_operational_born_synthesis, five_node_gleason_and_born_spine_synthesis). Operational justification of effect additivity or projector linearity from pre-quantum finite rules and unconditional vanishing of all archimedean-continuous bounded zero-weight residuals on Q(i)^3 (TFQ-1057) remain open."
+      }
+    },
+    {
+      "spelling": "L1-IMP-COMPLEX-FIELD",
+      "node": "L1-IMP-COMPLEX-FIELD",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "L1_TO_L2",
+        "status": "CONDITIONAL",
+        "statement": "Under the imported R/C/H matrix-carrier restriction and the supplied same-family composite dimension multiplicativity K_d(nm) = K_d(n) K_d(m), K_d(n) = n + d binom(n,2), which follows from independent product preparations, factorized nondegenerate tests and (imported) local tomography, the parameter d = 2 is selected over the positive naturals (d = 0 also passes the bare equation but is not a carrier); the exact stand-in is Q(i). The real tag fails (a symmetric product-test-invisible witness over Q), the quaternionic tag fails by a dimension count, and the Gaussian-rational product span is proved for all finite index types. Not derived: local tomography, the carrier restriction (including exclusion of additional spin factors, direct sums and the exceptional algebra), or the completeness of the field. Earlier: Complex scalars as a field are declared, not derived. The finite stand-in is Q(i) / Z[i]; Z[i] is not a field (H007 gi_not_embedded).",
+        "imported_structure": [
+          "matrix carrier restriction, including extra spin-factor, exceptional and direct-sum exclusion",
+          "same-family n*m composites",
+          "independent product preparations and factorized nondegenerate tests",
+          "local tomography (imported; its operational form, an irreducible operation family descending through the product observation, is equivalent to it and so re-expresses rather than derives it: see FQ-OPERATIONAL-LOCAL-TOMOGRAPHY, OperationalFilterFamily.product_resets_irreducible_iff)",
+          "real/complex completeness"
+        ],
+        "bottleneck": "Local tomography and the carrier restriction are not derived from primitive difference, and the operational form of local tomography is equivalent to it; no continuum completion is supplied by this selection. Next test: derive field-neutral independent product preparations, factorized tests and state separation from operational primitives by a noncircular principle, or exclude additional spin-factor alternatives."
+      },
+      "migration_pin": {
+        "stage": "L1_TO_L2",
+        "status": "PROVED_LEAN",
+        "statement": "Under the imported R/C/H matrix-carrier restriction and the supplied same-family composite dimension multiplicativity K_d(nm) = K_d(n) K_d(m), K_d(n) = n + d binom(n,2), which follows from independent product preparations, factorized nondegenerate tests and (imported) local tomography, the parameter d = 2 is selected over the positive naturals (d = 0 also passes the bare equation but is not a carrier); the exact stand-in is Q(i). The real tag fails (a symmetric product-test-invisible witness over Q), the quaternionic tag fails by a dimension count, and the Gaussian-rational product span is proved for all finite index types. Not derived: local tomography, the carrier restriction (including exclusion of additional spin factors, direct sums and the exceptional algebra), or the completeness of the field. Earlier: Complex scalars as a field are declared, not derived. The finite stand-in is Q(i) / Z[i]; Z[i] is not a field (H007 gi_not_embedded).",
+        "imported_structure": [
+          "matrix carrier restriction, including extra spin-factor, exceptional and direct-sum exclusion",
+          "same-family n*m composites",
+          "independent product preparations and factorized nondegenerate tests",
+          "local tomography (imported; its operational form, an irreducible operation family descending through the product observation, is equivalent to it and so re-expresses rather than derives it: see FQ-OPERATIONAL-LOCAL-TOMOGRAPHY, OperationalFilterFamily.product_resets_irreducible_iff)",
+          "real/complex completeness"
+        ],
+        "bottleneck": "Local tomography and the carrier restriction are not derived from primitive difference, and the operational form of local tomography is equivalent to it; no continuum completion is supplied by this selection. Next test: derive field-neutral independent product preparations, factorized tests and state separation from operational primitives by a noncircular principle, or exclude additional spin-factor alternatives."
+      }
+    },
+    {
+      "spelling": "L1-IMP-HILBERT-INNER-PRODUCT",
+      "node": "L1-IMP-HILBERT-INNER-PRODUCT",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "L1_TO_L2",
+        "status": "CONDITIONAL",
+        "statement": "A Hilbert inner product on the linearized carrier is admitted up to two laws of its quadratic readout: sector additivity on disjoint supports and transitive sector symmetry. Under these laws the form is unique up to a unit scale and equals the standard form of the Born carriers (dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form). H005 exhibits more than one admissible Gram form on the same carrier; its form diag(1,2) is a sector-additive form that violates the symmetry law, so the non-uniqueness is exactly the absence of that law.",
+        "imported_structure": [
+          "sector additivity of the quadratic readout on disjoint supports: assumption (transcribed from l1 additivity)",
+          "transitive sector symmetry of the readout: assumption (node L1-IMP-SECTOR-SYMMETRY-LAW)",
+          "sector carrier, scalar field and quadratic readout shape: assumption",
+          "free linearization coefficient pack: assumption"
+        ],
+        "bottleneck": "Sector additivity of the quadratic readout (transcribed from edgewise l1 additivity) and transitive sector symmetry (node L1-IMP-SECTOR-SYMMETRY-LAW) are supplied as laws of the readout, not derived from primitives; the sector carrier, the scalar field and the quadratic shape of the readout remain imports. Without transitivity the diagonal is constant only on orbits."
+      },
+      "migration_pin": {
+        "stage": "L1_TO_L2",
+        "status": "CONDITIONAL",
+        "statement": "A Hilbert inner product on the linearized carrier is admitted up to two laws of its quadratic readout: sector additivity on disjoint supports and transitive sector symmetry. Under these laws the form is unique up to a unit scale and equals the standard form of the Born carriers (dag/derivations/evidence/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form). H005 exhibits more than one admissible Gram form on the same carrier; its form diag(1,2) is a sector-additive form that violates the symmetry law, so the non-uniqueness is exactly the absence of that law.",
+        "imported_structure": [
+          "sector additivity of the quadratic readout on disjoint supports: assumption (transcribed from l1 additivity)",
+          "transitive sector symmetry of the readout: assumption (node L1-IMP-SECTOR-SYMMETRY-LAW)",
+          "sector carrier, scalar field and quadratic readout shape: assumption",
+          "free linearization coefficient pack: assumption"
+        ],
+        "bottleneck": "Sector additivity of the quadratic readout (transcribed from edgewise l1 additivity) and transitive sector symmetry (node L1-IMP-SECTOR-SYMMETRY-LAW) are supplied as laws of the readout, not derived from primitives; the sector carrier, the scalar field and the quadratic shape of the readout remain imports. Without transitivity the diagonal is constant only on orbits."
+      }
+    },
+    {
+      "spelling": "DS-QM094",
+      "node": "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
+      "cited_in": [
+        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "Under an imported finite Hilbert/tensor/partial-trace package, orthogonal records make the reduced state diagonal; Phi_off bounds expectation differences; equal local L1 shadows can hide distinguishable coherent states. Holonomy alone selecting a branch basis is NoRule; relative-state representation does not entail many-worlds ontology (refused); Everettian probability from branch weights is an open obstruction.",
+        "imported_structure": [],
+        "bottleneck": "Checked on fixed exact matrices natively. The cited Lean has scalar identities only; the reduced-state statement is not in Lean."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_STRUCTURE",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "Under an imported finite Hilbert/tensor/partial-trace package, orthogonal records make the reduced state diagonal; Phi_off bounds expectation differences; equal local L1 shadows can hide distinguishable coherent states. Holonomy alone selecting a branch basis is NoRule; relative-state representation does not entail many-worlds ontology (refused); Everettian probability from branch weights is an open obstruction.",
+        "imported_structure": [],
+        "bottleneck": "Checked on fixed exact matrices natively. The cited Lean has scalar identities only; the reduced-state statement is not in Lean."
+      }
+    },
+    {
+      "spelling": "GP-IMPORT-GLEASON",
+      "node": "GP-IMPORT-GLEASON",
+      "cited_in": [
+        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "L1_TO_L2",
+        "status": "IMPORTED_ASSUMPTION",
+        "statement": "Uniqueness of the Born quadratic form at dimension n >= 3 needs Gleason-type hypotheses (noncontextuality, sigma-additivity, continuity). On the two-label host the dimension extra already fails; the weaker unit-effect contract has two disagreeing pairings (4 versus 1 on the false-indicator at amplitudes (2,1)).",
+        "imported_structure": [
+          "Gleason hypotheses (noncontextuality, sigma-additivity, continuity): assumption",
+          "dimension >= 3: assumption"
+        ],
+        "bottleneck": "Uniqueness of the Born quadratic form for dimension at least 3, under noncontextuality, sigma-additivity and continuity, stays imported. The two-label disagreements do not refute that uniqueness under those hypotheses. Quartic readout under scale-2 frame additivity stays outside this slice."
+      },
+      "migration_pin": {
+        "stage": "L1_TO_L2",
+        "status": "IMPORTED_ASSUMPTION",
+        "statement": "Uniqueness of the Born quadratic form at dimension n >= 3 needs Gleason-type hypotheses (noncontextuality, sigma-additivity, continuity). On the two-label host the dimension extra already fails; the weaker unit-effect contract has two disagreeing pairings (4 versus 1 on the false-indicator at amplitudes (2,1)).",
+        "imported_structure": [
+          "Gleason hypotheses (noncontextuality, sigma-additivity, continuity): assumption",
+          "dimension >= 3: assumption"
+        ],
+        "bottleneck": "Uniqueness of the Born quadratic form for dimension at least 3, under noncontextuality, sigma-additivity and continuity, stays imported. The two-label disagreements do not refute that uniqueness under those hypotheses. Quartic readout under scale-2 frame additivity stays outside this slice."
+      }
+    },
+    {
+      "spelling": "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY",
+      "node": "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY",
+      "cited_in": [
+        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+      ],
+      "earlier_snapshot": {
+        "stage": "FINITE_QM_DYNAMICS",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "Equal-weight branch counting in a forking tree reproduces Born weights iff all weights are rational. For Born weights in Q(zeta_n)^+ minus Q (witness conductor 5, weights (5 +- sqrt5)/10) no finite integer fine-graining N = sum m_j gives m_j/N = w_j (witness polynomial 5x^2-5x+1 has no rational root).",
+        "imported_structure": [
+          "Everett forking tree and equal-weight counting (assumption)"
+        ],
+        "bottleneck": "Lean states the two-outcome case: rational weights p0/D, p1/D have an equal-weight fine-graining. For the witness polynomial 5x^2 - 5x + 1 Lean checks the rational-root candidates; the multi-outcome iff is not in Lean."
+      },
+      "migration_pin": {
+        "stage": "FINITE_QM_DYNAMICS",
+        "status": "COMPUTATIONALLY_CHECKED",
+        "statement": "Equal-weight branch counting in a forking tree reproduces Born weights iff all weights are rational. For Born weights in Q(zeta_n)^+ minus Q (witness conductor 5, weights (5 +- sqrt5)/10) no finite integer fine-graining N = sum m_j gives m_j/N = w_j (witness polynomial 5x^2-5x+1 has no rational root).",
+        "imported_structure": [
+          "Everett forking tree and equal-weight counting (assumption)"
+        ],
+        "bottleneck": "Lean states the two-outcome case: rational weights p0/D, p1/D have an equal-weight fine-graining. For the witness polynomial 5x^2 - 5x + 1 Lean checks the rational-root candidates; the multi-outcome iff is not in Lean."
+      }
+    }
+  ],
+  "direct_modules": [
+    "PhaseFiber",
+    "QuotientFiber",
+    "Superposition",
+    "InterferenceDeficit",
+    "InterferenceNonDescent",
+    "PhaseBlindFiber",
+    "ReportFiberDescent",
+    "BornRedundancy",
+    "RationalSector",
+    "FiniteQFTAndGravity"
+  ],
+  "import_closure": [
+    {
+      "module": "PhaseFiber",
+      "path": "lean4/PhaseFiber.lean",
+      "sha256": "ee7078faf56d9ea2aa0702383cefe2e9fbe1bf90097f60ecfaeb79a3170c6300",
+      "imports": [
+        "HWKernel",
+        "Core",
+        "FreeLinearization",
+        "HilbertWalkPhaseBlindPresentation"
+      ],
+      "already_on_archive_base": true,
+      "score_file": "lean4/PhaseFiber.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json"
+    },
+    {
+      "module": "QuotientFiber",
+      "path": "lean4/QuotientFiber.lean",
+      "sha256": "8ed781915448a59c6e03cdeb631853c83056ead151694877ee12e535026c5890",
+      "imports": [
+        "PhaseBlindPresentation"
+      ],
+      "already_on_archive_base": false,
+      "score_file": "lean4/QuotientFiber.contract.score.yaml",
+      "historical_build_receipt": null
+    },
+    {
+      "module": "Superposition",
+      "path": "lean4/Superposition.lean",
+      "sha256": "9139d0631afbf39b834bef82e7c46aa05d75784012720819da6ec3efd8ac6043",
+      "imports": [],
+      "already_on_archive_base": false,
+      "score_file": "lean4/Superposition.contract.score.yaml",
+      "historical_build_receipt": null
+    },
+    {
+      "module": "InterferenceDeficit",
+      "path": "lean4/InterferenceDeficit.lean",
+      "sha256": "bdbcd7f2fc6acc5ed136b1e089fa22f27051eff8ee6f98cb54786f7ba629cb3f",
+      "imports": [
+        "GaussIntKernel"
+      ],
+      "already_on_archive_base": false,
+      "score_file": "lean4/InterferenceDeficit.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json"
+    },
+    {
+      "module": "InterferenceNonDescent",
+      "path": "lean4/InterferenceNonDescent.lean",
+      "sha256": "a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94",
+      "imports": [
+        "HWKernel",
+        "FreeLinearization",
+        "HilbertWalkPhaseBlindPresentation",
+        "PhaseFiber"
+      ],
+      "already_on_archive_base": true,
+      "score_file": "lean4/InterferenceNonDescent.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json"
+    },
+    {
+      "module": "PhaseBlindFiber",
+      "path": "lean4/PhaseBlindFiber.lean",
+      "sha256": "302e3a2da088ad7de12570522d30a4bbd1f5c03099a22d4b7ff6be6baa75ad6d",
+      "imports": [
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "already_on_archive_base": false,
+      "score_file": "lean4/PhaseBlindFiber.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json"
+    },
+    {
+      "module": "ReportFiberDescent",
+      "path": "lean4/ReportFiberDescent.lean",
+      "sha256": "10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237",
+      "imports": [
+        "Std"
+      ],
+      "already_on_archive_base": false,
+      "score_file": "lean4/ReportFiberDescent.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json"
+    },
+    {
+      "module": "BornRedundancy",
+      "path": "lean4/BornRedundancy.lean",
+      "sha256": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
+      "imports": [],
+      "already_on_archive_base": true,
+      "score_file": "lean4/BornRedundancy.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json"
+    },
+    {
+      "module": "RationalSector",
+      "path": "lean4/RationalSector.lean",
+      "sha256": "60a60ca5bb7130f1e6f972532eeadb7f0ccb0dd4dac17b307c32201c566d8d6b",
+      "imports": [],
+      "already_on_archive_base": false,
+      "score_file": "lean4/RationalSector.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json"
+    },
+    {
+      "module": "FiniteQFTAndGravity",
+      "path": "lean4/FiniteQFTAndGravity.lean",
+      "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
+      "imports": [],
+      "already_on_archive_base": false,
+      "score_file": "lean4/FiniteQFTAndGravity.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qcd.json"
+    },
+    {
+      "module": "HWKernel",
+      "path": "lean4/HWKernel.lean",
+      "sha256": "de495ad4e6a259383fb7932d8877a6962feca321c0f1f1211ae51b56de24e04b",
+      "imports": [],
+      "already_on_archive_base": true,
+      "score_file": "lean4/HWKernel.contract.score.yaml",
+      "historical_build_receipt": null
+    },
+    {
+      "module": "Core",
+      "path": "lean4/Core.lean",
+      "sha256": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
+      "imports": [],
+      "already_on_archive_base": true,
+      "score_file": "lean4/Core.contract.score.yaml",
+      "historical_build_receipt": null
+    },
+    {
+      "module": "FreeLinearization",
+      "path": "lean4/FreeLinearization.lean",
+      "sha256": "df797ac754faae1dd75b73b4f1447a7cb7ec5b0e74db3ca805fecd98a34dc03e",
+      "imports": [
+        "HWKernel"
+      ],
+      "already_on_archive_base": true,
+      "score_file": "lean4/FreeLinearization.contract.score.yaml",
+      "historical_build_receipt": null
+    },
+    {
+      "module": "HilbertWalkPhaseBlindPresentation",
+      "path": "lean4/HilbertWalkPhaseBlindPresentation.lean",
+      "sha256": "e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04",
+      "imports": [
+        "HWKernel",
+        "FreeLinearization",
+        "InnerProductAdmission"
+      ],
+      "already_on_archive_base": true,
+      "score_file": "lean4/HilbertWalkPhaseBlindPresentation.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json"
+    },
+    {
+      "module": "PhaseBlindPresentation",
+      "path": "lean4/PhaseBlindPresentation.lean",
+      "sha256": "f939ff1d2348e7d38654b12c3d6629d075f4af754f2cffc2cdd277228f89cd2c",
+      "imports": [
+        "GaussIntKernel"
+      ],
+      "already_on_archive_base": false,
+      "score_file": "lean4/PhaseBlindPresentation.contract.score.yaml",
+      "historical_build_receipt": null
+    },
+    {
+      "module": "GaussIntKernel",
+      "path": "lean4/GaussIntKernel.lean",
+      "sha256": "a69328ae095b07a576f818b4eb4f19aef93ad9090840d44258f31566ad67d1ce",
+      "imports": [],
+      "already_on_archive_base": false,
+      "score_file": "lean4/GaussIntKernel.contract.score.yaml",
+      "historical_build_receipt": null
+    },
+    {
+      "module": "InnerProductAdmission",
+      "path": "lean4/InnerProductAdmission.lean",
+      "sha256": "8c8cf8f0e0067b4933719447884b819996c739cca782fca7dce5db2ea880930e",
+      "imports": [
+        "HWKernel",
+        "FreeLinearization"
+      ],
+      "already_on_archive_base": true,
+      "score_file": "lean4/InnerProductAdmission.contract.score.yaml",
+      "historical_build_receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json"
+    }
+  ],
+  "declarations": [
+    {
+      "module": "lean4/PhaseFiber.lean",
+      "declaration": "HilbertWalk.PhaseFiber.relative_phase_in_fiber",
+      "line": 44,
+      "statement": "theorem relative_phase_in_fiber :\n    ZeroRel (phasePD Bool) psi1 psi2 ∧ psi1 ≠ psi2",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
+        "receipt_field": "structured axiom report",
+        "axioms": [
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "lean4/QuotientFiber.lean",
+      "declaration": "SuperpositionQuotientFiber.fiber_exceeds_global_gauge_orbit",
+      "line": 53,
+      "statement": "theorem fiber_exceeds_global_gauge_orbit :\n    ¬ ∃ (u : GaussInt), ∀ q : Bool, psi2 q = GaussInt.mul u (psi1 q)",
+      "historical_axiom_report": null
+    },
+    {
+      "module": "lean4/Superposition.lean",
+      "declaration": "Superposition.beam_splitter_interference_expansion",
+      "line": 64,
+      "statement": "theorem beam_splitter_interference_expansion (ψ : DiscreteState2) :\n    beam_splitter_prob0 ψ = classical_prob_sum ψ + interference_cross_term ψ",
+      "historical_axiom_report": null
+    },
+    {
+      "module": "lean4/Superposition.lean",
+      "declaration": "Superposition.sorkin_third_order_interference_vanishes",
+      "line": 96,
+      "statement": "theorem sorkin_third_order_interference_vanishes (a b c : Int) :\n    sorkin_i3 a b c = 0",
+      "historical_axiom_report": null
+    },
+    {
+      "module": "lean4/InterferenceDeficit.lean",
+      "declaration": "InterferenceNonL1Resource.deficit_eq_cross_term",
+      "line": 33,
+      "statement": "theorem deficit_eq_cross_term (v : Vec GaussInt Bool) :\n    interference_deficit v = 2 * (v false).re * (v true).re + 2 * (v false).im * (v true).im",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json",
+        "receipt_field": "structured axiom report",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "lean4/InterferenceDeficit.lean",
+      "declaration": "InterferenceNonL1Resource.L1_cannot_compute_interference",
+      "line": 46,
+      "statement": "theorem L1_cannot_compute_interference :\n    ¬ ∃ f : Int → Int, ∀ v : Vec GaussInt Bool, interfered_weight v = f (L1_norm v)",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json",
+        "receipt_field": "structured axiom report",
+        "axioms": []
+      }
+    },
+    {
+      "module": "lean4/InterferenceNonDescent.lean",
+      "declaration": "HilbertWalk.InterferenceNonDescent.no_descent_through_fiber",
+      "line": 48,
+      "statement": "theorem no_descent_through_fiber :\n    ¬ ∃ f : (Bool → Int) → (Bool → Int),\n      ∀ v : Vec GaussInt Bool, readout v = f (phaseBlind v)",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
+        "receipt_field": "structured axiom report",
+        "axioms": [
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "lean4/InterferenceNonDescent.lean",
+      "declaration": "HilbertWalk.InterferenceNonDescent.mix_separates",
+      "line": 35,
+      "statement": "theorem mix_separates : ¬(∀ q : Bool, readout psi1 q = readout psi2 q)",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
+        "receipt_field": "structured axiom report",
+        "axioms": []
+      }
+    },
+    {
+      "module": "lean4/PhaseBlindFiber.lean",
+      "declaration": "PhaseBlindFiber.no_descent",
+      "line": 124,
+      "statement": "theorem no_descent (a b : G) (ha : a ≠ 0) (hb : b ≠ 0) :\n    ¬ ∃ f : Int × Int → Int × Int, ∀ x y : G, w x = w a → w y = w b → readout x y = f (w x, w y)",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json",
+        "receipt_field": "structured axiom report",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "lean4/ReportFiberDescent.lean",
+      "declaration": "ReportFiberDescent.unique_decoder_iff",
+      "line": 9,
+      "statement": "theorem unique_decoder_iff {X : Type u} {R : Type v} {D : Type w}\n    (report : X → R) (decision : X → D) :\n    (∃ decoder : Image report → D, (∀ x, decoder (lifted report x) = decision x) ∧\n      ∀ other : Image report → D, (∀ x, other (lifted report x) = decision x) → other = decoder) ↔\n    ConstantOnFibers report decision",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json",
+        "receipt_field": "structured axiom report",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "lean4/ReportFiberDescent.lean",
+      "declaration": "ReportFiberDescent.postprocess_obstruction",
+      "line": 29,
+      "statement": "theorem postprocess_obstruction {X : Type u} {R : Type v} {S : Type z} {D : Type w}\n    (r : X → R) (p : R → S) (d : X → D) (x y : X)\n    (same : r x = r y) (different : d x ≠ d y) :\n    ¬ ConstantOnFibers (p ∘ r) d",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json",
+        "receipt_field": "structured axiom report",
+        "axioms": []
+      }
+    },
+    {
+      "module": "lean4/BornRedundancy.lean",
+      "declaration": "BornRedundancy.descent_compatible_iff_row_sparse",
+      "line": 299,
+      "statement": "theorem descent_compatible_iff_row_sparse (M : Mat2) :\n    DescentCompatible M ↔ RowSparse M",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
+        "receipt_field": "structured axiom report",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "lean4/RationalSector.lean",
+      "declaration": "HilbertWalk.RationalSector.rational_finegraining_exists",
+      "line": 26,
+      "statement": "theorem rational_finegraining_exists (p0 p1 D : Nat) (hD : D > 0) (hSum : p0 + p1 = D) :\n    ∃ fg : FineGraining2, ReproducesPair fg p0 p1 D",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json",
+        "receipt_field": "structured axiom report",
+        "axioms": []
+      }
+    },
+    {
+      "module": "lean4/RationalSector.lean",
+      "declaration": "HilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root",
+      "line": 73,
+      "statement": "theorem witness_poly_has_no_candidate_rational_root :\n    (5 * (1 : Int) * 1 - 5 * 1 * 1 + 1 * 1 ≠ 0) ∧\n    (5 * (-1 : Int) * (-1) - 5 * (-1) * 1 + 1 * 1 ≠ 0) ∧\n    (5 * (1 : Int) * 1 - 5 * 1 * 5 + 5 * 5 ≠ 0) ∧\n    (5 * (-1 : Int) * (-1) - 5 * (-1) * 5 + 5 * 5 ≠ 0)",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json",
+        "receipt_field": "structured axiom report",
+        "axioms": []
+      }
+    },
+    {
+      "module": "lean4/FiniteQFTAndGravity.lean",
+      "declaration": "FiniteQFTAndGravity.phase_damping_coherence_three_steps",
+      "line": 524,
+      "statement": "theorem phase_damping_coherence_three_steps :\n    2 * (dampStep (dampStep (dampStep rhoPlus))).a01.re = (3 / 5) * (3 / 5) * (3 / 5)",
+      "historical_axiom_report": {
+        "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qcd.json",
+        "receipt_field": "output",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ]
+}

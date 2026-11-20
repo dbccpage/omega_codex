@@ -1,0 +1,399 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "FINITE_QCD",
+  "result": "2 Lean module(s) cited by DAG nodes of stage FINITE_QCD; 2 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "FiniteQFTAndGravity",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-QM207-231-FINITE-MAP-CONTROLS",
+          "TFQ-0034",
+          "TFQ-0035",
+          "TFQ-0197"
+        ],
+        "dag_node_statuses": {
+          "FQ-QM207-231-FINITE-MAP-CONTROLS": "PROVED_LEAN",
+          "TFQ-0034": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0035": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0197": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/FiniteQFTAndGravity.lean",
+        "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
+        "sha256_after_build": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 35.75,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "kn_forward"
+        ],
+        "cited_resolution": {
+          "kn_forward": [
+            "FiniteQFTAndGravity.kn_forward"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "FiniteQFTAndGravity.kn_forward": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built FiniteQFTAndGravity (23s)\ninfo: FiniteQFTAndGravity.lean:570:0: 'FiniteQFTAndGravity.kn_textbook_form' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:571:0: 'FiniteQFTAndGravity.kn_forward_eta' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:572:0: 'FiniteQFTAndGravity.kn_forward' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:573:0: 'FiniteQFTAndGravity.kn_thomson_eta' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:574:0: 'FiniteQFTAndGravity.kn_thomson' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:575:0: 'FiniteQFTAndGravity.kn_samples' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:576:0: 'FiniteQFTAndGravity.kn_sample_etas' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:577:0: 'FiniteQFTAndGravity.thomson_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:578:0: 'FiniteQFTAndGravity.thomson_weight_vs_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:579:0: 'FiniteQFTAndGravity.thomson_antiderivative_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:580:0: 'FiniteQFTAndGravity.moller_eq_bhabha_su' depends on axioms:\n...[truncated 5757 chars]...\ne_damping_channel_step' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:623:0: 'FiniteQFTAndGravity.phase_damping_step_one' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:624:0: 'FiniteQFTAndGravity.phase_damping_step_two' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:625:0: 'FiniteQFTAndGravity.phase_damping_step_three' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:626:0: 'FiniteQFTAndGravity.phase_damping_three_applications' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:627:0: 'FiniteQFTAndGravity.phase_damping_coherence_three_steps' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:628:0: 'FiniteQFTAndGravity.sgn_values' does not depend on any axioms\ninfo: FiniteQFTAndGravity.lean:629:0: 'FiniteQFTAndGravity.sgn_cases' does not depend on any axioms\ninfo: FiniteQFTAndGravity.lean:630:0: 'FiniteQFTAndGravity.sgn_nonzero' depends on axioms: [propext, Quot.sound]\ninfo: FiniteQFTAndGravity.lean:631:0: 'FiniteQFTAndGravity.chern_table' does not depend on any axioms\ninfo: FiniteQFTAndGravity.lean:632:0: 'FiniteQFTAndGravity.chern_gap_closings_odd' does not depend on any axioms\ninfo: FiniteQFTAndGravity.lean:633:0: 'FiniteQFTAndGravity.chern_parity' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tkn_forward\tFiniteQFTAndGravity.kn_forward\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build FiniteQFTAndGravity",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:36:25Z"
+      },
+      {
+        "module": "FiniteQM",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DYN-ALGEBRAIC-HAMILTON",
+          "DYN-CLASSICAL-HAMILTON-NOETHER",
+          "FQ-BUSCH-EFFECT-FRAME",
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION",
+          "FQ-FIVE-IMPORT-PROXY-SEPARATION",
+          "FQ-GAP-REAL-EMBEDDING-CHOICE",
+          "FQ-POWER-RULE-P2-SELECTION",
+          "FQ-QM207-231-FINITE-MAP-CONTROLS",
+          "FQ-SORKIN-READOUT-CLASS-QM208",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY",
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE",
+          "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED",
+          "TFQ-0007",
+          "TFQ-0008",
+          "TFQ-0019",
+          "TFQ-0020",
+          "TFQ-0021",
+          "TFQ-0022",
+          "TFQ-0023",
+          "TFQ-0024",
+          "TFQ-0025",
+          "TFQ-0028",
+          "TFQ-0029",
+          "TFQ-0030",
+          "TFQ-0036",
+          "TFQ-0037"
+        ],
+        "dag_node_statuses": {
+          "FQ-BUSCH-EFFECT-FRAME": "PROVED_LEAN",
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION": "PROVED_LEAN",
+          "FQ-FIVE-IMPORT-PROXY-SEPARATION": "PROVED_LEAN",
+          "FQ-GAP-REAL-EMBEDDING-CHOICE": "COMPUTATIONALLY_CHECKED",
+          "FQ-QM207-231-FINITE-MAP-CONTROLS": "PROVED_LEAN",
+          "FQ-SORKIN-READOUT-CLASS-QM208": "PROVED_LEAN",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE": "PROVED_LEAN",
+          "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED": "PROVED_LEAN",
+          "TFQ-0019": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0020": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0021": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0022": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0023": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0024": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0025": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0028": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0029": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0030": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0036": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0037": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0007": "PROVED_LEAN",
+          "FQ-POWER-RULE-P2-SELECTION": "COMPUTATIONALLY_CHECKED",
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY": "PROVED_PROSE",
+          "TFQ-0008": "PROVED_LEAN",
+          "DYN-CLASSICAL-HAMILTON-NOETHER": "CONDITIONAL",
+          "DYN-ALGEBRAIC-HAMILTON": "CONDITIONAL"
+        },
+        "source": "lean4/FiniteQM.lean",
+        "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "sha256_after_build": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 38.69,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge",
+          "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq",
+          "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq",
+          "FiniteQM.carrierNormSq_scale_eq",
+          "FiniteQM.cayley_planar_step_norm_preserving",
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation",
+          "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate",
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate",
+          "FiniteQM.gaussRat_normSq_mul",
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality",
+          "FiniteQM.power_rule_p2_shared_ray_context_selection",
+          "FiniteQM.sorkin_i3_phase_blind_polynomial_identity",
+          "algebraic_commutator_derivation_leibniz_and_scalar_gauge",
+          "born_trace_vs_quartic_readout_and_three_ray_positivity_gap",
+          "busch_ic_povm_vs_polyhedral_frame_cone",
+          "carrierEffectPairing_add_compEffect_eq_normSq",
+          "carrierEffectPairing_unitEffect_eq_normSq",
+          "carrierNormSq_scale_eq",
+          "cayley_planar_step_norm_preserving",
+          "classical_hamilton_free_flow_and_noether_momentum_conservation",
+          "finite_qm_core_carrier_state_effect_pairing_gate",
+          "finite_qm_dynamics_cayley_kraus_step_gate",
+          "five_import_mutual_independence",
+          "galois_conjugate_negativity_vs_sos_total_positivity",
+          "gaussRat_normSq_mul",
+          "graph_conf2_exchange_betti_and_character_collapse",
+          "helium_kellner_variational_bound_and_virial_identity",
+          "kraus_two_branch_trace_and_heisenberg_duality",
+          "power_rule_p2_shared_ray_context_selection",
+          "qzeta12_rational_readout_cone_and_galois_selection",
+          "sorkin_i3_phase_blind_polynomial_identity",
+          "weyl_heisenberg_finite_trace_obstruction"
+        ],
+        "cited_resolution": {
+          "born_trace_vs_quartic_readout_and_three_ray_positivity_gap": [
+            "FiniteQM.born_trace_vs_quartic_readout_and_three_ray_positivity_gap"
+          ],
+          "busch_ic_povm_vs_polyhedral_frame_cone": [
+            "FiniteQM.busch_ic_povm_vs_polyhedral_frame_cone"
+          ],
+          "five_import_mutual_independence": [
+            "FiniteQM.five_import_mutual_independence"
+          ],
+          "galois_conjugate_negativity_vs_sos_total_positivity": [
+            "FiniteQM.galois_conjugate_negativity_vs_sos_total_positivity"
+          ],
+          "graph_conf2_exchange_betti_and_character_collapse": [
+            "FiniteQM.graph_conf2_exchange_betti_and_character_collapse"
+          ],
+          "helium_kellner_variational_bound_and_virial_identity": [
+            "FiniteQM.helium_kellner_variational_bound_and_virial_identity"
+          ],
+          "qzeta12_rational_readout_cone_and_galois_selection": [
+            "FiniteQM.QZeta12.qzeta12_rational_readout_cone_and_galois_selection"
+          ],
+          "weyl_heisenberg_finite_trace_obstruction": [
+            "FiniteQM.weyl_heisenberg_finite_trace_obstruction"
+          ],
+          "carrierEffectPairing_unitEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq"
+          ],
+          "carrierEffectPairing_add_compEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq"
+          ],
+          "gaussRat_normSq_mul": [
+            "FiniteQM.gaussRat_normSq_mul"
+          ],
+          "carrierNormSq_scale_eq": [
+            "FiniteQM.carrierNormSq_scale_eq"
+          ],
+          "sorkin_i3_phase_blind_polynomial_identity": [
+            "FiniteQM.sorkin_i3_phase_blind_polynomial_identity"
+          ],
+          "power_rule_p2_shared_ray_context_selection": [
+            "FiniteQM.power_rule_p2_shared_ray_context_selection"
+          ],
+          "finite_qm_core_carrier_state_effect_pairing_gate": [
+            "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate"
+          ],
+          "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq"
+          ],
+          "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq"
+          ],
+          "FiniteQM.gaussRat_normSq_mul": [
+            "FiniteQM.gaussRat_normSq_mul"
+          ],
+          "FiniteQM.carrierNormSq_scale_eq": [
+            "FiniteQM.carrierNormSq_scale_eq"
+          ],
+          "FiniteQM.sorkin_i3_phase_blind_polynomial_identity": [
+            "FiniteQM.sorkin_i3_phase_blind_polynomial_identity"
+          ],
+          "FiniteQM.power_rule_p2_shared_ray_context_selection": [
+            "FiniteQM.power_rule_p2_shared_ray_context_selection"
+          ],
+          "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate": [
+            "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate"
+          ],
+          "cayley_planar_step_norm_preserving": [
+            "FiniteQM.cayley_planar_step_norm_preserving"
+          ],
+          "FiniteQM.cayley_planar_step_norm_preserving": [
+            "FiniteQM.cayley_planar_step_norm_preserving"
+          ],
+          "kraus_two_branch_trace_and_heisenberg_duality": [
+            "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality"
+          ],
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality": [
+            "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality"
+          ],
+          "classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
+          ],
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
+          ],
+          "algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge"
+          ],
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge"
+          ],
+          "finite_qm_dynamics_cayley_kraus_step_gate": [
+            "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate"
+          ],
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate": [
+            "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "FiniteQM.born_trace_vs_quartic_readout_and_three_ray_positivity_gap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.busch_ic_povm_vs_polyhedral_frame_cone": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.five_import_mutual_independence": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.galois_conjugate_negativity_vs_sos_total_positivity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.graph_conf2_exchange_betti_and_character_collapse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.helium_kellner_variational_bound_and_virial_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.QZeta12.qzeta12_rational_readout_cone_and_galois_selection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.weyl_heisenberg_finite_trace_obstruction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.gaussRat_normSq_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierNormSq_scale_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.sorkin_i3_phase_blind_polynomial_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.power_rule_p2_shared_ray_context_selection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.cayley_planar_step_norm_preserving": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/2] Built FiniteQM (28s)\nwarning: FiniteQM.lean:1480:27: This simp argument is unused:\n  GaussRat.conj\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [GaussRat.mul, GaussRat.one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: FiniteQM.lean:1506:0: 'FiniteQM.p2_sq_eq_p4_add_two_p22' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1507:0: 'FiniteQM.degree4_unit_sphere_basis_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1508:0: 'FiniteQM.p4_eq_one_sub_two_p22_on_unit_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1509:0: 'FiniteQM.sym_deg4_frame_sum_on_unit_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1510:0: 'FiniteQM.unit_sphere_standard_ray_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1511:0: 'FiniteQM.unit_sphere_pythagorean_ray_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1512:0: 'FiniteQM.unit_sphere_rational_3d_ray_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1513:0: 'FiniteQM.sym_deg4_sorkin_i3_at_unit_triple' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1514:0: 'FiniteQM.quadratic_readout_selected_in_sym_deg4_class' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:151\n...[truncated 8112 chars]...\nxioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1573:0: 'FiniteQM.helium_ortho_para_exchange_splitting_and_rhf_contraction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1574:0: 'FiniteQM.dirichlet_square_well_laplacian_and_sturm_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1575:0: 'FiniteQM.harmonic_oscillator_truncated_fock_ladder_and_boundary_defect' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1576:0: 'FiniteQM.potential_barrier_transfer_matrix_and_flux_conservation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1577:0: 'FiniteQM.stern_gerlach_three_filter_regeneration_and_rabi_cayley_step' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1578:0: 'FiniteQM.spin_half_pair_clebsch_gordan_singlet_triplet_casimir' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1579:0: 'FiniteQM.rayleigh_schrodinger_perturbation_and_degenerate_stark_splitting' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1580:0: 'FiniteQM.pancharatnam_berry_discrete_holonomy_gauge_invariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1581:0: 'FiniteQM.fermi_golden_rule_short_time_decay_vs_heisenberg_revival' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tborn_trace_vs_quartic_readout_and_three_ray_positivity_gap\tFiniteQM.born_trace_vs_quartic_readout_and_three_ray_positivity_gap\t[propext, Classical.choice, Quot.sound]\nAX\tbusch_ic_povm_vs_polyhedral_frame_cone\tFiniteQM.busch_ic_povm_vs_polyhedral_frame_cone\t[propext, Classical.choice, Quot.sound]\nAX\tfive_import_mutual_independence\tFiniteQM.five_import_mutual_independence\t[propext, Classical.choice, Quot.sound]\nAX\tgalois_conjugate_negativity_vs_sos_total_positivity\tFiniteQM.galois_conjugate_negativity_vs_sos_total_positivity\t[propext, Classical.choice, Quot.sound]\nAX\tgraph_conf2_exchange_betti_and_character_collapse\tFiniteQM.graph_conf2_exchange_betti_and_character_collapse\t[propext, Classical.choice, Quot.sound]\nAX\thelium_kellner_variational_bound_and_virial_identity\tFiniteQM.helium_kellner_variational_bound_and_virial_identity\t[propext, Classical.choice, Quot.sound]\nAX\tqzeta12_rational_readout_cone_and_galois_selection\tFiniteQM.QZeta12.qzeta12_rational_readout_cone_and_galois_selection\t[propext, Classical.choice, Quot.sound]\nAX\tweyl_heisenberg_finite_trace_obstruction\tFiniteQM.weyl_heisenberg_finite_trace_obstruction\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build FiniteQM",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:36:41Z",
+        "dag_node": "TFQ-0007"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ]
+}

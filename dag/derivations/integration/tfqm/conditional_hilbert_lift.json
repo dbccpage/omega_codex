@@ -1,0 +1,119 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "source_graph_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "record": {
+    "coda_atlas_ids": [
+      "F001",
+      "F001.S000"
+    ],
+    "coda_atlas_paths": [
+      "external:sha256:ddbf8bad986fa5587b534c0f96f2c4ff370f95cb696c6245df0526d4bad32351",
+      "external:sha256:3429888abb5e68b4f86f2bd9efe085b8dcdc981179166df315b7b6acf23de0b6"
+    ],
+    "existing_derivation_dag_ids": [
+      "TFQ-0006"
+    ],
+    "f004_refs": [
+      "dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md",
+      "dag/derivations/independent/tfq-0006.md",
+      "dag/derivations/08_l1_to_l2/checks/tfq-0006.py",
+      "lean4/GaussianMatrixRecoveryLift.lean",
+      "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json",
+      "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_mutation.json",
+      "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_independent.json"
+    ],
+    "id": "TFQ-0006",
+    "lean4": [
+      "lean4/GaussianMatrixRecoveryLift.lean"
+    ],
+    "local_id": "HILBERT_LIFT",
+    "name": "Conditional finite Hilbert lift",
+    "obligation": "List each imported structure the finite Hilbert lift still requires, and do not discharge them by naming quantum mechanics. Checked slice, status unchanged. Narrowed in Lean 4 and an independent Python verifier to three exact finite/algebraic components and non-discharge fences: (1) Gaussian-integer 2x2 matrix algebra recovery (QM_122 Pauli involutions and commutator sigmaX * sigmaY = i * sigmaZ, norm multiplicativity) and QM_122 / QM_020 C_4 cochain syndromes (gauss_int_norm_multiplicative, qm122_pauli_gaussian_integer_commutators_and_squares, qm122_and_qm020_cochain_syndrome_and_shadow_replay); (2) non-recovery of the square-root field ((2p + 1)^2 != 2q^2), complex division (unnormalized Hadamard squares to 2 * sigmaI != sigmaI with 2 * sigmaI non-invertible in M_2(Z[i])), and continuous U(1) phases (only 4 units in Z[i] vs. Pythagorean (3/5, 4/5) in Q[i]) (import_fence_sqrt_two_parity_obstruction, import_fence_gaussian_integers_not_a_field_hadamard_unnormalized, import_fence_gaussian_units_vs_u1_phases); and (3) L1 norm violation of the Jordan-von Neumann parallelogram law (8 != 4), orthogonal-additivity cross-term and sign-phase averaging, L1 stochastic vs. L2 isometric norm contraction, and the 7-field HilbertLiftImportLedger truth-table fence (import_fence_l1_norm_fails_parallelogram_law, import_fence_orthogonal_additivity_and_phase_averaging, import_fence_l1_stochastic_not_l2_isometry, seven_hilbert_lift_imports_audit_fence).",
+    "parent_id": "TFQ-0005",
+    "python": [
+      "dag/derivations/08_l1_to_l2/checks/tfq-0006.py"
+    ],
+    "record_status": "GAP",
+    "rust": [],
+    "source_slice": "00",
+    "stage": "L1_TO_L2",
+    "summary": "The pass from L1 weights to a finite Hilbert carrier imports structure the finite papers do not derive: a square-root field, a complex field, U(1) phases, an inner product, orthogonal additivity, Haar-independent phases, and linear isometric dynamics. QM_020 states that it does not derive quantum mechanics. QM_122 recovers matrices over the Gaussian integers and leaves ordinary matrix algebras over the complex numbers unrecovered. Python, Rust, and Lean 4 must name each import and keep it imported. A finite matrix calculation is not a discharge of the import list.",
+    "uuid": "c5fc9265-5e57-5684-b28d-3870cf71e931"
+  },
+  "node": {
+    "id": "TFQ-0006",
+    "stage": "L1_TO_L2",
+    "status": "OPEN",
+    "source_status": "TFQ record_status GAP (source slice 00)",
+    "statement": "The pass from L1 weights to a finite Hilbert carrier imports structure the finite papers do not derive: a square-root field, a complex field, U(1) phases, an inner product, orthogonal additivity, Haar-independent phases, and linear isometric dynamics. QM_020 states that it does not derive quantum mechanics. QM_122 recovers matrices over the Gaussian integers and leaves ordinary matrix algebras over the complex numbers unrecovered. Python, Rust, and Lean 4 must name each import and keep it imported. A finite matrix calculation is not a discharge of the import list.",
+    "source": [
+      "dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md",
+      "dag/derivations/independent/tfq-0006.md",
+      "dag/derivations/08_l1_to_l2/checks/tfq-0006.py",
+      "lean4/GaussianMatrixRecoveryLift.lean",
+      "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json",
+      "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_mutation.json",
+      "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_independent.json"
+    ],
+    "lean": [
+      "lean4/GaussianMatrixRecoveryLift.lean"
+    ],
+    "rust": [],
+    "imported_structure": [],
+    "bottleneck": "List each imported structure the finite Hilbert lift still requires, and do not discharge them by naming quantum mechanics. Checked slice, status unchanged. Narrowed in Lean 4 and an independent Python verifier to three exact finite/algebraic components and non-discharge fences: (1) Gaussian-integer 2x2 matrix algebra recovery (QM_122 Pauli involutions and commutator sigmaX * sigmaY = i * sigmaZ, norm multiplicativity) and QM_122 / QM_020 C_4 cochain syndromes (gauss_int_norm_multiplicative, qm122_pauli_gaussian_integer_commutators_and_squares, qm122_and_qm020_cochain_syndrome_and_shadow_replay); (2) non-recovery of the square-root field ((2p + 1)^2 != 2q^2), complex division (unnormalized Hadamard squares to 2 * sigmaI != sigmaI with 2 * sigmaI non-invertible in M_2(Z[i])), and continuous U(1) phases (only 4 units in Z[i] vs. Pythagorean (3/5, 4/5) in Q[i]) (import_fence_sqrt_two_parity_obstruction, import_fence_gaussian_integers_not_a_field_hadamard_unnormalized, import_fence_gaussian_units_vs_u1_phases); and (3) L1 norm violation of the Jordan-von Neumann parallelogram law (8 != 4), orthogonal-additivity cross-term and sign-phase averaging, L1 stochastic vs. L2 isometric norm contraction, and the 7-field HilbertLiftImportLedger truth-table fence (import_fence_l1_norm_fails_parallelogram_law, import_fence_orthogonal_additivity_and_phase_averaging, import_fence_l1_stochastic_not_l2_isometry, seven_hilbert_lift_imports_audit_fence).",
+    "tags": [
+      "unified-dag",
+      "TFQ-0006",
+      "l1_to_l2",
+      "packet:QM_020"
+    ]
+  },
+  "incident_routes": [
+    {
+      "id": "UDG-R-TFQ-0006",
+      "inputs": [
+        "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED"
+      ],
+      "output": "TFQ-0006",
+      "status": "GAP_NO_DERIVATION",
+      "source": [
+        "dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md"
+      ]
+    },
+    {
+      "id": "UDG-R-TFQ-0007",
+      "inputs": [
+        "TFQ-0006"
+      ],
+      "output": "TFQ-0007",
+      "status": "DERIVED_LEAN",
+      "source": [
+        "dag/derivations/10_finite_qm_core/tfq_0007_finite_quantum_mechanics_core_on_an_admitted_carrier.md"
+      ]
+    }
+  ],
+  "source_page": {
+    "path": "dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md",
+    "blob": "15669060748c9bebac90280e583390cc82a09f1c",
+    "link_relocations": [
+      {
+        "target": "../10_finite_qm_core/tfq_0007_finite_quantum_mechanics_core_on_an_admitted_carrier.md",
+        "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/tfq_0007_finite_quantum_mechanics_core_on_an_admitted_carrier.md"
+      },
+      {
+        "target": "../10_finite_qm_core/tfq_0234_supplied_hilbert_carrier_after_the_conditional_lift.md",
+        "destination": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/tfq_0234_supplied_hilbert_carrier_after_the_conditional_lift.md"
+      }
+    ]
+  },
+  "lean_source": {
+    "path": "lean4/GaussianMatrixRecoveryLift.lean",
+    "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
+  },
+  "native_replay": {
+    "reference_source": "dag/derivations/08_l1_to_l2/checks/tfq-0006.py",
+    "reference_sha256": "2efbd8ac28f8db65c8e371d4318c2b22cbec5a96fe0506ffcad9915166343a70",
+    "port": "code/rust/tests/tfqm_finite_hilbert/tests/conditional_lift.rs",
+    "verified_reference_output": "checks=1202 qm122_qm020=240 field_phase_fences=532 hilbert_lift_fences=430 failures=0"
+  }
+}

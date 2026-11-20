@@ -1,0 +1,70 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "TensorProductImport builds under Lean 4.35.0. Every printed axiom list is a subset of propext, Classical.choice and Quot.sound. The module does not import Mathlib. The pinned Mathlib commit is recorded because the lakefile requires it.",
+  "proof_boundary": "The receipt records a finite Bool-by-Bool slice. It does not discharge a Hilbert-space tensor product, and it does not change the node status.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "library": "TensorProductImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build TensorProductImport",
+    "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "results": [
+      {
+        "module": "TensorProductImport",
+        "dag_node": "GP-IMPORT-TENSOR-PRODUCT",
+        "source": "lean4/TensorProductImport.lean",
+        "sha256": "ea58fdf4e63eb852f70a055f047a8ba8712236346847b1fa45582e5879731246",
+        "sha256_after_build": "ea58fdf4e63eb852f70a055f047a8ba8712236346847b1fa45582e5879731246",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "TensorProductImport.tensor_pointwise",
+          "TensorProductImport.embed_eq_tensor",
+          "TensorProductImport.dumpRight_false_coord",
+          "TensorProductImport.dumpRight_true_coord",
+          "TensorProductImport.dumpRight_add_left",
+          "TensorProductImport.dumpRight_add_right",
+          "TensorProductImport.dumpRight_smul_left",
+          "TensorProductImport.dumpRight_smul_right",
+          "TensorProductImport.dumpRight_collapsed_tag",
+          "TensorProductImport.witness_tensor_one",
+          "TensorProductImport.witness_dump_zero",
+          "TensorProductImport.dumpRight_ne_tensor"
+        ],
+        "axioms": {
+          "TensorProductImport.tensor_pointwise": [],
+          "TensorProductImport.bool_expand": ["propext"],
+          "TensorProductImport.tensor_on_deltas": ["propext"],
+          "TensorProductImport.embed_eq_tensor": ["propext", "Quot.sound"],
+          "TensorProductImport.dumpRight_false_coord": [],
+          "TensorProductImport.dumpRight_true_coord": [],
+          "TensorProductImport.dumpRight_add_left": ["propext"],
+          "TensorProductImport.dumpRight_add_right": ["propext", "Quot.sound"],
+          "TensorProductImport.dumpRight_smul_left": ["propext"],
+          "TensorProductImport.dumpRight_smul_right": ["propext"],
+          "TensorProductImport.dumpRight_collapsed_tag": ["propext"],
+          "TensorProductImport.witness_tensor_one": ["propext"],
+          "TensorProductImport.witness_dump_zero": [],
+          "TensorProductImport.dumpRight_ne_tensor": ["propext"],
+          "TensorProductImport.dumpRight_not_always_tensor": ["propext"]
+        },
+        "output": "Build completed successfully (3 jobs). Printed axioms are only propext and Quot.sound, or no axioms."
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

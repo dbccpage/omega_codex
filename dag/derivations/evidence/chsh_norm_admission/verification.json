@@ -1,0 +1,1474 @@
+{
+  "schema": "chsh-norm-admission-verification/1",
+  "checked_at_utc": "2026-11-09T07:26:35.646779+00:00",
+  "scope": "Conditional norm/dual theorems and exact finite checks only; no selection of the supplied premises.",
+  "scope_passed": true,
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "checks": {
+    "lean": {
+      "command": [
+        "lean.exe",
+        "CHSHNormAdmission.lean"
+      ],
+      "cwd": "lean4",
+      "exit_code": 0,
+      "stdout": "'CHSHNormAdmission.unitEffect_iff_dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.correlator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.dual_sum_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.algebraic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.chsh_sq_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.chsh_le_two_sqrt_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.reconstructed_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.inner_product_implies_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.probability_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.probability_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.marginal_alice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.marginal_bob' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.probability_recovers_correlator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.deterministic_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.positive_mixture_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_effect_plus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_effect_minus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_pr_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.linfty_effect_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.linfty_effect_second' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.linfty_pr_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_effect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_witness_effects' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.bitSymmetry_of_normedSpace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.parallelogram_of_upperParallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.reconstructed_polarization_of_upperParallelogram' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.chsh_le_two_sqrt_two_of_upperParallelogram' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.l2_upper_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_bit_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_upper_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_ptolemy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.linfty_fails_ptolemy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.polar_so2_alignment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.so2_invariant_norm_sq_eq_euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.upperParallelogram_of_so2TwoModeReversibility' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.parallelogram_of_so2TwoModeReversibility' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.chsh_le_two_sqrt_two_of_so2TwoModeReversibility' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.l2_so2_norm_sq_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_so2TwoModeReversibility' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_so2TwoModeReversibility' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_birkhoff_james_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.holder_self_dual_iff_p_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.spinFactor_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.spinFactor_jordan_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.spinFactor_trace_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.jordanHermitianDim_bipartite_defect' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.localTomography_iff_d_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.chsh_sq_le_four_mul_sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.chsh_sq_le_eight_of_informationCausality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.local_box_informationCausality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.pr_box_violates_informationCausality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.chsh_le_two_sqrt_two_of_informationCausality' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.rac_quadratic_bound_of_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.informationCausality_of_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.birkhoff_james_iff_inner_eq_zero_of_parallelogram' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.birkhoff_james_symm_of_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_birkhoff_james_iff_inner_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_birkhoff_james_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.apollonius_iff_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_apollonius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l2_schoenberg_four_point_negative_type' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_schoenberg_four_point_negative_type' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.frechet_iff_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_frechet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.ficken_symm_of_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_ficken_symm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.isosceles_iff_pythagorean_of_parallelogram' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.l1_isosceles_without_pythagorean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.euler_four_square_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.hopf_fibration_bloch_norm_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.schur_complement_gram_psd_iff_tsirelson' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.positive_orthant_self_dual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.qsqrt2_galois_conjugate_hadamard_conservation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.qsqrt2_galois_conjugate_state_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.quartic_rival_breaks_hadamard_conservation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.l2_cayley_menger_four_point_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_fails_cayley_menger_four_point' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.schur_hadamard_product_psd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.l1_cosine_gram_fails_psd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.landau_chsh_sq_commutator_identity' depends on axioms: [propext]\n'CHSHNormAdmission.selfAdjointReflection_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.landau_chsh_operator_norm_sq_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.ficken_symm_implies_birkhoff_james_symm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.ficken_symm_implies_homogeneous_isosceles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.hexagon_radon_reciprocity_without_ficken_reaches_three' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.hexagon_norm_laws' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.hexagon_birkhoff_james_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CHSHNormAdmission.qsqrt2_hadamard_quadratic_family_and_monotonicity_squeeze' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.qsqrt2_hadamard_family_positive_squeeze_selects_sqrt2' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.three_sector_norm_conservation_implies_quadratic_additivity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.three_sector_norm_conservation_nonneg_normalized_implies_born' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.hadamard_conservation_implies_sqrt2_scaling_and_parallelogram' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.pell_conjugate_amplification_and_sqrt2_homogeneity' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.householder_three_fifths_four_fifths_exchange' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CHSHNormAdmission.two_sector_circle_conservation_pythagorean_multipliers' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "stderr": ""
+    },
+    "tests": {
+      "command": [
+        "python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "code/python/tests/test_chsh_norm_admission.py",
+        "code/python/tests/test_qm_atlas_loc.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "..................                                                       [100%]\n18 passed in 3.45s\n",
+      "stderr": ""
+    },
+    "exact_checks": {
+      "command": [
+        "python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "evidence/chsh_norm_admission/checks"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "...........................................................              [100%]\n59 passed in 1.55s\n",
+      "stderr": ""
+    },
+    "atlas": {
+      "command": [
+        "python.exe",
+        "scripts/verify_qm_atlas_loc.py"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "QM_ATLAS_LOC_VERIFIER all_passed=True questions=65 verified_links=403 verified_window_symbols=197 rust_python_parity=True\n",
+      "stderr": ""
+    },
+    "dag": {
+      "command": [
+        "python.exe",
+        "-I",
+        "-X",
+        "utf8",
+        "dag/validate_derivation_dag.py",
+        "--repo-root",
+        "."
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "stdout": "nodes=989 routes=997 records=1041 failures=0\n",
+      "stderr": ""
+    }
+  },
+  "expected_theorems": [
+    "unitEffect_iff_dual_bound",
+    "correlator_bound",
+    "dual_sum_difference_bound",
+    "algebraic_bound",
+    "chsh_sq_le_eight",
+    "chsh_le_two_sqrt_two",
+    "reconstructed_polarization",
+    "inner_product_implies_parallelogram",
+    "probability_nonnegative",
+    "probability_normalized",
+    "marginal_alice",
+    "marginal_bob",
+    "probability_recovers_correlator",
+    "deterministic_local_bound",
+    "positive_mixture_bound",
+    "l1_effect_plus",
+    "l1_effect_minus",
+    "l1_pr_witness",
+    "l1_fails_parallelogram",
+    "linfty_effect_first",
+    "linfty_effect_second",
+    "linfty_pr_witness",
+    "l2_effect",
+    "l2_norm_sq",
+    "l2_parallelogram",
+    "l2_upper_bound",
+    "l2_witness_effects",
+    "l2_attainment",
+    "bitSymmetry_of_normedSpace",
+    "parallelogram_of_upperParallelogram",
+    "reconstructed_polarization_of_upperParallelogram",
+    "chsh_le_two_sqrt_two_of_upperParallelogram",
+    "l2_upper_parallelogram",
+    "l2_bit_symmetry",
+    "l1_fails_upper_parallelogram",
+    "l1_fails_ptolemy",
+    "linfty_fails_ptolemy",
+    "polar_so2_alignment",
+    "so2_invariant_norm_sq_eq_euclidean",
+    "upperParallelogram_of_so2TwoModeReversibility",
+    "parallelogram_of_so2TwoModeReversibility",
+    "chsh_le_two_sqrt_two_of_so2TwoModeReversibility",
+    "l2_so2_norm_sq_invariant",
+    "l2_so2TwoModeReversibility",
+    "l1_fails_so2TwoModeReversibility",
+    "l1_fails_birkhoff_james_symmetry",
+    "holder_self_dual_iff_p_eq_two",
+    "spinFactor_comm",
+    "spinFactor_jordan_identity",
+    "spinFactor_trace_parallelogram",
+    "jordanHermitianDim_bipartite_defect",
+    "localTomography_iff_d_eq_two",
+    "chsh_sq_le_four_mul_sum_sq",
+    "chsh_sq_le_eight_of_informationCausality",
+    "local_box_informationCausality",
+    "pr_box_violates_informationCausality",
+    "chsh_le_two_sqrt_two_of_informationCausality",
+    "rac_quadratic_bound_of_parallelogram",
+    "informationCausality_of_parallelogram",
+    "birkhoff_james_iff_inner_eq_zero_of_parallelogram",
+    "birkhoff_james_symm_of_parallelogram",
+    "l2_birkhoff_james_iff_inner_eq_zero",
+    "l2_birkhoff_james_symmetry",
+    "apollonius_iff_parallelogram",
+    "l1_fails_apollonius",
+    "l2_schoenberg_four_point_negative_type",
+    "l1_fails_schoenberg_four_point_negative_type",
+    "frechet_iff_parallelogram",
+    "l1_fails_frechet",
+    "ficken_symm_of_parallelogram",
+    "l1_fails_ficken_symm",
+    "isosceles_iff_pythagorean_of_parallelogram",
+    "l1_isosceles_without_pythagorean",
+    "euler_four_square_identity",
+    "hopf_fibration_bloch_norm_identity",
+    "schur_complement_gram_psd_iff_tsirelson",
+    "positive_orthant_self_dual",
+    "qsqrt2_galois_conjugate_hadamard_conservation",
+    "qsqrt2_galois_conjugate_state_divergence",
+    "quartic_rival_breaks_hadamard_conservation",
+    "l2_cayley_menger_four_point_zero",
+    "l1_fails_cayley_menger_four_point",
+    "schur_hadamard_product_psd",
+    "l1_cosine_gram_fails_psd",
+    "landau_chsh_sq_commutator_identity",
+    "selfAdjointReflection_norm_le",
+    "landau_chsh_operator_norm_sq_le_eight",
+    "ficken_symm_implies_birkhoff_james_symm",
+    "ficken_symm_implies_homogeneous_isosceles",
+    "hexagon_radon_reciprocity_without_ficken_reaches_three",
+    "hexagon_norm_laws",
+    "hexagon_birkhoff_james_symmetry",
+    "qsqrt2_hadamard_quadratic_family_and_monotonicity_squeeze",
+    "qsqrt2_hadamard_family_positive_squeeze_selects_sqrt2",
+    "three_sector_norm_conservation_implies_quadratic_additivity",
+    "three_sector_norm_conservation_nonneg_normalized_implies_born",
+    "hadamard_conservation_implies_sqrt2_scaling_and_parallelogram",
+    "pell_conjugate_amplification_and_sqrt2_homogeneity",
+    "householder_three_fifths_four_fifths_exchange",
+    "two_sector_circle_conservation_pythagorean_multipliers"
+  ],
+  "axiom_audit_passed": true,
+  "axiom_dependencies": {
+    "unitEffect_iff_dual_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "correlator_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "dual_sum_difference_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "algebraic_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "chsh_sq_le_eight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "chsh_le_two_sqrt_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "reconstructed_polarization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "inner_product_implies_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "probability_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "probability_normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "marginal_alice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "marginal_bob": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "probability_recovers_correlator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "deterministic_local_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "positive_mixture_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_effect_plus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_effect_minus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_pr_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "linfty_effect_first": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "linfty_effect_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "linfty_pr_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_effect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_norm_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_upper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_witness_effects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_attainment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "bitSymmetry_of_normedSpace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "parallelogram_of_upperParallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "reconstructed_polarization_of_upperParallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "chsh_le_two_sqrt_two_of_upperParallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_upper_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_bit_symmetry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_upper_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_ptolemy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "linfty_fails_ptolemy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "polar_so2_alignment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "so2_invariant_norm_sq_eq_euclidean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "upperParallelogram_of_so2TwoModeReversibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "parallelogram_of_so2TwoModeReversibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "chsh_le_two_sqrt_two_of_so2TwoModeReversibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_so2_norm_sq_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_so2TwoModeReversibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_so2TwoModeReversibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_birkhoff_james_symmetry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "holder_self_dual_iff_p_eq_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "spinFactor_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "spinFactor_jordan_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "spinFactor_trace_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "jordanHermitianDim_bipartite_defect": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "localTomography_iff_d_eq_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "chsh_sq_le_four_mul_sum_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "chsh_sq_le_eight_of_informationCausality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "local_box_informationCausality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "pr_box_violates_informationCausality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "chsh_le_two_sqrt_two_of_informationCausality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "rac_quadratic_bound_of_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "informationCausality_of_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "birkhoff_james_iff_inner_eq_zero_of_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "birkhoff_james_symm_of_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_birkhoff_james_iff_inner_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_birkhoff_james_symmetry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "apollonius_iff_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_apollonius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_schoenberg_four_point_negative_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_schoenberg_four_point_negative_type": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "frechet_iff_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_frechet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ficken_symm_of_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_ficken_symm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "isosceles_iff_pythagorean_of_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_isosceles_without_pythagorean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "euler_four_square_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hopf_fibration_bloch_norm_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "schur_complement_gram_psd_iff_tsirelson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "positive_orthant_self_dual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qsqrt2_galois_conjugate_hadamard_conservation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qsqrt2_galois_conjugate_state_divergence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "quartic_rival_breaks_hadamard_conservation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l2_cayley_menger_four_point_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_fails_cayley_menger_four_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "schur_hadamard_product_psd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "l1_cosine_gram_fails_psd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "landau_chsh_sq_commutator_identity": [
+      "propext"
+    ],
+    "selfAdjointReflection_norm_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "landau_chsh_operator_norm_sq_le_eight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ficken_symm_implies_birkhoff_james_symm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ficken_symm_implies_homogeneous_isosceles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hexagon_radon_reciprocity_without_ficken_reaches_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hexagon_norm_laws": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hexagon_birkhoff_james_symmetry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qsqrt2_hadamard_quadratic_family_and_monotonicity_squeeze": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "qsqrt2_hadamard_family_positive_squeeze_selects_sqrt2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "three_sector_norm_conservation_implies_quadratic_additivity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "three_sector_norm_conservation_nonneg_normalized_implies_born": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "hadamard_conservation_implies_sqrt2_scaling_and_parallelogram": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "pell_conjugate_amplification_and_sqrt2_homogeneity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "householder_three_fifths_four_fifths_exchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "two_sector_circle_conservation_pythagorean_multipliers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "no_source_holes_or_new_axioms": true,
+  "finite_replay": {
+    "schema": "chsh-norm-admission/1",
+    "scope": "Exact finite norm/dual correlator witnesses; no physical reconstruction or unconditional norm theorem.",
+    "witnesses": {
+      "l1": {
+        "dual_norm": "linfty",
+        "states": [
+          [
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            }
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "-1",
+              "sqrt2_coefficient": "0"
+            }
+          ]
+        ],
+        "state_norm_squared": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "effect_dual_norm_squared": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "correlations": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "-1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "behavior": [
+          [
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            }
+          ]
+        ],
+        "chsh": {
+          "rational": "4",
+          "sqrt2_coefficient": "0"
+        },
+        "basis_parallelogram_defect": {
+          "rational": "4",
+          "sqrt2_coefficient": "0"
+        }
+      },
+      "l2": {
+        "dual_norm": "l2",
+        "states": [
+          [
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            }
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "1/2"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "1/2"
+            }
+          ],
+          [
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "1/2"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "-1/2"
+            }
+          ]
+        ],
+        "state_norm_squared": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "effect_dual_norm_squared": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "correlations": [
+          {
+            "rational": "0",
+            "sqrt2_coefficient": "1/2"
+          },
+          {
+            "rational": "0",
+            "sqrt2_coefficient": "1/2"
+          },
+          {
+            "rational": "0",
+            "sqrt2_coefficient": "1/2"
+          },
+          {
+            "rational": "0",
+            "sqrt2_coefficient": "-1/2"
+          }
+        ],
+        "behavior": [
+          [
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            }
+          ],
+          [
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            }
+          ],
+          [
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            }
+          ],
+          [
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "1/8"
+            },
+            {
+              "rational": "1/4",
+              "sqrt2_coefficient": "-1/8"
+            }
+          ]
+        ],
+        "chsh": {
+          "rational": "0",
+          "sqrt2_coefficient": "2"
+        },
+        "basis_parallelogram_defect": {
+          "rational": "0",
+          "sqrt2_coefficient": "0"
+        }
+      },
+      "linfty": {
+        "dual_norm": "l1",
+        "states": [
+          [
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "-1",
+              "sqrt2_coefficient": "0"
+            }
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1",
+              "sqrt2_coefficient": "0"
+            }
+          ]
+        ],
+        "state_norm_squared": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "effect_dual_norm_squared": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "correlations": [
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "1",
+            "sqrt2_coefficient": "0"
+          },
+          {
+            "rational": "-1",
+            "sqrt2_coefficient": "0"
+          }
+        ],
+        "behavior": [
+          [
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            }
+          ],
+          [
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "1/2",
+              "sqrt2_coefficient": "0"
+            },
+            {
+              "rational": "0",
+              "sqrt2_coefficient": "0"
+            }
+          ]
+        ],
+        "chsh": {
+          "rational": "4",
+          "sqrt2_coefficient": "0"
+        },
+        "basis_parallelogram_defect": {
+          "rational": "-2",
+          "sqrt2_coefficient": "0"
+        }
+      }
+    },
+    "local_assignments": [
+      [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "local_chsh_values": [
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "-2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      },
+      {
+        "rational": "2",
+        "sqrt2_coefficient": "0"
+      }
+    ],
+    "positive_mixture_weights": [
+      "1/136",
+      "1/68",
+      "3/136",
+      "1/34",
+      "5/136",
+      "3/68",
+      "7/136",
+      "1/17",
+      "9/136",
+      "5/68",
+      "11/136",
+      "3/34",
+      "13/136",
+      "7/68",
+      "15/136",
+      "2/17"
+    ],
+    "positive_mixture_behavior": [
+      [
+        {
+          "rational": "7/68",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "11/68",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "23/68",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "27/68",
+          "sqrt2_coefficient": "0"
+        }
+      ],
+      [
+        {
+          "rational": "2/17",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "5/34",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "6/17",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "13/34",
+          "sqrt2_coefficient": "0"
+        }
+      ],
+      [
+        {
+          "rational": "11/68",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "15/68",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "19/68",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "23/68",
+          "sqrt2_coefficient": "0"
+        }
+      ],
+      [
+        {
+          "rational": "3/17",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "7/34",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "5/17",
+          "sqrt2_coefficient": "0"
+        },
+        {
+          "rational": "11/34",
+          "sqrt2_coefficient": "0"
+        }
+      ]
+    ],
+    "positive_mixture_chsh": {
+      "rational": "0",
+      "sqrt2_coefficient": "0"
+    }
+  },
+  "source_sha256": {
+    "lean4/CHSHNormAdmission.lean": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700",
+    "code/python/src/qm/chsh_norm_admission.py": "f1d9da742fb6ab2546591ce694fc3351e6d80a29e000bcdcfdae2fadc7329758",
+    "evidence/chsh_norm_admission/verify.py": "7d35c7773b115a8c4658f8bdaf832c262d1e01f82f8d17d058a13bc5ea8afe32",
+    "code/python/tests/test_chsh_norm_admission.py": "26410d7036d25989c7d96de9e4baca3e6ed0438bea9ea0566153b31ebff6b446",
+    "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+    "lean4/lakefile.lean": "d667194c255d9e7d586069166fcc0c7c28738e520f61662917001696b0f6aad5",
+    "dag/derivation_dag.json": "384782a96ff3ba8d7b84c7e5fe1a531e4174823d96e413e94108624e4144d9e9",
+    "dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md": "16a90de75e8fbcb385ceee110257ca571ea19b632bcaf9b3666a48004c472878",
+    "evidence/chsh_norm_admission/checks/cm01_l1_plane_pr_box.py": "c6941a5360f9e48145685fc2ea8821a0f9bd79e62402aa4347130fabc2db4a90",
+    "evidence/chsh_norm_admission/checks/cm02_linfty_plane_pr_box.py": "a253e64b8ffecc0681a7c1dfb2a68280d81c6477473aede8c17afc108c166db3",
+    "evidence/chsh_norm_admission/checks/cm03_lp_continuous_family.py": "202f18ac5d2894c9649552232f5923c9b09ec09965ebc655b4a052f06fa2b472",
+    "evidence/chsh_norm_admission/checks/cm04_hypothesis_deletions.py": "60de46519b22d820350d8e4c71081216c253356bd685b72ea7522ab822395557",
+    "evidence/chsh_norm_admission/checks/cm05_scalar_obstruction_2adic.py": "e363da6a30ced8c824f1fd5a800c5d60e69346880af7f67b1f5db1600cd271e3",
+    "evidence/chsh_norm_admission/checks/cm07_galois_conjugate_qsqrt2_readout.py": "a6ac4ed01eb44ab63185ce6a062dfc86c88d55dddad2fbf72f046f9cab553640",
+    "evidence/chsh_norm_admission/checks/test_chsh_norm_characterizations.py": "d5578a8b484e001d04a31f096ff8a5d846a7e4936c17ec7e02289529051bdd21",
+    "evidence/chsh_norm_admission/checks/test_chsh_norm_countermodels.py": "aa00f178a07c9c2d95cb1f920ea63b638a2e8d2d642eed81734fe00dd231eb0c",
+    "evidence/chsh_norm_admission/checks/test_chsh_norm_frontier_witnesses.py": "b8149d11d588118200258b36cd923812f1b2a9acf83091c3436b7a8b5d055ed2"
+  },
+  "limitations": [
+    "No derivation of carriers, real scalars, norm, effects or probability rule from Genesis.",
+    "Parallelogram law is an explicit premise of the general quadratic bound.",
+    "Negative controls are tests of invalid data, not a proof of minimal assumptions.",
+    "Information causality enters only as the supplied quadratic condition E_I^2 + E_II^2 <= 1; it is not derived from an information measure.",
+    "The general theorems hold in every real normed space; the l1 and l_infinity failures are proved on the plane only. Results named *_of_parallelogram go one way and are not characterizations."
+  ]
+}

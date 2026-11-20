@@ -1,0 +1,718 @@
+{
+  "schema_version": "lean_replay_campaign.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "group": "FINITE_QM_DYNAMICS",
+  "result": "7 Lean module(s) cited by DAG nodes of stage FINITE_QM_DYNAMICS; 7 built with exit code 0, passed the admission scan and the axiom audit (every printed axiom list a subset of propext, Classical.choice, Quot.sound); the rest are listed with their failure.",
+  "source_base": "10be79e94",
+  "proof_boundary": "This receipt records that the file with the stated sha256 type-checks and which axioms the cited declarations depend on. It changes no DAG node status and does not say the declaration states the node's claim.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "1a68724e10f8b4f974b82d2315a5d5de5da2faaf172fbd7ccab02cfe696181f8",
+    "build_directory": "lean4/b (lakefile buildDir; removed after the run)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run)",
+    "command": "cd lean4 && lake build <Module>   (one invocation per module, dependencies first)",
+    "parallelism": "modules of one dependency level were built side by side; seconds are wall-clock and include contention",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "DiscreteTimeStoneSpec",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-GAP-STONE-CONTINUOUS-TIME"
+        ],
+        "dag_node_statuses": {
+          "FQ-GAP-STONE-CONTINUOUS-TIME": "CONDITIONAL"
+        },
+        "source": "lean4/DiscreteTimeStoneSpec.lean",
+        "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225",
+        "sha256_after_build": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "BornFinite.DiscreteTime.QParamGroup",
+          "BornFinite.DiscreteTime.QParamGroup.U_eq_discreteEvolution",
+          "BornFinite.DiscreteTime.QParamGroup.roots_of_all_orders",
+          "BornFinite.DiscreteTime.R345_pow_orthogonal",
+          "BornFinite.DiscreteTime.matrix_half_step_not_unique",
+          "BornFinite.DiscreteTime.no_qparam_group_through_R345",
+          "BornFinite.DiscreteTime.no_rational_half_step"
+        ],
+        "cited_resolution": {
+          "BornFinite.DiscreteTime.QParamGroup": [
+            "BornFinite.DiscreteTime.QParamGroup"
+          ],
+          "BornFinite.DiscreteTime.QParamGroup.U_eq_discreteEvolution": [
+            "BornFinite.DiscreteTime.QParamGroup.U_eq_discreteEvolution"
+          ],
+          "BornFinite.DiscreteTime.QParamGroup.roots_of_all_orders": [
+            "BornFinite.DiscreteTime.QParamGroup.roots_of_all_orders"
+          ],
+          "BornFinite.DiscreteTime.R345_pow_orthogonal": [
+            "BornFinite.DiscreteTime.R345_pow_orthogonal"
+          ],
+          "BornFinite.DiscreteTime.matrix_half_step_not_unique": [
+            "BornFinite.DiscreteTime.matrix_half_step_not_unique"
+          ],
+          "BornFinite.DiscreteTime.no_qparam_group_through_R345": [
+            "BornFinite.DiscreteTime.no_qparam_group_through_R345"
+          ],
+          "BornFinite.DiscreteTime.no_rational_half_step": [
+            "BornFinite.DiscreteTime.no_rational_half_step"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "BornFinite.DiscreteTime.QParamGroup": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornFinite.DiscreteTime.QParamGroup.U_eq_discreteEvolution": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornFinite.DiscreteTime.QParamGroup.roots_of_all_orders": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornFinite.DiscreteTime.R345_pow_orthogonal": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornFinite.DiscreteTime.matrix_half_step_not_unique": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornFinite.DiscreteTime.no_qparam_group_through_R345": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "BornFinite.DiscreteTime.no_rational_half_step": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [1583/1583] Built DiscreteTimeStoneSpec (36s)\nwarning: DiscreteTimeStoneSpec.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DiscreteTimeStoneSpec.lean: imports `Mathlib.Algebra.Group.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DiscreteTimeStoneSpec.lean: imports `Mathlib.Algebra.GroupWithZero.Units.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DiscreteTimeStoneSpec.lean: imports `Mathlib.Algebra.Module.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DiscreteTimeStoneSpec.lean: imports `Mathlib.Data.Matrix.Diagonal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DiscreteTimeStoneSpec.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DiscreteTimeStoneSpec.lean: imports `Mathlib.Data.Rat.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: DiscreteTimeStoneSpec.lean: imp\n...[truncated 3691 chars]...\nropext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:289:0: 'BornFinite.DiscreteTime.R345' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:290:0: 'BornFinite.DiscreteTime.R345_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:291:0: 'BornFinite.DiscreteTime.R345_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:292:0: 'BornFinite.DiscreteTime.R345_det' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:293:0: 'BornFinite.DiscreteTime.R345_pow_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:294:0: 'BornFinite.DiscreteTime.four_fifths_den' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:295:0: 'BornFinite.DiscreteTime.nat_mul_self_ne_five' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:296:0: 'BornFinite.DiscreteTime.four_fifths_not_rat_square' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:297:0: 'BornFinite.DiscreteTime.no_rational_half_step' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DiscreteTimeStoneSpec.lean:298:0: 'BornFinite.DiscreteTime.no_qparam_group_through_R345' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (1583 jobs).\n",
+        "axiom_audit_output": "AX\tBornFinite.DiscreteTime.QParamGroup\tBornFinite.DiscreteTime.QParamGroup\t[propext, Classical.choice, Quot.sound]\nAX\tBornFinite.DiscreteTime.QParamGroup.U_eq_discreteEvolution\tBornFinite.DiscreteTime.QParamGroup.U_eq_discreteEvolution\t[propext, Classical.choice, Quot.sound]\nAX\tBornFinite.DiscreteTime.QParamGroup.roots_of_all_orders\tBornFinite.DiscreteTime.QParamGroup.roots_of_all_orders\t[propext, Classical.choice, Quot.sound]\nAX\tBornFinite.DiscreteTime.R345_pow_orthogonal\tBornFinite.DiscreteTime.R345_pow_orthogonal\t[propext, Classical.choice, Quot.sound]\nAX\tBornFinite.DiscreteTime.matrix_half_step_not_unique\tBornFinite.DiscreteTime.matrix_half_step_not_unique\t[propext, Classical.choice, Quot.sound]\nAX\tBornFinite.DiscreteTime.no_qparam_group_through_R345\tBornFinite.DiscreteTime.no_qparam_group_through_R345\t[propext, Classical.choice, Quot.sound]\nAX\tBornFinite.DiscreteTime.no_rational_half_step\tBornFinite.DiscreteTime.no_rational_half_step\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build DiscreteTimeStoneSpec",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "DiscreteDynamicsStone",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-DISCRETE-TIME-STONE-AMBIGUITY"
+        ],
+        "dag_node_statuses": {
+          "FQ-DISCRETE-TIME-STONE-AMBIGUITY": "PROVED_LEAN"
+        },
+        "source": "lean4/DiscreteDynamicsStone.lean",
+        "sha256": "02c2108be73f205cca1ec29fbbd5c897ff957547991f7371c12b53ff1dbab102",
+        "sha256_after_build": "02c2108be73f205cca1ec29fbbd5c897ff957547991f7371c12b53ff1dbab102",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "no_bool_half_step",
+          "stone_continuum_interface_priced",
+          "stone_discrete_generator_ambiguity"
+        ],
+        "cited_resolution": {
+          "no_bool_half_step": [
+            "HilbertWalk.DiscreteDynamicsStone.no_bool_half_step"
+          ],
+          "stone_continuum_interface_priced": [
+            "HilbertWalk.DiscreteDynamicsStone.stone_continuum_interface_priced"
+          ],
+          "stone_discrete_generator_ambiguity": [
+            "HilbertWalk.DiscreteDynamicsStone.stone_discrete_generator_ambiguity"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.DiscreteDynamicsStone.no_bool_half_step": [],
+          "HilbertWalk.DiscreteDynamicsStone.stone_continuum_interface_priced": [
+            "Quot.sound",
+            "propext"
+          ],
+          "HilbertWalk.DiscreteDynamicsStone.stone_discrete_generator_ambiguity": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built DiscreteDynamicsStone (3.4s)\ninfo: DiscreteDynamicsStone.lean:148:0: 'HilbertWalk.DiscreteDynamicsStone.no_bool_half_step' does not depend on any axioms\ninfo: DiscreteDynamicsStone.lean:149:0: 'HilbertWalk.DiscreteDynamicsStone.sqrt_toggle_scaled_squares' does not depend on any axioms\ninfo: DiscreteDynamicsStone.lean:150:0: 'HilbertWalk.DiscreteDynamicsStone.interpolant_not_unique' does not depend on any axioms\ninfo: DiscreteDynamicsStone.lean:151:0: 'HilbertWalk.DiscreteDynamicsStone.cayley_norm_identity' depends on axioms: [propext, Quot.sound]\ninfo: DiscreteDynamicsStone.lean:152:0: 'HilbertWalk.DiscreteDynamicsStone.branch_ambiguity_distinct' does not depend on any axioms\ninfo: DiscreteDynamicsStone.lean:153:0: 'HilbertWalk.DiscreteDynamicsStone.generator_energies_distinct' depends on axioms: [propext, Quot.sound]\ninfo: DiscreteDynamicsStone.lean:154:0: 'HilbertWalk.DiscreteDynamicsStone.stone_discrete_generator_ambiguity' depends on axioms: [propext, Quot.sound]\ninfo: DiscreteDynamicsStone.lean:155:0: 'HilbertWalk.DiscreteDynamicsStone.stone_continuum_interface_priced' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.DiscreteDynamicsStone.no_bool_half_step\tHilbertWalk.DiscreteDynamicsStone.no_bool_half_step\t[]\nAX\tHilbertWalk.DiscreteDynamicsStone.stone_continuum_interface_priced\tHilbertWalk.DiscreteDynamicsStone.stone_continuum_interface_priced\t[propext, Quot.sound]\nAX\tHilbertWalk.DiscreteDynamicsStone.stone_discrete_generator_ambiguity\tHilbertWalk.DiscreteDynamicsStone.stone_discrete_generator_ambiguity\t[propext, Quot.sound]\nAX\tno_bool_half_step\tHilbertWalk.DiscreteDynamicsStone.no_bool_half_step\t[]\nAX\tstone_continuum_interface_priced\tHilbertWalk.DiscreteDynamicsStone.stone_continuum_interface_priced\t[propext, Quot.sound]\nAX\tstone_discrete_generator_ambiguity\tHilbertWalk.DiscreteDynamicsStone.stone_discrete_generator_ambiguity\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build DiscreteDynamicsStone",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "ContinuumLiftBoundary",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION"
+        ],
+        "dag_node_statuses": {
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION": "PROVED_LEAN"
+        },
+        "source": "lean4/ContinuumLiftBoundary.lean",
+        "sha256": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d",
+        "sha256_after_build": "2ae7ab1be60f262dea685b1ad0d16f3330cf1dec8e9babba145c17c94932a50d",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "wintner_wielandt_dim2_obstruction"
+        ],
+        "cited_resolution": {
+          "wintner_wielandt_dim2_obstruction": [
+            "HilbertWalk.ContinuumLiftBoundary.wintner_wielandt_dim2_obstruction"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.ContinuumLiftBoundary.wintner_wielandt_dim2_obstruction": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built ContinuumLiftBoundary (3.1s)\ninfo: ContinuumLiftBoundary.lean:101:0: 'HilbertWalk.ContinuumLiftBoundary.commutator_trace_zero' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumLiftBoundary.lean:102:0: 'HilbertWalk.ContinuumLiftBoundary.trace_scalar_identity' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumLiftBoundary.lean:103:0: 'HilbertWalk.ContinuumLiftBoundary.wintner_wielandt_dim2_obstruction' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumLiftBoundary.lean:104:0: 'HilbertWalk.ContinuumLiftBoundary.weyl_periods' does not depend on any axioms\ninfo: ContinuumLiftBoundary.lean:105:0: 'HilbertWalk.ContinuumLiftBoundary.weyl_commutation_anticommute' does not depend on any axioms\ninfo: ContinuumLiftBoundary.lean:106:0: 'HilbertWalk.ContinuumLiftBoundary.target19_requires_continuum' does not depend on any axioms\ninfo: ContinuumLiftBoundary.lean:107:0: 'HilbertWalk.ContinuumLiftBoundary.foundational_targets_finite_internal' does not depend on any axioms\ninfo: ContinuumLiftBoundary.lean:108:0: 'HilbertWalk.ContinuumLiftBoundary.gap_002_is_priced_continuum_interface' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.ContinuumLiftBoundary.wintner_wielandt_dim2_obstruction\tHilbertWalk.ContinuumLiftBoundary.wintner_wielandt_dim2_obstruction\t[propext, Quot.sound]\nAX\twintner_wielandt_dim2_obstruction\tHilbertWalk.ContinuumLiftBoundary.wintner_wielandt_dim2_obstruction\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build ContinuumLiftBoundary",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "RationalSector",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY"
+        ],
+        "dag_node_statuses": {
+          "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY": "PROVED_LEAN"
+        },
+        "source": "lean4/RationalSector.lean",
+        "sha256": "60a60ca5bb7130f1e6f972532eeadb7f0ccb0dd4dac17b307c32201c566d8d6b",
+        "sha256_after_build": "60a60ca5bb7130f1e6f972532eeadb7f0ccb0dd4dac17b307c32201c566d8d6b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "conductors_with_real_q_yield_rational_finegraining",
+          "rational_finegraining_exists",
+          "witness_poly_has_no_candidate_rational_root"
+        ],
+        "cited_resolution": {
+          "conductors_with_real_q_yield_rational_finegraining": [
+            "HilbertWalk.RationalSector.conductors_with_real_q_yield_rational_finegraining"
+          ],
+          "rational_finegraining_exists": [
+            "HilbertWalk.RationalSector.rational_finegraining_exists"
+          ],
+          "witness_poly_has_no_candidate_rational_root": [
+            "HilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.RationalSector.conductors_with_real_q_yield_rational_finegraining": [],
+          "HilbertWalk.RationalSector.rational_finegraining_exists": [],
+          "HilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root": []
+        },
+        "output": "ℹ [2/2] Built RationalSector (3.0s)\ninfo: RationalSector.lean:96:0: 'HilbertWalk.RationalSector.sub_branch_le_N' does not depend on any axioms\ninfo: RationalSector.lean:97:0: 'HilbertWalk.RationalSector.rational_finegraining_exists' does not depend on any axioms\ninfo: RationalSector.lean:98:0: 'HilbertWalk.RationalSector.finegraining_scale' depends on axioms: [propext]\ninfo: RationalSector.lean:99:0: 'HilbertWalk.RationalSector.chsh_finegraining_reproduces' does not depend on any axioms\ninfo: RationalSector.lean:100:0: 'HilbertWalk.RationalSector.chsh_multiplicity_minimal' depends on axioms: [propext, Quot.sound]\ninfo: RationalSector.lean:101:0: 'HilbertWalk.RationalSector.int_five_x_add_one_ne_zero' depends on axioms: [propext, Quot.sound]\ninfo: RationalSector.lean:102:0: 'HilbertWalk.RationalSector.witness_poly_int_nonzero' depends on axioms: [propext, Quot.sound]\ninfo: RationalSector.lean:103:0: 'HilbertWalk.RationalSector.witness_cleared_candidate_one' does not depend on any axioms\ninfo: RationalSector.lean:104:0: 'HilbertWalk.RationalSector.witness_cleared_candidate_neg_one' does not depend on any axioms\ninfo: RationalSector.lean:105:0: 'HilbertWalk.RationalSector.witness_cleared_candidate_one_fifth' does not depend on any axioms\ninfo: RationalSector.lean:106:0: 'HilbertWalk.RationalSector.witness_cleared_candidate_neg_one_fifth' does not depend on any axioms\ninfo: RationalSector.lean:107:0: 'HilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root' does not depend on any axioms\ninfo: RationalSector.lean:108:0: 'HilbertWalk.RationalSector.conductors_with_real_q_yield_rational_finegraining' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.RationalSector.conductors_with_real_q_yield_rational_finegraining\tHilbertWalk.RationalSector.conductors_with_real_q_yield_rational_finegraining\t[]\nAX\tHilbertWalk.RationalSector.rational_finegraining_exists\tHilbertWalk.RationalSector.rational_finegraining_exists\t[]\nAX\tHilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root\tHilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root\t[]\nAX\tconductors_with_real_q_yield_rational_finegraining\tHilbertWalk.RationalSector.conductors_with_real_q_yield_rational_finegraining\t[]\nAX\trational_finegraining_exists\tHilbertWalk.RationalSector.rational_finegraining_exists\t[]\nAX\twitness_poly_has_no_candidate_rational_root\tHilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root\t[]\n",
+        "build_command": "cd lean4 && lake build RationalSector",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "EmbeddingRelativity",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-GAP-REAL-EMBEDDING-CHOICE"
+        ],
+        "dag_node_statuses": {
+          "FQ-GAP-REAL-EMBEDDING-CHOICE": "COMPUTATIONALLY_CHECKED"
+        },
+        "source": "lean4/EmbeddingRelativity.lean",
+        "sha256": "7300b62b15980587002de0348770331063e914efea609e982e9e58f98333841f",
+        "sha256_after_build": "7300b62b15980587002de0348770331063e914efea609e982e9e58f98333841f",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "pure_state_totally_positive_2d"
+        ],
+        "cited_resolution": {
+          "pure_state_totally_positive_2d": [
+            "HilbertWalk.EmbeddingRelativity.pure_state_totally_positive_2d"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.EmbeddingRelativity.pure_state_totally_positive_2d": [
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built EmbeddingRelativity (3.6s)\ninfo: EmbeddingRelativity.lean:131:0: 'HilbertWalk.EmbeddingRelativity.pure_state_totally_positive_2d' depends on axioms: [propext]\ninfo: EmbeddingRelativity.lean:132:0: 'HilbertWalk.EmbeddingRelativity.witnessW5_embedding_relative' does not depend on any axioms\ninfo: EmbeddingRelativity.lean:133:0: 'HilbertWalk.EmbeddingRelativity.selection_refusal' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.EmbeddingRelativity.pure_state_totally_positive_2d\tHilbertWalk.EmbeddingRelativity.pure_state_totally_positive_2d\t[propext]\nAX\tpure_state_totally_positive_2d\tHilbertWalk.EmbeddingRelativity.pure_state_totally_positive_2d\t[propext]\n",
+        "build_command": "cd lean4 && lake build EmbeddingRelativity",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "DynamicsDichotomy",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-DISCRETE-DYNAMICS-DICHOTOMY"
+        ],
+        "dag_node_statuses": {
+          "FQ-DISCRETE-DYNAMICS-DICHOTOMY": "PROVED_LEAN"
+        },
+        "source": "lean4/DynamicsDichotomy.lean",
+        "sha256": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a",
+        "sha256_after_build": "05fb05316c51102e92e1d613434e93b41e84b96b51308a1e34a5fb60f3318c9a",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "periodic_sector_requires_declaration",
+          "pythagorean_rotation_order_infinite"
+        ],
+        "cited_resolution": {
+          "periodic_sector_requires_declaration": [
+            "HilbertWalk.DynamicsDichotomy.periodic_sector_requires_declaration"
+          ],
+          "pythagorean_rotation_order_infinite": [
+            "HilbertWalk.DynamicsDichotomy.pythagorean_rotation_order_infinite"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.DynamicsDichotomy.periodic_sector_requires_declaration": [],
+          "HilbertWalk.DynamicsDichotomy.pythagorean_rotation_order_infinite": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built DynamicsDichotomy (5.5s)\ninfo: DynamicsDichotomy.lean:82:0: 'HilbertWalk.DynamicsDichotomy.pythPower_zero_residue' depends on axioms: [propext, Quot.sound]\ninfo: DynamicsDichotomy.lean:83:0: 'HilbertWalk.DynamicsDichotomy.pythPower_step_residue' depends on axioms: [propext, Quot.sound]\ninfo: DynamicsDichotomy.lean:84:0: 'HilbertWalk.DynamicsDichotomy.pythPower_has_residue' depends on axioms: [propext, Quot.sound]\ninfo: DynamicsDichotomy.lean:85:0: 'HilbertWalk.DynamicsDichotomy.pythPower_im_ne_zero' depends on axioms: [propext, Quot.sound]\ninfo: DynamicsDichotomy.lean:86:0: 'HilbertWalk.DynamicsDichotomy.pythagorean_rotation_power_ne_identity' depends on axioms: [propext, Quot.sound]\ninfo: DynamicsDichotomy.lean:87:0: 'HilbertWalk.DynamicsDichotomy.pythagorean_rotation_order_infinite' depends on axioms: [propext, Quot.sound]\ninfo: DynamicsDichotomy.lean:88:0: 'HilbertWalk.DynamicsDichotomy.periodic_sector_requires_declaration' does not depend on any axioms\ninfo: DynamicsDichotomy.lean:89:0: 'HilbertWalk.DynamicsDichotomy.aperiodic_sector_closure_no_declaration' does not depend on any axioms\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.DynamicsDichotomy.periodic_sector_requires_declaration\tHilbertWalk.DynamicsDichotomy.periodic_sector_requires_declaration\t[]\nAX\tHilbertWalk.DynamicsDichotomy.pythagorean_rotation_order_infinite\tHilbertWalk.DynamicsDichotomy.pythagorean_rotation_order_infinite\t[propext, Quot.sound]\nAX\tperiodic_sector_requires_declaration\tHilbertWalk.DynamicsDichotomy.periodic_sector_requires_declaration\t[]\nAX\tpythagorean_rotation_order_infinite\tHilbertWalk.DynamicsDichotomy.pythagorean_rotation_order_infinite\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build DynamicsDichotomy",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "WeylCcrResidual",
+        "standalone_file": false,
+        "dag_nodes": [
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION"
+        ],
+        "dag_node_statuses": {
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION": "PROVED_LEAN"
+        },
+        "source": "lean4/WeylCcrResidual.lean",
+        "sha256": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07",
+        "sha256_after_build": "4ac0f1692a22ed74c01c270a089198330c610829be9f20f9d4280eb97122db07",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "tr_comm2_vanishes"
+        ],
+        "cited_resolution": {
+          "tr_comm2_vanishes": [
+            "HilbertWalk.WeylCcrResidual.tr_comm2_vanishes"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "HilbertWalk.WeylCcrResidual.tr_comm2_vanishes": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "ℹ [2/2] Built WeylCcrResidual (4.7s)\ninfo: WeylCcrResidual.lean:260:0: 'HilbertWalk.WeylCcrResidual.tr_mul_comm2' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:261:0: 'HilbertWalk.WeylCcrResidual.tr_comm2_vanishes' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:262:0: 'HilbertWalk.WeylCcrResidual.tr_smul_eye2' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:263:0: 'HilbertWalk.WeylCcrResidual.ccr_obstruction_d2' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:264:0: 'HilbertWalk.WeylCcrResidual.tr_mul_comm3' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:265:0: 'HilbertWalk.WeylCcrResidual.tr_comm3_vanishes' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:266:0: 'HilbertWalk.WeylCcrResidual.tr_smul_eye3' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:267:0: 'HilbertWalk.WeylCcrResidual.ccr_obstruction_d3' depends on axioms: [propext, Quot.sound]\ninfo: WeylCcrResidual.lean:268:0: 'HilbertWalk.WeylCcrResidual.char2_ccr_countermodel' does not depend on any axioms\ninfo: WeylCcrResidual.lean:269:0: 'HilbertWalk.WeylCcrResidual.x_order_2' does not depend on any axioms\ninfo: WeylCcrResidual.lean:270:0: 'HilbertWalk.WeylCcrResidual.z_order_2' does not depend on any axioms\ninfo: WeylCcrResidual.lean:271:0: 'HilbertWalk.WeylCcrResidual.weyl_relation_d2' does not depend on any axioms\ninfo: WeylCcrResidual.lean:272:0: 'HilbertWalk.WeylCcrResidual.x_order_3' does not depend on any axioms\ninfo: WeylCcrResidual.lean:273:0: 'HilbertWalk.WeylCcrResidual.z_order_3' does not depend on any axioms\ninfo: WeylCcrResidual.lean:274:0: 'HilbertWalk.WeylCcrResidual.weyl_relation_d3' does not depend on any axioms\ninfo: WeylCcrResidual.lean:275:0: 'HilbertWalk.WeylCcrResidual.refuse_finite_differentiation_to_ccr' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tHilbertWalk.WeylCcrResidual.tr_comm2_vanishes\tHilbertWalk.WeylCcrResidual.tr_comm2_vanishes\t[propext, Quot.sound]\nAX\ttr_comm2_vanishes\tHilbertWalk.WeylCcrResidual.tr_comm2_vanishes\t[propext, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build WeylCcrResidual",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-27"
+      },
+      {
+        "module": "FiniteQM",
+        "standalone_file": false,
+        "dag_nodes": [
+          "DYN-ALGEBRAIC-HAMILTON",
+          "DYN-CLASSICAL-HAMILTON-NOETHER",
+          "FQ-BUSCH-EFFECT-FRAME",
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION",
+          "FQ-FIVE-IMPORT-PROXY-SEPARATION",
+          "FQ-GAP-REAL-EMBEDDING-CHOICE",
+          "FQ-POWER-RULE-P2-SELECTION",
+          "FQ-QM207-231-FINITE-MAP-CONTROLS",
+          "FQ-SORKIN-READOUT-CLASS-QM208",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY",
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE",
+          "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED",
+          "TFQ-0007",
+          "TFQ-0008",
+          "TFQ-0019",
+          "TFQ-0020",
+          "TFQ-0021",
+          "TFQ-0022",
+          "TFQ-0023",
+          "TFQ-0024",
+          "TFQ-0025",
+          "TFQ-0028",
+          "TFQ-0029",
+          "TFQ-0030",
+          "TFQ-0036",
+          "TFQ-0037"
+        ],
+        "dag_node_statuses": {
+          "FQ-BUSCH-EFFECT-FRAME": "PROVED_LEAN",
+          "FQ-COMMUTATOR-TRACE-OBSTRUCTION": "PROVED_LEAN",
+          "FQ-FIVE-IMPORT-PROXY-SEPARATION": "PROVED_LEAN",
+          "FQ-GAP-REAL-EMBEDDING-CHOICE": "COMPUTATIONALLY_CHECKED",
+          "FQ-QM207-231-FINITE-MAP-CONTROLS": "PROVED_LEAN",
+          "FQ-SORKIN-READOUT-CLASS-QM208": "PROVED_LEAN",
+          "L1-IMP-ORTHOGONAL-ADDITIVITY": "CONDITIONAL",
+          "L1-QM122-BORN-PAIRING-NONUNIQUE": "PROVED_LEAN",
+          "L1-QM122-LEFTOVER-MNC-NOT-RECOVERED": "PROVED_LEAN",
+          "TFQ-0019": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0020": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0021": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0022": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0023": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0024": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0025": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0028": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0029": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0030": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0036": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0037": "COMPUTATIONALLY_CHECKED",
+          "TFQ-0007": "PROVED_LEAN",
+          "FQ-POWER-RULE-P2-SELECTION": "COMPUTATIONALLY_CHECKED",
+          "L1-QM020-THM4-HILBERT-LIFT-REDUNDANCY": "PROVED_PROSE",
+          "TFQ-0008": "PROVED_LEAN",
+          "DYN-CLASSICAL-HAMILTON-NOETHER": "CONDITIONAL",
+          "DYN-ALGEBRAIC-HAMILTON": "CONDITIONAL"
+        },
+        "source": "lean4/FiniteQM.lean",
+        "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "sha256_after_build": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "built_successfully": true,
+        "seconds": 38.69,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "cited_symbols": [
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge",
+          "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq",
+          "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq",
+          "FiniteQM.carrierNormSq_scale_eq",
+          "FiniteQM.cayley_planar_step_norm_preserving",
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation",
+          "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate",
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate",
+          "FiniteQM.gaussRat_normSq_mul",
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality",
+          "FiniteQM.power_rule_p2_shared_ray_context_selection",
+          "FiniteQM.sorkin_i3_phase_blind_polynomial_identity",
+          "algebraic_commutator_derivation_leibniz_and_scalar_gauge",
+          "born_trace_vs_quartic_readout_and_three_ray_positivity_gap",
+          "busch_ic_povm_vs_polyhedral_frame_cone",
+          "carrierEffectPairing_add_compEffect_eq_normSq",
+          "carrierEffectPairing_unitEffect_eq_normSq",
+          "carrierNormSq_scale_eq",
+          "cayley_planar_step_norm_preserving",
+          "classical_hamilton_free_flow_and_noether_momentum_conservation",
+          "finite_qm_core_carrier_state_effect_pairing_gate",
+          "finite_qm_dynamics_cayley_kraus_step_gate",
+          "five_import_mutual_independence",
+          "galois_conjugate_negativity_vs_sos_total_positivity",
+          "gaussRat_normSq_mul",
+          "graph_conf2_exchange_betti_and_character_collapse",
+          "helium_kellner_variational_bound_and_virial_identity",
+          "kraus_two_branch_trace_and_heisenberg_duality",
+          "power_rule_p2_shared_ray_context_selection",
+          "qzeta12_rational_readout_cone_and_galois_selection",
+          "sorkin_i3_phase_blind_polynomial_identity",
+          "weyl_heisenberg_finite_trace_obstruction"
+        ],
+        "cited_resolution": {
+          "born_trace_vs_quartic_readout_and_three_ray_positivity_gap": [
+            "FiniteQM.born_trace_vs_quartic_readout_and_three_ray_positivity_gap"
+          ],
+          "busch_ic_povm_vs_polyhedral_frame_cone": [
+            "FiniteQM.busch_ic_povm_vs_polyhedral_frame_cone"
+          ],
+          "five_import_mutual_independence": [
+            "FiniteQM.five_import_mutual_independence"
+          ],
+          "galois_conjugate_negativity_vs_sos_total_positivity": [
+            "FiniteQM.galois_conjugate_negativity_vs_sos_total_positivity"
+          ],
+          "graph_conf2_exchange_betti_and_character_collapse": [
+            "FiniteQM.graph_conf2_exchange_betti_and_character_collapse"
+          ],
+          "helium_kellner_variational_bound_and_virial_identity": [
+            "FiniteQM.helium_kellner_variational_bound_and_virial_identity"
+          ],
+          "qzeta12_rational_readout_cone_and_galois_selection": [
+            "FiniteQM.QZeta12.qzeta12_rational_readout_cone_and_galois_selection"
+          ],
+          "weyl_heisenberg_finite_trace_obstruction": [
+            "FiniteQM.weyl_heisenberg_finite_trace_obstruction"
+          ],
+          "carrierEffectPairing_unitEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq"
+          ],
+          "carrierEffectPairing_add_compEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq"
+          ],
+          "gaussRat_normSq_mul": [
+            "FiniteQM.gaussRat_normSq_mul"
+          ],
+          "carrierNormSq_scale_eq": [
+            "FiniteQM.carrierNormSq_scale_eq"
+          ],
+          "sorkin_i3_phase_blind_polynomial_identity": [
+            "FiniteQM.sorkin_i3_phase_blind_polynomial_identity"
+          ],
+          "power_rule_p2_shared_ray_context_selection": [
+            "FiniteQM.power_rule_p2_shared_ray_context_selection"
+          ],
+          "finite_qm_core_carrier_state_effect_pairing_gate": [
+            "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate"
+          ],
+          "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq"
+          ],
+          "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq": [
+            "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq"
+          ],
+          "FiniteQM.gaussRat_normSq_mul": [
+            "FiniteQM.gaussRat_normSq_mul"
+          ],
+          "FiniteQM.carrierNormSq_scale_eq": [
+            "FiniteQM.carrierNormSq_scale_eq"
+          ],
+          "FiniteQM.sorkin_i3_phase_blind_polynomial_identity": [
+            "FiniteQM.sorkin_i3_phase_blind_polynomial_identity"
+          ],
+          "FiniteQM.power_rule_p2_shared_ray_context_selection": [
+            "FiniteQM.power_rule_p2_shared_ray_context_selection"
+          ],
+          "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate": [
+            "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate"
+          ],
+          "cayley_planar_step_norm_preserving": [
+            "FiniteQM.cayley_planar_step_norm_preserving"
+          ],
+          "FiniteQM.cayley_planar_step_norm_preserving": [
+            "FiniteQM.cayley_planar_step_norm_preserving"
+          ],
+          "kraus_two_branch_trace_and_heisenberg_duality": [
+            "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality"
+          ],
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality": [
+            "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality"
+          ],
+          "classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
+          ],
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
+          ],
+          "algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge"
+          ],
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge"
+          ],
+          "finite_qm_dynamics_cayley_kraus_step_gate": [
+            "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate"
+          ],
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate": [
+            "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate"
+          ]
+        },
+        "unresolved_cited_symbols": [],
+        "ambiguous_cited_symbols": {},
+        "axiom_audit_basis": "cited declarations",
+        "axioms": {
+          "FiniteQM.born_trace_vs_quartic_readout_and_three_ray_positivity_gap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.busch_ic_povm_vs_polyhedral_frame_cone": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.five_import_mutual_independence": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.galois_conjugate_negativity_vs_sos_total_positivity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.graph_conf2_exchange_betti_and_character_collapse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.helium_kellner_variational_bound_and_virial_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.QZeta12.qzeta12_rational_readout_cone_and_galois_selection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.weyl_heisenberg_finite_trace_obstruction": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierEffectPairing_unitEffect_eq_normSq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.gaussRat_normSq_mul": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.carrierNormSq_scale_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.sorkin_i3_phase_blind_polynomial_identity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.power_rule_p2_shared_ray_context_selection": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.cayley_planar_step_norm_preserving": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.kraus_two_branch_trace_and_heisenberg_duality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FiniteQM.finite_qm_dynamics_cayley_kraus_step_gate": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [2/2] Built FiniteQM (28s)\nwarning: FiniteQM.lean:1480:27: This simp argument is unused:\n  GaussRat.conj\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [GaussRat.mul, GaussRat.one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\ninfo: FiniteQM.lean:1506:0: 'FiniteQM.p2_sq_eq_p4_add_two_p22' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1507:0: 'FiniteQM.degree4_unit_sphere_basis_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1508:0: 'FiniteQM.p4_eq_one_sub_two_p22_on_unit_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1509:0: 'FiniteQM.sym_deg4_frame_sum_on_unit_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1510:0: 'FiniteQM.unit_sphere_standard_ray_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1511:0: 'FiniteQM.unit_sphere_pythagorean_ray_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1512:0: 'FiniteQM.unit_sphere_rational_3d_ray_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1513:0: 'FiniteQM.sym_deg4_sorkin_i3_at_unit_triple' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1514:0: 'FiniteQM.quadratic_readout_selected_in_sym_deg4_class' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:151\n...[truncated 8112 chars]...\nxioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1573:0: 'FiniteQM.helium_ortho_para_exchange_splitting_and_rhf_contraction' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1574:0: 'FiniteQM.dirichlet_square_well_laplacian_and_sturm_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FiniteQM.lean:1575:0: 'FiniteQM.harmonic_oscillator_truncated_fock_ladder_and_boundary_defect' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1576:0: 'FiniteQM.potential_barrier_transfer_matrix_and_flux_conservation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1577:0: 'FiniteQM.stern_gerlach_three_filter_regeneration_and_rabi_cayley_step' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1578:0: 'FiniteQM.spin_half_pair_clebsch_gordan_singlet_triplet_casimir' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1579:0: 'FiniteQM.rayleigh_schrodinger_perturbation_and_degenerate_stark_splitting' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1580:0: 'FiniteQM.pancharatnam_berry_discrete_holonomy_gauge_invariance' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FiniteQM.lean:1581:0: 'FiniteQM.fermi_golden_rule_short_time_decay_vs_heisenberg_revival' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (2 jobs).\n",
+        "axiom_audit_output": "AX\tborn_trace_vs_quartic_readout_and_three_ray_positivity_gap\tFiniteQM.born_trace_vs_quartic_readout_and_three_ray_positivity_gap\t[propext, Classical.choice, Quot.sound]\nAX\tbusch_ic_povm_vs_polyhedral_frame_cone\tFiniteQM.busch_ic_povm_vs_polyhedral_frame_cone\t[propext, Classical.choice, Quot.sound]\nAX\tfive_import_mutual_independence\tFiniteQM.five_import_mutual_independence\t[propext, Classical.choice, Quot.sound]\nAX\tgalois_conjugate_negativity_vs_sos_total_positivity\tFiniteQM.galois_conjugate_negativity_vs_sos_total_positivity\t[propext, Classical.choice, Quot.sound]\nAX\tgraph_conf2_exchange_betti_and_character_collapse\tFiniteQM.graph_conf2_exchange_betti_and_character_collapse\t[propext, Classical.choice, Quot.sound]\nAX\thelium_kellner_variational_bound_and_virial_identity\tFiniteQM.helium_kellner_variational_bound_and_virial_identity\t[propext, Classical.choice, Quot.sound]\nAX\tqzeta12_rational_readout_cone_and_galois_selection\tFiniteQM.QZeta12.qzeta12_rational_readout_cone_and_galois_selection\t[propext, Classical.choice, Quot.sound]\nAX\tweyl_heisenberg_finite_trace_obstruction\tFiniteQM.weyl_heisenberg_finite_trace_obstruction\t[propext, Classical.choice, Quot.sound]\n",
+        "build_command": "cd lean4 && lake build FiniteQM",
+        "audit_command": "cd lean4 && lake env lean <scratch>.lean   # imports Lean and the module; Lean.collectAxioms over each constant named by a cited symbol",
+        "checked_at": "2026-10-22T22:36:41Z",
+        "dag_node": "TFQ-0008"
+      }
+    ]
+  },
+  "reproduction": [
+    "ln -s <shared Mathlib v4.35.0 package cache> lean4/.lake/packages   # Mathlib rev 56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "cd lean4 && lake build <module>   # modules of lean4/Imported are in the ImportedAtlas library",
+    "cd lean4 && lake env lean <scratch.lean>   # import Lean + the module; Lean.collectAxioms over the constants whose names end in a cited symbol (every theorem of the module when the DAG cites the file only)",
+    "python -I -X utf8 dag/research/lean_replay_campaign/replay_campaign.py run|assemble --repo . --plan plan.json --work <dir>"
+  ],
+  "limits": [
+    "A receipt covers a file, not a statement: it shows that the file type-checks and which axioms the named declarations use. Whether a declaration states a node's claim is the job of the PFP reviews.",
+    "Axiom lists come from Lean.collectAxioms (the function behind #print axioms) run in a scratch file; the sources were not edited. A cited symbol resolves only to a constant whose full name is the symbol or ends in '.' + the symbol; a symbol with no such constant, or only several suffix matches and no exact one, is listed under unresolved_cited_symbols / ambiguous_cited_symbols and is not audited. axiom_audit_passed is true only if every cited symbol resolved and every audited axiom is standard; the whole-file theorem audit (axioms_whole_file_extra) is information and never sets it. When the DAG cites a file without naming a declaration, the audit is of every theorem of the file.",
+    "seconds is wall-clock for one `lake build` invocation while up to four independent modules were built side by side; it includes contention and, for a module whose dependencies were built just before, only that module's own compile."
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 7,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

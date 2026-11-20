@@ -3,9 +3,13 @@
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
+- [Everett measurement and printable classroom sheets](../dag/derivations/integration/tfqm/everett_measurement_archive.md) connects the papers to the finite dephasing, record-reversal and conjugate-weight checks.
+- The CHSH comparison connects three norm geometries to the original Lean module and the enforced Rust replay. [Bounds, witnesses and evidence](../dag/derivations/integration/tfqm/chsh_norm_geometry.md)
 - [Finite carriers, Born readout and dynamics](../dag/derivations/integration/tfqm/readout_and_dynamics_archive.md) collects the two papers, their 175 cited records and the exact Rust controls.
 - [The fermion sign on finite graphs](../dag/derivations/integration/tfqm/fermion_sign_archive.md) archives the seven-file TFQM paper and its 26-check Rust replay.
 
+- [Stage 08 records and routes](../dag/derivations/integration/tfqm/l1_to_l2_records.md) preserves the L1-to-L2 registry and replays a population report that loses the update.
+- [Conditional finite Hilbert lift](../dag/derivations/integration/tfqm/conditional_hilbert_lift.md) connects TFQ-0006 to the seven extra terms and the finite Gaussian matrix checks.
 - [Finite Hilbert records](../dag/derivations/integration/tfqm/finite_hilbert.md) preserves 15 registry records and replays the finite operator and density examples in Rust.
 - [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
   carries the two-complex signature, the two-mark receipt witness, and the
@@ -21,6 +25,8 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
   DER-15100. The Lean port checks that TFQM and DER-332 use equivalent
   marked-neighbourhood isomorphism predicates.
 - [MUB fixture custody and Rust quality tools](../dag/derivations/integration/tfqm/mub_fixture_register.md) verifies 20 historical receipts and runs the original Rust source-metrics package.
+- [Q01–Q65 question and proof atlas](../dag/derivations/integration/tfqm/question_atlas.md) connects the original questions to their exact Rust, Lean and manuscript sources.
+- [Exact Lie-theory crate](../dag/derivations/integration/tfqm/engine_lie_theory.md) runs the native unit tests and all 17 Anomalon integration suites.
 - [Stage 07 L1 emergence](../dag/derivations/integration/tfqm/l1_emergence.md) maps the two-coordinate gauge and replica results to their proofs, historical receipts and Rust checks.
 - [Stage 05 demand, tags and recovery](../dag/derivations/integration/tfqm/stage_05_demand_and_recovery.md) connects TFQ-0333 through TFQ-0335 to the existing Paper 001 proofs.
 - [Classical-action waves](../dag/derivations/integration/tfqm/classical_action_wave.md)
