@@ -9,14 +9,14 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2559. Ready now: 2201. Second wave: 15. Still blocked: 343.
+Open obligations: 2550. Ready now: 2192. Second wave: 15. Still blocked: 343.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
 | R2 | 1 | 0 |
 | R5 | 2 | 0 |
-| R6 | 10 | 0 |
-| R7 | 12 | 0 |
+| R6 | 2 | 0 |
+| R7 | 11 | 0 |
 | B-PHYS | 15 | 2 |
 | B-GEO | 6 | 0 |
 | B-GOV | 5 | 0 |
@@ -43,23 +43,14 @@ Open obligations: 2559. Ready now: 2201. Second wave: 15. Still blocked: 343.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-08 | 3 | 3 | Endogenous Sheet-Flip Holonomy Forcing and Ten-Stick Carrier Selection Beyond Minimal n = 3 (N19-N20) |
-| OWE-28 | 0 | 3 | Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced) |
+| OWE-08 | 3 | 4 | Endogenous Sheet-Flip Holonomy Forcing and Ten-Stick Carrier Selection Beyond Minimal n = 3 (N19-N20) |
 | OWE-350 | 0 | 2 | Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises… |
-| OWE-23 | 0 | 1 | Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism |
-| OWE-39 | 0 | 1 | Whether two-way demand transport along every rung isomorphism forces a uniform stake |
-| OWE-111 | 0 | 1 | Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1 |
-| OWE-112 | 0 | 1 | Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure bet… |
-| OWE-113 | 0 | 1 | Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected |
-| OWE-114 | 0 | 1 | Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39 |
-| OWE-115 | 0 | 1 | Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it |
 
 ## R7
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-51 | 0 | 4 | P versus NP relative to a Turing cost model: open |
-| OWE-25 | 0 | 2 | Label-map capability separating stake rules that read one observable (finer capability count) |
 | OWE-52 | 0 | 2 | Cook-Levin: SAT is NP-complete under the Turing cost model (imported) |
 | OWE-119 | 0 | 2 | Hardness of the search over an admitted family of presentations against the unpresented problem: open |
 | OWE-24 | 0 | 1 | Behavioural simulation between engine declarations and whether the 144-member class has an initial member |
