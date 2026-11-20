@@ -1,0 +1,70 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T11:16:58Z",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Lean module ThresholdTheoremImport compiles under Lean 4.35.0. Mathlib v4.35.0 is pinned and was not imported by this module. Every printed axiom list is empty.",
+  "proof_boundary": "The declarations state one integer map t(n) = 2*n*n, the values t(0) = 0, t(1) = 2, t(2) = 8, t(8) = 128, the orbit t(t(t(1))) = 128, the product 2*8*8 = 128, and the scale products 2*0 = 0 and 2*1 = 2. They do not state the literature threshold theorems. Node status stays IMPORTED_ASSUMPTION.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "0e1612883ece435ed5c351c90438299a5c7773787e2101b277b72d124e5d6531",
+    "library": "ThresholdTheoremImport (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache",
+    "command": "lake build ThresholdTheoremImport",
+    "module_job_ms": 788,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "ThresholdTheoremImport",
+        "dag_node": "QCV-IMPORT-THRESHOLD-THEOREM",
+        "source": "lean4/ThresholdTheoremImport.lean",
+        "sha256": "b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c",
+        "sha256_after_build": "b16952fa7f055afcb4f8ec5be0274cae786415c914beb9191640686be1567f0c",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ThresholdTheoremImport.t_spec",
+          "ThresholdTheoremImport.step_zero",
+          "ThresholdTheoremImport.step_one",
+          "ThresholdTheoremImport.step_two",
+          "ThresholdTheoremImport.step_eight",
+          "ThresholdTheoremImport.orbit_three",
+          "ThresholdTheoremImport.mul_eight",
+          "ThresholdTheoremImport.scale_zero",
+          "ThresholdTheoremImport.scale_one"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "ThresholdTheoremImport.t_spec": [],
+          "ThresholdTheoremImport.step_zero": [],
+          "ThresholdTheoremImport.step_one": [],
+          "ThresholdTheoremImport.step_two": [],
+          "ThresholdTheoremImport.step_eight": [],
+          "ThresholdTheoremImport.orbit_three": [],
+          "ThresholdTheoremImport.mul_eight": [],
+          "ThresholdTheoremImport.scale_zero": [],
+          "ThresholdTheoremImport.scale_one": []
+        },
+        "output": "'ThresholdTheoremImport.t_spec' does not depend on any axioms\n'ThresholdTheoremImport.step_zero' does not depend on any axioms\n'ThresholdTheoremImport.step_one' does not depend on any axioms\n'ThresholdTheoremImport.step_two' does not depend on any axioms\n'ThresholdTheoremImport.step_eight' does not depend on any axioms\n'ThresholdTheoremImport.orbit_three' does not depend on any axioms\n'ThresholdTheoremImport.mul_eight' does not depend on any axioms\n'ThresholdTheoremImport.scale_zero' does not depend on any axioms\n'ThresholdTheoremImport.scale_one' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

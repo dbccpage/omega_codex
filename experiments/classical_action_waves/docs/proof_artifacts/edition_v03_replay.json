@@ -1,0 +1,141 @@
+{
+  "format": "omega-classical-action-edition-replay-v1",
+  "verified_utc": "2026-11-20T12:31:00.473621+00:00",
+  "edition": "0.3",
+  "omega_revision": "92d55eea65c125e9d004b6cb248441dff035686e",
+  "public_rust_inputs_revision": "a69ef5b335b321d9b97da6b15d4e906f7deea80a",
+  "archive": {
+    "name": "classical-action-waves-v0.3-92d55eea65c1.zip",
+    "bytes": 2466099,
+    "sha256": "b54b21c139b76d71fb83072abc7bb589ca636f6537537ea6dd0578c05b5f13a5",
+    "git_files_checked": 92,
+    "second_build_byte_identical": true,
+    "negative_control": "Adding one byte to an extracted copy of code/rust/wave.rs under the experiment caused the archive verifier to fail."
+  },
+  "environment": {
+    "platform": "Windows",
+    "python": "3.12.14",
+    "sympy": "1.14.0",
+    "pyyaml": "6.0.3"
+  },
+  "package_check": {
+    "command": [
+      "python",
+      "-B",
+      "experiments/classical_action_waves/tools/verify_paper.py"
+    ],
+    "output": [
+      "92 archived files matched for Omega 92d55eea65c125e9d004b6cb248441dff035686e.",
+      "16 claims, 84 Omega paths, 128 link targets, 15 Rust input hashes.",
+      "21 Rust crate files matched between the paper and the workspace.",
+      "Recorded Lean source closures and publisher PDF matched."
+    ],
+    "exit_code": 0
+  },
+  "author_symbolic": {
+    "command": [
+      "python",
+      "-B",
+      "experiments/classical_action_waves/code/replay_paper.py",
+      "--check-receipt",
+      "experiments/classical_action_waves/docs/proof_artifacts/analytic_checks.json"
+    ],
+    "output": [
+      "15 exact quantities matched."
+    ],
+    "exit_code": 0
+  },
+  "independent_review_v02": {
+    "command": [
+      "python",
+      "-B",
+      "experiments/classical_action_waves/tools/replay_review.py"
+    ],
+    "output": [
+      "27 independent exact checks passed.",
+      "All seven input hashes and the complete original review receipt matched."
+    ],
+    "exit_code": 0
+  },
+  "rust": {
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--release",
+      "--manifest-path",
+      "experiments/classical_action_waves/code/rust/Cargo.toml",
+      "--",
+      "--include-ignored"
+    ],
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+    "started_utc": "2026-11-20T12:27:50.943975+00:00",
+    "finished_utc": "2026-11-20T12:28:04.045586+00:00",
+    "tests_passed": 103,
+    "tests_failed": 0,
+    "tests_ignored": 0,
+    "fixture_mode": "compare; TFQM_WRITE_EVIDENCE unset"
+  },
+  "lean": {
+    "command": [
+      "lake",
+      "build",
+      "+PhaseKernels.ClassicalBranchResidual",
+      "+ClassicalActionWave",
+      "+WitnessedDifference.DiscreteFisher"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "started_utc": "2026-11-20T12:28:49.635023+00:00",
+    "finished_utc": "2026-11-20T12:29:05.722436+00:00",
+    "targets_compiled": [
+      "PhaseKernels.ClassicalBranchResidual",
+      "ClassicalActionWave",
+      "WitnessedDifference.DiscreteFisher"
+    ],
+    "exit_code": 0,
+    "historical_axiom_checks": [
+      {
+        "source": "lean4/PhaseKernels/ClassicalBranchResidual.lean",
+        "receipt": "dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json",
+        "matched_declarations": 91,
+        "axioms_used": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "source": "lean4/ClassicalActionWave.lean",
+        "receipt": "dag/derivations/integration/tfqm/classical_action_wave_verification.json",
+        "matched_declarations": 4,
+        "axioms_used": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      {
+        "source": "lean4/WitnessedDifference/DiscreteFisher.lean",
+        "receipt": "dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json",
+        "matched_declarations": 32,
+        "axioms_used": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    ],
+    "axiom_query_command": [
+      "lake",
+      "env",
+      "lean",
+      "--stdin"
+    ],
+    "axiom_query_method": "For each cited source in the extracted tree, append opens for its namespace (also QiDiffAlg where present) and a #print axioms directive for every receipt declaration. Compare each Lean dependency set with its historical list, including private helpers in the same source."
+  },
+  "figure": {
+    "sha256": "8ed6ab81adef9e6622d0b0e89792cc02b995fb355c07c175a4682d887be1293e",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4"
+  },
+  "scope": "The classification and the C4 remainders are written proofs. Rust evaluates the supplied presentations in fixture-comparison mode. The reported validation and regeneration findings remain open. Priority for the exact classification remains open."
+}

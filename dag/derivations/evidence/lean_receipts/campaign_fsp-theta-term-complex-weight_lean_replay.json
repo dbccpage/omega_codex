@@ -1,0 +1,115 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed to four Gaussian-integer quarter turns and charges 0 and 1. The 2026-10-26 lake build of FermionSignThetaTermComplexWeight exited 0 in 8.926 s, with the module job at 882 ms. mulNegI_eq_gMul uses propext and Quot.sound; the other printed axiom lists are empty. The node stays IMPORTED_ASSUMPTION.",
+  "proof_boundary": "This receipt records that lean4/FermionSignThetaTermComplexWeight.lean type-checks and which axioms its print-axioms lines report. The recorded arithmetic is the quarter-turn table (1, 0), (0, -1), (-1, 0), (0, 1), (1, 0), the product by (0, -1), and the charge-0 and charge-1 weights. An exponential, a real angle, a plaquette sum, and a Monte Carlo sampler stay outside this module. The node stays IMPORTED_ASSUMPTION.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "9c65806fafe3955cd4eec2918baca9bf2935c6e0468e039bff88fa7f8fd2810d",
+    "library": "FermionSignThetaTermComplexWeight (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "read-only junction lean4/.lake/packages to the shared Mathlib v4.35.0 cache (removed after the run). The module imports no package.",
+    "command": "cd lean4 && lake build FermionSignThetaTermComplexWeight",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "FermionSignThetaTermComplexWeight",
+        "dag_node": "FSP-THETA-TERM-COMPLEX-WEIGHT",
+        "source": "lean4/FermionSignThetaTermComplexWeight.lean",
+        "sha256": "8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb",
+        "sha256_after_build": "8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "module_job_ms": 882,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "FermionSignThetaTermComplexWeight.quarter0",
+          "FermionSignThetaTermComplexWeight.quarter1",
+          "FermionSignThetaTermComplexWeight.quarter2",
+          "FermionSignThetaTermComplexWeight.quarter3",
+          "FermionSignThetaTermComplexWeight.quarter4",
+          "FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
+          "FermionSignThetaTermComplexWeight.phaseProduct",
+          "FermionSignThetaTermComplexWeight.weight00",
+          "FermionSignThetaTermComplexWeight.weight10",
+          "FermionSignThetaTermComplexWeight.weight20",
+          "FermionSignThetaTermComplexWeight.weight30",
+          "FermionSignThetaTermComplexWeight.weight01",
+          "FermionSignThetaTermComplexWeight.weight11",
+          "FermionSignThetaTermComplexWeight.weight21",
+          "FermionSignThetaTermComplexWeight.weight31",
+          "FermionSignThetaTermComplexWeight.im01",
+          "FermionSignThetaTermComplexWeight.im11",
+          "FermionSignThetaTermComplexWeight.im21",
+          "FermionSignThetaTermComplexWeight.im31",
+          "FermionSignThetaTermComplexWeight.im11_ne",
+          "FermionSignThetaTermComplexWeight.im31_ne",
+          "FermionSignThetaTermComplexWeight.re21",
+          "FermionSignThetaTermComplexWeight.notPositive21",
+          "FermionSignThetaTermComplexWeight.positive01",
+          "FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
+        ],
+        "axioms": {
+          "FermionSignThetaTermComplexWeight.quarter0": [],
+          "FermionSignThetaTermComplexWeight.quarter1": [],
+          "FermionSignThetaTermComplexWeight.quarter2": [],
+          "FermionSignThetaTermComplexWeight.quarter3": [],
+          "FermionSignThetaTermComplexWeight.quarter4": [],
+          "FermionSignThetaTermComplexWeight.mulNegI_eq_gMul": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FermionSignThetaTermComplexWeight.phaseProduct": [],
+          "FermionSignThetaTermComplexWeight.weight00": [],
+          "FermionSignThetaTermComplexWeight.weight10": [],
+          "FermionSignThetaTermComplexWeight.weight20": [],
+          "FermionSignThetaTermComplexWeight.weight30": [],
+          "FermionSignThetaTermComplexWeight.weight01": [],
+          "FermionSignThetaTermComplexWeight.weight11": [],
+          "FermionSignThetaTermComplexWeight.weight21": [],
+          "FermionSignThetaTermComplexWeight.weight31": [],
+          "FermionSignThetaTermComplexWeight.im01": [],
+          "FermionSignThetaTermComplexWeight.im11": [],
+          "FermionSignThetaTermComplexWeight.im21": [],
+          "FermionSignThetaTermComplexWeight.im31": [],
+          "FermionSignThetaTermComplexWeight.im11_ne": [],
+          "FermionSignThetaTermComplexWeight.im31_ne": [],
+          "FermionSignThetaTermComplexWeight.re21": [],
+          "FermionSignThetaTermComplexWeight.notPositive21": [],
+          "FermionSignThetaTermComplexWeight.positive01": [],
+          "FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero": []
+        },
+        "output": "'FermionSignThetaTermComplexWeight.quarter0' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.quarter1' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.quarter2' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.quarter3' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.quarter4' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.mulNegI_eq_gMul' depends on axioms: [propext, Quot.sound]\n'FermionSignThetaTermComplexWeight.phaseProduct' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight00' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight10' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight20' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight30' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight01' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight11' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight21' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.weight31' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.im01' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.im11' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.im21' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.im31' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.im11_ne' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.im31_ne' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.re21' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.notPositive21' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.positive01' does not depend on any axioms\n'FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "independent_check": {
+    "command": [
+      "python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-theta-term-complex-weight.py"
+    ],
+    "exit_code": 0,
+    "output": "quarters: [(1, 0), (0, -1), (-1, 0), (0, 1), (1, 0)]\ncharge0: [(1, 0), (1, 0), (1, 0), (1, 0)]\ncharge1: [(1, 0), (0, -1), (-1, 0), (0, 1)]\nphase_product: (0, -1)\nfailures=0\n"
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

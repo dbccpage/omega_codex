@@ -1,0 +1,245 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "AuthorityEffect": "None",
+  "checked_at": "2026-10-24T01:49:15.853168+00:00",
+  "source_base": "637ed588908dd2848ea4c71af8f9c86480a90aeb",
+  "result": "Narrowed CAR-conditional algebra and one-mode state countermodel; all statuses unchanged.",
+  "proof_boundary": "CAR and complex star-algebra imported; concrete generated-subalgebra equality and ordered-list eigenaction. No abstract Clifford identification, Fock refinement, basis completeness or physical superselection theorem.",
+  "cache": {
+    "prescribed_path": "C:/lq/l4/.lake/packages",
+    "prescribed_path_present": false,
+    "actual_read_only_junction_target": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\lean4\\.lake\\packages",
+    "mathlib_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "note": "Reused pinned cache in place; no cache download or dependency source edits."
+  },
+  "build_configuration": {
+    "source": "lean4/lakefile.campaignMajorana.lean",
+    "sha256": "e7da30cfc6ba92de6da963209bdc78559deb0a93c52ea5abf0ad4058d5cecaf7",
+    "non_default_library": true,
+    "deviation": "Separate Lake config preserves the exact-source root registry exception."
+  },
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "command": "cd lean4 && lake --file=lakefile.campaignMajorana.lean build MajoranaCliffordParity",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "results": [
+      {
+        "module": "MajoranaCliffordParity",
+        "dag_node": "FSP-MAJORANA-CLIFFORD-PARITY",
+        "source": "lean4/MajoranaCliffordParity.lean",
+        "sha256": "fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04",
+        "exit_code": 0,
+        "anchors": [
+          "MajoranaCliffordParity.CARFamily.gamma_star",
+          "MajoranaCliffordParity.CARFamily.gamma_ac",
+          "MajoranaCliffordParity.CARFamily.recover_c",
+          "MajoranaCliffordParity.CARFamily.recover_star_c",
+          "MajoranaCliffordParity.CARFamily.generated_algebra",
+          "MajoranaCliffordParity.CARFamily.annihilate_sq",
+          "MajoranaCliffordParity.CARFamily.occupation_star",
+          "MajoranaCliffordParity.CARFamily.occupation_sq",
+          "MajoranaCliffordParity.CARFamily.localParity_pair",
+          "MajoranaCliffordParity.CARFamily.localParity_star",
+          "MajoranaCliffordParity.CARFamily.localParity_sq",
+          "MajoranaCliffordParity.CARFamily.parity_product",
+          "MajoranaCliffordParity.CARFamily.localParity_action",
+          "MajoranaCliffordParity.CARFamily.parity_action",
+          "MajoranaCliffordParity.gamma_index_count",
+          "MajoranaCliffordParity.oneCAR",
+          "MajoranaCliffordParity.oneRho_star",
+          "MajoranaCliffordParity.oneRho_trace",
+          "MajoranaCliffordParity.oneRho_gram",
+          "MajoranaCliffordParity.oneRho_idempotent",
+          "MajoranaCliffordParity.oneRho_posSemidef",
+          "MajoranaCliffordParity.one_parity",
+          "MajoranaCliffordParity.parity_superselection_not_forced",
+          "MajoranaCliffordParity.ac_comm",
+          "MajoranaCliffordParity.ac_add_left",
+          "MajoranaCliffordParity.ac_sub_left",
+          "MajoranaCliffordParity.ac_add_right",
+          "MajoranaCliffordParity.ac_sub_right",
+          "MajoranaCliffordParity.ac_smul_left",
+          "MajoranaCliffordParity.ac_smul_right",
+          "MajoranaCliffordParity.CARFamily.dd",
+          "MajoranaCliffordParity.CARFamily.mixed_rev"
+        ],
+        "axioms": {
+          "MajoranaCliffordParity.CARFamily.gamma_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.gamma_ac": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.recover_c": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.recover_star_c": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.generated_algebra": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.annihilate_sq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.occupation_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.occupation_sq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.localParity_pair": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.localParity_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.localParity_sq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.parity_product": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.localParity_action": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.parity_action": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.gamma_index_count": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.oneCAR": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.oneRho_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.oneRho_trace": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.oneRho_gram": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.oneRho_idempotent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.oneRho_posSemidef": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.one_parity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.parity_superselection_not_forced": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.ac_add_left": [
+            "propext"
+          ],
+          "MajoranaCliffordParity.ac_sub_left": [
+            "propext"
+          ],
+          "MajoranaCliffordParity.ac_add_right": [
+            "propext"
+          ],
+          "MajoranaCliffordParity.ac_sub_right": [
+            "propext"
+          ],
+          "MajoranaCliffordParity.ac_smul_left": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.ac_smul_right": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.dd": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.CARFamily.mixed_rev": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MajoranaCliffordParity.ac_comm": []
+        },
+        "output": "ℹ [3145/3146] Built MajoranaCliffordParity (49s)\ninfo: MajoranaCliffordParity.lean:275:0: 'MajoranaCliffordParity.CARFamily.gamma_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:276:0: 'MajoranaCliffordParity.CARFamily.gamma_ac' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:277:0: 'MajoranaCliffordParity.CARFamily.recover_c' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:278:0: 'MajoranaCliffordParity.CARFamily.recover_star_c' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:279:0: 'MajoranaCliffordParity.CARFamily.generated_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:280:0: 'MajoranaCliffordParity.CARFamily.annihilate_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:281:0: 'MajoranaCliffordParity.CARFamily.occupation_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:282:0: 'MajoranaCliffordParity.CARFamily.occupation_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:283:0: 'MajoranaCliffordParity.CARFamily.localParity_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:284:0: 'MajoranaCliffordParity.CARFamily.localParity_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:285:0: 'MajoranaCliffordParity.CARFamily.localParity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:286:0: 'MajoranaCliffordParity.CARFamily.parity_product' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:287:0: 'MajoranaCliffordParity.CARFamily.localParity_action' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:288:0: 'MajoranaCliffordParity.CARFamily.parity_action' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:289:0: 'MajoranaCliffordParity.gamma_index_count' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:290:0: 'MajoranaCliffordParity.oneCAR' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:291:0: 'MajoranaCliffordParity.oneRho_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:292:0: 'MajoranaCliffordParity.oneRho_trace' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:293:0: 'MajoranaCliffordParity.oneRho_gram' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:294:0: 'MajoranaCliffordParity.oneRho_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:295:0: 'MajoranaCliffordParity.oneRho_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:296:0: 'MajoranaCliffordParity.one_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:297:0: 'MajoranaCliffordParity.parity_superselection_not_forced' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: MajoranaCliffordParity.lean:298:0: 'MajoranaCliffordParity.ac_comm' does not depend on any axioms\ninfo: MajoranaCliffordParity.lean:299:0: 'MajoranaCliffordParity.ac_add_left' depends on axioms: [propext]\ninfo: MajoranaCliffordParity.lean:300:0: 'MajoranaCliffordParity.ac_sub_left' depends on axioms: [propext]\ninfo: MajoranaCliffordParity.lean:301:0: 'MajoranaCliffordParity.ac_add_right' depends on axioms: [propext]\ninfo: MajoranaCliffordParity.lean:302:0: 'MajoranaCliffordParity.ac_sub_right' depends on axioms: [propext]\ninfo: MajoranaCliffordParity.lean:303:0: 'MajoranaCliffordParity.ac_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:304:0: 'MajoranaCliffordParity.ac_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:305:0: 'MajoranaCliffordParity.CARFamily.dd' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MajoranaCliffordParity.lean:306:0: 'MajoranaCliffordParity.CARFamily.mixed_rev' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3146 jobs).\n",
+        "axiom_audit_passed": true,
+        "admission_scan_passed": true
+      }
+    ],
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "axiom_audit": {
+    "passed": true,
+    "printed_declarations": 32,
+    "expected_declarations": 32,
+    "forbidden_axioms": [],
+    "parser_note": "Includes the axiom-free ac_comm declaration; all printed audits matched."
+  },
+  "byte_custody": "SHA-256 of LF bytes; verified against committed Git blob after source commit.",
+  "build_history": "Early editing builds failed while concrete matrix simplifications were incomplete. The final scoped Lake build exited 0 without warnings. Its 32 audits, including one axiom-free output, are recorded above. No failed source is certified.",
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values. The MajoranaCliffordParity library moved from lean4/lakefile.campaignMajorana.lean into lean4/lakefile.lean, so the refreshed build ran as cd lean4 && lake build MajoranaCliffordParity; build_configuration records the original run.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

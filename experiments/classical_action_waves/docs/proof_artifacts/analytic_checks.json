@@ -1,0 +1,21 @@
+{
+  "format": "classical-action-wave-analytic-checks-v1",
+  "source_sha256": "0f65d8faf3de750b83e0f94e2d4d95fd5f8eed896a48607813df5a538a9bd65d",
+  "quantities": {
+    "first_transport_equation": "0",
+    "fourth_derivative_curvature": "(C + E*y)/(40*m)",
+    "quartic_residual_coefficient": "3*hbar**2*lambda/(10*m**2)",
+    "sextic_source_dependence": "9*lambda*y**2/m",
+    "third_transport_equation": "0",
+    "cubic_leading_curvature": "0",
+    "cubic_determinant_slope": "B/12",
+    "cubic_next_determinant_curvature": "5*B**2/(336*m)",
+    "cubic_fourth_order_curvature": "23*B**2/(4032*m**2)",
+    "cubic_fourth_order_residual": "23*B**2*hbar**2/(8064*m**3)",
+    "quadratic_first_determinant_slope": "0",
+    "quadratic_third_determinant_slope": "0",
+    "gaussian_origin_residual": "-hbar**2/(4*m*sigma**2)",
+    "gaussian_initial_error_speed_squared": "3*hbar**2/(64*m**2*sigma**4)",
+    "gaussian_squared_distance_quadratic_term": "3/4"
+  }
+}
