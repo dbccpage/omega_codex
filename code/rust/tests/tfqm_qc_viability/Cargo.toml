@@ -1,0 +1,18 @@
+[package]
+name = "tfqm_qc_viability_tests"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[test]]
+name = "qc_self_obstruction"
+path = "../../src/tfqm_import/qm/campaigns/qc_self_obstruction.rs"
+
+[dev-dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+thiserror = "2"
+
+[workspace]
+resolver = "2"
