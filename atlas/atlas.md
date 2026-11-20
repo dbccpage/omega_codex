@@ -5455,20 +5455,20 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-10566 · Reserve pairs, method rotation, and order balance](atlas_claim_ledger.md#der-10566) | DERIVED | Unassigned | Yes |
 | [DER-10567 · Growth-word census and the ranking grid](atlas_claim_ledger.md#der-10567) | DERIVED | Unassigned | Yes |
 | [OWE-8031 · Seeded labels, sealed hashes, and host clocks stay unformalized](atlas_claim_ledger.md#owe-8031) | OWED | Unassigned | Yes |
-| [DER-10568 · Derivation-unit catalogue copied, no check binds it yet](atlas_claim_ledger.md#der-10568) | OWED | Unassigned | Yes |
-| [DER-10569 · Observer editions, Bell replay, and obligation fixtures copied](atlas_claim_ledger.md#der-10569) | OWED | Unassigned | Yes |
-| [DER-10570 · Report memory, admission, and comparison-horizon notes copied](atlas_claim_ledger.md#der-10570) | OWED | Unassigned | Yes |
-| [DER-10571 · Query and intervention planning notes copied](atlas_claim_ledger.md#der-10571) | OWED | Unassigned | Yes |
-| [DER-10572 · Deficiency and recovery certificate notes copied](atlas_claim_ledger.md#der-10572) | OWED | Unassigned | Yes |
-| [DER-10573 · Gluing, cycle, and cochain repair notes copied](atlas_claim_ledger.md#der-10573) | OWED | Unassigned | Yes |
-| [DER-10574 · Programme claim ledger and experiment protocols copied, no check binds them yet](atlas_claim_ledger.md#der-10574) | OWED | Unassigned | Yes |
+| [DER-10568 · Pinned unit catalogue: 8526 groups partition 27073 listed member IDs](atlas_claim_ledger.md#der-10568) | DERIVED | Unassigned | Yes |
+| [DER-10569 · M18 fixture custody, count identities, and replay boundaries](atlas_claim_ledger.md#der-10569) | DERIVED | Unassigned | Yes |
+| [DER-10570 · M19 report-memory notes: 26 copy bindings and a finite comparison horizon](atlas_claim_ledger.md#der-10570) | DERIVED | Unassigned | Yes |
+| [DER-10571 · M20 query and intervention notes: 18 file bindings and finite planning bounds](atlas_claim_ledger.md#der-10571) | DERIVED | Unassigned | Yes |
+| [DER-10572 · M21 deficiency and recovery notes: 35 file bindings and finite integer certificates](atlas_claim_ledger.md#der-10572) | DERIVED | Unassigned | Yes |
+| [DER-10573 · M22 gluing, cycle, and cochain repair notes: 28 file bindings and section obstructions](atlas_claim_ledger.md#der-10573) | DERIVED | Unassigned | Yes |
+| [DER-10574 · M23 programme and protocol custody: 12 documents, 4 archive input paths, and semantic boundary](atlas_claim_ledger.md#der-10574) | DERIVED | Unassigned | Yes |
 | [DER-10575 · Bounded binary query plans and the open-margin deadline](atlas_claim_ledger.md#der-10575) | DERIVED | Unassigned | Yes |
 | [DER-10576 · Finite loss transfer, deficiency, and recovery bounds in integer units](atlas_claim_ledger.md#der-10576) | DERIVED | Unassigned | Yes |
 | [DER-10577 · Three pairwise-satisfiable constraints with no common point](atlas_claim_ledger.md#der-10577) | DERIVED | Unassigned | Yes |
 | [DER-10578 · Context-graph boundaries, syndromes, and the archived nine-point graph](atlas_claim_ledger.md#der-10578) | DERIVED | Unassigned | Yes |
 | [DER-10579 · Joint report stopping within the product of two carriers](atlas_claim_ledger.md#der-10579) | DERIVED | Unassigned | Yes |
 | [DER-10580 · Institutional and pooled belief divergence, threshold drift, and the room cascade](atlas_claim_ledger.md#der-10580) | DERIVED | Unassigned | Yes |
-| [DER-10581 · Observer-context replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10581) | OWED | Unassigned | Yes |
+| [DER-10581 · Observer-context replay: 90 pinned copies, report fibers, evidence changes, and authority gates](atlas_claim_ledger.md#der-10581) | DERIVED | Unassigned | Yes |
 | [DER-10582 · Institution replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10582) | OWED | Unassigned | Yes |
 | [DER-10583 · Deception-correction replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10583) | OWED | Unassigned | Yes |
 | [DER-10584 · Situated-practice replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10584) | OWED | Unassigned | Yes |
