@@ -9447,7 +9447,7 @@ Discharged on the internal former-grammar reading by DER-14101 (WitnessedDiffere
 OWED: DER-14101 checks OneClosed closure, the four choice-free entry readings, the DNE price of the image-subtype reading, and the three dropped side conditions. DER-14200 internalizes that closure inside the reflected universe U F. Still open: an external metatheoretic or parametricity statement quantifying over arbitrary user-declared multi-constructor inductive types added to an open Lean 4 environment. Two-ness stays borrowed from the host (OWE-01, OWE-02, OWE-203) on rung 1 of the spine.
 
 - Terms: `S0_lean_core_host`
-- Document references: [dag/derivations/08_spine/codex_spine.md](../dag/derivations/08_spine/codex_spine.md), [dag/derivations/08_spine/der_14200_code_universe_stage2.md](../dag/derivations/08_spine/der_14200_code_universe_stage2.md), [experiments/swarm3/problems/left_tail_06_owe201_formers.md](../experiments/swarm3/problems/left_tail_06_owe201_formers.md)
+- Document references: [dag/derivations/08_spine/codex_spine.md](../dag/derivations/08_spine/codex_spine.md), [dag/derivations/08_spine/der_14200_code_universe_stage2.md](../dag/derivations/08_spine/der_14200_code_universe_stage2.md), [experiments/README.md](../experiments/README.md)
 
 <a id="owe-202"></a>
 
