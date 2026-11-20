@@ -8,11 +8,20 @@ The four worked sections below retain the timing arguments, payoff derivations, 
 
 [Download or open the run archive](astra_runs.zip). Under `runs/`, each Markdown file opens with a reviewed summary, followed by the full submitted prompt, including its supplied context, and the complete public reply. The 21 records follow the order of the eleven-run manifest and then the ten-target manifest. The [original directory](https://github.com/dbccpage/omega_codex/tree/c9665e6c62639af8194830772e49c2aa2526c7df/experiments/gerunds_reunion_astra/derivations) retains the original request and response envelopes, output files and their hashes at commit `c9665e6c62639af8194830772e49c2aa2526c7df`.
 
-To read a single record from the repository root, use its lowercase run ID. To list the records and the evidence members, use the second command.
+From the repository root, use the run's lowercase ID to print its record. The second command lists the run records and evidence members.
+
+On Windows, the bundled `tar.exe` reads ZIP archives.
 
 ```powershell
 tar -xOf experiments/gerunds_reunion_astra/derivations/astra_runs.zip runs/g03_addendum.md
 tar -tf experiments/gerunds_reunion_astra/derivations/astra_runs.zip
+```
+
+On systems with GNU tar, use `unzip`.
+
+```sh
+unzip -p experiments/gerunds_reunion_astra/derivations/astra_runs.zip runs/g03_addendum.md
+unzip -l experiments/gerunds_reunion_astra/derivations/astra_runs.zip
 ```
 
 ### Initial runs and follow-ups
