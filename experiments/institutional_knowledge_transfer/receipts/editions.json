@@ -1,0 +1,175 @@
+{
+  "working_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "named_source_revision": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "canonical_path": "dag/derivation_dag.json",
+  "worktree_dag_nodes": 3646,
+  "named_source_dag_nodes": 3670,
+  "working_dag_sha256": "404e0ced8fc0a77a0481f288de209e2ca75a96e17e333635760e436a3ed10f70",
+  "named_dag_sha256": "12d02210dec5ba60a22e7b93da444de03077b38a606acf6bbb9e4fdda30bdb22",
+  "directory_comparison": [
+    {
+      "directory": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels",
+      "working_tree_object": "8efb296756c595be66f2df6d28882bbe4c8a3699",
+      "named_tree_object": "8efb296756c595be66f2df6d28882bbe4c8a3699",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing",
+      "working_tree_object": "c476478e7ed8d81e2fe416dd08f42b8c0eaa5305",
+      "named_tree_object": "c476478e7ed8d81e2fe416dd08f42b8c0eaa5305",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay",
+      "working_tree_object": "ca9e00da2d34f303afa1567129011b4c9077e997",
+      "named_tree_object": "ca9e00da2d34f303afa1567129011b4c9077e997",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative",
+      "working_tree_object": "b28e835a9bf33ff383c1af8246b01a09b43ce185",
+      "named_tree_object": "b28e835a9bf33ff383c1af8246b01a09b43ce185",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red",
+      "working_tree_object": "c81bb2d77ed7203da2f3d4bc2dff8ea85681964a",
+      "named_tree_object": "c81bb2d77ed7203da2f3d4bc2dff8ea85681964a",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing",
+      "working_tree_object": "d00618e0ac22923f04220a2128ef168a32d7141d",
+      "named_tree_object": "d00618e0ac22923f04220a2128ef168a32d7141d",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition",
+      "working_tree_object": "d88efcb05ae0ac35f4fd47c4f3ec2cf04e405374",
+      "named_tree_object": "d88efcb05ae0ac35f4fd47c4f3ec2cf04e405374",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing",
+      "working_tree_object": "3918c56c35cee3e29398a01b68e265c1ddf9f0ad",
+      "named_tree_object": "3918c56c35cee3e29398a01b68e265c1ddf9f0ad",
+      "equal": true
+    },
+    {
+      "directory": "atlas/archive/100_cognitive_warfare",
+      "working_tree_object": "df29b258541ff7f2153c301f4bcc17950318b6fe",
+      "named_tree_object": "df29b258541ff7f2153c301f4bcc17950318b6fe",
+      "equal": true
+    },
+    {
+      "directory": "experiments/institutional_dark_age",
+      "working_tree_object": "e12d44d2c4a53e31a6c384a28e335cbd3a56382c",
+      "named_tree_object": "e12d44d2c4a53e31a6c384a28e335cbd3a56382c",
+      "equal": true
+    },
+    {
+      "directory": "lean4/Reasoning",
+      "working_tree_object": "25769fa6ec37cba09e9a87787b354e06f14d789d",
+      "named_tree_object": "25769fa6ec37cba09e9a87787b354e06f14d789d",
+      "equal": true
+    },
+    {
+      "directory": "lean4/CognitiveWarfare",
+      "working_tree_object": "ef49e736f9b9d60b88f513ce87843e3cf29f468a",
+      "named_tree_object": "ef49e736f9b9d60b88f513ce87843e3cf29f468a",
+      "equal": true
+    },
+    {
+      "directory": "code/cognitive_warfare",
+      "working_tree_object": "c04693201e00e33168b78e1cf6edbdbc33a180be",
+      "named_tree_object": "c04693201e00e33168b78e1cf6edbdbc33a180be",
+      "equal": true
+    }
+  ],
+  "newer_related_rows": {
+    "DER-16103": {
+      "title": "Clique lower bound and a strict five-cycle fixture",
+      "statement": "On the carrying-map state every list of distinct mutually joined terms needs at least its length in colours. Thus the bound holds for every least split. The pentagon has maximum clique size two and least split three.",
+      "lean_file": "lean4/WitnessedDifference/CliqueSplit.lean",
+      "lean_declarations": [
+        "clique_bound",
+        "least_split_clique_bound",
+        "pentagon_clique_at_most_two",
+        "pentagon_clique_two",
+        "pentagon_least_three"
+      ],
+      "sha256": "3b0839b47f9018e32652180fb999c9029a29ed1769fc2ed7333396e2c0d52ef7",
+      "assessment": "Clique bound and strict pentagon. Its largest clique has two elements, yet the pentagon requires three colors."
+    },
+    "DER-16107": {
+      "title": "Optimal retention against every admissible later report",
+      "statement": "Across all jointly determining later reports a summary is adequate exactly when merging distinct records forces equality for every cross-fibre pair of queries. The optimal count is one per mixed fibre plus one per distinct pure query value. For a fixed report the minimum feasible palette is exactly its conflict-graph chromatic number. The Rust oracle enumerates all equality partitions on up to four states.",
+      "lean_file": "lean4/WitnessedDifference/UniversalRetention.lean",
+      "lean_declarations": [
+        "pair_report_admissible",
+        "all_reports_iff",
+        "least_adequate_iff_chromatic"
+      ],
+      "sha256": "61eebef863d6d57b656d86a9283246db91cfe728d071b94e0d7d46f1214ab2fe",
+      "assessment": "Fixed later report uses the very same coloring criterion as DER-11010. The separate all-later-reports quantifier changes the task and yields a different count."
+    },
+    "DER-16111": {
+      "title": "Uniquely decodable block counts and real source and channel coding",
+      "statement": "Core Lean bounds the Kraft mass of every uniquely decodable n-symbol block code by nL+1 in unscaled units. On a declared real-analysis host the accompanying proof gives McMillan's inequality, entropy rates for finite memoryless real sources and the coding theorem with weak converse for finite discrete memoryless channels.",
+      "lean_file": "lean4/WitnessedDifference/McMillanBound.lean",
+      "lean_declarations": [
+        "layer_bound",
+        "cut_zero",
+        "cut_succ",
+        "cut_bound",
+        "mass_bound",
+        "blocks_length",
+        "mass_append",
+        "mass_prefix",
+        "mass_product",
+        "block_mass_power",
+        "mcmillan_power_bound"
+      ],
+      "sha256": "809ff389df0db0a52e70b99fb2f2f439c914130c6f2723df8782030ae75d8136",
+      "assessment": "Block coding and memoryless rate on explicit source/channel terms. The current experiments are single use and worst case."
+    },
+    "DER-16117": {
+      "title": "Two binary fields are the exact price of three readings",
+      "statement": "Exactly the positive widths of at least two binary fields admit a surjective three-way reading. The two-field construction uses the carried pair quotient. Any integer alternating triangle coefficient invariant under reflection vanishes.",
+      "lean_file": "lean4/WitnessedDifference/BinaryWindowCost.lean",
+      "lean_declarations": [
+        "minimum_two_fields",
+        "invariant_alternating_face_zero"
+      ],
+      "sha256": "a4493c0e6a8e9a5f6da6a67d886bfdc3ef0852080a7952e507010fc256dda79f",
+      "assessment": "Minimum width for a surjective three-way reading; a comparison to the width of a three-color code."
+    },
+    "DER-16119": {
+      "title": "A symmetric repair preserves site collisions and full history needs exactly two to the k states",
+      "statement": "Every deterministic equivariant repair of a symmetric initial state preserves its site-report collisions, including on a rotated triangle. Every bounded encoder of full k-bit histories has a colliding pair below 2^k states. Binary evaluation attains that bound.",
+      "lean_file": "lean4/WitnessedDifference/SymmetricRepairMemory.lean",
+      "lean_declarations": [
+        "history_collision",
+        "faithful_memory_iff",
+        "indistinguishable_after_repairs",
+        "triangle_collision"
+      ],
+      "sha256": "2d12ea57ca47c7f2d5dcd8f978142e2a2e252446a549cc70e87017f6da443464",
+      "assessment": "Exact capacity for arbitrary full binary histories. Our teaching tasks constrain the rule family."
+    }
+  },
+  "state_before_work": "Working index and tracked files clean; untracked .local-gate/ pre-existed. Named checkout tracked files clean. Output initially absent.",
+  "byte_comparison": "Git tree and blob identity at the two recorded revisions. Exact live source hashes of the working edition are inventoried separately.",
+  "external_inputs": [
+    {
+      "input": "Original task with Markdown",
+      "filename": "pasted-text-1.txt",
+      "sha256": "59ded1bfa48d93ae579f2c7d7aca8c746d11cfda7144404f391c036da76e858e"
+    },
+    {
+      "input": "Key document with export header",
+      "filename": "Pasted text.txt",
+      "sha256": "e01afd2d6ac81293091708b90b885a38ffdd6b68528354e2743786ce03c698da"
+    }
+  ]
+}

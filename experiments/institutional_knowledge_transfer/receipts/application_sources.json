@@ -1,0 +1,490 @@
+{
+  "scope": "Source, type, literal proof spans, imports and available exact historical axiom entries for the selected companion manuscripts. A missing entry remains unknown here. Historical edition records do not constitute fresh compilation.",
+  "records": [
+    {
+      "name": "OmegaRelationalRsi.rsi_impossible",
+      "path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
+      "line": 491,
+      "last_line": 511,
+      "source_sha256": "9bd17b0f31e98dff38000c122e2f7bf4850cd7ca3c5cae3b6f125c8b34f37b2a",
+      "declaration_sha256_lf": "bc00ae04ab049435eb7396ecdaf05e07e350fef177f512ab51bb4762e7615576",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rsi_impossible\n    {State Report : Type} [DecidableEq Report]\n    (U : FiniteRelationalUniverse State Report) :\n    ¬ Nonempty (AdmissibleRsiInUniverse U) ",
+      "namespace_evidence": [
+        "OmegaRelationalRsi"
+      ],
+      "historical_reports": [
+        {
+          "path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/axiom_report.txt",
+          "line": 73,
+          "sha256": "7ffa8e57a810da714bb110142ed8328baf4b09b8e239a0748f2221a87488e07e",
+          "text": "'OmegaRelationalRsi.rsi_impossible' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 214,
+      "last_line": 219,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "2a1c8af5e9aa370f5129d9d5fb02046622a507787ed3f415d09899e0a743ffa7",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem four_world_tree_cost_two :\n    fourPlan.elapsed (fun _ => 1) = 2 ∧ ∀ s : W4, fourPlan.eval obs4 s = s ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json",
+          "sha256": "5c6cdd9f0244b7cc4b09d50be43e6963849459387fefa0085dd084eaf78a60e7",
+          "axioms": [],
+          "registered_source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+          "source_hash_matches": true
+        }
+      ],
+      "formal_receipt": "receipts/formal_canonical.json",
+      "transitive_axioms": []
+    },
+    {
+      "name": "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three",
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "line": 220,
+      "last_line": 233,
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "declaration_sha256_lf": "a631a947542d0b0855e0730e16c14a0cae39f4ddce2d82518b4d3ced4253d7f3",
+      "imports": [
+        "CognitiveWarfare.Source.AdaptiveQueries"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem four_world_panel_requires_all_three :\n    ∀ panel : List Q4,\n      panelCovers [(false,false),(false,true),(true,false),(true,true)]\n        (fun _ : W4 => (0 : Nat)) id obs4 panel →\n      Q4.group ∈ panel ∧ Q4.low ∈ panel ∧ Q4.high ∈ panel ",
+      "namespace_evidence": [
+        "CognitiveWarfare.ObserverCompletion"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json",
+          "sha256": "5c6cdd9f0244b7cc4b09d50be43e6963849459387fefa0085dd084eaf78a60e7",
+          "axioms": [
+            "propext"
+          ],
+          "registered_source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+          "source_hash_matches": true
+        }
+      ],
+      "formal_receipt": "receipts/formal_canonical.json",
+      "transitive_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "SideRecordMinimum.side_bits_iff",
+      "path": "lean4/SideRecordMinimum.lean",
+      "line": 344,
+      "last_line": 364,
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "declaration_sha256_lf": "693451cc9d3a26a13245a1a7eda2ca5bdd7b737c88bb789a492b84444e94a0b9",
+      "imports": [
+        "ProfilePreorderAndGenerator",
+        "Computation.BinaryCoding",
+        "RetentionAndRefusal"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem side_bits_iff (X : List α) (C : α → β) (s : α → γ) (b : Nat) :\n    (∃ side, SideBitsRecover X C s b side) ↔ maxMult X C s ≤ 2 ^ b ",
+      "namespace_evidence": [
+        "SideRecordMinimum"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json",
+          "sha256": "405ba8912df01327fae650a166917ce329acf251aa3388ceb7d78699031015d4",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "registered_source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+          "source_hash_matches": true
+        }
+      ],
+      "formal_receipt": "receipts/formal_canonical.json",
+      "transitive_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "Bell.positive_extension_iff_local",
+      "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean",
+      "line": 168,
+      "last_line": 174,
+      "source_sha256": "865b74f6cc0201a0753c796cd160ec76feea79d803c5415cf8df3fb8fd7c540b",
+      "declaration_sha256_lf": "26ceaa99d3c2bb727b2bc224e5229140c5f31ff516a498bb1d5950019d37e99f",
+      "imports": [
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+        "Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Algebra.Subalgebra.Basic",
+        "Mathlib.Algebra.Module.LinearMap.Defs",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem positive_extension_iff_local {X Y A B : Type} [Fintype X] [Fintype Y]\n    [Fintype A] [Fintype B] (p : Behavior X Y A B) :\n    PositiveExtension p ↔ Nonempty (LocalModel p) ",
+      "namespace_evidence": [
+        "Bell"
+      ],
+      "historical_reports": [
+        {
+          "path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/axiom_report.txt",
+          "line": 655,
+          "sha256": "36d9927f8b96a1ec72ec1a4a69d6213991f9373f1d4665ad3938db3097a97b62",
+          "text": "'Bell.positive_extension_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ]
+    },
+    {
+      "name": "Papers004to008.rule30_futures",
+      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "line": 55,
+      "last_line": 59,
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "declaration_sha256_lf": "814017dd0d1c6e9ffb894175b21c06c537a4ceb07982d7a071af46ce283dfc19",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rule30_futures :\n    futOr 30 false false false true false false = true ∧\n      futOr 30 false false true false false false = false ",
+      "namespace_evidence": [
+        "Papers004to008"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers004to008_verification.json",
+          "sha256": "dfa4455b738f62f788f15e559f343ed28ef7708af28952da074dbb319f9b990f",
+          "axioms": [],
+          "registered_source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "ObserverBridge.kerLE_of_translates",
+      "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/lean/ObserverBridge.lean",
+      "line": 26,
+      "last_line": 33,
+      "source_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+      "declaration_sha256_lf": "2c2ffad603d1f12d0c86fae94d0bfd26c7f0613a3488f75f9ed94c11e40ce120",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem kerLE_of_translates {QA : S → OA} {QB : S → OB}\n    (h : Translates QA QB) : KerLE QA QB ",
+      "namespace_evidence": [
+        "ObserverBridge"
+      ],
+      "historical_reports": [
+        {
+          "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/receipts/observer_bridge_axioms.txt",
+          "line": 1,
+          "sha256": "9f572ae921fd56dffc452bdc4b96a76f3825e93d6d9ae931d744f61a5107ba94",
+          "text": "'ObserverBridge.kerLE_of_translates' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "name": "ObserverBridge.translates_of_kerLE_classical",
+      "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/lean/ObserverBridge.lean",
+      "line": 37,
+      "last_line": 45,
+      "source_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+      "declaration_sha256_lf": "8322ffdb1653b0a330e9a610def0d7495cb12257a74a0683555c0865e5100f14",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": true,
+      "type_excerpt": "theorem translates_of_kerLE_classical [Inhabited OB]\n    {QA : S → OA} {QB : S → OB} (h : KerLE QA QB) : Translates QA QB ",
+      "namespace_evidence": [
+        "ObserverBridge"
+      ],
+      "historical_reports": [
+        {
+          "path": "atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/receipts/observer_bridge_axioms.txt",
+          "line": 2,
+          "sha256": "9f572ae921fd56dffc452bdc4b96a76f3825e93d6d9ae931d744f61a5107ba94",
+          "text": "'ObserverBridge.translates_of_kerLE_classical' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ]
+    },
+    {
+      "name": "WTFATA.no_carrier_independent_interpretation",
+      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/WTFATA.lean",
+      "line": 72,
+      "last_line": 85,
+      "source_sha256": "501313f916ce7ae65588df8811bbb5e7df56151896eb36aac157c97e6fd928be",
+      "declaration_sha256_lf": "a883f85126347b48df6e651275b4713483c46e460df00ba824aa451446b0ae80",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_carrier_independent_interpretation :\n    ¬ ∃ f : Inscription → Meaning,\n        ∀ K : Carrier, ∀ e : Inscription, f e = K.interp e ",
+      "namespace_evidence": [
+        "WTFATA"
+      ],
+      "historical_reports": [
+        {
+          "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/receipts/wtfata_axioms.txt",
+          "line": 1,
+          "sha256": "3b9a01b9a6d058cb714fdff4d9333a6f25a588b1fe55e242e11367b2c745b32e",
+          "text": "'WTFATA.no_carrier_independent_interpretation' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "name": "Papers004to008.no_shared_reading",
+      "path": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "line": 216,
+      "last_line": 224,
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "declaration_sha256_lf": "069e6376020ad065bc377ba01cc1e6f41c8775832afd92729b4e0393d3ef1804",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem no_shared_reading :\n    ¬ ∃ f : Mark → Bool, ∀ K : Reading, ∀ e : Mark, f e = K.interp e ",
+      "namespace_evidence": [
+        "Papers004to008"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers004to008_verification.json",
+          "sha256": "dfa4455b738f62f788f15e559f343ed28ef7708af28952da074dbb319f9b990f",
+          "axioms": [],
+          "registered_source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "Papers009to014.postprocess_cannot_create_decoder",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 42,
+      "last_line": 48,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "ed0fd9965968a48b713f9f072dbbd0c39115224fea22daacae8356a5a5c6ac08",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem postprocess_cannot_create_decoder {H R R1 B : Type}\n    (r : H -> R) (k : R -> R1) (q : H -> B)\n    (hd : HasReportDecoder (fun h => k (r h)) q) : HasReportDecoder r q ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers009to014_verification.json",
+          "sha256": "8eccb91b668ba2b3073110fa1e41cbcee85737ea80ae998cc91004f06f9d4a67",
+          "axioms": [],
+          "registered_source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "SituatedInquiry.rehearsal_succeeds_locally_fails_transfer",
+      "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean",
+      "line": 204,
+      "last_line": 212,
+      "source_sha256": "59cf03318795ac8afebe723f8332e7e94c7d17cd2808729f7c99943a7f55b63e",
+      "declaration_sha256_lf": "c491e18c99242429e0ddb2bfd1724346e3e2317661441bb9340ef6df6473e29d",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rehearsal_succeeds_locally_fails_transfer :\n    (∀ x, rehearsalShortcut .rehearsedSurface x = surfaceQuestion .rehearsedSurface x) ∧\n    (∀ x, rehearsalShortcut .novelTransferSurface x ≠ surfaceQuestion .novelTransferSurface x) ∧\n    (∀ p x, structuralRule p x = surfaceQuestion p x) ",
+      "namespace_evidence": [
+        "SituatedInquiry"
+      ],
+      "historical_reports": [
+        {
+          "path": "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/receipts/situated_inquiry_axioms.txt",
+          "line": 12,
+          "sha256": "77e6cdd5f85fa7264451d9c9a6e1d40e1dd13be73fa50567d8806e54404875dd",
+          "text": "'SituatedInquiry.rehearsal_succeeds_locally_fails_transfer' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "name": "Papers009to014.rehearsal_misses_transfer",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 389,
+      "last_line": 393,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "c8cc8c949d1e06afa0ce78becb7bb084b341043f466629d12c664597b2e91e0e",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem rehearsal_misses_transfer (x : Bool) :\n    rehearsalShortcut .rehearsed x = surfaceQuestion .rehearsed x /\\\n      Not (rehearsalShortcut .novel x = surfaceQuestion .novel x) ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers009to014_verification.json",
+          "sha256": "8eccb91b668ba2b3073110fa1e41cbcee85737ea80ae998cc91004f06f9d4a67",
+          "axioms": [],
+          "registered_source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "Papers009to014.three_copies_agree_and_miss",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 442,
+      "last_line": 445,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "60fc91b3d124afa2401dee9b5e6f9781c672f9332f7cd8c62053e69e9e503a6d",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem three_copies_agree_and_miss (w : Bool) :\n    (!w = !w) /\\ Not (!w = w) /\\ Not (w = !w) ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers009to014_verification.json",
+          "sha256": "8eccb91b668ba2b3073110fa1e41cbcee85737ea80ae998cc91004f06f9d4a67",
+          "axioms": [],
+          "registered_source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "Papers009to014.shared_ancestry_same_kernel",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 415,
+      "last_line": 428,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "dc5e748a99b3305f521f93e7fecf8ccd0811f56d64c7bca88941a720416f9bb2",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem shared_ancestry_same_kernel {H R : Type} (r : H -> R) (k : Nat) (h1 h2 : H) :\n    repeatReport r (k + 1) h1 = repeatReport r (k + 1) h2 <-> r h1 = r h2 ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers009to014_verification.json",
+          "sha256": "8eccb91b668ba2b3073110fa1e41cbcee85737ea80ae998cc91004f06f9d4a67",
+          "axioms": [],
+          "registered_source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "Papers009to014.masks_differ_only_at_world_one",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 569,
+      "last_line": 575,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "a4fddcf1a315e82f375c9e913c6c9bf95d5355bc9dd58065bb9cd87f43404545",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem masks_differ_only_at_world_one :\n    maskConsent 0 = false /\\ maskWelcome 0 = false /\\\n      maskConsent 1 = true /\\ maskWelcome 1 = false /\\\n      maskConsent 2 = false /\\ maskWelcome 2 = false /\\\n      maskConsent 3 = true /\\ maskWelcome 3 = true ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers009to014_verification.json",
+          "sha256": "8eccb91b668ba2b3073110fa1e41cbcee85737ea80ae998cc91004f06f9d4a67",
+          "axioms": [],
+          "registered_source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "Papers009to014.reported_does_not_entail_finding",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 654,
+      "last_line": 657,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "b76a669f65c38494151dc3ab01a1186107c44d74579a307083683fd8a5ff8792",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem reported_does_not_entail_finding :\n    reported hostileReport = true /\\ finding hostileReport = false ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers009to014_verification.json",
+          "sha256": "8eccb91b668ba2b3073110fa1e41cbcee85737ea80ae998cc91004f06f9d4a67",
+          "axioms": [],
+          "registered_source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "Papers009to014.finding_does_not_entail_authorization",
+      "path": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "line": 658,
+      "last_line": 661,
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "declaration_sha256_lf": "ee98270564f7b3c2526fdc2afcf940ffc313d4580c99e8c3da0bb2c0129a8ceb",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem finding_does_not_entail_authorization :\n    finding checkedFinding = true /\\ authorized checkedFinding = false ",
+      "namespace_evidence": [
+        "Papers009to014"
+      ],
+      "historical_reports": [
+        {
+          "path": "dag/derivations/cw_migration/papers009to014_verification.json",
+          "sha256": "8eccb91b668ba2b3073110fa1e41cbcee85737ea80ae998cc91004f06f9d4a67",
+          "axioms": [],
+          "registered_source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+          "source_hash_matches": true
+        }
+      ]
+    },
+    {
+      "name": "InstitutionalReasoning.profile_recoverable_iff",
+      "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/Core.lean",
+      "line": 54,
+      "last_line": 58,
+      "source_sha256": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
+      "declaration_sha256_lf": "a068847cb0adc2f78ba18a71fbb47e43ed1c08e5b2a751368f2818f111c7e3cc",
+      "imports": [],
+      "direct_placeholders": [],
+      "direct_choice": false,
+      "type_excerpt": "theorem profile_recoverable_iff {X : Type u} {Y : Type v} {Z : Type w}\n    {I : Type t} (C : X → Y) (q : I → X → Z) :\n    Recoverable C (fun x i => q i x) ↔ ∀ i, FiberConstant C (q i) ",
+      "namespace_evidence": [
+        "InstitutionalReasoning"
+      ],
+      "historical_reports": [
+        {
+          "path": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/axiom_report.txt",
+          "line": 10,
+          "sha256": "decc4415b19984cbc7a0baddd5bec5bb6478ca75711915ac6fa117d21f25d009",
+          "text": "'InstitutionalReasoning.profile_recoverable_iff' depends on axioms: [Classical.choice, Quot.sound]"
+        }
+      ]
+    }
+  ]
+}

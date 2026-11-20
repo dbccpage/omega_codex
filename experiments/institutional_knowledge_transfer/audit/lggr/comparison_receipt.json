@@ -1,0 +1,11 @@
+{
+  "audited_worktree_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "comparison_revision": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "repository": "omega_codex",
+  "relative_source_directory": "atlas/archive/100_lggr",
+  "package_file_count": 365,
+  "matched_raw_sha256_count": 365,
+  "historical_archive_manifest_matches": 365,
+  "bindings": "See sources.json packages[*].archive_files for every checked path and digest.",
+  "scope": "Only the eight supplied paper directories were compared to the named checkout. The comparison does not transfer the identity of other files between these two commits."
+}

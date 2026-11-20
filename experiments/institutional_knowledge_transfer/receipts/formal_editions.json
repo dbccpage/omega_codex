@@ -1,0 +1,312 @@
+{
+  "source_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "execution_revision": "76a099aeab352fc8316bbb87080d1f8d1654730c",
+  "execution_inputs": {
+    "experiments/institutional_knowledge_transfer/audit/formal/python/replay.py": "f998fed0926024d2aecaa2bc4de6c181fa231e5271762f9b44609a89f82b4188",
+    "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+    "experiments/institutional_knowledge_transfer/python/replay_receipts.py": "e04e80a72bc71749dfeb72a8f2704eaa0ff5153f8fd107b6f17dd32dfc90159f",
+    "experiments/institutional_knowledge_transfer/python/editions.py": "6c29606f63da4e5748a274295b97ad9ce766a56a90c4516a8503606b5cd2b4a8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "id": "IK-RCT-FORMAL-03",
+  "state": "Edition-specific source checks, with one current-source kernel run",
+  "archived_institutions": {
+    "receipt": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/axiom_report.txt",
+    "receipt_sha256": "decc4415b19984cbc7a0baddd5bec5bb6478ca75711915ac6fa117d21f25d009",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "source_inventory": {
+      "lean4/Core.lean": "4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4",
+      "lean4/lake-manifest.json": "d755f748a79bdf705b69373650730d1e41ef50ee23384fe94c0e4980b70d070b",
+      "lean4/lakefile.lean": "4f9962cf1414deb6a822e144e21ad064f2bb7a9ba1e321bcd2c7a06593375d68",
+      "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "tools/replay_full_axiom_census.py": "06902d8e84f6fc9dbb54d128a12986e44a05d0272b6e203fe76131908a0f1c4e",
+      "tools/replay_lean_axiom_census.py": "b267fe4bf69b9e01e2888349b157768d32ebe4495cb23c6bcacd7306efb750dd"
+    },
+    "source": "atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/Core.lean",
+    "historical_axioms": {
+      "InstitutionalReasoning.relative_non_identification": [],
+      "InstitutionalReasoning.recoverable_iff_fiber_constant": [
+        "Classical.choice"
+      ],
+      "InstitutionalReasoning.profile_fiber_constant_iff": [
+        "Quot.sound"
+      ],
+      "InstitutionalReasoning.profile_recoverable_iff": [
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "InstitutionalReasoning.side_recovery_iff": [
+        "Classical.choice",
+        "propext"
+      ],
+      "InstitutionalReasoning.distinct_answers_require_distinct_side_codes": [
+        "Classical.choice",
+        "propext"
+      ],
+      "InstitutionalReasoning.joint_constraint_obstruction": [],
+      "InstitutionalReasoning.joint_action_respects_each_constraint": []
+    },
+    "current_kernel_run": false,
+    "construction": "Subtype of attained values, with Classical.choose selecting a preimage."
+  },
+  "archived_bell": {
+    "receipt": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json",
+    "receipt_sha256": "3d5bac06bc4dd31c87c9080b558da5e6b12a3d50da04e2e99751b3f8bdfb15af",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "source": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean",
+    "sha256": "865b74f6cc0201a0753c796cd160ec76feea79d803c5415cf8df3fb8fd7c540b",
+    "source_hashes_compared": 61,
+    "unavailable_manifest_inputs": {
+      "lean4/vendor/dependencies.tar.gz": "4ba752aeb082b6997cf88ea316d7d6603c6b876b6973b01a38b8e363625cc6b3"
+    },
+    "scope_of_theorem_inspection": "One BELL-01 finite stochastic equivalence, relying on the historic build for imported mathematics",
+    "declaration": "Bell.positive_extension_iff_local",
+    "historical_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "direct_source_body": [
+      "Bell.positive_extension_local",
+      "Bell.local_positive_extension"
+    ],
+    "current_kernel_run": false
+  },
+  "historical_scoring": {
+    "source": "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean",
+    "source_sha256": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
+    "native_record": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "d54cb09adb53513bef198a906c3613d3e2d296ae1594f3931133f7944ddab4d9",
+      "stdout_member": "prexamples.stdout",
+      "axioms": {
+        "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved": [
+          "Quot.sound",
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff": [],
+        "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two": [],
+        "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing": [
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.usesProbe_mono": [],
+        "Experiment.ObserverCompletionModel.precommitment_blocks_cherry_picking": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.precommitted_benchmark_inadequate_for_external_capability": [
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades": [
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update": [
+          "propext"
+        ]
+      }
+    },
+    "historical_declarations": {
+      "Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades": {
+        "line": 143,
+        "source_signature": "theorem rsi_unanchored_self_score_improves_while_adequacy_degrades :\n    (selfRubricScore ⟨0, by decide⟩ = 1 ∧\n     selfRubricScore ⟨1, by decide⟩ = 2 ∧\n     selfRubricScore ⟨2, by decide⟩ = 3) ∧\n    (internalSelfConflict ⟨0, by decide⟩ = 1 ∧\n     internalSelfConflict ⟨1, by decide⟩ = 0 ∧\n     internalSelfConflict ⟨2, by decide⟩ = 0) ∧\n    (ScopedWarrant benchFull rsiRep0 benchTarget ∧\n     ScopedWarrant benchFull rsiRep0 extCapabilityTarget) ∧\n    (ScopedWarrant benchFull rsiRep1 benchTarget ∧\n     ¬ ScopedWarrant benchFull rsiRep1 extCapabilityTarget) ∧\n    (¬ ScopedWarrant benchFull rsiRep2 benchTarget ∧\n     ¬ ScopedWarrant benchFull rsiRep2 extCapabilityTarget)",
+        "axioms": [
+          "propext"
+        ]
+      },
+      "Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update": {
+        "line": 177,
+        "source_signature": "theorem rsi_self_trace_indistinguishable_from_adequate_update :\n    selfGeneratedPassTrace extCapabilityTarget extCapabilityTarget = [true, true, true] ∧\n    selfGeneratedPassTrace (fun _ => false) (fun _ => false) = [true, true, true] ∧\n    ScopedWarrant benchFull extCapabilityTarget extCapabilityTarget ∧\n    ¬ ScopedWarrant benchFull (fun _ => false) extCapabilityTarget",
+        "axioms": [
+          "propext"
+        ]
+      }
+    },
+    "current_kernel_run": false
+  },
+  "active_correction": {
+    "source": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
+    "source_sha256": "ef7ba617900de6f016950df2db01c869491e4bc0722fc07beb7c8c482af3dbdf",
+    "imports_checked": {
+      "lean4/CognitiveWarfare/Papers009to014.lean": {
+        "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+        "olean_sha256": "b252e39b3495d3d0768319ba76055a94d5e88a4edb477e01ee045ef6d305a305",
+        "project_imports": []
+      },
+      "lean4/CognitiveWarfare/Source/CheckedArchive.lean": {
+        "source_sha256": "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
+        "olean_sha256": "df5b2827f7c93d85070b532dc2e22c280c4ed48a2333b02220be59b15c3c0a17",
+        "project_imports": []
+      },
+      "lean4/CognitiveWarfare/Source/InstitutionsCore.lean": {
+        "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+        "olean_sha256": "bfc1e47bc6f90910d18fc31009d379f6a7ea0ed1c26e1e80562bfec6500be779",
+        "project_imports": []
+      }
+    },
+    "fresh_run": {
+      "command": [
+        "c:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
+        "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean"
+      ],
+      "exit_code": 0,
+      "output": "'Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut1_recovers_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_splits_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.archive_three_way_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery' depends on axioms: [propext,\n Quot.sound]",
+      "input_sha256": null
+    },
+    "checked_declaration": "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis",
+    "axioms": [
+      "propext"
+    ],
+    "signature": {
+      "line": 235,
+      "source_signature": "theorem stale_keep_refutes_schema_diagnosis :\n    let keepCfg      : ConfigState"
+    }
+  },
+  "queued_correction": {
+    "source_archive": "experiments/institutional_dark_age/receipts/promotion/submitted_sources.zip",
+    "archive_sha256": "964239191a7d3c581b12e6ac28137812fb3fbea60077558c7dc2635c060d2a3f",
+    "member": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
+    "source_sha256": "0ff53000cac5ab21d2c6410603b9f32d78254f8cd84b1a36f64ae1d323994b91",
+    "historical_execution": "experiments/institutional_dark_age/receipts/promotion/execution.json",
+    "historical_execution_sha256": "0e2a114d71569bf5c88f1c5ea861da1cf2591e9d644f350b6a897211f0e44ed5",
+    "native_record": {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean"
+      ],
+      "exit_code": 0,
+      "stdout_sha256": "2960b64ad5a8fcadb66c39530219fa534393ba3bd1a0e6894a30fb868fcaff56",
+      "stdout_member": "institutional.stdout",
+      "axioms": {
+        "Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut2_to_cut3": [],
+        "Experiment.InstitutionalCorrectionModel.cut1_recovers_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut3_splits_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.grant_fixed_credit_splits_capability": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.archive_three_way_separation": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.blind_retry_operational_theorem": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.fabricated_carried_packet_rejected_by_root": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.blind_append_receipt_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.longitudinal_auditor_transcript_indistinguishable": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.minted_sealed_token_verifies_and_recovers_qB": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.forged_sealed_token_rejected_by_mac_or_root": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.self_block_accepted_by_classifyLegacy_rejected_by_distinctVoice": [],
+        "Experiment.InstitutionalCorrectionModel.distinct_voices_preserve_suppression_classes": [],
+        "Experiment.InstitutionalCorrectionModel.colludingReport_invertible_yet_disagrees_literally": [
+          "propext"
+        ]
+      }
+    },
+    "declarations": {
+      "blind_retry_operational_theorem": {
+        "line": 515,
+        "source_signature": "theorem blind_retry_operational_theorem :\n    let runFor",
+        "axioms": [
+          "propext"
+        ]
+      },
+      "blind_append_receipt_sound": {
+        "line": 658,
+        "source_signature": "theorem blind_append_receipt_sound\n    (actual : Band) (cut : Nat) (credit : Nat) (grant : Bool) (port : BlindPort)\n    (carried : CarriedPacket) (reads : Nat) (carryOnDenial : Bool) :\n    let s : BlindDeskState",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "longitudinal_auditor_transcript_indistinguishable": {
+        "line": 783,
+        "source_signature": "theorem longitudinal_auditor_transcript_indistinguishable :\n    let capM",
+        "axioms": [
+          "propext"
+        ]
+      }
+    },
+    "active_source_differs": true,
+    "current_kernel_run": false
+  }
+}
