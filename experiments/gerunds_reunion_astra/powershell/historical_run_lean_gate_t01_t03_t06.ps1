@@ -1,0 +1,276 @@
+<#
+.SYNOPSIS
+Isolated Lean 4.33.0 verification gate for priority targets T01, T03, and T06.
+
+.DESCRIPTION
+Exports pinned origin/main via read-only `git archive` into a fresh temporary
+directory under $env:TEMP, builds the prerequisite core modules via `lake build`,
+executes `lake env lean` on both *_verbatim.lean and *_verified.lean files, parses
+`#print axioms` outputs, writes `t01_t03_t06_lean_gate_receipt.json`, and cleans up
+the temporary directory in a `finally` block. Leaves all tracked repo files,
+branches, worktrees, and .git/index untouched.
+#>
+[CmdletBinding()]
+param(
+    [string]$PinnedCommit = 'c2459e8700cea40e0d9287dcf48fd0f267dbc50c'
+)
+
+$ErrorActionPreference = 'Stop'
+
+$GateDir = $PSScriptRoot
+$RepoRoot = (Resolve-Path (Join-Path $GateDir '..\..\..\..')).Path
+$ReceiptPath = Join-Path $GateDir 't01_t03_t06_lean_gate_receipt.json'
+
+function Invoke-NativeCapture {
+    param(
+        [Parameter(Mandatory = $true)][string]$FileName,
+        [Parameter(Mandatory = $true)][string[]]$Arguments,
+        [Parameter(Mandatory = $true)][string]$WorkingDirectory
+    )
+    $psi = [System.Diagnostics.ProcessStartInfo]::new()
+    $psi.FileName = $FileName
+    foreach ($arg in $Arguments) {
+        [void]$psi.ArgumentList.Add($arg)
+    }
+    $psi.WorkingDirectory = $WorkingDirectory
+    $psi.UseShellExecute = $false
+    $psi.RedirectStandardOutput = $true
+    $psi.RedirectStandardError = $true
+    $psi.StandardOutputEncoding = [System.Text.UTF8Encoding]::new($false)
+    $psi.StandardErrorEncoding = [System.Text.UTF8Encoding]::new($false)
+
+    $proc = [System.Diagnostics.Process]::new()
+    $proc.StartInfo = $psi
+
+    $sw = [System.Diagnostics.Stopwatch]::StartNew()
+    [void]$proc.Start()
+    $stdoutTask = $proc.StandardOutput.ReadToEndAsync()
+    $stderrTask = $proc.StandardError.ReadToEndAsync()
+    $proc.WaitForExit()
+    $stdoutText = $stdoutTask.GetAwaiter().GetResult()
+    $stderrText = $stderrTask.GetAwaiter().GetResult()
+    $sw.Stop()
+
+    $exitCode = $proc.ExitCode
+    $proc.Dispose()
+
+    return [pscustomobject]@{
+        exit_code  = $exitCode
+        elapsed_ms = [math]::Round($sw.Elapsed.TotalMilliseconds, 2)
+        stdout     = $stdoutText.TrimEnd("`r", "`n")
+        stderr     = $stderrText.TrimEnd("`r", "`n")
+    }
+}
+
+function Parse-PrintAxioms {
+    param([string]$CombinedText)
+    $records = New-Object System.Collections.Generic.List[object]
+    $disallowed = New-Object System.Collections.Generic.List[string]
+    $allowedSet = @('propext', 'Quot.sound')
+
+    foreach ($line in ($CombinedText -split "`r?`n")) {
+        if ($line -match "^'([^']+)' does not depend on any axioms\s*$") {
+            $thm = $Matches[1]
+            $records.Add([ordered]@{
+                theorem = $thm
+                axioms  = @()
+                status  = 'axiom_free'
+            })
+        } elseif ($line -match "^'([^']+)' depends on axioms:\s*\[([^\]]*)\]\s*$") {
+            $thm = $Matches[1]
+            $raw = $Matches[2].Trim()
+            $axList = @()
+            if ($raw.Length -gt 0) {
+                $axList = @($raw -split ',\s*' | ForEach-Object { $_.Trim() } | Where-Object { $_.Length -gt 0 })
+            }
+            $bad = @($axList | Where-Object { $_ -notin $allowedSet })
+            if ($bad.Count -gt 0) {
+                $disallowed.Add("${thm}: $($bad -join ', ')")
+            }
+            $status = if ($bad.Count -eq 0) { 'core_only' } else { 'disallowed_axioms' }
+            $records.Add([ordered]@{
+                theorem = $thm
+                axioms  = $axList
+                status  = $status
+            })
+        }
+    }
+
+    return [ordered]@{
+        count              = $records.Count
+        entries            = $records
+        disallowed_axioms  = $disallowed
+        all_core_only      = ($disallowed.Count -eq 0)
+    }
+}
+
+function Get-FileSha256 {
+    param([string]$Path)
+    return (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant()
+}
+
+function Scan-ForbiddenTokens {
+    param([string]$Path)
+    $text = Get-Content -LiteralPath $Path -Raw -Encoding UTF8
+    $found = @()
+    if ($text -match '\bsorry\b') { $found += 'sorry' }
+    if ($text -match '\badmit\b') { $found += 'admit' }
+    if ($text -match '\bsorryAx\b') { $found += 'sorryAx' }
+    if ($text -match '(?m)^\s*axiom\b') { $found += 'axiom_decl' }
+    return $found
+}
+
+# Verify git pinned commit and toolchain
+$resolvedShaRes = Invoke-NativeCapture -FileName 'git' -Arguments @('rev-parse', '--verify', "$PinnedCommit^{commit}") -WorkingDirectory $RepoRoot
+if ($resolvedShaRes.exit_code -ne 0) {
+    throw "Failed to resolve pinned commit $PinnedCommit : $($resolvedShaRes.stderr)"
+}
+$originMainRes = Invoke-NativeCapture -FileName 'git' -Arguments @('rev-parse', '--verify', 'origin/main') -WorkingDirectory $RepoRoot
+$lakeVerRes = Invoke-NativeCapture -FileName 'lake' -Arguments @('--version') -WorkingDirectory $RepoRoot
+$leanVerRes = Invoke-NativeCapture -FileName 'lean' -Arguments @('--version') -WorkingDirectory $RepoRoot
+
+$TempGateDir = Join-Path ([System.IO.Path]::GetTempPath()) ("omega_lean_gate_" + [Guid]::NewGuid().ToString('N'))
+$TarPath = Join-Path $TempGateDir 'export.tar'
+
+$prereqModules = @(
+    '+WitnessedDifference.SequentialRetention',
+    '+Reasoning.WalkHolonomy',
+    '+WitnessedDifference.TsirelsonOperatorSOS',
+    '+WitnessedDifference.ChshRepairFloor',
+    '+WitnessedDifference.SignedBellReconstruction',
+    '+WitnessedDifference.NoSignallingCore'
+)
+
+$targetSpecs = @(
+    [ordered]@{ target = 'T01'; kind = 'verbatim'; file = 'T01_verbatim.lean'; expected_theorems = @() },
+    [ordered]@{ target = 'T01'; kind = 'verified'; file = 'T01_verified.lean'; expected_theorems = @(
+        'T01.up_entry','T01.old_ne_here','T01.two_readings','T01.ship_at','T01.source_reference',
+        'T01.substitution','T01.card_link','T01.card_preserves','T01.card_fails'
+    ) },
+    [ordered]@{ target = 'T03'; kind = 'verbatim'; file = 'T03_verbatim.lean'; expected_theorems = @() },
+    [ordered]@{ target = 'T03'; kind = 'verified'; file = 'T03_verified.lean'; expected_theorems = @(
+        'T03.subdivide','T03.fwd_nonneg','T03.fwd_append','T03.elapsed_join',
+        'T03.comparison_ticks','T03.demo_values'
+    ) },
+    [ordered]@{ target = 'T06'; kind = 'verbatim'; file = 'T06_verbatim.lean'; expected_theorems = @(
+        'T06Review.bornCells','T06Review.cells','T06Review.probFacts','T06Review.ns',
+        'T06Review.operatorScore','T06Review.upperL','T06Review.upperZ','T06Review.lowerL',
+        'T06Review.exclusion','T06Review.lowerZ'
+    ) },
+    [ordered]@{ target = 'T06'; kind = 'verified'; file = 'T06_verified.lean'; expected_theorems = @(
+        'T06Review.bornCells','T06Review.cells','T06Review.probFacts','T06Review.ns',
+        'T06Review.tabScore','T06Review.operatorScore','T06Review.upperL','T06Review.upperZ',
+        'T06Review.scaledAbs','T06Review.lowerL','T06Review.exclusion','T06Review.lowerZ',
+        'T06Review.cross_lowerL','T06Review.cross_exclusion'
+    ) }
+)
+
+$archiveRes = $null
+$tarRes = $null
+$lakeBuildRes = $null
+$runs = New-Object System.Collections.Generic.List[object]
+
+try {
+    New-Item -ItemType Directory -Force -Path $TempGateDir | Out-Null
+
+    $archiveRes = Invoke-NativeCapture -FileName 'git' -Arguments @('archive', '--format=tar', "--output=$TarPath", $PinnedCommit) -WorkingDirectory $RepoRoot
+    if ($archiveRes.exit_code -ne 0) {
+        throw "git archive failed: $($archiveRes.stderr)"
+    }
+
+    $tarRes = Invoke-NativeCapture -FileName 'tar' -Arguments @('-xf', $TarPath, '-C', $TempGateDir) -WorkingDirectory $TempGateDir
+    if ($tarRes.exit_code -ne 0) {
+        throw "tar extract failed: $($tarRes.stderr)"
+    }
+    Remove-Item -LiteralPath $TarPath -Force
+
+    $lakeArgs = @('build') + $prereqModules
+    $lakeBuildRes = Invoke-NativeCapture -FileName 'lake' -Arguments $lakeArgs -WorkingDirectory $TempGateDir
+    if ($lakeBuildRes.exit_code -ne 0) {
+        throw "lake build failed (exit $($lakeBuildRes.exit_code)):`n$($lakeBuildRes.stdout)`n$($lakeBuildRes.stderr)"
+    }
+
+    foreach ($spec in $targetSpecs) {
+        $filePath = Join-Path $GateDir $spec.file
+        $sha = Get-FileSha256 -Path $filePath
+        $forbidden = @(Scan-ForbiddenTokens -Path $filePath)
+        $leanRes = Invoke-NativeCapture -FileName 'lake' -Arguments @('env', 'lean', $filePath) -WorkingDirectory $TempGateDir
+
+        $combined = ($leanRes.stdout + "`n" + $leanRes.stderr).Trim()
+        $axInfo = Parse-PrintAxioms -CombinedText $combined
+        $printedThms = @($axInfo.entries | ForEach-Object { $_.theorem })
+        $missingExpected = @($spec.expected_theorems | Where-Object { $_ -notin $printedThms })
+
+        $runs.Add([ordered]@{
+            target                   = $spec.target
+            kind                     = $spec.kind
+            file                     = $spec.file
+            sha256                   = $sha
+            exit_code                = $leanRes.exit_code
+            elapsed_ms               = $leanRes.elapsed_ms
+            forbidden_source_tokens  = $forbidden
+            missing_axiom_prints     = $missingExpected
+            axiom_summary            = $axInfo
+            stdout                   = $leanRes.stdout
+            stderr                   = $leanRes.stderr
+        })
+    }
+} finally {
+    if (Test-Path -LiteralPath $TempGateDir) {
+        Remove-Item -LiteralPath $TempGateDir -Recurse -Force -ErrorAction SilentlyContinue
+    }
+}
+
+$tempExistsAfter = Test-Path -LiteralPath $TempGateDir
+$verifiedRuns = @($runs | Where-Object { $_.kind -eq 'verified' })
+$verbatimRuns = @($runs | Where-Object { $_.kind -eq 'verbatim' })
+
+$allVerifiedPassed = (
+    ($lakeBuildRes.exit_code -eq 0) -and
+    ($verifiedRuns.Count -eq 3) -and
+    (($verifiedRuns | Where-Object {
+        $_.exit_code -ne 0 -or
+        $_.forbidden_source_tokens.Count -gt 0 -or
+        $_.missing_axiom_prints.Count -gt 0 -or
+        -not $_.axiom_summary.all_core_only
+    }).Count -eq 0) -and
+    (-not $tempExistsAfter)
+)
+
+$allVerbatimPassed = (
+    ($verbatimRuns.Count -eq 3) -and
+    (($verbatimRuns | Where-Object { $_.exit_code -ne 0 }).Count -eq 0)
+)
+
+$receipt = [ordered]@{
+    generated_at_utc            = [DateTime]::UtcNow.ToString('o')
+    repo_root                   = $RepoRoot
+    pinned_commit               = $PinnedCommit
+    origin_main_at_run          = $originMainRes.stdout.Trim()
+    toolchain_lake              = $lakeVerRes.stdout.Trim()
+    toolchain_lean              = $leanVerRes.stdout.Trim()
+    temp_gate_dir_used          = $TempGateDir
+    temp_dir_exists_after       = $tempExistsAfter
+    prereq_modules              = $prereqModules
+    lake_build                  = [ordered]@{
+        exit_code  = $lakeBuildRes.exit_code
+        elapsed_ms = $lakeBuildRes.elapsed_ms
+        stdout     = $lakeBuildRes.stdout
+        stderr     = $lakeBuildRes.stderr
+    }
+    runs                        = $runs
+    all_verbatim_passed         = $allVerbatimPassed
+    all_verified_passed         = $allVerifiedPassed
+}
+
+$utf8NoBom = [System.Text.UTF8Encoding]::new($false)
+$jsonText = $receipt | ConvertTo-Json -Depth 12
+[System.IO.File]::WriteAllText($ReceiptPath, ($jsonText + "`n"), $utf8NoBom)
+
+Write-Host "Lake build exit: $($lakeBuildRes.exit_code) ($($lakeBuildRes.elapsed_ms) ms)"
+foreach ($r in $runs) {
+    Write-Host ("{0} [{1}] exit={2} axioms={3} missing={4} forbidden={5}" -f $r.target, $r.kind, $r.exit_code, $r.axiom_summary.count, $r.missing_axiom_prints.Count, $r.forbidden_source_tokens.Count)
+}
+Write-Host "temp_dir_exists_after=$tempExistsAfter"
+Write-Host "all_verbatim_passed=$allVerbatimPassed all_verified_passed=$allVerifiedPassed"
+Write-Host "Receipt -> $ReceiptPath"
