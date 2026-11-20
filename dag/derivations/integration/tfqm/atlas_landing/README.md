@@ -13,7 +13,7 @@ A TFQM route takes all its named inputs together. Multiple routes to one output 
 
 From the Omega root, run `python -B dag/derivations/integration/tfqm/atlas_landing/verify.py`. The verifier reads the checked-out bytes and Git index modes, reconstructs both source tree IDs, checks the registered source path, compares the entire canonical source graph to the pinned edition, follows route endpoints and checks record coverage. It compares each integrated line to the pinned Markdown, accounting for the relocated link destinations, qualified Atlas anchors, and namespaced index comments. The SHA-256 digest for each of the four reviewed documents comes from the [source map](../../../../../atlas/tfqm/source_map.json), pinned to Git blob `3c134f410327cc1eed675e154a95513b7cce5c13`. Those digests cover the link targets used outside the transferred scope. The relative links and commands inside the raw TFQM source copies describe the original repository layout.
 
-Run `python -B dag/derivations/integration/tfqm/atlas_landing/test_citations.py` to follow the 105 Born-readout claim links and replay the LGGR redirect with and without a matching edit to the source map.
+The transfer verifier follows all 105 Born-readout claim links to the matching Omega record headings. Run `python -B dag/derivations/integration/tfqm/atlas_landing/test_citations.py` to replay a mistyped claim fragment and the LGGR redirect with and without a matching edit to the source map.
 
 To read an imported node and all its incoming routes from the canonical file, run the following from the Omega root.
 

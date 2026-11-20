@@ -1,6 +1,6 @@
 # Omega Codex Atlas
 
-Run the transfer verifier from the Omega Codex root.
+Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.
 
 ```sh
 python -B dag/derivations/integration/tfqm/atlas_landing/verify.py

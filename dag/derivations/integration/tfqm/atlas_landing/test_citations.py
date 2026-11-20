@@ -2,7 +2,6 @@
 import hashlib
 import json
 from pathlib import Path
-import re
 import shutil
 import tempfile
 import unittest
@@ -40,23 +39,22 @@ class AtlasCitations(unittest.TestCase):
 
     def test_born_companion_claim_links(self):
         navigator = (verify.ATLAS / "README.md").read_text(encoding="utf-8")
-        section = navigator.split("## Finite carriers to Born readout,", 1)[1].split("\n## ", 1)[0]
-        companion_href, = re.findall(r"\[companion page\]\(([^)]+)\)", section)
-        self.assertEqual(companion_href, "archive/finite_carriers_to_born/references.md")
-        companion = verify.ATLAS / companion_href
-        records = verify.ROOT / "dag/derivations/integration/tfqm/readout_and_dynamics_records.md"
-        headings = set(re.findall(r"^### (\S+)$", records.read_text(encoding="utf-8"), re.MULTILINE))
-        row_link = re.compile(r"^\| [^|\n]+ \| \[`([^`]+)`\]\(([^)#]+)#([^)]*)\)", re.MULTILINE)
-        original = companion.with_name("references.tfqm-source.md").read_text(encoding="utf-8")
-        expected = [claim for claim, _, _ in row_link.findall(original)]
-        rows = row_link.findall(companion.read_text(encoding="utf-8"))
-        self.assertEqual(len(set(expected)), 105)
-        self.assertCountEqual([claim for claim, _, _ in rows], expected)
-        for claim, target, fragment in rows:
-            with self.subTest(claim=claim):
-                self.assertEqual((companion.parent / target).resolve(), records)
-                self.assertIn(claim, headings)
-                self.assertEqual(fragment, claim.lower())
+        verify.verify_born_claim_links(navigator)
+
+        companion = verify.ATLAS / verify.BORN_COMPANION
+        old = "#l1-framework-kkt-cert)"
+        read_text = Path.read_text
+
+        def typo_in_fragment(path, *args, **kwargs):
+            text = read_text(path, *args, **kwargs)
+            if path == companion:
+                self.assertEqual(text.count(old), 1)
+                return text.replace(old, "#l1-framework-kkt-cer)")
+            return text
+
+        with patch.object(Path, "read_text", typo_in_fragment):
+            with self.assertRaisesRegex(ValueError, "wrong Born-readout fragment for L1-FRAMEWORK-KKT-CERT"):
+                verify.verify_atlas()
 
 
 if __name__ == "__main__":
