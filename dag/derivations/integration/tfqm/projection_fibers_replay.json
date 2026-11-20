@@ -1,0 +1,186 @@
+{
+  "upstream_commit": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "theorems_checked": 84,
+  "modules": [
+    {
+      "upstream": "lean4/Core.lean",
+      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/Core.lean",
+      "source_sha256": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
+      "destination_sha256": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
+      "axioms_by_theorem": {
+        "ProjectionFiber.Core.classOf_eq_iff": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "upstream": "lean4/ProjectionFiberPrimitiveDifference.lean",
+      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/ProjectionFiberPrimitiveDifference.lean",
+      "source_sha256": "ba1ee215856e4f84ef38b2d6c1d6c716c2742e1f7e4c59d1e4c8f440400499ee",
+      "destination_sha256": "9d6ed4c05d29963937defee10b2d45d231ec925719ce4ccd95fddceec240df6a",
+      "axioms_by_theorem": {
+        "ProjectionFiber.E003.fiber_zeroRel_iff": [],
+        "ProjectionFiber.E003.fiber_realizes": [],
+        "ProjectionFiber.E003.fiber_refl": [],
+        "ProjectionFiber.E003.fiber_symm": [],
+        "ProjectionFiber.E003.fiber_trans": [],
+        "ProjectionFiber.E003.fiberPD_zeroRel_iff": [],
+        "ProjectionFiber.E003.fst_relates_same_first": [],
+        "ProjectionFiber.E003.fst_separates_different_first": [],
+        "ProjectionFiber.E003.fst_witness": [],
+        "ProjectionFiber.E003.snd_not_ff_ft": [],
+        "ProjectionFiber.E003.snd_relates_ff_tf": [],
+        "ProjectionFiber.E003.different_p_different_classes": [],
+        "ProjectionFiber.E003.id_recovers_equality": [],
+        "ProjectionFiber.E003.fst_is_not_id": [],
+        "ProjectionFiber.E003.presentation_is_supplied": []
+      }
+    },
+    {
+      "upstream": "lean4/FiberQuotientEquivalence.lean",
+      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberQuotientEquivalence.lean",
+      "source_sha256": "e927604a07d3b2e7dc692361fd3932dd39337782ee0adba9829ba4c717b1053f",
+      "destination_sha256": "f3cf1045ee4567bbd2da39a67da6273e588d3182355d2ba5ae44392f3c1030d1",
+      "axioms_by_theorem": {
+        "ProjectionFiber.E005.quotient_eq_iff_report_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ProjectionFiber.E005.toM_classOf": [],
+        "ProjectionFiber.E005.toM_toQ": [],
+        "ProjectionFiber.E005.toQ_toM": [
+          "Quot.sound"
+        ],
+        "ProjectionFiber.E005.witness_classes_agree": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ProjectionFiber.E005.witness_toM": [],
+        "ProjectionFiber.E005.witness_toQ": [],
+        "ProjectionFiber.E005.witness_both_laws": [
+          "Quot.sound"
+        ],
+        "ProjectionFiber.E005.constFalse_not_surjective": [],
+        "ProjectionFiber.E005.unit_fiber_quotient_subsingleton": [
+          "Quot.sound"
+        ],
+        "ProjectionFiber.E005.no_equiv_to_bool": [
+          "Quot.sound"
+        ],
+        "ProjectionFiber.E005.sections_themselves_differ": [],
+        "ProjectionFiber.E005.two_sections_same_class": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ProjectionFiber.E005.i_not_recovered_from_toQ": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "upstream": "lean4/FiberDynamicsCongruence.lean",
+      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+      "source_sha256": "c63957a24ee34bc2a75d47449b6594a5a22345785701cd083ee995d839fcecdd",
+      "destination_sha256": "263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f",
+      "axioms_by_theorem": {
+        "ProjectionFiber.E011.fiber_dynamics_congruent_iff": [],
+        "ProjectionFiber.E011.projectedFactor_classOf": [],
+        "ProjectionFiber.E011.projectedFactor_requires_congruence": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ProjectionFiber.E011.projectedFactor_exists_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ProjectionFiber.E011.section_points_separate": [],
+        "ProjectionFiber.E011.section_restriction_always": [],
+        "ProjectionFiber.E011.toggle_preserves_p": [],
+        "ProjectionFiber.E011.toggle_hidden_congruent": [],
+        "ProjectionFiber.E011.toggle_hidden_descends": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ProjectionFiber.E011.id_congruent": [],
+        "ProjectionFiber.E011.toggle_leaves_false_section": [],
+        "ProjectionFiber.E011.id_stays_false_section": [],
+        "ProjectionFiber.E011.cong_independent_of_section_image": [],
+        "ProjectionFiber.E011.same_fiber_ff_ft": [],
+        "ProjectionFiber.E011.leak_splits_fiber": [],
+        "ProjectionFiber.E011.leak_not_congruent": [],
+        "ProjectionFiber.E011.leak_no_factor": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ProjectionFiber.E011.section_check_insufficient": []
+      }
+    },
+    {
+      "upstream": "lean4/SelectedProjectedMap.lean",
+      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+      "source_sha256": "b736eaf34038ec68735c0acff5aec42f87e612dff50d0c6e952ee277e4f436f9",
+      "destination_sha256": "fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91",
+      "axioms_by_theorem": {
+        "ProjectionFiber.E013.selectedS_section_agreement": [],
+        "ProjectionFiber.E013.toggle_S_formula": [],
+        "ProjectionFiber.E013.toggle_S_section_agrees": [],
+        "ProjectionFiber.E013.toggle_witness": [],
+        "ProjectionFiber.E013.leak_S_const_false": [],
+        "ProjectionFiber.E013.leak_off_section_disagrees": [],
+        "ProjectionFiber.E013.same_fiber_off_section": [],
+        "ProjectionFiber.E013.leak_S_exists_without_descent": [],
+        "ProjectionFiber.E013.S_is_not_descent": []
+      }
+    },
+    {
+      "upstream": "lean4/UniqueDescendedDynamics.lean",
+      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/UniqueDescendedDynamics.lean",
+      "source_sha256": "5b0a08f80cdc3733bc9f7512e97203fe19ca93652ed2c4a20adcb963af2f3c96",
+      "destination_sha256": "91cc5b9d6d7de5d288b4a1f90e57e2695a21000c93d842b761b5e6a6f9048660",
+      "axioms_by_theorem": {
+        "ProjectionFiber.E012.unique_on_image": [],
+        "ProjectionFiber.E012.agrees_implies_congruent": [],
+        "ProjectionFiber.E012.selectedS_agrees_of_congruent": [],
+        "ProjectionFiber.E012.selectedS_unique_on_M": [],
+        "ProjectionFiber.E012.unique_Tbar_iff_congruent": [
+          "Quot.sound"
+        ],
+        "ProjectionFiber.E012.toggle_congruent": [],
+        "ProjectionFiber.E012.toggle_Tbar_is_id": [],
+        "ProjectionFiber.E012.toggle_unique_Tbar": [
+          "Quot.sound"
+        ],
+        "ProjectionFiber.E012.leak_not_congruent": [],
+        "ProjectionFiber.E012.leak_no_Tbar": [],
+        "ProjectionFiber.E012.constFalse_congruent": [],
+        "ProjectionFiber.E012.both_extend_image": [],
+        "ProjectionFiber.E012.extensions_disagree": [],
+        "ProjectionFiber.E012.no_unique_total_without_section": [],
+        "ProjectionFiber.E012.unique_on_image_constFalse": []
+      }
+    },
+    {
+      "upstream": "lean4/ProjectionEscapeResidual.lean",
+      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/ProjectionEscapeResidual.lean",
+      "source_sha256": "afec9199ee01673964d5c80d0a59f749dee4b9c12d95684e15ee5ca27b2883b8",
+      "destination_sha256": "d1a733f4678c773d24c975a464a4d06bebae5b7ac7c4fa38c696dfa9751fbc8f",
+      "axioms_by_theorem": {
+        "ProjectionFiber.E008.dest_is_P_src": [],
+        "ProjectionFiber.E008.escape_same_fiber": [],
+        "ProjectionFiber.E008.eq_zero_iff_endpoints_eq": [],
+        "ProjectionFiber.E008.src_false": [],
+        "ProjectionFiber.E008.dst_false": [],
+        "ProjectionFiber.E008.literal_escape_false": [],
+        "ProjectionFiber.E008.eq_zero_does_not_erase": [],
+        "ProjectionFiber.E008.endpoints_retained": [],
+        "ProjectionFiber.E008.total_erases_despite_literal": [],
+        "ProjectionFiber.E008.fiber_zero_erases": [],
+        "ProjectionFiber.E008.class_eq_char": [],
+        "ProjectionFiber.E008.escape_is_not_descent": []
+      }
+    }
+  ]
+}
