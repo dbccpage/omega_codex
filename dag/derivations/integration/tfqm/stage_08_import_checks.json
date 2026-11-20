@@ -1,0 +1,187 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "stage": "L1_TO_L2",
+  "source_replay_declaration_count": 110,
+  "records": [
+    {
+      "id": "TFQ-1030",
+      "source_id": "GP-IMPORT-CIRCLE-U1",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "lean_source": "lean4/CircleU1Import.lean",
+      "lean_source_sha256": "aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92",
+      "source_contract": "lean4/CircleU1Import.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-circle-u1_lean_replay.json",
+      "source_declarations": 12,
+      "additional_axiom_entries": [],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/phase_and_time.rs",
+        "name": "signs_gaussian_unit_and_three_cycle"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/gp-import-circle-u1.py",
+        "sha256": "85e38231a77657e1097e2cfdb75ad0e7381f46757da4fcf23d03a2ab6affcc2a",
+        "contract": "dag/derivations/08_l1_to_l2/checks/gp-import-circle-u1.contract.score.yaml",
+        "contract_matches_checker": true,
+        "output": "sign_cases=2 pairs=((1, 1), (1, -1)) norm=1 square=(-1, 0)\r\ncycle_cases=3 orbit_from_zero=(1, 2, 0) failures=0"
+      }
+    },
+    {
+      "id": "TFQ-1029",
+      "source_id": "GP-IMPORT-COMPLEX-FIELD",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "lean_source": "lean4/ComplexFieldImport.lean",
+      "lean_source_sha256": "52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559",
+      "source_contract": "lean4/ComplexFieldImport.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-complex-field_lean_replay.json",
+      "source_declarations": 33,
+      "additional_axiom_entries": [],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/field_and_composition.rs",
+        "name": "gaussian_parity_norm_and_characteristic_polynomial"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/gp-import-complex-field.py",
+        "sha256": "afa9251fba92e70023b56d0641b6b021a7043c3364ff7bd6ce18ad040646cdad",
+        "contract": "dag/derivations/08_l1_to_l2/checks/gp-import-complex-field.contract.score.yaml",
+        "contract_matches_checker": true,
+        "output": "gp-import-complex-field failures=0 coords=2 parity_cases=1250 small_squares=4,1,0,1,4 char_gap=5 witness_product=1,1 witness_image=0,0,1,0"
+      }
+    },
+    {
+      "id": "TFQ-1034",
+      "source_id": "GP-IMPORT-CONTINUOUS-TIME",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "lean_source": "lean4/ContinuousTimeImport.lean",
+      "lean_source_sha256": "0e012ae91f849150a046474fd241229c1fa78fc5dec8d71bfc000944fe90b68d",
+      "source_contract": "lean4/ContinuousTimeImport.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-continuous-time_lean_replay.json",
+      "source_declarations": 11,
+      "additional_axiom_entries": [],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/phase_and_time.rs",
+        "name": "toggle_has_no_boolean_half_step_and_two_scaled_gaussian_interpolants"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/gp-import-continuous-time.py",
+        "sha256": "c8556d3b986dc4f5f0bfe291715662f768f43e5649fa4b7f3a9d4ebc9c1afa44",
+        "contract": null,
+        "contract_matches_checker": null,
+        "output": "checks=14 failures=0 maps=4 witness=(((1, 1), (1, -1)), ((-1, -1), (-1, 1))) scale=4"
+      }
+    },
+    {
+      "id": "TFQ-1035",
+      "source_id": "GP-IMPORT-CONTINUUM-HILBERT",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "lean_source": "lean4/ContinuumHilbertImport.lean",
+      "lean_source_sha256": "9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989",
+      "source_contract": "lean4/ContinuumHilbertImport.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-continuum-hilbert_lean_replay.json",
+      "source_declarations": 11,
+      "additional_axiom_entries": [],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/phase_and_time.rs",
+        "name": "dyadic_windows_and_the_geometric_remainder"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/gp-import-continuum-hilbert.py",
+        "sha256": "d6673aa2564b0f5d59773603df6af8aa97cc032244b76abe15c5ac565c564355",
+        "contract": null,
+        "contract_matches_checker": null,
+        "output": "checks=261 failures=0 window=(8, 4, 2, 1) squares=(64, 16, 4, 1) sum=85 scaled=256 lengths=41"
+      }
+    },
+    {
+      "id": "TFQ-1033",
+      "source_id": "GP-IMPORT-CPTP-CLASS",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "lean_source": "lean4/CptpClassImport.lean",
+      "lean_source_sha256": "41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409",
+      "source_contract": "lean4/CptpClassImport.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-cptp-class_lean_replay.json",
+      "source_declarations": 11,
+      "additional_axiom_entries": [],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/field_and_composition.rs",
+        "name": "four_reversible_extensions_of_boolean_collapse"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/gp-import-cptp-class.py",
+        "sha256": "b9c498698fbc729d63ace5bd6e16a379b7709d6f0320ef5bdc7ef84a9b26b22e",
+        "contract": null,
+        "contract_matches_checker": null,
+        "output": "checks=37 failures=0 maps=256 dilations=4 named=4 mass=(5, 0) collapse=(0, 0)"
+      }
+    },
+    {
+      "id": "TFQ-1031",
+      "source_id": "GP-IMPORT-GLEASON",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "lean_source": "lean4/GleasonImport.lean",
+      "lean_source_sha256": "1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a",
+      "source_contract": "lean4/GleasonImport.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-gleason_lean_replay.json",
+      "source_declarations": 6,
+      "additional_axiom_entries": [],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/field_and_composition.rs",
+        "name": "two_labels_unit_effect_and_one_distinguishing_effect"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/gp-import-gleason.py",
+        "sha256": "590b16fe66a6c510a5f83d895703d419f20f03a9fe8e5b8b9b6abff9ae62eb41",
+        "contract": null,
+        "contract_matches_checker": null,
+        "output": "checks=6 failures=0 w2=4 w1=1 unit=5 direct=4 swapped=1"
+      }
+    },
+    {
+      "id": "TFQ-1032",
+      "source_id": "GP-IMPORT-TENSOR-PRODUCT",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "lean_source": "lean4/TensorProductImport.lean",
+      "lean_source_sha256": "ea58fdf4e63eb852f70a055f047a8ba8712236346847b1fa45582e5879731246",
+      "source_contract": "lean4/TensorProductImport.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-tensor-product_lean_replay.json",
+      "source_declarations": 12,
+      "additional_axiom_entries": [
+        "TensorProductImport.bool_expand",
+        "TensorProductImport.tensor_on_deltas",
+        "TensorProductImport.dumpRight_not_always_tensor"
+      ],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/field_and_composition.rs",
+        "name": "tensor_and_dump_right_have_different_delta_tags"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/gp-import-tensor-product.py",
+        "sha256": "7207ebcc7137570ef4763c0a89bd80e0b59c2964cd37fad0e805f224278d303b",
+        "contract": "dag/derivations/08_l1_to_l2/checks/gp-import-tensor-product.contract.score.yaml",
+        "contract_matches_checker": true,
+        "output": "checks=20079 failures=0 samples=625 witness_dump=0 witness_tensor=1 points=4 collapsed_delta_pairs=2"
+      }
+    },
+    {
+      "id": "TFQ-1003",
+      "source_id": "L1-U1-SELECTOR-OTHER-SEGMENT",
+      "source_registry_status": "OPEN_OBLIGATION",
+      "lean_source": "lean4/L1U1SelectorOtherSegment.lean",
+      "lean_source_sha256": "e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430",
+      "source_contract": "lean4/L1U1SelectorOtherSegment.contract.score.yaml",
+      "source_replay": "dag/derivations/evidence/lean_receipts/campaign_l1-u1-selector-other-segment_lean_replay.json",
+      "source_declarations": 14,
+      "additional_axiom_entries": [],
+      "rust_test": {
+        "path": "code/rust/tests/tfqm_finite_hilbert/tests/phase_and_time.rs",
+        "name": "mod_seven_norm_one_elements_and_bounded_subtraction"
+      },
+      "original_checker": {
+        "path": "dag/derivations/08_l1_to_l2/checks/l1-u1-selector-other-segment.py",
+        "sha256": "c7f59f135fe8d796c916b685b02e5a68f2afac7a23f72a93d093e0b89ad1be56",
+        "contract": "dag/derivations/08_l1_to_l2/checks/l1-u1-selector-other-segment.contract.score.yaml",
+        "contract_matches_checker": true,
+        "output": "{\r\n  \"status\": \"passed\",\r\n  \"checks\": 3005,\r\n  \"candidate_pairs\": 49,\r\n  \"solutions\": [\r\n    [\r\n      0,\r\n      1\r\n    ],\r\n    [\r\n      0,\r\n      6\r\n    ],\r\n    [\r\n      1,\r\n      0\r\n    ],\r\n    [\r\n      2,\r\n      2\r\n    ],\r\n    [\r\n      2,\r\n      5\r\n    ],\r\n    [\r\n      5,\r\n      2\r\n    ],\r\n    [\r\n      5,\r\n      5\r\n    ],\r\n    [\r\n      6,\r\n      0\r\n    ]\r\n  ],\r\n  \"powers\": [\r\n    [\r\n      1,\r\n      0\r\n    ],\r\n    [\r\n      2,\r\n      2\r\n    ],\r\n    [\r\n      0,\r\n      1\r\n    ],\r\n    [\r\n      5,\r\n      2\r\n    ],\r\n    [\r\n      6,\r\n      0\r\n    ],\r\n    [\r\n      5,\r\n      5\r\n    ],\r\n    [\r\n      0,\r\n      6\r\n    ],\r\n    [\r\n      2,\r\n      5\r\n    ]\r\n  ],\r\n  \"first_positive_return\": 8,\r\n  \"return_value\": [\r\n    1,\r\n    0\r\n  ],\r\n  \"cardinality\": 8,\r\n  \"negative_controls\": 4,\r\n  \"scope\": \"Modulo 7 only; no scalar-field or U(1) selection.\"\r\n}"
+      }
+    }
+  ]
+}

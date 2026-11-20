@@ -1,0 +1,84 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T06:40:00+00:00",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "proof_boundary": "Length-4 dyadic window and the finite identity 3 * sumPow4 n + 1 = pow4 n. The Hilbert completion stays imported.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "5.0.0-src+eb6cafb",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": "cd lean4 && lake build ContinuumHilbertImport",
+    "results": [
+      {
+        "module": "ContinuumHilbertImport",
+        "dag_node": "GP-IMPORT-CONTINUUM-HILBERT",
+        "source": "lean4/ContinuumHilbertImport.lean",
+        "sha256": "9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989",
+        "sha256_after_build": "9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ContinuumHilbertImport.closedTail",
+          "ContinuumHilbertImport.scaledTailIsOne",
+          "ContinuumHilbertImport.sumDiff",
+          "ContinuumHilbertImport.halves",
+          "ContinuumHilbertImport.windowSquares",
+          "ContinuumHilbertImport.windowSum",
+          "ContinuumHilbertImport.windowScaled",
+          "ContinuumHilbertImport.pow4Four",
+          "ContinuumHilbertImport.windowIsSum",
+          "ContinuumHilbertImport.squareDiffs",
+          "ContinuumHilbertImport.noPositiveDoubleOfOne"
+        ],
+        "axioms": {
+          "ContinuumHilbertImport.closedTail": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ContinuumHilbertImport.scaledTailIsOne": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ContinuumHilbertImport.sumDiff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ContinuumHilbertImport.halves": [],
+          "ContinuumHilbertImport.windowSquares": [],
+          "ContinuumHilbertImport.windowSum": [],
+          "ContinuumHilbertImport.windowScaled": [],
+          "ContinuumHilbertImport.pow4Four": [],
+          "ContinuumHilbertImport.windowIsSum": [],
+          "ContinuumHilbertImport.squareDiffs": [],
+          "ContinuumHilbertImport.noPositiveDoubleOfOne": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "output": "info: ContinuumHilbertImport.lean:60:0: 'ContinuumHilbertImport.closedTail' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertImport.lean:61:0: 'ContinuumHilbertImport.scaledTailIsOne' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertImport.lean:62:0: 'ContinuumHilbertImport.sumDiff' depends on axioms: [propext, Quot.sound]\ninfo: ContinuumHilbertImport.lean:63:0: 'ContinuumHilbertImport.halves' does not depend on any axioms\ninfo: ContinuumHilbertImport.lean:64:0: 'ContinuumHilbertImport.windowSquares' does not depend on any axioms\ninfo: ContinuumHilbertImport.lean:65:0: 'ContinuumHilbertImport.windowSum' does not depend on any axioms\ninfo: ContinuumHilbertImport.lean:66:0: 'ContinuumHilbertImport.windowScaled' does not depend on any axioms\ninfo: ContinuumHilbertImport.lean:67:0: 'ContinuumHilbertImport.pow4Four' does not depend on any axioms\ninfo: ContinuumHilbertImport.lean:68:0: 'ContinuumHilbertImport.windowIsSum' does not depend on any axioms\ninfo: ContinuumHilbertImport.lean:69:0: 'ContinuumHilbertImport.squareDiffs' does not depend on any axioms\ninfo: ContinuumHilbertImport.lean:70:0: 'ContinuumHilbertImport.noPositiveDoubleOfOne' depends on axioms: [propext, Quot.sound]\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "ContinuumHilbertImport"
+    ],
+    "cwd": "lean4",
+    "exit_code": 0,
+    "seconds": 0.83
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

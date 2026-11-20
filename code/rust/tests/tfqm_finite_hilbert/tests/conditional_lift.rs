@@ -2,25 +2,9 @@
 use num_rational::Ratio;
 use std::collections::BTreeSet;
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
-struct Gaussian(i32, i32);
-
-impl Gaussian {
-    fn add(self, other: Self) -> Self {
-        Self(self.0 + other.0, self.1 + other.1)
-    }
-
-    fn times(self, other: Self) -> Self {
-        Self(
-            self.0 * other.0 - self.1 * other.1,
-            self.1 * other.0 + self.0 * other.1,
-        )
-    }
-
-    fn norm_squared(self) -> i32 {
-        self.0 * self.0 + self.1 * self.1
-    }
-}
+#[path = "support/gaussian.rs"]
+mod gaussian;
+use gaussian::Gaussian;
 
 type Matrix = [[Gaussian; 2]; 2];
 const ZERO: Gaussian = Gaussian(0, 0);
