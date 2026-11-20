@@ -134,10 +134,10 @@ fn top_level_metadata() {
 fn covers_all_derivation_dag_nodes() {
     let dag = codex_check_common::dag().unwrap();
     let dag_ids: Vec<&str> = codex_check_common::dag_nodes(&dag).iter().filter_map(|n| n["id"].as_str()).collect();
-    assert_eq!(dag_ids.len(), 3670);
+    assert_eq!(dag_ids.len(), 3785);
     let c = catalog();
     let catalog_ids: BTreeSet<&str> = nodes(&c).keys().map(String::as_str).collect();
-    assert_eq!(catalog_ids.len(), 3670);
+    assert_eq!(catalog_ids.len(), 3785);
     assert_eq!(dag_ids.into_iter().collect::<BTreeSet<_>>(), catalog_ids);
 }
 
@@ -271,24 +271,26 @@ fn census_summary_arithmetic_consistency() {
     let status = |s: &str| nodes.values().filter(|x| x["tripartite_status"] == s).count();
 
     assert_eq!(n("total_nodes_audited"), nodes.len());
-    assert_eq!(n("total_nodes_audited"), 3670);
+    assert_eq!(n("total_nodes_audited"), 3785);
     let (perfected, cond, non) = (status("PERFECTED"), status("CONDITIONALLY_PERFECTED"), status("NON_PERFECTED"));
     assert_eq!(n("perfected_nodes"), perfected);
     assert_eq!(n("conditionally_perfected_nodes"), cond);
     assert_eq!(n("non_perfected_nodes"), non);
-    assert_eq!(perfected + cond + non, 3670);
+    assert_eq!(perfected + cond + non, 3785);
 
     let meta_only = nodes.values().filter(|x| x["current_coverage"]["meta_validation_only"] == true).count();
     assert_eq!(n("nodes_missing_standalone_rust_mechanization"), meta_only);
     // Six nodes retain only the Lean receipt runners. DER-340 adds the priced
-    // observation digest and Lean mutation checks.
-    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), 7);
+    // observation digest and Lean mutation checks. Eighteen recovered results bind historical Lean receipts.
+    assert_eq!(n("nodes_missing_standalone_rust_mechanization"), 29);
 
     let meta_only_scripts = [
         "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
         "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
         "code/rust/src/checks/checks_g09/tests/priced_observation_digests.rs",
         "code/rust/src/checks/checks_g09/tests/test_priced_observation_mutations.rs",
+        "code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs",
+        "code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs",
     ];
     let dag = codex_check_common::dag().unwrap();
     let (mut earlier, mut layer6) = (BTreeSet::new(), BTreeSet::new());

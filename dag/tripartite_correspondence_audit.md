@@ -1,17 +1,17 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 3710 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 3785 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (757 modules, 20165 theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 970 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 4203 Rust source files covering 432 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 331 nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes (192 nodes with every gated check verified by a receipt of its own run; 98 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (760 modules, 20227 theorems).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 1019 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 4364 Rust source files covering 458 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 331 nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes (192 nodes with every gated check verified by a receipt of its own run; 98 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 3710 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 772 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 2919 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 3785 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 772 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 2994 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
-- **Narrowest defensible claim**: All 772 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 432 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
-- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2511 remaining open bridge obligations.
+- **Narrowest defensible claim**: All 772 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 458 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
+- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2485 remaining open bridge obligations.
 
 ---
 
@@ -19,24 +19,24 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **3710** | 100.0% | Complete node population in `derivation_dag.json` |
-| **Perfected Nodes** | **772** | 20.8% | All three facets verified, unconditionally derived, zero open bridge dependencies |
+| **Total DAG Nodes** | **3785** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Perfected Nodes** | **772** | 20.4% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **19** | 0.5% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **2919** | 78.7% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
-| — *DERIVED (Non-Perfected)* | 218 | 5.9% | Derived nodes with an incomplete facet |
-| — *OWED (Supplied Premises and Choices)* | 43 | 1.2% | Priced host substrate, supplied modelling premises, and unfreezing choices |
-| — *OWED (Open Bridge Obligations)* | 2511 | 67.7% | Questions awaiting a checked result |
+| **Non-Perfected Nodes** | **2994** | 79.1% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
+| — *DERIVED (Non-Perfected)* | 293 | 7.7% | Derived nodes with an incomplete facet |
+| — *OWED (Supplied Premises and Choices)* | 43 | 1.1% | Priced host substrate, supplied modelling premises, and unfreezing choices |
+| — *OWED (Open Bridge Obligations)* | 2485 | 65.7% | Questions awaiting a checked result |
 | — *OWED (Checked Prices)* | 9 | 0.2% | Terms identified by receipt-backed derivations |
-| — *OWED (Discharged Historical Obligations)* | 128 | 3.5% | Historical records linked to checked results |
+| — *OWED (Discharged Historical Obligations)* | 154 | 4.1% | Historical records linked to checked results |
 | — *IMAGINED (Planned Stages)* | 10 | 0.3% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 959 derived + 3 partial | 2748 missing | 20165 theorems across 757 modules |
-| **Facet 2: Rust Mechanization** | 1009 derived + 82 owed (432 Rust-mechanized) | 2740 missing | 653 Rust checks + 4203 Rust kernel files (presence; 192/331 gated nodes with verified Rust execution receipts, 98 recorded under Python) |
-| **Facet 3: Mathematical Prose** | 3710 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 985 derived + 3 partial | 2797 missing | 20227 theorems across 760 modules |
+| **Facet 2: Rust Mechanization** | 1084 derived + 82 owed (458 Rust-mechanized) | 2766 missing | 657 Rust checks + 4364 Rust kernel files (presence; 192/331 gated nodes with verified Rust execution receipts, 98 recorded under Python) |
+| **Facet 3: Mathematical Prose** | 3785 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -50,7 +50,7 @@ Each node in the derivation DAG is evaluated under three criteria:
 
 - **`PERFECTED` (772 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (19 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `supplies_terms` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
-- **`NON_PERFECTED` (2919 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (2994 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
@@ -709,41 +709,41 @@ The nodes:
 | `DER-10565` | `CW-M16-QUERY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.SyntheticTrials` | 5 | `code/rust/tests/cw_synthetic_trials.rs` | `dag/derivations/cw_migration/der_10563_synthetic_trials.md` |
 | `DER-10566` | `CW-M16-RESERVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.SyntheticTrials` | 6 | `code/rust/tests/cw_synthetic_trials.rs` | `dag/derivations/cw_migration/der_10563_synthetic_trials.md` |
 | `DER-10567` | `CW-M16-GROWTH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.SyntheticTrials` | 5 | `code/rust/tests/cw_synthetic_trials.rs` | `dag/derivations/cw_migration/der_10563_synthetic_trials.md` |
-| `DER-10568` | `CW-M17-CATALOGUE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.UnitCatalogue` | 16 | `code/cognitive_warfare/tests/unit_catalogue.rs` | `dag/derivations/cw_migration/source/derivation_unit_catalogue.json` |
-| `DER-10569` | `CW-M18-FIXTURES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ObserverEditionFixtures` | 11 | `code/cognitive_warfare/tests/observer_edition_fixtures.rs` | `dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md` |
-| `DER-10570` | `CW-M19-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReportMemoryHorizonNotes` | 20 | `code/cognitive_warfare/tests/m19_report_memory_notes.rs` | `dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md` |
-| `DER-10571` | `CW-M20-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.QueryInterventionNotes` | 20 | `code/cognitive_warfare/tests/m20_query_intervention_notes.rs` | `dag/derivations/cw_migration/der_10571_query_intervention_notes.md` |
-| `DER-10572` | `CW-M21-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.DeficiencyRecoveryNotes` | 39 | `code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs` | `dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md` |
-| `DER-10573` | `CW-M22-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.GluingCycleRepairNotes` | 17 | `code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs` | `dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md` |
-| `DER-10574` | `CW-M23-PROGRAMME` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ProgrammeProtocols` | 18 | `code/cognitive_warfare/tests/m23_programme_protocols.rs` | `dag/derivations/cw_migration/der_10574_programme_protocols.md` |
-| `DER-10575` | `CW-M24-ADAPTIVE-QUERIES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.AdaptiveQueries` | 16 | `code/cognitive_warfare/tests/adaptive_queries.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10576` | `CW-M25-BOUNDED-LOSS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.BoundedLoss` | 151 | `code/cognitive_warfare/tests/bounded_loss.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10577` | `CW-M26-PAIRWISE-OBSTRUCTION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.PairwiseGlobalObstruction` | 3 | `code/cognitive_warfare/tests/constraint_triangle.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10578` | `CW-M27-CONTEXT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ContextGraphBoundary` | 36 | `code/cognitive_warfare/tests/context_graph_boundary.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10579` | `CW-M28-JOINT-STOP` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.JointReportStopping` | 14 | `code/cognitive_warfare/tests/joint_report_stopping.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10568` | `CW-M17-CATALOGUE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.UnitCatalogue` | 16 | `code/rust/src/cognitive_warfare/tests/unit_catalogue.rs` | `dag/derivations/cw_migration/source/derivation_unit_catalogue.json` |
+| `DER-10569` | `CW-M18-FIXTURES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ObserverEditionFixtures` | 11 | `code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs` | `dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md` |
+| `DER-10570` | `CW-M19-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReportMemoryHorizonNotes` | 20 | `code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs` | `dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md` |
+| `DER-10571` | `CW-M20-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.QueryInterventionNotes` | 20 | `code/rust/src/cognitive_warfare/tests/m20_query_intervention_notes.rs` | `dag/derivations/cw_migration/der_10571_query_intervention_notes.md` |
+| `DER-10572` | `CW-M21-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.DeficiencyRecoveryNotes` | 39 | `code/rust/src/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs` | `dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md` |
+| `DER-10573` | `CW-M22-READMES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.GluingCycleRepairNotes` | 17 | `code/rust/src/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs` | `dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md` |
+| `DER-10574` | `CW-M23-PROGRAMME` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ProgrammeProtocols` | 18 | `code/rust/src/cognitive_warfare/tests/m23_programme_protocols.rs` | `dag/derivations/cw_migration/der_10574_programme_protocols.md` |
+| `DER-10575` | `CW-M24-ADAPTIVE-QUERIES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.AdaptiveQueries` | 16 | `code/rust/src/cognitive_warfare/tests/adaptive_queries.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10576` | `CW-M25-BOUNDED-LOSS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.BoundedLoss` | 151 | `code/rust/src/cognitive_warfare/tests/bounded_loss.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10577` | `CW-M26-PAIRWISE-OBSTRUCTION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.PairwiseGlobalObstruction` | 3 | `code/rust/src/cognitive_warfare/tests/constraint_triangle.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10578` | `CW-M27-CONTEXT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ContextGraphBoundary` | 36 | `code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10579` | `CW-M28-JOINT-STOP` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.JointReportStopping` | 14 | `code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
 | `DER-10580` | `CW-M29-DIVERGENCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.Divergence` | 16 | `code/rust/tests/cw_divergence.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10581` | `CW-M30-REPLAY-OBS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayObserverContext` | 16 | `code/cognitive_warfare/tests/m30_replay_observer_context.rs` | `dag/derivations/cw_migration/der_10581_replay_observer_context.md` |
-| `DER-10582` | `CW-M31-REPLAY-INS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayInstitution` | 20 | `code/cognitive_warfare/tests/m31_replay_institution.rs` | `dag/derivations/cw_migration/der_10582_replay_institution.md` |
-| `DER-10583` | `CW-M32-REPLAY-DEC` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayDeceptionCorrection` | 24 | `code/cognitive_warfare/tests/m32_replay_deception_correction.rs` | `dag/derivations/cw_migration/der_10583_replay_deception_correction.md` |
-| `DER-10584` | `CW-M33-REPLAY-SIT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplaySituatedPractice` | 25 | `code/cognitive_warfare/tests/m33_replay_situated_practice.rs` | `dag/derivations/cw_migration/der_10584_replay_situated_practice.md` |
-| `DER-10585` | `CW-M34-REPLAY-MAT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayFiniteCover` | 27 | `code/cognitive_warfare/tests/m34_replay_finite_cover.rs` | `dag/derivations/cw_migration/der_10585_replay_finite_cover.md` |
-| `DER-10586` | `CW-M35-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ArchiveOwedCensus` | 9 | `code/cognitive_warfare/tests/m35_archive_owed_census.rs` | `dag/derivations/cw_migration/der_10586_archive_owed_census.md` |
-| `DER-10587` | `CW-M24-CAP-ELIMINATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.CapBoundedElimination` | 5 | `code/cognitive_warfare/tests/probabilistic_gluing.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10588` | `CW-M24-GUARDED-PLANNER` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner` | 5 | `code/cognitive_warfare/tests/certified_guarded_transition_planner.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10589` | `CW-M24-CHECKED-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.CheckedArchive` | 5 | `code/cognitive_warfare/tests/checked_archive.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10590` | `CW-M24-PREFIX-BUDGET` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.FinitePrefixBudget` | 2 | `code/cognitive_warfare/tests/prefix_budget.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10591` | `CW-M24-INTERVENTION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.InterventionPlanning` | 47 | `code/cognitive_warfare/tests/intervention_planning.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10592` | `CW-M24-MINIMUM-RSI` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.MinimumRSI` | 5 | `code/cognitive_warfare/tests/minimum_rsi.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10593` | `CW-M27-SUPPORT-GLUING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.FiniteSupportGluing` | 21 | `code/cognitive_warfare/tests/finite_support_gluing.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10594` | `CW-M28-LATENCY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.LatencyEndpoints` | 76 | `code/cognitive_warfare/tests/latency_endpoints.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10595` | `CW-M28-REPORT-FIBRES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReportFibers` | 28 | `code/cognitive_warfare/tests/distinguishing_update_words.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10596` | `CW-M28-GROUNDED-RANKING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReportGroundedRanking` | 40 | `code/cognitive_warfare/tests/report_grounded_ranking.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10597` | `CW-M28-SHARED-RANKING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.SharedReportRanking` | 20 | `code/cognitive_warfare/tests/shared_report_ranking.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10598` | `CW-M28-WHOLE-FIBRE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.WholeFiberAcceptance` | 3 | `code/cognitive_warfare/tests/whole_fiber.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10599` | `CW-M29-FIBRE-MINIMAX` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.FiberMinimax` | 3 | `code/cognitive_warfare/tests/fiber_minimax.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10600` | `CW-M29-INQUIRY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.InquiryBoundary` | 8 | `code/cognitive_warfare/tests/inquiry_boundary.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10602` | `CW-M29-PROOF-KNOWLEDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ProofKnowledgeObligations` | 5 | `code/cognitive_warfare/tests/proof_obligations.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
-| `DER-10603` | `CIV-01-WITNESS-INDEPENDENCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.TestCiv.WitnessIndependence` | 36 | `code/cognitive_warfare/tests/witness_independence.rs` | `dag/derivations/test_civ/der_10603_witness_independence.md` |
+| `DER-10581` | `CW-M30-REPLAY-OBS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayObserverContext` | 16 | `code/rust/src/cognitive_warfare/tests/m30_replay_observer_context.rs` | `dag/derivations/cw_migration/der_10581_replay_observer_context.md` |
+| `DER-10582` | `CW-M31-REPLAY-INS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayInstitution` | 20 | `code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs` | `dag/derivations/cw_migration/der_10582_replay_institution.md` |
+| `DER-10583` | `CW-M32-REPLAY-DEC` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayDeceptionCorrection` | 24 | `code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs` | `dag/derivations/cw_migration/der_10583_replay_deception_correction.md` |
+| `DER-10584` | `CW-M33-REPLAY-SIT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplaySituatedPractice` | 25 | `code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs` | `dag/derivations/cw_migration/der_10584_replay_situated_practice.md` |
+| `DER-10585` | `CW-M34-REPLAY-MAT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReplayFiniteCover` | 27 | `code/rust/src/cognitive_warfare/tests/m34_replay_finite_cover.rs` | `dag/derivations/cw_migration/der_10585_replay_finite_cover.md` |
+| `DER-10586` | `CW-M35-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ArchiveOwedCensus` | 9 | `code/rust/src/cognitive_warfare/tests/m35_archive_owed_census.rs` | `dag/derivations/cw_migration/der_10586_archive_owed_census.md` |
+| `DER-10587` | `CW-M24-CAP-ELIMINATION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.CapBoundedElimination` | 5 | `code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10588` | `CW-M24-GUARDED-PLANNER` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner` | 5 | `code/rust/src/cognitive_warfare/tests/certified_guarded_transition_planner.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10589` | `CW-M24-CHECKED-ARCHIVE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.CheckedArchive` | 5 | `code/rust/src/cognitive_warfare/tests/checked_archive.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10590` | `CW-M24-PREFIX-BUDGET` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.FinitePrefixBudget` | 2 | `code/rust/src/cognitive_warfare/tests/prefix_budget.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10591` | `CW-M24-INTERVENTION` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.InterventionPlanning` | 47 | `code/rust/src/cognitive_warfare/tests/intervention_planning.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10592` | `CW-M24-MINIMUM-RSI` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.MinimumRSI` | 5 | `code/rust/src/cognitive_warfare/tests/minimum_rsi.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10593` | `CW-M27-SUPPORT-GLUING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.FiniteSupportGluing` | 21 | `code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10594` | `CW-M28-LATENCY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.LatencyEndpoints` | 76 | `code/rust/src/cognitive_warfare/tests/latency_endpoints.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10595` | `CW-M28-REPORT-FIBRES` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReportFibers` | 28 | `code/rust/src/cognitive_warfare/tests/distinguishing_update_words.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10596` | `CW-M28-GROUNDED-RANKING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ReportGroundedRanking` | 40 | `code/rust/src/cognitive_warfare/tests/report_grounded_ranking.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10597` | `CW-M28-SHARED-RANKING` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.SharedReportRanking` | 20 | `code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10598` | `CW-M28-WHOLE-FIBRE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.WholeFiberAcceptance` | 3 | `code/rust/src/cognitive_warfare/tests/whole_fiber.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10599` | `CW-M29-FIBRE-MINIMAX` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.FiberMinimax` | 3 | `code/rust/src/cognitive_warfare/tests/fiber_minimax.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10600` | `CW-M29-INQUIRY` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.InquiryBoundary` | 8 | `code/rust/src/cognitive_warfare/tests/inquiry_boundary.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10602` | `CW-M29-PROOF-KNOWLEDGE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.Source.ProofKnowledgeObligations` | 5 | `code/rust/src/cognitive_warfare/tests/proof_obligations.rs` | `dag/derivations/cw_migration/der_10568_bulk_registration.md` |
+| `DER-10603` | `CIV-01-WITNESS-INDEPENDENCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.TestCiv.WitnessIndependence` | 36 | `code/rust/src/cognitive_warfare/tests/witness_independence.rs` | `dag/derivations/test_civ/der_10603_witness_independence.md` |
 | `DER-11000` | `PEEL-ONE-FORM` | `9_COMPUTATION_AND_COMPLEXITY` | `Computation.PeelOneForm` | 18 | `code/rust/src/checks/checks_g07/tests/test_peel_one_form.rs` | `dag/derivations/07_computation/der_11000_peel_one_form.md` |
 | `DER-11010` | `SEQUENTIAL-RETENTION-CONFLICT-GRAPH` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `WitnessedDifference.SequentialRetention` | 19 | `code/rust/src/checks/checks_g07/tests/test_sequential_retention.rs` | `dag/derivations/09_information/der_11010_sequential_retention.md` |
 | `DER-704` | `UNORDERED-POINTING-INITIALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `WitnessedDifference.UnorderedPointing` | 7 | `code/rust/src/checks/checks_g02/src/unordered_pointing.rs` | `dag/derivations/01_pregenesis/der_704_unordered_pointing.md` |
@@ -784,7 +784,7 @@ The nodes:
 | `DER-12305` | `UNIT-OF-THE-SQUARE-READOUT` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.UnitCalibration` | 15 | `code/rust/src/checks/checks_g07/tests/test_mixing_classification.rs` | `dag/derivations/12_l1_to_l2/der_12305_unit_calibration.md` |
 | `DER-13002` | `REPORT-DESCENT` | `5_INTERNAL_METATHEORY` | `Reasoning.ReportDescent` | 16 | `code/rust/src/checks/checks_g03/tests/test_report_descent.rs` | `dag/derivations/12_reasoning/der_13002_report_descent.md` |
 | `DER-13003` | `WALK-HOLONOMY` | `5_INTERNAL_METATHEORY` | `Reasoning.WalkHolonomy` | 16 | `code/rust/src/checks/checks_g03/tests/test_report_descent.rs` | `dag/derivations/12_reasoning/der_13002_report_descent.md` |
-| `DER-10604` | `CIV-02-IDENTITY-ACROSS-PRESENTATIONS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.TestCiv.IdentityAcrossPresentations` | 6 | `code/cognitive_warfare/tests/identity_across_presentations.rs` | `dag/derivations/test_civ/der_10604_identity_across_presentations.md` |
+| `DER-10604` | `CIV-02-IDENTITY-ACROSS-PRESENTATIONS` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | `CognitiveWarfare.TestCiv.IdentityAcrossPresentations` | 6 | `code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs` | `dag/derivations/test_civ/der_10604_identity_across_presentations.md` |
 | `DER-13004` | `REPORT-CLOSURE` | `5_INTERNAL_METATHEORY` | `Reasoning.ReportClosure` | 12 | `code/rust/src/checks/checks_g03/tests/test_report_closure.rs` | `dag/derivations/12_reasoning/der_13004_report_closure.md` |
 | `DER-12306` | `GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.GaussianReadout` | 179 | `code/rust/src/checks/checks_g07/tests/test_gaussian_readout.rs` | `dag/derivations/12_l1_to_l2/der_12306_gaussian_readout.md` |
 | `DER-12307` | `INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `WitnessedDifference.InnerBookkeeping` | 41 | `code/rust/src/checks/checks_g07/tests/test_inner_bookkeeping.rs` | `dag/derivations/12_l1_to_l2/der_12307_inner_bookkeeping.md` |
@@ -906,11 +906,11 @@ These 19 nodes have complete Lean 4 formalizations, executable Rust checks, and 
 
 ---
 
-## Section 3: Non-Perfected Nodes (2919 Nodes)
+## Section 3: Non-Perfected Nodes (2994 Nodes)
 
-The 2919 non-perfected nodes include the following records.
+The 2994 non-perfected nodes include the following records.
 
-### Group 3.1: DERIVED Nodes with an Incomplete Facet (218 Nodes)
+### Group 3.1: DERIVED Nodes with an Incomplete Facet (293 Nodes)
 
 | Node ID | Code | Mechanization | Prose Ref | Non-Perfection Rationale |
 |---|---|---|---|---|
@@ -1064,7 +1064,7 @@ The 2919 non-perfected nodes include the following records.
 | `DER-16037` | `LGGR-C37-INTEGER-TWO-POINT-OPTIMUM-IS-THE-CEILING` | `code/rust/tests/lggr/archive_review.rs` | `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md` | Rust-only evidence (DER-16037); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
 | `DER-16038` | `LGGR-CONSTRUCTIVE-LEAN-INVENTORY-AND-KERNELS` | `code/rust/tests/lggr/archive_review.rs` | `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md` | Rust-only evidence (DER-16038); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
 | `DER-10605` | `CW-AST03-CAPABILITY-ADEQUACY` |  | `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md` | Lacks Rust mechanization: no Rust check is registered. |
-| `DER-10606` | `CW-AST06-PAIRED-SOURCE-CONTROL` | `code/cognitive_warfare/tests/blind_source_strong_control.rs` | `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md`, `experiments/institutional_dark_age/receipts/ast06_strong_comparison.json` | Rust-only evidence (DER-10606); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-10606` | `CW-AST06-PAIRED-SOURCE-CONTROL` | `code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs` | `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md`, `experiments/institutional_dark_age/receipts/ast06_strong_comparison.json` | Rust-only evidence (DER-10606); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
 | `DER-10607` | `CW-DISTINCT-VOICE-SUPPRESSION` |  | `experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md`, `experiments/institutional_dark_age/lean4/SourceAudit.lean` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-15100` | `TFQM-VARIETY-GRAPH-SMALL-GRAPHS` |  | `dag/derivations/integration/tfqm/variety_graph.md` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-15101` | `TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM` |  | `dag/derivations/integration/tfqm/classical_action_wave.md` | Lacks Rust mechanization: no Rust check is registered. |
@@ -1132,6 +1132,81 @@ The 2919 non-perfected nodes include the following records.
 | `DER-16237` | `STACKCOUNTING` |  | `dag/derivations/08_spine/obligation_derivations/computation.md` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-16238` | `UNARYWITNESSBUDGET` |  | `dag/derivations/08_spine/obligation_derivations/computation.md` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-16239` | `TAPEWITNESSGUARD` |  | `dag/derivations/08_spine/obligation_derivations/computation.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16300` | `READY-INTAKE-119` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16301` | `READY-INTAKE-3001` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16302` | `READY-INTAKE-3002` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16303` | `READY-INTAKE-3003` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json` | Rust-only evidence (DER-16303); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16304` | `READY-INTAKE-3005` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16350` | `READY-INTAKE-3006` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16305` | `READY-INTAKE-3007` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16306` | `READY-INTAKE-3009` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16307` | `READY-INTAKE-3019` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `dag/derivations/evidence/chsh_norm_admission/verification.json` | Rust-only evidence (DER-16307); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16308` | `READY-INTAKE-3021` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `dag/derivations/evidence/chsh_norm_admission/verification.json` | Rust-only evidence (DER-16308); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16309` | `READY-INTAKE-3023` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json` | Rust-only evidence (DER-16309); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16310` | `READY-INTAKE-3024` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json` | Rust-only evidence (DER-16310); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16312` | `READY-INTAKE-3026` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16313` | `READY-INTAKE-3027` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16314` | `READY-INTAKE-3028` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16315` | `READY-INTAKE-3029` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16316` | `READY-INTAKE-3030` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16317` | `READY-INTAKE-3031` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16318` | `READY-INTAKE-3032` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16319` | `READY-INTAKE-3033` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16320` | `READY-INTAKE-3034` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16321` | `READY-INTAKE-3035` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16322` | `READY-INTAKE-3036` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16323` | `READY-INTAKE-3037` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16324` | `READY-INTAKE-3038` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16325` | `READY-INTAKE-3039` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16326` | `READY-INTAKE-3040` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16327` | `READY-INTAKE-3041` |  | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16328` | `READY-INTAKE-3042` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json` | Rust-only evidence (DER-16328); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16329` | `READY-INTAKE-3043` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json` | Rust-only evidence (DER-16329); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16330` | `READY-INTAKE-3044` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16330); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16331` | `READY-INTAKE-3045` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16331); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16332` | `READY-INTAKE-3046` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16332); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16333` | `READY-INTAKE-3047` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16333); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16334` | `READY-INTAKE-3048` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16334); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16335` | `READY-INTAKE-3049` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16335); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16336` | `READY-INTAKE-3050` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16336); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16337` | `READY-INTAKE-3051` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16337); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16338` | `READY-INTAKE-3052` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16338); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16339` | `READY-INTAKE-3053` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16339); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16340` | `READY-INTAKE-3054` | `code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json`, `atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json` | Rust-only evidence (DER-16340); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16341` | `READY-INTAKE-3055` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16341); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16342` | `READY-INTAKE-3056` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16342); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16343` | `READY-INTAKE-3058` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16343); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16344` | `READY-INTAKE-3059` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16344); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16345` | `READY-INTAKE-3061` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16345); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16346` | `READY-INTAKE-3062` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16346); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16347` | `READY-INTAKE-3063` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16347); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16348` | `READY-INTAKE-3066` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16348); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16349` | `READY-INTAKE-3068` | `code/rust/tfqm/tests/ready_intake.rs` | `dag/derivations/integration/ready_intake_50/README.md`, `dag/derivations/integration/ready_intake_50/verified_results.json` | Rust-only evidence (DER-16349); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16351` | `READY-FOLLOWUP-3069` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16351); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16352` | `READY-FOLLOWUP-3070` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16352); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16353` | `READY-FOLLOWUP-3071` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16353); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16354` | `READY-FOLLOWUP-3072` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16354); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16355` | `READY-FOLLOWUP-3073` | `code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json`, `dag/derivations/integration/ready_intake_25/qi3_lean_replay.json` | Rust-only evidence (DER-16355); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16356` | `READY-FOLLOWUP-3074` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json`, `atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md` | Rust-only evidence (DER-16356); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16357` | `READY-FOLLOWUP-3075` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16357); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16358` | `READY-FOLLOWUP-3077` | `code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json`, `atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json` | Rust-only evidence (DER-16358); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16359` | `READY-FOLLOWUP-3078` |  | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16360` | `READY-FOLLOWUP-3079` | `code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json`, `dag/derivations/integration/ready_intake_25/iso_replay.json`, `dag/derivations/integration/ready_intake_25/replay_census.py` | Rust-only evidence (DER-16360); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16361` | `READY-FOLLOWUP-3080` | `code/rust/src/checks/checks_g08/tests/test_ready_followup_evidence.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json`, `dag/derivations/integration/ready_intake_25/iso_replay.json`, `dag/derivations/integration/ready_intake_25/replay_census.py` | Rust-only evidence (DER-16361); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16362` | `READY-FOLLOWUP-3081` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16362); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16363` | `READY-FOLLOWUP-3082` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16363); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16364` | `READY-FOLLOWUP-3083` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16364); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16365` | `READY-FOLLOWUP-3084` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16365); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16366` | `READY-FOLLOWUP-3085` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16366); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16367` | `READY-FOLLOWUP-3086` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16367); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16368` | `READY-FOLLOWUP-3087` |  | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16369` | `READY-FOLLOWUP-3088` |  | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16370` | `READY-FOLLOWUP-3089` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16370); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16371` | `READY-FOLLOWUP-3090` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16371); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16372` | `READY-FOLLOWUP-3091` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16372); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16373` | `READY-FOLLOWUP-3092` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16373); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16374` | `READY-FOLLOWUP-3093` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16374); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
+| `DER-16375` | `READY-FOLLOWUP-3094` | `code/rust/tfqm/tests/ready_followup.rs` | `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.json` | Rust-only evidence (DER-16375); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose. |
 
 ### Group 3.2: OWED Supplied Premises and Choices (43 Nodes)
 
@@ -1155,7 +1230,7 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-8113` | `LGGR-CHOICE-BEARING-LEAN-DECLARATIONS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8113). Functions as an admitted foundation rather than a derived theorem. |
 | `OWE-8040` | `CW-AST06-FIXTURE-TERMS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8040). Functions as an admitted foundation rather than a derived theorem. |
 
-### Group 3.3: OWED Open Bridge Obligations (2511 Nodes)
+### Group 3.3: OWED Open Bridge Obligations (2485 Nodes)
 
 | Node ID | Code | Layer | Lean Status | Rust Checks | Primary Open Bridge Problem |
 |---|---|---|---|---|---|
@@ -1170,41 +1245,18 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-117` | `EXT-WITNESS-SELD-ADMISSION` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-117). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-200` | `SPINE-R12-PRICING-PRINCIPLES-HOST-STATUS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-200). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-350` | `SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-350). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-119). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-121` | `ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-121). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-205` | `LGGR-F4-REAL-GIBBS-WEIGHT` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-205). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3000` | `INTAKE-HUB-2026-11-16` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3000). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3001` | `INTAKE-3001` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3001). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3002` | `INTAKE-3002` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3002). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3003` | `INTAKE-3003` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3003). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3004` | `INTAKE-3004` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3004). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3005` | `INTAKE-3005` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3005). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3006` | `INTAKE-3006` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3006). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3007` | `INTAKE-3007` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3007). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3008` | `INTAKE-3008` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3008). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3009` | `INTAKE-3009` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3009). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3019` | `INTAKE-3019` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3019). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3020` | `INTAKE-3020` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3020). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3021` | `INTAKE-3021` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3021). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3023` | `INTAKE-3023` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3023). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3024` | `INTAKE-3024` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3024). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3025` | `INTAKE-3025` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3025). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3026` | `INTAKE-3026` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3026). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3027` | `INTAKE-3027` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3027). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3028` | `INTAKE-3028` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3028). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3029` | `INTAKE-3029` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3029). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3030` | `INTAKE-3030` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3030). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3031` | `INTAKE-3031` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3031). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3032` | `INTAKE-3032` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3032). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3033` | `INTAKE-3033` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3033). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3034` | `INTAKE-3034` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3034). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3035` | `INTAKE-3035` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3035). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3036` | `INTAKE-3036` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3036). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3037` | `INTAKE-3037` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3037). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3038` | `INTAKE-3038` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3038). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3039` | `INTAKE-3039` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3039). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3040` | `INTAKE-3040` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3040). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3041` | `INTAKE-3041` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3041). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3042` | `INTAKE-3042` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3042). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3043` | `INTAKE-3043` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3043). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3044` | `INTAKE-3044` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3044). Awaiting constructive discharge or minimal-premise reduction. |
@@ -1241,7 +1293,6 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-3075` | `INTAKE-3075` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3075). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3076` | `INTAKE-3076` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3076). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3077` | `INTAKE-3077` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3077). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3078` | `INTAKE-3078` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3078). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3079` | `INTAKE-3079` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3079). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3080` | `INTAKE-3080` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3080). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3081` | `INTAKE-3081` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3081). Awaiting constructive discharge or minimal-premise reduction. |
@@ -1250,8 +1301,6 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-3084` | `INTAKE-3084` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3084). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3085` | `INTAKE-3085` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3085). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3086` | `INTAKE-3086` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3086). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3087` | `INTAKE-3087` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3087). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3088` | `INTAKE-3088` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3088). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3089` | `INTAKE-3089` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3089). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3090` | `INTAKE-3090` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3090). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3091` | `INTAKE-3091` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3091). Awaiting constructive discharge or minimal-premise reduction. |
@@ -3651,7 +3700,7 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-8031` | `CW-M16-PROSE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | None | Open bridge proof obligation (OWE-8031). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-8035` | `CIV-01-FUEL-BOUND` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | None | Open bridge proof obligation (OWE-8035). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-8032` | `CW-RAT-LEAN-OWED` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | None | Open bridge proof obligation (OWE-8032). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-8033` | `CW-PY-REPLAY-PORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | `code/cognitive_warfare/tests/papers_009_011.rs` | Open bridge proof obligation (OWE-8033). Awaiting constructive discharge or minimal-premise reduction. |
+| `OWE-8033` | `CW-PY-REPLAY-PORT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | `code/rust/src/cognitive_warfare/tests/papers_009_011.rs` | Open bridge proof obligation (OWE-8033). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-8034` | `CW-M29-INSTITUTION-RECEIPT` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | None | Open bridge proof obligation (OWE-8034). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-9300` | `FOLD-TRANSPORT-RULE` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-9300). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-10700` | `BOX-ANGLE-TERMS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-10700). Awaiting constructive discharge or minimal-premise reduction. |
@@ -3685,7 +3734,7 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-47` | `DER-14703` | `not_isIntegerThread_thirdThread`, `thirdThread_prefix_indistinguishable`, `not_twoAdicContinuous_mod3Generator`, `discreteContinuous_all` |
 | `OWE-116` | `DER-16113` | `column_permutation`, `outside_horizon_correction`, `annulus_restriction_exact_iff`, `one_visible_one_outside` |
 
-### Group 3.4: OWED Discharged Historical Obligations (128 Nodes)
+### Group 3.4: OWED Discharged Historical Obligations (154 Nodes)
 
 | Node ID | Checked Discharge | Prose References |
 |---|---|---|
@@ -3742,7 +3791,13 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-206` | Historical proof obligation. Checked discharge: DER-16100. | `dag/derivations/08_spine/codex_spine.md`, `dag/derivations/08_spine/der_14200_code_universe_stage2.md`, `experiments/README.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md` |
 | `OWE-202` | Historical proof obligation. Checked discharge: DER-800. | `dag/derivations/08_spine/codex_spine.md`, `dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md` |
 | `OWE-120` | Historical proof obligation. Checked discharge: DER-16112. | `dag/derivations/06_wdp/notes/wdp_action_continuum_owed.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md` |
+| `OWE-119` | Historical proof obligation. Checked discharge: DER-16300. | `dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md`, `dag/derivations/integration/ready_intake_50/README.md` |
 | `OWE-204` | Historical proof obligation. Checked discharge: DER-9125. | `dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md`, `dag/derivations/08_spine/obligation_derivations/external_hosts.md` |
+| `OWE-3001` | Historical proof obligation. Checked discharge: DER-16301. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3002` | Historical proof obligation. Checked discharge: DER-16302. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3005` | Historical proof obligation. Checked discharge: DER-16304. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3007` | Historical proof obligation. Checked discharge: DER-16305. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3009` | Historical proof obligation. Checked discharge: DER-16306. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md`, `dag/derivations/integration/ready_intake_50/README.md` |
 | `OWE-3010` | Historical proof obligation. Checked discharge: DER-704. | `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` |
 | `OWE-3011` | Historical proof obligation. Checked discharge: DER-704. | `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` |
 | `OWE-3012` | Historical proof obligation. Checked discharge: DER-11514. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md` |
@@ -3753,6 +3808,26 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-3017` | Historical proof obligation. Checked discharge: DER-11514. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_readme.md` |
 | `OWE-3018` | Historical proof obligation. Checked discharge: DER-11514. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_readme.md` |
 | `OWE-3022` | Historical proof obligation. Checked discharge: DER-16204. | `dag/derivations/06_wdp/lggr_forest_handoff/README.md`, `dag/derivations/08_spine/obligation_derivations/repair.md` |
+| `OWE-3025` | Historical proof obligation. Checked discharge: DER-9711, DER-9712, DER-9715, DER-9717, DER-9718. | `dag/derivations/integration/lggr_recovery_batch_01/README.md`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3026` | Historical proof obligation. Checked discharge: DER-16312. | `dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3027` | Historical proof obligation. Checked discharge: DER-16313. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RefinedSums.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3028` | Historical proof obligation. Checked discharge: DER-16314. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3029` | Historical proof obligation. Checked discharge: DER-16315. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3030` | Historical proof obligation. Checked discharge: DER-16316. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3031` | Historical proof obligation. Checked discharge: DER-16317. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3032` | Historical proof obligation. Checked discharge: DER-16318. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3033` | Historical proof obligation. Checked discharge: DER-16319. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3034` | Historical proof obligation. Checked discharge: DER-16320. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3035` | Historical proof obligation. Checked discharge: DER-16321. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3036` | Historical proof obligation. Checked discharge: DER-16322. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3037` | Historical proof obligation. Checked discharge: DER-16323. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3038` | Historical proof obligation. Checked discharge: DER-16324. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3039` | Historical proof obligation. Checked discharge: DER-16325. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3040` | Historical proof obligation. Checked discharge: DER-16326. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3041` | Historical proof obligation. Checked discharge: DER-16327. | `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean`, `dag/derivations/integration/ready_intake_50/README.md` |
+| `OWE-3078` | Historical proof obligation. Checked discharge: DER-16359. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_25/README.md` |
+| `OWE-3087` | Historical proof obligation. Checked discharge: DER-16368. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_25/README.md` |
+| `OWE-3088` | Historical proof obligation. Checked discharge: DER-16369. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_25/README.md` |
 | `OWE-3197` | Historical proof obligation. Checked discharge: DER-705. | `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` |
 | `OWE-3198` | Historical proof obligation. Checked discharge: DER-705. | `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` |
 | `OWE-3199` | Historical proof obligation. Checked discharge: DER-705. | `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` |
@@ -3835,7 +3910,7 @@ The 2919 non-perfected nodes include the following records.
 
 ---
 
-## Section 4: Comprehensive Master Table of All 3710 DAG Nodes
+## Section 4: Comprehensive Master Table of All 3785 DAG Nodes
 
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Rust Checks | Classification |
 |---|---|---|---|---|---:|---|---|
@@ -4368,7 +4443,7 @@ The 2919 non-perfected nodes include the following records.
 | `DER-348` | `ACT-RELABEL-NOETHER` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.RelabelNoether` | 10 | 3 scripts | `PERFECTED` |
 | `OWE-120` | `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-363` | `COMP-FIXED-BASIS-FIT-EXACT-FIXTURE` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 2 scripts | `NON_PERFECTED` |
-| `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-119` | `COMP-PRESENTATION-FAMILY-SEARCH-HARDNESS-OPEN` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-364` | `LGGR-I-B2-EXACT-FIVE-TRACE-IMPORT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFiveTrace` | 15 | 3 scripts | `PERFECTED` |
 | `DER-365` | `LGGR-I-B2-BYTE-PRESERVED-SOURCE-LEAF` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.LggrIFiveTraceSource` | 7 | 2 scripts | `PERFECTED` |
 | `DER-366` | `WDP-OBSERVER-READOUT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.ObserverReadout` | 4 | 2 scripts | `PERFECTED` |
@@ -4521,15 +4596,15 @@ The 2919 non-perfected nodes include the following records.
 | `DER-9817` | `BOOKED-PHASE-SCALED-UNITARITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `BookedPhase.Unitarity` | 31 | 2 scripts | `PERFECTED` |
 | `DER-9818` | `BOOKED-PHASE-CHECKED-EQUIVALENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `BookedPhase.Checked` | 20 | 2 scripts | `PERFECTED` |
 | `OWE-3000` | `INTAKE-HUB-2026-11-16` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3001` | `INTAKE-3001` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3002` | `INTAKE-3002` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3001` | `INTAKE-3001` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3002` | `INTAKE-3002` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3003` | `INTAKE-3003` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3004` | `INTAKE-3004` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3005` | `INTAKE-3005` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3005` | `INTAKE-3005` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3006` | `INTAKE-3006` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3007` | `INTAKE-3007` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3007` | `INTAKE-3007` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3008` | `INTAKE-3008` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3009` | `INTAKE-3009` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3009` | `INTAKE-3009` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3010` | `INTAKE-3010` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3011` | `INTAKE-3011` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3012` | `INTAKE-3012` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -4545,23 +4620,23 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-3022` | `INTAKE-3022` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3023` | `INTAKE-3023` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3024` | `INTAKE-3024` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3025` | `INTAKE-3025` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3026` | `INTAKE-3026` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3027` | `INTAKE-3027` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3028` | `INTAKE-3028` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3029` | `INTAKE-3029` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3030` | `INTAKE-3030` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3031` | `INTAKE-3031` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3032` | `INTAKE-3032` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3033` | `INTAKE-3033` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3034` | `INTAKE-3034` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3035` | `INTAKE-3035` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3036` | `INTAKE-3036` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3037` | `INTAKE-3037` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3038` | `INTAKE-3038` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3039` | `INTAKE-3039` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3040` | `INTAKE-3040` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3041` | `INTAKE-3041` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3025` | `INTAKE-3025` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3026` | `INTAKE-3026` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3027` | `INTAKE-3027` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3028` | `INTAKE-3028` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3029` | `INTAKE-3029` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3030` | `INTAKE-3030` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3031` | `INTAKE-3031` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3032` | `INTAKE-3032` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3033` | `INTAKE-3033` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3034` | `INTAKE-3034` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3035` | `INTAKE-3035` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3036` | `INTAKE-3036` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3037` | `INTAKE-3037` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3038` | `INTAKE-3038` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3039` | `INTAKE-3039` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3040` | `INTAKE-3040` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3041` | `INTAKE-3041` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3042` | `INTAKE-3042` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3043` | `INTAKE-3043` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3044` | `INTAKE-3044` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -4598,7 +4673,7 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-3075` | `INTAKE-3075` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3076` | `INTAKE-3076` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3077` | `INTAKE-3077` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3078` | `INTAKE-3078` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3078` | `INTAKE-3078` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3079` | `INTAKE-3079` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3080` | `INTAKE-3080` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3081` | `INTAKE-3081` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -4607,8 +4682,8 @@ The 2919 non-perfected nodes include the following records.
 | `OWE-3084` | `INTAKE-3084` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3085` | `INTAKE-3085` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3086` | `INTAKE-3086` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3087` | `INTAKE-3087` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3088` | `INTAKE-3088` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3087` | `INTAKE-3087` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3088` | `INTAKE-3088` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3089` | `INTAKE-3089` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3090` | `INTAKE-3090` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3091` | `INTAKE-3091` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -7549,26 +7624,101 @@ The 2919 non-perfected nodes include the following records.
 | `DER-16237` | `STACKCOUNTING` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.StackCounting` | 3 | 0 scripts | `NON_PERFECTED` |
 | `DER-16238` | `UNARYWITNESSBUDGET` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.UnaryWitnessBudget` | 12 | 0 scripts | `NON_PERFECTED` |
 | `DER-16239` | `TAPEWITNESSGUARD` | `DERIVED` | `LEAN4_VERIFIED` | `Computation.TapeWitnessGuard` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-16300` | `READY-INTAKE-119` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyIntake` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16301` | `READY-INTAKE-3001` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyIntake` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16302` | `READY-INTAKE-3002` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyIntake` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16303` | `READY-INTAKE-3003` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16304` | `READY-INTAKE-3005` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyIntake` | 4 | 0 scripts | `NON_PERFECTED` |
+| `DER-16350` | `READY-INTAKE-3006` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyIntake` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16305` | `READY-INTAKE-3007` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyIntake` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16306` | `READY-INTAKE-3009` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyIntake` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16307` | `READY-INTAKE-3019` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16308` | `READY-INTAKE-3021` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16309` | `READY-INTAKE-3023` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16310` | `READY-INTAKE-3024` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16312` | `READY-INTAKE-3026` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16313` | `READY-INTAKE-3027` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 6 | 0 scripts | `NON_PERFECTED` |
+| `DER-16314` | `READY-INTAKE-3028` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 4 | 0 scripts | `NON_PERFECTED` |
+| `DER-16315` | `READY-INTAKE-3029` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16316` | `READY-INTAKE-3030` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16317` | `READY-INTAKE-3031` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16318` | `READY-INTAKE-3032` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16319` | `READY-INTAKE-3033` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16320` | `READY-INTAKE-3034` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 5 | 0 scripts | `NON_PERFECTED` |
+| `DER-16321` | `READY-INTAKE-3035` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16322` | `READY-INTAKE-3036` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16323` | `READY-INTAKE-3037` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 3 | 0 scripts | `NON_PERFECTED` |
+| `DER-16324` | `READY-INTAKE-3038` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 4 | 0 scripts | `NON_PERFECTED` |
+| `DER-16325` | `READY-INTAKE-3039` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16326` | `READY-INTAKE-3040` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16327` | `READY-INTAKE-3041` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RecoveredPassages` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16328` | `READY-INTAKE-3042` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16329` | `READY-INTAKE-3043` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16330` | `READY-INTAKE-3044` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16331` | `READY-INTAKE-3045` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16332` | `READY-INTAKE-3046` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16333` | `READY-INTAKE-3047` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16334` | `READY-INTAKE-3048` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16335` | `READY-INTAKE-3049` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16336` | `READY-INTAKE-3050` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16337` | `READY-INTAKE-3051` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16338` | `READY-INTAKE-3052` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16339` | `READY-INTAKE-3053` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16340` | `READY-INTAKE-3054` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16341` | `READY-INTAKE-3055` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16342` | `READY-INTAKE-3056` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16343` | `READY-INTAKE-3058` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16344` | `READY-INTAKE-3059` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16345` | `READY-INTAKE-3061` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16346` | `READY-INTAKE-3062` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16347` | `READY-INTAKE-3063` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16348` | `READY-INTAKE-3066` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16349` | `READY-INTAKE-3068` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16351` | `READY-FOLLOWUP-3069` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16352` | `READY-FOLLOWUP-3070` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16353` | `READY-FOLLOWUP-3071` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16354` | `READY-FOLLOWUP-3072` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16355` | `READY-FOLLOWUP-3073` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16356` | `READY-FOLLOWUP-3074` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16357` | `READY-FOLLOWUP-3075` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16358` | `READY-FOLLOWUP-3077` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16359` | `READY-FOLLOWUP-3078` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyFollowup` | 2 | 0 scripts | `NON_PERFECTED` |
+| `DER-16360` | `READY-FOLLOWUP-3079` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16361` | `READY-FOLLOWUP-3080` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16362` | `READY-FOLLOWUP-3081` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16363` | `READY-FOLLOWUP-3082` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16364` | `READY-FOLLOWUP-3083` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16365` | `READY-FOLLOWUP-3084` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16366` | `READY-FOLLOWUP-3085` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16367` | `READY-FOLLOWUP-3086` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16368` | `READY-FOLLOWUP-3087` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyFollowup` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-16369` | `READY-FOLLOWUP-3088` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ReadyFollowup` | 6 | 0 scripts | `NON_PERFECTED` |
+| `DER-16370` | `READY-FOLLOWUP-3089` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16371` | `READY-FOLLOWUP-3090` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16372` | `READY-FOLLOWUP-3091` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16373` | `READY-FOLLOWUP-3092` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16374` | `READY-FOLLOWUP-3093` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `DER-16375` | `READY-FOLLOWUP-3094` | `DERIVED` | `RUST_VERIFIED` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 757 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 20165 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 757 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 760 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
+- **Total Theorems Audited**: 20227 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 760 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt at its registered DAG artifact path matching the source file SHA-256 and direct import hashes.
-- **Coverage**: 959 of 1009 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 50 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`).
+- **Coverage**: 985 of 1084 DERIVED nodes bind to verified Lean theorems. 3 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 99 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`).
 
 ### 5.2 Rust Mechanization Facet
-- **Rust Checks**: 653 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 970 nodes. The audit does not execute them; 955 nodes have ungated checks with no execution evidence recorded here.
-- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (4203 Rust files total, covering 432 nodes), verified via `dag/derivations/integration/verification/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
+- **Rust Checks**: 657 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 1019 nodes. The audit does not execute them; 1004 nodes have ungated checks with no execution evidence recorded here.
+- **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (4364 Rust files total, covering 458 nodes), verified via `dag/derivations/integration/verification/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
-- **Coverage**: 888 of 1009 DERIVED nodes list Rust checks (432 nodes also carry Rust kernel suites or `rust_modules`). 82 of 2691 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 937 of 1084 DERIVED nodes list Rust checks (458 nodes also carry Rust kernel suites or `rust_modules`). 82 of 2691 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 3710 of 3710 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 3785 of 3785 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---
@@ -7581,9 +7731,9 @@ The 2919 non-perfected nodes include the following records.
    - Discharge `OWE-07` and `OWE-13` to upgrade `DER-23` to unconditional perfection.
    - Discharge `OWE-14`, `OWE-15`, and `OWE-16` to upgrade `DER-82` to unconditional perfection.
 2. **Formalization of Empirical Baseline**:
-   - Formalize the stated scope of each DERIVED node still without Lean: `DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`. Closing one of these items alone does not establish full DERIVED-node Lean coverage.
+   - Formalize the stated scope of each DERIVED node still without Lean: `DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`. Closing one of these items alone does not establish full DERIVED-node Lean coverage.
 3. **Input to Adversarial Attack (Milestone 4)**:
-   - Provide this catalog of 772 perfected, 19 conditional, and 2919 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
+   - Provide this catalog of 772 perfected, 19 conditional, and 2994 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 
 ---
 

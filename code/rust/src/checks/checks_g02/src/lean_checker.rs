@@ -93,7 +93,7 @@ pub fn module_config(module: &str) -> Result<ModuleConfig, String> {
 
 /// `lean4/A/B.lean` for module `A.B`.
 pub fn module_source_rel(module: &str) -> String {
-    format!("lean4/{}.lean", module.replace('.', "/"))
+    codex_check_common::lean_module_source(module)
 }
 
 /// Theorem name -> set of axioms, from a receipt's `dependencies`; checks the inventory shape

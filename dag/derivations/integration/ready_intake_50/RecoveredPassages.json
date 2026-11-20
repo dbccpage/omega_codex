@@ -1,0 +1,204 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/RecoveredPassages.lean",
+  "source_sha256": "a121e07b91d419a478f4a373796c1ca17eec5c5d6e38b30f15fd4d9d2f395bc2",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RefinedSums.lean": "4776257c850efd3a5f1b512630eb6001aab1716f280ffd4cd8fb24ee17414426",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
+    "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/CountTransport.lean": "027382c59c28fd122f9182b18138bc5bedcee654990e497631475003c62e17ca",
+    "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat.lean": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Poly.lean": "26721952f7165470a23590b9e824b6bdc361170ea0fb920e23fa576dd2781432",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RefinedSums.lean": "4776257c850efd3a5f1b512630eb6001aab1716f280ffd4cd8fb24ee17414426",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 42,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "transStep_rename_fwd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "transStep_image_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_every_depth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_sums_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pos_nodes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "near_tight_every_depth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "near_far_every_depth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "squares_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hint_pushout": [
+      "Quot.sound"
+    ],
+    "mediator_host": [],
+    "mediator_rule": [
+      "Quot.sound"
+    ],
+    "mediator_unique": [
+      "Quot.sound"
+    ],
+    "selected_hint_dpo": [
+      "Quot.sound"
+    ],
+    "selected_square_commutes": [
+      "Quot.sound"
+    ],
+    "graft_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_disjoint_ordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_left_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_right_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_nested": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_nested": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nested_coordinate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nestedLeft_natural": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nestedRight_natural": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nestedLeft_surjective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_outer_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_inner_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "project_eq_bottom_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "project_eq_project_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "project_substitution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bottom_outer_absorbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bottom_inner_absorbs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "action_respects_rees": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotientAction_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotientAction_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotientAction_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compose_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotientSubstitute_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_left_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_right_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_nested": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quotient_disjoint": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

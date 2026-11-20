@@ -1,0 +1,132 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T21:10:48Z",
+  "source_base": "92a639ddc0676a202bee5c837c35a7460e55f2fe",
+  "source_state": "Integrated review branch; source identity is bound by SHA-256.",
+  "result": "Narrowed to odd characteristic, in full generality there: for every finite field F with 2 != 0, every commutative domain R with an involution, and every nontrivial unitary additive character psi : F -> R, the q + 1 bases (standard, and x -> psi(a x^2 + b x) for a in F) are pairwise orthogonal with norms 1 or q and satisfy |<u,v>|^2 q = ||u||^2 ||v||^2 across bases (MubPrimePowerOddCharacteristic.mub_family). The node stays OPEN because characteristic two (d = 2^k, k >= 2) is not constructed and the complex character instance is a parameter.",
+  "proof_boundary": "The module type-checks with only propext, Classical.choice and Quot.sound. The character psi is a hypothesis (nontrivial, star psi(t) = psi(-t)); its existence over C (exp(2 pi i Tr(t)/p)) is standard but not constructed in Lean here. Vectors are unnormalised; the unbiasedness relation is stated with the norms, so no square roots appear. Characteristic two beyond dimension 2 is not treated.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "e8a1e9657e5b55d21682fec322709b61943036b103f6aa29cde976813d53b37c",
+    "build_directory": "lean4/b (lakefile buildDir)",
+    "dependency_packages": "Mathlib v4.35.0 checked out by lake into lean4/.lake/packages and compiled from source in a Linux cloud container (the Mathlib olean cache host was not reachable from the container); only the import closure of the new modules was built.",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "command": "cd lean4 && lake build MubPrimePowerOdd",
+    "library": "MubPrimePowerOdd (lean_lib in lean4/lakefile.lean; not a default target)",
+    "results": [
+      {
+        "module": "MubPrimePowerOddCharacteristic",
+        "dag_node": "MUB-PRIME-POWER-CONSTRUCTION",
+        "source": "lean4/MubPrimePowerOddCharacteristic.lean",
+        "sha256": "b06c0a46415edf0abf7d56c39eee5e0deb074d314f327026e8c9adabcdaa0c28",
+        "sha256_after_build": "b06c0a46415edf0abf7d56c39eee5e0deb074d314f327026e8c9adabcdaa0c28",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "MubPrimePower.PrimePowerOdd.sum_mulShift",
+          "MubPrimePower.PrimePowerOdd.pair_std",
+          "MubPrimePower.PrimePowerOdd.pair_qvec_same",
+          "MubPrimePower.PrimePowerOdd.pair_std_qvec_mul_star",
+          "MubPrimePower.PrimePowerOdd.weil_sum_mul_star",
+          "MubPrimePower.PrimePowerOdd.pair_qvec_cross_mul_star",
+          "MubPrimePower.PrimePowerOdd.basis_orthogonal",
+          "MubPrimePower.PrimePowerOdd.basis_unbiased",
+          "MubPrimePower.PrimePowerOdd.mub_family",
+          "MubPrimePower.PrimePowerOdd.card_bases"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "MubPrimePower.PrimePowerOdd.sum_mulShift": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.pair_std": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.pair_qvec_same": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.pair_std_qvec_mul_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.weil_sum_mul_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.pair_qvec_cross_mul_star": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.basis_orthogonal": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.basis_unbiased": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.mub_family": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "MubPrimePower.PrimePowerOdd.card_bases": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "info: MubPrimePowerOddCharacteristic.lean:250:0: 'MubPrimePower.PrimePowerOdd.sum_mulShift' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:251:0: 'MubPrimePower.PrimePowerOdd.pair_std' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:252:0: 'MubPrimePower.PrimePowerOdd.pair_qvec_same' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:253:0: 'MubPrimePower.PrimePowerOdd.pair_std_qvec_mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:254:0: 'MubPrimePower.PrimePowerOdd.weil_sum_mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:255:0: 'MubPrimePower.PrimePowerOdd.pair_qvec_cross_mul_star' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:256:0: 'MubPrimePower.PrimePowerOdd.basis_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:257:0: 'MubPrimePower.PrimePowerOdd.basis_unbiased' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:258:0: 'MubPrimePower.PrimePowerOdd.mub_family' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: MubPrimePowerOddCharacteristic.lean:259:0: 'MubPrimePower.PrimePowerOdd.card_bases' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      }
+    ]
+  },
+  "independent_checks": [
+    {
+      "command": [
+        "python",
+        "-I",
+        "-X",
+        "utf8",
+        "checks/independent/mub-prime-power-construction-odd.py"
+      ],
+      "exit_code": 0,
+      "seconds": 101.854,
+      "output": "q = 3 = 3^1: 4 bases verified\nq = 5 = 5^1: 6 bases verified\nq = 7 = 7^1: 8 bases verified\nq = 9 = 3^2: 10 bases verified\nq = 11 = 11^1: 12 bases verified\nq = 13 = 13^1: 14 bases verified\nq = 25 = 5^2: 26 bases verified\nq = 27 = 3^3: 28 bases verified\nchecked 1015112 conditions, 0 failures\n"
+    }
+  ],
+  "limits": [
+    "Odd characteristic only; the Galois-ring construction for q = 2^k, k >= 2, is not formalised.",
+    "psi is a parameter: nontrivial and unitary. The complex instance is not built in Lean (it needs a primitive p-th root of unity in C).",
+    "Unbiasedness is stated as |pair u v|^2 * q = pair u u * pair v v with the norms 1 and q; normalised unit vectors are not formed.",
+    "Dimension six is not addressed; nothing is inferred about it."
+  ],
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

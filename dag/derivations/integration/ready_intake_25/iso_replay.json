@@ -1,0 +1,85 @@
+{
+  "repository": "https://github.com/dbccpage/19L57G1",
+  "revision": "45bb09864f9b52ed5ecf66e977ca81f0ed623de7",
+  "input_sha256": {
+    "code/derivation/__init__.py": "0fabcb53dc46712447a727f6ceb661e5aab3267a3e8b50bdea11044b64f853af",
+    "code/derivation/iso.py": "b0f1f3bcf05126111a07706f4388a9fff5e30455d4b8f127966cf99ab0d0886e",
+    "code/derivation/model.py": "6a7fd2ba9688d47e9291514c623a811cde3c6b9e8fda1d12a608dc9bb0b1f3c2",
+    "research/iso_sound/corpus.py": "fb740122b1a0f23e2f254d7758f1f9a0d633aab5f1797dfeedd4bb2c979f74e7",
+    "research/iso_sound/evidence/hunt.json": "ac2d356c16875783e2f70b46d505f6f15fe7ec6322ee0ff67a1409855fb1d0dd",
+    "research/iso_sound/evidence/hunt_deep.json": "564835a82b50c2ac53616d37a463ee7d0e875fbf19c7864c9b4e2e4f37d4f049",
+    "research/iso_sound/hunt.py": "5b9b2c00c37b4817dfbbe80b23ac06fb7b9ad48d64bd909f33e3174fda04aa2e",
+    "research/iso_sound/hunt_cl_iso.py": "bbe1943c208bb05b5ad66d6c1548307ebe1116763490c8a66ba645352cb3d4e1",
+    "research/iso_sound/space.py": "fd2ab512e0c2177f68d2be9c388fc9032283c95caec8c3a680d9b250f2c96a72"
+  },
+  "results": {
+    "hunt": {
+      "schema": "iso-sound-hunt-v1",
+      "authority_effect": "None",
+      "bounds": {
+        "max_data": 3,
+        "max_forms": 2,
+        "max_arity": 2,
+        "max_insts": 3
+      },
+      "perm_budget": 100000,
+      "regime_count": 56020,
+      "refined_class_count": 5698,
+      "brute_class_count": 5698,
+      "agreement": true,
+      "falsifier_count": 0,
+      "falsifiers": [],
+      "seed_corpus": {
+        "size": 7,
+        "in_bounds": true,
+        "pair_checks": 28,
+        "disagreements": 0,
+        "agreement": true
+      },
+      "general_soundness": "OPEN",
+      "scope": "exhaustive over well-formed regimes with n_data \u2264 3, n_forms \u2264 2, arity \u2264 2, |insts| \u2264 3; tokens dummy; agreement is not a proof of CL-ISO-SOUND"
+    },
+    "hunt_deep": {
+      "schema": "iso-sound-hunt-v1",
+      "authority_effect": "None",
+      "bounds": {
+        "max_data": 3,
+        "max_forms": 1,
+        "max_arity": 3,
+        "max_insts": 4
+      },
+      "perm_budget": 100000,
+      "regime_count": 338650,
+      "refined_class_count": 57266,
+      "brute_class_count": 57266,
+      "agreement": true,
+      "falsifier_count": 0,
+      "falsifiers": [],
+      "general_soundness": "OPEN",
+      "scope": "exhaustive over well-formed regimes with n_data \u2264 3, n_forms \u2264 1, arity \u2264 3, |insts| \u2264 4; tokens dummy; agreement is not a proof of CL-ISO-SOUND",
+      "seed_corpus": {
+        "size": 7,
+        "in_bounds": true,
+        "pair_checks": 28,
+        "disagreements": 0,
+        "agreement": true
+      },
+      "sample_sweep": {
+        "bounds": {
+          "max_data": 3,
+          "max_forms": 2,
+          "max_arity": 3,
+          "max_insts": 4
+        },
+        "sample_count": 10000,
+        "seed": 42,
+        "require_ternary": true,
+        "refined_class_count": 4218,
+        "brute_class_count": 4218,
+        "agreement": true,
+        "falsifier_count": 0,
+        "falsifiers": []
+      }
+    }
+  }
+}
