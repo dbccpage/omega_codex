@@ -1,0 +1,1788 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/governance/src/buildtime.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/governance/src/buildtime.rs",
+      "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+    },
+    "boundaries": [
+      "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+    ],
+    "consumers": [
+      "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+    ],
+    "contract_urn": "urn:tfqm:governance:buildtime:v1",
+    "evidence": [
+      {
+        "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+        "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+      },
+      {
+        "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+        "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+      },
+      {
+        "path": "governance/policy.json",
+        "sha256": "39552f35ec58b01879c128e2b42356be8c6f83c3f879336eb2de26ce04fcdecb"
+      }
+    ],
+    "owned_invariants": [
+      "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+      "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+      "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+      "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+    ],
+    "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+    "requirements": {
+      "R7-build": {
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ],
+        "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+      }
+    },
+    "role": "governance crate source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+    "subject": "code/rust/src/governance/src/buildtime.rs",
+    "symbols": [
+      "Mode",
+      "BuildError",
+      "PackageCheck",
+      "check_package",
+      "Decision",
+      "decide",
+      "run_with",
+      "run"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3518,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#governance-crate-self-assessment-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"20 workspace build scripts (code/rust/build.rs and code/rust/src/*/build.rs), byte-identical copies of governance/hook/build.rs; all 20 ran under cargo check in a scratch copy of the workspace with the external optional crates stripped\",\n    \".github/workflows/governance.yml (enforce mode on pull requests and pushes to main)\",\n    \"scripts/score_scope_contracts.py and scripts/contract_scores.py read the same governance/policy.json; scripts/test_governance_policy.py and the CI population diff check the agreement\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/mutation.json\",\n      \"sha256\": \"7bb3ff9e387a1ecbee3b3b1c8615334e194346f2de5d7797aff976880094715a\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/receipt.json\",\n      \"sha256\": \"b63b0466feb0141bd6425c4f1796d050b55be1108abc2d6e5e6317f1b133586b\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/cargo-test.log\",\n      \"sha256\": \"16d0fb70d7fdec31908de12211548f7f43e7c2f44a99e86df912d8e157997a68\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/clippy.log\",\n      \"sha256\": \"3bb7a9413909f79ffd70fb2b7636a0e56ea51610f0886b830ddfeb375e1da7a8\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/lizard.csv\",\n      \"sha256\": \"f9bb83555dc2543508c959b28f6e99098317d851d1c009f0b9550d5ab6a72bf5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"2e3f68aefd419a78c8f9c33d630d5f2df2bbde95543c3fe883edb99a05bfc235\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "20 workspace build scripts (code/rust/build.rs and code/rust/src/*/build.rs), byte-identical copies of governance/hook/build.rs; all 20 ran under cargo check in a scratch copy of the workspace with the external optional crates stripped",
+          ".github/workflows/governance.yml (enforce mode on pull requests and pushes to main)",
+          "scripts/score_scope_contracts.py and scripts/contract_scores.py read the same governance/policy.json; scripts/test_governance_policy.py and the CI population diff check the agreement"
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/governance/20261023T043243Z/mutation.json",
+            "sha256": "7bb3ff9e387a1ecbee3b3b1c8615334e194346f2de5d7797aff976880094715a"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/receipt.json",
+            "sha256": "b63b0466feb0141bd6425c4f1796d050b55be1108abc2d6e5e6317f1b133586b"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/cargo-test.log",
+            "sha256": "16d0fb70d7fdec31908de12211548f7f43e7c2f44a99e86df912d8e157997a68"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/clippy.log",
+            "sha256": "3bb7a9413909f79ffd70fb2b7636a0e56ea51610f0886b830ddfeb375e1da7a8"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/lizard.csv",
+            "sha256": "f9bb83555dc2543508c959b28f6e99098317d851d1c009f0b9550d5ab6a72bf5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "2e3f68aefd419a78c8f9c33d630d5f2df2bbde95543c3fe883edb99a05bfc235"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "6e9826d37594124df75cc6bea4259fff09b296e1afb6531d8bcdc318b864305b"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.rs#current-policy-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"4aa0aa90aa57219c7b4f02be329f4707a003127cf8449c839065a30d17bf5951\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "4aa0aa90aa57219c7b4f02be329f4707a003127cf8449c839065a30d17bf5951"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "5003f06b926200668bbcad97b384b0def5a6883eff2a73c68a096f8d758c3cfa"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"d6953d632cc438094773f4e3400f9b3b2ff5d7e5fd59c898e777fbf49863a2e0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "d6953d632cc438094773f4e3400f9b3b2ff5d7e5fd59c898e777fbf49863a2e0"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "1a9e56effacf13d236b5c3dbe36dc438e245957d1127bb92f19bdfc62987cdbf"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr227-l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"f1e94491d48b7da2229c1f9e8c934855422eac75f847d2a95b6dbb816c7d46af\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "f1e94491d48b7da2229c1f9e8c934855422eac75f847d2a95b6dbb816c7d46af"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "1090e99f76b3c3bc32701e7a183306507fb77e790c4b35241d4dcf953c5968cd"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr230-integration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"ccdde66f0a1461cd2ef2665f65898509eb8aa6ca9878e06c837914a27e9a8551\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "ccdde66f0a1461cd2ef2665f65898509eb8aa6ca9878e06c837914a27e9a8551"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "726e6415455fc221cf3afcb47b1bbf699c4af244cd97859db4d4e7c824c5cee4"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr233-integration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"a185f14e5d0a2156c8ebcc1c1aadddcb9957af5aaf2f4ea30a99f3c5d67ca865\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "a185f14e5d0a2156c8ebcc1c1aadddcb9957af5aaf2f4ea30a99f3c5d67ca865"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "f336d6676a083331aefaad35870c2017db13d0bc2023efa5d594e854531a337f"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#three-proof-integration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"8a58de2c5c0362ee5a792d2ade5f6d48a4976d6fdbfa69b080512b4e8b7ce80b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "8a58de2c5c0362ee5a792d2ade5f6d48a4976d6fdbfa69b080512b4e8b7ce80b"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "922e93550cacb7eadba8c41d1218d1dd08c24d05d6d3d50067f50376f5abd9d3"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code\\rust\\src\\governance\\src\\buildtime.contract.score.yaml#pr239-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"8e3be35ace9372dbd7f9fbcbd721f2931f86c495f6449e245b757e96e51ed13a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "8e3be35ace9372dbd7f9fbcbd721f2931f86c495f6449e245b757e96e51ed13a"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "33447992e7b321408dfbc0afdf76d5cc1319a7c681965ad2277448dcccc64f14"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr239-latest-main"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"134ae95f643b4f65294f4a39e119ea77b59c1282aa0fbfec47de558bfc72ee06\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "134ae95f643b4f65294f4a39e119ea77b59c1282aa0fbfec47de558bfc72ee06"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "399ba5c3f79d99b947ca2fd8adf46348f93d75c7bcbb0054aa116c3a98d10535"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr239-final-base"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"6b161968400460ff830260db71d8fd3cbf33c2fdaf8e877601a2d8641823adc6\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "6b161968400460ff830260db71d8fd3cbf33c2fdaf8e877601a2d8641823adc6"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "73e5eb8288d6820aea05b279fe72a57e1318d3520a1efa6cef5dbb17ab4f3729"
+    },
+    {
+      "bytes": 2542,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr247-independent-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"boundaries\": [\n    \"run() panics on purpose to fail the build; that is the build-script failure channel, not an error path.\"\n  ],\n  \"consumers\": [\n    \"Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:governance:buildtime:v1\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"39552f35ec58b01879c128e2b42356be8c6f83c3f879336eb2de26ce04fcdecb\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.\",\n    \"check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.\",\n    \"decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.\",\n    \"Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes.\"\n  ],\n  \"purpose\": \"Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).\",\n  \"requirements\": {\n    \"R7-build\": {\n      \"symbols\": [\n        \"Mode\",\n        \"BuildError\",\n        \"PackageCheck\",\n        \"check_package\",\n        \"Decision\",\n        \"decide\",\n        \"run_with\",\n        \"run\"\n      ],\n      \"text\": \"verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes\"\n    }\n  },\n  \"role\": \"governance crate source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\",\n  \"subject\": \"code/rust/src/governance/src/buildtime.rs\",\n  \"symbols\": [\n    \"Mode\",\n    \"BuildError\",\n    \"PackageCheck\",\n    \"check_package\",\n    \"Decision\",\n    \"decide\",\n    \"run_with\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "boundaries": [
+          "run() panics on purpose to fail the build; that is the build-script failure channel, not an error path."
+        ],
+        "consumers": [
+          "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
+        ],
+        "contract_urn": "urn:tfqm:governance:buildtime:v1",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "39552f35ec58b01879c128e2b42356be8c6f83c3f879336eb2de26ce04fcdecb"
+          }
+        ],
+        "owned_invariants": [
+          "Mode::parse maps unset, empty and warn to Warn, and off, new and enforce to themselves; any other value is an error that aborts the build.",
+          "check_package reports every .rs file of the package and lists policy, baseline, sources, existing companions, missing companions of failing files and source directories (not one holding target/) for rerun-if-changed.",
+          "decide: Off or a clean report is silent; Enforce, or New with a failure outside the baseline, aborts with the full report; otherwise warnings.",
+          "Without governance/policy.json the hook warns in warn mode and aborts in new and enforce modes."
+        ],
+        "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
+        "requirements": {
+          "R7-build": {
+            "symbols": [
+              "Mode",
+              "BuildError",
+              "PackageCheck",
+              "check_package",
+              "Decision",
+              "decide",
+              "run_with",
+              "run"
+            ],
+            "text": "verify_crate_contracts!() for build.rs: discovery, rerun-if-changed, warn/new/enforce modes"
+          }
+        },
+        "role": "governance crate source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54",
+        "subject": "code/rust/src/governance/src/buildtime.rs",
+        "symbols": [
+          "Mode",
+          "BuildError",
+          "PackageCheck",
+          "check_package",
+          "Decision",
+          "decide",
+          "run_with",
+          "run"
+        ]
+      },
+      "sha256": "3e949d1afb8b33d0e7fa71626d75073988d70a49c354a44fe20572462e4db7d2"
+    }
+  ],
+  "current_contract": "3e949d1afb8b33d0e7fa71626d75073988d70a49c354a44fe20572462e4db7d2",
+  "current_scoring": "140de168dad48a5cf7bcb11404b5a2c1d98a31f4f26919f6403e71e6a3dc4308",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 4196,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#governance-crate-self-assessment-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"complete\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Tests: mode parsing, clean package directives and watched directories, new uncontracted file in warn, new, enforce and off modes, an invalid mode value, changed grandfathered file under new mode, missing and broken policy or baseline, decide in each mode. Mutation ratio below. Campaign (governance/tools/mutation_campaign.py, 18 operator kinds over non-test code): killed 12, survived 0, invalid 0, inconclusive 0, no mutant classed equivalent; R = 1.0. Suites: 47 library tests and 10 binary tests pass (cargo-test.log).\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"C\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/mutation.json\",\n      \"sha256\": \"7bb3ff9e387a1ecbee3b3b1c8615334e194346f2de5d7797aff976880094715a\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/receipt.json\",\n      \"sha256\": \"b63b0466feb0141bd6425c4f1796d050b55be1108abc2d6e5e6317f1b133586b\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/cargo-test.log\",\n      \"sha256\": \"16d0fb70d7fdec31908de12211548f7f43e7c2f44a99e86df912d8e157997a68\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/clippy.log\",\n      \"sha256\": \"3bb7a9413909f79ffd70fb2b7636a0e56ea51610f0886b830ddfeb375e1da7a8\"\n    },\n    {\n      \"path\": \"evidence/governance/20261023T043243Z/lizard.csv\",\n      \"sha256\": \"f9bb83555dc2543508c959b28f6e99098317d851d1c009f0b9550d5ab6a72bf5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"2e3f68aefd419a78c8f9c33d630d5f2df2bbde95543c3fe883edb99a05bfc235\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"B\",\n    \"G2\": \"B\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"No property-based generators outside score.rs (G4 B needs them).\",\n    \"Panic freedom rests on clippy lints and review, not on a proof (G3 B).\",\n    \"Allocation behaviour not benchmarked (G5 A).\",\n    \"Grades drafted by the model that wrote the code; an independent review is still needed.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4C\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "complete",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Tests: mode parsing, clean package directives and watched directories, new uncontracted file in warn, new, enforce and off modes, an invalid mode value, changed grandfathered file under new mode, missing and broken policy or baseline, decide in each mode. Mutation ratio below. Campaign (governance/tools/mutation_campaign.py, 18 operator kinds over non-test code): killed 12, survived 0, invalid 0, inconclusive 0, no mutant classed equivalent; R = 1.0. Suites: 47 library tests and 10 binary tests pass (cargo-test.log).",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "C",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/governance/20261023T043243Z/mutation.json",
+            "sha256": "7bb3ff9e387a1ecbee3b3b1c8615334e194346f2de5d7797aff976880094715a"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/receipt.json",
+            "sha256": "b63b0466feb0141bd6425c4f1796d050b55be1108abc2d6e5e6317f1b133586b"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/cargo-test.log",
+            "sha256": "16d0fb70d7fdec31908de12211548f7f43e7c2f44a99e86df912d8e157997a68"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/clippy.log",
+            "sha256": "3bb7a9413909f79ffd70fb2b7636a0e56ea51610f0886b830ddfeb375e1da7a8"
+          },
+          {
+            "path": "evidence/governance/20261023T043243Z/lizard.csv",
+            "sha256": "f9bb83555dc2543508c959b28f6e99098317d851d1c009f0b9550d5ab6a72bf5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "2e3f68aefd419a78c8f9c33d630d5f2df2bbde95543c3fe883edb99a05bfc235"
+          }
+        ],
+        "gates": {
+          "G1": "B",
+          "G2": "B",
+          "G3": "C",
+          "G4": "C",
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "No property-based generators outside score.rs (G4 B needs them).",
+          "Panic freedom rests on clippy lints and review, not on a proof (G3 B).",
+          "Allocation behaviour not benchmarked (G5 A).",
+          "Grades drafted by the model that wrote the code; an independent review is still needed."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4C"
+      },
+      "sha256": "e32ff694692504c0872f120cea0eb2a0ebba9347c0014b170a7b190987c0c890"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.rs#current-policy-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"4aa0aa90aa57219c7b4f02be329f4707a003127cf8449c839065a30d17bf5951\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "4aa0aa90aa57219c7b4f02be329f4707a003127cf8449c839065a30d17bf5951"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "f78412d7f87fe3f6c8e62cf46577c4f07ef43f0e5e3fff2677f38fe8714a48d0"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"d6953d632cc438094773f4e3400f9b3b2ff5d7e5fd59c898e777fbf49863a2e0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "d6953d632cc438094773f4e3400f9b3b2ff5d7e5fd59c898e777fbf49863a2e0"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "22766944f20f6a821bda5c78563eafabd37db0e20bc2392ad3f2f0b20e0353f2"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr227-l4-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"f1e94491d48b7da2229c1f9e8c934855422eac75f847d2a95b6dbb816c7d46af\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "f1e94491d48b7da2229c1f9e8c934855422eac75f847d2a95b6dbb816c7d46af"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "d9966c3f9b6506b208626a54e2ca5059e270c22b446eb5405ec216383b975fe2"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr230-integration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"ccdde66f0a1461cd2ef2665f65898509eb8aa6ca9878e06c837914a27e9a8551\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "ccdde66f0a1461cd2ef2665f65898509eb8aa6ca9878e06c837914a27e9a8551"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "40aa382fb52546d88dd9fbe2b35162dcdb1276ec71b62223be8f4de5f4b9a375"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr233-integration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"a185f14e5d0a2156c8ebcc1c1aadddcb9957af5aaf2f4ea30a99f3c5d67ca865\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "a185f14e5d0a2156c8ebcc1c1aadddcb9957af5aaf2f4ea30a99f3c5d67ca865"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "17f3407438a2745c3ff3e3bbbcaaaaa22b4dc8fe97ccc4249bf08800456b19e8"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#three-proof-integration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"8a58de2c5c0362ee5a792d2ade5f6d48a4976d6fdbfa69b080512b4e8b7ce80b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "8a58de2c5c0362ee5a792d2ade5f6d48a4976d6fdbfa69b080512b4e8b7ce80b"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "2976c1e67415c2709a2c9628daef2b485af8eb76fa69c5e25a3e0e79c5d53b65"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code\\rust\\src\\governance\\src\\buildtime.contract.score.yaml#pr239-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"8e3be35ace9372dbd7f9fbcbd721f2931f86c495f6449e245b757e96e51ed13a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "8e3be35ace9372dbd7f9fbcbd721f2931f86c495f6449e245b757e96e51ed13a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "646ce347b5b0e3348eafb2b5b4f06ba2341ba2516be029d6340ad22ff2486384"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr239-latest-main"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"134ae95f643b4f65294f4a39e119ea77b59c1282aa0fbfec47de558bfc72ee06\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "134ae95f643b4f65294f4a39e119ea77b59c1282aa0fbfec47de558bfc72ee06"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "64fb4a2e33253fbadb91328f9d269cc59892a9a7ab03a9a36f0b05fd216084c0"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr239-final-base"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"6b161968400460ff830260db71d8fd3cbf33c2fdaf8e877601a2d8641823adc6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "6b161968400460ff830260db71d8fd3cbf33c2fdaf8e877601a2d8641823adc6"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "047756632fe173e6671d8b2ea07cea8857ddacc8e249e8ce75686ddfe0ef8d63"
+    },
+    {
+      "bytes": 3125,
+      "original_paths": [
+        "code/rust/src/governance/src/buildtime.contract.score.yaml#pr247-independent-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/buildtime.rs\",\n    \"sha256\": \"dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54\"\n  },\n  \"assessment_id\": \"governance-crate-self-assessment-v1\",\n  \"assessment_status\": \"completed_for_declared_repaired_scope\",\n  \"assessor\": \"Run O (model-drafted; requires maintainer review)\",\n  \"basis\": {\n    \"G1\": \"URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.\",\n    \"G2\": \"Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.\",\n    \"G3\": \"Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.\",\n    \"G4\": \"Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.\",\n    \"G5\": \"Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T04:46:53+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"governance/policy.json\",\n      \"sha256\": \"39552f35ec58b01879c128e2b42356be8c6f83c3f879336eb2de26ce04fcdecb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.\",\n  \"metrics\": {\n    \"clippy_cognitive_threshold\": 15,\n    \"clippy_nesting_threshold\": 3,\n    \"lizard_max_ccn_production\": 9,\n    \"lizard_max_ccn_tests\": 4,\n    \"lizard_production_functions\": 9\n  },\n  \"mutation_accounting\": {\n    \"conservative_ratio\": 1.0,\n    \"demonstrably_equivalent\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 12,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/buildtime.rs",
+          "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
+        },
+        "assessment_id": "governance-crate-self-assessment-v1",
+        "assessment_status": "completed_for_declared_repaired_scope",
+        "assessor": "Run O (model-drafted; requires maintainer review)",
+        "basis": {
+          "G1": "URN urn:tfqm:governance:buildtime:v1, AuthorityEffect None, exact digest; R7 maps to Mode, check_package, decide, run_with and run and back; consumers are the 20 build hooks, which all ran in the stripped workspace copy.",
+          "G2": "Mode table tested in full; the deliberate negative test (an uncontracted file in genesis_tm) warned by default and aborted the build under TFQM_GOVERNANCE=enforce in the workspace copy; mixed new and changed failures are tested under new mode.",
+          "G3": "Typed BuildError; the only panics are the documented build aborts in run(); no unsafe. C.",
+          "G4": "Current standalone crate tests and selected support-boundary faults were replayed; old full-workspace and mutation claims are not renewed.",
+          "G5": "Production max CCN and clippy thresholds as in metrics; B as above. Max production CCN 9 (check_package) over 9 functions; clippy -D cognitive_complexity (15) -D excessive_nesting (3) exit 0."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T04:46:53+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "governance/policy.json",
+            "sha256": "39552f35ec58b01879c128e2b42356be8c6f83c3f879336eb2de26ce04fcdecb"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "L4: a complete build-script integration (modes, rerun directives that avoid needless reruns, fail-closed abort) separated into a testable run_with over any writer and a thin run for cargo.",
+        "metrics": {
+          "clippy_cognitive_threshold": 15,
+          "clippy_nesting_threshold": 3,
+          "lizard_max_ccn_production": 9,
+          "lizard_max_ccn_tests": 4,
+          "lizard_production_functions": 9
+        },
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 12,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_higher_grade_findings": [
+          "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "140de168dad48a5cf7bcb11404b5a2c1d98a31f4f26919f6403e71e6a3dc4308"
+    }
+  ]
+}
