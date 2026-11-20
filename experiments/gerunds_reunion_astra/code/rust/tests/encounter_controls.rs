@@ -8,7 +8,7 @@ use core_box::{
     satisfies_no_signalling, signalling_box, BipartiteBox,
 };
 
-const T06: &str = include_str!("../../../lean4/t06_verified.lean");
+const T06: &str = include_str!("../../../lean4/T06Verified.lean");
 
 // Read the displayed lists proved by T06Review.cells and T06Review.upperL.
 // Fail closed if the display or its size changes. The Lean gate checks the proofs.
