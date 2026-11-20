@@ -176,21 +176,32 @@ pub fn ledger_section<'a>(ledger: &'a str, id: &str) -> &'a str {
     &rest[..end]
 }
 
-/// The atlas.md passage under `### {heading}` in LF or CRLF text.
+/// The atlas.md passage under `### {heading}` up to the next peer or parent.
 pub fn atlas_section<'a>(atlas: &'a str, heading: &str) -> &'a str {
     let marker = format!("### {heading}");
     let mut offset = 0;
-    let rest = atlas
-        .split_inclusive('\n')
+    let mut lines = atlas.split_inclusive('\n');
+    let rest = lines
+        .by_ref()
         .find_map(|line| {
             offset += line.len();
             (line.lines().next() == Some(marker.as_str())).then(|| &atlas[offset..])
         })
         .unwrap_or_else(|| panic!("atlas has no heading {heading}"));
-    match [rest.find("\n### "), rest.find("\n## ")].into_iter().flatten().min() {
-        Some(end) => rest[..end].strip_suffix('\r').unwrap_or(&rest[..end]),
-        None => rest,
+    let end: usize = lines
+        .take_while(|line| {
+            !line.starts_with("# ") && !line.starts_with("## ") && !line.starts_with("### ")
+        })
+        .map(str::len)
+        .sum();
+    if end == rest.len() {
+        return rest;
     }
+    let section = &rest[..end];
+    section
+        .strip_suffix("\r\n")
+        .or_else(|| section.strip_suffix('\n'))
+        .unwrap_or(section)
 }
 
 /// First Claim Hygiene term, SNF banned word, or standalone uppercase ID in `text`.
@@ -431,5 +442,15 @@ mod tests {
         assert_eq!(atlas_section(atlas, "Target"), body);
         let atlas = atlas.replace('\n', "\r\n");
         assert_eq!(atlas_section(&atlas, "Target"), body.replace('\n', "\r\n"));
+    }
+
+    #[test]
+    fn atlas_section_stops_at_an_immediately_adjacent_heading() {
+        for ending in ["\n", "\r\n"] {
+            for next in ["### Another section", "## Another chapter", "# Another part"] {
+                let atlas = ["## Chapter", "### Empty", next, "Unrelated body"].join(ending);
+                assert_eq!(atlas_section(&atlas, "Empty"), "");
+            }
+        }
     }
 }

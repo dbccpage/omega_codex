@@ -139,7 +139,8 @@ fn validate_ledger(
 }
 
 fn run(root: &Path, check: bool) -> Result<usize, String> {
-    let atlas = read(root, ATLAS)?;
+    // Refreshing the index must preserve the bytes before and after its markers.
+    let atlas = fs::read_to_string(root.join(ATLAS)).map_err(|err| format!("{ATLAS}: {err}"))?;
     let ledger = read(root, LEDGER)?;
     let log = read(root, CHANGE_LOG)?;
     for (path, text, required) in [
@@ -226,12 +227,18 @@ fn run(root: &Path, check: bool) -> Result<usize, String> {
         ));
     }
     let index = rows.join("\n") + "\n";
-    if check && index != old_index {
+    let index_changed = index != old_index.replace("\r\n", "\n");
+    if check && index_changed {
         return Err(format!(
             "{ATLAS}: DAG index is stale. Run atlas_receipts without --check."
         ));
     }
-    if !check && index != old_index {
+    if !check && index_changed {
+        let crlf = old_index
+            .split_once('\n')
+            .or_else(|| tail.split_once('\n'))
+            .is_some_and(|(line, _)| line.ends_with('\r'));
+        let index = if crlf { index.replace('\n', "\r\n") } else { index };
         fs::write(
             root.join(ATLAS),
             format!("{prose}{INDEX_START}{index}{INDEX_END}{tail}"),
