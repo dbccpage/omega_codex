@@ -8,7 +8,7 @@ import subprocess
 from collections import Counter, defaultdict
 from fractions import Fraction
 from itertools import product
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 from selected import PROMOTIONS
 
@@ -19,7 +19,6 @@ BASE = Path("atlas/archive/100_lggr")
 SUB = Path("dag/derivations/lggr")
 ROMAN = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII")
 LEDGER_COUNT = (56, 16, 24, 16, 12, 7, 14, 14)
-PACKAGES = sorted(p.relative_to(ROOT) for p in (ROOT / BASE).glob("0[1-8]0_*") if p.is_dir())
 PIN = "245a3c538d1235f2f9640addec3c96afbcb653d3"
 DECL = re.compile(
     r"^\s*(?:@\[[^\]]+\]\s*)?(?:(?:private|noncomputable|protected|partial)\s+)*"
@@ -40,6 +39,11 @@ def require(condition, message):
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def edition_path_order(path):
+    # The published inventories use Windows component-wise path ordering.
+    return PureWindowsPath(path), path.as_posix()
 
 
 def raw(path):
@@ -156,7 +160,7 @@ def explicit_names(text, declarations, by_short):
 
 def package_decls(package):
     all_names, reports, scans = {}, {}, []
-    for fp in sorted((ROOT / package / "lean4").glob("*.lean")):
+    for fp in sorted((ROOT / package / "lean4").glob("*.lean"), key=edition_path_order):
         p = fp.relative_to(ROOT)
         if p.name.startswith(("lakefile", "CheckAxioms", "check_axioms")):
             continue
@@ -169,7 +173,7 @@ def package_decls(package):
                 if re.search(r"\b(?:sorry|sorryAx|admit|axiom)\b", s)]
         scans.append({**file_info(p), "imports": [s.strip() for s in cleaned if s.startswith("import ")],
                       "placeholder_or_axiom_tokens_outside_comments": hits})
-    for fp in sorted((ROOT / package / "lean4").glob("*.txt")):
+    for fp in sorted((ROOT / package / "lean4").glob("*.txt"), key=edition_path_order):
         if "axiom" not in fp.name.lower():
             continue
         p = fp.relative_to(ROOT)
@@ -363,9 +367,9 @@ def raw_graph(sub, canonical, registered):
     }
 
 
-def finite_replay():
-    folder = PACKAGES[7] / "receipts"
-    fixtures = {p.stem: obj(p.relative_to(ROOT)) for p in sorted((ROOT / folder).glob("*.json"))}
+def finite_replay(package):
+    folder = package / "receipts"
+    fixtures = {p.stem: obj(p.relative_to(ROOT)) for p in sorted((ROOT / folder).glob("*.json"), key=edition_path_order)}
     bench = fixtures["empirical_ngd_benchmark"]
     rows = []
     for t in bench["traces"]:
@@ -422,7 +426,7 @@ def finite_replay():
     require((0,0,0,1) in neg_cases and all(l1!=1 or l2!=1 for l1,l2,_,_ in neg_cases), "local-green conditions")
     return {
         "revision":PIN, "method":"Independent reconstruction on archived values with integers and fractions. No original model completion, hidden test, group teaching outcome, or remote service was rerun.",
-        "inputs":[file_info(f.relative_to(ROOT)) for f in sorted((ROOT/folder).glob("*.json"))],
+        "inputs":[file_info(f.relative_to(ROOT)) for f in sorted((ROOT/folder).glob("*.json"), key=edition_path_order)],
         "eight_task_records":rows, "eight_task_counts":counts,
         "four_examples":{
             "collision":{"report":t1[0]["report"], "queries":[s["query"] for s in t1], "first_collision_index":1},
@@ -449,7 +453,8 @@ def finite_replay():
 def inventory(package, volume, archive_index, lean_scans):
     manuscript = package/(package.name[4:]+".md")
     ledger = package/(package.name[4:]+"_claim_ledger.md")
-    paths = sorted(p.relative_to(ROOT) for p in (ROOT/package).rglob("*") if p.is_file() and "__pycache__" not in p.parts)
+    paths = sorted((p.relative_to(ROOT) for p in (ROOT/package).rglob("*")
+                    if p.is_file() and "__pycache__" not in p.parts), key=edition_path_order)
     info = []
     for path in paths:
         old = "atlas/archive/papers/"+package.name[4:]+"/"+path.relative_to(package).as_posix()
@@ -466,7 +471,7 @@ def inventory(package, volume, archive_index, lean_scans):
         "manuscript":file_info(manuscript),"claim_ledger":file_info(ledger),
         "current_toolchain":read(package/"lean4/lean-toolchain")[0], "canonical_package_custody":f"OWE-{8113+volume}",
         "archive_files":info,"lean_sources":lean_scans,
-        "historical_axiom_reports":[file_info(p.relative_to(ROOT)) for p in sorted((ROOT/package/"lean4").glob("*.txt")) if "axiom" in p.name.lower()],
+        "historical_axiom_reports":[file_info(p.relative_to(ROOT)) for p in sorted((ROOT/package/"lean4").glob("*.txt"), key=edition_path_order) if "axiom" in p.name.lower()],
         "sections":[{"line":i,"heading":s.strip("# ")} for i,s in enumerate(lines,1) if s.startswith("## ")],
     }
 
@@ -597,7 +602,8 @@ def classify(r):
 
 
 def run():
-    require(len(PACKAGES)==8, "eight distinct volume folders required")
+    packages = sorted(p.relative_to(ROOT) for p in (ROOT / BASE).glob("0[1-8]0_*") if p.is_dir())
+    require(len(packages)==8, "eight distinct volume folders required")
     sub = obj(SUB/"derivation_dag.json")
     canonical = obj(Path("dag/derivation_dag.json"))
     can = {n["id"]:n for n in canonical["nodes"]}
@@ -610,10 +616,10 @@ def run():
         path = Path("lean4/LGGR")/("Lggr"+ROMAN[v-1]+".lean")
         active_by_volume[v]=parse_lean(path)
     sigs = obj(SUB/"10_lean_inventory/lean_signatures.json")
-    package_names = {p.name for p in PACKAGES}
+    package_names = {p.name for p in packages}
     registered = [n for n in sub["nodes"] if n.get("paper_key") in package_names]
     rows, sources, by_paper = [], [], {}
-    for v, package in enumerate(PACKAGES,1):
+    for v, package in enumerate(packages,1):
         paper = "LGGR "+ROMAN[v-1]
         dec, short, scans = package_decls(package)
         reg = [n for n in registered if n["paper_key"]==package.name]
@@ -657,7 +663,7 @@ def run():
     native=native_correspondences(claims,can)
     support = BASE/"_support/monograph_2026_10_15"
     variants=[]
-    for path in sorted((ROOT/support).rglob("*")):
+    for path in sorted((ROOT/support).rglob("*"), key=edition_path_order):
         if path.is_file():
             p=path.relative_to(ROOT)
             alt=BASE/p.relative_to(support)
@@ -689,14 +695,18 @@ def run():
                     needed.append(ref)
         declaration_index[paper] = {n:all_decs[n] for n in sorted(names)}
     return {"claims.json":claims, "sources.json":index, "source_rows.json":rows, "declarations.json":declaration_index,
-            "raw_dependencies.json":raw_graph(sub,canonical,registered), "finite_receipt.json":finite_replay()}
+            "raw_dependencies.json":raw_graph(sub,canonical,registered), "finite_receipt.json":finite_replay(packages[7])}
 
 
 def main():
+    global ROOT
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check",action="store_true",help="Compare results to the saved records without writing.")
     parser.add_argument("--compare-checkout",type=Path,help="Also compare all supplied package bytes in a second local checkout.")
+    parser.add_argument("--source-checkout", type=Path, default=ROOT,
+                        help="Read all source inputs from the audited edition in this checkout.")
     args=parser.parse_args()
+    ROOT = args.source_checkout.resolve()
     out=run()
     files=[f for p in out["sources.json"]["packages"] for f in p["archive_files"]]
     if args.compare_checkout:

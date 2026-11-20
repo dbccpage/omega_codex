@@ -22,14 +22,21 @@ Horizontal position in the map measures dependency depth. The vertical bands dis
 
 The corpus auditor checked the eight LGGR packages and built the graph views. A separate auditor inspected the primitive and Lean dependencies. The encounter researcher built the oracle, learner and network models. A second wave independently attacked the network and teaching bounds and validated the source-to-graph mappings and displays. The research report integrates the results with the communication, RSI, Bell and institutional manuscripts.
 
-Run from the root of the Omega checkout. Use Python 3.10+ with Pillow for rendering, Node for the independent adversarial replay, and `rustc` for the small brute-force cross-check. Opening the HTML requires only a browser. The original working edition is `245a3c538d1235f2f9640addec3c96afbcb653d3`; the named source checkout compared here is `18104e53a94f4f4bd585a6f6f81a24b3aa73230e`. Both Git objects are required to regenerate the edition comparison.
+The published validation report binds the study tools as well as the outputs and corpus. To verify that report from a later checkout, run the validator in a detached worktree at the published head. Run the maintained eight-volume auditor from the current checkout against the same source worktree. Its path order reproduces the published inventory on Linux and Windows.
+
+```sh
+git -c core.autocrlf=false worktree add --detach ../omega-transfer-425 4562c2996d3d0ce892257a4d26b6da116e545540
+python -B ../omega-transfer-425/experiments/institutional_knowledge_transfer/python/validate.py
+python -B experiments/institutional_knowledge_transfer/audit/lggr/python/audit_sources.py --check --source-checkout ../omega-transfer-425
+```
+
+For the individual checks below, run from the published worktree. Use the eight-volume command above for the inventory check. Use Python 3.10+ with Pillow for rendering, Node for the independent adversarial replay, and `rustc` for the small brute-force cross-check. Opening the HTML requires only a browser. The original working edition is `245a3c538d1235f2f9640addec3c96afbcb653d3`; the named source checkout compared here is `18104e53a94f4f4bd585a6f6f81a24b3aa73230e`. Both Git objects are required to regenerate the edition comparison.
 
 ```powershell
 $study = 'experiments/institutional_knowledge_transfer'
 python -B "$study/python/encounters.py" --verify
 python -B -O "$study/python/encounters.py" --verify
 python -B "$study/python/check_bound.py"
-python -B "$study/audit/lggr/python/audit_sources.py" --check
 node "$study/audit/adversary/js/replay.mjs"
 python -B "$study/python/render_map.py" --check
 python -B "$study/python/validate.py"
