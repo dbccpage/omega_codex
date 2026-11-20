@@ -260,8 +260,10 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
     let receipt = json!({"schema":"omega.atpu.c5.lean.v1","lean_version":"4.33.0","theorems":theorems,
         "netlist_matches":{"statement":netlist_statement,"axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
         "source_hashes_lf_sha256":hashes,"census_rows":512,"mutations":mutants,"physical_measurements":0});
-    let path = root
-        .join("operations/cicd/receipts/u0_relocation/circuit_lean_receipt.json");
+    let path = root.join(concat!(
+        "dag/derivations/integration/omega_products_2026-11-13/s4/review/ast_dag_promotion/",
+        "circuit_lean_receipt.json",
+    ));
     fs::write(
         dir.join("receipt.json"),
         serde_json::to_string_pretty(&receipt).unwrap() + "\n",

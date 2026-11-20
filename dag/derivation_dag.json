@@ -7225,6 +7225,25 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "CognitiveWarfare.CapabilityAdequacy",
+      "source": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+      "receipt": "dag/derivations/cw_migration/capability_adequacy_verification.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.SuppressionCorrection",
+      "source": "lean4/CognitiveWarfare/SuppressionCorrection.lean",
+      "receipt": "dag/derivations/cw_migration/suppression_correction_verification.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -127087,7 +127106,7 @@
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Milestone 10.3: Summary Sufficiency Criterion, Quotient Query Evaluation, and Lossy-Summary Refusal",
-      "statement": "In lean4/Reasoning/SummarySufficiency.lean, establishes that a summary map sigma preserves answers for a query q iff q is constant on every sigma-fibre, constructs the unique quotient evaluator on sufficient summaries, and shows that any fibre collision sigma(x) = sigma(y) with q(x) != q(y) refutes every summary-only decoder and triggers explicit refusal.",
+      "statement": "On the supplied finite carrier the readout v after step descends through the summary s exactly when equal summaries imply equal readouts. The Lean construction uses the first matching carrier entry and a supplied fallback for unused summary values. A fibre collision with unequal readouts excludes a decoder on the carrier. The Lean checker characterizes this condition and the Hadamard fixture witnesses failure for the magnitude summary.",
       "research_map_refs": [
         "N16",
         "N32"
@@ -133291,6 +133310,138 @@
         "S0_lean_core_host"
       ],
       "defines_terms": []
+    },
+    {
+      "id": "DER-10605",
+      "code": "CW-AST03-CAPABILITY-ADEQUACY",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Finite observation adequacy for a declared capability profile",
+      "statement": "For a supplied list of candidate models, a fixed observation map with decidable equality on observations, and a separately declared profile with a fallback value, equality of observations implies equality of profiles on the list exactly when a decoder recovers the profile there. With decidable profile equality the pair-separation criterion is equivalent. Cloning the observation preserves adequacy. Two candidate models pass the precommitted calibration scope and differ on a transfer task. The supplied transfer scope and threshold two separate them, while threshold one does not. Missing sources yield the same public record and preclude a decoder for that profile. An accessible source separates the two models in this fixture and absence stays distinct from a negative answer. The theorem takes the candidate list and profile as inputs.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+        "lean_module": "CognitiveWarfare.CapabilityAdequacy",
+        "receipt_json": "dag/derivations/cw_migration/capability_adequacy_verification.json",
+        "lean_theorems": [
+          "adequate_iff_decoder",
+          "adequate_iff_separates",
+          "clone_preserves_adequacy",
+          "same_public_different_capability_no_decoder",
+          "omitted_transfer_task",
+          "shifted_scope_restores_separation",
+          "threshold_can_collapse_the_comparison",
+          "missing_source_no_public_decoder",
+          "accessible_source_reveals_the_declared_capability",
+          "missing_source_distinct_from_negative_answer"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-10606",
+      "code": "CW-AST06-PAIRED-SOURCE-CONTROL",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "Source-checking policies tie on the 27-case shared-schedule replay",
+      "statement": "On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "ast06_shared_probe_fixture_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/blind_source_strong_control.rs"
+        ],
+        "rust_modules": [
+          "code/cognitive_warfare/src/blind_source.rs",
+          "code/cognitive_warfare/src/blind_source/strong_control.rs",
+          "code/cognitive_warfare/src/bin/replay_ast06.rs"
+        ],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+          "experiments/institutional_dark_age/receipts/ast06_strong_comparison.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-10607",
+      "code": "CW-DISTINCT-VOICE-SUPPRESSION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "title": "The distinct-voice suppression classifier refuses self-blocking",
+      "statement": "For the Paper 011 Attempt type, a corrector equal to the blocking voice yields the notSuppression class and exposes zero payload. When the voices differ, the guard preserves the source-bound Papers009to014 classification. The logged distinct-voice fixture exposes payload 3, the dropped fixture is droppedSuppression, and the no-write-access fixture is notSuppression.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/CognitiveWarfare/SuppressionCorrection.lean",
+        "lean_module": "CognitiveWarfare.SuppressionCorrection",
+        "receipt_json": "dag/derivations/cw_migration/suppression_correction_verification.json",
+        "lean_theorems": [
+          "self_block_refused",
+          "distinct_voice_preserves_classification",
+          "logged_block_retains_payload",
+          "dropped_and_no_access_keep_distinct_outcomes"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+          "experiments/institutional_dark_age/lean4/SourceAudit.lean"
+        ]
+      }
+    },
+    {
+      "id": "OWE-8040",
+      "code": "CW-AST06-FIXTURE-TERMS",
+      "bucket": "OWED",
+      "status_detail": "SUPPLIED_HOST_TERMS",
+      "layer": "0_HOST_AND_ADMISSIONS",
+      "title": "Supplied synthetic corpus and paired probe terms for AST-06",
+      "statement": "The Rust fixture supplies seed 20261115, the 27 submissions, trusted receipt registry, synthetic probe replies, grading labels, two provenance-disjoint splits and a unit charge per probe call. Both rules get the same per-case probe schedule selected by the warrant audit and the same per-case probe budget. The control decides independently after reissuing the schedule. Only the grading harness uses fixture labels to score predictions. These terms specify the comparison without a claim about an external population.",
+      "research_map_refs": [
+        "RT-07"
+      ],
+      "holds_on": [
+        "ast06_shared_probe_fixture_terms"
+      ],
+      "defines_terms": [
+        "ast06_shared_probe_fixture_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -182523,6 +182674,48 @@
       "to": "OWE-8132",
       "kind": "extends_to",
       "note": "DER-16001 registers archive paper package obligation OWE-8132."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10605",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core terms for the finite decoder and separation claims."
+    },
+    {
+      "from": "DER-13010",
+      "to": "DER-10605",
+      "kind": "derives",
+      "note": "Instantiates summary descent with the public observation and external capability profile on the candidate list."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10606",
+      "kind": "supplies_terms",
+      "note": "Supplies the host terms required by the DAG registration. The verdict comparison is checked in Rust."
+    },
+    {
+      "from": "OWE-8040",
+      "to": "DER-10606",
+      "kind": "supplies_terms",
+      "note": "Supplies the fixed corpus, receipt registry and labels, shared probe schedule, and unit-cost model."
+    },
+    {
+      "from": "DER-10525",
+      "to": "DER-10606",
+      "kind": "extends_to",
+      "note": "Tests a source-checking verdict control beside the earlier split-fibre and warrant fixtures."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-10607",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core terms for the correction classifier."
+    },
+    {
+      "from": "DER-10528",
+      "to": "DER-10607",
+      "kind": "extends_to",
+      "note": "Adds the distinct-voice guard to the source-bound correction classifier."
     }
   ],
   "terms_catalog": {
@@ -182639,15 +182832,16 @@
     "ratio_only_observation_terms": "OWE-10308",
     "physical_unit_identification_terms": "OWE-10309",
     "inner_slot_independence_terms": "OWE-10310",
-    "short_certificate_length_for_reach": "OWE-10900"
+    "short_certificate_length_for_reach": "OWE-10900",
+    "ast06_shared_probe_fixture_terms": "OWE-8040"
   },
   "buckets": {
     "DERIVED": {
-      "count": 931,
+      "count": 934,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2695,
+      "count": 2696,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -182656,9 +182850,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 885 derived results (checked by 19118 constructive Lean 4.33.0 theorems across 672 modules with 100% theorem coverage and Rust check programs), 2671 admissions and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2591 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3566-node derivation DAG is explicitly typed as DERIVED (885), OWED (2671), or IMAGINED (10), all 19118 theorems across 672 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required admission edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 926 derived results (checked by 19132 constructive Lean 4.33.0 theorems across 674 modules with 100% theorem coverage and Rust check programs), 2704 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3640-node derivation DAG is explicitly typed as DERIVED (926), OWED (2704), or IMAGINED (10), all 19132 theorems across 674 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

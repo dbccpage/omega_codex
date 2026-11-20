@@ -1,5 +1,9 @@
 # Atlas change log
 
+## Capability adequacy, paired source checks, and correction
+
+[DER-10605](atlas_claim_ledger.md#der-10605) registers the finite Lean criterion. [DER-10606](atlas_claim_ledger.md#der-10606) records the 27-case Rust comparison on [OWE-8040](atlas_claim_ledger.md#owe-8040). [DER-10607](atlas_claim_ledger.md#der-10607) registers the distinct-voice classifier. The Rust desk seals paid evidence in process and rechecks the supplied pin on retry. [Replay and source audit](../experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md).
+
 ## LGGR Atlas Integration, Archive Consolidation, and Sub-DAG Registration (DER-16001..16038, OWE-8101..8132)
 
 [DER-16001](atlas_claim_ledger.md#der-16001) through [DER-16038](atlas_claim_ledger.md#der-16038) and [OWE-8101](atlas_claim_ledger.md#owe-8101) through [OWE-8132](atlas_claim_ledger.md#owe-8132); holds on `S0_lean_core_host` (`OWE-01`). Derivation: [der_16001_lggr_atlas_integration.md](../dag/derivations/lggr/der_16001_lggr_atlas_integration.md).
