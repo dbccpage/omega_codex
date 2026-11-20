@@ -34,8 +34,11 @@ Decided by Jeremy, 2026-11-17. This section is the same in all four repos (omega
 
 ## Verification and communication
 
-- The repository is Rust and Lean only; it holds no Python. Use the pinned Lean toolchain and the Rust workspace in `code/rust` (`cargo test --offline --workspace`, `lake build`); see CONTRIBUTING.md for the check commands.
-- Build the current slice and run the relevant existing checks. Do not silently expand to legacy-project builds or download large dependencies.
+- Use the pinned Lean toolchain and the Rust workspace in `code/rust`. Start with the smallest check that covers the changed behavior, such as `lake build <target>` or `cargo test --offline --manifest-path code/rust/Cargo.toml -p <crate> --test <test>`. Prose-only edits usually need a diff and link check.
+- Before starting Cargo or Lake, check for active builds on this machine across chats and worktrees, and for completed results on the PR or in local logs. Reuse a passing result when the target, relevant sources and dependencies, toolchain, and flags match. A new review, worktree, or merge commit alone does not justify a rebuild.
+- Run at most one heavy local build at a time across worktrees. If an equivalent job is running, follow its result. If another heavy job is running, defer yours and continue with review. Reuse the existing incremental cache.
+- Reserve full `lake build`, workspace-wide Cargo builds or tests, and both-profile replays for an explicit request or a required gate whose inputs changed and whose result is missing. Assign one run to cover all affected PRs with matching inputs. Record its command, revision, and outcome so the next agent can reuse it.
+- Keep legacy-project builds and large dependency downloads outside routine slice verification.
 - Report the actual theorem statements and axiom dependencies. Do not infer general mathematical, physical, or publication claims from passing checks.
 - Give concise progress updates during sustained work. Surface substantive design choices before committing to them.
 - Start from CONTRIBUTING.md for commands and the next proposed slice.
