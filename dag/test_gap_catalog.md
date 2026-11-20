@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3667 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3670 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3667 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3670 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3667 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3670 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3667 | 100.0% |
+| Total Derivation DAG Nodes Audited | 3670 | 100.0% |
 | Unconditionally Perfected Nodes | 769 | 21.0% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 23 | 0.6% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2875 | 78.4% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 2878 | 78.4% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 7 | 0.2% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -11592,8 +11592,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_t...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135 and no ou...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['stake_rule_readings_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_rule_readings_terms stays a named hypothesis until the discharge condition is met.
@@ -11601,9 +11599,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: The invariance of the readings of E2, E5, E6, E7 and E9 under regime isomorphism is admitted as a hypothesis with a chosen rule-to-reading table and supplied profile-size and class-count readouts. Discharge: Core-only Lean readings of E2, E5, E6, E7 and E9 each with a theorem that the reading is carried under every Iso r s at admitted data, or a carried countermodel.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['stake_rule_readings_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11688,8 +11686,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission rule_label_map_capabi...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-135, DER-74 a...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['rule_label_map_capability_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission rule_label_map_capability_terms stays a named hypothesis until the discharge condition is met.
@@ -11697,9 +11693,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: The refined capability list per stake rule is a chosen declaration, and any minimum over engines built from it needs its class and cost measure stated. Discharge: A core-only Lean definition of the refined list with its label-map entry computed from the rule's reading, a theorem that E3 and E4 receive different lists, and the least refined count over allEngines stated with task, class and cost measure.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['rule_label_map_capability_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -11828,8 +11824,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing....
 - Prose vs code gap: The DAG records the open residual and links it to the Lean proof of the weak excluded middle implication....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['holonomy_root_choice_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: DER-361 identifies the local loop condition for arbitrary roots and gives a necessary logical principle for unrestricted gluing.
@@ -11837,9 +11831,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: The positive construction supplies component representatives and routes. Sufficiency of weak excluded middle remains open.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 2, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['holonomy_root_choice_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Build a model that separates unrestricted gluing from weak excluded middle, or establish sufficiency.
@@ -12283,8 +12277,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_weaker_than_uni...
 - Prose vs code gap: Prose names the source, the carried neighbours, the admission and the discharge. Code tracks the node as OWED with motivates_bridge edges from DER-106 and no ou...
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['stake_weaker_than_uniform_terms'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open bridge obligation (0 Lean theorems, no Python check). The node states what is owed and claims no result. Vulnerability: the admission stake_weaker_than_uniform_terms stays a named hypothesis until the discharge condition is met.
@@ -12292,9 +12284,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: A chosen condition on the declared stake, weaker than Uniform, used as a hypothesis for two-way demand transport along an Iso. Discharge: A core-only Lean theorem that two-way demand transport along every Iso implies Uniform S, or a carried non-uniform stake with that transport.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['stake_weaker_than_uniform_terms'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] a Lean statement of the owed item at its smallest instance
@@ -13505,8 +13497,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fra...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_source_text'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.
@@ -13514,9 +13504,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_source_text, defined here.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['marked_neighbourhood_graph_source_text'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) The second reading of a neighbourhood (lines on short paths only) in the finite check.
@@ -13544,8 +13534,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not est...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_step_bound'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.
@@ -13553,9 +13541,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_step_bound, defined here.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['marked_neighbourhood_graph_step_bound'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) A core Lean statement of K_ij <= n - 1 on a concrete connected graph.
@@ -13583,8 +13571,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established:...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_not_connected'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.
@@ -13592,9 +13578,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_not_connected, defined here.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['marked_neighbourhood_graph_not_connected'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) Two disjoint copies of a graph with no symmetry, with the swap stated as a symmetry.
@@ -13622,8 +13608,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open obligation, no Lean statement. no core Lean statement relates 'told apart by marked neighbourhoods' to a discrete behavioural quotient (DER-39). DER-39 nee...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_behavioural_quotient'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement. no core Lean statement relates 'told apart by marked neighbourhoods' to a discrete behavioural quotient (DER-39). DER-39 needs one next state per context and a vertex has several neighbours, so a reading must be declared first. The finite check shows for two readings (neighbour counts, reach sizes) that a separate record for every vertex implies 'told apart' on every graph with up to 6 vertices and that the converse fails on one 12-vertex graph. Discharge: a declared reading of a graph as a DER-39 action and readout, with the implication in core Lean.
@@ -13631,9 +13615,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_behavioural_quotient, defined here.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['marked_neighbourhood_graph_behavioural_quotient'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) The 12-vertex graph of the finite check in core Lean.
@@ -13661,8 +13645,6 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Formal limitation: Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement a...
 - Prose vs code gap: Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it....
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['marked_neighbourhood_graph_large_n_variety'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.
@@ -13670,9 +13652,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - *Boundaries & Assumptions*: Admission: marked_neighbourhood_graph_large_n_variety, defined here.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
-- *Mechanization*: Has dedicated Rust checks, but requires assertion hardening and boundary testing.
+- *Mechanization*: The checked discharge carries the relevant mechanization.
 - *Integration Seams*: Incoming edges: 1, Outgoing edges: 0.
-- *Admission Traceability*: Declared unpriced admissions: ['marked_neighbourhood_graph_large_n_variety'].
+- *Admission Traceability*: Historical admission identifiers are retained for traceability.
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] (1) The largest V' at n = 7, computed.
@@ -42604,7 +42586,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (112 Nodes)
+### Layer: 6_WDP_CANONICAL_REPLAY_AND_BRIDGE (115 Nodes)
 
 #### `DER-57` — WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION: Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits
 
@@ -46495,6 +46477,37 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'real_analysis_host_terms', 'path_amplitude_carrier', 'S5_additive_cost_target'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16039` — STAKE-MENU-TRANSPORT: Stake readings, label-map cost and demand transport
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16040` — TRACE-AND-GLUING: Visible trace indistinguishability and the logical strength of component gluing
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16041` — MARKED-GRAPH-BOUNDS: Marked graph component extension, finite search and extremal variety
+
+- **Layer**: `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 38 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
 
 **Independent adversarial review pending.**
 
@@ -64026,6 +64039,9 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-16118` | `ANONYMOUS-WITNESS-STEP` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16119` | `SYMMETRIC-REPAIR-MEMORY` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16120` | `FINITE-HOST-PRINCIPLES` | `1_PRE_SEAL_MARK_AND_TORSOR` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16039` | `STAKE-MENU-TRANSPORT` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16040` | `TRACE-AND-GLUING` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16041` | `MARKED-GRAPH-BOUNDS` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `NON_PERFECTED` | 38 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 
