@@ -14,12 +14,17 @@
   "lean4/PartialSender.lean": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
   "rust/conflict_check.rs": "e6ca0a6c369e0c692e8e67231d5da487176f7249f15cbabec0d231ebf8e94c1f",
   "receipts/encounters.json": "57439d5fb05522f4e4faf1d430e0955eadca03c37c0cc5bbdd8eab43162a76a1",
-  "receipts/bound.json": "8f8fdc252b51e2f8137d6830a0bbee6c7f3dfc3f9559620de168ea2f33543be1",
   "receipts/collective.json": "dd60d7f860dd993bc674b194fef2edccadfef9967ac45ef6d461b51e1c8290d6",
   "audit/adversary/js/network.mjs": "57df66c0d269c762bc16dcb6fff11b0bc8d8754764f05e15c3ed0c40800bb11b",
-  "audit/adversary/js/replay.mjs": "d7c5462d7b4cccb8d9087f94db156632b1ae579b1844be2c3f681b8ce542ad0c",
-  "audit/adversary/README.md": "b7d6811a581f62b6c629be37ad0d9ebb824b27cef5954ae8e7f8d7750a2f46c5",
+  "audit/adversary/js/replay.mjs": "66731444d2923e4af77d1091b9bd6745af6d2ab0b415bf211cc44133612fcf4d",
+  "audit/adversary/README.md": "eeb812a91c69cd751f7a03beda9a67b263a468e032eff28aa77eaa0f106ed924",
   "audit/adversary/claims.json": "122027e6d7690d99bad3b9874df9f84ba532385e4749d45637c2c18058de2a8c"
+ },
+ "compared_rust_bound": {
+  "source_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "source_sha256": "e6ca0a6c369e0c692e8e67231d5da487176f7249f15cbabec0d231ebf8e94c1f",
+  "triangle_alphabet": 3,
+  "full_view_alphabet": 2
  },
  "stated_limits": {
   "member_send": 2,

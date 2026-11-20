@@ -1,5 +1,12 @@
 {
-  "revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "source_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "execution_revision": "76a099aeab352fc8316bbb87080d1f8d1654730c",
+  "execution_inputs": {
+    "experiments/institutional_knowledge_transfer/audit/formal/python/replay.py": "f998fed0926024d2aecaa2bc4de6c181fa231e5271762f9b44609a89f82b4188",
+    "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+    "experiments/institutional_knowledge_transfer/python/replay_receipts.py": "e04e80a72bc71749dfeb72a8f2704eaa0ff5153f8fd107b6f17dd32dfc90159f",
+    "experiments/institutional_knowledge_transfer/python/editions.py": "6c29606f63da4e5748a274295b97ad9ce766a56a90c4516a8503606b5cd2b4a8"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "id": "IK-RCT-FORMAL-01",
@@ -16,52 +23,55 @@
     "active_compilers": [],
     "checked_existing_results": [
       "Registered source and import manifests listed in formal_canonical.json.",
-      "Shared .lake build traces and dependency sources validated before kernel inspection.",
-      "The untracked PartialSender.lean has no registered historical receipt. No Cargo or Lake build is run."
+      "Historical receipts bind the canonical sources. Only their scoped import closure is re-elaborated.",
+      "The adapter and correction fixture are checked with those private imports."
     ]
   },
-  "cache_revision": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
-  "cache_sources_and_binaries": {
+  "compiled_imports": {
     "lean4/MirrorNonIdentification.lean": {
       "source_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
-      "olean_sha256": "d6d94ea108d05f34c88f47f918e2db99d2ead7554b4329eeed9682269a3de56c",
-      "lake_trace_sha256": "c82f4418d1020db092f601ebde95be3c3246662198e0b833b6a8748397097de8",
-      "lake_output_key": "8bcb0e614e26b286"
+      "olean_sha256": "578cc8fb8a235dc75940317ae122885777ff76531a26c7879fe2a7cb47298988",
+      "project_imports": [
+        "lean4/PrimitiveDifference.lean"
+      ]
     },
     "lean4/PrimitiveDifference.lean": {
       "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
-      "olean_sha256": "4e92d2c254c746f6b529d25d3b63121b739bb237e2e61406499ca7fe36ee89e3",
-      "lake_trace_sha256": "8383bce74c8ac795633c65d41306f3312d1f3b70fa0795cf010665d36ebff71a",
-      "lake_output_key": "0f0d10ac7e23743d"
+      "olean_sha256": "8e0015b78cba1b20e69cc13b4d42915a92684ed98cf5928a4829dce3ee5a12b0",
+      "project_imports": []
     },
     "lean4/RetentionAndRefusal.lean": {
       "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
-      "olean_sha256": "d24d5c7af42aae804d993d9a0a30a7e5a957e430a59800e7f94280faca74568a",
-      "lake_trace_sha256": "3ae78fc3af729d4cb5303d86f37d8da0fef9cb402677fe12fc1da4a9e1f52232",
-      "lake_output_key": "0f0ec7dd40d65ed3"
+      "olean_sha256": "e9ee99a1db19e5cc0096ba7dd243298be6151e4d1984c0652ba1365993493137",
+      "project_imports": [
+        "lean4/TorsorAndOperations.lean",
+        "lean4/ZeroEquivalence.lean"
+      ]
     },
     "lean4/TorsorAndOperations.lean": {
       "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
-      "olean_sha256": "b189bd1595acacdbe03346294675ab48f80963159ab1d3c94b64b868322655ed",
-      "lake_trace_sha256": "7e375a84fafef7d5b6b08622591dbd89b01f3742195b7da9bbb24ce11245e47c",
-      "lake_output_key": "98367fc504387583"
+      "olean_sha256": "3790163a0ce60267804a5acab55f3b5b8a3fa79c90727733745b252b4bb36f35",
+      "project_imports": [
+        "lean4/PrimitiveDifference.lean",
+        "lean4/MirrorNonIdentification.lean"
+      ]
     },
     "lean4/WitnessedDifference/SequentialRetention.lean": {
       "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
-      "olean_sha256": "4a2fa185f80b1ac9b37efcb3a88e7e90222fa93ba9ab96c0de43282377fb96c7",
-      "lake_trace_sha256": "9a93ce40433e54ad2835e4aa606f47dcfe53f874292c8df711f17b4090c8ab79",
-      "lake_output_key": "4d39729c6cc07ce3"
+      "olean_sha256": "ac414e7d28f7516fc9141fd78f0191c6af42f249d1639ccfe6ab3c7b10a94a75",
+      "project_imports": []
     },
     "lean4/ZeroEquivalence.lean": {
       "source_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
-      "olean_sha256": "72cb6f95cbd51cfaae822685f4e0429bd5932a87040bdf16fa71d5df877d40dc",
-      "lake_trace_sha256": "858e2c259fdb008e0bad681c436e66908bbaca3b4786737b2d701e658f7433c7",
-      "lake_output_key": "6145de548c7a98fa"
+      "olean_sha256": "3d11f2d36fc6cc741a4ac752ab1b85f6130d05effb3716a83cfa6f706ae15836",
+      "project_imports": [
+        "lean4/PrimitiveDifference.lean"
+      ]
     }
   },
   "build": {
     "command": [
-      "C:/Users/a343o/source/repos/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean.exe",
+      "c:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
       "-R",
       "experiments/institutional_knowledge_transfer/lean4",
       "-o",
@@ -76,6 +86,7 @@
     "InstitutionalKnowledgeTransfer.PartialSender.conflict_loop_forbids_every_encoder": {
       "line": 60,
       "source_signature": "theorem conflict_loop_forbids_every_encoder [DecidableEq P] [DecidableEq M] [DecidableEq A]\n    (cases : List X) (see : X → S) (prior : X → P) (target : X → A) (u : S)\n    (loop : Conflict cases see prior target u u) (enc : S → M) :\n    ¬ Decodes cases (fun x => (prior x, enc (see x))) target",
+      "kernel_type": "∀ {X S P A M : Type} [DecidableEq P] [DecidableEq M] [DecidableEq A] (cases : List X) (see : X → S) (prior : X → P)\n  (target : X → A) (u : S),\n  WitnessedDifference.SequentialRetention.Conflict cases see prior target u u →\n    ∀ (enc : S → M),\n      ¬InstitutionalKnowledgeTransfer.PartialSender.Decodes cases (fun x => (prior x, enc (see x))) target",
       "axioms": [],
       "direct_body_constants": [
         "DecidableEq",
@@ -102,6 +113,7 @@
     "InstitutionalKnowledgeTransfer.PartialSender.decodes_before_postprocessing": {
       "line": 74,
       "source_signature": "theorem decodes_before_postprocessing (cases : List X) (report : X → T) (post : T → U)\n    (target : X → A) (downstream : Decodes cases (post ∘ report) target) :\n    Decodes cases report target",
+      "kernel_type": "∀ {X A T U : Type} (cases : List X) (report : X → T) (post : T → U) (target : X → A),\n  InstitutionalKnowledgeTransfer.PartialSender.Decodes cases (post ∘ report) target →\n    InstitutionalKnowledgeTransfer.PartialSender.Decodes cases report target",
       "axioms": [],
       "direct_body_constants": [
         "Eq",
@@ -124,6 +136,7 @@
     "InstitutionalKnowledgeTransfer.PartialSender.encoder_decodes_iff_proper": {
       "line": 34,
       "source_signature": "theorem encoder_decodes_iff_proper [DecidableEq P] [DecidableEq M] [DecidableEq A]\n    (cases : List X) (see : X → S) (prior : X → P) (target : X → A) (enc : S → M) :\n    Decodes cases (fun x => (prior x, enc (see x))) target ↔\n      Proper cases see prior target enc",
+      "kernel_type": "∀ {X S P A M : Type} [DecidableEq P] [DecidableEq M] [DecidableEq A] (cases : List X) (see : X → S) (prior : X → P)\n  (target : X → A) (enc : S → M),\n  InstitutionalKnowledgeTransfer.PartialSender.Decodes cases (fun x => (prior x, enc (see x))) target ↔\n    WitnessedDifference.SequentialRetention.Proper cases see prior target enc",
       "axioms": [],
       "direct_body_constants": [
         "DecidableEq",
@@ -167,6 +180,7 @@
     "InstitutionalKnowledgeTransfer.PartialSender.fixed_bits_iff_coloring": {
       "line": 50,
       "source_signature": "theorem fixed_bits_iff_coloring [DecidableEq P] [DecidableEq A]\n    (cases : List X) (see : X → S) (prior : X → P) (target : X → A) (b : Nat) :\n    (∃ enc : S → Fin (2 ^ b), Decodes cases (fun x => (prior x, enc (see x))) target) ↔\n      ∃ color : S → Fin (2 ^ b), Proper cases see prior target color",
+      "kernel_type": "∀ {X S P A : Type} [DecidableEq P] [DecidableEq A] (cases : List X) (see : X → S) (prior : X → P) (target : X → A)\n  (b : Nat),\n  (∃ enc, InstitutionalKnowledgeTransfer.PartialSender.Decodes cases (fun x => (prior x, enc (see x))) target) ↔\n    ∃ color, WitnessedDifference.SequentialRetention.Proper cases see prior target color",
       "axioms": [],
       "direct_body_constants": [
         "DecidableEq",
@@ -214,6 +228,7 @@
     "InstitutionalKnowledgeTransfer.PartialSender.two_unseen_cases": {
       "line": 68,
       "source_signature": "theorem two_unseen_cases [DecidableEq M] (enc : Unit → M) :\n    ¬ Decodes [false, true] (fun _ : Bool => ((), enc ())) id",
+      "kernel_type": "∀ {M : Type} [DecidableEq M] (enc : Unit → M),\n  ¬InstitutionalKnowledgeTransfer.PartialSender.Decodes [false, true] (fun x => ((), enc ())) id",
       "axioms": [
         "propext"
       ],
@@ -267,7 +282,7 @@
   },
   "boundary_control_run": {
     "command": [
-      "C:/Users/a343o/source/repos/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean.exe",
+      "c:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
       "--stdin"
     ],
     "exit_code": 0,

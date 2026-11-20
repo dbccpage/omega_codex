@@ -148,7 +148,7 @@ function attribution(old) {
 }
 
 const sourcePaths = ['python/encounter_learner.py','python/encounter_networks.py','python/encounters.py','python/theses.py',
-  'lean4/PartialSender.lean','rust/conflict_check.rs','receipts/encounters.json','receipts/bound.json',
+  'lean4/PartialSender.lean','rust/conflict_check.rs','receipts/encounters.json',
   'receipts/collective.json','audit/adversary/js/network.mjs','audit/adversary/js/replay.mjs',
   'audit/adversary/README.md','audit/adversary/claims.json'];
 function results() {
@@ -156,7 +156,8 @@ function results() {
   const bound=load('receipts/bound.json');
   const contacts=load('receipts/collective.json');
   assert.equal(old.base_revision,'245a3c538d1235f2f9640addec3c96afbcb653d3');
-  assert.equal(bound.revision,old.base_revision);
+  assert.equal(bound.source_revision,old.base_revision);
+  assert.equal(bound.exit_code,0);
   assert.equal(sha('rust/conflict_check.rs'),bound.sha256);
   assert.equal(sha('python/theses.py'),contacts.source_sha256);
   for (const [file,hash] of Object.entries(old.source_sha256)) assert.equal(sha('python/'+file),hash);
@@ -165,6 +166,8 @@ function results() {
   return {id:'IK-RCT-ADVERSARY',source_revision:old.base_revision,
     command:'node experiments/institutional_knowledge_transfer/audit/adversary/js/replay.mjs',
     source_sha256:Object.fromEntries(sourcePaths.map(p=>[p,sha(p)])),
+    compared_rust_bound:{source_revision:bound.source_revision,source_sha256:bound.sha256,
+      triangle_alphabet:bound.result.triangle_alphabet,full_view_alphabet:bound.result.full_view_alphabet},
     stated_limits:{member_send:2,member_receive:4,member_lookups:5,member_cells:2,
       external_source:{sends:2,counted_in_total:true},external_pupil:{incoming:2,lookups:3,cells:2},
       aggregate_scaled_caps:{wire:'2*n including source and pupil lessons',deliveries:'4*n',lookups:'5*n',rounds:'4*n'}},

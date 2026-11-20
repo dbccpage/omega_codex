@@ -851,6 +851,9 @@ def receipts(g):
     adversary = read(OUT / "receipts/adversary.json")
     same(adversary["id"], "IK-RCT-ADVERSARY", "independent adversary receipt")
     same(adversary["source_revision"], g["source_revision"], "adversary revision")
+    same(adversary["compared_rust_bound"], {"source_revision": rust["source_revision"], "source_sha256": rust["sha256"],
+         "triangle_alphabet": rust["result"]["triangle_alphabet"], "full_view_alphabet": rust["result"]["full_view_alphabet"]},
+         "independent comparison with the Rust results")
     require(adversary["run"]["exit_status"] == 0 and adversary["command"], "adversary executable run")
     for rel, h in adversary["source_sha256"].items():
         same(digest(LOCAL + "/" + rel), h, rel + " adversary input")

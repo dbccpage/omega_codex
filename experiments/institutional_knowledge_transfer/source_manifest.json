@@ -2653,8 +2653,8 @@
     },
     {
       "path": "experiments/institutional_knowledge_transfer/audit/adversary/README.md",
-      "sha256": "b7d6811a581f62b6c629be37ad0d9ebb824b27cef5954ae8e7f8d7750a2f46c5",
-      "bytes": 15773
+      "sha256": "eeb812a91c69cd751f7a03beda9a67b263a468e032eff28aa77eaa0f106ed924",
+      "bytes": 16105
     },
     {
       "path": "experiments/institutional_knowledge_transfer/audit/applications/claims.json",
@@ -2673,8 +2673,8 @@
     },
     {
       "path": "experiments/institutional_knowledge_transfer/audit/formal/README.md",
-      "sha256": "d027665bb71c71740509e08ee3f4b30d9845efa00e1d6dbe5755a269fcbcd808",
-      "bytes": 7679
+      "sha256": "4d17ec056d7e7a48aa4d85347679bd29cfb53193d65ed9b02977129d5514cf33",
+      "bytes": 7985
     },
     {
       "path": "experiments/institutional_knowledge_transfer/audit/lggr/claims.json",
@@ -2728,8 +2728,8 @@
     },
     {
       "path": "experiments/institutional_knowledge_transfer/receipts/adversary.json",
-      "sha256": "cf1ab11e39aa3c1965eefa8e2e9ccd5da5fa180df6358ca8db323a60f05c994e",
-      "bytes": 119287
+      "sha256": "ac45985d87d90a5c88f9fba26c24de504a8db90756c1e4ea2c4718ded9fe98b6",
+      "bytes": 119428
     },
     {
       "path": "experiments/institutional_knowledge_transfer/receipts/application_sources.json",
@@ -2738,8 +2738,8 @@
     },
     {
       "path": "experiments/institutional_knowledge_transfer/receipts/bound.json",
-      "sha256": "8f8fdc252b51e2f8137d6830a0bbee6c7f3dfc3f9559620de168ea2f33543be1",
-      "bytes": 748
+      "sha256": "e42ae2bef809bf29e30c41e12cbc9a269146bf50c39d10f8039e30a6e6cff2d9",
+      "bytes": 1428
     },
     {
       "path": "experiments/institutional_knowledge_transfer/receipts/collective.json",
@@ -2753,18 +2753,18 @@
     },
     {
       "path": "experiments/institutional_knowledge_transfer/receipts/formal_canonical.json",
-      "sha256": "55f6fdd9ae6466dc3d5418dacdc55221f750b1f7877add49942563cfe2777293",
-      "bytes": 86800
+      "sha256": "3cebe5e2eaff9ad8da801071be325734e1af978b7632c45e47a5e391512c1140",
+      "bytes": 99937
     },
     {
       "path": "experiments/institutional_knowledge_transfer/receipts/formal_editions.json",
-      "sha256": "1d26b6157a7a3bda4dbb29ec0d8832775014046cc9e44c17fd496b90664cf1f7",
-      "bytes": 16171
+      "sha256": "4b3dfd9bff9a6d43927f2d20c66c8fce336149ff10ea71702d048f2f3dcd7073",
+      "bytes": 16794
     },
     {
       "path": "experiments/institutional_knowledge_transfer/receipts/formal_new.json",
-      "sha256": "e59389da773ba48eee7a1d380b399adda3f95eae2bc90ca13245063a12203a34",
-      "bytes": 12717
+      "sha256": "355c39b3e4b427978eec935037462f4de2f323a1693c602b471950b2aa1c1ce3",
+      "bytes": 14554
     },
     {
       "path": "lakefile.toml",

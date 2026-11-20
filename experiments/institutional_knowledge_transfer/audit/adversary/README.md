@@ -66,3 +66,5 @@ The register and quota bounds concern these finite protocols. The score in the c
 ## Replay
 
 From the repository root run `node experiments/institutional_knowledge_transfer/audit/adversary/js/replay.mjs`. The default compares recomputed results and source hashes to the stored receipt. `--write` regenerates that receipt. Both use Node built-ins. The reference baseline is `245a3c538d1235f2f9640addec3c96afbcb653d3`. The separately identified hashes cover the working-source additions. The finite rerun gives no new Lean proof of the network optima and performs no human experiment. [Claims](claims.json) · [Receipt](../../receipts/adversary.json)
+
+The Rust comparison records the audited edition, checker source digest and two alphabet sizes it consumes. The study manifest and validation report also bind the full Rust execution receipt. A later run of the same checker can therefore record its own execution commit while the independent finite comparison remains reproducible.

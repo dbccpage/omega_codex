@@ -87,7 +87,7 @@
     {
       "id": "IK-RCT-FORMAL-02",
       "kind": "finite check",
-      "title": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "title": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "band": 4,
       "status": "RECORD",
       "files": [
@@ -7543,18 +7543,6 @@
       "declaration": "OmegaCodex.RetentionAndRefusal.decodeFin"
     },
     {
-      "id": "IK-OBJ-5E053ECAD96CF0",
-      "kind": "theorem",
-      "title": "OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/RetentionAndRefusal.lean",
-        "line": 235
-      },
-      "declaration": "OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact"
-    },
-    {
       "id": "IK-OBJ-80E9DCE35FCCA5",
       "kind": "theorem",
       "title": "OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const",
@@ -7565,6 +7553,18 @@
         "line": 227
       },
       "declaration": "OmegaCodex.RetentionAndRefusal.decode_implies_fiber_const"
+    },
+    {
+      "id": "IK-OBJ-5E053ECAD96CF0",
+      "kind": "theorem",
+      "title": "OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/RetentionAndRefusal.lean",
+        "line": 235
+      },
+      "declaration": "OmegaCodex.RetentionAndRefusal.fiber_const_implies_decodeFin_exact"
     },
     {
       "id": "IK-OBJ-B9CAE15898C505",
@@ -7579,18 +7579,6 @@
       "declaration": "OmegaCodex.PrimitiveDifference.Irrefl"
     },
     {
-      "id": "IK-OBJ-AADFF8EDEC259C",
-      "kind": "theorem",
-      "title": "OmegaCodex.Reasoning.ReportDescent.descends_of_fibre_constant",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/Reasoning/ReportDescent.lean",
-        "line": 117
-      },
-      "declaration": "OmegaCodex.Reasoning.ReportDescent.descends_of_fibre_constant"
-    },
-    {
       "id": "IK-OBJ-D755DA41BF91F8",
       "kind": "definition",
       "title": "OmegaCodex.Reasoning.ReportDescent.Descends",
@@ -7603,18 +7591,6 @@
       "declaration": "OmegaCodex.Reasoning.ReportDescent.Descends"
     },
     {
-      "id": "IK-OBJ-D5B66BC25C6356",
-      "kind": "theorem",
-      "title": "OmegaCodex.Reasoning.ReportDescent.fibre_constant_of_descends",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/Reasoning/ReportDescent.lean",
-        "line": 121
-      },
-      "declaration": "OmegaCodex.Reasoning.ReportDescent.fibre_constant_of_descends"
-    },
-    {
       "id": "IK-OBJ-074EE865D39630",
       "kind": "definition",
       "title": "OmegaCodex.Reasoning.ReportDescent.FibreConstant",
@@ -7625,6 +7601,30 @@
         "line": 83
       },
       "declaration": "OmegaCodex.Reasoning.ReportDescent.FibreConstant"
+    },
+    {
+      "id": "IK-OBJ-AADFF8EDEC259C",
+      "kind": "theorem",
+      "title": "OmegaCodex.Reasoning.ReportDescent.descends_of_fibre_constant",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/Reasoning/ReportDescent.lean",
+        "line": 117
+      },
+      "declaration": "OmegaCodex.Reasoning.ReportDescent.descends_of_fibre_constant"
+    },
+    {
+      "id": "IK-OBJ-D5B66BC25C6356",
+      "kind": "theorem",
+      "title": "OmegaCodex.Reasoning.ReportDescent.fibre_constant_of_descends",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/Reasoning/ReportDescent.lean",
+        "line": 121
+      },
+      "declaration": "OmegaCodex.Reasoning.ReportDescent.fibre_constant_of_descends"
     },
     {
       "id": "IK-OBJ-DD7446824A7102",
@@ -7651,6 +7651,30 @@
       "declaration": "OmegaCodex.Reasoning.ReportDescent.fin_injective_le"
     },
     {
+      "id": "IK-OBJ-7B4DE1A7251C7F",
+      "kind": "definition",
+      "title": "SideRecordMinimum.SideRecovers",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/SideRecordMinimum.lean",
+        "line": 291
+      },
+      "declaration": "SideRecordMinimum.SideRecovers"
+    },
+    {
+      "id": "IK-OBJ-9894153E082D8B",
+      "kind": "definition",
+      "title": "SideRecordMinimum.maxMult",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/SideRecordMinimum.lean",
+        "line": 284
+      },
+      "declaration": "SideRecordMinimum.maxMult"
+    },
+    {
       "id": "IK-OBJ-328D3537D8C459",
       "kind": "definition",
       "title": "SideRecordMinimum.maxOver",
@@ -7661,6 +7685,30 @@
         "line": 265
       },
       "declaration": "SideRecordMinimum.maxOver"
+    },
+    {
+      "id": "IK-OBJ-C4DA9469DF1029",
+      "kind": "theorem",
+      "title": "SideRecordMinimum.maxOver_le_iff",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/SideRecordMinimum.lean",
+        "line": 269
+      },
+      "declaration": "SideRecordMinimum.maxOver_le_iff"
+    },
+    {
+      "id": "IK-OBJ-6C27A1DF64DE31",
+      "kind": "definition",
+      "title": "SideRecordMinimum.mult",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/SideRecordMinimum.lean",
+        "line": 262
+      },
+      "declaration": "SideRecordMinimum.mult"
     },
     {
       "id": "IK-OBJ-2E42298A9CFF13",
@@ -7687,18 +7735,6 @@
       "declaration": "SideRecordMinimum.side_record_attained"
     },
     {
-      "id": "IK-OBJ-C4DA9469DF1029",
-      "kind": "theorem",
-      "title": "SideRecordMinimum.maxOver_le_iff",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/SideRecordMinimum.lean",
-        "line": 269
-      },
-      "declaration": "SideRecordMinimum.maxOver_le_iff"
-    },
-    {
       "id": "IK-OBJ-7B3F9D9E2F9262",
       "kind": "theorem",
       "title": "SideRecordMinimum.side_record_lower_bound",
@@ -7711,42 +7747,6 @@
       "declaration": "SideRecordMinimum.side_record_lower_bound"
     },
     {
-      "id": "IK-OBJ-7B4DE1A7251C7F",
-      "kind": "definition",
-      "title": "SideRecordMinimum.SideRecovers",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/SideRecordMinimum.lean",
-        "line": 291
-      },
-      "declaration": "SideRecordMinimum.SideRecovers"
-    },
-    {
-      "id": "IK-OBJ-6C27A1DF64DE31",
-      "kind": "definition",
-      "title": "SideRecordMinimum.mult",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/SideRecordMinimum.lean",
-        "line": 262
-      },
-      "declaration": "SideRecordMinimum.mult"
-    },
-    {
-      "id": "IK-OBJ-9894153E082D8B",
-      "kind": "definition",
-      "title": "SideRecordMinimum.maxMult",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/SideRecordMinimum.lean",
-        "line": 284
-      },
-      "declaration": "SideRecordMinimum.maxMult"
-    },
-    {
       "id": "IK-OBJ-4DECACF0F9526A",
       "kind": "definition",
       "title": "SideRecordMinimum.SideBitsRecover",
@@ -7757,18 +7757,6 @@
         "line": 339
       },
       "declaration": "SideRecordMinimum.SideBitsRecover"
-    },
-    {
-      "id": "IK-OBJ-A66555362C8E13",
-      "kind": "definition",
-      "title": "SideRecordMinimum.minSideBits",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/SideRecordMinimum.lean",
-        "line": 415
-      },
-      "declaration": "SideRecordMinimum.minSideBits"
     },
     {
       "id": "IK-OBJ-F1700FF5E94D51",
@@ -7795,6 +7783,18 @@
       "declaration": "SideRecordMinimum.clog2_le_iff"
     },
     {
+      "id": "IK-OBJ-A66555362C8E13",
+      "kind": "definition",
+      "title": "SideRecordMinimum.minSideBits",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/SideRecordMinimum.lean",
+        "line": 415
+      },
+      "declaration": "SideRecordMinimum.minSideBits"
+    },
+    {
       "id": "IK-OBJ-20D2ADF7E54162",
       "kind": "theorem",
       "title": "SideRecordMinimum.ND_undup",
@@ -7805,6 +7805,18 @@
         "line": 186
       },
       "declaration": "SideRecordMinimum.ND_undup"
+    },
+    {
+      "id": "IK-OBJ-F64E11739F77D1",
+      "kind": "definition",
+      "title": "SideRecordMinimum.codeCount",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/SideRecordMinimum.lean",
+        "line": 438
+      },
+      "declaration": "SideRecordMinimum.codeCount"
     },
     {
       "id": "IK-OBJ-7C5C0DFE563A99",
@@ -7831,16 +7843,16 @@
       "declaration": "SideRecordMinimum.firstIdx_spec"
     },
     {
-      "id": "IK-OBJ-5D50601F05E954",
-      "kind": "definition",
-      "title": "SideRecordMinimum.undup",
+      "id": "IK-OBJ-2BD283AC2D4913",
+      "kind": "theorem",
+      "title": "SideRecordMinimum.length_le_of_cover",
       "band": 4,
       "status": "SOURCE",
       "source": {
         "path": "lean4/SideRecordMinimum.lean",
-        "line": 168
+        "line": 195
       },
-      "declaration": "SideRecordMinimum.undup"
+      "declaration": "SideRecordMinimum.length_le_of_cover"
     },
     {
       "id": "IK-OBJ-597D7D67001F5E",
@@ -7855,52 +7867,16 @@
       "declaration": "SideRecordMinimum.mem_undup_map"
     },
     {
-      "id": "IK-OBJ-F64E11739F77D1",
+      "id": "IK-OBJ-5D50601F05E954",
       "kind": "definition",
-      "title": "SideRecordMinimum.codeCount",
+      "title": "SideRecordMinimum.undup",
       "band": 4,
       "status": "SOURCE",
       "source": {
         "path": "lean4/SideRecordMinimum.lean",
-        "line": 438
+        "line": 168
       },
-      "declaration": "SideRecordMinimum.codeCount"
-    },
-    {
-      "id": "IK-OBJ-2BD283AC2D4913",
-      "kind": "theorem",
-      "title": "SideRecordMinimum.length_le_of_cover",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/SideRecordMinimum.lean",
-        "line": 195
-      },
-      "declaration": "SideRecordMinimum.length_le_of_cover"
-    },
-    {
-      "id": "IK-OBJ-6423DB79913F51",
-      "kind": "definition",
-      "title": "InstitutionalReasoning.Recoverable",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
-        "line": 21
-      },
-      "declaration": "InstitutionalReasoning.Recoverable"
-    },
-    {
-      "id": "IK-OBJ-D4EE53AD8A1F19",
-      "kind": "definition",
-      "title": "InstitutionalReasoning.compress",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
-        "line": 14
-      },
-      "declaration": "InstitutionalReasoning.compress"
+      "declaration": "SideRecordMinimum.undup"
     },
     {
       "id": "IK-OBJ-9DAE1A7E79B765",
@@ -7927,16 +7903,28 @@
       "declaration": "InstitutionalReasoning.Image"
     },
     {
-      "id": "IK-OBJ-A554C99A80391F",
+      "id": "IK-OBJ-6423DB79913F51",
       "kind": "definition",
-      "title": "CognitiveWarfare.ObserverCompletion.transcript",
+      "title": "InstitutionalReasoning.Recoverable",
       "band": 4,
       "status": "SOURCE",
       "source": {
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
-        "line": 12
+        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+        "line": 21
       },
-      "declaration": "CognitiveWarfare.ObserverCompletion.transcript"
+      "declaration": "InstitutionalReasoning.Recoverable"
+    },
+    {
+      "id": "IK-OBJ-D4EE53AD8A1F19",
+      "kind": "definition",
+      "title": "InstitutionalReasoning.compress",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
+        "line": 14
+      },
+      "declaration": "InstitutionalReasoning.compress"
     },
     {
       "id": "IK-OBJ-DB8A7203437B8D",
@@ -7963,6 +7951,18 @@
       "declaration": "CognitiveWarfare.ObserverCompletion.panelCovers"
     },
     {
+      "id": "IK-OBJ-A554C99A80391F",
+      "kind": "definition",
+      "title": "CognitiveWarfare.ObserverCompletion.transcript",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "line": 12
+      },
+      "declaration": "CognitiveWarfare.ObserverCompletion.transcript"
+    },
+    {
       "id": "IK-OBJ-F5FB95C6BE9E92",
       "kind": "definition",
       "title": "CognitiveWarfare.ObserverCompletion.probeInd1",
@@ -7973,18 +7973,6 @@
         "line": 144
       },
       "declaration": "CognitiveWarfare.ObserverCompletion.probeInd1"
-    },
-    {
-      "id": "IK-OBJ-F0BED76DF3DF8E",
-      "kind": "definition",
-      "title": "CognitiveWarfare.ObserverCompletion.threeTarget",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
-        "line": 139
-      },
-      "declaration": "CognitiveWarfare.ObserverCompletion.threeTarget"
     },
     {
       "id": "IK-OBJ-081B4935778937",
@@ -7999,6 +7987,18 @@
       "declaration": "CognitiveWarfare.ObserverCompletion.probeInd2"
     },
     {
+      "id": "IK-OBJ-F0BED76DF3DF8E",
+      "kind": "definition",
+      "title": "CognitiveWarfare.ObserverCompletion.threeTarget",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "line": 139
+      },
+      "declaration": "CognitiveWarfare.ObserverCompletion.threeTarget"
+    },
+    {
       "id": "IK-OBJ-911AB425AAFB83",
       "kind": "definition",
       "title": "CognitiveWarfare.ObserverCompletion.planUsesOnly",
@@ -8009,42 +8009,6 @@
         "line": 188
       },
       "declaration": "CognitiveWarfare.ObserverCompletion.planUsesOnly"
-    },
-    {
-      "id": "IK-OBJ-AE302A816F6DBB",
-      "kind": "definition",
-      "title": "CognitiveWarfare.ObserverCompletion.fourPlan",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
-        "line": 209
-      },
-      "declaration": "CognitiveWarfare.ObserverCompletion.fourPlan"
-    },
-    {
-      "id": "IK-OBJ-CC00C16929C4C4",
-      "kind": "definition",
-      "title": "CognitiveWarfare.ObserverCompletion.W4",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
-        "line": 202
-      },
-      "declaration": "CognitiveWarfare.ObserverCompletion.W4"
-    },
-    {
-      "id": "IK-OBJ-67A8672AA65309",
-      "kind": "definition",
-      "title": "CognitiveWarfare.ObserverCompletion.obs4",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
-        "line": 204
-      },
-      "declaration": "CognitiveWarfare.ObserverCompletion.obs4"
     },
     {
       "id": "IK-OBJ-AC1215ED90E52F",
@@ -8059,16 +8023,40 @@
       "declaration": "CognitiveWarfare.ObserverCompletion.Q4"
     },
     {
-      "id": "IK-OBJ-108E585A64D65A",
+      "id": "IK-OBJ-CC00C16929C4C4",
       "kind": "definition",
-      "title": "CognitiveWarfare.ObserverCompletion.usesProbe",
+      "title": "CognitiveWarfare.ObserverCompletion.W4",
       "band": 4,
       "status": "SOURCE",
       "source": {
         "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
-        "line": 268
+        "line": 202
       },
-      "declaration": "CognitiveWarfare.ObserverCompletion.usesProbe"
+      "declaration": "CognitiveWarfare.ObserverCompletion.W4"
+    },
+    {
+      "id": "IK-OBJ-AE302A816F6DBB",
+      "kind": "definition",
+      "title": "CognitiveWarfare.ObserverCompletion.fourPlan",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "line": 209
+      },
+      "declaration": "CognitiveWarfare.ObserverCompletion.fourPlan"
+    },
+    {
+      "id": "IK-OBJ-67A8672AA65309",
+      "kind": "definition",
+      "title": "CognitiveWarfare.ObserverCompletion.obs4",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "line": 204
+      },
+      "declaration": "CognitiveWarfare.ObserverCompletion.obs4"
     },
     {
       "id": "IK-OBJ-90DDF3B5CC4CBC",
@@ -8081,6 +8069,18 @@
         "line": 278
       },
       "declaration": "CognitiveWarfare.ObserverCompletion.planUsesOnly_usesProbe"
+    },
+    {
+      "id": "IK-OBJ-108E585A64D65A",
+      "kind": "definition",
+      "title": "CognitiveWarfare.ObserverCompletion.usesProbe",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "line": 268
+      },
+      "declaration": "CognitiveWarfare.ObserverCompletion.usesProbe"
     },
     {
       "id": "IK-OBJ-9AA9ADF0C8C8C7",
@@ -8155,6 +8155,18 @@
       "declaration": "CognitiveWarfare.BenchmarkWarrant.RefinesOn"
     },
     {
+      "id": "IK-OBJ-39A88946DB9985",
+      "kind": "definition",
+      "title": "MinimumRSI.Card",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+        "line": 9
+      },
+      "declaration": "MinimumRSI.Card"
+    },
+    {
       "id": "IK-OBJ-34C4535C586CDF",
       "kind": "definition",
       "title": "MinimumRSI.Instruction",
@@ -8167,16 +8179,16 @@
       "declaration": "MinimumRSI.Instruction"
     },
     {
-      "id": "IK-OBJ-39A88946DB9985",
+      "id": "IK-OBJ-5F95D2DB225C3E",
       "kind": "definition",
-      "title": "MinimumRSI.Card",
+      "title": "MinimumRSI.deleteTap",
       "band": 4,
       "status": "SOURCE",
       "source": {
         "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
-        "line": 9
+        "line": 11
       },
-      "declaration": "MinimumRSI.Card"
+      "declaration": "MinimumRSI.deleteTap"
     },
     {
       "id": "IK-OBJ-36A24638169179",
@@ -8203,18 +8215,6 @@
       "declaration": "MinimumRSI.run"
     },
     {
-      "id": "IK-OBJ-5F95D2DB225C3E",
-      "kind": "definition",
-      "title": "MinimumRSI.deleteTap",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
-        "line": 11
-      },
-      "declaration": "MinimumRSI.deleteTap"
-    },
-    {
       "id": "IK-OBJ-BE0978554718D2",
       "kind": "definition",
       "title": "MinimumRSI.step",
@@ -8225,42 +8225,6 @@
         "line": 24
       },
       "declaration": "MinimumRSI.step"
-    },
-    {
-      "id": "IK-OBJ-E83FFE38BF4F62",
-      "kind": "definition",
-      "title": "PairwiseGlobalObstruction.ab",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
-        "line": 8
-      },
-      "declaration": "PairwiseGlobalObstruction.ab"
-    },
-    {
-      "id": "IK-OBJ-2DE1064388AF6C",
-      "kind": "definition",
-      "title": "PairwiseGlobalObstruction.ca",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
-        "line": 10
-      },
-      "declaration": "PairwiseGlobalObstruction.ca"
-    },
-    {
-      "id": "IK-OBJ-7307B490735804",
-      "kind": "definition",
-      "title": "PairwiseGlobalObstruction.bc",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
-        "line": 9
-      },
-      "declaration": "PairwiseGlobalObstruction.bc"
     },
     {
       "id": "IK-OBJ-CA961615BABC2D",
@@ -8275,6 +8239,42 @@
       "declaration": "PairwiseGlobalObstruction.Point"
     },
     {
+      "id": "IK-OBJ-E83FFE38BF4F62",
+      "kind": "definition",
+      "title": "PairwiseGlobalObstruction.ab",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+        "line": 8
+      },
+      "declaration": "PairwiseGlobalObstruction.ab"
+    },
+    {
+      "id": "IK-OBJ-7307B490735804",
+      "kind": "definition",
+      "title": "PairwiseGlobalObstruction.bc",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+        "line": 9
+      },
+      "declaration": "PairwiseGlobalObstruction.bc"
+    },
+    {
+      "id": "IK-OBJ-2DE1064388AF6C",
+      "kind": "definition",
+      "title": "PairwiseGlobalObstruction.ca",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean",
+        "line": 10
+      },
+      "declaration": "PairwiseGlobalObstruction.ca"
+    },
+    {
       "id": "IK-OBJ-B71533878780D5",
       "kind": "definition",
       "title": "Paper003Bell.quadXor",
@@ -8285,42 +8285,6 @@
         "line": 24
       },
       "declaration": "Paper003Bell.quadXor"
-    },
-    {
-      "id": "IK-OBJ-0D1E24D14EEE70",
-      "kind": "theorem",
-      "title": "Paper003Bell.bxor_false_right",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
-        "line": 19
-      },
-      "declaration": "Paper003Bell.bxor_false_right"
-    },
-    {
-      "id": "IK-OBJ-BA2B7A3692E186",
-      "kind": "theorem",
-      "title": "Paper003Bell.bxor_false_left",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
-        "line": 17
-      },
-      "declaration": "Paper003Bell.bxor_false_left"
-    },
-    {
-      "id": "IK-OBJ-16734F34C5949F",
-      "kind": "definition",
-      "title": "Paper003Bell.xor3",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
-        "line": 22
-      },
-      "declaration": "Paper003Bell.xor3"
     },
     {
       "id": "IK-OBJ-8088280A0BF145",
@@ -8335,6 +8299,42 @@
       "declaration": "Paper003Bell.bxor"
     },
     {
+      "id": "IK-OBJ-BA2B7A3692E186",
+      "kind": "theorem",
+      "title": "Paper003Bell.bxor_false_left",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+        "line": 17
+      },
+      "declaration": "Paper003Bell.bxor_false_left"
+    },
+    {
+      "id": "IK-OBJ-0D1E24D14EEE70",
+      "kind": "theorem",
+      "title": "Paper003Bell.bxor_false_right",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+        "line": 19
+      },
+      "declaration": "Paper003Bell.bxor_false_right"
+    },
+    {
+      "id": "IK-OBJ-16734F34C5949F",
+      "kind": "definition",
+      "title": "Paper003Bell.xor3",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/CognitiveWarfare/Paper003Bell.lean",
+        "line": 22
+      },
+      "declaration": "Paper003Bell.xor3"
+    },
+    {
       "id": "IK-OBJ-A1964FC5ED23CB",
       "kind": "definition",
       "title": "Paper003Bell.ghzHits",
@@ -8345,6 +8345,30 @@
         "line": 45
       },
       "declaration": "Paper003Bell.ghzHits"
+    },
+    {
+      "id": "IK-OBJ-07BD9489A58FA8",
+      "kind": "definition",
+      "title": "OmegaCodex.Reasoning.ReportClosure.Recoverable",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/Reasoning/ReportClosure.lean",
+        "line": 53
+      },
+      "declaration": "OmegaCodex.Reasoning.ReportClosure.Recoverable"
+    },
+    {
+      "id": "IK-OBJ-E84BB8F71826BD",
+      "kind": "definition",
+      "title": "OmegaCodex.Reasoning.ReportClosure.Same",
+      "band": 4,
+      "status": "SOURCE",
+      "source": {
+        "path": "lean4/Reasoning/ReportClosure.lean",
+        "line": 50
+      },
+      "declaration": "OmegaCodex.Reasoning.ReportClosure.Same"
     },
     {
       "id": "IK-OBJ-0623BEFECDDFDC",
@@ -8371,28 +8395,16 @@
       "declaration": "OmegaCodex.Reasoning.ReportClosure.findJoint_spec"
     },
     {
-      "id": "IK-OBJ-E84BB8F71826BD",
+      "id": "IK-OBJ-49107A3CF221BE",
       "kind": "definition",
-      "title": "OmegaCodex.Reasoning.ReportClosure.Same",
+      "title": "OmegaCodex.Reasoning.ReportClosure.a3",
       "band": 4,
       "status": "SOURCE",
       "source": {
         "path": "lean4/Reasoning/ReportClosure.lean",
-        "line": 50
+        "line": 146
       },
-      "declaration": "OmegaCodex.Reasoning.ReportClosure.Same"
-    },
-    {
-      "id": "IK-OBJ-07BD9489A58FA8",
-      "kind": "definition",
-      "title": "OmegaCodex.Reasoning.ReportClosure.Recoverable",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/Reasoning/ReportClosure.lean",
-        "line": 53
-      },
-      "declaration": "OmegaCodex.Reasoning.ReportClosure.Recoverable"
+      "declaration": "OmegaCodex.Reasoning.ReportClosure.a3"
     },
     {
       "id": "IK-OBJ-A1939D9B13F725",
@@ -8407,16 +8419,16 @@
       "declaration": "OmegaCodex.Reasoning.ReportClosure.r12"
     },
     {
-      "id": "IK-OBJ-49107A3CF221BE",
+      "id": "IK-OBJ-FA13AB55FC6339",
       "kind": "definition",
-      "title": "OmegaCodex.Reasoning.ReportClosure.a3",
+      "title": "WitnessedDifference.SequentialRetention.Adequate",
       "band": 4,
       "status": "SOURCE",
       "source": {
-        "path": "lean4/Reasoning/ReportClosure.lean",
-        "line": 146
+        "path": "lean4/WitnessedDifference/SequentialRetention.lean",
+        "line": 87
       },
-      "declaration": "OmegaCodex.Reasoning.ReportClosure.a3"
+      "declaration": "WitnessedDifference.SequentialRetention.Adequate"
     },
     {
       "id": "IK-OBJ-8194799EACEC8B",
@@ -8429,18 +8441,6 @@
         "line": 91
       },
       "declaration": "WitnessedDifference.SequentialRetention.Conflict"
-    },
-    {
-      "id": "IK-OBJ-FA13AB55FC6339",
-      "kind": "definition",
-      "title": "WitnessedDifference.SequentialRetention.Adequate",
-      "band": 4,
-      "status": "SOURCE",
-      "source": {
-        "path": "lean4/WitnessedDifference/SequentialRetention.lean",
-        "line": 87
-      },
-      "declaration": "WitnessedDifference.SequentialRetention.Adequate"
     },
     {
       "id": "IK-OBJ-79CC3A304AEB3F",
@@ -10831,7 +10831,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0202",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -10887,7 +10887,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0203",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -10943,7 +10943,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0204",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11007,7 +11007,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0205",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11087,7 +11087,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0206",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11143,7 +11143,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0207",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11191,7 +11191,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0208",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11263,7 +11263,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0209",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11327,7 +11327,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0210",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11391,7 +11391,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0211",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11455,7 +11455,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0212",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11535,7 +11535,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0213",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11591,7 +11591,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0214",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11663,7 +11663,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0215",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11743,7 +11743,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0216",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11815,7 +11815,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0217",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11879,7 +11879,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0218",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -11935,7 +11935,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0219",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -12191,7 +12191,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0224",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -12359,7 +12359,7 @@
       "from": "IK-RCT-FORMAL-02",
       "to": "IK-NODE-0227",
       "kind": "checked-by",
-      "explanation": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified.",
+      "explanation": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition.",
       "proof_path": false
     },
     {
@@ -15283,16 +15283,16 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-57B4FF1D5BAE93",
-      "from": "IK-OBJ-5E053ECAD96CF0",
+      "id": "IK-EDGE-31C0C4CC2B2F9E",
+      "from": "IK-OBJ-80E9DCE35FCCA5",
       "to": "IK-DECL-9DCDF37AC9EF5C",
       "kind": "proved-from",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-31C0C4CC2B2F9E",
-      "from": "IK-OBJ-80E9DCE35FCCA5",
+      "id": "IK-EDGE-57B4FF1D5BAE93",
+      "from": "IK-OBJ-5E053ECAD96CF0",
       "to": "IK-DECL-9DCDF37AC9EF5C",
       "kind": "proved-from",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15331,14 +15331,6 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-F3B6A7C84AAD0D",
-      "from": "IK-OBJ-AADFF8EDEC259C",
-      "to": "IK-DECL-1523D636236446",
-      "kind": "proved-from",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
       "id": "IK-EDGE-4896341FBFEED7",
       "from": "IK-OBJ-D755DA41BF91F8",
       "to": "IK-DECL-1523D636236446",
@@ -15347,18 +15339,26 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-170CF59476FC6A",
-      "from": "IK-OBJ-D5B66BC25C6356",
+      "id": "IK-EDGE-072E1E07793444",
+      "from": "IK-OBJ-074EE865D39630",
+      "to": "IK-DECL-1523D636236446",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-F3B6A7C84AAD0D",
+      "from": "IK-OBJ-AADFF8EDEC259C",
       "to": "IK-DECL-1523D636236446",
       "kind": "proved-from",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-072E1E07793444",
-      "from": "IK-OBJ-074EE865D39630",
+      "id": "IK-EDGE-170CF59476FC6A",
+      "from": "IK-OBJ-D5B66BC25C6356",
       "to": "IK-DECL-1523D636236446",
-      "kind": "uses-definition",
+      "kind": "proved-from",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -15387,24 +15387,16 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-4318A329C4D54E",
-      "from": "IK-OBJ-AADFF8EDEC259C",
-      "to": "IK-DECL-E1B2A898A461FA",
-      "kind": "proved-from",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-BEC2EB51F64D52",
-      "from": "IK-OBJ-D755DA41BF91F8",
+      "id": "IK-EDGE-D390E18EABFB7F",
+      "from": "IK-OBJ-DD7446824A7102",
       "to": "IK-DECL-E1B2A898A461FA",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-D390E18EABFB7F",
-      "from": "IK-OBJ-DD7446824A7102",
+      "id": "IK-EDGE-BEC2EB51F64D52",
+      "from": "IK-OBJ-D755DA41BF91F8",
       "to": "IK-DECL-E1B2A898A461FA",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15419,6 +15411,22 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-4318A329C4D54E",
+      "from": "IK-OBJ-AADFF8EDEC259C",
+      "to": "IK-DECL-E1B2A898A461FA",
+      "kind": "proved-from",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-6EF5ACFAF98781",
+      "from": "IK-OBJ-DD7446824A7102",
+      "to": "IK-DECL-E298BF66057B19",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-063DDD75C1CF8C",
       "from": "IK-DECL-E1B2A898A461FA",
       "to": "IK-DECL-E298BF66057B19",
@@ -15427,9 +15435,9 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-6EF5ACFAF98781",
+      "id": "IK-EDGE-2DA5B6B661C990",
       "from": "IK-OBJ-DD7446824A7102",
-      "to": "IK-DECL-E298BF66057B19",
+      "to": "IK-DECL-9CA7BC6F002761",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -15451,9 +15459,17 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-2DA5B6B661C990",
-      "from": "IK-OBJ-DD7446824A7102",
-      "to": "IK-DECL-9CA7BC6F002761",
+      "id": "IK-EDGE-8DDDA4392B399E",
+      "from": "IK-OBJ-7B4DE1A7251C7F",
+      "to": "IK-DECL-6530C907983606",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-E92E26F6B01D7F",
+      "from": "IK-OBJ-9894153E082D8B",
+      "to": "IK-DECL-6530C907983606",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -15461,6 +15477,22 @@
     {
       "id": "IK-EDGE-B5C788A138F139",
       "from": "IK-OBJ-328D3537D8C459",
+      "to": "IK-DECL-6530C907983606",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-ADA95A119378E5",
+      "from": "IK-OBJ-C4DA9469DF1029",
+      "to": "IK-DECL-6530C907983606",
+      "kind": "proved-from",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-897B4599B83F80",
+      "from": "IK-OBJ-6C27A1DF64DE31",
       "to": "IK-DECL-6530C907983606",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15483,42 +15515,10 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-ADA95A119378E5",
-      "from": "IK-OBJ-C4DA9469DF1029",
-      "to": "IK-DECL-6530C907983606",
-      "kind": "proved-from",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
       "id": "IK-EDGE-82650825EAAEE2",
       "from": "IK-OBJ-7B3F9D9E2F9262",
       "to": "IK-DECL-6530C907983606",
       "kind": "proved-from",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-8DDDA4392B399E",
-      "from": "IK-OBJ-7B4DE1A7251C7F",
-      "to": "IK-DECL-6530C907983606",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-897B4599B83F80",
-      "from": "IK-OBJ-6C27A1DF64DE31",
-      "to": "IK-DECL-6530C907983606",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-E92E26F6B01D7F",
-      "from": "IK-OBJ-9894153E082D8B",
-      "to": "IK-DECL-6530C907983606",
-      "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -15528,14 +15528,6 @@
       "to": "IK-DECL-C62ACDB962B310",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-23E23AC4D9780E",
-      "from": "IK-DECL-6530C907983606",
-      "to": "IK-DECL-C62ACDB962B310",
-      "kind": "proved-from",
-      "explanation": "Named constant in the kernel proof-body or type dependency record.",
       "proof_path": true
     },
     {
@@ -15555,16 +15547,16 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-E3A3D4C7F99BAA",
+      "id": "IK-EDGE-23E23AC4D9780E",
       "from": "IK-DECL-6530C907983606",
-      "to": "IK-DECL-C15DBF958FFEF9",
+      "to": "IK-DECL-C62ACDB962B310",
       "kind": "proved-from",
       "explanation": "Named constant in the kernel proof-body or type dependency record.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-EE19B307228F56",
-      "from": "IK-OBJ-A66555362C8E13",
+      "id": "IK-EDGE-757784E7261077",
+      "from": "IK-OBJ-7B4DE1A7251C7F",
       "to": "IK-DECL-C15DBF958FFEF9",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15573,14 +15565,6 @@
     {
       "id": "IK-EDGE-F0395355C47715",
       "from": "IK-OBJ-F1700FF5E94D51",
-      "to": "IK-DECL-C15DBF958FFEF9",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-757784E7261077",
-      "from": "IK-OBJ-7B4DE1A7251C7F",
       "to": "IK-DECL-C15DBF958FFEF9",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15603,10 +15587,34 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-EE19B307228F56",
+      "from": "IK-OBJ-A66555362C8E13",
+      "to": "IK-DECL-C15DBF958FFEF9",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-E3A3D4C7F99BAA",
+      "from": "IK-DECL-6530C907983606",
+      "to": "IK-DECL-C15DBF958FFEF9",
+      "kind": "proved-from",
+      "explanation": "Named constant in the kernel proof-body or type dependency record.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-F81B1B4ECB049E",
       "from": "IK-OBJ-20D2ADF7E54162",
       "to": "IK-DECL-8AD1BD5F64F362",
       "kind": "proved-from",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-075CB2F7108FA2",
+      "from": "IK-OBJ-F64E11739F77D1",
+      "to": "IK-DECL-8AD1BD5F64F362",
+      "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -15627,10 +15635,10 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-B1A7D7614615DD",
-      "from": "IK-OBJ-5D50601F05E954",
+      "id": "IK-EDGE-429E16C560CB58",
+      "from": "IK-OBJ-2BD283AC2D4913",
       "to": "IK-DECL-8AD1BD5F64F362",
-      "kind": "uses-definition",
+      "kind": "proved-from",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -15643,18 +15651,18 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-075CB2F7108FA2",
-      "from": "IK-OBJ-F64E11739F77D1",
+      "id": "IK-EDGE-B1A7D7614615DD",
+      "from": "IK-OBJ-5D50601F05E954",
       "to": "IK-DECL-8AD1BD5F64F362",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-429E16C560CB58",
-      "from": "IK-OBJ-2BD283AC2D4913",
-      "to": "IK-DECL-8AD1BD5F64F362",
-      "kind": "proved-from",
+      "id": "IK-EDGE-52126BAA6282B0",
+      "from": "IK-OBJ-F64E11739F77D1",
+      "to": "IK-DECL-FB2346C538F7DA",
+      "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -15667,9 +15675,17 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-52126BAA6282B0",
-      "from": "IK-OBJ-F64E11739F77D1",
-      "to": "IK-DECL-FB2346C538F7DA",
+      "id": "IK-EDGE-186B0A0AE3055F",
+      "from": "IK-OBJ-9DAE1A7E79B765",
+      "to": "IK-DECL-4CF4D501587CED",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-5CFA0A8D62AE88",
+      "from": "IK-OBJ-92D411626E9AB0",
+      "to": "IK-DECL-4CF4D501587CED",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -15691,22 +15707,6 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-186B0A0AE3055F",
-      "from": "IK-OBJ-9DAE1A7E79B765",
-      "to": "IK-DECL-4CF4D501587CED",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-5CFA0A8D62AE88",
-      "from": "IK-OBJ-92D411626E9AB0",
-      "to": "IK-DECL-4CF4D501587CED",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
       "id": "IK-EDGE-621B0E0A337A37",
       "from": "IK-OBJ-9DAE1A7E79B765",
       "to": "IK-DECL-28CB579AE2DB0C",
@@ -15715,24 +15715,16 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-6F2A8928C0DB8A",
-      "from": "IK-OBJ-6423DB79913F51",
+      "id": "IK-EDGE-D51AB30AFF1FA4",
+      "from": "IK-OBJ-9DAE1A7E79B765",
       "to": "IK-DECL-1A723542AF452D",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-6734457D7D8647",
-      "from": "IK-DECL-4CF4D501587CED",
-      "to": "IK-DECL-1A723542AF452D",
-      "kind": "proved-from",
-      "explanation": "Named constant in the kernel proof-body or type dependency record.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-D51AB30AFF1FA4",
-      "from": "IK-OBJ-9DAE1A7E79B765",
+      "id": "IK-EDGE-6F2A8928C0DB8A",
+      "from": "IK-OBJ-6423DB79913F51",
       "to": "IK-DECL-1A723542AF452D",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15747,11 +15739,11 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-5F95B45DDAA12D",
-      "from": "IK-OBJ-A554C99A80391F",
-      "to": "IK-DECL-FD1B7E0E59D30B",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "id": "IK-EDGE-6734457D7D8647",
+      "from": "IK-DECL-4CF4D501587CED",
+      "to": "IK-DECL-1A723542AF452D",
+      "kind": "proved-from",
+      "explanation": "Named constant in the kernel proof-body or type dependency record.",
       "proof_path": true
     },
     {
@@ -15771,6 +15763,14 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-5F95B45DDAA12D",
+      "from": "IK-OBJ-A554C99A80391F",
+      "to": "IK-DECL-FD1B7E0E59D30B",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-0D5C98B9CE51CD",
       "from": "IK-OBJ-F5FB95C6BE9E92",
       "to": "IK-DECL-CC8F8F6E2F1C0C",
@@ -15779,16 +15779,16 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-6CBAA4D929D575",
-      "from": "IK-OBJ-F0BED76DF3DF8E",
+      "id": "IK-EDGE-F98D5E735AC8E5",
+      "from": "IK-OBJ-081B4935778937",
       "to": "IK-DECL-CC8F8F6E2F1C0C",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-F98D5E735AC8E5",
-      "from": "IK-OBJ-081B4935778937",
+      "id": "IK-EDGE-6CBAA4D929D575",
+      "from": "IK-OBJ-F0BED76DF3DF8E",
       "to": "IK-DECL-CC8F8F6E2F1C0C",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15819,8 +15819,8 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-A9FCFC9AA69671",
-      "from": "IK-OBJ-AE302A816F6DBB",
+      "id": "IK-EDGE-94B79E0F302924",
+      "from": "IK-OBJ-AC1215ED90E52F",
       "to": "IK-DECL-ED5D4C454A4FB1",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15835,6 +15835,14 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-A9FCFC9AA69671",
+      "from": "IK-OBJ-AE302A816F6DBB",
+      "to": "IK-DECL-ED5D4C454A4FB1",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-0A94E5AD3EC740",
       "from": "IK-OBJ-67A8672AA65309",
       "to": "IK-DECL-ED5D4C454A4FB1",
@@ -15843,9 +15851,9 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-94B79E0F302924",
+      "id": "IK-EDGE-C82EF0550876E2",
       "from": "IK-OBJ-AC1215ED90E52F",
-      "to": "IK-DECL-ED5D4C454A4FB1",
+      "to": "IK-DECL-13E17F069F3EEC",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -15875,24 +15883,8 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-C82EF0550876E2",
+      "id": "IK-EDGE-FD774AFB6738F4",
       "from": "IK-OBJ-AC1215ED90E52F",
-      "to": "IK-DECL-13E17F069F3EEC",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-C87888FC236933",
-      "from": "IK-OBJ-108E585A64D65A",
-      "to": "IK-DECL-8CD06C6E88C821",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-F6B9359CB8996D",
-      "from": "IK-OBJ-AE302A816F6DBB",
       "to": "IK-DECL-8CD06C6E88C821",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -15907,14 +15899,6 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-313BDC2B8DAFD2",
-      "from": "IK-OBJ-67A8672AA65309",
-      "to": "IK-DECL-8CD06C6E88C821",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
       "id": "IK-EDGE-F2611B5A2C48A0",
       "from": "IK-DECL-70610D7DF13718",
       "to": "IK-DECL-8CD06C6E88C821",
@@ -15923,18 +15907,18 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-590193B5BDF45E",
-      "from": "IK-OBJ-90DDF3B5CC4CBC",
+      "id": "IK-EDGE-F6B9359CB8996D",
+      "from": "IK-OBJ-AE302A816F6DBB",
       "to": "IK-DECL-8CD06C6E88C821",
-      "kind": "proved-from",
+      "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-55F1627665FAAC",
-      "from": "IK-OBJ-9AA9ADF0C8C8C7",
+      "id": "IK-EDGE-313BDC2B8DAFD2",
+      "from": "IK-OBJ-67A8672AA65309",
       "to": "IK-DECL-8CD06C6E88C821",
-      "kind": "proved-from",
+      "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -15947,10 +15931,26 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-FD774AFB6738F4",
-      "from": "IK-OBJ-AC1215ED90E52F",
+      "id": "IK-EDGE-590193B5BDF45E",
+      "from": "IK-OBJ-90DDF3B5CC4CBC",
+      "to": "IK-DECL-8CD06C6E88C821",
+      "kind": "proved-from",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-C87888FC236933",
+      "from": "IK-OBJ-108E585A64D65A",
       "to": "IK-DECL-8CD06C6E88C821",
       "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-55F1627665FAAC",
+      "from": "IK-OBJ-9AA9ADF0C8C8C7",
+      "to": "IK-DECL-8CD06C6E88C821",
+      "kind": "proved-from",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -15979,14 +15979,6 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-382479B1992043",
-      "from": "IK-OBJ-7E630F46524162",
-      "to": "IK-DECL-551DEB5D413CB2",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
       "id": "IK-EDGE-F0442D65966355",
       "from": "IK-OBJ-98D355E7EDEB0B",
       "to": "IK-DECL-551DEB5D413CB2",
@@ -15997,6 +15989,14 @@
     {
       "id": "IK-EDGE-EE35917567A784",
       "from": "IK-OBJ-D07E9B688C945D",
+      "to": "IK-DECL-551DEB5D413CB2",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-382479B1992043",
+      "from": "IK-OBJ-7E630F46524162",
       "to": "IK-DECL-551DEB5D413CB2",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16027,6 +16027,14 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-5E4BF57383026A",
+      "from": "IK-OBJ-39A88946DB9985",
+      "to": "IK-DECL-421ECF7ACE9719",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-E9B9BE478EC33C",
       "from": "IK-OBJ-34C4535C586CDF",
       "to": "IK-DECL-421ECF7ACE9719",
@@ -16035,8 +16043,8 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-5E4BF57383026A",
-      "from": "IK-OBJ-39A88946DB9985",
+      "id": "IK-EDGE-D84BB0DAD0FFF1",
+      "from": "IK-OBJ-5F95D2DB225C3E",
       "to": "IK-DECL-421ECF7ACE9719",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16059,40 +16067,8 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-D84BB0DAD0FFF1",
-      "from": "IK-OBJ-5F95D2DB225C3E",
-      "to": "IK-DECL-421ECF7ACE9719",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
       "id": "IK-EDGE-FAFB6383A34816",
       "from": "IK-OBJ-39A88946DB9985",
-      "to": "IK-DECL-4F9D3F2AE614D8",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-172204AE2587D5",
-      "from": "IK-DECL-421ECF7ACE9719",
-      "to": "IK-DECL-4F9D3F2AE614D8",
-      "kind": "proved-from",
-      "explanation": "Named constant in the kernel proof-body or type dependency record.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-A3282E052B26FC",
-      "from": "IK-OBJ-36A24638169179",
-      "to": "IK-DECL-4F9D3F2AE614D8",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-EC66198FFE3995",
-      "from": "IK-OBJ-648349E0100E0E",
       "to": "IK-DECL-4F9D3F2AE614D8",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16107,9 +16083,25 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-3AEE7A1A90CB05",
-      "from": "IK-OBJ-34C4535C586CDF",
-      "to": "IK-DECL-60A8F296E920AA",
+      "id": "IK-EDGE-A3282E052B26FC",
+      "from": "IK-OBJ-36A24638169179",
+      "to": "IK-DECL-4F9D3F2AE614D8",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-172204AE2587D5",
+      "from": "IK-DECL-421ECF7ACE9719",
+      "to": "IK-DECL-4F9D3F2AE614D8",
+      "kind": "proved-from",
+      "explanation": "Named constant in the kernel proof-body or type dependency record.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-EC66198FFE3995",
+      "from": "IK-OBJ-648349E0100E0E",
+      "to": "IK-DECL-4F9D3F2AE614D8",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -16123,32 +16115,8 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-C6CDF272FEB5C4",
-      "from": "IK-OBJ-BE0978554718D2",
-      "to": "IK-DECL-60A8F296E920AA",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-98ABE230617E7D",
-      "from": "IK-DECL-421ECF7ACE9719",
-      "to": "IK-DECL-60A8F296E920AA",
-      "kind": "proved-from",
-      "explanation": "Named constant in the kernel proof-body or type dependency record.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-282F5FD10F931C",
-      "from": "IK-OBJ-36A24638169179",
-      "to": "IK-DECL-60A8F296E920AA",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-09D52D5F8C2453",
-      "from": "IK-OBJ-648349E0100E0E",
+      "id": "IK-EDGE-3AEE7A1A90CB05",
+      "from": "IK-OBJ-34C4535C586CDF",
       "to": "IK-DECL-60A8F296E920AA",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16163,40 +16131,40 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-55BEAA90215C9C",
-      "from": "IK-OBJ-39A88946DB9985",
-      "to": "IK-DECL-660820D8923259",
+      "id": "IK-EDGE-282F5FD10F931C",
+      "from": "IK-OBJ-36A24638169179",
+      "to": "IK-DECL-60A8F296E920AA",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-41D5E7378E34A6",
-      "from": "IK-OBJ-BE0978554718D2",
-      "to": "IK-DECL-660820D8923259",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-822004E3303176",
+      "id": "IK-EDGE-98ABE230617E7D",
       "from": "IK-DECL-421ECF7ACE9719",
-      "to": "IK-DECL-660820D8923259",
+      "to": "IK-DECL-60A8F296E920AA",
       "kind": "proved-from",
       "explanation": "Named constant in the kernel proof-body or type dependency record.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-DDAB87AD30F917",
-      "from": "IK-OBJ-36A24638169179",
-      "to": "IK-DECL-660820D8923259",
+      "id": "IK-EDGE-09D52D5F8C2453",
+      "from": "IK-OBJ-648349E0100E0E",
+      "to": "IK-DECL-60A8F296E920AA",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-7BCEEC59B924B8",
-      "from": "IK-OBJ-648349E0100E0E",
+      "id": "IK-EDGE-C6CDF272FEB5C4",
+      "from": "IK-OBJ-BE0978554718D2",
+      "to": "IK-DECL-60A8F296E920AA",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-55BEAA90215C9C",
+      "from": "IK-OBJ-39A88946DB9985",
       "to": "IK-DECL-660820D8923259",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16211,6 +16179,38 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-DDAB87AD30F917",
+      "from": "IK-OBJ-36A24638169179",
+      "to": "IK-DECL-660820D8923259",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-822004E3303176",
+      "from": "IK-DECL-421ECF7ACE9719",
+      "to": "IK-DECL-660820D8923259",
+      "kind": "proved-from",
+      "explanation": "Named constant in the kernel proof-body or type dependency record.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-7BCEEC59B924B8",
+      "from": "IK-OBJ-648349E0100E0E",
+      "to": "IK-DECL-660820D8923259",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-41D5E7378E34A6",
+      "from": "IK-OBJ-BE0978554718D2",
+      "to": "IK-DECL-660820D8923259",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-2BE2D3C91944F0",
       "from": "IK-DECL-60A8F296E920AA",
       "to": "IK-DECL-660820D8923259",
@@ -16219,8 +16219,8 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-6B7864F101864B",
-      "from": "IK-OBJ-BE0978554718D2",
+      "id": "IK-EDGE-3555A0046536F5",
+      "from": "IK-OBJ-39A88946DB9985",
       "to": "IK-DECL-ABCE4D0A5F3D55",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16235,9 +16235,17 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-3555A0046536F5",
-      "from": "IK-OBJ-39A88946DB9985",
+      "id": "IK-EDGE-6B7864F101864B",
+      "from": "IK-OBJ-BE0978554718D2",
       "to": "IK-DECL-ABCE4D0A5F3D55",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-B3671D97B0BF2F",
+      "from": "IK-OBJ-CA961615BABC2D",
+      "to": "IK-DECL-E33F0DE9D85B42",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -16245,14 +16253,6 @@
     {
       "id": "IK-EDGE-4A78B97BCF7D6E",
       "from": "IK-OBJ-E83FFE38BF4F62",
-      "to": "IK-DECL-E33F0DE9D85B42",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-53CA6E13FE6903",
-      "from": "IK-OBJ-2DE1064388AF6C",
       "to": "IK-DECL-E33F0DE9D85B42",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16267,9 +16267,17 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-B3671D97B0BF2F",
-      "from": "IK-OBJ-CA961615BABC2D",
+      "id": "IK-EDGE-53CA6E13FE6903",
+      "from": "IK-OBJ-2DE1064388AF6C",
       "to": "IK-DECL-E33F0DE9D85B42",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-31F666AD06B3BE",
+      "from": "IK-OBJ-CA961615BABC2D",
+      "to": "IK-DECL-CA9EF33CAA40D1",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -16277,14 +16285,6 @@
     {
       "id": "IK-EDGE-DEE769F4C07DDB",
       "from": "IK-OBJ-E83FFE38BF4F62",
-      "to": "IK-DECL-CA9EF33CAA40D1",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-3CC97237D617A6",
-      "from": "IK-OBJ-2DE1064388AF6C",
       "to": "IK-DECL-CA9EF33CAA40D1",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16299,17 +16299,9 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-31F666AD06B3BE",
-      "from": "IK-OBJ-CA961615BABC2D",
+      "id": "IK-EDGE-3CC97237D617A6",
+      "from": "IK-OBJ-2DE1064388AF6C",
       "to": "IK-DECL-CA9EF33CAA40D1",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-B4B0FFE3BDC891",
-      "from": "IK-OBJ-7307B490735804",
-      "to": "IK-DECL-0A8B6768D5930F",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -16325,6 +16317,14 @@
     {
       "id": "IK-EDGE-0393B5D3A94ED9",
       "from": "IK-OBJ-E83FFE38BF4F62",
+      "to": "IK-DECL-0A8B6768D5930F",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-B4B0FFE3BDC891",
+      "from": "IK-OBJ-7307B490735804",
       "to": "IK-DECL-0A8B6768D5930F",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16347,6 +16347,22 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-78D171029C8DEB",
+      "from": "IK-OBJ-8088280A0BF145",
+      "to": "IK-DECL-3F70114D121F30",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-172A7410D202EE",
+      "from": "IK-OBJ-BA2B7A3692E186",
+      "to": "IK-DECL-3F70114D121F30",
+      "kind": "proved-from",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-6FDC004AD66216",
       "from": "IK-OBJ-0D1E24D14EEE70",
       "to": "IK-DECL-3F70114D121F30",
@@ -16363,14 +16379,6 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-172A7410D202EE",
-      "from": "IK-OBJ-BA2B7A3692E186",
-      "to": "IK-DECL-3F70114D121F30",
-      "kind": "proved-from",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
       "id": "IK-EDGE-6815066F140219",
       "from": "IK-DECL-F67AAC7BDB7C2A",
       "to": "IK-DECL-3F70114D121F30",
@@ -16381,14 +16389,6 @@
     {
       "id": "IK-EDGE-69C8345493E1B8",
       "from": "IK-OBJ-16734F34C5949F",
-      "to": "IK-DECL-3F70114D121F30",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-78D171029C8DEB",
-      "from": "IK-OBJ-8088280A0BF145",
       "to": "IK-DECL-3F70114D121F30",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16411,6 +16411,22 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-3F06668B8536EB",
+      "from": "IK-OBJ-07BD9489A58FA8",
+      "to": "IK-DECL-90F905E5E4D27B",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-8BF86BB20BA6ED",
+      "from": "IK-OBJ-E84BB8F71826BD",
+      "to": "IK-DECL-90F905E5E4D27B",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-9F25E15BF121F5",
       "from": "IK-OBJ-0623BEFECDDFDC",
       "to": "IK-DECL-90F905E5E4D27B",
@@ -16427,24 +16443,16 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-8BF86BB20BA6ED",
-      "from": "IK-OBJ-E84BB8F71826BD",
-      "to": "IK-DECL-90F905E5E4D27B",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-3F06668B8536EB",
+      "id": "IK-EDGE-5D5ED32CB90D99",
       "from": "IK-OBJ-07BD9489A58FA8",
-      "to": "IK-DECL-90F905E5E4D27B",
+      "to": "IK-DECL-03D1E6A81BC301",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-42F880D49DF84B",
-      "from": "IK-OBJ-A1939D9B13F725",
+      "id": "IK-EDGE-CD6D2677A02C89",
+      "from": "IK-OBJ-E84BB8F71826BD",
       "to": "IK-DECL-03D1E6A81BC301",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16467,25 +16475,9 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-CD6D2677A02C89",
-      "from": "IK-OBJ-E84BB8F71826BD",
+      "id": "IK-EDGE-42F880D49DF84B",
+      "from": "IK-OBJ-A1939D9B13F725",
       "to": "IK-DECL-03D1E6A81BC301",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-5D5ED32CB90D99",
-      "from": "IK-OBJ-07BD9489A58FA8",
-      "to": "IK-DECL-03D1E6A81BC301",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-335898E94EAB27",
-      "from": "IK-OBJ-8194799EACEC8B",
-      "to": "IK-DECL-BA4DC17DD466B8",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
@@ -16493,6 +16485,14 @@
     {
       "id": "IK-EDGE-7E2EC65A75598D",
       "from": "IK-OBJ-FA13AB55FC6339",
+      "to": "IK-DECL-BA4DC17DD466B8",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-335898E94EAB27",
+      "from": "IK-OBJ-8194799EACEC8B",
       "to": "IK-DECL-BA4DC17DD466B8",
       "kind": "uses-definition",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
@@ -16523,6 +16523,14 @@
       "proof_path": true
     },
     {
+      "id": "IK-EDGE-747F3077B1B091",
+      "from": "IK-OBJ-FA13AB55FC6339",
+      "to": "IK-DECL-00746E5F5F1B60",
+      "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
       "id": "IK-EDGE-E72F672330362B",
       "from": "IK-OBJ-111BD7065AE31B",
       "to": "IK-DECL-00746E5F5F1B60",
@@ -16531,10 +16539,18 @@
       "proof_path": true
     },
     {
-      "id": "IK-EDGE-747F3077B1B091",
+      "id": "IK-EDGE-7C138B052DB795",
       "from": "IK-OBJ-FA13AB55FC6339",
-      "to": "IK-DECL-00746E5F5F1B60",
+      "to": "IK-DECL-CF18562462D32E",
       "kind": "uses-definition",
+      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
+      "proof_path": true
+    },
+    {
+      "id": "IK-EDGE-8B968E58EB1050",
+      "from": "IK-OBJ-B1EF2711923179",
+      "to": "IK-DECL-CF18562462D32E",
+      "kind": "proved-from",
       "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
@@ -16552,22 +16568,6 @@
       "to": "IK-DECL-CF18562462D32E",
       "kind": "proved-from",
       "explanation": "Named constant in the kernel proof-body or type dependency record.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-7C138B052DB795",
-      "from": "IK-OBJ-FA13AB55FC6339",
-      "to": "IK-DECL-CF18562462D32E",
-      "kind": "uses-definition",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
-      "proof_path": true
-    },
-    {
-      "id": "IK-EDGE-8B968E58EB1050",
-      "from": "IK-OBJ-B1EF2711923179",
-      "to": "IK-DECL-CF18562462D32E",
-      "kind": "proved-from",
-      "explanation": "Declared constant in the kernel type or proof body; the complete constant lists are in the formal receipt.",
       "proof_path": true
     },
     {
@@ -27294,7 +27294,7 @@
       "files": [
         "experiments/institutional_knowledge_transfer/receipts/formal_canonical.json"
       ],
-      "scope": "Only the declarations listed were queried. Exact current and cache-source SHA-256, each historical import closure, toolchain, artifact and trace are identified."
+      "scope": "Selected canonical declarations, their kernel types, proof dependencies and axioms on the audited source edition."
     },
     {
       "id": "IK-RCT-FORMAL-03",

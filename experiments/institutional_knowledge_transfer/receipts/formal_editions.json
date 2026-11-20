@@ -1,5 +1,12 @@
 {
-  "revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "source_revision": "245a3c538d1235f2f9640addec3c96afbcb653d3",
+  "execution_revision": "76a099aeab352fc8316bbb87080d1f8d1654730c",
+  "execution_inputs": {
+    "experiments/institutional_knowledge_transfer/audit/formal/python/replay.py": "f998fed0926024d2aecaa2bc4de6c181fa231e5271762f9b44609a89f82b4188",
+    "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+    "experiments/institutional_knowledge_transfer/python/replay_receipts.py": "e04e80a72bc71749dfeb72a8f2704eaa0ff5153f8fd107b6f17dd32dfc90159f",
+    "experiments/institutional_knowledge_transfer/python/editions.py": "6c29606f63da4e5748a274295b97ad9ce766a56a90c4516a8503606b5cd2b4a8"
+  },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "id": "IK-RCT-FORMAL-03",
@@ -145,25 +152,25 @@
     "source": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
     "source_sha256": "ef7ba617900de6f016950df2db01c869491e4bc0722fc07beb7c8c482af3dbdf",
     "imports_checked": {
-      "CognitiveWarfare.Source.InstitutionsCore": {
-        "path": "lean4/CognitiveWarfare/Source/InstitutionsCore.lean",
-        "sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
-        "cached_olean_sha256": "f97052a524d266854fd098de18333e89877d6737b14bec899d4b99244b4fa741"
+      "lean4/CognitiveWarfare/Papers009to014.lean": {
+        "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+        "olean_sha256": "b252e39b3495d3d0768319ba76055a94d5e88a4edb477e01ee045ef6d305a305",
+        "project_imports": []
       },
-      "CognitiveWarfare.Source.CheckedArchive": {
-        "path": "lean4/CognitiveWarfare/Source/CheckedArchive.lean",
-        "sha256": "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
-        "cached_olean_sha256": "74ed4a0a8544493c6b13450085058438b2375681674e355c7cbaead882ae4be8"
+      "lean4/CognitiveWarfare/Source/CheckedArchive.lean": {
+        "source_sha256": "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
+        "olean_sha256": "df5b2827f7c93d85070b532dc2e22c280c4ed48a2333b02220be59b15c3c0a17",
+        "project_imports": []
       },
-      "CognitiveWarfare.Papers009to014": {
-        "path": "lean4/CognitiveWarfare/Papers009to014.lean",
-        "sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
-        "cached_olean_sha256": "b196b610379275543baf78ae1e63ca8e614db532a5bf8a4a82747a6342264a16"
+      "lean4/CognitiveWarfare/Source/InstitutionsCore.lean": {
+        "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+        "olean_sha256": "bfc1e47bc6f90910d18fc31009d379f6a7ea0ed1c26e1e80562bfec6500be779",
+        "project_imports": []
       }
     },
     "fresh_run": {
       "command": [
-        "C:/Users/a343o/source/repos/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean.exe",
+        "c:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
         "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean"
       ],
       "exit_code": 0,

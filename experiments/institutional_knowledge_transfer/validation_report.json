@@ -58,7 +58,7 @@
       "matched_group_runs": 128,
       "finite_relations_in_bound_receipt": 256,
       "fresh_new_declarations": 5,
-      "cached_declarations_inspected": 46,
+      "canonical_declarations_reelaborated": 46,
       "declaration_to_declaration_links_checked": 162
     },
     "display": {
@@ -86,20 +86,20 @@
         "sampled_annotation_bands": 43,
         "sampled_cards": 19
       },
-      "browser_filters": 6,
       "all_claim_annotations": 110,
-      "working_local_page_links": 12
+      "working_local_page_links": 12,
+      "browser_filters": 6
     },
     "documents": {
       "documents": 8,
-      "local_markdown_links": 95
+      "local_markdown_links": 97
     },
     "mutation_controls": {
       "positive_cycle_fixture": {
         "cyclic_components": 2,
         "internal_edges": 4
       },
-      "rejected": 14,
+      "rejected": 17,
       "negative_controls": [
         {
           "control": "Boolean used as integer band",
@@ -147,6 +147,21 @@
           "matched_diagnostic": "SHA-256"
         },
         {
+          "control": "Execution recorded as the source edition",
+          "result": "rejected",
+          "matched_diagnostic": "audited source edition"
+        },
+        {
+          "control": "Unavailable execution commit",
+          "result": "rejected",
+          "matched_diagnostic": "must name an available full Git commit"
+        },
+        {
+          "control": "Rust bytes differ from the recorded execution commit",
+          "result": "rejected",
+          "matched_diagnostic": "execution bytes"
+        },
+        {
           "control": "Existing receipt from the wrong formal scope",
           "result": "rejected",
           "matched_diagnostic": "outside formal receipt scope"
@@ -177,16 +192,17 @@
   "output_sha256": {
     "audit/adversary/claims.json": "122027e6d7690d99bad3b9874df9f84ba532385e4749d45637c2c18058de2a8c",
     "audit/adversary/js/network.mjs": "57df66c0d269c762bc16dcb6fff11b0bc8d8754764f05e15c3ed0c40800bb11b",
-    "audit/adversary/js/replay.mjs": "d7c5462d7b4cccb8d9087f94db156632b1ae579b1844be2c3f681b8ce542ad0c",
-    "audit/adversary/README.md": "b7d6811a581f62b6c629be37ad0d9ebb824b27cef5954ae8e7f8d7750a2f46c5",
+    "audit/adversary/js/replay.mjs": "66731444d2923e4af77d1091b9bd6745af6d2ab0b415bf211cc44133612fcf4d",
+    "audit/adversary/README.md": "eeb812a91c69cd751f7a03beda9a67b263a468e032eff28aa77eaa0f106ed924",
     "audit/applications/claims.json": "9f418ede8530c2c339ad1e0f663a3cf9c960a5f0f066abbe3bd158e366eff190",
     "audit/applications/inventory.json": "bc28a711c65ba800f3e85d78074355f3df4c3a26d1b37e21cea6c565c003e5eb",
     "audit/archive_index.html": "ae5439b3bcd03613500ab2fe72a06313a65c11b85d3f532c320e014958234e4d",
     "audit/encounters/claims.json": "3623556e31ce9a02f77ee6a81f1d4c83afe47af39e5f3ee00cd94bbface0a1c4",
     "audit/encounters/Model.md": "1a0317f96430f1fd154f6dd62c9e5ea3817a089de11704cfbb2bb1d114012a76",
     "audit/formal/claims.json": "b410c9a599d3614cc7631dfef15bc3f2bf9c098f4c31fec972b722f7c771abeb",
-    "audit/formal/python/replay.py": "ae3b11775273834c9f179afa99b4ca4fd69f9aebaaf94b5e748d119f1e488c92",
-    "audit/formal/README.md": "d027665bb71c71740509e08ee3f4b30d9845efa00e1d6dbe5755a269fcbcd808",
+    "audit/formal/python/replay.py": "f998fed0926024d2aecaa2bc4de6c181fa231e5271762f9b44609a89f82b4188",
+    "audit/formal/python/test_stale_cache.py": "b168469809e02e42692855c6edb58f997709e39ef7bfbf79faaee13eb41ab44b",
+    "audit/formal/README.md": "4d17ec056d7e7a48aa4d85347679bd29cfb53193d65ed9b02977129d5514cf33",
     "audit/lggr/claims.json": "ace743c485f806d4d9ea7cc6a9992b76fe5200d1cd82f81b6d7a147ef982a05f",
     "audit/lggr/comparison_receipt.json": "44e265dbeb7943ccdaf3269cf1784db75b91f699bf305703fc4a1a8e36788464",
     "audit/lggr/declarations.json": "70e7240e754ed61973c1c541105b6cf7ddd5f66086316af082d76590ae633df3",
@@ -204,44 +220,45 @@
     "claim_map.csv": "8784bb179a064abfd9481f621bd2bf837b4e21d15172f56d8e2baa3a594d585c",
     "claims.yaml": "75c82fd35d25ef21d6be327537b559e7a0e25d0259d0a9763aba4b0f921375d0",
     "graph.schema.json": "04cb5c5ab4a51a8f44d6944ca5284196c592c899ce88596e85af51d27da8ab2a",
-    "knowledge_graph.json": "9f8cca702d7e7148e46b99650cdc0a2907263fffbfef8c0e1a6d350838b6ff65",
+    "knowledge_graph.json": "3524c1f9975c749987c0c6c0a642cb7852d750e78a0cada4b56cb076e8ea273c",
     "lean4/PartialSender.lean": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
     "obligations.yaml": "37e62837285d0fd9b8808614f1e4f7ea320d5e9f74d8bea2695ccf5990a52b04",
     "python/application_receipts.py": "f9ceac310993c62afed5c4405362b2ed30c78da6abe49db12d2169cf55ec9129",
     "python/archive_index.py": "b825ab42dae0fac4c1fb41abe083a9f5c21e63529e739859df0063adcacc956b",
-    "python/build_graph.py": "a1db6c20706cca13cd5e3ce8d9c36e9758bc4baa845211dac87511a673e79a81",
-    "python/check_bound.py": "b0349f086a5d15720e2d86f83f61ee6aa16ca08af3e3ba2df05cc30d7ed27e3f",
+    "python/build_graph.py": "fd69858a30bde8620b9f886800ee91da2f171a01c059c83f8d63adb5cf431d36",
+    "python/check_bound.py": "e921d010e773b13c3b78063fe8164257a14b530a13efb38586b001cd3a28c3b6",
     "python/corpus.py": "ead8737dc493ca2a38545a74189cf845492064bc68c64530bd62002f16a0c83b",
     "python/editions.py": "6c29606f63da4e5748a274295b97ad9ce766a56a90c4516a8503606b5cd2b4a8",
     "python/encounter_learner.py": "f7dbdbed275b46e3be1c33799520a65a6e558d044525a5727d3995ecc2a80cdd",
     "python/encounter_networks.py": "7c45d3f0cc4a37da21c79250ee9017de2e9a689208730396c626fbf94e568c81",
     "python/encounters.py": "24d702d76086dd354302b14f7261b779fdf335ab0fb769af3042d77723fcba86",
     "python/provenance.py": "b1864eebe8d7a2796710d3aac19b05de034fe4490eb9cf135271e02ff1a38865",
-    "python/render_map.py": "c3bf00dd65af1bfcc707aff831a820e89f7f2234e7be9be83577bd0cda81bbd6",
+    "python/render_map.py": "c433ee10dc3f4fcf7c37e64bc2c0fd04265b8aba527cb2642984bab8d1c4b5c3",
+    "python/replay_receipts.py": "e04e80a72bc71749dfeb72a8f2704eaa0ff5153f8fd107b6f17dd32dfc90159f",
     "python/theses.py": "a02886f0076e7063db19994825a3d1de7023ec9360417e7898a3384fa094fda6",
-    "python/validate.py": "25f699017de82e935ae1a12ff87adcd061d615f10ec5ba01926a05ebfc2b02e4",
-    "README.md": "5cf8484d7267aa162ee28e9d7e050204ace1075d64d73a121971e429cf726968",
-    "receipts/adversary.json": "cf1ab11e39aa3c1965eefa8e2e9ccd5da5fa180df6358ca8db323a60f05c994e",
+    "python/validate.py": "6852114d5657715e8c5d0d217727403edcab913fcdcd92791e24410b71557efb",
+    "README.md": "5c06e5c4c7a8d8d9319ac752f9969d5f2f7c3502e34c1e3ee131c65dd0f9912d",
+    "receipts/adversary.json": "ac45985d87d90a5c88f9fba26c24de504a8db90756c1e4ea2c4718ded9fe98b6",
     "receipts/application_sources.json": "8e55379f1e196a612e87fee3f5363c31fb5997ad389fe19a2bd3d0ad5b683df0",
-    "receipts/bound.json": "8f8fdc252b51e2f8137d6830a0bbee6c7f3dfc3f9559620de168ea2f33543be1",
+    "receipts/bound.json": "e42ae2bef809bf29e30c41e12cbc9a269146bf50c39d10f8039e30a6e6cff2d9",
     "receipts/collective.json": "dd60d7f860dd993bc674b194fef2edccadfef9967ac45ef6d461b51e1c8290d6",
     "receipts/editions.json": "4bc5672bdb895cca7a9eb29069a90ebafb13c5ef2fcecfc867c526aa2f43d36e",
     "receipts/encounters.json": "57439d5fb05522f4e4faf1d430e0955eadca03c37c0cc5bbdd8eab43162a76a1",
-    "receipts/formal_canonical.json": "55f6fdd9ae6466dc3d5418dacdc55221f750b1f7877add49942563cfe2777293",
-    "receipts/formal_editions.json": "1d26b6157a7a3bda4dbb29ec0d8832775014046cc9e44c17fd496b90664cf1f7",
-    "receipts/formal_new.json": "e59389da773ba48eee7a1d380b399adda3f95eae2bc90ca13245063a12203a34",
-    "research_report.md": "c69f027a75c6513a4c54169e34797274407161f937e616b1327429cdec227298",
+    "receipts/formal_canonical.json": "3cebe5e2eaff9ad8da801071be325734e1af978b7632c45e47a5e391512c1140",
+    "receipts/formal_editions.json": "4b3dfd9bff9a6d43927f2d20c66c8fce336149ff10ea71702d048f2f3dcd7073",
+    "receipts/formal_new.json": "355c39b3e4b427978eec935037462f4de2f323a1693c602b471950b2aa1c1ce3",
+    "research_report.md": "821fb906632d44db53ec8bdbde6c322385dd72187e51b2846b4dda043ece21a5",
     "rust/conflict_check.rs": "e6ca0a6c369e0c692e8e67231d5da487176f7249f15cbabec0d231ebf8e94c1f",
-    "source_manifest.json": "9da67c7efe9f86b0e234bdddbc443b8ed32b08de0b785d6b973a293c9796a33f",
+    "source_manifest.json": "8cc80621b6098063370d55ffd4d73ad3df4b839c0f09fdad6c5ce9306c631a92",
     "terms_ledger.yaml": "e6ef0966b102a7b73b70bad9fcd86462916768d889a16bd8520e4d0a3e2091d1",
-    "visualization/all.svg": "7f424b98e068274cd9bab53fa1fc7cf9b6f2728021844e8385b4274d8eb5db2b",
-    "visualization/ancestry.svg": "b97be6e15396d07f9365e37049809ea6ead5d9176841226b4bf6d3a94de29743",
-    "visualization/bridges.svg": "a8584dbd13043c4065911263ec62ac98d2bc71c1176979fc74f53149742cb895",
+    "visualization/all.svg": "8fb815d1a034bb587b5d21f1cdd101aa8f8a553d48a6b0f09d7c015f56787c5d",
+    "visualization/ancestry.svg": "cbf22e3bc1b11496971fa24c371c65a3659309b54b3703388986c39c42ce2e1c",
+    "visualization/bridges.svg": "c2a62de0fe606546d9022c1c0aca87867cdd17dc297329c2c68d9d110d7fef75",
     "visualization/browser_check.cjs": "150d6b738ec6c947cd9c6c2ee67ecbbef0cb3a8f6ab788b9c2c16c06171c9c7f",
-    "visualization/browser_receipt.json": "abf5968ab253613bda96d98467c7b2ed4a5c131f7001b13af60b3447227cbd07",
-    "visualization/map.html": "fe00bfe9537fb776e23d9c0cdb7aab35505b29c77d2f0194bdca6b1ce29a2b13",
-    "visualization/map.png": "5947a4d33e042c33fe5e65a6105b0ebb7d59ddca0c0bd98811e20a10a233f34f",
-    "visualization/map.svg": "bf76f8918687a0a5c4ab17f9ad0308b53858a11cd47dd2eac6ee94e13a51b8be",
+    "visualization/browser_receipt.json": "23491faf1509eca1e70137208f3c2e21479d64788bc60ab29f28f00319dad139",
+    "visualization/map.html": "ff360eb800116838999bdb9d9224717e91d5050ebe430c5efa37479963326e07",
+    "visualization/map.png": "bd9368aa20d50860090b42a7c88eb89d8368f39fb4a9f67ab04f045e6716eace",
+    "visualization/map.svg": "4e606abd768d673b3d63f490bc5127ad5b2ca560fd09a21a6d219f086fb5c173",
     "visualization/viewer.css": "c89853cf41fbdaf85a0e0b1a78d3329b0538c4639b36f51b17782e3e77f84e92",
     "visualization/viewer.html.in": "e4b3d178ddb5074e444b5376078d4b914a104013336fc62872098034025d22fe",
     "visualization/viewer.js": "6fd462fa0c5f33142581506f7429b11ff91254483078e795af913572f1c35839"

@@ -239,7 +239,7 @@ def make():
         if not path.startswith('lean4/') or name not in canonical_receipt:continue
         record=canonical_receipt[name]; owner['axioms']=record['axioms'];owner['direct_body_constants']=record['direct_body_constants'];owner['direct_type_constants']=record['direct_type_constants']
         lines=(ROOT/path).read_text('utf-8-sig').splitlines();ns=name.rsplit('.',1)[0]
-        for used in set(record['direct_body_constants']+record['direct_type_constants']):
+        for used in sorted(set(record['direct_body_constants'] + record['direct_type_constants'])):
             if used==name:continue
             earlier=declaration_nodes.get((path,used))
             if earlier:
