@@ -1,0 +1,16 @@
+{
+  "base_commit": "67a4bd641aaf68e1d7e1c7d4df99e154c9d49016",
+  "paper_change_commit": "5dd0aed06134d604f8811e6cee4b10f9c359b97b",
+  "application_integration_tests": {
+    "passed": 94,
+    "command": "python -m pytest -q -o addopts= --import-mode=importlib omega_engine_research_papers/tests/test_paper_spine.py omega_engine_research_papers/tests/paper_iteration/test_paper_edition.py omega_engine_research_papers/tests/test_use_case_deposit_preflight.py omega_engine_research_papers/tests/paper_review/test_republication_gate.py omega_engine_research_papers/tests/paper_review/test_checklist_yaml_catalog.py"
+  },
+  "repository_fast_gate": {
+    "status": "PASS",
+    "command": "python omega_engine_operations/use_cases/cicd/pr_fast_gate.py --base origin/main",
+    "output": "pr_fast_gate: 147 changed files (32 Python) vs origin/main\n[PASS] syntax\n[PASS] ruff\n[PASS] line-endings\n[NOT_CHECKED] rule-gate\n    no input of this check changed\n[NOT_CHECKED] op-inventory\n    no input of this check changed\n[NOT_CHECKED] skill-listing\n    no input of this check changed\n[NOT_CHECKED] lesson-folders\n    no input of this check changed\n[NOT_CHECKED] dual-text-parity\n    no input of this check changed\n[PASS] tests\n    PASS omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/005_the_authority_gap/code/tests/test_composition_boundary.py\n    PASS omega_engine_research_papers/tests/paper_review/test_republication_gate.py\n    PASS omega_engine_research_papers/tests/test_paper_spine.py\n    PASS omega_engine_research_papers/tests/paper_iteration/test_rebuild.py\n    RED_ON_BASE omega_engine_research_papers/tests/test_cli.py (fails on origin/main too; not blocking)\npr_fast_gate: PASS in 24s\n"
+  },
+  "artifact_integrity": "All four PDF and ZIP SHA-256 values match the original release validation record in the integrated checkout.",
+  "ci_dependency_change": "Install Pandoc, XeLaTeX, LaTeX packages and PyMuPDF when the fast gate selects test_paper_spine.py; workflow YAML and shell syntax validated.",
+  "scope": "Local integration evidence, not independent proof/citation review or external publication."
+}
