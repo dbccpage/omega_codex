@@ -6,6 +6,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
 - [Finite carriers, Born readout and dynamics](../dag/derivations/integration/tfqm/readout_and_dynamics_archive.md) collects the two papers, their 175 cited records and the exact Rust controls.
 - [The fermion sign on finite graphs](../dag/derivations/integration/tfqm/fermion_sign_archive.md) archives the seven-file TFQM paper and its 26-check Rust replay.
 
+- [Stage 08 records and routes](../dag/derivations/integration/tfqm/l1_to_l2_records.md) preserves the L1-to-L2 registry and replays a population report that loses the update.
 - [Conditional finite Hilbert lift](../dag/derivations/integration/tfqm/conditional_hilbert_lift.md) connects TFQ-0006 to the seven extra terms and the finite Gaussian matrix checks.
 - [Finite Hilbert records](../dag/derivations/integration/tfqm/finite_hilbert.md) preserves 15 registry records and replays the finite operator and density examples in Rust.
 - [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)

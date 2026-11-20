@@ -45,7 +45,7 @@
     "dag/derivations/08_l1_to_l2/sources/qm_003_residual_density_calculus_l1_l2_boundary.md": {
       "source_blob": "ea0200fa73303a32341d28a39842f730e664f2a2",
       "destination": "dag/derivations/08_l1_to_l2/sources/qm_003_residual_density_calculus_l1_l2_boundary.md",
-      "destination_blob": "ea0200fa73303a32341d28a39842f730e664f2a2"
+      "destination_blob": "a0fb467c362a8544c31ce417bc393e694f3a15ec"
     },
     "lean4/FiniteQM.lean": {
       "source_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b",
@@ -125,7 +125,7 @@
     "dag/derivations/08_l1_to_l2/sources/qm_062_the_u1_selector.md": {
       "source_blob": "36b4c810e704557263c4dd41e762ec475927ed80",
       "destination": "dag/derivations/08_l1_to_l2/sources/qm_062_the_u1_selector.md",
-      "destination_blob": "36b4c810e704557263c4dd41e762ec475927ed80"
+      "destination_blob": "e6bca25486b9a6e5ee3e7dec8345a9bbfb469b18"
     },
     "code/rust/src/engine/engine_majorana/src/holonomy.rs": {
       "source_blob": "bac46340fbbacb5f07d065507c9e3465303f1d37",
@@ -155,7 +155,7 @@
     "dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md": {
       "source_blob": "bbbc3b0e62f9bfa9210b6346678bf4e3d18c0ade",
       "destination": "dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md",
-      "destination_blob": "bbbc3b0e62f9bfa9210b6346678bf4e3d18c0ade"
+      "destination_blob": "bfb8ff35483f31eb59b1953b29d2fa5cbbf85c39"
     },
     "code/rust/src/qm/campaigns/gleason.rs": {
       "source_blob": "4aeb8b96b52c3f9fe5861624f4f2d63560d893dd",

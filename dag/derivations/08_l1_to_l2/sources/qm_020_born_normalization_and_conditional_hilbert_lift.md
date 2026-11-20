@@ -1513,18 +1513,18 @@ Claim-ID body index (packaging)
 
 | ID | Home |
 |---|---|
-| `C1` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C1`) |
-| `C2` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C2`) |
-| `C3` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C3`) |
-| `C4` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C4`) |
-| `C5` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C5`) |
-| `C6` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C6`) |
-| `C7` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C7`) |
-| `C8` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C8`) |
-| `C9` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C9`) |
-| `C10` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C10`) |
-| `Role` | [`../finite_quantum_mechanics/finite_quantum_mechanics_source_notes.md`](../finite_quantum_mechanics/finite_quantum_mechanics_source_notes.md) (§11.11) |
-| `GTOC-8` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:GTOC-8`) |
+| `C1` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C1`) |
+| `C2` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C2`) |
+| `C3` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C3`) |
+| `C4` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C4`) |
+| `C5` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C5`) |
+| `C6` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C6`) |
+| `C7` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C7`) |
+| `C8` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C8`) |
+| `C9` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C9`) |
+| `C10` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:C10`) |
+| `Role` | [`../finite_quantum_mechanics/finite_quantum_mechanics_source_notes.md`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md) (§11.11) |
+| `GTOC-8` | [`../finite_quantum_mechanics/claims/claim_ledger.yaml`](../../../../atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (ID `020:GTOC-8`) |
 
 <!-- claim-id-body-index:end -->
 
