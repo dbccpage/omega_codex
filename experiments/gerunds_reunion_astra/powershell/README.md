@@ -18,7 +18,7 @@ Run the [Living Decision gate](verify_living_decision.ps1) from the repository r
 pwsh -NoProfile -File experiments/gerunds_reunion_astra/powershell/verify_living_decision.ps1 -PinnedCommit 23a2fad6e94a3a1e8ea118c6e875c637311d118b
 ```
 
-The audit checks 36 existing Lean declarations, both compiled T06 tables, and 18 Rust tests. Supply `-ReceiptPath` with a new filename to save the run. Without `-PinnedCommit`, the gate uses `daa9cec2eb58801d859bf38ee8b737960dd1c066`, the core revision in the [earlier review receipt](../derivations/living_decision_review_receipt.json).
+The current gate checks 36 existing Lean declarations, both compiled T06 tables, and 25 Rust tests. The [lamp replay](../living_decisions/lamp_replay.json) adds seven lamp and reserve controls to the 18 tests in the historical audit. Supply `-ReceiptPath` with a new filename to save the run. Without `-PinnedCommit`, the gate uses `daa9cec2eb58801d859bf38ee8b737960dd1c066`, the core revision in the [earlier review receipt](../derivations/living_decision_review_receipt.json).
 
 ## Standalone finite checks
 
