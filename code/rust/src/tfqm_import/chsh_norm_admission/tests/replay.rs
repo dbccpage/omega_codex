@@ -177,7 +177,7 @@ fn replay_is_exact_and_scoped() {
 
 #[test]
 fn replay_matches_the_recorded_receipt() {
-    let path = concat!(env!("CARGO_MANIFEST_DIR"), "/../../../../evidence/chsh_norm_admission/verification.json");
+    let path = concat!(env!("CARGO_MANIFEST_DIR"), "/../../../../../dag/derivations/evidence/chsh_norm_admission/verification.json");
     let receipt: serde_json::Value = serde_json::from_slice(&std::fs::read(path).expect("receipt is readable")).unwrap();
     assert_eq!(replay().unwrap(), receipt["finite_replay"]);
 }

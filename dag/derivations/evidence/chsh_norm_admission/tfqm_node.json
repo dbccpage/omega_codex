@@ -1,0 +1,69 @@
+{
+  "repository": "dbccpage/theory_of_finite_quantum_mechanics",
+  "revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "path": "dag/derivation_dag.json",
+  "blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "node": {
+    "id": "FQ-CHSH-NORM-ADMISSION-COMPARISON",
+    "stage": "FINITE_QM_CORE",
+    "status": "PROVED_LEAN",
+    "source_status": "Fresh CHSHNormAdmission.lean compilation succeeded on 2026-11-06 with 28 theorem anchors and no warnings. Each audited theorem reports propext, Classical.choice and Quot.sound. Kernel statements retain the supplied norm/effect interface and branch-specific parallelogram premise. General inequalities need no finite-dimension hypothesis. Replay commands, hashes and exact checks are recorded by dag/derivations/evidence/chsh_norm_admission/verify.py in verification.json.",
+    "statement": "For a declared real normed space, unit vectors and contractive linear effects, the CHSH value is bounded by the sum and difference norms and hence by 4. A supplied parallelogram law gives squared bound 8; Mathlib reconstructs the compatible inner product by polarization. Explicit two-dimensional l1 and linfinity witnesses attain 4, and an l2 witness attains 2sqrt2. The common unbiased binary response tables are nonnegative, normalized and no-signalling. A separate nonnegative global mixture of deterministic signs has CHSH bound 2.",
+    "source": [
+      "dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md",
+      "lean4/CHSHNormAdmission.lean"
+    ],
+    "lean": [
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.correlator_bound",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.dual_sum_difference_bound",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.algebraic_bound",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.chsh_sq_le_eight",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.chsh_le_two_sqrt_two",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.reconstructed_polarization",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.inner_product_implies_parallelogram",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.probability_nonnegative",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.probability_normalized",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.marginal_alice",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.marginal_bob",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.deterministic_local_bound",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.positive_mixture_bound",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l1_effect_plus",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l1_effect_minus",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l1_pr_witness",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l1_fails_parallelogram",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.linfty_effect_first",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.linfty_effect_second",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.linfty_pr_witness",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l2_effect",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l2_witness_effects",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l2_attainment",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.unitEffect_iff_dual_bound",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.probability_recovers_correlator",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l2_norm_sq",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l2_parallelogram",
+      "lean4/CHSHNormAdmission.lean::CHSHNormAdmission.l2_upper_bound"
+    ],
+    "rust": [
+      "code/rust/src/chsh_norm_admission/tests/replay.rs::norm_dual_witnesses_and_probability_tables",
+      "code/rust/src/chsh_norm_admission/tests/replay.rs::replay_matches_the_recorded_receipt",
+      "code/rust/src/qm/campaigns/norm_frontier.rs::verify_ccr_defect_lower_bounds",
+      "code/rust/src/qm/dag_witnesses.rs::verify_tranche10_chsh_tsirelson_pr_box_tier3_uniqueness_edgewise_l1_and_import_boundaries_witness"
+    ],
+    "imported_structure": [
+      "real scalar field and real normed vector space: supplied; finite-dimensional examples have infinite underlying carriers",
+      "contractive effects and two vectors of norm at most one: supplied",
+      "unbiased binary probability rule (1+a*b*E)/4: supplied",
+      "parallelogram law: supplied only for the 2sqrt2 branch",
+      "full coordinate state/effect witnesses: declared finite-dimensional comparison examples"
+    ],
+    "bottleneck": "No derivation of the norm, quadratic readout, tensor composition or probability law from primitive difference. Parallelogram reconstruction reformulates inner-product geometry; the CHSH ceiling alone is not asserted to characterize it. Probability-table validity does not establish arbitrary composites or sequential instruments. The remaining task is to derive or weaken the geometric premises under explicitly supplied upstream assumptions.",
+    "tags": [
+      "chsh-norm-admission-comparison"
+    ],
+    "see_also": [
+      "L1-IMP-HILBERT-INNER-PRODUCT",
+      "FQ-TSIRELSON-SOS-Q-SQRT2",
+      "DS-QM073-BELL-THEOREM-OBSTRUCTED"
+    ]
+  }
+}
